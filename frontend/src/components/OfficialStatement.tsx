@@ -53,7 +53,6 @@ export function OfficialStatement({ content, concept, langs }: OfficialStatement
       {english ? (
         <button
           type="button"
-          aria-pressed={original}
           onClick={() => {
             setOriginal((v) => !v);
           }}

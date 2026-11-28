@@ -46,6 +46,9 @@ describe('MathText', () => {
     expect(math).not.toBeNull();
     expect(math).toHaveAttribute('dir', 'ltr');
     expect(math?.className).toContain('overflow-x-auto');
+    expect(math).toHaveAttribute('tabindex', '0');
+    expect(math).toHaveAttribute('role', 'region');
+    expect(math).toHaveAttribute('aria-label', 'Table (scrolls sideways)');
     expect(math?.querySelector('.katex')).not.toBeNull();
     expect(container.textContent).toContain('Yes');
     expect(container.textContent).toContain('It costs $5.');

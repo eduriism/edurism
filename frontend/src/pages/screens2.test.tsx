@@ -174,7 +174,10 @@ describe('screens part 2 (real v2 content)', () => {
       expect(screen.queryByText(/Not yet/)).toBeNull();
     }
     submitAnswer(wrong);
-    expect(screen.getByText(/Not yet/)).toBeInTheDocument();
+    expect(screen.getByText(/Not yet/)).toHaveAttribute('data-try', '1');
+    // A second wrong answer is a new message, so screen readers announce it again.
+    submitAnswer(wrong);
+    expect(screen.getByText(/Not yet/)).toHaveAttribute('data-try', '2');
     submitAnswer(right);
     expect(screen.getByRole('heading', { name: 'You solved it!' })).toBeInTheDocument();
   });

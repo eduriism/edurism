@@ -23,6 +23,8 @@ export function Retry() {
   const navigate = useNavigate();
   const ids = useId();
   const [status, setStatus] = useState<RetryState>('open');
+  // Wrong tries so far: a new key re-announces "Not yet" on every wrong answer.
+  const [tries, setTries] = useState(0);
   const successRef = useRef<HTMLHeadingElement>(null);
 
   useEffect(() => {
@@ -112,13 +114,17 @@ export function Retry() {
             <AnswerInput
               label={t('retry.yourAnswer')}
               onSubmit={(raw) => {
-                setStatus(isCorrect(raw, answer) === true ? 'solved' : 'notYet');
+                const ok = isCorrect(raw, answer) === true;
+                setStatus(ok ? 'solved' : 'notYet');
+                if (!ok) setTries((n) => n + 1);
               }}
             />
             <div aria-live="polite" className="flex flex-col gap-3">
               {status === 'notYet' ? (
                 <>
-                  <p className="text-base text-navy">{t('retry.notYet')}</p>
+                  <p key={tries} className="text-base text-navy" data-try={tries}>
+                    {t('retry.notYet')}
+                  </p>
                   <div className="flex flex-wrap gap-3">
                     {outcome === 'concept' ? (
                       <Link to="/repair" className={BTN_SECONDARY}>

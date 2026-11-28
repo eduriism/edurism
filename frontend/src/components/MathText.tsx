@@ -1,6 +1,8 @@
 import katex from 'katex';
 import 'katex/dist/katex.min.css';
-import { Fragment, useMemo } from 'react';
+import { Fragment, useContext, useMemo } from 'react';
+import { I18nContext } from '../i18n/I18nProvider';
+import { translate } from '../i18n/translate';
 
 export type MathSegment = { kind: 'text'; value: string } | { kind: 'math'; value: string };
 
@@ -58,6 +60,9 @@ export function isBlockMath(latex: string): boolean {
  */
 export function MathText({ text }: { text: string }) {
   const segments = useMemo(() => splitMath(text), [text]);
+  // Works outside the I18nProvider too (English).
+  const i18n = useContext(I18nContext);
+  const tableLabel = i18n ? i18n.t('block.mathTable') : translate('en', 'block.mathTable');
   return (
     <>
       {segments.map((seg, idx) =>
@@ -68,6 +73,10 @@ export function MathText({ text }: { text: string }) {
             key={idx}
             dir="ltr"
             data-math={isBlockMath(seg.value) ? 'block' : 'inline'}
+            // A wide table scrolls sideways: keyboard users can focus and scroll it.
+            {...(isBlockMath(seg.value)
+              ? { tabIndex: 0, role: 'region', 'aria-label': tableLabel }
+              : {})}
             className={
               isBlockMath(seg.value)
                 ? 'math block max-w-full overflow-x-auto py-2 text-left'

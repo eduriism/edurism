@@ -50,6 +50,8 @@ function GapStep({
   const { t } = useI18n();
   const ids = useId();
   const [state, setState] = useState<PracticeState>('open');
+  // Wrong tries so far: a new key re-announces "Not yet" on every wrong answer.
+  const [tries, setTries] = useState(0);
   const solvedRef = useRef<HTMLParagraphElement>(null);
   useEffect(() => {
     if (state === 'solved') solvedRef.current?.focus();
@@ -113,12 +115,18 @@ function GapStep({
               <AnswerInput
                 label={t('repair.yourAnswer')}
                 onSubmit={(raw) => {
-                  setState(isCorrect(raw, question.answer) === true ? 'solved' : 'notYet');
+                  const ok = isCorrect(raw, question.answer) === true;
+                  setState(ok ? 'solved' : 'notYet');
+                  if (!ok) setTries((n) => n + 1);
                 }}
               />
-              <p aria-live="polite" className="min-h-6 text-base text-coral-ink">
-                {state === 'notYet' ? t('repair.notYetFallback') : null}
-              </p>
+              <div aria-live="polite" className="min-h-6">
+                {state === 'notYet' ? (
+                  <p key={tries} className="text-base text-coral-ink" data-try={tries}>
+                    {t('repair.notYetFallback')}
+                  </p>
+                ) : null}
+              </div>
             </>
           )}
         </section>
