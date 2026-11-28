@@ -12,6 +12,10 @@ Checks:
   6. Key terms: text in every language of the item, same text for the same id everywhere.
   7. Every language version of a text has the same $...$ math and the same numbers as the
      reference language (the entry's class language, else de, else en).
+  8. Sources: any `source` must have an allowed licence (CC0, CC BY x, CC BY-SA x, MIT, Public
+     Domain; nothing NC or ND). In v2 content (version "2.x") every concept, question and entry
+     needs a `source` with a name, an http(s) url and a licence; a concept's source also needs
+     its standard `code`, and every concept needs at least 2 diagnosis questions.
 
 Exit code 0 when valid, 1 otherwise. Errors name the failing id.
 """
@@ -20,6 +24,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from collections import Counter
 from fractions import Fraction
@@ -32,6 +37,15 @@ from app.text_checks import math_segments, numbers_in
 from pipeline.answer import normalize, parse_answer
 
 _KIND = {"concepts": "concept", "questions": "question", "entries": "entry", "repairs": "repair"}
+
+# Licences allowed for v2 content (docs/DECISIONS.md, "Data contract"): CC0, CC BY x,
+# CC BY-SA x, MIT, public domain. Anything non-commercial (NC) or no-derivatives (ND) is out.
+_ALLOWED_LICENSE = re.compile(
+    r"^(?:CC0(?: 1\.0)?|CC BY(?:-SA)? \d(?:\.\d)?|MIT|(?:US )?Public Domain)$", re.IGNORECASE
+)
+_FORBIDDEN_LICENSE = re.compile(r"\b(?:NC|ND)\b|non-?commercial|no-?deriv", re.IGNORECASE)
+_URL = re.compile(r"^https?://\S+$")
+MIN_QUESTIONS_PER_CONCEPT = 2
 
 
 class Report:
@@ -243,6 +257,39 @@ def closure(concept: str, prereqs: dict[str, list[str]]) -> set[str]:
     return seen
 
 
+# --------------------------------------------------------------------------- sources
+
+
+def is_v2(data: dict) -> bool:
+    return str(data.get("version", "")).startswith("2")
+
+
+def license_problem(license_: str) -> str | None:
+    """Why a licence string is not allowed (None = allowed)."""
+    value = " ".join(str(license_).split())
+    if _FORBIDDEN_LICENSE.search(value):
+        return f"licence {license_!r} is non-commercial or no-derivatives (not allowed)"
+    if not _ALLOWED_LICENSE.match(value):
+        return f"licence {license_!r} is not one of CC0, CC BY x, CC BY-SA x, MIT, Public Domain"
+    return None
+
+
+def check_source(report: Report, where: str, item: dict, *, required: bool, code: bool) -> None:
+    source = item.get("source")
+    if source is None:
+        if required:
+            report.error(where, "no source (v2 content needs a cited, openly licensed source)")
+        return
+    if not str(source.get("name", "")).strip():
+        report.error(where, "source has no name")
+    if not _URL.match(str(source.get("url", ""))):
+        report.error(where, f"source url {source.get('url')!r} is not an http(s) URL")
+    if problem := license_problem(source.get("license", "")):
+        report.error(where, f"source {problem}")
+    if code and not str(source.get("code", "")).strip():
+        report.error(where, "source has no standard code")
+
+
 # --------------------------------------------------------------------------- main checks
 
 
@@ -280,6 +327,15 @@ def referential_checks(data: dict) -> Report:
     cycle = find_cycle(prereqs)
     if cycle:
         report.error("concepts", "prerequisite cycle: " + " -> ".join(cycle))
+
+    # sources (required in v2)
+    v2 = is_v2(data)
+    for c in data["concepts"]:
+        check_source(report, f"concept {c['id']}", c, required=v2, code=v2)
+    for q in data["questions"]:
+        check_source(report, f"question {q['id']}", q, required=v2, code=False)
+    for e in data["entries"]:
+        check_source(report, f"entry {e['id']}", e, required=v2, code=False)
 
     # questions
     questions = {q["id"]: q for q in data["questions"]}
@@ -329,6 +385,18 @@ def referential_checks(data: dict) -> Report:
             check_localized(report, swhere, "title", step["title"])
             check_localized(report, swhere, "worked_example", step["worked_example"])
 
+    # v2: every concept needs at least 2 diagnosis questions (repair exercises don't count)
+    if v2:
+        exercises = {ex for r in data["repairs"] for s in r["steps"] for ex in s["exercises"]}
+        per_concept = Counter(q["concept"] for q in data["questions"] if q["id"] not in exercises)
+        for cid in concepts:
+            if per_concept[cid] < MIN_QUESTIONS_PER_CONCEPT:
+                report.error(
+                    f"concept {cid}",
+                    f"has {per_concept[cid]} question(s); v2 needs at least "
+                    f"{MIN_QUESTIONS_PER_CONCEPT}",
+                )
+
     # coverage warnings (not errors): the engine can't test concepts without questions
     with_questions = {q["concept"] for q in data["questions"]}
     for e in data["entries"]:
@@ -337,7 +405,8 @@ def referential_checks(data: dict) -> Report:
             report.warn(f"entry {e['id']}", f"concepts on its route without questions: {untested}")
     # any concept on an entry's route can be diagnosed as the root and then needs a repair path
     on_routes = set().union(*(closure(e["concept"], prereqs) for e in data["entries"]))
-    if repairless := sorted(on_routes - {r["concept"] for r in data["repairs"]}):
+    repairless = sorted(on_routes - {r["concept"] for r in data["repairs"]})
+    if repairless and not v2:  # v2 ships without repair paths (repairs: [])
         report.warn(
             "repairs",
             f"{len(repairless)} possible root concepts without a repair path: {repairless}",

@@ -62,6 +62,22 @@
         "misconception": { "$ref": "#/$defs/id" }
       }
     },
+    "source": {
+      "description": "Where an item comes from (v2 content: required on every concept, question and entry; pipeline/validate.py also checks the licence). Concepts carry the standard code and its official statement.",
+      "type": "object",
+      "required": ["name", "url", "license"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "url": { "type": "string", "pattern": "^https?://[^ ]+$" },
+        "license": { "type": "string", "minLength": 1 },
+        "attribution": { "type": "string", "minLength": 1 },
+        "code": { "type": "string", "minLength": 1 },
+        "statement": { "type": "string", "minLength": 1 },
+        "adapted": { "type": "boolean" },
+        "note": { "type": "string", "minLength": 1 }
+      }
+    },
     "concept": {
       "type": "object",
       "required": ["id", "layer", "prereqs", "name"],
@@ -72,7 +88,8 @@
         "prereqs": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/id" } },
         "name": {
           "allOf": [{ "$ref": "#/$defs/localizedText" }, { "required": ["en"] }]
-        }
+        },
+        "source": { "$ref": "#/$defs/source" }
       }
     },
     "question": {
@@ -87,7 +104,8 @@
         "text": { "$ref": "#/$defs/localizedText" },
         "key_terms": { "type": "array", "items": { "$ref": "#/$defs/keyTerm" } },
         "mistakes": { "type": "array", "items": { "$ref": "#/$defs/mistake" } },
-        "translation_status": { "$ref": "#/$defs/translationStatus" }
+        "translation_status": { "$ref": "#/$defs/translationStatus" },
+        "source": { "$ref": "#/$defs/source" }
       }
     },
     "entry": {
@@ -109,7 +127,8 @@
           "$ref": "#/$defs/answer"
         },
         "key_terms": { "type": "array", "items": { "$ref": "#/$defs/keyTerm" } },
-        "translation_status": { "$ref": "#/$defs/translationStatus" }
+        "translation_status": { "$ref": "#/$defs/translationStatus" },
+        "source": { "$ref": "#/$defs/source" }
       }
     },
     "repairStep": {
