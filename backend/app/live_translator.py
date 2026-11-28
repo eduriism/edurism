@@ -36,7 +36,7 @@ from botocore.exceptions import BotoCoreError, ClientError
 
 from app.content_store import TextItem
 from app.languages import base_language, is_supported, language_name
-from app.text_checks import decimal_separator, translation_problems
+from app.text_checks import decimal_separator, normalize_digits, translation_problems
 from app.translator import (
     TranslatedTerm,
     Translation,
@@ -214,6 +214,7 @@ class CachedBedrockTranslator:
             parsed, problems = _parse(data, lang)
             if parsed is not None:
                 text, term_ids, terms = parsed
+                text = normalize_digits(text)
                 problems = translation_problems(
                     source.text,
                     source.terms,

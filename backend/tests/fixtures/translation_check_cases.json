@@ -172,6 +172,16 @@
       "expect": ["does not occur in the text"]
     },
     {
+      "name": "key_term_short_word_inflected_at_the_end_is_found",
+      "source_text": "A rectangular garden has a length of 8 m and a width of 5 m. What is the area of the garden in m²?",
+      "source_terms": { "area": "area" },
+      "lang": "ro",
+      "text": "O grădină dreptunghiulară are lungimea de 8 m și lățimea de 5 m. Care este aria grădinii în m²?",
+      "term_ids": ["area"],
+      "terms": { "area": "arie" },
+      "expect": []
+    },
+    {
       "name": "key_term_inflected_is_found",
       "source_text": "Calculate $\\frac{1}{3} + \\frac{1}{4}$ using the denominator 12.",
       "source_terms": { "denominator": "denominator" },

@@ -232,6 +232,17 @@ def test_response_lang_echoes_the_request_exactly(item: TextItem, dynamo: FakeDy
     assert translator.translate(item, "pt-BR").lang == "pt-BR"  # cache hit echoes it too
 
 
+def test_persian_digits_are_normalized_and_accepted(item: TextItem, dynamo: FakeDynamo) -> None:
+    # The model sometimes writes ۱۲ instead of 12; same number, so accept and store ASCII digits.
+    fa = "$\\frac{1}{3} + \\frac{1}{4}$ را با مخرج ۱۲ حساب کنید."
+    translator, bedrock = make(dynamo, lambda req: tool_input(fa, lang="fa", term="مخرج"))
+    result = translator.translate(item, "fa")
+    assert result.cached is False
+    assert "12" in result.text and "۱۲" not in result.text
+    assert len(bedrock.calls) == 1  # no retry needed
+    assert "12" in dynamo.items["frac_add_1#fa"]["text"]["S"]
+
+
 def test_regional_tags_share_the_base_language_cache(item: TextItem, dynamo: FakeDynamo) -> None:
     # Arbitrary subtags must not mint new cache keys (each would cost a Bedrock call).
     translator, bedrock = make(dynamo, lambda req: tool_input())

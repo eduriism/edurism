@@ -27,6 +27,14 @@ LENGTH_SLACK = 40
 _VALIDATOR_NUMBER = re.compile(r"(?<![0-9])[0-9]+(?:[.,][0-9]+)?")
 _MATH = re.compile(r"\$([^$]*)\$")
 _MINUS = str.maketrans({"−": "-", "–": "-"})
+_WORD = re.compile(r"\w+")
+_DIGITS = str.maketrans(
+    {
+        **{chr(0x0660 + i): str(i) for i in range(10)},  # Arabic-Indic ٠-٩
+        **{chr(0x06F0 + i): str(i) for i in range(10)},  # Extended Arabic-Indic (Persian/Urdu) ۰-۹
+        "٫": ".",  # Arabic decimal separator
+    }
+)
 
 
 def decimal_separator(lang: str) -> str:
@@ -84,7 +92,23 @@ def term_in_text(term: str, text: str) -> bool:
     if t in s:
         return True
     stem = t[: max(4, len(t) - 3)]
-    return len(stem) >= 4 and stem in s
+    if len(stem) >= 4 and stem in s:
+        return True
+    # Short single words inflect at the end (ro "arie" -> "aria", ti "ርዝመት" -> "ርዝመቱ"): accept a
+    # word of the text that shares all but the term's last letter (at least 3 letters).
+    if len(t) >= 4 and not any(ch.isspace() for ch in t):
+        head = t[:-1]
+        return any(word.startswith(head) for word in _WORD.findall(s))
+    return False
+
+
+def normalize_digits(text: str) -> str:
+    """Arabic-Indic and Persian digits (and the Arabic decimal separator) to ASCII.
+
+    Models sometimes write ۳ or ٣ despite the "digits 0-9" rule; the number checks then compare
+    the same values, and the stored text uses the same digits as the math and the answer input.
+    """
+    return text.translate(_DIGITS)
 
 
 def _fmt(counter: Counter) -> str:
