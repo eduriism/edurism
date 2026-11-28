@@ -1,3 +1,3 @@
 # Content
 
-The shared data contract. The format is defined in the root README, the data contract in docs/DECISIONS.md. Do not change it without team agreement.
+The shared data contract (map, questions, entries, repairs as JSON). The format is defined in docs/DECISIONS.md under "Data contract". Do not change it without team agreement.
