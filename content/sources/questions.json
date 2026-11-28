@@ -1,0 +1,1610 @@
+{
+  "questions": [
+    {
+      "id": "ccss_6_rp_a_2_1",
+      "concept": "ccss_6_rp_a_2",
+      "text_en": "A farm lets you pick 3 pints of raspberries for \\$12.00. What is the cost per pint?",
+      "answer": "4",
+      "answer_type": "integer",
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 6, Unit 3, Lesson 6, Practice Problem 2, part 1",
+        "url": "https://im.kendallhunt.com/MS/students/1/3/6/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "multi-part problem reduced to this part; answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_6_rp_a_2_2",
+      "concept": "ccss_6_rp_a_2",
+      "text_en": "A farm lets you pick 3 pints of raspberries for \\$12.00. How many pints do you get per dollar?",
+      "answer": "1/4",
+      "answer_type": "fraction",
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 6, Unit 3, Lesson 6, Practice Problem 2, part 2",
+        "url": "https://im.kendallhunt.com/MS/students/1/3/6/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "multi-part problem reduced to this part; answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_6_rp_a_2_3",
+      "concept": "ccss_6_rp_a_2",
+      "text_en": "A car has 15 gallons of gas in its tank. The car travels 35 miles per gallon of gas. It uses $\\frac{1}{35}$ of a gallon of gas to go 1 mile. How far can the car travel with 15 gallons?",
+      "answer": "525",
+      "answer_type": "integer",
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 6, Unit 3, Lesson 7, Practice Problem 6, part 1 (From Unit 3, Lesson 6)",
+        "url": "https://im.kendallhunt.com/MS/students/1/3/7/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "multi-part problem reduced to this part; 'Show your reasoning.' removed; answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_6_rp_a_3_1",
+      "concept": "ccss_6_rp_a_3",
+      "text_en": "Diego can type 140 words in 4 minutes. At this rate, how long will it take him to type 385 words?",
+      "answer": "11",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rate",
+          "text_en": "rate"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 6, Unit 2, Lesson 14, Practice Problem 4, part 1",
+        "url": "https://im.kendallhunt.com/MS/students/1/2/14/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "multi-part problem reduced to this part; answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_6_rp_a_3_2",
+      "concept": "ccss_6_rp_a_3",
+      "text_en": "Andre paid \\$13 for 3 books. Diego bought 12 books priced at the same rate. How much did Diego pay for the 12 books?",
+      "answer": "52",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rate",
+          "text_en": "rate"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 6, Unit 2, Lesson 16, Practice Problem 4 (From Unit 2, Lesson 10)",
+        "url": "https://im.kendallhunt.com/MS/students/1/2/16/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "'Explain/show your reasoning' sentence removed (typed numeric answer); answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_6_rp_a_3_3",
+      "concept": "ccss_6_rp_a_3",
+      "text_en": "A copy machine can print 480 copies every 4 minutes. How many copies can it print in 10 minutes?",
+      "answer": "1200",
+      "answer_type": "integer",
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 6, Unit 3, Lesson 9, Practice Problem 2, part 1",
+        "url": "https://im.kendallhunt.com/MS/students/1/3/9/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "multi-part problem reduced to this part; 'For each question, explain or show your reasoning.' removed; answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_7_rp_a_1_1",
+      "concept": "ccss_7_rp_a_1",
+      "text_en": "A cyclist rode 3.75 miles in 0.3 hours. How fast was she going in miles per hour?",
+      "answer": "12.5",
+      "answer_type": "decimal",
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 4, Lesson 2, Practice Problem 1, part 1",
+        "url": "https://im.kendallhunt.com/MS/students/2/4/2/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "multi-part problem reduced to this part; answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_7_rp_a_1_2",
+      "concept": "ccss_7_rp_a_1",
+      "text_en": "It takes an ant farm 3 days to consume $\\frac12$ of an apple. At that rate, in how many days will the ant farm consume 3 apples?",
+      "answer": "18",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rate",
+          "text_en": "rate"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 4, Lesson 3, Practice Problem 1",
+        "url": "https://im.kendallhunt.com/MS/students/2/4/3/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_7_rp_a_1_3",
+      "concept": "ccss_7_rp_a_1",
+      "text_en": "To make a shade of paint called jasper green, mix 4 quarts of green paint with $\\frac23$ cups of black paint. How much green paint should be mixed with 4 cups of black paint to make jasper green?",
+      "answer": "24",
+      "answer_type": "integer",
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 4, Lesson 3, Practice Problem 2",
+        "url": "https://im.kendallhunt.com/MS/students/2/4/3/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "answer in quarts; answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_7_rp_a_2_1",
+      "concept": "ccss_7_rp_a_2",
+      "text_en": "A certain shade of pink is created by adding 3 cups of red paint to 7 cups of white paint. How many cups of red paint should be added to 1 cup of white paint?",
+      "answer": "3/7",
+      "answer_type": "fraction",
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 2, Lesson 2, Practice Problem 2, part 1",
+        "url": "https://im.kendallhunt.com/MS/students/2/2/2/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "multi-part problem reduced to this part; the helper table (white 1 / 7, red ? / 3) removed; answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_7_rp_a_2_2",
+      "concept": "ccss_7_rp_a_2",
+      "text_en": "A car is traveling down a highway at a constant speed, described by the equation $d = 65t$, where $d$ represents the distance, in miles, that the car travels at this speed in $t$ hours. How many miles does the car travel in 1.5 hours?",
+      "answer": "97.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "equation",
+          "text_en": "equation"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 2, Lesson 6, Practice Problem 1, part 2",
+        "url": "https://im.kendallhunt.com/MS/students/2/2/6/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "multi-part problem reduced to this part; answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_7_rp_a_2_3",
+      "concept": "ccss_7_rp_a_2",
+      "text_en": "Elena has some bottles of water that each holds 17 fluid ounces. How much water is in 51 bottles?",
+      "answer": "867",
+      "answer_type": "integer",
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 2, Lesson 6, Practice Problem 2, part 2",
+        "url": "https://im.kendallhunt.com/MS/students/2/2/6/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "multi-part problem reduced to this part (part 1, writing an equation, removed); answer in fluid ounces; answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_7_rp_a_3_1",
+      "concept": "ccss_7_rp_a_3",
+      "text_en": "A bakery used 25% more butter this month than last month. If the bakery used 240 kilograms of butter last month, how much did it use this month?",
+      "answer": "300",
+      "answer_type": "integer",
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 4, Lesson 7, Practice Problem 1",
+        "url": "https://im.kendallhunt.com/MS/students/2/4/7/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "answer in kilograms; answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_7_rp_a_3_2",
+      "concept": "ccss_7_rp_a_3",
+      "text_en": "Last week, the price of oranges at the farmer's market was \\$1.75 per pound. This week, the price has decreased by 20%. What is the price of oranges this week?",
+      "answer": "1.4",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "price",
+          "text_en": "price"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 4, Lesson 7, Practice Problem 2",
+        "url": "https://im.kendallhunt.com/MS/students/2/4/7/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "answer in dollars per pound (1.40); answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_7_rp_a_3_3",
+      "concept": "ccss_7_rp_a_3",
+      "text_en": "A pair of designer sneakers was purchased for \\$120. Since they were purchased, their price has increased by 15%. What is the new price?",
+      "answer": "138",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "price",
+          "text_en": "price"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 4, Lesson 8, Practice Problem 1",
+        "url": "https://im.kendallhunt.com/MS/students/2/4/8/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_7_sp_c_5_1",
+      "concept": "ccss_7_sp_c_5",
+      "text_en": "A spinner is divided into 8 equal sections. 2 of them are bronze, 1 of them is silver, and 5 of them are gold. What is the probability that it lands on platinum?",
+      "answer": "0",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "spinner",
+          "text_en": "spinner"
+        },
+        {
+          "id": "probability",
+          "text_en": "probability"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 9–12 Math, Geometry, Unit 8, Lesson 10, Practice Problem 7, part 3 (From Unit 8, Lesson 2)",
+        "url": "https://im.kendallhunt.com/HS/students/2/8/10/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "© 2019 Illustrative Mathematics®, licensed under CC BY 4.0 (IM 9–12 Math, Geometry).",
+        "adapted": true,
+        "note": "multi-part problem reduced to this part; curator alignment to 7.SP.C.5 (an impossible event has probability 0); answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_7_sp_c_5_2",
+      "concept": "ccss_7_sp_c_5",
+      "text_en": "A spinner is divided into 5 equal sections. 2 of them are red, 1 of them is orange, 1 of them is yellow, and 1 of them is green. What is the probability that it lands on blue?",
+      "answer": "0",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "spinner",
+          "text_en": "spinner"
+        },
+        {
+          "id": "probability",
+          "text_en": "probability"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 9–12 Math, Geometry, Unit 8, Lesson 3, Practice Problem 4, part 3 (From Unit 8, Lesson 2)",
+        "url": "https://im.kendallhunt.com/HS/students/2/8/3/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "© 2019 Illustrative Mathematics®, licensed under CC BY 4.0 (IM 9–12 Math, Geometry).",
+        "adapted": true,
+        "note": "multi-part problem reduced to this part; curator alignment to 7.SP.C.5 (an impossible event has probability 0); answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_7_sp_c_6_1",
+      "concept": "ccss_7_sp_c_6",
+      "text_en": "A spinner has four equal sections, with one letter from the word “MATH” in each section. You spin the spinner 20 times. About how many times do you expect it will land on A?",
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "spinner",
+          "text_en": "spinner"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 8, Lesson 4, Practice Problem 3, part 1",
+        "url": "https://im.kendallhunt.com/MS/students/2/8/4/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "multi-part problem reduced to this part; answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_7_sp_c_6_2",
+      "concept": "ccss_7_sp_c_6",
+      "text_en": "Andre picks a block out of a bag 60 times and notes that 43 of them were green. What should Andre estimate for the probability of picking out a green block from this bag?",
+      "answer": "43/60",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "probability",
+          "text_en": "probability"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 8, Lesson 5, Practice Problem 2, part 1",
+        "url": "https://im.kendallhunt.com/MS/students/2/8/5/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "multi-part problem reduced to this part; answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_7_sp_c_6_3",
+      "concept": "ccss_7_sp_c_6",
+      "text_en": "A textbook has 428 pages numbered in order starting with 1. You flip to a random page in the book in a way that it is equally likely to stop at any of the pages. If you repeat this experiment 50 times, about how many times do you expect you will turn to an even numbered page?",
+      "answer": "25",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "random",
+          "text_en": "random"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 8, Lesson 5, Practice Problem 4, part 4 (From Unit 8, Lesson 3)",
+        "url": "https://im.kendallhunt.com/MS/students/2/8/5/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "multi-part problem reduced to this part; answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_7_sp_c_7_1",
+      "concept": "ccss_7_sp_c_7",
+      "text_en": "What is the probability of selecting a random month of the year and getting a month that starts with the letter “J?” If you get stuck, consider listing the sample space.",
+      "answer": "1/4",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "probability",
+          "text_en": "probability"
+        },
+        {
+          "id": "sample_space",
+          "text_en": "sample space"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 8, Lesson 3, Practice Problem 3",
+        "url": "https://im.kendallhunt.com/MS/students/2/8/3/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_7_sp_c_7_2",
+      "concept": "ccss_7_sp_c_7",
+      "text_en": "A textbook has 428 pages numbered in order starting with 1. You flip to a random page in the book in a way that it is equally likely to stop at any of the pages. What is the probability that you turn to page 45?",
+      "answer": "1/428",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "probability",
+          "text_en": "probability"
+        },
+        {
+          "id": "random",
+          "text_en": "random"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 8, Lesson 5, Practice Problem 4, part 2 (From Unit 8, Lesson 3)",
+        "url": "https://im.kendallhunt.com/MS/students/2/8/5/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "multi-part problem reduced to this part; answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_7_sp_c_7_3",
+      "concept": "ccss_7_sp_c_7",
+      "text_en": "A computer randomly selects a letter from the alphabet. How many different outcomes are in the sample space?",
+      "answer": "26",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "outcomes",
+          "text_en": "outcomes"
+        },
+        {
+          "id": "sample_space",
+          "text_en": "sample space"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 8, Lesson 3, Practice Problem 2, part 1",
+        "url": "https://im.kendallhunt.com/MS/students/2/8/3/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "multi-part problem reduced to this part; answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_7_sp_c_8_1",
+      "concept": "ccss_7_sp_c_8",
+      "text_en": "A vending machine has 5 colors (white, red, green, blue, and yellow) of gumballs and an equal chance of dispensing each. A second machine has 4 different animal-shaped rubber bands (lion, elephant, horse, and alligator) and an equal chance of dispensing each. If you buy one item from each machine, what is the probability of getting a yellow gumball and a lion band?",
+      "answer": "1/20",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "probability",
+          "text_en": "probability"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 8, Lesson 9, Practice Problem 1",
+        "url": "https://im.kendallhunt.com/MS/students/2/8/9/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_7_sp_c_8_2",
+      "concept": "ccss_7_sp_c_8",
+      "text_en": "The numbers 1 through 10 are put in one bag. The numbers 5 through 14 are put in another bag. When you pick one number from each bag, what is the probability you get the same number?",
+      "answer": "3/50",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "probability",
+          "text_en": "probability"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 8, Lesson 9, Practice Problem 2",
+        "url": "https://im.kendallhunt.com/MS/students/2/8/9/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_7_sp_c_8_3",
+      "concept": "ccss_7_sp_c_8",
+      "text_en": "When rolling 3 standard number cubes, the probability of getting all three numbers to match is $\\frac{6}{216}$. What is the probability that the three numbers do not all match?",
+      "answer": "35/36",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "probability",
+          "text_en": "probability"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 8, Lesson 9, Practice Problem 3",
+        "url": "https://im.kendallhunt.com/MS/students/2/8/9/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "'Explain your reasoning.' removed; answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_hss_cp_a_1_1",
+      "concept": "ccss_hss_cp_a_1",
+      "text_en": "A student picks a random letter from the word ”cat” and a random letter from the word ”meow.” How many outcomes are in the sample space?",
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "random",
+          "text_en": "random"
+        },
+        {
+          "id": "outcomes",
+          "text_en": "outcomes"
+        },
+        {
+          "id": "sample_space",
+          "text_en": "sample space"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 9–12 Math, Geometry, Unit 8, Lesson 3, Practice Problem 2, part 1",
+        "url": "https://im.kendallhunt.com/HS/students/2/8/3/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "© 2019 Illustrative Mathematics®, licensed under CC BY 4.0 (IM 9–12 Math, Geometry).",
+        "adapted": true,
+        "note": "multi-part problem reduced to this part; answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_hss_cp_a_1_2",
+      "concept": "ccss_hss_cp_a_1",
+      "text_en": "Two classes of elementary school students are going on a field trip, and they will be provided with a snack. Each student selects one snack option. The table summarizes the snack preference of each student in the class. $\\begin{array}{l|ccc}  & \\text{apple} & \\text{carrot sticks} & \\text{peach slices} \\\\ \\hline \\text{class A} & 4 & 6 & 12 \\\\ \\text{class B} & 7 & 3 & 14 \\end{array}$ What is the probability that a student selected at random prefers an apple or carrot sticks as a snack?",
+      "answer": "10/23",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "probability",
+          "text_en": "probability"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 9–12 Math, Geometry, Unit 8, Lesson 5, Practice Problem 3, part 2",
+        "url": "https://im.kendallhunt.com/HS/students/2/8/5/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "© 2019 Illustrative Mathematics®, licensed under CC BY 4.0 (IM 9–12 Math, Geometry).",
+        "adapted": true,
+        "note": "multi-part problem reduced to this part; two-way table reproduced in the text as a LaTeX array (same labels and numbers); answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_hss_cp_a_1_3",
+      "concept": "ccss_hss_cp_a_1",
+      "text_en": "Two classes of elementary school students are going on a field trip, and they will be provided with a snack. Each student selects one snack option. The table summarizes the snack preference of each student in the class. $\\begin{array}{l|ccc}  & \\text{apple} & \\text{carrot sticks} & \\text{peach slices} \\\\ \\hline \\text{class A} & 4 & 6 & 12 \\\\ \\text{class B} & 7 & 3 & 14 \\end{array}$ What is the probability that a student selected at random is in class B and prefers carrot sticks as a snack?",
+      "answer": "3/46",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "probability",
+          "text_en": "probability"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 9–12 Math, Geometry, Unit 8, Lesson 5, Practice Problem 3, part 4",
+        "url": "https://im.kendallhunt.com/HS/students/2/8/5/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "© 2019 Illustrative Mathematics®, licensed under CC BY 4.0 (IM 9–12 Math, Geometry).",
+        "adapted": true,
+        "note": "multi-part problem reduced to this part; two-way table reproduced in the text as a LaTeX array (same labels and numbers); answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_hss_cp_a_3_1",
+      "concept": "ccss_hss_cp_a_3",
+      "text_en": "Jada rolls one standard number cube, then she rolls another standard number cube. What is the probability that the second roll is a 5 under the condition that the first roll is a 6?",
+      "answer": "1/6",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "probability",
+          "text_en": "probability"
+        },
+        {
+          "id": "condition",
+          "text_en": "condition"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 9–12 Math, Geometry, Unit 8, Lesson 8, Practice Problem 1, part 2",
+        "url": "https://im.kendallhunt.com/HS/students/2/8/8/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "© 2019 Illustrative Mathematics®, licensed under CC BY 4.0 (IM 9–12 Math, Geometry).",
+        "adapted": true,
+        "note": "multi-part problem reduced to this part; answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_hss_cp_a_3_2",
+      "concept": "ccss_hss_cp_a_3",
+      "text_en": "Andre flips one fair coin and then flips another fair coin. What is the probability that he gets heads on the second coin under the condition that the first flip is heads?",
+      "answer": "1/2",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "probability",
+          "text_en": "probability"
+        },
+        {
+          "id": "condition",
+          "text_en": "condition"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 9–12 Math, Geometry, Unit 8, Lesson 9, Practice Problem 5, part 2 (From Unit 8, Lesson 8)",
+        "url": "https://im.kendallhunt.com/HS/students/2/8/9/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "© 2019 Illustrative Mathematics®, licensed under CC BY 4.0 (IM 9–12 Math, Geometry).",
+        "adapted": true,
+        "note": "multi-part problem reduced to this part; answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_hss_cp_a_3_3",
+      "concept": "ccss_hss_cp_a_3",
+      "text_en": "The two-way table shows the number of counties in northwestern Iowa where the average corn yield was more than 200 bushels per acre for the years 2016 and 2017. $\\begin{array}{l|cc}  & \\text{2016} & \\text{2017} \\\\ \\hline \\text{more than 200} & 9 & 6 \\\\ \\text{200 or less} & 3 & 6 \\end{array}$ What is the probability that a county in northwestern Iowa selected at random had an average corn yield of more than 200 bushels per acre under the condition that it is 2016?",
+      "answer": "3/4",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "two_way_table",
+          "text_en": "two-way table"
+        },
+        {
+          "id": "probability",
+          "text_en": "probability"
+        },
+        {
+          "id": "condition",
+          "text_en": "condition"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 9–12 Math, Geometry, Unit 8, Lesson 10, Practice Problem 2, part 2",
+        "url": "https://im.kendallhunt.com/HS/students/2/8/10/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "© 2019 Illustrative Mathematics®, licensed under CC BY 4.0 (IM 9–12 Math, Geometry).",
+        "adapted": true,
+        "note": "multi-part problem reduced to this part; two-way table reproduced in the text as a LaTeX array (same labels and numbers); answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_3_oa_b_5_1",
+      "concept": "ccss_3_oa_b_5",
+      "text_en": "Noah finds $9 \\times 8$ by calculating $(10 \\times 8) - (1 \\times 8)$. Use Noah's method to calculate $9 \\times 8$.",
+      "answer": "72",
+      "answer_type": "integer",
+      "source": {
+        "name": "Illustrative Mathematics, IM K–5 Math, Grade 3, Unit 4, Section B Practice Problem 7 (Exploration), part 2",
+        "url": "https://im.kendallhunt.com/k5/teachers/grade-3/unit-4/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "© 2021 Illustrative Mathematics®, licensed under CC BY 4.0 (IM K–5 Math).",
+        "adapted": true,
+        "note": "multi-part problem reduced to this part (drawing part removed); curator alignment to 3.OA.B.5 (distributive property as a strategy); answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_3_oa_b_5_2",
+      "concept": "ccss_3_oa_b_5",
+      "text_en": "Here is Mai’s strategy for calculating $4 \\times 21$: “First I double 21 and that’s 42. Then I double 42 and that’s 84.” Use Mai’s strategy to find $4 \\times 23$.",
+      "answer": "92",
+      "answer_type": "integer",
+      "source": {
+        "name": "Illustrative Mathematics, IM K–5 Math, Grade 3, Unit 4, Section C Practice Problem 7 (Exploration), part 2",
+        "url": "https://im.kendallhunt.com/k5/teachers/grade-3/unit-4/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "© 2021 Illustrative Mathematics®, licensed under CC BY 4.0 (IM K–5 Math).",
+        "adapted": true,
+        "note": "multi-part problem reduced to this part ('Explain why Mai's strategy works' removed); curator alignment to 3.OA.B.5 (associative property as a strategy); answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_6_ee_a_2_1",
+      "concept": "ccss_6_ee_a_2",
+      "text_en": "Evaluate the expression. $7 + 2^3$",
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "expression",
+          "text_en": "expression"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 6, Unit 6, Lesson 14, Practice Problem 2",
+        "url": "https://im.kendallhunt.com/MS/students/1/6/14/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "one expression selected from the list; 'each' changed to 'the'; answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_6_ee_a_2_2",
+      "concept": "ccss_6_ee_a_2",
+      "text_en": "Evaluate the expression. $2 \\cdot 6^2$",
+      "answer": "72",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "expression",
+          "text_en": "expression"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 6, Unit 6, Lesson 14, Practice Problem 2",
+        "url": "https://im.kendallhunt.com/MS/students/1/6/14/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "one expression selected from the list; 'each' changed to 'the'; answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_6_ee_a_2_3",
+      "concept": "ccss_6_ee_a_2",
+      "text_en": "Evaluate the expression. $8 \\cdot (\\frac{1}{2})^2$",
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "expression",
+          "text_en": "expression"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 6, Unit 6, Lesson 14, Practice Problem 2",
+        "url": "https://im.kendallhunt.com/MS/students/1/6/14/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "one expression selected from the list; 'each' changed to 'the'; answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_6_ee_a_3_1",
+      "concept": "ccss_6_ee_a_3",
+      "text_en": "Evaluate the expression mentally. $35\\cdot 91-35\\cdot 89$",
+      "answer": "70",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "expression",
+          "text_en": "expression"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 6, Unit 6, Lesson 10, Practice Problem 4 (From Unit 6, Lesson 9)",
+        "url": "https://im.kendallhunt.com/MS/students/1/6/10/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "one expression selected from the list; 'each' changed to 'the'; curator alignment to 6.EE.A.3: computed with the distributive property (IM Grade 6 Unit 6 Lesson 9, The Distributive Property, Part 1); answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_6_ee_a_3_2",
+      "concept": "ccss_6_ee_a_3",
+      "text_en": "Evaluate the expression mentally. $22\\cdot 87+22\\cdot 13$",
+      "answer": "2200",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "expression",
+          "text_en": "expression"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 6, Unit 6, Lesson 10, Practice Problem 4 (From Unit 6, Lesson 9)",
+        "url": "https://im.kendallhunt.com/MS/students/1/6/10/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "one expression selected from the list; 'each' changed to 'the'; curator alignment to 6.EE.A.3: computed with the distributive property (IM Grade 6 Unit 6 Lesson 9, The Distributive Property, Part 1); answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_6_ee_a_3_3",
+      "concept": "ccss_6_ee_a_3",
+      "text_en": "Find the value of the expression mentally. $3.5\\cdot 40+3.5\\cdot 60$",
+      "answer": "350",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "expression",
+          "text_en": "expression"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 6, Unit 7, Lesson 18, Practice Problem 5 (From Unit 6, Lesson 9)",
+        "url": "https://im.kendallhunt.com/MS/students/1/7/18/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "one expression selected from the list; 'each' changed to 'the'; curator alignment to 6.EE.A.3: computed with the distributive property (IM Grade 6 Unit 6 Lesson 9, The Distributive Property, Part 1); answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_6_ee_b_6_1",
+      "concept": "ccss_6_ee_b_6",
+      "text_en": "Instructions for a craft project say that the length of a piece of red ribbon should be 7 inches less than the length of a piece of blue ribbon. How long is the blue ribbon if the red ribbon is 12 inches?",
+      "answer": "19",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "length",
+          "text_en": "length"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 6, Unit 6, Lesson 6, Practice Problem 1, part 4",
+        "url": "https://im.kendallhunt.com/MS/students/1/6/6/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "multi-part problem reduced to this part; answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_6_ee_b_6_2",
+      "concept": "ccss_6_ee_b_6",
+      "text_en": "Tyler has 3 times as many books as Mai. Tyler has 18 books. How many books does Mai have?",
+      "answer": "6",
+      "answer_type": "integer",
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 6, Unit 6, Lesson 6, Practice Problem 2, part 4",
+        "url": "https://im.kendallhunt.com/MS/students/1/6/6/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "multi-part problem reduced to this part; answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_6_ee_b_6_3",
+      "concept": "ccss_6_ee_b_6",
+      "text_en": "Kiran’s aunt is 17 years older than Kiran. How old will Kiran be when his aunt is 60 years old?",
+      "answer": "43",
+      "answer_type": "integer",
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 6, Unit 6, Lesson 9, Practice Problem 7, part 4 (From Unit 6, Lesson 6)",
+        "url": "https://im.kendallhunt.com/MS/students/1/6/9/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "multi-part problem reduced to this part; answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_6_ee_b_7_1",
+      "concept": "ccss_6_ee_b_7",
+      "text_en": "Diego is trying to find the value of $x$ in $5 \\cdot x = 35$. Find the value of $x$.",
+      "answer": "7",
+      "answer_type": "integer",
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 6, Unit 6, Lesson 1, Practice Problem 2, part 3",
+        "url": "https://im.kendallhunt.com/MS/students/1/6/1/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "multi-part problem reduced to this part; the sentence and part about his tape diagram removed; answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_6_ee_b_7_2",
+      "concept": "ccss_6_ee_b_7",
+      "text_en": "Solve the equation. $y + 1.8 = 14.7$",
+      "answer": "12.9",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "equation",
+          "text_en": "equation"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 6, Unit 6, Lesson 4, Practice Problem 2",
+        "url": "https://im.kendallhunt.com/MS/students/1/6/4/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "one equation selected from the list; 'each' changed to 'the'; answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_6_ee_b_7_3",
+      "concept": "ccss_6_ee_b_7",
+      "text_en": "Solve the equation. $6 = \\frac{1}{2} z$",
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "equation",
+          "text_en": "equation"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 6, Unit 6, Lesson 4, Practice Problem 2",
+        "url": "https://im.kendallhunt.com/MS/students/1/6/4/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "one equation selected from the list; 'each' changed to 'the'; answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_6_ns_b_4_1",
+      "concept": "ccss_6_ns_b_4",
+      "text_en": "A school chorus has 90 sixth-grade students and 75 seventh-grade students. The music director wants to make groups of performers, with the same combination of sixth- and seventh-grade students in each group. She wants to form as many groups as possible. What is the largest number of groups that could be formed?",
+      "answer": "15",
+      "answer_type": "integer",
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 6, Unit 7, Lesson 16, Practice Problem 3, part 1",
+        "url": "https://im.kendallhunt.com/MS/students/1/7/16/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "multi-part problem reduced to this part; 'Explain/show your reasoning' sentence removed (typed numeric answer); answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_6_ns_b_4_2",
+      "concept": "ccss_6_ns_b_4",
+      "text_en": "What is the least common multiple of 10 and 15?",
+      "answer": "30",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "least_common_multiple",
+          "text_en": "least common multiple"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 6, Unit 7, Lesson 17, Practice Problem 2, part 3",
+        "url": "https://im.kendallhunt.com/MS/students/1/7/17/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "multi-part problem reduced to this part (listing parts removed); answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_6_ns_b_4_3",
+      "concept": "ccss_6_ns_b_4",
+      "text_en": "What is the greatest common factor of 42 and 15?",
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "greatest_common_factor",
+          "text_en": "greatest common factor"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 6, Unit 7, Lesson 16, Practice Problem 2, part 2",
+        "url": "https://im.kendallhunt.com/MS/students/1/7/16/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "multi-part problem reduced to this part (listing part removed); answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_7_ns_a_3_1",
+      "concept": "ccss_7_ns_a_3",
+      "text_en": "A bank charges a service fee of \\$7.50 per month for a checking account. A bank account has \\$85.00. If no money is deposited or withdrawn except the service charge, how many months until the account balance is negative?",
+      "answer": "12",
+      "answer_type": "integer",
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 5, Lesson 14, Practice Problem 1",
+        "url": "https://im.kendallhunt.com/MS/students/2/5/14/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_7_ns_a_3_2",
+      "concept": "ccss_7_ns_a_3",
+      "text_en": "A large aquarium of water is being filled with a hose. Due to a problem, the sensor does not start working until some time into the filling process. The sensor starts its recording at the time zero minutes. The sensor initially detects the tank has 225 liters of water in it. The hose fills the aquarium at a constant rate of 15 liters per minute. Later, someone wants to use the data to find the amount of water at times before the sensor started. What should the sensor have read at the time -7 minutes?",
+      "answer": "120",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rate",
+          "text_en": "rate"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 5, Lesson 14, Practice Problem 3, part 2",
+        "url": "https://im.kendallhunt.com/MS/students/2/5/14/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "multi-part problem reduced to this part; answer in liters; answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_7_ns_a_3_3",
+      "concept": "ccss_7_ns_a_3",
+      "text_en": "Find the value of the expression. $-22 -(-5)$",
+      "answer": "-17",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "expression",
+          "text_en": "expression"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 5, Lesson 13, Practice Problem 3",
+        "url": "https://im.kendallhunt.com/MS/students/2/5/13/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "one expression selected from the list; 'each' changed to 'the'; answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_7_ee_a_1_1",
+      "concept": "ccss_7_ee_a_1",
+      "text_en": "Write the expression with fewer terms. $3 \\cdot 15 + 4 \\cdot 15 - 5 \\cdot 15$",
+      "answer": "30",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "expression",
+          "text_en": "expression"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 6, Lesson 22, Activity 22.3 (Seeing Structure and Factoring), part 1",
+        "url": "https://im.kendallhunt.com/MS/students/2/6/22/index.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "one expression selected from the list; 'each' changed to 'the'; 'Show or explain your reasoning.' removed; the typed answer is the single-term form (the number); answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_7_ee_a_1_2",
+      "concept": "ccss_7_ee_a_1",
+      "text_en": "Find the value of the expression mentally. $2 - (3 + 4)$",
+      "answer": "-5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "expression",
+          "text_en": "expression"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 6, Lesson 19, Activity 19.1 (Number Talk: Parentheses), part 4",
+        "url": "https://im.kendallhunt.com/MS/students/2/6/19/index.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "one expression selected from the list; 'each' changed to 'the'; lesson addresses 7.EE.A.1; answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_7_ee_a_1_3",
+      "concept": "ccss_7_ee_a_1",
+      "text_en": "Find the value of the expression mentally. $2 - 3 \\cdot 4$",
+      "answer": "-10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "expression",
+          "text_en": "expression"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 6, Lesson 19, Activity 19.1 (Number Talk: Parentheses), part 3",
+        "url": "https://im.kendallhunt.com/MS/students/2/6/19/index.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "one expression selected from the list; 'each' changed to 'the'; lesson addresses 7.EE.A.1; answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_7_ee_b_4_a_1",
+      "concept": "ccss_7_ee_b_4_a",
+      "text_en": "The baby giraffe weighed 132 pounds at birth. He gained weight at a steady rate for the first 7 months until his weight reached 538 pounds. How much did he gain each month?",
+      "answer": "58",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rate",
+          "text_en": "rate"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 6, Lesson 11, Practice Problem 3",
+        "url": "https://im.kendallhunt.com/MS/students/2/6/11/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "answer in pounds; answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_7_ee_b_4_a_2",
+      "concept": "ccss_7_ee_b_4_a",
+      "text_en": "Six teams are out on the field playing soccer. The teams all have the same number of players. The head coach asks for 2 players from each team to come help him move some equipment. Now there are 78 players on the field. Write and solve an equation whose solution is the number of players on each team.",
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "equation",
+          "text_en": "equation"
+        },
+        {
+          "id": "solution",
+          "text_en": "solution"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 6, Lesson 11, Practice Problem 4",
+        "url": "https://im.kendallhunt.com/MS/students/2/6/11/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "the typed answer is the solution (players per team); answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_7_ee_b_4_a_3",
+      "concept": "ccss_7_ee_b_4_a",
+      "text_en": "Solve the equation. $-5(x-1) = 40$",
+      "answer": "-7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "equation",
+          "text_en": "equation"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 6, Lesson 10, Practice Problem 3",
+        "url": "https://im.kendallhunt.com/MS/students/2/6/10/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "one equation selected from the list; 'each' changed to 'the'; answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_8_ee_c_7_b_1",
+      "concept": "ccss_8_ee_c_7_b",
+      "text_en": "Solve $3(x-4)=12x$",
+      "answer": "-4/3",
+      "answer_type": "fraction",
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 8, Unit 4, Lesson 4, Practice Problem 2",
+        "url": "https://im.kendallhunt.com/MS/students/3/4/4/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_8_ee_c_7_b_2",
+      "concept": "ccss_8_ee_c_7_b",
+      "text_en": "Solve the equation. $2c-3=2(6-c)+7c$",
+      "answer": "-5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "equation",
+          "text_en": "equation"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 8, Unit 4, Lesson 6, Practice Problem 1, part 3",
+        "url": "https://im.kendallhunt.com/MS/students/3/4/6/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "one equation selected from the list; 'each' changed to 'the'; 'Explain/show your reasoning' sentence removed (typed numeric answer); answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_8_ee_c_7_b_3",
+      "concept": "ccss_8_ee_c_7_b",
+      "text_en": "Solve the equation and check your solution. $3(3-3x)=2(x+3)-30$",
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "equation",
+          "text_en": "equation"
+        },
+        {
+          "id": "solution",
+          "text_en": "solution"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 8, Unit 4, Lesson 6, Practice Problem 2, part 2",
+        "url": "https://im.kendallhunt.com/MS/students/3/4/6/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "one equation selected from the list; 'each' changed to 'the'; answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_1_md_a_2_1",
+      "concept": "ccss_1_md_a_2",
+      "text_en": "Mai measured the distance from her classroom to the cafeteria using a broom. She wrote how many times she used the broom: 10, 10, 10, 5, 10, 10, 10, 10, 8. How many broom lengths was it from Mai's classroom to the cafeteria?",
+      "answer": "83",
+      "answer_type": "integer",
+      "source": {
+        "name": "Illustrative Mathematics, IM K–5 Math, Grade 1, Unit 6, Section B Practice Problem 5 (Exploration)",
+        "url": "https://im.kendallhunt.com/k5/teachers/grade-1/unit-6/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "© 2021 Illustrative Mathematics®, licensed under CC BY 4.0 (IM K–5 Math).",
+        "adapted": true,
+        "note": "the list of numbers (one per line in the source) written on one line separated by commas; 'Show your thinking using drawings, numbers, or words.' removed; answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_1_md_a_2_2",
+      "concept": "ccss_1_md_a_2",
+      "text_en": "Priya's friendship bracelet is 11 cubes long. Han's friendship bracelet is 3 cubes shorter than Priya's friendship bracelet. How long is Han’s friendship bracelet?",
+      "answer": "8",
+      "answer_type": "integer",
+      "source": {
+        "name": "Illustrative Mathematics, IM K–5 Math, Grade 1, Unit 6, Section C Practice Problem 2",
+        "url": "https://im.kendallhunt.com/k5/teachers/grade-1/unit-6/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "© 2021 Illustrative Mathematics®, licensed under CC BY 4.0 (IM K–5 Math).",
+        "adapted": true,
+        "note": "'Show your thinking using drawings, numbers, words, or equations.' removed; answer in cubes; curator alignment to 1.MD.A.2 (length as a whole number of length units, in a story problem); answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_2_g_a_2_1",
+      "concept": "ccss_2_g_a_2",
+      "text_en": "Partition the rectangle into 4 equal rows and 5 equal columns. How many small squares are there in the rectangle?",
+      "answer": "20",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rectangle",
+          "text_en": "rectangle"
+        },
+        {
+          "id": "rows",
+          "text_en": "rows"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM K–5 Math, Grade 3, Unit 2, Section A Practice Problem 1 (Pre-unit, Practicing Standards: 2.G.A.2)",
+        "url": "https://im.kendallhunt.com/k5/teachers/grade-3/unit-2/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "© 2021 Illustrative Mathematics®, licensed under CC BY 4.0 (IM K–5 Math).",
+        "adapted": true,
+        "note": "the picture of an empty rectangle is not shown; the question is answerable from the text; answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_3_md_c_5_1",
+      "concept": "ccss_3_md_c_5",
+      "text_en": "Brittany's quilted comforter has many 1-foot by 1-foot colored squares. The comforter had 14 red squares, 4 more blue squares than red squares, 6 more green squares than blue squares, and 12 fewer white squares than green squares.  How many square feet is Brittany's comforter?",
+      "answer": "68",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "square_feet",
+          "text_en": "square feet"
+        }
+      ],
+      "source": {
+        "name": "GSM8K (main config), test split, test.jsonl line 694",
+        "url": "https://raw.githubusercontent.com/openai/grade-school-math/master/grade_school_math/data/test.jsonl",
+        "license": "MIT",
+        "attribution": "GSM8K (Cobbe et al., 2021), © 2021 OpenAI, MIT License.",
+        "adapted": false,
+        "note": "answer from the dataset's answer key (#### line)"
+      }
+    },
+    {
+      "id": "ccss_3_md_c_6_1",
+      "concept": "ccss_3_md_c_6",
+      "text_en": "Find the area of the rectangle and include the units. Image description: Diagram. Rectangle partitioned into 2 rows of 9 of the same size squares.",
+      "answer": "18",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "area",
+          "text_en": "area"
+        },
+        {
+          "id": "rectangle",
+          "text_en": "rectangle"
+        },
+        {
+          "id": "rows",
+          "text_en": "rows"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM K–5 Math, Grade 3, Unit 2, Lesson 4 (Area of Rectangles), Activity 2 (Find the Area), rectangle 1",
+        "url": "https://im.kendallhunt.com/k5/teachers/grade-3/unit-2/lesson-4/lesson.html",
+        "license": "CC BY 4.0",
+        "attribution": "© 2021 Illustrative Mathematics®, licensed under CC BY 4.0 (IM K–5 Math).",
+        "adapted": true,
+        "note": "one of four rectangles selected; 'each' changed to 'the'; figure replaced by the source's own image description (alt text); 'Explain or show your reasoning.' removed; answer in square units; lesson addresses 3.MD.C.6; answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_3_md_c_6_2",
+      "concept": "ccss_3_md_c_6",
+      "text_en": "Find the area of the rectangle and include the units. Image description: Diagram. Rectangle partitioned into 6 rows of 5 of the same size squares.",
+      "answer": "30",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "area",
+          "text_en": "area"
+        },
+        {
+          "id": "rectangle",
+          "text_en": "rectangle"
+        },
+        {
+          "id": "rows",
+          "text_en": "rows"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM K–5 Math, Grade 3, Unit 2, Lesson 4 (Area of Rectangles), Activity 2 (Find the Area), rectangle 2",
+        "url": "https://im.kendallhunt.com/k5/teachers/grade-3/unit-2/lesson-4/lesson.html",
+        "license": "CC BY 4.0",
+        "attribution": "© 2021 Illustrative Mathematics®, licensed under CC BY 4.0 (IM K–5 Math).",
+        "adapted": true,
+        "note": "one of four rectangles selected; 'each' changed to 'the'; figure replaced by the source's own image description (alt text); 'Explain or show your reasoning.' removed; answer in square units; lesson addresses 3.MD.C.6; answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_3_md_c_6_3",
+      "concept": "ccss_3_md_c_6",
+      "text_en": "Find the area of the rectangle. Image description: Diagram. Rectangle partitioned into 5 rows of 8 of the same size squares.",
+      "answer": "40",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "area",
+          "text_en": "area"
+        },
+        {
+          "id": "rectangle",
+          "text_en": "rectangle"
+        },
+        {
+          "id": "rows",
+          "text_en": "rows"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM K–5 Math, Grade 3, Unit 2, Section A Practice Problem 8",
+        "url": "https://im.kendallhunt.com/k5/teachers/grade-3/unit-2/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "© 2021 Illustrative Mathematics®, licensed under CC BY 4.0 (IM K–5 Math).",
+        "adapted": true,
+        "note": "figure replaced by the source's own image description (alt text); 'Explain or show your reasoning.' removed; answer in square units; answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_3_md_c_7_a_1",
+      "concept": "ccss_3_md_c_7_a",
+      "text_en": "After learning about azulejos in Portugal, Elena is making her own tile artwork. This rectangle shows the project Elena is tiling. Each tile has a side length of 1 inch. How many tiles are needed to tile the whole rectangle? Image description: Rectangle. row 1, 10 tiles. row 2, 4 tiles. row 3, 3 tiles. row 4, 2 tiles. rows 5 through 9, 1 tile.",
+      "answer": "90",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rectangle",
+          "text_en": "rectangle"
+        },
+        {
+          "id": "tiles",
+          "text_en": "tiles"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM K–5 Math, Grade 3, Unit 2, Lesson 8 (Area of Rectangles Without a Grid), Activity 1 (Partially Tiled)",
+        "url": "https://im.kendallhunt.com/k5/teachers/grade-3/unit-2/lesson-8/lesson.html",
+        "license": "CC BY 4.0",
+        "attribution": "© 2021 Illustrative Mathematics®, licensed under CC BY 4.0 (IM K–5 Math).",
+        "adapted": true,
+        "note": "photos of azulejos and the 'notice and wonder' prompt removed; figure replaced by the source's own image description (alt text); 'Explain or show your reasoning.' removed; IM lesson addresses 3.MD.C.7.b and 3.OA.B.5, curator alignment to 3.MD.C.7.a (area of a partly tiled rectangle = rows x tiles per row); answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_3_md_c_7_a_2",
+      "concept": "ccss_3_md_c_7_a",
+      "text_en": "What is the area of the rectangle in square meters? The tick marks on the sides of the rectangle are 1 meter apart. Image description: A rectangle that is 8 by 4 units.",
+      "answer": "32",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "area",
+          "text_en": "area"
+        },
+        {
+          "id": "rectangle",
+          "text_en": "rectangle"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM K–5 Math, Grade 3, Unit 2, Lesson 8 (Area of Rectangles Without a Grid), Activity 2 (No More Squares), part 1",
+        "url": "https://im.kendallhunt.com/k5/teachers/grade-3/unit-2/lesson-8/lesson.html",
+        "license": "CC BY 4.0",
+        "attribution": "© 2021 Illustrative Mathematics®, licensed under CC BY 4.0 (IM K–5 Math).",
+        "adapted": true,
+        "note": "multi-part problem reduced to this part; figure replaced by the source's own image description (alt text); IM lesson addresses 3.MD.C.7.b and 3.OA.B.5, curator alignment to 3.MD.C.7.a (from unit squares to multiplying side lengths); answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_3_md_c_7_b_1",
+      "concept": "ccss_3_md_c_7_b",
+      "text_en": "Find the area of the rectangle. Image description: A rectangle. Left side labeled 4 centimeters. Top labeled 10 centimeters. Other sides unlabeled.",
+      "answer": "40",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "area",
+          "text_en": "area"
+        },
+        {
+          "id": "rectangle",
+          "text_en": "rectangle"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM K–5 Math, Grade 3, Unit 4, Section A Practice Problem 2, rectangle B (Pre-unit, Practicing Standards: 3.MD.C.7)",
+        "url": "https://im.kendallhunt.com/k5/teachers/grade-3/unit-4/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "© 2021 Illustrative Mathematics®, licensed under CC BY 4.0 (IM K–5 Math).",
+        "adapted": true,
+        "note": "one of two rectangles selected; 'each' changed to 'the'; figure replaced by the source's own image description (alt text); answer in square centimeters; answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_3_md_c_7_b_2",
+      "concept": "ccss_3_md_c_7_b",
+      "text_en": "The area of the rectangle is 40 square centimeters. Find the missing side length of the rectangle. Image description: A rectangle. Left side labeled 5 centimeters. Top labeled question mark. Other sides unlabeled.",
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "area",
+          "text_en": "area"
+        },
+        {
+          "id": "rectangle",
+          "text_en": "rectangle"
+        },
+        {
+          "id": "length",
+          "text_en": "length"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM K–5 Math, Grade 3, Unit 4, Section A Practice Problem 3 (Pre-unit, Practicing Standards: 3.MD.C.7)",
+        "url": "https://im.kendallhunt.com/k5/teachers/grade-3/unit-4/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "© 2021 Illustrative Mathematics®, licensed under CC BY 4.0 (IM K–5 Math).",
+        "adapted": true,
+        "note": "figure replaced by the source's own image description (alt text); 'Explain your reasoning.' removed; answer in centimeters; answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "ccss_3_md_c_7_b_3",
+      "concept": "ccss_3_md_c_7_b",
+      "text_en": "Mark made a chalkboard that is 3 feet wide. It is 2 times as long as it is wide. What is the area of the chalkboard?",
+      "answer": "18",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "area",
+          "text_en": "area"
+        }
+      ],
+      "source": {
+        "name": "GSM8K (main config), train split, train.jsonl line 1462",
+        "url": "https://raw.githubusercontent.com/openai/grade-school-math/master/grade_school_math/data/train.jsonl",
+        "license": "MIT",
+        "attribution": "GSM8K (Cobbe et al., 2021), © 2021 OpenAI, MIT License.",
+        "adapted": false,
+        "note": "answer from the dataset's answer key (#### line)"
+      }
+    }
+  ],
+  "entries": [
+    {
+      "id": "entry_cond_prob",
+      "concept": "ccss_hss_cp_a_3",
+      "persona": "learner",
+      "class_language": "de",
+      "text_en": "The two-way table shows the number of games played by a team divided into categories based on whether the team warmed up or not as well as whether they made more shots than they missed during the game. $\\begin{array}{l|cc}  & \\text{more shots made} & \\text{more shots missed} \\\\ \\hline \\text{warmed up} & 14 & 6 \\\\ \\text{didn't warm up} & 17 & 15 \\end{array}$ One of these games is selected at random. Event A is “game played when warmed up” and Event B is “more shots made than missed.” Use the data to estimate $P(\\text{A | B})$.",
+      "answer": "14/31",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "two_way_table",
+          "text_en": "two-way table"
+        },
+        {
+          "id": "random",
+          "text_en": "random"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 9–12 Math, Geometry, Unit 8, Lesson 10, Practice Problem 1, part 4",
+        "url": "https://im.kendallhunt.com/HS/students/2/8/10/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "© 2019 Illustrative Mathematics®, licensed under CC BY 4.0 (IM 9–12 Math, Geometry).",
+        "adapted": true,
+        "note": "multi-part problem reduced to this part (the four probabilities reduced to $P(\\text{A | B})$); 'For each question,' removed; two-way table reproduced in the text as a LaTeX array (same labels and numbers); answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "entry_linear_eq",
+      "concept": "ccss_8_ee_c_7_b",
+      "persona": "learner",
+      "class_language": "de",
+      "text_en": "Solve the equation and check your solution. $\\frac13(z+4)-6=\\frac23(5-z)$",
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "equation",
+          "text_en": "equation"
+        },
+        {
+          "id": "solution",
+          "text_en": "solution"
+        }
+      ],
+      "source": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 8, Unit 4, Lesson 6, Practice Problem 2, part 3",
+        "url": "https://im.kendallhunt.com/MS/students/3/4/6/practice.html",
+        "license": "CC BY 4.0",
+        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
+        "adapted": true,
+        "note": "one equation selected from the list; 'each' changed to 'the'; answer computed and verified by code (source answer key requires a teacher login)"
+      }
+    },
+    {
+      "id": "entry_area_rect",
+      "concept": "ccss_3_md_c_7_b",
+      "persona": "learner",
+      "class_language": "de",
+      "text_en": "A window is made up of 8 glass panes. Each pane has a length of 12 inches and a width of 8 inches. What is the area of the window?",
+      "answer": "768",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "area",
+          "text_en": "area"
+        },
+        {
+          "id": "length",
+          "text_en": "length"
+        },
+        {
+          "id": "width",
+          "text_en": "width"
+        }
+      ],
+      "source": {
+        "name": "GSM8K (main config), train split, train.jsonl line 4580",
+        "url": "https://raw.githubusercontent.com/openai/grade-school-math/master/grade_school_math/data/train.jsonl",
+        "license": "MIT",
+        "attribution": "GSM8K (Cobbe et al., 2021), © 2021 OpenAI, MIT License.",
+        "adapted": false,
+        "note": "answer from the dataset's answer key (#### line)"
+      }
+    }
+  ]
+}
