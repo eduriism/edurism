@@ -41,6 +41,7 @@ from typing import Any
 
 KG_NAME = "Learning Commons Knowledge Graph v1.17.0, Math Coherence Map"
 KG_URL = "https://docs.learningcommons.org/knowledge-graph/datasets/math-coherence-map"
+KG_EXPORT_URL = "https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl"
 KG_ATTRIBUTION = (
     "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. "
     "Learning Commons received learning progressions under CC0 from Student Achievement "
@@ -266,7 +267,8 @@ def concept_source(rec: dict) -> dict[str, Any]:
     code = props["statementCode"]
     return {
         "name": f"Common Core State Standards for Mathematics, {code} ({KG_NAME})",
-        "url": props.get("caseIdentifierURI") or KG_URL,
+        # The record actually used is in the v1.17.0 export; its caseIdentifierURI returns 404.
+        "url": KG_EXPORT_URL,
         "license": "CC BY 4.0",
         "attribution": props.get("attributionStatement") or KG_ATTRIBUTION,
         "code": code,

@@ -28,7 +28,6 @@ def node(code: str) -> dict:
         "properties": {
             "statementCode": code,
             "description": f"Official text of {code}.",
-            "caseIdentifierURI": f"https://example.org/case/{code}",
             "attributionStatement": "KG attribution",
         },
     }

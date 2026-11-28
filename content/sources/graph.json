@@ -58,7 +58,7 @@
       "prereqs": [],
       "source": {
         "name": "Common Core State Standards for Mathematics, 1.MD.A.2 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
-        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9d205c-d7cc-11e8-824f-0242ac160002",
+        "url": "https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl",
         "license": "CC BY 4.0",
         "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
         "code": "1.MD.A.2",
@@ -76,7 +76,7 @@
       "prereqs": [],
       "source": {
         "name": "Common Core State Standards for Mathematics, 2.G.A.2 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
-        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9d290b-d7cc-11e8-824f-0242ac160002",
+        "url": "https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl",
         "license": "CC BY 4.0",
         "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
         "code": "2.G.A.2",
@@ -94,7 +94,7 @@
       "prereqs": [],
       "source": {
         "name": "Common Core State Standards for Mathematics, 3.OA.B.5 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
-        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9f5d5a-d7cc-11e8-824f-0242ac160002",
+        "url": "https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl",
         "license": "CC BY 4.0",
         "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
         "code": "3.OA.B.5",
@@ -112,7 +112,7 @@
       "prereqs": [],
       "source": {
         "name": "Common Core State Standards for Mathematics, 5.OA.A.2 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
-        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9d5f43-d7cc-11e8-824f-0242ac160002",
+        "url": "https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl",
         "license": "CC BY 4.0",
         "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
         "code": "5.OA.A.2",
@@ -130,7 +130,7 @@
       "prereqs": [],
       "source": {
         "name": "Common Core State Standards for Mathematics, 6.EE.B.7 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
-        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6ba05715-d7cc-11e8-824f-0242ac160002",
+        "url": "https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl",
         "license": "CC BY 4.0",
         "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
         "code": "6.EE.B.7",
@@ -148,7 +148,7 @@
       "prereqs": [],
       "source": {
         "name": "Common Core State Standards for Mathematics, 6.RP.A.2 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
-        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9d6aa3-d7cc-11e8-824f-0242ac160002",
+        "url": "https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl",
         "license": "CC BY 4.0",
         "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
         "code": "6.RP.A.2",
@@ -166,7 +166,7 @@
       "prereqs": [],
       "source": {
         "name": "Common Core State Standards for Mathematics, 6.RP.A.3 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
-        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9e41ee-d7cc-11e8-824f-0242ac160002",
+        "url": "https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl",
         "license": "CC BY 4.0",
         "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
         "code": "6.RP.A.3",
@@ -184,7 +184,7 @@
       "prereqs": [],
       "source": {
         "name": "Common Core State Standards for Mathematics, 7.NS.A.3 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
-        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9e4aa8-d7cc-11e8-824f-0242ac160002",
+        "url": "https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl",
         "license": "CC BY 4.0",
         "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
         "code": "7.NS.A.3",
@@ -202,7 +202,7 @@
       "prereqs": [],
       "source": {
         "name": "Common Core State Standards for Mathematics, 7.SP.C.5 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
-        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9f803d-d7cc-11e8-824f-0242ac160002",
+        "url": "https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl",
         "license": "CC BY 4.0",
         "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
         "code": "7.SP.C.5",
@@ -220,7 +220,7 @@
       "prereqs": [],
       "source": {
         "name": "Common Core State Standards for Mathematics, K.G.B.6 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
-        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6ba030d6-d7cc-11e8-824f-0242ac160002",
+        "url": "https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl",
         "license": "CC BY 4.0",
         "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
         "code": "K.G.B.6",
@@ -240,7 +240,7 @@
       ],
       "source": {
         "name": "Common Core State Standards for Mathematics, 1.G.A.2 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
-        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9d1dd5-d7cc-11e8-824f-0242ac160002",
+        "url": "https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl",
         "license": "CC BY 4.0",
         "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
         "code": "1.G.A.2",
@@ -260,7 +260,7 @@
       ],
       "source": {
         "name": "Common Core State Standards for Mathematics, 2.MD.A.1 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
-        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9be543-d7cc-11e8-824f-0242ac160002",
+        "url": "https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl",
         "license": "CC BY 4.0",
         "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
         "code": "2.MD.A.1",
@@ -280,7 +280,7 @@
       ],
       "source": {
         "name": "Common Core State Standards for Mathematics, 6.EE.A.2 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
-        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9d6298-d7cc-11e8-824f-0242ac160002",
+        "url": "https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl",
         "license": "CC BY 4.0",
         "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
         "code": "6.EE.A.2",
@@ -300,7 +300,7 @@
       ],
       "source": {
         "name": "Common Core State Standards for Mathematics, 6.NS.B.4 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
-        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9ee241-d7cc-11e8-824f-0242ac160002",
+        "url": "https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl",
         "license": "CC BY 4.0",
         "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
         "code": "6.NS.B.4",
@@ -320,7 +320,7 @@
       ],
       "source": {
         "name": "Common Core State Standards for Mathematics, 7.RP.A.1 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
-        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9c3a21-d7cc-11e8-824f-0242ac160002",
+        "url": "https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl",
         "license": "CC BY 4.0",
         "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
         "code": "7.RP.A.1",
@@ -341,7 +341,7 @@
       ],
       "source": {
         "name": "Common Core State Standards for Mathematics, 3.MD.C.5 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
-        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9f5a86-d7cc-11e8-824f-0242ac160002",
+        "url": "https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl",
         "license": "CC BY 4.0",
         "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
         "code": "3.MD.C.5",
@@ -364,7 +364,7 @@
       ],
       "source": {
         "name": "Common Core State Standards for Mathematics, 6.EE.A.3 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
-        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9e3b67-d7cc-11e8-824f-0242ac160002",
+        "url": "https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl",
         "license": "CC BY 4.0",
         "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
         "code": "6.EE.A.3",
@@ -387,7 +387,7 @@
       ],
       "source": {
         "name": "Common Core State Standards for Mathematics, 6.EE.A.4 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
-        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9edd45-d7cc-11e8-824f-0242ac160002",
+        "url": "https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl",
         "license": "CC BY 4.0",
         "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
         "code": "6.EE.A.4",
@@ -407,7 +407,7 @@
       ],
       "source": {
         "name": "Common Core State Standards for Mathematics, 6.EE.B.6 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
-        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9ff310-d7cc-11e8-824f-0242ac160002",
+        "url": "https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl",
         "license": "CC BY 4.0",
         "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
         "code": "6.EE.B.6",
@@ -429,7 +429,7 @@
       ],
       "source": {
         "name": "Common Core State Standards for Mathematics, 7.RP.A.2 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
-        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9d7951-d7cc-11e8-824f-0242ac160002",
+        "url": "https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl",
         "license": "CC BY 4.0",
         "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
         "code": "7.RP.A.2",
@@ -450,7 +450,7 @@
       ],
       "source": {
         "name": "Common Core State Standards for Mathematics, 3.MD.C.6 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
-        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9fddc7-d7cc-11e8-824f-0242ac160002",
+        "url": "https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl",
         "license": "CC BY 4.0",
         "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
         "code": "3.MD.C.6",
@@ -471,7 +471,7 @@
       ],
       "source": {
         "name": "Common Core State Standards for Mathematics, 7.EE.A.1 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
-        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9c313b-d7cc-11e8-824f-0242ac160002",
+        "url": "https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl",
         "license": "CC BY 4.0",
         "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
         "code": "7.EE.A.1",
@@ -493,7 +493,7 @@
       ],
       "source": {
         "name": "Common Core State Standards for Mathematics, 7.EE.B.4.a (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
-        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6ba1361d-d7cc-11e8-824f-0242ac160002",
+        "url": "https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl",
         "license": "CC BY 4.0",
         "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
         "code": "7.EE.B.4.a",
@@ -514,7 +514,7 @@
       ],
       "source": {
         "name": "Common Core State Standards for Mathematics, 7.RP.A.3 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
-        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9e4d0c-d7cc-11e8-824f-0242ac160002",
+        "url": "https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl",
         "license": "CC BY 4.0",
         "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
         "code": "7.RP.A.3",
@@ -534,7 +534,7 @@
       ],
       "source": {
         "name": "Common Core State Standards for Mathematics, 3.MD.C.7.a (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
-        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6ba108fe-d7cc-11e8-824f-0242ac160002",
+        "url": "https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl",
         "license": "CC BY 4.0",
         "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
         "code": "3.MD.C.7.a",
@@ -555,7 +555,7 @@
       ],
       "source": {
         "name": "Common Core State Standards for Mathematics, 7.SP.C.6 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
-        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9ffc59-d7cc-11e8-824f-0242ac160002",
+        "url": "https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl",
         "license": "CC BY 4.0",
         "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
         "code": "7.SP.C.6",
@@ -576,7 +576,7 @@
       ],
       "source": {
         "name": "Common Core State Standards for Mathematics, 8.EE.C.7.b (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
-        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6ba1c7ad-d7cc-11e8-824f-0242ac160002",
+        "url": "https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl",
         "license": "CC BY 4.0",
         "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
         "code": "8.EE.C.7.b",
@@ -596,7 +596,7 @@
       ],
       "source": {
         "name": "Common Core State Standards for Mathematics, 3.MD.C.7.b (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
-        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6ba1826d-d7cc-11e8-824f-0242ac160002",
+        "url": "https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl",
         "license": "CC BY 4.0",
         "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
         "code": "3.MD.C.7.b",
@@ -617,7 +617,7 @@
       ],
       "source": {
         "name": "Common Core State Standards for Mathematics, 7.SP.C.7 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
-        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6ba05d6e-d7cc-11e8-824f-0242ac160002",
+        "url": "https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl",
         "license": "CC BY 4.0",
         "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
         "code": "7.SP.C.7",
@@ -638,7 +638,7 @@
       ],
       "source": {
         "name": "Common Core State Standards for Mathematics, 7.SP.C.8 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
-        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6ba0aeb7-d7cc-11e8-824f-0242ac160002",
+        "url": "https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl",
         "license": "CC BY 4.0",
         "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
         "code": "7.SP.C.8",
@@ -658,7 +658,7 @@
       ],
       "source": {
         "name": "Common Core State Standards for Mathematics, HSS-CP.A.1 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
-        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9c8a61-d7cc-11e8-824f-0242ac160002",
+        "url": "https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl",
         "license": "CC BY 4.0",
         "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
         "code": "HSS-CP.A.1",
@@ -678,7 +678,7 @@
       ],
       "source": {
         "name": "Common Core State Standards for Mathematics, HSS-CP.A.3 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
-        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9e8364-d7cc-11e8-824f-0242ac160002",
+        "url": "https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl",
         "license": "CC BY 4.0",
         "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
         "code": "HSS-CP.A.3",
@@ -700,7 +700,7 @@
       ],
       "source": {
         "name": "Common Core State Standards for Mathematics, HSS-CP.B.6 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
-        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6ba0213a-d7cc-11e8-824f-0242ac160002",
+        "url": "https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl",
         "license": "CC BY 4.0",
         "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
         "code": "HSS-CP.B.6",
