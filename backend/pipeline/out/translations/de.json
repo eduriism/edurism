@@ -326,16 +326,6 @@
       "key_terms": {},
       "model_id": "eu.anthropic.claude-haiku-5-5"
     },
-    "ccss_7_ee_a_1_1": {
-      "source_lang": "en",
-      "source_hash": "aeb028c819151067",
-      "answer": "30",
-      "text": "Schreibe den Term mit weniger Summanden. $3 \\cdot 15 + 4 \\cdot 15 - 5 \\cdot 15$",
-      "key_terms": {
-        "expression": "Term"
-      },
-      "model_id": "eu.anthropic.claude-haiku-5-5"
-    },
     "ccss_7_ee_a_1_2": {
       "source_lang": "en",
       "source_hash": "6d77da736b008c0b",

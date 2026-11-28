@@ -1,24 +1,30 @@
 {
   "label": "Simulated learners test the search, not the teaching.",
   "content_path": "content/content.json",
-  "content_version": "1.0",
+  "content_version": "2.0",
   "content_counts": {
-    "concepts": 21,
+    "concepts": 24,
     "questions": 68,
-    "entries": 2
+    "entries": 3
   },
   "params": {
     "n": 500,
     "seed": 1,
     "entries": [
       {
-        "entry_id": "entry_derivative",
+        "entry_id": "entry_cond_prob",
         "think_lang": "en",
         "class_lang": "de",
-        "roots": 17
+        "roots": 12
       },
       {
-        "entry_id": "entry_rectangle",
+        "entry_id": "entry_linear_eq",
+        "think_lang": "en",
+        "class_lang": "de",
+        "roots": 11
+      },
+      {
+        "entry_id": "entry_area_rect",
         "think_lang": "en",
         "class_lang": "de",
         "roots": 4
@@ -39,59 +45,78 @@
   "overall": {
     "n": 500,
     "accuracy": {
-      "root": 0.946,
-      "lang": 0.854,
-      "both": 0.818
+      "root": 0.934,
+      "lang": 0.896,
+      "both": 0.854
     },
     "questions_asked": {
-      "mean": 9.508,
-      "median": 10.0,
+      "mean": 9.196,
+      "median": 9.0,
       "max": 12
     },
-    "stopped_by_confidence": 0.656,
+    "stopped_by_confidence": 0.716,
     "outcomes": {
-      "concept": 417,
-      "language": 46,
-      "none": 37
+      "concept": 423,
+      "language": 44,
+      "none": 33
     }
   },
   "by_entry": {
-    "entry_derivative": {
-      "n": 250,
+    "entry_cond_prob": {
+      "n": 167,
       "accuracy": {
-        "root": 0.936,
-        "lang": 0.92,
-        "both": 0.876
+        "root": 0.9222,
+        "lang": 0.9341,
+        "both": 0.8802
       },
       "questions_asked": {
-        "mean": 10.148,
-        "median": 11.0,
+        "mean": 9.743,
+        "median": 10,
         "max": 12
       },
-      "stopped_by_confidence": 0.7,
+      "stopped_by_confidence": 0.7545,
       "outcomes": {
-        "concept": 233,
-        "language": 9,
+        "concept": 151,
+        "language": 13,
+        "none": 3
+      }
+    },
+    "entry_linear_eq": {
+      "n": 167,
+      "accuracy": {
+        "root": 0.9281,
+        "lang": 0.9222,
+        "both": 0.8743
+      },
+      "questions_asked": {
+        "mean": 9.353,
+        "median": 9,
+        "max": 12
+      },
+      "stopped_by_confidence": 0.7545,
+      "outcomes": {
+        "concept": 152,
+        "language": 7,
         "none": 8
       }
     },
-    "entry_rectangle": {
-      "n": 250,
+    "entry_area_rect": {
+      "n": 166,
       "accuracy": {
-        "root": 0.956,
-        "lang": 0.788,
-        "both": 0.76
+        "root": 0.9518,
+        "lang": 0.8313,
+        "both": 0.8072
       },
       "questions_asked": {
-        "mean": 8.868,
-        "median": 8.0,
+        "mean": 8.488,
+        "median": 7.0,
         "max": 12
       },
-      "stopped_by_confidence": 0.612,
+      "stopped_by_confidence": 0.6386,
       "outcomes": {
-        "concept": 184,
-        "language": 37,
-        "none": 29
+        "concept": 120,
+        "language": 24,
+        "none": 22
       }
     }
   }
