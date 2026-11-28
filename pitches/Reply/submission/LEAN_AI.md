@@ -2,7 +2,7 @@
 
 ## The focused task
 
-Diagnose, for one failed maths exercise, where the student's knowledge broke and whether language is in the way, in about ten questions.
+Diagnose, for one failed maths exercise, where the student's knowledge broke and whether language is in the way, in at most 12 questions.
 
 ## Which parts need AI, and which don't
 

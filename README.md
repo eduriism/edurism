@@ -14,7 +14,7 @@ Maths tests also measure language, and that can hide what a learner actually kno
 
 - In North Rhine-Westphalia's grade-10 central maths exam (ZP10, n = 1,495), **German language skill predicted results more strongly than migration background, social status or home language**. Learners with weak German averaged 37.3 points (about grade 5), learners with strong German 50.3 (about grade 3). Gürsoy, Benholz, Renk, Prediger & Büchter (2013), *Deutsch als Zweitsprache* 1, 14–24 ([PDF](https://wwwold.mathematik.tu-dortmund.de/~prediger/veroeff/13-MuM-ZP-DaZ_Guersoy-etal-Webversion.pdf)).
 - In PISA 2022, students in Germany with a migration background scored **53 points lower in maths** (448 vs 501), and the language spoken at home is part of the explanation. Lewalter et al. (2023), Waxmann, doi:10.31244/9783830998488 ([summary](https://www.pisa.tum.de/fileadmin/w00bgi/www/Berichtsbaende_und_Zusammenfassungungen/PISA-2022-zusammenfassung.pdf)).
-- Language can be separated from the maths: **simplifying only the language of maths items helped English learners** (about 0.16 SD) without changing what was measured. Sato, Rabinowitz, Gallagher & Huang (2010), IES NCEE 2009-4079.
+- Language can be separated from the maths: **simplifying only the language of maths items helped English learners** (about 0.16 SD: a small effect, grades 7–8) without changing what was measured. Sato, Rabinowitz, Gallagher & Huang (2010), IES NCEE 2009-4079.
 - But **translation alone doesn't raise scores**: dual-language test booklets did not, though students liked them (Abedi et al., 2006, CRESST Technical Report 702). So Edurism uses the home language to **diagnose**, then sends the learner back to the problem **in the class language**.
 
 More sources, and what we must not claim: [`docs/DECISIONS.md`](docs/DECISIONS.md#claims-we-can-defend-in-the-pitch).
@@ -38,6 +38,8 @@ Below each topic, the map holds the earlier concepts that **build towards** it i
 - **Answers that aren't a single number:** algebraic expressions, multiple choice, proofs, answers with units. Answers are integers, decimals or fractions.
 - **Worked examples and multi-step repair paths.** The v1 repair paths were AI-written and were removed. In v2 a maths root gets the official standard statement for that concept, one practice question from it, and then the retry. Worked examples from curated, licensed sources are planned.
 - **Human-reviewed translations.** English is the source language; every other language is machine-translated and marked as such.
+- **Deep gaps.** The map is a slice of the expert graph (at most 12 standards per topic); a gap deeper than that shows up as the lowest concept on the map.
+- **University topics.** v2 topics are school level (grades 3–8 and high-school probability); university topics such as derivatives are not covered yet.
 - **Real learners.** No study with real learners yet; the benchmark uses simulated ones.
 - **Not modelled:** two gaps at once (one per run), learners weak in both languages, dyscalculia, anxiety, visual impairment.
 
@@ -78,7 +80,7 @@ As of v2. "In the browser" means no server and no AI call is involved.
 | Entry problems | **One sourced problem per covered topic.** | `content/content.json` (`entries`) |
 | Gap step (maths root) | **Real:** the official standard statement for the gap concept (credited, "auto-translated" where machine-translated, English original one click away), then one new practice question from that concept, then the retry. No worked examples (`repairs` is empty in v2). | `frontend/src/pages/` |
 | **On-demand translation** (any other language) | **Live AI when the API is deployed:** `POST /translate` → Bedrock (Claude Haiku) → automatic checks → DynamoDB cache, so each item and language is paid for once. Labelled "auto-translated". Any error → the app quietly keeps the class language. Called only after onboarding, never during a diagnosis. **Status at the freeze:** *(fill in: live / off)* | `backend/app/`, `frontend/src/api/translate.ts` |
-| App interface text | English, German, Turkish, Spanish. Other thinking languages see the interface in English (the exercises themselves are translated). | `frontend/src/i18n/` |
+| App interface text | English, German, Turkish, Spanish. Other thinking languages see the interface in English (the exercises themselves are translated on demand when the API is live). | `frontend/src/i18n/` |
 | **Teacher view** | **Simulated.** A made-up class, generated in the browser from a fixed seed with the real engine, labelled "Sample data". No real learner data exists anywhere. | `frontend/src/teacher/simulateClass.ts` |
 | Demo mode | `?demo=1`: fixed seed and pre-filled languages, so the pitch runs the same way every time. Shows a "Demo mode" label. | `frontend/src/demo/` |
 | Benchmark | **Simulated learners**: they test the search, not the teaching. Last measured on the v1 content pack (see below). | `backend/benchmark/` |
@@ -115,7 +117,7 @@ Step by step: [`docs/DEPLOY.md`](docs/DEPLOY.md). Code freeze steps: [`docs/FREE
 Our engine against an LLM that does the diagnosis itself (Claude Haiku on Bedrock), on the same 20 simulated learners and questions: accuracy, questions asked, LLM calls, tokens, latency and cost. Results and method:
 [`backend/benchmark/results/comparison.md`](backend/benchmark/results/comparison.md).
 
-| | Edurism engine | LLM diagnoser |
+| v1 content, 20 simulated learners | Edurism engine | LLM diagnoser |
 |---|---|---|
 | Root concept and language barrier both correct | 75% | 40% |
 | LLM calls per diagnosis | 0 | 10.8 |

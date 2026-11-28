@@ -12,7 +12,7 @@ A good tutor spends the first few sessions finding that cause. Most learners nev
 
 When a learner fails an exercise, Edurism asks a few short questions and finds two things:
 
-- **Where their knowledge broke:** the earlier concept that everything else depends on.
+- **Where their knowledge broke:** the earliest concept on the map that the learner hasn't mastered yet.
 - **Whether the problem is the math or the language** of the exercise.
 
 Then it shows the next step. That's either the words that blocked them, translated, before they try again in the class language, or the earlier concept on the map where their knowledge broke: what the official standard says it means, one practice question, and then the original exercise again.
@@ -24,7 +24,7 @@ For teachers and tutors, it shows where a group tends to break, and which learne
 ## How it works
 
 - **A map of concepts from an expert graph:** which ideas build towards which, taken from the Math Coherence Map (Student Achievement Partners, via the Learning Commons Knowledge Graph). Today it covers three topics: conditional probability, solving linear equations and area of rectangles. For anything else, Edurism says honestly that it doesn't cover that topic yet.
-- **Halving the suspects:** each answer rules out part of the map, and Edurism picks the question that tells it the most. A diagnosis usually takes around ten questions.
+- **Halving the suspects:** each answer rules out part of the map, and Edurism picks the question that tells it the most. A diagnosis takes at most 12 questions.
 - **The same question in your language:** if a learner fails in the class language, Edurism asks the same question in their own language. If they solve it, the problem is the language, not the math.
 
 ## Where AI fits

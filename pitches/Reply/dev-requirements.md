@@ -6,7 +6,7 @@ What the Reply pitch needs from the app. Most of it is already in `docs/BUILD_PL
 
 | # | Need | Done when |
 |---|---|---|
-| 1 | **Video 1, the language case.** *(v2: the derivative exercise is gone; use a covered topic, e.g. conditional probability.)* The derivative exercise with **English as class language** and **Spanish** as think language: wrong in English → the same question in Spanish, right → verdict “language”, with confidence, number of questions and the words to work on (English → Spanish) → retry in English. | Same sequence 3 times out of 3 with the demo seed; readable from 5 m |
+| 1 | **Video 1, the language case.** A covered topic (e.g. conditional probability) with **English as class language** and **Spanish** as think language: wrong in English → the same question in Spanish, right → verdict “language”, with confidence, number of questions and the words to work on (English → Spanish) → retry in English. | Same sequence 3 times out of 3 with the demo seed; readable from 5 m |
 | 2 | **Video 2, the maths case.** Same exercise and languages: wrong in English, wrong in Spanish → language ruled out → root “adding fractions” → 3-step path → original exercise solved. *(v2: the root is the earlier concept the app finds; then the official standard statement and one practice question, then the retry.)* | Same sequence 3 times out of 3 |
 | 3 | **English works as class language** for the derivative entry (`DECISIONS.md` L4 says it's selectable; the default demo was German). Spanish texts on that route reviewed by the Spanish speakers. | Both runs show no untranslated text |
 | 4 | **A public URL** that works on a phone, for the QR on slide 7, and the app open on the laptop. | QR scanned and run on two phones |

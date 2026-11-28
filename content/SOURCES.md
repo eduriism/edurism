@@ -17,12 +17,12 @@ CC BY and CC BY-SA require us to say when we changed a work. We change the sourc
 - Dataset documentation: https://docs.learningcommons.org/knowledge-graph/datasets/math-coherence-map
 - Exports: https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/
 - **Licences:** the learning progressions were released by Student Achievement Partners under **CC0**; the Knowledge Graph export is provided by Learning Commons under **CC BY 4.0**. Attribution, as the data states it: *"Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Learning Commons received learning progressions under CC0 from Student Achievement Partners."*
-- **Standards text:** the Common Core State Standards for Mathematics, provided by Common Good Learning Tools under **CC BY 4.0**: *"Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf."* Copyright notice: **© 2010 National Governors Association Center for Best Practices and Council of Chief State School Officers.**
+- **Standards text:** the Common Core State Standards for Mathematics, provided by Common Good Learning Tools under **CC BY 4.0**: *"Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf."* Copyright notice: **Common Core State Standards © NGA Center and CCSSO** (National Governors Association Center for Best Practices and Council of Chief State School Officers).
 - **What we use:** only the directional `buildsTowards` relationships ("proficiency in one supports success in the other") become prerequisites. We never add a link that isn't in the data, and we call them "builds towards" links, not strict prerequisites. How the subgraph was extracted, with exact counts: [`sources/README.md`](sources/README.md) (script: `backend/scripts/extract_graph.py`).
 
 ## Questions and entry problems
 
-Every question and entry problem comes from a cited, openly licensed source page that a team member opened. The full list, item by item, with each source's URL and licence: **[`sources/QUESTIONS.md`](sources/QUESTIONS.md)**.
+Every question and entry problem comes from a cited, openly licensed source page, opened and checked during curation (the URL is recorded). The full list, item by item, with each source's URL and licence: **[`sources/QUESTIONS.md`](sources/QUESTIONS.md)**.
 
 - Answers come from the source's answer key. Where a source has none, the answer is computed and verified in code (sympy / exact fractions) and marked `adapted: true`, with the note "answer computed and verified by code".
 - Items under **CC BY-SA** are marked as such in `sources/QUESTIONS.md`; share-alike applies to those items and their translations.

@@ -71,6 +71,8 @@ This section is the contract for `content/content.json`. Change it only with tea
   "concepts": [
     { "id": "ccss_3_md_c_7_b", "layer": 2, "prereqs": ["ccss_3_md_c_7_a"],
       "name": { "en": "…", "de": "…" },
+      "statement": { "en": "Multiply side lengths to find areas of rectangles with whole-number side lengths in the context of solving real world and mathematical problems, and represent whole-number products as rectangular areas in mathematical reasoning.", "de": "…" },
+      "translation_status": { "en": "human", "de": "machine" },
       "source": { "name": "Common Core State Standards for Mathematics, 3.MD.C.7.b (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
                   "url": "https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl",
                   "license": "CC BY 4.0", "code": "3.MD.C.7.b",
@@ -97,7 +99,8 @@ This section is the contract for `content/content.json`. Change it only with tea
   "topics": [
     { "entry_id": "entry_area_rect",
       "title": { "en": "Area of rectangles", "de": "…" },
-      "aliases": { "en": ["area", "rectangle", "length times width"], "de": ["…"] } }
+      "aliases": { "en": ["area", "rectangle", "length times width"], "de": ["…"] },
+      "translation_status": { "en": "human", "de": "machine" } }
   ]
 }
 ```
@@ -108,8 +111,9 @@ The `…` values are placeholders, not content. The real items, with their sourc
 - **One file:** all content lives in `content/content.json`, holding exactly the object above.
 - **Schema:** `content/schema.json` is its JSON Schema (draft 2020-12). `backend/pipeline/validate.py` checks the schema plus ids, prerequisite cycles, answers and numbers across languages.
 - **Math in text:** any text field may contain inline LaTeX between `$…$` (e.g. `"Berechne $\\frac{1}{3} + \\frac{1}{4}$."`). The frontend renders it with KaTeX, always LTR.
-- **`topics`** (optional root field, added in v2.0): one per entry a learner can choose. `entry_id` must be an existing entry; `title` and `aliases` are localized (`aliases` = a list of search words per language). Titles and aliases in other languages are machine translations (status `machine`). The app uses them for topic search and for the list of covered topics.
-- **Entries, optional fields:** `answer` + `answer_type` (the original exercise's correct answer, for the retry; always together), `attempt` (the learner's failed answer, shown on the entry screen), `key_terms` and `translation_status` (same shape as on questions; entry key terms count as blocking words).
+- **Concepts, optional fields (v2.0):** `statement` (localized text: the official standard statement per language; `statement.en` must equal `source.statement` verbatim; `de`/`tr`/`es` are machine translations) and `translation_status` (one status per language, covering both `name` and `statement`; `en` = `human` only means "not machine-translated": the short English label is ours, the English statement is the official text). `source.statement` stays a plain English string, the citation record. The validator checks `statement.en == source.statement` and that every language present has a status.
+- **`topics`** (optional root field, added in v2.0): one per entry a learner can choose. `entry_id` must be an existing entry; `title` and `aliases` are localized (`aliases` = a list of search words per language). Titles and aliases in other languages are machine translations. `topics[].translation_status` (one status per language) covers both `title` and `aliases`. The app uses them for topic search and for the list of covered topics.
+- **Entries, optional fields:** `answer` + `answer_type` (the original exercise's correct answer, for the retry; always together; **required in v2.0**), `attempt` (the learner's failed answer, shown on the entry screen), `key_terms` and `translation_status` (same shape as on questions; entry key terms count as blocking words).
 
 ### `source` (added in v2.0)
 An optional `source` object on concepts, questions and entries. Its shape:
@@ -126,7 +130,7 @@ An optional `source` object on concepts, questions and entries. Its shape:
   "note": "…"
 }
 ```
-- **Required:** `name` (the exact item or standard), `url` (a page someone on the team actually opened), `license` (exact, e.g. `CC BY 4.0`).
+- **Required:** `name` (the exact item or standard), `url` (the page opened and checked during curation; the URL is recorded), `license` (exact, e.g. `CC BY 4.0`).
 - **Optional:** `attribution`; `code` (the standard code; **required on concepts**); `statement` (the official standard text, on concepts); `adapted` (`true` if anything was changed; set it whenever wording or answer differ from the source); `note` (what was changed, or how the answer was obtained).
 - `content/schema.json` holds the exact shape; `backend/pipeline/validate.py` also checks the licence.
 - **Allowed licence strings (v2):** `CC0`, `CC0 1.0`, `CC BY 3.0`, `CC BY 4.0`, `CC BY-SA 4.0` (items marked; share-alike applies to them), `MIT`, `Public Domain`, `US Public Domain`. Nothing NC or ND. `url` must be `https`. Not accepted, among others: OpenStax, IM v.360, IM Tasks (tasks.illustrativemathematics.org), EngageNY / Eureka Math. Full list: `content/SOURCES.md`.
@@ -153,7 +157,7 @@ Only these, with these sources. The pitch teams keep their own checked lists in 
 **Language is part of the maths result**
 - **Germany, grade-10 central maths exam (NRW, ZP10, n = 1,495):** German language skill predicted results more strongly than migration background, social status or home language. Learners with weak German averaged 37.3 points (about grade 5), learners with strong German 50.3 (about grade 3). Gürsoy, Benholz, Renk, Prediger & Büchter (2013), *Deutsch als Zweitsprache* 1, 14–24: https://wwwold.mathematik.tu-dortmund.de/~prediger/veroeff/13-MuM-ZP-DaZ_Guersoy-etal-Webversion.pdf
 - **PISA 2022, Germany:** students with a migration background score 53 points lower in maths (501 vs 448); the language spoken at home is part of the explanation. Lewalter et al. (2023), Waxmann, doi:10.31244/9783830998488: https://www.pisa.tum.de/fileadmin/w00bgi/www/Berichtsbaende_und_Zusammenfassungungen/PISA-2022-zusammenfassung.pdf
-- **Language can be taken out of a test item without changing the maths:** linguistic simplification of maths items helped English learners (about 0.16 SD) without changing the construct. Sato, Rabinowitz, Gallagher & Huang (2010), IES NCEE 2009-4079.
+- **Language can be taken out of a test item without changing the maths:** linguistic simplification of maths items helped English learners (about 0.16 SD: a small effect, grades 7–8) without changing the construct. Sato, Rabinowitz, Gallagher & Huang (2010), IES NCEE 2009-4079.
 - **Language-and-maths teaching works:** an integrated language-and-maths fractions intervention had high effect sizes on conceptual understanding. Prediger & Wessel (2013), *Mathematics Education Research Journal* 25(3), 435–456.
 - **University:** 50% of bachelor students in maths and natural sciences at universities drop out; 41% of international bachelor students (all subjects). DZHW (Heublein et al.), press release 17 Aug 2022: https://www.dzhw.eu/services/material/pressemitteilungen/2022_08_17_pm_dzhw_abbruch.pdf. *Not TUM figures, and newer DAAD figures (2025) show a smaller gap for internationals: see the Reply sources (U2, U10) before using 41%.*
 - **Language support matters at university:** continuous language support is a key success factor for international students. DAAD, SeSaBa project, 26 Jan 2022.
@@ -164,7 +168,7 @@ Only these, with these sources. The pitch teams keep their own checked lists in 
 **How we build it**
 - **Translating tests:** the ITC Guidelines for Translating and Adapting Tests, 2nd ed. (2017), https://www.intestcom.org/files/guideline_test_adaptation_2ed.pdf, support our approach: numbers and terms stay fixed, and every translation is checked.
 - **Closest academic work:** *Mathe sicher können – multilingual* (Universität Duisburg-Essen, IfSM, and TU Dortmund) uses machine-translated diagnostic tests for newcomers. Cite it as validation of the idea, not as a competitor.
-- **Method:** the adaptive diagnosis builds on Knowledge Space Theory (Doignon & Falmagne 1985; the basis of ALEKS). Teaching the gap step and then returning to the original problem follows subgoal labelling and worked-example research (Margulieux, Catrambone & Guzdial 2013); in v2 the gap step is the official standard statement plus one practice question, followed by the retry of the original problem; worked examples are planned.
+- **Method:** the adaptive diagnosis builds on Knowledge Space Theory (Doignon & Falmagne 1985; the basis of ALEKS). In v2 the gap step is the official standard statement plus one practice question, followed by the retry of the original problem. *Planned:* worked examples with labelled sub-steps (cf. Margulieux, Catrambone & Guzdial 2013); cite that paper only for this planned feature.
 - **Graph:** the Math Coherence Map by Student Achievement Partners, via the Learning Commons Knowledge Graph (progressions CC0, export CC BY 4.0).
 
 **Why not an AI tutor**

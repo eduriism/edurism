@@ -1,7 +1,7 @@
 # Edurism: product idea
 
 ## In one sentence
-When a learner fails a maths exercise, Edurism finds out in a few short questions **whether the real problem is the math or the language** the exercise was written in, and if it's the math, **where their knowledge actually broke** (often a concept from years earlier).
+When a learner fails a maths exercise, Edurism finds out in a few short questions **whether the real problem is the math or the language** the exercise was written in, and if it's the math, **where their knowledge actually broke** (an earlier concept on the map, sometimes from years before).
 
 There's no chatbot. The learner solves every question. Edurism only decides which question to ask next, and shows where to start.
 
@@ -25,7 +25,7 @@ There's no chatbot. The learner solves every question. Edurism only decides whic
 
 | User | Situation | What they get |
 |---|---|---|
-| **University student** (e.g. first semester, often international) | Failed an exercise and doesn't know why | Whether it's the language, the concept where it broke, what that concept means (the official standard), one practice question, and a retry of the exercise |
+| **University student** (e.g. first semester, often international; *v2 topics are school level, so university topics such as derivatives are not covered yet*) | Failed an exercise and doesn't know why | Whether it's the language, the concept where it broke, what that concept means (the official standard), one practice question, and a retry of the exercise |
 | **Tutor or teacher** (university tutorials, schools, tutoring charities) | Many learners, no time for 1:1 diagnosis | An overview of where the group breaks, and who needs language support rather than more math |
 | **Child in tutoring or school**, including newcomers | Fails math taught in a language they're still learning | A fair diagnosis that doesn't confuse language with math ability |
 
@@ -38,7 +38,7 @@ There's no chatbot. The learner solves every question. Edurism only decides whic
 ### 1. The map (prepared once, before any learner uses it)
 - A **map of concepts** and which ones **build towards** which. It comes from an expert graph, the **Math Coherence Map** (Student Achievement Partners, via the Learning Commons Knowledge Graph, CC0 / CC BY 4.0). We only use links that are in that data.
 - Today it covers **three topics**, each with the earlier concepts below it: **conditional probability**, **solving linear equations**, **area of rectangles** (word problems). Any other topic gets an honest "We don't cover this topic yet" screen that lists what is covered.
-- Each concept has **at least 2 short questions** with a **single numeric answer** (integer, decimal or fraction), so they can't be passed by guessing.
+- Each concept has **at least 2 short questions** with a **single numeric answer** (integer, decimal or fraction), so a lucky guess rarely passes.
 - **Every question comes from a cited, openly licensed curriculum**, with its wording kept (any change is marked as adapted), and its answer from the source's answer key or computed and verified in code. No question, answer or explanation is written by AI. Each concept shows a short label we shortened from the official standard text; the full official statement is shown with its source. Credits: `content/SOURCES.md`.
 - Everything a learner reads exists in **several language versions**: English (the source), plus German, Turkish and Spanish machine-translated in advance. The learner can choose **any language in the world**; other languages are translated on demand. Every machine translation is labelled "auto-translated".
 - **AI only translates**, in a fixed, structured format, and **code checks every translation**: same numbers, same maths, same key terms, and the answer never comes from the model.
@@ -57,7 +57,7 @@ There's no chatbot. The learner solves every question. Edurism only decides whic
 - **Reflection:** before seeing the result, the learner guesses where they think the problem is.
 - **The map:** each concept is marked from the learner's own answers: green ✓ = answered right, red ✗ = answered wrong, grey = not asked. The next step (the diagnosed gap) is marked separately, and a language badge shows where a question was wrong in the class language but right in the learner's language. Colour is never the only signal.
 - **If the root is the language:** the exact words that blocked them, with translations, then the original exercise again **in the class language**.
-- **If the root is a concept:** the official standard statement for that concept (in the learner's language where translated, credited "Official standard (Common Core)", English original one click away), then **one new practice question** from that concept, then the learner **retries the original exercise**, graded against its answer. This follows the idea of teaching the gap step and then returning to the original problem (subgoal labelling and worked-example research, Margulieux, Catrambone & Guzdial 2013). *Planned:* worked examples from curated, licensed material; v2 has none, because the v1 repair paths were AI-written and were removed.
+- **If the root is a concept:** the official standard statement for that concept (in the learner's language where translated, credited "Official standard (Common Core)", English original one click away), then **one new practice question** from that concept, then the learner **retries the original exercise**, graded against its answer. *Planned:* worked examples with labelled sub-steps (cf. Margulieux, Catrambone & Guzdial 2013), from curated, licensed material; v2 has none, because the v1 repair paths were AI-written and were removed.
 - **Teacher view:** the overall picture of the group, e.g. "most failures in linear equations start at an earlier concept; three learners need language support" (sample data in v2).
 
 ---
@@ -118,7 +118,8 @@ There's no chatbot. The learner solves every question. Edurism only decides whic
 ## Risks and limits
 
 - **The map is the weakest link.** If it's wrong, the diagnosis is wrong. Mitigation: the map comes from an expert graph (the Math Coherence Map), we only use its own links, and the confidence is shown. Its links mean "builds towards", not a strict prerequisite.
-- **Coverage is small.** Three topics today. Everything else gets an honest "not covered yet" screen.
+- **Coverage is small.** Three topics today. Everything else gets an honest "not covered yet" screen. **v2 topics are school level (grades 3–8 and high-school probability); university topics such as derivatives are not covered yet**, although the university student is one of our target users.
+- **The map is a slice of the expert graph** (at most 12 standards per topic); a gap deeper than that shows up as the lowest concept on the map.
 - **Translations are machine-made.** They are checked in code, but no person has reviewed them yet. A bad translation would push the diagnosis towards "language", which is why human review of the prepared languages is the next step.
 - **One root at a time.** A second gap shows up after the first is repaired, so the learner runs the diagnosis again.
 - **Noise parameters are assumptions.** The benchmark varies them on purpose to test robustness.

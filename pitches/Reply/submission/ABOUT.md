@@ -1,6 +1,6 @@
 # Edurism — the idea
 
-**Is it the maths, or the language? Edurism finds out in about ten questions.**
+**Is it the maths, or the language? Edurism finds out in at most 12 questions.**
 
 ## The problem
 
@@ -18,12 +18,12 @@ An Erasmus student at TUM, in [course], taught in English, gets an exercise wron
 
 ## Target learner and users
 
-- **Learner:** first-year STEM students, above all the international ones studying in a second language (English or German), at the moment they fail an exercise: the prep course in September, the first exercise sheets, or before an exam.
+- **Learner:** first-year STEM students, above all the international ones studying in a second language (English or German), at the moment they fail an exercise: the prep course in September, the first exercise sheets, or before an exam. *v2 topics are school level (grades 3–8 and high-school probability), the basics first-year courses build on; university topics such as derivatives are not covered yet.*
 - **Also:** tutors of exercise groups, who get each student's root gap and who needs language support instead of more maths.
 
 ## Learning goal
 
-Find, in about ten questions, the earliest concept where the student's knowledge broke and whether language is in the way; then repair from the root up and solve the original exercise.
+Find, in at most 12 questions, the earliest concept on the map where the student's knowledge broke and whether language is in the way; then the gap step (official standard and one practice question) and a retry of the original exercise.
 
 ## The learning interaction
 
