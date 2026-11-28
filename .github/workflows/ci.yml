@@ -1,0 +1,61 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11" # the Lambda runtime
+          cache: pip
+          cache-dependency-path: |
+            backend/requirements.txt
+            backend/requirements-dev.txt
+      - run: pip install -r requirements-dev.txt
+      - run: ruff check .
+      - run: pytest
+
+  frontend:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: frontend
+    # hashFiles() isn't available in a job-level `if`, so every step after checkout is guarded:
+    # the job passes as a no-op until frontend/package.json exists.
+    steps:
+      - uses: actions/checkout@v5
+      - if: hashFiles('frontend/package.json') != ''
+        uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - if: hashFiles('frontend/package.json') != ''
+        run: npm ci
+      - if: hashFiles('frontend/package.json') != ''
+        run: npm run lint
+      - if: hashFiles('frontend/package.json') != ''
+        run: npm run typecheck
+      - if: hashFiles('frontend/package.json') != ''
+        run: npm test
+      - if: hashFiles('frontend/package.json') != ''
+        run: npm run build

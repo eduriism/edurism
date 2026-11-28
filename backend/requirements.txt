@@ -1,0 +1,7 @@
+# Runtime dependencies (packaged into the Lambda). Keep this list small.
+# Never add sympy or jsonschema here: they are pipeline/dev only and app/ must not import them.
+fastapi==0.165.0
+mangum==0.22.0
+pydantic==2.14.4
+pydantic-settings==2.16.3
+boto3==1.44.13
