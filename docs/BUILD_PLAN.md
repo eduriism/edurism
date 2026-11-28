@@ -80,7 +80,7 @@ If a teammate's `engine.py` arrives, its maths wins and we adapt this API to it.
 | `c` mastered, lang barrier **yes** | P_LANG = 0.30 | 1 − SLIP = 0.90 |
 | `c` mastered, lang barrier **no** | 1 − SLIP = 0.90 | 1 − SLIP = 0.90 |
 
-**Actions.** `(question_id, "class" | "think")` for every question whose concept is in `C`. Each action is asked at most once. `"think"` is available only if `think_lang != class_lang` and the question has text in `think_lang` (prepared or translated).
+**Actions.** `(question_id, "class" | "think")` for every question whose concept is in `C`, **except questions listed as `exercises` in any repair step** (those stay fresh for the repair path). Each action is asked at most once. `"think"` is available only if `think_lang != class_lang` and the question has text in `think_lang` (prepared or translated).
 
 **Next action** = maximum expected information gain: `H(posterior) − Σ_o P(o)·H(posterior | o)`, entropy in bits, `o ∈ {correct, wrong}`. Collect all actions within `1e-12` of the best, in content order (question order in `content.json`, `class` before `think`), then pick `ties[floor(rng() * ties.length)]`. **Call `rng()` exactly once per `next()` call**, even with one candidate, so both engines consume the RNG identically.
 
