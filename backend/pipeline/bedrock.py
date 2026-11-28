@@ -21,6 +21,7 @@ import functools
 import logging
 import os
 import random
+import re
 import time
 from collections.abc import Callable
 from dataclasses import dataclass, field
@@ -46,6 +47,17 @@ RETRYABLE_CODES = frozenset(
         "TooManyRequestsException",
     }
 )
+# Anthropic Claude models from generation 5 on reject `temperature` (ValidationException:
+# "`temperature` is deprecated for this model"), e.g. eu.anthropic.claude-haiku-5-5.
+_NO_TEMPERATURE_MODEL = re.compile(r"anthropic\.claude-(?:opus|sonnet|haiku)-(\d+)")
+
+
+def supports_temperature(model_id: str) -> bool:
+    """False for models that reject `inferenceConfig.temperature`."""
+    m = _NO_TEMPERATURE_MODEL.search(model_id)
+    return not (m and int(m.group(1)) >= 5)
+
+
 _TRANSPORT_ERRORS = (EndpointConnectionError, ConnectionClosedError, ReadTimeoutError)
 
 
@@ -190,8 +202,10 @@ def build_request(
             ],
             "toolChoice": {"tool": {"name": tool_name}},
         },
-        "inferenceConfig": {"maxTokens": max_tokens, "temperature": temperature},
+        "inferenceConfig": {"maxTokens": max_tokens},
     }
+    if supports_temperature(model_id):
+        request["inferenceConfig"]["temperature"] = temperature
     if system:
         request["system"] = [{"text": system}]
     return request
