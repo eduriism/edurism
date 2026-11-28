@@ -29,7 +29,7 @@ For teachers and tutors, it shows where a group tends to break, and which learne
 
 ## Where AI fits
 
-AI only translates. Every question comes from a cited, openly licensed curriculum (any change is marked), and the map comes from an expert graph: no AI writes questions, answers or explanations. AI translates what learners read into other languages, always labelled "auto-translated", and code checks every translation: same numbers, same maths, same key terms, and the answer never comes from the model.
+AI only translates. Every question comes from a cited, openly licensed source (Illustrative Mathematics curricula and the GSM8K dataset; any change is marked), and the map comes from an expert graph: no AI writes questions, answers or explanations. AI translates what learners read into other languages, always labelled "auto-translated", and code checks every translation: same numbers, same maths, same key terms, and the answer never comes from the model.
 
 During a diagnosis there are no AI calls. The search runs in the browser, so it's instant, works offline, costs almost nothing per learner and gives the same result every time. It can also explain why it reached that result.
 
