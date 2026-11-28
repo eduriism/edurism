@@ -32,6 +32,12 @@ _LABEL = re.compile(r"\\text\s*\{([^{}]*)\}")
 # one (\text{2016}, \text{A | B}) are data and must stay verbatim.
 _LABEL_WORD = re.compile(r"[^\W\d_]{3}|[^\W\d_A-Za-z]")
 _COMMAND = re.compile(r"\\[A-Za-z]+")
+# Metric area/length units a model may swap in for an imperial one (not "kilo": Turkish
+# "kilo almak" means to gain weight).
+_METRIC_UNIT = re.compile(r"dekar|dönüm|hektar|hect[aá]re|hectárea|kilomet|kilómet", re.I)
+_IMPERIAL_UNIT = re.compile(
+    r"\b(?:acre|mile|pound|foot|feet|inch|inches|yard|gallon|pint|ounce|bushel)s?\b", re.I
+)
 _MINUS = str.maketrans({"−": "-", "–": "-"})
 _WORD = re.compile(r"\w+")
 _DIGITS = str.maketrans(
@@ -78,6 +84,12 @@ def prose_problems(source_text: str, text: str) -> list[str]:
         problems.append("an arrow (-> or →) outside $...$ that the source doesn't have")
     if text.count("\n") > source_text.count("\n"):
         problems.append("more line breaks than the source (an added note?)")
+    swapped = sorted({m.group(0).lower() for m in _METRIC_UNIT.finditer(out)})
+    if swapped and _IMPERIAL_UNIT.search(src) and not _METRIC_UNIT.search(src):
+        problems.append(
+            f"a unit was converted ({', '.join(swapped)}): keep the source's units "
+            "(acre stays acre, mile stays mile)"
+        )
     return problems
 
 
@@ -121,6 +133,12 @@ def prompt_notes(source_text: str) -> str:
             "\\$ is a currency sign, not math: keep \\$, and write the amount after it like any "
             "other number outside $...$, with the target language's decimal separator "
             "(\\$12.00 becomes \\$12,00 in German, Turkish and Spanish)."
+        )
+    if _IMPERIAL_UNIT.search(source_text):
+        notes.append(
+            "Keep every unit of measurement as it is in the source and translate only its name "
+            "(acre stays an acre: Acre in German, akre in Turkish, acre in Spanish; a pound "
+            "stays a pound). Never swap in another unit such as a kilo, dekar or hectare."
         )
     return "".join(f"\nNote: {n}\n" for n in notes)
 

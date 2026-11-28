@@ -398,6 +398,28 @@
       "expect": [
         "arrow"
       ]
+    },
+    {
+      "name": "tr_bad_acre_converted_to_dekar",
+      "source_text": "The corn yield was more than 200 bushels per acre.",
+      "source_terms": {},
+      "lang": "tr",
+      "text": "Mısır verimi dekar başına 200 bushel'den fazlaydı.",
+      "term_ids": [],
+      "terms": {},
+      "expect": [
+        "unit was converted"
+      ]
+    },
+    {
+      "name": "tr_ok_acre_kept",
+      "source_text": "The corn yield was more than 200 bushels per acre.",
+      "source_terms": {},
+      "lang": "tr",
+      "text": "Mısır verimi akre başına 200 bushel'den fazlaydı.",
+      "term_ids": [],
+      "terms": {},
+      "expect": []
     }
   ]
 }
