@@ -6,7 +6,14 @@ import { localized } from '../content/load';
 import { cachedKeyTerm } from '../api/prefetch';
 import { useI18n } from '../i18n/useT';
 import { useSession } from '../state/session';
-import { BTN_PRIMARY, BTN_SECONDARY, blockingTerms, languageName, pickText } from './flow';
+import {
+  BTN_PRIMARY,
+  BTN_SECONDARY,
+  blockingTerms,
+  keyTermIsMachine,
+  languageName,
+  pickText,
+} from './flow';
 
 /** The words that blocked the learner, with translations, then a retry in the class language. */
 export function Words() {
@@ -71,11 +78,13 @@ export function Words() {
               <li key={kt.id}>
                 <TermCard
                   term={term}
+                  termAuto={keyTermIsMachine(content.index, kt.id, term.lang)}
                   translation={translation}
                   translationLanguageName={
                     !translation
                       ? ''
-                      : translation === machine
+                      : translation === machine ||
+                          keyTermIsMachine(content.index, kt.id, translation.lang)
                         ? `${languageName(translation.lang, uiLang)} · ${t('translation.auto')}`
                         : languageName(translation.lang, uiLang)
                   }

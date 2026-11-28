@@ -1,5 +1,5 @@
 // Which texts to fetch from POST /translate after onboarding, and how to show them.
-import type { Content, LocalizedText } from '../content/types';
+import type { Content, LocalizedText, TranslationStatus } from '../content/types';
 import { translator, type Translator } from './translate';
 
 /** Entry concept plus all transitive prerequisites (the concepts the diagnosis can ask about). */
@@ -84,17 +84,21 @@ export function cachedKeyTerm(
 
 /**
  * Text for `id` in the first of `langs` that has it: prepared content first, then a cached
- * translation. `auto` is true when the text came from POST /translate (label it "auto-translated").
+ * translation. `auto` is true for a machine translation (label it "auto-translated"): shipped
+ * text whose `status[lang]` is "machine", or a result of POST /translate.
  */
 export function textFor(
   text: LocalizedText,
   id: string,
   langs: readonly string[],
+  status?: Partial<Record<string, TranslationStatus>>,
   t: Translator = translator,
 ): { text: string; lang: string; auto: boolean } | null {
   for (const lang of langs) {
     const value = text[lang];
-    if (value !== undefined && value !== '') return { text: value, lang, auto: false };
+    if (value !== undefined && value !== '') {
+      return { text: value, lang, auto: status?.[lang] === 'machine' };
+    }
     const hit = t.cached(id, lang);
     if (hit) return { text: hit.text, lang, auto: hit.status === 'machine' };
   }

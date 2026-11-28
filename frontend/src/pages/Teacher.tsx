@@ -17,7 +17,11 @@ export default function Teacher() {
   const ids = useId();
   const index = content.status === 'ready' ? content.index : null;
 
-  const summary = useMemo(() => (index ? simulateClass(index.content) : null), [index]);
+  // Works with any content: every entry gets learners; no entries means nothing to simulate.
+  const summary = useMemo(
+    () => (index && index.content.entries.length > 0 ? simulateClass(index.content) : null),
+    [index],
+  );
 
   const nodes = useMemo<HeatmapNode[]>(() => {
     if (!index || !summary) return [];
@@ -53,6 +57,7 @@ export default function Teacher() {
 
   if (content.status === 'loading') return <p role="status">{t('content.loading')}</p>;
   if (content.status === 'error') return <p role="alert">{t('content.error')}</p>;
+  if (index && index.content.entries.length === 0) return <p role="status">{t('teacher.empty')}</p>;
   if (!index || !summary) return <p role="status">{t('teacher.loading')}</p>;
 
   const total = summary.size;

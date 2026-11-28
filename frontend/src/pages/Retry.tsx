@@ -7,7 +7,9 @@ import { useI18n } from '../i18n/useT';
 import { isCorrect } from '../lib/answer';
 import { textDirection } from '../lib/dir';
 import { useSession } from '../state/session';
-import { BTN_PRIMARY, BTN_SECONDARY, languageName, pickText, retryQuestion } from './flow';
+import { SourceCredit } from '../components/SourceCredit';
+import { isMachineText } from '../content/machine';
+import { BTN_PRIMARY, BTN_SECONDARY, languageName, pickText, retryAnswer } from './flow';
 
 type RetryState = 'open' | 'notYet' | 'solved';
 
@@ -44,7 +46,9 @@ export function Retry() {
 
   const classLang = state.classLang;
   const text = pickText(entry.text, classLang, entry.class_language);
-  const question = retryQuestion(index, entry);
+  // Graded against the entry's own answer (v2); older content falls back to its first question.
+  const answer = retryAnswer(index, entry);
+  const auto = text ? isMachineText(index.content, entry.translation_status, text.lang) : false;
   const outcome = state.diagnosis?.outcome ?? 'none';
 
   function startOver() {
@@ -69,8 +73,10 @@ export function Retry() {
             <MathText text={text.text} />
           </p>
         ) : null}
+        {auto ? <p className="-mt-2 text-sm text-ink-muted">{t('translation.auto')}</p> : null}
+        <SourceCredit source={entry.source} auto={auto} />
 
-        {!question ? (
+        {answer === undefined ? (
           <p role="alert">{t('retry.noExercise')}</p>
         ) : status === 'solved' ? (
           <div className="flex flex-col gap-3 rounded-lg border-s-4 border-success bg-success/10 p-4">
@@ -87,7 +93,7 @@ export function Retry() {
             <AnswerInput
               label={t('retry.yourAnswer')}
               onSubmit={(raw) => {
-                setStatus(isCorrect(raw, question.answer) === true ? 'solved' : 'notYet');
+                setStatus(isCorrect(raw, answer) === true ? 'solved' : 'notYet');
               }}
             />
             <div aria-live="polite" className="flex flex-col gap-3">

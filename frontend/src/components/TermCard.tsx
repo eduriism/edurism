@@ -9,10 +9,17 @@ export interface TermCardProps {
   translation: { text: string; lang: string } | null;
   /** Already translated name of the translation's language. */
   translationLanguageName: string;
+  /** The class-language word itself is a machine translation ("auto-translated"). */
+  termAuto?: boolean;
 }
 
 /** One blocking word: term, translation and a short hint. */
-export function TermCard({ term, translation, translationLanguageName }: TermCardProps) {
+export function TermCard({
+  term,
+  translation,
+  translationLanguageName,
+  termAuto = false,
+}: TermCardProps) {
   const t = useT();
   const id = useId();
   return (
@@ -28,6 +35,7 @@ export function TermCard({ term, translation, translationLanguageName }: TermCar
       >
         {term.text}
       </h2>
+      {termAuto ? <p className="-mt-1 text-xs text-ink-muted">{t('translation.auto')}</p> : null}
       {translation ? (
         <p className="flex flex-wrap items-baseline gap-x-2 text-lg text-ink">
           <span className="text-sm font-medium text-ink-muted">

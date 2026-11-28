@@ -47,7 +47,15 @@ function findClosing(text: string, from: number): number {
   return -1;
 }
 
-/** Renders text with inline KaTeX math. Math is always left-to-right. */
+/** Math that needs its own line, e.g. a two-way table written as `\begin{array}…\end{array}`. */
+export function isBlockMath(latex: string): boolean {
+  return /\\begin\{(array|matrix|tabular|aligned)\}/.test(latex);
+}
+
+/**
+ * Renders text with inline KaTeX math. Math is always left-to-right. Tables (arrays) get a line
+ * of their own and scroll sideways on narrow screens instead of overflowing, also in RTL layouts.
+ */
 export function MathText({ text }: { text: string }) {
   const segments = useMemo(() => splitMath(text), [text]);
   return (
@@ -59,7 +67,12 @@ export function MathText({ text }: { text: string }) {
           <span
             key={idx}
             dir="ltr"
-            className="math inline-block"
+            data-math={isBlockMath(seg.value) ? 'block' : 'inline'}
+            className={
+              isBlockMath(seg.value)
+                ? 'math block max-w-full overflow-x-auto py-2 text-left'
+                : 'math inline-block'
+            }
             // KaTeX output is generated from our own validated content.
             dangerouslySetInnerHTML={{
               __html: katex.renderToString(seg.value, {

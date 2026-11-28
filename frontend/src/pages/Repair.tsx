@@ -1,20 +1,127 @@
-import { useId } from 'react';
+import { useId, useState } from 'react';
 import { Link, useNavigate } from 'react-router';
+import { textFor } from '../api/prefetch';
+import { AnswerInput } from '../components/AnswerInput';
+import { MathText } from '../components/MathText';
+import { OfficialStatement } from '../components/OfficialStatement';
 import { RepairStep } from '../components/RepairStep';
+import { SourceCredit } from '../components/SourceCredit';
 import { useContent } from '../content/ContentProvider';
-import type { Question } from '../content/types';
+import type { ContentIndex } from '../content/load';
+import type { Concept, Question } from '../content/types';
 import { useI18n } from '../i18n/useT';
+import { isCorrect } from '../lib/answer';
+import { textDirection } from '../lib/dir';
 import { useSession } from '../state/session';
 import {
   BTN_PRIMARY,
   BTN_SECONDARY,
   conceptName,
+  freshQuestion,
   languageBarrierLikely,
   languageName,
   repairLanguage,
 } from './flow';
 
-/** Repair path for the root concept: worked example + exercises per step, then retry. */
+type PracticeState = 'open' | 'notYet' | 'solved';
+
+/**
+ * Repair for content without prepared repair steps (v2: `repairs: []`), contract 7c.1:
+ * what this step means (the official statement), one new practice question on the gap concept,
+ * then the retry of the original exercise. No AI text anywhere.
+ */
+function RepairFallback({
+  index,
+  concept,
+  question,
+  textLangs,
+  statementLangs,
+}: {
+  index: ContentIndex;
+  concept: Concept | undefined;
+  question: Question | undefined;
+  /** Languages for the practice question, most wanted first. */
+  textLangs: readonly string[];
+  /** Languages for the official statement: think, class, English. */
+  statementLangs: readonly string[];
+}) {
+  const { t } = useI18n();
+  const ids = useId();
+  const [state, setState] = useState<PracticeState>('open');
+  const text = question
+    ? textFor(question.text, question.id, textLangs, question.translation_status)
+    : null;
+
+  return (
+    <div className="flex flex-col gap-6">
+      {concept ? (
+        <section
+          aria-labelledby={`${ids}-meaning`}
+          className="flex flex-col gap-3 rounded-xl border-s-4 border-primary bg-surface-raised p-4"
+        >
+          <h2 id={`${ids}-meaning`} className="text-lg font-semibold text-ink">
+            {t('repair.meaning')}
+          </h2>
+          <OfficialStatement content={index.content} concept={concept} langs={statementLangs} />
+        </section>
+      ) : null}
+
+      {question ? (
+        <section
+          aria-labelledby={`${ids}-practice`}
+          className="flex flex-col gap-3 rounded-xl border-2 border-line bg-surface-raised p-4"
+          data-testid="repair-practice"
+          data-question={question.id}
+        >
+          <h2 id={`${ids}-practice`} className="text-lg font-semibold text-ink">
+            {t('repair.practice')}
+          </h2>
+          <p className="text-sm text-ink-muted">{t('repair.practiceIntro')}</p>
+          {text ? (
+            <p lang={text.lang} dir={textDirection(text.lang)} className="text-lg text-ink">
+              <MathText text={text.text} />
+            </p>
+          ) : null}
+          <SourceCredit source={question.source} auto={text?.auto ?? false} />
+          {state === 'solved' ? (
+            <p role="status" className="text-base font-semibold text-success">
+              <span aria-hidden="true">✓ </span>
+              {t('repair.correct')}
+            </p>
+          ) : (
+            <>
+              <AnswerInput
+                label={t('repair.yourAnswer')}
+                onSubmit={(raw) => {
+                  setState(isCorrect(raw, question.answer) === true ? 'solved' : 'notYet');
+                }}
+              />
+              <p aria-live="polite" className="min-h-6 text-base text-warn">
+                {state === 'notYet' ? t('repair.notYetFallback') : null}
+              </p>
+            </>
+          )}
+        </section>
+      ) : (
+        <p className="text-base text-ink">{t('repair.noPractice')}</p>
+      )}
+
+      <div className="flex flex-wrap gap-3">
+        {!question || state === 'solved' ? (
+          <Link to="/retry" className={BTN_PRIMARY}>
+            {t('repair.toRetry')}
+          </Link>
+        ) : (
+          <Link to="/retry" className={BTN_SECONDARY}>
+            {t('repair.skipToRetry')}
+          </Link>
+        )}
+      </div>
+    </div>
+  );
+}
+
+/** Repair path for the root concept: prepared steps when the content has them, else the fallback. */
 export function Repair() {
   const { t, lang: uiLang } = useI18n();
   const content = useContent();
@@ -63,13 +170,26 @@ export function Repair() {
   );
 
   if (!repair || repair.steps.length === 0) {
+    if (!d.root) {
+      return (
+        <section aria-labelledby={`${ids}-title`} className="flex flex-col gap-6">
+          {header}
+          <Link to="/retry" className={`${BTN_PRIMARY} self-start`}>
+            {t('repair.toRetry')}
+          </Link>
+        </section>
+      );
+    }
     return (
       <section aria-labelledby={`${ids}-title`} className="flex flex-col gap-6">
         {header}
-        <p>{t('repair.noRepair', { concept: rootName })}</p>
-        <Link to="/retry" className={`${BTN_PRIMARY} self-start`}>
-          {t('repair.toRetry')}
-        </Link>
+        <RepairFallback
+          index={index}
+          concept={index.concepts.get(d.root)}
+          question={freshQuestion(index, d.root, state.answers)}
+          textLangs={langs}
+          statementLangs={[thinkLang, state.classLang, 'en']}
+        />
       </section>
     );
   }

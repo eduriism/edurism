@@ -34,6 +34,23 @@ describe('MathText', () => {
     expect(container.textContent).toContain('احسب');
   });
 
+  it('renders a two-way table (array) on its own LTR line that scrolls sideways', () => {
+    const table =
+      '$\\begin{array}{l|cc} & \\text{Yes} & \\text{No} \\\\ \\hline \\text{A} & 14 & 3 \\end{array}$';
+    const { container } = render(
+      <p dir="rtl">
+        <MathText text={`Table: ${table} What is P(A|B)? It costs \\$5.`} />
+      </p>,
+    );
+    const math = container.querySelector('span[data-math="block"]');
+    expect(math).not.toBeNull();
+    expect(math).toHaveAttribute('dir', 'ltr');
+    expect(math?.className).toContain('overflow-x-auto');
+    expect(math?.querySelector('.katex')).not.toBeNull();
+    expect(container.textContent).toContain('Yes');
+    expect(container.textContent).toContain('It costs $5.');
+  });
+
   it('does not throw on invalid LaTeX', () => {
     expect(() => render(<MathText text="bad $\frac{$ math" />)).not.toThrow();
   });

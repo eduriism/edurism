@@ -46,15 +46,25 @@ describe('textFor', () => {
   ]);
 
   it('prefers prepared text and marks it as not auto-translated', () => {
-    expect(textFor({ ar: 'جاهز', de: 'x' }, 'q1', ['ar'], tr)).toEqual({
+    expect(textFor({ ar: 'جاهز', de: 'x' }, 'q1', ['ar'], undefined, tr)).toEqual({
       text: 'جاهز',
       lang: 'ar',
       auto: false,
     });
   });
 
+  it('marks shipped (prepared) text as auto-translated when its status is machine', () => {
+    const status = { en: 'human', de: 'machine' } as const;
+    expect(textFor({ en: 'x', de: 'y' }, 'q1', ['de'], status, tr)).toEqual({
+      text: 'y',
+      lang: 'de',
+      auto: true,
+    });
+    expect(textFor({ en: 'x', de: 'y' }, 'q1', ['en'], status, tr)?.auto).toBe(false);
+  });
+
   it('uses a cached machine translation and marks it', () => {
-    expect(textFor({ de: 'x' }, 'q1', ['ar', 'de'], tr)).toEqual({
+    expect(textFor({ de: 'x' }, 'q1', ['ar', 'de'], undefined, tr)).toEqual({
       text: 'نص',
       lang: 'ar',
       auto: true,
@@ -62,12 +72,12 @@ describe('textFor', () => {
   });
 
   it('falls back through the languages', () => {
-    expect(textFor({ de: 'x' }, 'q2', ['ar', 'de'], tr)).toEqual({
+    expect(textFor({ de: 'x' }, 'q2', ['ar', 'de'], undefined, tr)).toEqual({
       text: 'x',
       lang: 'de',
       auto: false,
     });
-    expect(textFor({}, 'q2', ['ar'], tr)).toBeNull();
+    expect(textFor({}, 'q2', ['ar'], undefined, tr)).toBeNull();
   });
 });
 

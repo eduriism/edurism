@@ -50,24 +50,69 @@ export function conceptName(
 }
 
 /**
- * The question used to grade the retry of the entry exercise. The contract has
- * no answer on entries, so (like the entry exercise screen) we use the first
- * question of the entry concept, which is the same task.
+ * The answer the retry of the entry exercise is graded against: the entry's own `answer` when it
+ * has one (v2 content always does). Older content had none; there the first question of the
+ * entry concept stood in for it (the same task).
  */
-export function retryQuestion(index: ContentIndex, entry: Entry): Question | undefined {
-  return index.questionsByConcept.get(entry.concept)?.[0];
+export function retryAnswer(index: ContentIndex, entry: Entry): string | undefined {
+  if (entry.answer !== undefined && entry.answer !== '') return entry.answer;
+  return index.questionsByConcept.get(entry.concept)?.[0]?.answer;
 }
 
-/** Key terms for `ids`, in the given order; the first definition of each id wins. */
+/**
+ * The new practice question on `conceptId` for the repair fallback (contract 7c.1), in content
+ * order: one not asked at all during the diagnosis; else one not asked in the class language;
+ * else one answered wrong. Undefined when there is none (then the repair goes straight to the
+ * retry; a question is never invented).
+ */
+export function freshQuestion(
+  index: ContentIndex,
+  conceptId: string,
+  answers: readonly { ask: { questionId: string; lang: 'class' | 'think' }; correct: boolean }[],
+): Question | undefined {
+  const list = index.questionsByConcept.get(conceptId) ?? [];
+  const asked = new Set(answers.map((a) => a.ask.questionId));
+  const askedInClass = new Set(
+    answers.filter((a) => a.ask.lang === 'class').map((a) => a.ask.questionId),
+  );
+  const wrong = new Set(answers.filter((a) => !a.correct).map((a) => a.ask.questionId));
+  return (
+    list.find((q) => !asked.has(q.id)) ??
+    list.find((q) => !askedInClass.has(q.id)) ??
+    list.find((q) => wrong.has(q.id))
+  );
+}
+
+/**
+ * Key terms for `ids`, in the given order; the first definition of each id wins (questions
+ * first, then entries: entry key terms count as blocking words too).
+ */
 export function blockingTerms(index: ContentIndex, ids: readonly string[]): KeyTerm[] {
   const found = new Map<string, KeyTerm>();
   const wanted = new Set(ids);
-  for (const q of index.content.questions) {
-    for (const kt of q.key_terms) {
+  const lists = [
+    ...index.content.questions.map((q) => q.key_terms),
+    ...index.content.entries.map((e) => e.key_terms ?? []),
+  ];
+  for (const list of lists) {
+    for (const kt of list) {
       if (wanted.has(kt.id) && !found.has(kt.id)) found.set(kt.id, kt);
     }
   }
   return ids.map((id) => found.get(id)).filter((kt): kt is KeyTerm => kt !== undefined);
+}
+
+/**
+ * True when key term `termId` in `lang` is a shipped machine translation: some question or entry
+ * that carries the term has `translation_status[lang] === "machine"`.
+ */
+export function keyTermIsMachine(index: ContentIndex, termId: string, lang: string): boolean {
+  const items = [...index.content.questions, ...index.content.entries];
+  return items.some(
+    (item) =>
+      (item.key_terms ?? []).some((kt) => kt.id === termId && kt.text[lang] !== undefined) &&
+      item.translation_status?.[lang] === 'machine',
+  );
 }
 
 export function languageName(code: string, uiLang: string): string {
