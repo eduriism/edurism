@@ -45,7 +45,7 @@ These are **final** unless the whole team agrees to change a line. Record every 
 ## AI (we're doing all Reply levels)
 | # | Decision |
 |---|---|
-| A1 | **Amazon Bedrock** (Reply keys, `eu-central-1`) **builds** the map, questions, repair paths and translations as **structured output**. |
+| A1 | **Amazon Bedrock** (Reply keys, `eu-west-1`) **builds** the map, questions, repair paths and translations as **structured output**. |
 | A2 | **Every AI output is validated in code:** JSON schema, plus sympy to check that every language version has the same answer. |
 | A3 | **On-demand translation** (L3) is the only AI call a learner can trigger, and the result is cached. |
 | A4 | **LLM baseline** for the lean-AI comparison: 50–100 simulated learners diagnosed by an LLM (OpenRouter/Bedrock) on the same questions. Compare accuracy, calls, tokens, latency and cost. |
@@ -110,3 +110,4 @@ Start from `demo_graph.json`. If its field names differ, change **this section**
 ## Changelog
 - 2026-11-28: v1.0 final decisions. Not tied to any single charity.
 - 2026-11-28: Data contract detail: one file `content/content.json` with `content/schema.json`; inline math as `$…$` LaTeX; optional `answer`, `answer_type`, `attempt`, `key_terms`, `translation_status` on entries (agreed by Aditya). Existing fields unchanged.
+- 2026-11-28: Region `eu-west-1` (A1) and a script-based deploy (`infra/deploy.py`, boto3), because the event AWS account allows only `eu-west-1` and denies CloudFormation/SAM and Amplify. Frontend hosting is S3 + CloudFront (BUILD_PLAN 4.6 Plan B, already allowed by T4). Details in `docs/DEPLOY.md`.

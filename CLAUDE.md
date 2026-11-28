@@ -15,7 +15,7 @@ Read these first: `docs/DECISIONS.md` (final decisions + the data contract), `do
 
 ## Stack
 - `frontend/`: React + Vite + TypeScript + Tailwind, KaTeX, React Flow. Engine in `src/engine/`.
-- `backend/`: Python 3.11+, FastAPI, boto3 (Bedrock, `eu-central-1`), sympy, pytest.
+- `backend/`: Python 3.11+, FastAPI, boto3 (Bedrock, `eu-west-1`), sympy, pytest.
 
 ## Engine (keep the TS and Python versions identical)
 - Hypotheses: root concept × language barrier (yes/no).
