@@ -1,5 +1,10 @@
 {
   "app.name": "Edurism",
+  "answer.hint": "Gib eine Zahl ein, zum Beispiel 3, 0,5 oder 1/2.",
+  "answer.submit": "Prüfen",
+  "answer.unreadable": "Das konnte ich nicht lesen. Bitte gib eine Zahl wie 3, 0,5 oder 1/2 ein.",
+  "answer.empty": "Bitte gib zuerst deine Antwort ein.",
+  "answer.zeroDenominator": "Das konnte ich nicht lesen: Die Zahl unter dem Bruchstrich darf nicht 0 sein.",
   "app.tagline": "Finde heraus, wo es hakt – und ob es an der Mathe oder an der Sprache liegt.",
   "home.intro": "Eine Aufgabe ging schief? Ein paar kurze Fragen zeigen dir deinen nächsten Schritt. Kein Konto, nichts wird gespeichert.",
   "home.start": "Los geht's",
