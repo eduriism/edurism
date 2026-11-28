@@ -17,10 +17,11 @@ Ask before writing down what they say. Use first names only, or none. No persona
 - They answer honestly.
 - Expected outcome: "it's the language".
 
-**Task B: play Leo (2 min)**
-- Class language: German. Language you think in: English.
-- They answer honestly, with one exception: when a sum of fractions appears, they add the tops and the bottoms (1/3 + 1/4 = 2/7).
-- Expected outcome: root "adding fractions", the repair path, then the retry.
+**Task B: the maths case (2 min)** *(v2: the Leo derivative route is gone)*
+- Class language: German. Language you think in: English. Topic: one of the three covered ones.
+- They answer wrong in both languages on purpose.
+- Expected outcome: a root concept on the map, language ruled out, then the retry.
+- Also search for a topic that isn't covered: expected "We don't cover this topic yet".
 
 **Task C, optional: be yourself**
 - Class language: German. Language you think in: their own.

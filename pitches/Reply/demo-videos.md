@@ -9,7 +9,7 @@ Both use **English as the class language** and **Spanish as the language the stu
 | Video | Slide | Content | Target length |
 |---|---|---|---|
 | `Reply-demo-1-language.mp4` | 3 | Onboarding with “Español” picked from the language list (shows any language works) → the failed exercise in English → a question in English, wrong → the same question in Spanish, right → jump cut → the verdict “it's the English, not the maths”, with confidence, number of questions and the words with their Spanish translation (hold about 3 s) → the retry in English | about 30 s |
-| `Reply-demo-2-maths.mp4` | 4 | The same exercise → a question in English, wrong → the same in Spanish, also wrong → jump cut → the result: adding fractions, language ruled out, the map → the three-step path → the original exercise, solved (hold about 2 s) | about 15 s |
+| `Reply-demo-2-maths.mp4` | 4 | The same exercise → a question in English, wrong → the same in Spanish, also wrong → jump cut → the result: the root concept (an earlier step on the map), language ruled out, the map → the original exercise again (hold about 2 s). *(v2: no repair path; the old “adding fractions” route is gone.)* | about 15 s |
 
 The lines over each video are in `script.md`. Record at that pace. Jump cuts are fine; keep the decisive moments (wrong in English, the Spanish version, the verdict) on screen long enough to read.
 

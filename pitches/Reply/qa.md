@@ -35,7 +35,7 @@ Each answer is 15–20 seconds: answer, one fact, stop. Source IDs refer to `edu
 *[Confirm offline and storage with the devs before saying it.]*
 
 ### 8. Who does it leave out?
-“Students weak in both languages: then the check can't separate anything. Two gaps at once: it finds one per run. Topics outside the map. And we don't model dyscalculia or anxiety.”
+“Students weak in both languages: then the check can't separate anything. Two gaps at once: it finds one per run. Topics outside the three we cover: the app says so honestly. And we don't model dyscalculia or anxiety.”
 
 ### 9. Have you tested it with real students?
 “Not yet: we playtested it in the team. The first real test is a pilot, comparing Edurism's diagnosis with a tutor's on the same students.”
@@ -54,20 +54,21 @@ Each answer is 15–20 seconds: answer, one fact, stop. Source IDs refer to `edu
 Backup B1–B3: hypotheses × Bayes; the answer model; expected information gain, from which both the halving of the map and the language check follow.
 
 ### 13. Where's the AI? Isn't it just Bayes?
-“Choosing the question is probabilistic AI: it plans under uncertainty and can explain every step. We use a language model where it's needed — writing and translating questions, checked in code — and we measured a language model doing the whole diagnosis: [A7 numbers].”
+“Choosing the question is probabilistic AI: it plans under uncertainty and can explain every step. We use a language model only where it's needed — translating questions, checked in code; the questions themselves come from openly licensed sources — and we measured a language model doing the whole diagnosis: on 20 simulated students it got 40% fully right against our engine's 75%, with about 11 model calls per diagnosis against none.”
+*A7: `backend/benchmark/results/comparison.md`. Measured on the earlier (v1) content; n = 20, so the intervals are wide.*
 *Backup B5.*
 
 ### 14. What if a translation is wrong?
-“Every translation is checked in code: same numbers, same key terms, same answer. The prepared languages are reviewed by people; anything else is labelled ‘auto-translated’. A bad translation would push towards ‘language’, which is exactly why we review.”
+“Every translation is checked in code: same numbers, same key terms, same answer. They're machine translations, labelled as such; no person has reviewed them yet. A bad translation would push towards ‘language’, which is why review by native speakers is our next step.”
 
 ### 15. Would it work for another course, or for programming?
-“The engine only needs a map of prerequisites and short questions with checkable answers. A language model drafts the map from a syllabus and a lecturer reviews it. We haven't built a programming map yet.”
+“The engine only needs a map of what builds on what, and short questions with checkable answers. Today the map comes from an expert graph, the Math Coherence Map, and the questions from openly licensed sources: we don't let AI write them. Another course needs the same: an expert map and sourced questions. We haven't built a programming map yet.”
 
 ### 16. What does it cost? Does it scale?
 “Almost nothing per diagnosis: it runs on the student's device. Cost grows with the question bank — each question is translated once and cached — not with the number of students.”
 
-### 17. Why Bedrock in Frankfurt?
-“An EU region, and only question text ever goes to the model, never a student's answer.” *Backup B6.*
+### 17. Why Bedrock in Ireland?
+“An EU region (`eu-west-1`), and only question text ever goes to the model, never a student's answer.” *Backup B6 still says Frankfurt: correct it if you show it.*
 
 ### 18. What's real and what's simulated?
 “Real: the app, the engine and the diagnoses you saw. The students in the videos are scripted personas with a fixed seed, so the demo is repeatable. The benchmark students are simulated.”

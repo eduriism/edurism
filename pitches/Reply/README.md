@@ -41,7 +41,7 @@ They liked the idea. Their advice, and what we did with it:
 | 0:00–0:22 | Your story: “Is it the maths, or the English?” | Slide 1 |
 | 0:22–0:50 | The problem is real | Slide 2 |
 | 0:50–1:22 | Student 1: wrong in English, right in Spanish: “it’s the English” | Slide 3, video 1 |
-| 1:22–1:37 | Student 2: wrong in both: adding fractions, the way back | Slide 4, video 2 |
+| 1:22–1:37 | Student 2: wrong in both: a maths root (v2: say what the app shows), back to the exercise | Slide 4, video 2 |
 | 1:37–2:00 | How it decides: it never answers, it asks; AI before, not during | Slide 5 |
 | 2:00–2:15 | Why a normal test can’t do this | Slide 6 |
 | 2:15–2:45 | Close: who it’s for, not yet, not only maths, the line, QR | Slide 7 |
