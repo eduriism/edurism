@@ -7,7 +7,8 @@
 #
 # Settings (environment variables win over infra/deploy.env; see infra/deploy.env.example):
 #   AWS_PROFILE (edurism), AWS_REGION (eu-central-1), STACK_NAME (edurism-api),
-#   BEDROCK_MODEL_ID (required), ALLOWED_ORIGINS, LAMBDA_ROLE_ARN, RESERVED_CONCURRENCY (5)
+#   BEDROCK_MODEL_ID (required), ALLOWED_ORIGINS, LAMBDA_ROLE_ARN, RESERVED_CONCURRENCY (5),
+#   S3_BUCKET (upload bucket; empty = SAM creates its own)
 #
 # All parameters are passed explicitly on every deploy, so no samconfig.toml is needed and a
 # redeploy never silently reuses stale values.
@@ -37,6 +38,7 @@ STACK_NAME="${STACK_NAME:-edurism-api}"
 ALLOWED_ORIGINS="${ALLOWED_ORIGINS:-http://localhost:5173}"
 LAMBDA_ROLE_ARN="${LAMBDA_ROLE_ARN:-}"
 RESERVED_CONCURRENCY="${RESERVED_CONCURRENCY:-5}"
+S3_BUCKET="${S3_BUCKET:-}"
 BEDROCK_MODEL_ID="${BEDROCK_MODEL_ID:-}"
 
 [ -n "$BEDROCK_MODEL_ID" ] || die "BEDROCK_MODEL_ID is not set. Put the eu. inference profile ID \
@@ -59,6 +61,9 @@ case "$MODE" in
 esac
 GIT_SHA="$(cat "$INFRA_DIR/.build/git_sha" 2>/dev/null || echo dev)"
 
+# Upload bucket: an existing bucket you name (accounts that require a name prefix), else SAM's own.
+if [ -n "$S3_BUCKET" ]; then S3_ARGS=(--s3-bucket "$S3_BUCKET" --s3-prefix "$STACK_NAME"); else S3_ARGS=(--resolve-s3); fi
+
 log "stack=$STACK_NAME region=$AWS_REGION profile=$AWS_PROFILE git_sha=$GIT_SHA build=$MODE"
 cd "$INFRA_DIR"
 sam deploy \
@@ -66,7 +71,7 @@ sam deploy \
   --stack-name "$STACK_NAME" \
   --region "$AWS_REGION" \
   --profile "$AWS_PROFILE" \
-  --resolve-s3 \
+  "${S3_ARGS[@]}" \
   --capabilities CAPABILITY_IAM \
   --no-fail-on-empty-changeset \
   --tags project=edurism \
