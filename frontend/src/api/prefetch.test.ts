@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import fixture from '../content/fixture/content.json';
 import { parseContent } from '../content/load';
-import { idsToTranslate, textFor } from './prefetch';
+import { idsToTranslate, sourceTags, textFor } from './prefetch';
 import type { Translation, Translator } from './translate';
 
 const { content } = parseContent(fixture);
@@ -12,6 +12,8 @@ function fakeTranslator(entries: Translation[]): Translator {
     cached: (id, lang) => entries.find((t) => t.questionId === id && t.lang === lang) ?? null,
     translate: () => Promise.resolve(null),
     prefetch: () => Promise.resolve([]),
+    settled: () => true,
+    setSourceTags: () => undefined,
   };
 }
 
@@ -66,5 +68,25 @@ describe('textFor', () => {
       auto: false,
     });
     expect(textFor({}, 'q2', ['ar'], tr)).toBeNull();
+  });
+});
+
+describe('sourceTags', () => {
+  it('tags every question and entry, and changes only when the English source changes', () => {
+    const tags = sourceTags(content);
+    for (const q of content.questions) expect(tags.get(q.id)).toMatch(/^[0-9a-f]{8}$/);
+    for (const e of content.entries) expect(tags.get(e.id)).toMatch(/^[0-9a-f]{8}$/);
+    expect(sourceTags(content)).toEqual(tags);
+
+    const [first, ...rest] = content.questions;
+    if (!first) throw new Error('fixture has no questions');
+    const changedText = { ...first, text: { ...first.text, en: `${first.text.en ?? ''} (new)` } };
+    const otherLang = { ...first, text: { ...first.text, xx: 'only another language' } };
+    const changedAnswer = { ...first, answer: `${first.answer}0` };
+    const tagOf = (q: typeof first) =>
+      sourceTags({ ...content, questions: [q, ...rest] }).get(q.id);
+    expect(tagOf(changedText)).not.toBe(tags.get(first.id));
+    expect(tagOf(changedAnswer)).not.toBe(tags.get(first.id));
+    expect(tagOf(otherLang)).toBe(tags.get(first.id));
   });
 });

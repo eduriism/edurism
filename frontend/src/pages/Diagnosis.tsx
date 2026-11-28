@@ -1,4 +1,4 @@
-import { useEffect, useId } from 'react';
+import { useEffect, useId, useLayoutEffect, useState } from 'react';
 import { Navigate, useNavigate } from 'react-router';
 import { AnswerInput } from '../components/AnswerInput';
 import { MathText } from '../components/MathText';
@@ -12,6 +12,13 @@ import { useSession } from '../state/session';
 
 /** Engine stop rule: at most 12 questions (CLAUDE.md → Engine). */
 const MAX_QUESTIONS = 12;
+
+/**
+ * Longest wait, before the first question, for think-language translations that are still on
+ * their way (F8). After this the diagnosis starts with whatever arrived; the rest can still join
+ * between questions. The learner can also start right away.
+ */
+export const PREPARE_CAP_MS = 8000;
 
 function languageName(code: string, uiLang: string): string {
   try {
@@ -35,6 +42,26 @@ export function Diagnosis() {
     ready && state.entryId !== null && (state.diagnosis !== null || currentAsk === null);
   const askKey = currentAsk ? `${currentAsk.questionId}|${currentAsk.lang}` : 'none';
 
+  // Short "preparing your language" wait (never longer than PREPARE_CAP_MS from here).
+  const [capReached, setCapReached] = useState(false);
+  const [skipped, setSkipped] = useState(false);
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      setCapReached(true);
+    }, PREPARE_CAP_MS);
+    return () => {
+      clearTimeout(timer);
+    };
+  }, []);
+  const { preparing, beginDiagnosis } = session;
+  const waiting = preparing !== null && !capReached && !skipped;
+  const showsQuestion = ready && state.entryId !== null && !finished && currentAsk !== null;
+
+  // Once a question is on screen, its question set is fixed until it is answered.
+  useLayoutEffect(() => {
+    if (showsQuestion && !waiting) beginDiagnosis();
+  }, [showsQuestion, waiting, beginDiagnosis]);
+
   useEffect(() => {
     if (finished) void navigate('/reflect', { replace: true });
   }, [finished, navigate]);
@@ -43,6 +70,30 @@ export function Diagnosis() {
   if (content.status === 'error') return <p role="alert">{t('content.error')}</p>;
   if (state.entryId === null) return <Navigate to="/" replace />;
   if (finished || currentAsk === null) return <p role="status">{t('diagnosis.finishing')}</p>;
+  if (waiting) {
+    return (
+      <section aria-labelledby={`${ids}-wait`} className="flex flex-col gap-6">
+        <h1 id={`${ids}-wait`} className="text-xl font-bold text-ink sm:text-2xl">
+          {t('diagnosis.title')}
+        </h1>
+        <p role="status" className="text-base text-ink">
+          {t('diagnosis.preparing')}
+        </p>
+        <p className="text-sm text-ink-muted">
+          {t('diagnosis.preparingCount', { done: preparing.done, total: preparing.total })}
+        </p>
+        <button
+          type="button"
+          onClick={() => {
+            setSkipped(true);
+          }}
+          className="min-h-11 self-start rounded-lg border-2 border-primary px-4 py-2 text-base font-semibold text-primary hover:bg-primary/10"
+        >
+          {t('diagnosis.startNow')}
+        </button>
+      </section>
+    );
+  }
 
   const question = content.index.questions.get(currentAsk.questionId);
   if (!question) return <p role="alert">{t('content.error')}</p>;

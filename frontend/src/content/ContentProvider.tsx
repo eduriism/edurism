@@ -1,5 +1,7 @@
 import { createContext, useContext, useEffect, useState, type ReactNode } from 'react';
 import { loadContent, type ContentIndex } from './load';
+import { sourceTags } from '../api/prefetch';
+import { translator } from '../api/translate';
 
 export type ContentState =
   | { status: 'loading' }
@@ -15,7 +17,10 @@ export function ContentProvider({ children }: { children: ReactNode }) {
     let cancelled = false;
     loadContent().then(
       (index) => {
-        if (!cancelled) setState({ status: 'ready', index });
+        if (cancelled) return;
+        // Before any page reads a cached translation: the cache key depends on the source text.
+        translator.setSourceTags(sourceTags(index.content));
+        setState({ status: 'ready', index });
       },
       (error: unknown) => {
         if (!cancelled) {
