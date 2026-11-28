@@ -20,7 +20,7 @@ SMOKE_PATH = REPO / "infra" / "smoke.py"
 ORIGIN = "https://d111.cloudfront.net"
 SHA = "83f944a0123456789abcdef0123456789abcdef0"
 PREPARED = {"de", "en", "tr", "es"}
-KNOWN_IDS = {"entry_rectangle", "entry_derivative", "q1", "q2", "q3"}
+KNOWN_IDS = {"entry_area_rect", "entry_linear_eq", "q1", "q2", "q3"}
 
 
 def _load_smoke() -> ModuleType:
@@ -179,7 +179,7 @@ def content_file(tmp_path: Path) -> Path:
     content = {
         "questions": [{"id": "q1"}, {"id": "q2"}, {"id": "q3"}],
         "entries": [
-            {"id": "entry_rectangle", "class_language": "de", "text": {"de": "…", "en": "…"}},
+            {"id": "entry_area_rect", "class_language": "de", "text": {"de": "…", "en": "…"}},
         ],
     }
     path = tmp_path / "content.json"
@@ -222,7 +222,7 @@ def test_all_checks_pass(server, content_file, tmp_path, capsys) -> None:
     assert out.strip().endswith("smoke: OK")
     # The prepared probe is the content's demo entry in its class language.
     posts = [json.loads(b) for m, p, b in stub.requests if m == "POST"]
-    assert {"question_id": "entry_rectangle", "lang": "de"} in posts
+    assert {"question_id": "entry_area_rect", "lang": "de"} in posts
     assert {"question_id": smoke.UNKNOWN_ID, "lang": "de"} in posts
 
 
@@ -345,11 +345,11 @@ def test_warm_with_ids_only_touches_those(server, content_file, tmp_path) -> Non
             "--warm",
             "uk",
             "--ids",
-            "q2,entry_rectangle",
+            "q2,entry_area_rect",
         )
         == smoke.EXIT_OK
     )
-    assert stub.cache == {("q2", "uk"), ("entry_rectangle", "uk")}
+    assert stub.cache == {("q2", "uk"), ("entry_area_rect", "uk")}
     assert not any(p == "/health" for _, p, _ in stub.requests)
 
 

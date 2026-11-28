@@ -348,6 +348,8 @@ def check_topics(report: Report, data: dict, v2: bool) -> None:
             report.error(where, "more than one topic for this entry")
         if missing := sorted(set(t["title"]) - set(t["aliases"])):
             report.error(where, f"aliases missing for title languages {missing}")
+        if extra := sorted(set(t["aliases"]) - set(t["title"])):
+            report.error(where, f"aliases in languages without a title {extra}")
         status = t.get("translation_status")
         if status is not None and set(status) != set(t["title"]):
             report.error(where, "translation_status languages don't match title languages")

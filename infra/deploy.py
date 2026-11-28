@@ -1303,6 +1303,28 @@ def check(label: str, ok: bool, detail: str) -> bool:
     return ok
 
 
+FALLBACK_PROBE = ("entry_area_rect", "de")
+
+
+def smoke_probe(content_path: Path = ROOT_DIR / "content" / "content.json") -> tuple[str, str]:
+    """A text that is always prepared (never calls Bedrock): the first entry in its class
+    language, else the first question in one of its languages (same rule as infra/smoke.py)."""
+    try:
+        content = json.loads(content_path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return FALLBACK_PROBE
+    if not isinstance(content, dict):
+        return FALLBACK_PROBE
+    for entry in content.get("entries", []):
+        lang = entry.get("class_language", "")
+        if entry.get("id") and lang in entry.get("text", {}):
+            return entry["id"], lang
+    for question in content.get("questions", []):
+        if question.get("id") and question.get("text"):
+            return question["id"], next(iter(question["text"]))
+    return FALLBACK_PROBE
+
+
 def smoke_api(api_url: str) -> bool:
     status, body = 0, b""
     for _ in range(5):  # cold start / just-updated function
@@ -1311,15 +1333,18 @@ def smoke_api(api_url: str) -> bool:
             break
         time.sleep(3)
     ok = check("GET /health", status == 200, f"{status} {body.decode(errors='replace')[:200]}")
-    payload = json.dumps({"question_id": "frac_add_1", "lang": "de"}).encode()
+    item_id, lang = smoke_probe()
+    payload = json.dumps({"question_id": item_id, "lang": lang}).encode()
     status, _, body = http(
         "POST", f"{api_url}/translate", payload, {"content-type": "application/json"}
     )
     ok &= check(
-        "POST /translate de", status == 200, f"{status} {body.decode(errors='replace')[:160]}"
+        f"POST /translate {item_id} {lang}",
+        status == 200,
+        f"{status} {body.decode(errors='replace')[:160]}",
     )
     # Informational: a language without a prepared translation needs Bedrock (A6).
-    payload = json.dumps({"question_id": "frac_add_1", "lang": "uk"}).encode()
+    payload = json.dumps({"question_id": item_id, "lang": "uk"}).encode()
     status, _, body = http(
         "POST", f"{api_url}/translate", payload, {"content-type": "application/json"}
     )

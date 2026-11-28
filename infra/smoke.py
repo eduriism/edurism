@@ -7,7 +7,7 @@ Python 3.11+ standard library only, so it runs anywhere without the backend venv
     python infra/smoke.py --expect-sha "$(git rev-parse HEAD)"
     python infra/smoke.py --warm uk,ar            # also translate every question + entry
     python infra/smoke.py --warm uk,ar --passes 2 # second pass must be all cached:true
-    python infra/smoke.py --warm uk --ids entry_rectangle,area_rect_word_1
+    python infra/smoke.py --warm uk --ids entry_area_rect,ccss_3_md_c_7_b_1
 
 Checks (docs/BUILD_PLAN.md 1.5):
     GET  /health                      200, prints the deployed git sha (`version`)
@@ -60,7 +60,7 @@ BACKOFF_CAP = 20.0
 PREFIX_LEN = 32
 
 # Fallback probe when content.json can't be read: a demo entry in its class language.
-FALLBACK_PROBE = ("entry_rectangle", "de")
+FALLBACK_PROBE = ("entry_area_rect", "de")
 UNKNOWN_ID = "smoke_test_unknown_id"
 BAD_LANG = "NOT A LANG"
 DEEP_PATH = "/teacher"

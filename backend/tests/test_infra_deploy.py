@@ -373,3 +373,27 @@ def test_deterministic_zip_ignores_bin_hashes_in_record(tmp_path: Path) -> None:
         return deploy.deterministic_zip(src)
 
     assert build("one") == build("two")
+
+
+def test_smoke_probe_comes_from_the_content(tmp_path: Path) -> None:
+    path = tmp_path / "content.json"
+    path.write_text(
+        json.dumps(
+            {
+                "questions": [{"id": "ccss_x_1", "text": {"en": "q"}}],
+                "entries": [{"id": "entry_x", "class_language": "de", "text": {"de": "t"}}],
+            }
+        ),
+        encoding="utf-8",
+    )
+    assert deploy.smoke_probe(path) == ("entry_x", "de")
+    path.write_text(json.dumps({"questions": [{"id": "ccss_x_1", "text": {"en": "q"}}]}), "utf-8")
+    assert deploy.smoke_probe(path) == ("ccss_x_1", "en")
+    assert deploy.smoke_probe(tmp_path / "missing.json") == deploy.FALLBACK_PROBE
+
+
+def test_smoke_probe_of_the_real_content_is_prepared() -> None:
+    item_id, lang = deploy.smoke_probe()
+    content = json.loads((deploy.ROOT_DIR / "content" / "content.json").read_text("utf-8"))
+    items = {i["id"]: i for i in content["questions"] + content["entries"]}
+    assert lang in items[item_id]["text"]
