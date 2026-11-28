@@ -116,7 +116,11 @@ export function Diagnosis() {
   const ask = currentAsk;
   const n = state.answers.length + 1;
   // The language check: the same question again, now in the learner's own language.
-  const languageCheck = currentAsk.lang === 'think' && thinkLang !== state.classLang;
+  // "Same question" only when this question really was asked in the class language before.
+  const languageCheck =
+    currentAsk.lang === 'think' &&
+    thinkLang !== state.classLang &&
+    state.answers.some((a) => a.ask.questionId === currentAsk.questionId && a.ask.lang === 'class');
 
   function submit(raw: string) {
     session.answer(ask, raw, isCorrect(raw, question?.answer ?? '') === true);

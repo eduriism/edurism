@@ -61,28 +61,50 @@ export function retryAnswer(entry: Entry): string | undefined {
   return entry.answer !== undefined && entry.answer !== '' ? entry.answer : undefined;
 }
 
+/** The practice question for the gap step and whether it must be shown in the class language. */
+export interface PracticePick {
+  question: Question;
+  /**
+   * True for fallback 2 (asked before, but never in the class language): it is shown in the
+   * class language, so the learner meets it in a language it wasn't asked in yet.
+   */
+  inClass: boolean;
+}
+
 /**
- * The new practice question on `conceptId` for the repair fallback (contract 7c.1), in content
- * order: one not asked at all during the diagnosis; else one not asked in the class language;
- * else one answered wrong. Undefined when there is none (then the repair goes straight to the
- * retry; a question is never invented).
+ * The new practice question on `conceptId` for the gap step (contract 7c.1), in content order:
+ * 1. one not asked at all during the diagnosis;
+ * 2. else one not asked in the class language (shown in the class language);
+ * 3. else one answered wrong (another asked question of the concept before the one just
+ *    answered).
+ * Within each step, a question other than the last one asked wins when there is one.
+ * Undefined when there is none (then the gap step goes straight to the retry; a question is
+ * never invented).
  */
 export function freshQuestion(
   index: ContentIndex,
   conceptId: string,
   answers: readonly { ask: { questionId: string; lang: 'class' | 'think' }; correct: boolean }[],
-): Question | undefined {
-  const list = index.questionsByConcept.get(conceptId) ?? [];
+): PracticePick | undefined {
+  const lastId = answers[answers.length - 1]?.ask.questionId;
+  const all = index.questionsByConcept.get(conceptId) ?? [];
+  // Same content order, but the last asked question goes to the end.
+  const list = [...all.filter((q) => q.id !== lastId), ...all.filter((q) => q.id === lastId)];
   const asked = new Set(answers.map((a) => a.ask.questionId));
   const askedInClass = new Set(
     answers.filter((a) => a.ask.lang === 'class').map((a) => a.ask.questionId),
   );
   const wrong = new Set(answers.filter((a) => !a.correct).map((a) => a.ask.questionId));
-  return (
-    list.find((q) => !asked.has(q.id)) ??
-    list.find((q) => !askedInClass.has(q.id)) ??
-    list.find((q) => wrong.has(q.id))
-  );
+  const notAsked = list.find((q) => !asked.has(q.id));
+  if (notAsked) return { question: notAsked, inClass: false };
+  const notInClass = list.find((q) => !askedInClass.has(q.id));
+  if (notInClass) return { question: notInClass, inClass: true };
+  // Fallback 3: answered wrong, but not the question just answered while another one exists.
+  const answeredWrong =
+    list.find((q) => q.id !== lastId && wrong.has(q.id)) ??
+    list.find((q) => q.id !== lastId) ??
+    list.find((q) => wrong.has(q.id));
+  return answeredWrong ? { question: answeredWrong, inClass: false } : undefined;
 }
 
 /**

@@ -4,7 +4,7 @@ import { LanguagePicker } from '../components/LanguagePicker';
 import { useContent } from '../content/ContentProvider';
 import type { ContentIndex } from '../content/load';
 import { shown } from '../content/machine';
-import { coveredEntries, isMeaningfulQuery, searchTopics, topicInfo } from '../content/topicSearch';
+import { coveredEntries, searchTopics, topicInfo } from '../content/topicSearch';
 import type { Entry } from '../content/types';
 import { useI18n } from '../i18n/useT';
 import { textDirection } from '../lib/dir';
@@ -90,7 +90,7 @@ export function Start() {
     setSubmitted(true);
     const query = problem.trim();
     if (query === '') return;
-    const matches = isMeaningfulQuery(query) ? searchTopics(index.content, query) : [];
+    const matches = searchTopics(index.content, query);
     const [best, ...others] = matches;
     setSearch(
       best

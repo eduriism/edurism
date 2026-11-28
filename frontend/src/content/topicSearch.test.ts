@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import fixtureV2 from './fixture/content-v2.json';
+import realContent from '../../../content/content.json';
 import { parseContent } from './load';
 import {
   coveredEntries,
@@ -79,4 +80,23 @@ describe('searchTopics', () => {
     // The covered-topics list follows content.topics, then the other entries.
     expect(coveredEntries(custom).map((e) => e.id)[0]).toBe('entry_area_rect');
   });
+});
+
+describe('searchTopics on the real content pack', () => {
+  const real: Content = parseContent(realContent).content;
+  const best = (q: string) => searchTopics(real, q)[0]?.entry.id;
+
+  it.each(['P(A|B)', 'P( A | B )', 'p(a|b)', 'Wahrscheinlichkeit'])(
+    '%s → conditional probability',
+    (q) => {
+      expect(best(q)).toBe('entry_cond_prob');
+    },
+  );
+
+  it.each(['I find maths hard', 'Mathe ist schwer', 'math', 'x', '?', 'help', 'matematik zor'])(
+    '%s → no suggestion',
+    (q) => {
+      expect(searchTopics(real, q)).toEqual([]);
+    },
+  );
 });

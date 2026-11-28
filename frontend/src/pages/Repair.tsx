@@ -8,7 +8,7 @@ import { RepairStep } from '../components/RepairStep';
 import { SourceCredit } from '../components/SourceCredit';
 import { useContent } from '../content/ContentProvider';
 import type { ContentIndex } from '../content/load';
-import { withStatus } from '../content/machine';
+import { shown, statementText, withStatus } from '../content/machine';
 import type { Concept, Question } from '../content/types';
 import { useI18n } from '../i18n/useT';
 import { isCorrect } from '../lib/answer';
@@ -170,8 +170,24 @@ export function Repair() {
   const thinkLang = state.thinkLang ?? state.classLang;
   const lang = repairLanguage(d, thinkLang, state.classLang);
   const langs = [lang, state.classLang, thinkLang, uiLang];
-  const rootName = d.root ? conceptName(index, d.root, uiLang, ...langs).text : '';
+  const rootConcept = d.root ? index.concepts.get(d.root) : undefined;
+  const rootShown = rootConcept
+    ? shown(index.content, rootConcept.name, rootConcept.translation_status, [uiLang, ...langs])
+    : null;
+  const rootName = rootShown?.text ?? (d.root ? conceptName(index, d.root, uiLang).text : '');
   const repair = d.root ? index.repairs.get(d.root) : undefined;
+  const practice = d.root ? freshQuestion(index, d.root, state.answers) : undefined;
+  const statementLangs = [thinkLang, state.classLang, 'en'];
+  // The language the official statement is actually shown in (it falls back when missing).
+  const shownLang =
+    (rootConcept
+      ? shown(
+          index.content,
+          statementText(rootConcept),
+          rootConcept.translation_status,
+          statementLangs,
+        )?.lang
+      : undefined) ?? lang;
   const showLanguageNote = languageBarrierLikely(d) && thinkLang !== state.classLang;
 
   const header = (
@@ -179,9 +195,10 @@ export function Repair() {
       <h1 id={`${ids}-title`} className="page-title">
         {t('repair.title', { concept: rootName })}
       </h1>
+      {rootShown?.auto ? <p className="-mt-2 text-sm text-slate">{t('translation.auto')}</p> : null}
       {showLanguageNote ? (
         <p className="flex flex-wrap items-center gap-4 rounded-2xl border-s-4 border-coral bg-white p-4 text-base text-navy">
-          <span>{t('repair.languageNote', { language: languageName(lang, uiLang) })}</span>
+          <span>{t('repair.languageNote', { language: languageName(shownLang, uiLang) })}</span>
           <Link to="/words" className={BTN_SECONDARY}>
             {t('repair.wordsLink')}
           </Link>
@@ -207,9 +224,9 @@ export function Repair() {
         <GapStep
           index={index}
           concept={index.concepts.get(d.root)}
-          question={freshQuestion(index, d.root, state.answers)}
-          textLangs={langs}
-          statementLangs={[thinkLang, state.classLang, 'en']}
+          question={practice?.question}
+          textLangs={practice?.inClass ? [state.classLang, ...langs] : langs}
+          statementLangs={statementLangs}
         />
       </section>
     );
