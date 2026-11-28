@@ -14,8 +14,8 @@
 //  4. Actions: questions in content order whose concept is in C. "class" requires
 //     hasText(q, classLang); "think" requires thinkLang !== classLang and hasText(q, thinkLang).
 //     Default hasText = question.text[lang] is a non-empty string. Repair exercises
-//     (questions listed in repairs[].steps[].exercises) are NOT excluded, as the spec says
-//     "every question whose concept is in C".
+//     (questions listed in repairs[].steps[].exercises) are excluded so they stay fresh for
+//     the repair path (BUILD_PLAN 1.3 "Actions"; same as backend/engine/engine.py).
 //  5. Bayes update: post_h = prior_h * L_h(o), then divide each by the sum (order of rule 2).
 //     If the sum is 0 (impossible with these likelihoods) the posterior is left unchanged.
 //  6. Entropy in bits: -Σ p·log2(p), skipping p <= 0. Expected information gain of an action:
@@ -138,18 +138,27 @@ export function createEngine(content: Content, opts: EngineOptions): Engine {
     key: string;
     /** P(correct | h) per hypothesis, in hypothesis order. */
     lik: number[];
+    /** 1 - lik, precomputed (same doubles as the Python engine). */
+    mis: number[];
   }
+  const repairExercises = new Set(
+    content.repairs.flatMap((r) => r.steps.flatMap((s) => s.exercises)),
+  );
   const actions: Action[] = [];
   for (const q of content.questions) {
-    if (!inC.has(q.concept)) continue;
+    if (!inC.has(q.concept) || repairExercises.has(q.id)) continue;
     const langs: AskLang[] = ['class', 'think'];
     for (const lang of langs) {
       if (lang === 'think' && !twoLangs) continue;
       if (!hasText(q.id, lang === 'class' ? opts.classLang : opts.thinkLang)) continue;
+      const lik = hypotheses.map((h) =>
+        pCorrect(isMastered(q.concept, h.root), h.langBarrier, lang),
+      );
       actions.push({
         ask: { questionId: q.id, lang },
         key: `${q.id}/${lang}`,
-        lik: hypotheses.map((h) => pCorrect(isMastered(q.concept, h.root), h.langBarrier, lang)),
+        lik,
+        mis: lik.map((x) => 1 - x),
       });
     }
   }
@@ -178,28 +187,38 @@ export function createEngine(content: Content, opts: EngineOptions): Engine {
     return normalise(p.map((x, i) => x * (correct ? (lik[i] as number) : 1 - (lik[i] as number))));
   }
 
-  function gain(a: Action): number {
+  // Same arithmetic, in the same order, as `_eig` in backend/engine/engine.py (parity).
+  function gain(a: Action, h0: number): number {
     let pC = 0;
-    for (let i = 0; i < post.length; i++) pC += (post[i] as number) * (a.lik[i] as number);
-    const pW = 1 - pC;
-    let expected = 0;
+    let pW = 0;
+    for (let i = 0; i < post.length; i++) {
+      pC += (post[i] as number) * (a.lik[i] as number);
+      pW += (post[i] as number) * (a.mis[i] as number);
+    }
+    let hC = 0;
     if (pC > 0) {
-      const pc = update(post, a.lik, true);
-      if (pc) expected += pC * entropy(pc);
+      for (let i = 0; i < post.length; i++) {
+        const q = ((post[i] as number) * (a.lik[i] as number)) / pC;
+        if (q > 0) hC -= q * Math.log2(q);
+      }
     }
+    let hW = 0;
     if (pW > 0) {
-      const pw = update(post, a.lik, false);
-      if (pw) expected += pW * entropy(pw);
+      for (let i = 0; i < post.length; i++) {
+        const q = ((post[i] as number) * (a.mis[i] as number)) / pW;
+        if (q > 0) hW -= q * Math.log2(q);
+      }
     }
-    return entropy(post) - expected;
+    return h0 - (pC * hC + pW * hW);
   }
 
   function pick(): Action | null {
     if (pending) return pending;
     if (stopped()) return null;
     const open = actions.filter((a) => !asked.has(a.key));
-    const gains = open.map(gain);
-    let best = -Infinity;
+    const h0 = entropy(post);
+    const gains = open.map((a) => gain(a, h0));
+    let best = gains[0] as number;
     for (const g of gains) if (g > best) best = g;
     const ties = open.filter((_, i) => (gains[i] as number) >= best - TIE_EPSILON);
     pending = ties[Math.floor(rng() * ties.length)] ?? null;
