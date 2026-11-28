@@ -340,3 +340,36 @@ def test_deterministic_zip_is_reproducible(tmp_path: Path) -> None:
 def test_s3_etag_and_code_sha256_formats() -> None:
     assert deploy.s3_etag(b"") == '"d41d8cd98f00b204e9800998ecf8427e"'
     assert deploy.code_sha256(b"") == "47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU="
+
+
+def test_canonical_ignores_order_of_scalar_lists_only() -> None:
+    live = {"AllowedMethods": {"Items": ["HEAD", "GET"]}, "Origins": [{"Id": "b"}, {"Id": "a"}]}
+    wanted = {"AllowedMethods": {"Items": ["GET", "HEAD"]}, "Origins": [{"Id": "b"}, {"Id": "a"}]}
+    assert deploy.canonical(live) == deploy.canonical(wanted)
+    swapped = {**wanted, "Origins": [{"Id": "a"}, {"Id": "b"}]}
+    assert deploy.canonical(live) != deploy.canonical(swapped)
+
+
+def test_normalize_record_drops_bin_launchers() -> None:
+    record = (
+        "../../bin/fastapi.exe,sha256=abc,108358\n"
+        "fastapi/__init__.py,sha256=def,100\n"
+        "fastapi-0.165.0.dist-info/RECORD,,\n"
+    )
+    assert deploy.normalize_record(record) == (
+        "fastapi/__init__.py,sha256=def,100\nfastapi-0.165.0.dist-info/RECORD,,\n"
+    )
+
+
+def test_deterministic_zip_ignores_bin_hashes_in_record(tmp_path: Path) -> None:
+    def build(launcher_hash: str) -> bytes:
+        src = tmp_path / launcher_hash
+        info = src / "pkg-1.0.dist-info"
+        info.mkdir(parents=True)
+        (info / "RECORD").write_text(
+            f"../../bin/pkg.exe,sha256={launcher_hash},10\npkg/__init__.py,sha256=x,1\n",
+            encoding="utf-8",
+        )
+        return deploy.deterministic_zip(src)
+
+    assert build("one") == build("two")

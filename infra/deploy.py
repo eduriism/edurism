@@ -453,6 +453,31 @@ def deep_merge(existing: Any, desired: Any) -> Any:
     return desired
 
 
+def canonical(value: Any) -> Any:
+    """Order-insensitive form for comparing AWS configs: lists of scalars are sorted.
+
+    CloudFront hands lists like AllowedMethods back in its own order (HEAD before GET).
+    """
+    if isinstance(value, dict):
+        return {k: canonical(v) for k, v in value.items()}
+    if isinstance(value, list):
+        items = [canonical(v) for v in value]
+        if all(isinstance(v, str | int | float | bool) for v in items):
+            return sorted(items, key=repr)
+        return items
+    return value
+
+
+def normalize_record(text: str) -> str:
+    """Drop the `../../bin/...` lines from a wheel's RECORD.
+
+    pip on Windows writes console-script .exe launchers (with build timestamps inside) to bin/,
+    which build.sh deletes; their hashes would otherwise make every build's zip different.
+    """
+    lines = text.splitlines(keepends=True)
+    return "".join(line for line in lines if not line.startswith("../../bin/"))
+
+
 def deterministic_zip(src_dir: Path) -> bytes:
     """Zip a directory reproducibly (sorted entries, fixed timestamps and modes).
 
@@ -470,7 +495,10 @@ def deterministic_zip(src_dir: Path) -> bytes:
             info.compress_type = zipfile.ZIP_DEFLATED
             info.external_attr = (0o100644 & 0xFFFF) << 16
             info.create_system = 3  # unix, so the mode bits above are honoured
-            zf.writestr(info, path.read_bytes())
+            data = path.read_bytes()
+            if path.name == "RECORD" and path.parent.name.endswith(".dist-info"):
+                data = normalize_record(data.decode("utf-8")).encode("utf-8")
+            zf.writestr(info, data)
     return buf.getvalue()
 
 
@@ -1151,7 +1179,7 @@ def ensure_distribution(aws: Aws, oac_id: str) -> tuple[dict[str, Any], bool]:
     existing = got["DistributionConfig"]
     desired["CallerReference"] = existing["CallerReference"]
     merged = deep_merge(existing, desired)
-    if merged == existing:
+    if canonical(merged) == canonical(existing):
         log(f"cloudfront {summary['Id']}: configuration unchanged")
     else:
         cf.update_distribution(Id=summary["Id"], IfMatch=got["ETag"], DistributionConfig=merged)
