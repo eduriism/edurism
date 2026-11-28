@@ -70,3 +70,17 @@ export function withStatus<T extends { lang: string; auto: boolean }>(
   if (hit === null || hit.auto) return hit;
   return status?.[hit.lang] === 'machine' ? { ...hit, auto: true } : hit;
 }
+
+/**
+ * Languages every question and entry is shipped in (v2: en, de, tr, es). The class language is
+ * limited to these: the diagnosis asks in the class language, and only shipped text can be
+ * asked there (no AI call during a diagnosis).
+ */
+export function preparedLanguages(content: Content): string[] {
+  const items = [...content.questions, ...content.entries];
+  const first = items[0];
+  if (!first) return [];
+  return Object.keys(first.text).filter((lang) =>
+    items.every((item) => (item.text[lang] ?? '') !== ''),
+  );
+}

@@ -247,6 +247,8 @@ export interface LanguagePickerProps {
   placeholder?: string;
   /** Codes listed first while the search is empty. */
   pinned?: readonly string[];
+  /** Only these codes can be picked (default: any language). */
+  codes?: readonly string[];
 }
 
 /** Searchable language picker following the WAI-ARIA combobox (list autocomplete) pattern. */
@@ -259,12 +261,13 @@ export function LanguagePicker({
   hint,
   placeholder,
   pinned = [],
+  codes = LANGUAGE_CODES,
 }: LanguagePickerProps) {
   const baseId = useId();
   const inputId = `${baseId}-input`;
   const listId = `${baseId}-list`;
   const hintId = `${baseId}-hint`;
-  const options = useMemo(() => buildLanguageOptions(uiLang), [uiLang]);
+  const options = useMemo(() => buildLanguageOptions(uiLang, codes), [uiLang, codes]);
   const selected = options.find((o) => o.code === value) ?? null;
   const selectedLabel = selected ? labelFor(selected) : '';
 

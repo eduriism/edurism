@@ -18,9 +18,9 @@ function Where() {
   return <output data-testid="path">{useLocation().pathname}</output>;
 }
 
-function renderApp() {
+function renderApp(path = '/start') {
   return render(
-    <MemoryRouter initialEntries={['/start']}>
+    <MemoryRouter initialEntries={[path]}>
       <I18nProvider lang="en">
         <ContentProvider>
           <SessionProvider>
@@ -59,6 +59,26 @@ describe('screens part 1', () => {
       screen.getByRole('textbox', { name: 'What are you stuck on in maths?' }),
     ).toHaveAttribute('aria-invalid', 'true');
     expect(screen.getByTestId('path')).toHaveTextContent(/^\/start$/);
+  });
+
+  it('asks the two language questions first; the class language only offers prepared ones', async () => {
+    renderApp();
+    const [think, cls] = await screen.findAllByRole('combobox');
+    const box = screen.getByRole('textbox', { name: 'What are you stuck on in maths?' });
+    if (!think || !cls) throw new Error('no combobox');
+    // Document order: think language, class language, then the problem box.
+    expect(think.compareDocumentPosition(cls) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+    expect(cls.compareDocumentPosition(box) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+    fireEvent.change(cls, { target: { value: '' } });
+    fireEvent.focus(cls);
+    fireEvent.keyDown(cls, { key: 'ArrowDown' });
+    const codes = screen.getAllByRole('option').map((o) => o.textContent);
+    expect(codes).toHaveLength(4);
+    fireEvent.change(cls, { target: { value: 'arab' } });
+    expect(screen.queryAllByRole('option')).toHaveLength(0);
+    // The think language stays open to any language.
+    fireEvent.change(think, { target: { value: 'arab' } });
+    expect(screen.getAllByRole('option').length).toBeGreaterThan(0);
   });
 
   it('always lists every covered topic as a button', async () => {
@@ -180,17 +200,25 @@ describe('screens part 1', () => {
   });
 
   it('skips the reflection and claims nothing when no question can be asked', async () => {
+    // The class picker only offers prepared languages; a stored session from elsewhere could
+    // still hold an unprepared one. French has no prepared text and translation is off.
+    window.sessionStorage.setItem(
+      'edurism.session.v2',
+      JSON.stringify({
+        thinkLang: 'fr',
+        classLang: 'fr',
+        entryId: null,
+        seed: 2026,
+        answers: [],
+        diagnosis: null,
+        reflection: null,
+        repairStep: 0,
+      }),
+    );
     renderApp();
-    const [think, cls] = await screen.findAllByRole('combobox');
-    if (!think || !cls) throw new Error('no combobox');
-    // French has no prepared text, and translation is off (no API): nothing can be asked.
-    for (const box of [think, cls]) {
-      fireEvent.change(box, { target: { value: 'french' } });
-      fireEvent.keyDown(box, { key: 'Enter' });
-    }
-    const area = screen
-      .getByTestId('covered-topics')
-      .querySelector('[data-topic="entry_area_rect"]');
+    const area = (await screen.findByTestId('covered-topics')).querySelector(
+      '[data-topic="entry_area_rect"]',
+    );
     if (!area) throw new Error('no area topic');
     fireEvent.click(area);
     const next = document.querySelector('a[href="/diagnosis"]');

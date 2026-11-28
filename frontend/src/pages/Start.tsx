@@ -3,7 +3,7 @@ import { useNavigate } from 'react-router';
 import { LanguagePicker } from '../components/LanguagePicker';
 import { useContent } from '../content/ContentProvider';
 import type { ContentIndex } from '../content/load';
-import { shown } from '../content/machine';
+import { preparedLanguages, shown } from '../content/machine';
 import { coveredEntries, searchTopics, topicInfo } from '../content/topicSearch';
 import type { Entry } from '../content/types';
 import { useI18n } from '../i18n/useT';
@@ -69,6 +69,8 @@ export function Start() {
 
   const { index } = content;
   const topics = coveredEntries(index.content);
+  // The class language: only languages the content is shipped in (no AI during a diagnosis).
+  const classCodes = preparedLanguages(index.content);
   const titleLangs = [uiLang, think, cls];
   const thinkMissing = (submitted || topicNeedsLang) && think === null;
   const problemMissing = submitted && problem.trim() === '';
@@ -148,33 +150,6 @@ export function Start() {
         aria-labelledby={`${ids}-title`}
         className="flex flex-col gap-8"
       >
-        <div className="flex flex-col gap-2">
-          <label htmlFor={`${ids}-problem`} className="text-lg font-semibold text-navy">
-            {t('start.problem.label')}
-          </label>
-          <p id={`${ids}-problem-hint`} className="text-base text-slate">
-            {t('start.problem.hint')}
-          </p>
-          <textarea
-            id={`${ids}-problem`}
-            rows={3}
-            value={problem}
-            dir="auto"
-            placeholder={t('start.problem.placeholder')}
-            aria-invalid={problemMissing}
-            aria-describedby={`${ids}-problem-hint${problemMissing ? ` ${ids}-problem-error` : ''}`}
-            onChange={(e) => {
-              setProblemText(e.target.value);
-            }}
-            className="field mt-1 min-h-24 resize-y leading-relaxed"
-          />
-          {problemMissing ? (
-            <p id={`${ids}-problem-error`} role="alert" className="text-base text-coral-ink">
-              {t('start.problem.missing')}
-            </p>
-          ) : null}
-        </div>
-
         <div className="flex flex-col gap-1">
           <LanguagePicker
             label={t('onboarding.thinkLang.label')}
@@ -205,8 +180,36 @@ export function Start() {
           uiLang={uiLang}
           value={cls}
           pinned={PINNED}
+          codes={classCodes}
           onChange={setCls}
         />
+
+        <div className="flex flex-col gap-2">
+          <label htmlFor={`${ids}-problem`} className="text-lg font-semibold text-navy">
+            {t('start.problem.label')}
+          </label>
+          <p id={`${ids}-problem-hint`} className="text-base text-slate">
+            {t('start.problem.hint')}
+          </p>
+          <textarea
+            id={`${ids}-problem`}
+            rows={3}
+            value={problem}
+            dir="auto"
+            placeholder={t('start.problem.placeholder')}
+            aria-invalid={problemMissing}
+            aria-describedby={`${ids}-problem-hint${problemMissing ? ` ${ids}-problem-error` : ''}`}
+            onChange={(e) => {
+              setProblemText(e.target.value);
+            }}
+            className="field mt-1 min-h-24 resize-y leading-relaxed"
+          />
+          {problemMissing ? (
+            <p id={`${ids}-problem-error`} role="alert" className="text-base text-coral-ink">
+              {t('start.problem.missing')}
+            </p>
+          ) : null}
+        </div>
 
         <div className="flex flex-col items-start gap-3">
           <button type="submit" className="btn-primary min-h-14 px-8 text-lg">
