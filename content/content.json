@@ -316,7 +316,9 @@
       "answer_type": "integer",
       "text": {
         "de": "Berechne $-3 + 8$.",
-        "en": "Calculate $-3 + 8$."
+        "en": "Calculate $-3 + 8$.",
+        "tr": "Hesaplayın: $-3 + 8$",
+        "es": "Calcula: $-3 + 8$"
       },
       "mistakes": [
         {
@@ -326,7 +328,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -336,7 +340,9 @@
       "answer_type": "integer",
       "text": {
         "de": "Berechne $4 - 9$.",
-        "en": "Calculate $4 - 9$."
+        "en": "Calculate $4 - 9$.",
+        "tr": "Hesaplayın: $4 - 9$",
+        "es": "Calcula: $4 - 9$"
       },
       "mistakes": [
         {
@@ -346,7 +352,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -356,7 +364,9 @@
       "answer_type": "integer",
       "text": {
         "de": "Berechne $(-6) \\cdot (-4)$.",
-        "en": "Calculate $(-6) \\cdot (-4)$."
+        "en": "Calculate $(-6) \\cdot (-4)$.",
+        "tr": "$(-6) \\cdot (-4)$ işlemini hesaplayın.",
+        "es": "Calcula $(-6) \\cdot (-4)$."
       },
       "mistakes": [
         {
@@ -366,7 +376,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -376,7 +388,9 @@
       "answer_type": "fraction",
       "text": {
         "de": "Eine Pizza wird in 8 gleich große Stücke geteilt. Du isst 3 Stücke. Welchen Bruchteil der Pizza hast du gegessen?",
-        "en": "A pizza is cut into 8 equal slices. You eat 3 slices. What fraction of the pizza have you eaten?"
+        "en": "A pizza is cut into 8 equal slices. You eat 3 slices. What fraction of the pizza have you eaten?",
+        "tr": "Bir pizza 8 eşit dilime kesiliyor. Sen 3 dilim yiyorsun. Pizzanın hangi kesri yenmiştir?",
+        "es": "Una pizza se corta en 8 porciones iguales. Te comes 3 porciones. ¿Qué fracción de la pizza te has comido?"
       },
       "mistakes": [
         {
@@ -386,7 +400,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -396,7 +412,9 @@
       "answer_type": "integer",
       "text": {
         "de": "Wie viel ist $\\frac{1}{4}$ von $12$?",
-        "en": "What is $\\frac{1}{4}$ of $12$?"
+        "en": "What is $\\frac{1}{4}$ of $12$?",
+        "tr": "$\\frac{1}{4}$ sayısının $12$ ile çarpımı kaçtır?",
+        "es": "¿Cuánto es $\\frac{1}{4}$ de $12$?"
       },
       "mistakes": [
         {
@@ -406,7 +424,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -416,11 +436,15 @@
       "answer_type": "integer",
       "text": {
         "de": "Wie viele Achtel ergeben zusammen ein Ganzes?",
-        "en": "How many eighths make one whole?"
+        "en": "How many eighths make one whole?",
+        "tr": "Kaç sekizde bir bütünü oluşturur?",
+        "es": "¿Cuántos octavos forman un entero?"
       },
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -430,7 +454,9 @@
       "answer_type": "integer",
       "text": {
         "de": "Welche Zahl gehört in das Kästchen? $\\frac{2}{3} = \\frac{\\square}{12}$",
-        "en": "Which number goes in the box? $\\frac{2}{3} = \\frac{\\square}{12}$"
+        "en": "Which number goes in the box? $\\frac{2}{3} = \\frac{\\square}{12}$",
+        "tr": "Kutunun içine hangi sayı gelir? $\\frac{2}{3} = \\frac{\\square}{12}$",
+        "es": "¿Qué número va en el cuadro? $\\frac{2}{3} = \\frac{\\square}{12}$"
       },
       "mistakes": [
         {
@@ -440,7 +466,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -450,7 +478,9 @@
       "answer_type": "integer",
       "text": {
         "de": "Welche Zahl gehört in das Kästchen? $\\frac{18}{24} = \\frac{3}{\\square}$",
-        "en": "Which number goes in the box? $\\frac{18}{24} = \\frac{3}{\\square}$"
+        "en": "Which number goes in the box? $\\frac{18}{24} = \\frac{3}{\\square}$",
+        "tr": "Kutunun içine hangi sayı gelir? $\\frac{18}{24} = \\frac{3}{\\square}$",
+        "es": "¿Qué número va en la casilla? $\\frac{18}{24} = \\frac{3}{\\square}$"
       },
       "mistakes": [
         {
@@ -460,7 +490,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -470,21 +502,27 @@
       "answer_type": "integer",
       "text": {
         "de": "Erweitere $\\frac{3}{4}$ auf den Nenner $20$. Wie lautet der neue Zähler?",
-        "en": "Rewrite $\\frac{3}{4}$ with the denominator $20$. What is the new numerator?"
+        "en": "Rewrite $\\frac{3}{4}$ with the denominator $20$. What is the new numerator?",
+        "tr": "$\\frac{3}{4}$ kesrini paydası $20$ olacak şekilde yeniden yazın. Yeni pay kaçtır?",
+        "es": "Escribe $\\frac{3}{4}$ con denominador $20$. ¿Cuál es el nuevo numerador?"
       },
       "key_terms": [
         {
           "id": "numerator",
           "text": {
             "de": "Zähler",
-            "en": "numerator"
+            "en": "numerator",
+            "tr": "pay",
+            "es": "numerador"
           }
         },
         {
           "id": "denominator",
           "text": {
             "de": "Nenner",
-            "en": "denominator"
+            "en": "denominator",
+            "tr": "payda",
+            "es": "denominador"
           }
         }
       ],
@@ -496,7 +534,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -506,7 +546,9 @@
       "answer_type": "integer",
       "text": {
         "de": "Berechne $3 + 4 \\cdot 5$.",
-        "en": "Calculate $3 + 4 \\cdot 5$."
+        "en": "Calculate $3 + 4 \\cdot 5$.",
+        "tr": "Hesapla: $3 + 4 \\cdot 5$",
+        "es": "Calcula: $3 + 4 \\cdot 5$"
       },
       "mistakes": [
         {
@@ -516,7 +558,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -526,7 +570,9 @@
       "answer_type": "integer",
       "text": {
         "de": "Berechne $(2 + 3) \\cdot 4 - 1$.",
-        "en": "Calculate $(2 + 3) \\cdot 4 - 1$."
+        "en": "Calculate $(2 + 3) \\cdot 4 - 1$.",
+        "tr": "Hesaplayın: $(2 + 3) \\cdot 4 - 1$",
+        "es": "Calcula: $(2 + 3) \\cdot 4 - 1$"
       },
       "mistakes": [
         {
@@ -536,7 +582,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -546,7 +594,9 @@
       "answer_type": "integer",
       "text": {
         "de": "Berechne $10 - 2 \\cdot 3 + 1$.",
-        "en": "Calculate $10 - 2 \\cdot 3 + 1$."
+        "en": "Calculate $10 - 2 \\cdot 3 + 1$.",
+        "tr": "Hesapla: $10 - 2 \\cdot 3 + 1$.",
+        "es": "Calcula: $10 - 2 \\cdot 3 + 1$."
       },
       "mistakes": [
         {
@@ -556,7 +606,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -566,7 +618,9 @@
       "answer_type": "integer",
       "text": {
         "de": "Berechne $2^5$.",
-        "en": "Calculate $2^5$."
+        "en": "Calculate $2^5$.",
+        "tr": "$2^5$ işlemini hesaplayın.",
+        "es": "Calcula $2^5$."
       },
       "mistakes": [
         {
@@ -576,7 +630,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -586,7 +642,9 @@
       "answer_type": "integer",
       "text": {
         "de": "Welche Zahl gehört in das Kästchen? $x^3 \\cdot x^4 = x^{\\square}$",
-        "en": "Which number goes in the box? $x^3 \\cdot x^4 = x^{\\square}$"
+        "en": "Which number goes in the box? $x^3 \\cdot x^4 = x^{\\square}$",
+        "tr": "Kutunun içine hangi sayı gelir? $x^3 \\cdot x^4 = x^{\\square}$",
+        "es": "¿Qué número va en la casilla? $x^3 \\cdot x^4 = x^{\\square}$"
       },
       "mistakes": [
         {
@@ -596,7 +654,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -606,7 +666,9 @@
       "answer_type": "integer",
       "text": {
         "de": "Berechne $4^3$.",
-        "en": "Calculate $4^3$."
+        "en": "Calculate $4^3$.",
+        "tr": "$4^3$ işlemini hesaplayın.",
+        "es": "Calcula $4^3$."
       },
       "mistakes": [
         {
@@ -616,7 +678,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -702,7 +766,9 @@
       "answer_type": "fraction",
       "text": {
         "de": "Berechne $\\frac{1}{3} + \\frac{1}{4}$.",
-        "en": "Calculate $\\frac{1}{3} + \\frac{1}{4}$."
+        "en": "Calculate $\\frac{1}{3} + \\frac{1}{4}$.",
+        "tr": "Hesaplayın: $\\frac{1}{3} + \\frac{1}{4}$",
+        "es": "Calcula $\\frac{1}{3} + \\frac{1}{4}$."
       },
       "mistakes": [
         {
@@ -712,7 +778,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -722,7 +790,9 @@
       "answer_type": "fraction",
       "text": {
         "de": "Berechne $\\frac{2}{5} + \\frac{1}{10}$.",
-        "en": "Calculate $\\frac{2}{5} + \\frac{1}{10}$."
+        "en": "Calculate $\\frac{2}{5} + \\frac{1}{10}$.",
+        "tr": "Hesaplayın: $\\frac{2}{5} + \\frac{1}{10}$",
+        "es": "Calcula $\\frac{2}{5} + \\frac{1}{10}$."
       },
       "mistakes": [
         {
@@ -732,7 +802,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -742,7 +814,9 @@
       "answer_type": "fraction",
       "text": {
         "de": "Berechne $\\frac{1}{2} + \\frac{1}{6}$.",
-        "en": "Calculate $\\frac{1}{2} + \\frac{1}{6}$."
+        "en": "Calculate $\\frac{1}{2} + \\frac{1}{6}$.",
+        "tr": "$\\frac{1}{2} + \\frac{1}{6}$ işlemini hesaplayın.",
+        "es": "Calcula $\\frac{1}{2} + \\frac{1}{6}$."
       },
       "mistakes": [
         {
@@ -752,7 +826,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -762,7 +838,9 @@
       "answer_type": "fraction",
       "text": {
         "de": "Berechne $\\frac{2}{3} \\cdot \\frac{3}{4}$.",
-        "en": "Calculate $\\frac{2}{3} \\cdot \\frac{3}{4}$."
+        "en": "Calculate $\\frac{2}{3} \\cdot \\frac{3}{4}$.",
+        "tr": "Hesaplayın: $\\frac{2}{3} \\cdot \\frac{3}{4}$",
+        "es": "Calcula $\\frac{2}{3} \\cdot \\frac{3}{4}$."
       },
       "mistakes": [
         {
@@ -772,7 +850,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -782,7 +862,9 @@
       "answer_type": "integer",
       "text": {
         "de": "Berechne $\\frac{3}{5} \\cdot 10$.",
-        "en": "Calculate $\\frac{3}{5} \\cdot 10$."
+        "en": "Calculate $\\frac{3}{5} \\cdot 10$.",
+        "tr": "Hesaplayın: $\\frac{3}{5} \\cdot 10$",
+        "es": "Calcula $\\frac{3}{5} \\cdot 10$."
       },
       "mistakes": [
         {
@@ -792,7 +874,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -802,7 +886,9 @@
       "answer_type": "fraction",
       "text": {
         "de": "Berechne $\\frac{1}{2} \\cdot \\frac{4}{7}$.",
-        "en": "Calculate $\\frac{1}{2} \\cdot \\frac{4}{7}$."
+        "en": "Calculate $\\frac{1}{2} \\cdot \\frac{4}{7}$.",
+        "tr": "Hesaplayın: $\\frac{1}{2} \\cdot \\frac{4}{7}$",
+        "es": "Calcula $\\frac{1}{2} \\cdot \\frac{4}{7}$."
       },
       "mistakes": [
         {
@@ -812,7 +898,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -822,7 +910,9 @@
       "answer_type": "integer",
       "text": {
         "de": "Berechne $3x + 2$ für $x = 5$.",
-        "en": "Calculate $3x + 2$ for $x = 5$."
+        "en": "Calculate $3x + 2$ for $x = 5$.",
+        "tr": "$x = 5$ için $3x + 2$ değerini hesaplayın.",
+        "es": "Calcula $3x + 2$ para $x = 5$."
       },
       "mistakes": [
         {
@@ -832,7 +922,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -842,7 +934,9 @@
       "answer_type": "integer",
       "text": {
         "de": "Berechne $2(x + 3)$ für $x = 4$.",
-        "en": "Calculate $2(x + 3)$ for $x = 4$."
+        "en": "Calculate $2(x + 3)$ for $x = 4$.",
+        "tr": "$x = 4$ için $2(x + 3)$ değerini hesaplayın.",
+        "es": "Calcula $2(x + 3)$ para $x = 4$."
       },
       "mistakes": [
         {
@@ -852,7 +946,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -862,7 +958,9 @@
       "answer_type": "integer",
       "text": {
         "de": "Welche Zahl gehört in das Kästchen? $4a + 3a - a = \\square \\cdot a$",
-        "en": "Which number goes in the box? $4a + 3a - a = \\square \\cdot a$"
+        "en": "Which number goes in the box? $4a + 3a - a = \\square \\cdot a$",
+        "tr": "Kutunun içine hangi sayı gelir? $4a + 3a - a = \\square \\cdot a$",
+        "es": "¿Qué número va en el cuadro? $4a + 3a - a = \\square \\cdot a$"
       },
       "mistakes": [
         {
@@ -872,7 +970,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -1054,11 +1154,15 @@
       "answer_type": "integer",
       "text": {
         "de": "Welche Zahl gehört in das Kästchen? $\\frac{1}{x} + \\frac{1}{x+1} = \\frac{\\square x + 1}{x(x+1)}$",
-        "en": "Which number goes in the box? $\\frac{1}{x} + \\frac{1}{x+1} = \\frac{\\square x + 1}{x(x+1)}$"
+        "en": "Which number goes in the box? $\\frac{1}{x} + \\frac{1}{x+1} = \\frac{\\square x + 1}{x(x+1)}$",
+        "tr": "Kutunun içine hangi sayı gelir? $\\frac{1}{x} + \\frac{1}{x+1} = \\frac{\\square x + 1}{x(x+1)}$",
+        "es": "¿Qué número va en el recuadro? $\\frac{1}{x} + \\frac{1}{x+1} = \\frac{\\square x + 1}{x(x+1)}$"
       },
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -1068,11 +1172,15 @@
       "answer_type": "integer",
       "text": {
         "de": "Welche Zahl gehört in das Kästchen? $\\frac{x}{2} + \\frac{x}{3} = \\frac{\\square x}{6}$",
-        "en": "Which number goes in the box? $\\frac{x}{2} + \\frac{x}{3} = \\frac{\\square x}{6}$"
+        "en": "Which number goes in the box? $\\frac{x}{2} + \\frac{x}{3} = \\frac{\\square x}{6}$",
+        "tr": "Kutunun içine hangi sayı gelir? $\\frac{x}{2} + \\frac{x}{3} = \\frac{\\square x}{6}$",
+        "es": "¿Qué número va en el recuadro? $\\frac{x}{2} + \\frac{x}{3} = \\frac{\\square x}{6}$"
       },
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -1082,7 +1190,9 @@
       "answer_type": "integer",
       "text": {
         "de": "Welche Zahl gehört in das Kästchen? $\\frac{3}{x} - \\frac{1}{2x} = \\frac{\\square}{2x}$",
-        "en": "Which number goes in the box? $\\frac{3}{x} - \\frac{1}{2x} = \\frac{\\square}{2x}$"
+        "en": "Which number goes in the box? $\\frac{3}{x} - \\frac{1}{2x} = \\frac{\\square}{2x}$",
+        "tr": "Kutunun içine hangi sayı gelir? $\\frac{3}{x} - \\frac{1}{2x} = \\frac{\\square}{2x}$",
+        "es": "¿Qué número va en la casilla? $\\frac{3}{x} - \\frac{1}{2x} = \\frac{\\square}{2x}$"
       },
       "mistakes": [
         {
@@ -1092,7 +1202,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -1102,7 +1214,9 @@
       "answer_type": "integer",
       "text": {
         "de": "Gegeben ist $f(x) = 2x + 3$. Berechne $f(4)$.",
-        "en": "Let $f(x) = 2x + 3$. Calculate $f(4)$."
+        "en": "Let $f(x) = 2x + 3$. Calculate $f(4)$.",
+        "tr": "$f(x) = 2x + 3$ olsun. $f(4)$ değerini hesaplayın.",
+        "es": "Sea $f(x) = 2x + 3$. Calcula $f(4)$."
       },
       "mistakes": [
         {
@@ -1112,7 +1226,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -1122,7 +1238,9 @@
       "answer_type": "integer",
       "text": {
         "de": "Gegeben ist $f(x) = 5 - x$. Berechne $f(-2)$.",
-        "en": "Let $f(x) = 5 - x$. Calculate $f(-2)$."
+        "en": "Let $f(x) = 5 - x$. Calculate $f(-2)$.",
+        "tr": "$f(x) = 5 - x$ olsun. $f(-2)$ değerini hesaplayın.",
+        "es": "Sea $f(x) = 5 - x$. Calcula $f(-2)$."
       },
       "mistakes": [
         {
@@ -1132,7 +1250,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -1142,7 +1262,9 @@
       "answer_type": "integer",
       "text": {
         "de": "Gegeben ist $f(x) = 3x - 4$. Berechne $f(0)$.",
-        "en": "Let $f(x) = 3x - 4$. Calculate $f(0)$."
+        "en": "Let $f(x) = 3x - 4$. Calculate $f(0)$.",
+        "tr": "$f(x) = 3x - 4$ olsun. $f(0)$ değerini hesaplayın.",
+        "es": "Sea $f(x) = 3x - 4$. Calcula $f(0)$."
       },
       "mistakes": [
         {
@@ -1152,7 +1274,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -1162,14 +1286,18 @@
       "answer_type": "integer",
       "text": {
         "de": "Die Tangente an den Graphen von $f$ an der Stelle $x = 2$ hat die Gleichung $y = 3x - 1$. Wie groß ist $f'(2)$?",
-        "en": "The tangent to the graph of $f$ at $x = 2$ has the equation $y = 3x - 1$. What is $f'(2)$?"
+        "en": "The tangent to the graph of $f$ at $x = 2$ has the equation $y = 3x - 1$. What is $f'(2)$?",
+        "tr": "$f$ fonksiyonunun grafiğinin $x = 2$ noktasındaki teğeti $y = 3x - 1$ denklemine sahiptir. $f'(2)$ kaçtır?",
+        "es": "La tangente a la gráfica de $f$ en $x = 2$ tiene la ecuación $y = 3x - 1$. ¿Cuál es $f'(2)$?"
       },
       "key_terms": [
         {
           "id": "tangent",
           "text": {
             "de": "Tangente",
-            "en": "tangent"
+            "en": "tangent",
+            "tr": "teğet",
+            "es": "tangente"
           }
         }
       ],
@@ -1181,7 +1309,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -1191,14 +1321,18 @@
       "answer_type": "integer",
       "text": {
         "de": "Die Funktion $f(x) = 5x + 2$ hat überall dieselbe Steigung. Wie groß ist $f'(x)$?",
-        "en": "The function $f(x) = 5x + 2$ has the same slope everywhere. What is $f'(x)$?"
+        "en": "The function $f(x) = 5x + 2$ has the same slope everywhere. What is $f'(x)$?",
+        "tr": "$f(x) = 5x + 2$ fonksiyonunun her yerde aynı eğimi vardır. $f'(x)$ nedir?",
+        "es": "La función $f(x) = 5x + 2$ tiene la misma pendiente en todas partes. ¿Cuál es $f'(x)$?"
       },
       "key_terms": [
         {
           "id": "slope",
           "text": {
             "de": "Steigung",
-            "en": "slope"
+            "en": "slope",
+            "tr": "eğim",
+            "es": "pendiente"
           }
         }
       ],
@@ -1210,7 +1344,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -1220,14 +1356,18 @@
       "answer_type": "integer",
       "text": {
         "de": "Berechne die mittlere Steigung von $f(x) = 4x + 1$ zwischen $x = 1$ und $x = 3$, also $\\frac{f(3) - f(1)}{3 - 1}$.",
-        "en": "Calculate the average slope of $f(x) = 4x + 1$ between $x = 1$ and $x = 3$, that is $\\frac{f(3) - f(1)}{3 - 1}$."
+        "en": "Calculate the average slope of $f(x) = 4x + 1$ between $x = 1$ and $x = 3$, that is $\\frac{f(3) - f(1)}{3 - 1}$.",
+        "tr": "$f(x) = 4x + 1$ fonksiyonunun $x = 1$ ile $x = 3$ arasındaki ortalama eğimini hesaplayın, yani $\\frac{f(3) - f(1)}{3 - 1}$.",
+        "es": "Calcula la pendiente media de $f(x) = 4x + 1$ entre $x = 1$ y $x = 3$, es decir, $\\frac{f(3) - f(1)}{3 - 1}$."
       },
       "key_terms": [
         {
           "id": "slope",
           "text": {
             "de": "Steigung",
-            "en": "slope"
+            "en": "slope",
+            "tr": "eğim",
+            "es": "pendiente"
           }
         }
       ],
@@ -1239,7 +1379,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -1249,7 +1391,9 @@
       "answer_type": "integer",
       "text": {
         "de": "Gegeben ist $f(x) = x^3$. Berechne $f'(2)$.",
-        "en": "Let $f(x) = x^3$. Calculate $f'(2)$."
+        "en": "Let $f(x) = x^3$. Calculate $f'(2)$.",
+        "tr": "$f(x) = x^3$ olsun. $f'(2)$ değerini hesaplayın.",
+        "es": "Sea $f(x) = x^3$. Calcula $f'(2)$."
       },
       "mistakes": [
         {
@@ -1259,7 +1403,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -1269,7 +1415,9 @@
       "answer_type": "integer",
       "text": {
         "de": "Gegeben ist $f(x) = 4x^2$. Berechne $f'(3)$.",
-        "en": "Let $f(x) = 4x^2$. Calculate $f'(3)$."
+        "en": "Let $f(x) = 4x^2$. Calculate $f'(3)$.",
+        "tr": "$f(x) = 4x^2$ olsun. $f'(3)$ değerini hesaplayın.",
+        "es": "Sea $f(x) = 4x^2$. Calcula $f'(3)$."
       },
       "mistakes": [
         {
@@ -1279,7 +1427,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -1289,7 +1439,9 @@
       "answer_type": "fraction",
       "text": {
         "de": "Gegeben ist $f(x) = \\frac{1}{x}$. Berechne $f'(2)$.",
-        "en": "Let $f(x) = \\frac{1}{x}$. Calculate $f'(2)$."
+        "en": "Let $f(x) = \\frac{1}{x}$. Calculate $f'(2)$.",
+        "tr": "$f(x) = \\frac{1}{x}$ olsun. $f'(2)$ değerini hesaplayın.",
+        "es": "Sea $f(x) = \\frac{1}{x}$. Calcula $f'(2)$."
       },
       "mistakes": [
         {
@@ -1299,7 +1451,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -1309,7 +1463,9 @@
       "answer_type": "integer",
       "text": {
         "de": "Es gilt $g'(2) = 3$ und $h'(2) = 5$. Es ist $f(x) = g(x) + h(x)$. Berechne $f'(2)$.",
-        "en": "Suppose $g'(2) = 3$ and $h'(2) = 5$. Let $f(x) = g(x) + h(x)$. Calculate $f'(2)$."
+        "en": "Suppose $g'(2) = 3$ and $h'(2) = 5$. Let $f(x) = g(x) + h(x)$. Calculate $f'(2)$.",
+        "tr": "$g'(2) = 3$ ve $h'(2) = 5$ olsun. $f(x) = g(x) + h(x)$ olsun. $f'(2)$ değerini hesaplayın.",
+        "es": "Supongamos que $g'(2) = 3$ y $h'(2) = 5$. Sea $f(x) = g(x) + h(x)$. Calcula $f'(2)$."
       },
       "mistakes": [
         {
@@ -1319,7 +1475,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -1329,7 +1487,9 @@
       "answer_type": "integer",
       "text": {
         "de": "Es gilt $g'(1) = 4$ und $h'(1) = -1$. Es ist $f(x) = g(x) - h(x)$. Berechne $f'(1)$.",
-        "en": "Suppose $g'(1) = 4$ and $h'(1) = -1$. Let $f(x) = g(x) - h(x)$. Calculate $f'(1)$."
+        "en": "Suppose $g'(1) = 4$ and $h'(1) = -1$. Let $f(x) = g(x) - h(x)$. Calculate $f'(1)$.",
+        "tr": "$g'(1) = 4$ ve $h'(1) = -1$ olsun. $f(x) = g(x) - h(x)$ olsun. $f'(1)$ değerini hesaplayın.",
+        "es": "Supón que $g'(1) = 4$ y $h'(1) = -1$. Sea $f(x) = g(x) - h(x)$. Calcula $f'(1)$."
       },
       "mistakes": [
         {
@@ -1339,7 +1499,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -1349,7 +1511,9 @@
       "answer_type": "integer",
       "text": {
         "de": "Es gilt $g'(0) = 2$. Es ist $f(x) = g(x) + 7x$. Berechne $f'(0)$.",
-        "en": "Suppose $g'(0) = 2$. Let $f(x) = g(x) + 7x$. Calculate $f'(0)$."
+        "en": "Suppose $g'(0) = 2$. Let $f(x) = g(x) + 7x$. Calculate $f'(0)$.",
+        "tr": "$g'(0) = 2$ olduğunu varsayalım. $f(x) = g(x) + 7x$ olsun. $f'(0)$ değerini hesaplayın.",
+        "es": "Supongamos que $g'(0) = 2$. Sea $f(x) = g(x) + 7x$. Calcula $f'(0)$."
       },
       "mistakes": [
         {
@@ -1359,7 +1523,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -1369,7 +1535,9 @@
       "answer_type": "integer",
       "text": {
         "de": "Es gilt $u(2) = 3$, $u'(2) = 1$, $v(2) = 4$ und $v'(2) = 5$. Es ist $f(x) = u(x) \\cdot v(x)$. Berechne $f'(2)$.",
-        "en": "Suppose $u(2) = 3$, $u'(2) = 1$, $v(2) = 4$ and $v'(2) = 5$. Let $f(x) = u(x) \\cdot v(x)$. Calculate $f'(2)$."
+        "en": "Suppose $u(2) = 3$, $u'(2) = 1$, $v(2) = 4$ and $v'(2) = 5$. Let $f(x) = u(x) \\cdot v(x)$. Calculate $f'(2)$.",
+        "tr": "$u(2) = 3$, $u'(2) = 1$, $v(2) = 4$ ve $v'(2) = 5$ olsun. $f(x) = u(x) \\cdot v(x)$ olsun. $f'(2)$ değerini hesaplayın.",
+        "es": "Supón que $u(2) = 3$, $u'(2) = 1$, $v(2) = 4$ y $v'(2) = 5$. Sea $f(x) = u(x) \\cdot v(x)$. Calcula $f'(2)$."
       },
       "mistakes": [
         {
@@ -1379,7 +1547,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -1389,7 +1559,9 @@
       "answer_type": "integer",
       "text": {
         "de": "Es gilt $u(1) = 2$, $u'(1) = 3$, $v(1) = 5$ und $v'(1) = -1$. Es ist $f(x) = u(x) \\cdot v(x)$. Berechne $f'(1)$.",
-        "en": "Suppose $u(1) = 2$, $u'(1) = 3$, $v(1) = 5$ and $v'(1) = -1$. Let $f(x) = u(x) \\cdot v(x)$. Calculate $f'(1)$."
+        "en": "Suppose $u(1) = 2$, $u'(1) = 3$, $v(1) = 5$ and $v'(1) = -1$. Let $f(x) = u(x) \\cdot v(x)$. Calculate $f'(1)$.",
+        "tr": "$u(1) = 2$, $u'(1) = 3$, $v(1) = 5$ ve $v'(1) = -1$ olsun. $f(x) = u(x) \\cdot v(x)$ olsun. $f'(1)$ değerini hesaplayın.",
+        "es": "Supongamos que $u(1) = 2$, $u'(1) = 3$, $v(1) = 5$ y $v'(1) = -1$. Sea $f(x) = u(x) \\cdot v(x)$. Calcula $f'(1)$."
       },
       "mistakes": [
         {
@@ -1399,7 +1571,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -1409,7 +1583,9 @@
       "answer_type": "integer",
       "text": {
         "de": "Gegeben ist $f(x) = x \\cdot (x + 1)$. Berechne $f'(3)$ mit der Produktregel.",
-        "en": "Let $f(x) = x \\cdot (x + 1)$. Calculate $f'(3)$ with the product rule."
+        "en": "Let $f(x) = x \\cdot (x + 1)$. Calculate $f'(3)$ with the product rule.",
+        "tr": "$f(x) = x \\cdot (x + 1)$ olsun. Çarpım kuralını kullanarak $f'(3)$ değerini hesaplayın.",
+        "es": "Sea $f(x) = x \\cdot (x + 1)$. Calcula $f'(3)$ usando la regla del producto."
       },
       "mistakes": [
         {
@@ -1419,7 +1595,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -1429,7 +1607,9 @@
       "answer_type": "integer",
       "text": {
         "de": "Es gilt $u(1) = 2$, $u'(1) = 3$, $v(1) = 1$ und $v'(1) = 4$. Es ist $f(x) = \\frac{u(x)}{v(x)}$. Berechne $f'(1)$.",
-        "en": "Suppose $u(1) = 2$, $u'(1) = 3$, $v(1) = 1$ and $v'(1) = 4$. Let $f(x) = \\frac{u(x)}{v(x)}$. Calculate $f'(1)$."
+        "en": "Suppose $u(1) = 2$, $u'(1) = 3$, $v(1) = 1$ and $v'(1) = 4$. Let $f(x) = \\frac{u(x)}{v(x)}$. Calculate $f'(1)$.",
+        "tr": "$u(1) = 2$, $u'(1) = 3$, $v(1) = 1$ ve $v'(1) = 4$ olsun. $f(x) = \\frac{u(x)}{v(x)}$ fonksiyonu veriliyor. $f'(1)$ değerini hesaplayın.",
+        "es": "Supongamos que $u(1) = 2$, $u'(1) = 3$, $v(1) = 1$ y $v'(1) = 4$. Sea $f(x) = \\frac{u(x)}{v(x)}$. Calcula $f'(1)$."
       },
       "mistakes": [
         {
@@ -1443,7 +1623,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -1453,7 +1635,9 @@
       "answer_type": "fraction",
       "text": {
         "de": "Gegeben ist $f(x) = \\frac{x}{x+1}$. Berechne $f'(1)$.",
-        "en": "Let $f(x) = \\frac{x}{x+1}$. Calculate $f'(1)$."
+        "en": "Let $f(x) = \\frac{x}{x+1}$. Calculate $f'(1)$.",
+        "tr": "$f(x) = \\frac{x}{x+1}$ olsun. $f'(1)$ değerini hesaplayın.",
+        "es": "Sea $f(x) = \\frac{x}{x+1}$. Calcula $f'(1)$."
       },
       "mistakes": [
         {
@@ -1467,7 +1651,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -1477,7 +1663,9 @@
       "answer_type": "fraction",
       "text": {
         "de": "Gegeben ist $f(x) = \\frac{x+2}{x}$. Berechne $f'(2)$.",
-        "en": "Let $f(x) = \\frac{x+2}{x}$. Calculate $f'(2)$."
+        "en": "Let $f(x) = \\frac{x+2}{x}$. Calculate $f'(2)$.",
+        "tr": "$f(x) = \\frac{x+2}{x}$ olsun. $f'(2)$ değerini hesaplayın.",
+        "es": "Sea $f(x) = \\frac{x+2}{x}$. Calcula $f'(2)$."
       },
       "mistakes": [
         {
@@ -1487,7 +1675,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -1497,7 +1687,9 @@
       "answer_type": "fraction",
       "text": {
         "de": "Berechne $\\frac{1}{2} + \\frac{1}{5}$.",
-        "en": "Calculate $\\frac{1}{2} + \\frac{1}{5}$."
+        "en": "Calculate $\\frac{1}{2} + \\frac{1}{5}$.",
+        "tr": "Hesaplayın: $\\frac{1}{2} + \\frac{1}{5}$",
+        "es": "Calcula $\\frac{1}{2} + \\frac{1}{5}$."
       },
       "mistakes": [
         {
@@ -1507,7 +1699,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -1517,7 +1711,9 @@
       "answer_type": "fraction",
       "text": {
         "de": "Berechne $\\frac{2}{3} + \\frac{1}{6}$.",
-        "en": "Calculate $\\frac{2}{3} + \\frac{1}{6}$."
+        "en": "Calculate $\\frac{2}{3} + \\frac{1}{6}$.",
+        "tr": "Hesaplayın: $\\frac{2}{3} + \\frac{1}{6}$",
+        "es": "Calcula $\\frac{2}{3} + \\frac{1}{6}$."
       },
       "mistakes": [
         {
@@ -1527,7 +1723,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -1537,7 +1735,9 @@
       "answer_type": "integer",
       "text": {
         "de": "Welche Zahl gehört in das Kästchen? $\\frac{1}{x} + \\frac{1}{2x} = \\frac{\\square}{2x}$",
-        "en": "Which number goes in the box? $\\frac{1}{x} + \\frac{1}{2x} = \\frac{\\square}{2x}$"
+        "en": "Which number goes in the box? $\\frac{1}{x} + \\frac{1}{2x} = \\frac{\\square}{2x}$",
+        "tr": "Kutunun içine hangi sayı gelir? $\\frac{1}{x} + \\frac{1}{2x} = \\frac{\\square}{2x}$",
+        "es": "¿Qué número va en el cuadro? $\\frac{1}{x} + \\frac{1}{2x} = \\frac{\\square}{2x}$"
       },
       "mistakes": [
         {
@@ -1547,7 +1747,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -1557,11 +1759,15 @@
       "answer_type": "integer",
       "text": {
         "de": "Welche Zahl gehört in das Kästchen? $\\frac{2}{x} + \\frac{1}{x-1} = \\frac{\\square x - 2}{x(x-1)}$",
-        "en": "Which number goes in the box? $\\frac{2}{x} + \\frac{1}{x-1} = \\frac{\\square x - 2}{x(x-1)}$"
+        "en": "Which number goes in the box? $\\frac{2}{x} + \\frac{1}{x-1} = \\frac{\\square x - 2}{x(x-1)}$",
+        "tr": "Kutuya hangi sayı gelmelidir? $\\frac{2}{x} + \\frac{1}{x-1} = \\frac{\\square x - 2}{x(x-1)}$",
+        "es": "¿Qué número va en el cuadro? $\\frac{2}{x} + \\frac{1}{x-1} = \\frac{\\square x - 2}{x(x-1)}$"
       },
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -1571,7 +1777,9 @@
       "answer_type": "fraction",
       "text": {
         "de": "Gegeben ist $f(x) = \\frac{1}{x} + \\frac{1}{x+1}$. Berechne $f'(1)$.",
-        "en": "Let $f(x) = \\frac{1}{x} + \\frac{1}{x+1}$. Calculate $f'(1)$."
+        "en": "Let $f(x) = \\frac{1}{x} + \\frac{1}{x+1}$. Calculate $f'(1)$.",
+        "tr": "$f(x) = \\frac{1}{x} + \\frac{1}{x+1}$ olsun. $f'(1)$ değerini hesaplayın.",
+        "es": "Sea $f(x) = \\frac{1}{x} + \\frac{1}{x+1}$. Calcula $f'(1)$."
       },
       "mistakes": [
         {
@@ -1581,7 +1789,9 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     },
     {
@@ -1591,7 +1801,9 @@
       "answer_type": "fraction",
       "text": {
         "de": "Gegeben ist $f(x) = \\frac{x}{x+1} + \\frac{x}{x+2}$. Berechne $f'(1)$.",
-        "en": "Let $f(x) = \\frac{x}{x+1} + \\frac{x}{x+2}$. Calculate $f'(1)$."
+        "en": "Let $f(x) = \\frac{x}{x+1} + \\frac{x}{x+2}$. Calculate $f'(1)$.",
+        "tr": "$f(x) = \\frac{x}{x+1} + \\frac{x}{x+2}$ olsun. $f'(1)$ değerini hesaplayın.",
+        "es": "Sea $f(x) = \\frac{x}{x+1} + \\frac{x}{x+2}$. Calcula $f'(1)$."
       },
       "mistakes": [
         {
@@ -1601,7 +1813,276 @@
       ],
       "translation_status": {
         "de": "machine",
-        "en": "machine"
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
+      }
+    },
+    {
+      "id": "frac_div_g1",
+      "concept": "frac_div",
+      "answer": "4",
+      "answer_type": "integer",
+      "text": {
+        "de": "Berechne $\\frac{2}{3} \\div \\frac{1}{6}$.",
+        "en": "Calculate $\\frac{2}{3} \\div \\frac{1}{6}$.",
+        "tr": "$\\frac{2}{3} \\div \\frac{1}{6}$ işlemini hesaplayın.",
+        "es": "Calcula $\\frac{2}{3} \\div \\frac{1}{6}$."
+      },
+      "mistakes": [
+        {
+          "answer": "1/9",
+          "misconception": "divide_tops_and_bottoms"
+        },
+        {
+          "answer": "1/4",
+          "misconception": "multiply_by_divisor_not_reciprocal"
+        },
+        {
+          "answer": "3",
+          "misconception": "forgets_to_flip_divisor_fraction"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
+      }
+    },
+    {
+      "id": "frac_div_g2",
+      "concept": "frac_div",
+      "answer": "6",
+      "answer_type": "integer",
+      "text": {
+        "de": "Ein Gartenbeet ist $\\frac{3}{4}$ Meter lang. Jede Pflanze braucht $\\frac{1}{8}$ Meter Platz. Wie viele Pflanzen passen entlang des Beets? Berechne $\\frac{3}{4} \\div \\frac{1}{8}$.",
+        "en": "A garden bed is $\\frac{3}{4}$ metre long. Each plant needs $\\frac{1}{8}$ metre of space. How many plants fit along the bed? Calculate $\\frac{3}{4} \\div \\frac{1}{8}$.",
+        "tr": "Bir bahçe yatağı $\\frac{3}{4}$ metre uzunluğundadır. Her bitki $\\frac{1}{8}$ metre yer ister. Yatağın boyunca kaç bitki sığar? $\\frac{3}{4} \\div \\frac{1}{8}$ işlemini hesapla.",
+        "es": "Un parterre de jardín mide $\\frac{3}{4}$ metros de largo. Cada planta necesita $\\frac{1}{8}$ de metro de espacio. ¿Cuántas plantas caben a lo largo del parterre? Calcula $\\frac{3}{4} \\div \\frac{1}{8}$."
+      },
+      "mistakes": [
+        {
+          "answer": "3/32",
+          "misconception": "multiply_by_divisor_not_reciprocal"
+        },
+        {
+          "answer": "3/2",
+          "misconception": "divide_tops_and_bottoms"
+        },
+        {
+          "answer": "2/3",
+          "misconception": "inverts_dividend_instead"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
+      }
+    },
+    {
+      "id": "frac_div_g3",
+      "concept": "frac_div",
+      "answer": "15/4",
+      "answer_type": "fraction",
+      "text": {
+        "de": "Berechne $\\frac{5}{6} \\div \\frac{2}{9}$.",
+        "en": "Calculate $\\frac{5}{6} \\div \\frac{2}{9}$.",
+        "tr": "$\\frac{5}{6} \\div \\frac{2}{9}$ işlemini hesapla.",
+        "es": "Calcula $\\frac{5}{6} \\div \\frac{2}{9}$."
+      },
+      "mistakes": [
+        {
+          "answer": "5/12",
+          "misconception": "multiply_instead_of_divide"
+        },
+        {
+          "answer": "10/54",
+          "misconception": "divide_tops_and_bottoms"
+        },
+        {
+          "answer": "15/8",
+          "misconception": "invert_wrong_fraction"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
+      }
+    },
+    {
+      "id": "lin_eq_g1",
+      "concept": "lin_eq",
+      "answer": "5",
+      "answer_type": "integer",
+      "text": {
+        "de": "Löse nach $x$ auf: $3x + 5 = 20$.",
+        "en": "Solve for $x$: $3x + 5 = 20$.",
+        "tr": "$x$ için çöz: $3x + 5 = 20$.",
+        "es": "Resuelve para $x$: $3x + 5 = 20$."
+      },
+      "mistakes": [
+        {
+          "answer": "25/3",
+          "misconception": "subtracts_wrong_side_adds"
+        },
+        {
+          "answer": "15",
+          "misconception": "forgets_to_divide_by_coefficient"
+        },
+        {
+          "answer": "-5",
+          "misconception": "sign_error_when_moving_term"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
+      }
+    },
+    {
+      "id": "lin_eq_g2",
+      "concept": "lin_eq",
+      "answer": "32",
+      "answer_type": "integer",
+      "text": {
+        "de": "Löse nach $y$ auf: $\\frac{y}{4} - 3 = 5$.",
+        "en": "Solve for $y$: $\\frac{y}{4} - 3 = 5$.",
+        "tr": "$y$ için çözün: $\\frac{y}{4} - 3 = 5$.",
+        "es": "Resuelve para $y$: $\\frac{y}{4} - 3 = 5$."
+      },
+      "mistakes": [
+        {
+          "answer": "2",
+          "misconception": "subtracts_instead_of_adding_constant"
+        },
+        {
+          "answer": "8",
+          "misconception": "divides_instead_of_multiplying_by_denominator"
+        },
+        {
+          "answer": "-32",
+          "misconception": "sign_error_when_moving_term"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
+      }
+    },
+    {
+      "id": "func_linear_g1",
+      "concept": "func_linear",
+      "answer": "14",
+      "answer_type": "integer",
+      "text": {
+        "de": "Die Funktion $f(x) = 3x + 2$ ist linear. Was ist $f(4)$?",
+        "en": "The function $f(x) = 3x + 2$ is linear. What is $f(4)$?",
+        "tr": "$f(x) = 3x + 2$ fonksiyonu doğrusaldır. $f(4)$ kaçtır?",
+        "es": "La función $f(x) = 3x + 2$ es lineal. ¿Cuánto vale $f(4)$?"
+      },
+      "mistakes": [
+        {
+          "answer": "20",
+          "misconception": "multiplies_then_ignores_intercept"
+        },
+        {
+          "answer": "12",
+          "misconception": "forgets_to_add_intercept"
+        },
+        {
+          "answer": "10",
+          "misconception": "adds_x_instead_of_multiplying"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
+      }
+    },
+    {
+      "id": "func_linear_g2",
+      "concept": "func_linear",
+      "answer": "2",
+      "answer_type": "integer",
+      "text": {
+        "de": "Eine Gerade verläuft durch die Punkte $(0, 5)$ und $(2, 9)$. Wie groß ist ihre Steigung?",
+        "en": "A straight line passes through the points $(0, 5)$ and $(2, 9)$. What is its slope?",
+        "tr": "Bir doğru $(0, 5)$ ve $(2, 9)$ noktalarından geçiyor. Bu doğrunun eğimi nedir?",
+        "es": "Una recta pasa por los puntos $(0, 5)$ y $(2, 9)$. ¿Cuál es su pendiente?"
+      },
+      "key_terms": [
+        {
+          "id": "slope",
+          "text": {
+            "de": "Steigung",
+            "en": "slope",
+            "tr": "eğim",
+            "es": "pendiente"
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "answer": "4",
+          "misconception": "divides_wrong_way_rise_over_run"
+        },
+        {
+          "answer": "7",
+          "misconception": "adds_coordinates_instead_of_differences"
+        },
+        {
+          "answer": "5",
+          "misconception": "confuses_slope_with_y_intercept"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
+      }
+    },
+    {
+      "id": "func_linear_g3",
+      "concept": "func_linear",
+      "answer": "19",
+      "answer_type": "integer",
+      "text": {
+        "de": "Eine lineare Funktion hat $f(1) = 7$ und $f(3) = 13$. Berechne $f(5)$.",
+        "en": "A linear function has $f(1) = 7$ and $f(3) = 13$. Calculate $f(5)$.",
+        "tr": "Doğrusal bir fonksiyonda $f(1) = 7$ ve $f(3) = 13$ dir. $f(5)$ değerini hesapla.",
+        "es": "Una función lineal tiene $f(1) = 7$ y $f(3) = 13$. Calcula $f(5)$."
+      },
+      "mistakes": [
+        {
+          "answer": "18",
+          "misconception": "assumes_constant_increase_wrongly"
+        },
+        {
+          "answer": "20",
+          "misconception": "uses_wrong_slope_value"
+        },
+        {
+          "answer": "13",
+          "misconception": "repeats_previous_output_value"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
       }
     }
   ],
