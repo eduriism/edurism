@@ -1,0 +1,11 @@
+{
+  "app.name": "Edurism",
+  "app.tagline": "Descubre dónde se rompió, y si es la matemática o el idioma.",
+  "home.intro": "¿Te salió mal un ejercicio? Unas pocas preguntas cortas te muestran tu siguiente paso. Sin cuenta, no se guarda nada.",
+  "home.start": "Empezar",
+  "content.loading": "Cargando ejercicios…",
+  "content.error": "No se pudieron cargar los ejercicios. Vuelve a cargar la página.",
+  "notFound.title": "Página no encontrada",
+  "notFound.back": "Volver al inicio",
+  "nav.skipToContent": "Saltar al contenido"
+}

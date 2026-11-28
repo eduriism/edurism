@@ -1,0 +1,11 @@
+{
+  "app.name": "Edurism",
+  "app.tagline": "Finde heraus, wo es hakt – und ob es an der Mathe oder an der Sprache liegt.",
+  "home.intro": "Eine Aufgabe ging schief? Ein paar kurze Fragen zeigen dir deinen nächsten Schritt. Kein Konto, nichts wird gespeichert.",
+  "home.start": "Los geht's",
+  "content.loading": "Aufgaben werden geladen …",
+  "content.error": "Die Aufgaben konnten nicht geladen werden. Bitte lade die Seite neu.",
+  "notFound.title": "Seite nicht gefunden",
+  "notFound.back": "Zurück zum Anfang",
+  "nav.skipToContent": "Zum Inhalt springen"
+}

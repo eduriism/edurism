@@ -1,0 +1,11 @@
+{
+  "app.name": "Edurism",
+  "app.tagline": "Nerede takıldığını ve sorunun matematik mi yoksa dil mi olduğunu bul.",
+  "home.intro": "Bir alıştırmayı yanlış mı yaptın? Birkaç kısa soru sana bir sonraki adımını gösterir. Hesap yok, hiçbir şey kaydedilmez.",
+  "home.start": "Başla",
+  "content.loading": "Alıştırmalar yükleniyor…",
+  "content.error": "Alıştırmalar yüklenemedi. Lütfen sayfayı yenile.",
+  "notFound.title": "Sayfa bulunamadı",
+  "notFound.back": "Başa dön",
+  "nav.skipToContent": "İçeriğe geç"
+}
