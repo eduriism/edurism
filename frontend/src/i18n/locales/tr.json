@@ -1,5 +1,10 @@
 {
   "app.name": "Edurism",
+  "answer.hint": "Bir sayı yaz, örneğin 3, 0,5 veya 1/2.",
+  "answer.submit": "Kontrol et",
+  "answer.unreadable": "Bunu okuyamadım. Lütfen 3, 0,5 veya 1/2 gibi bir sayı yaz.",
+  "answer.empty": "Lütfen önce cevabını yaz.",
+  "answer.zeroDenominator": "Bunu okuyamadım: kesir çizgisinin altındaki sayı 0 olamaz.",
   "app.tagline": "Nerede takıldığını ve sorunun matematik mi yoksa dil mi olduğunu bul.",
   "home.intro": "Bir alıştırmayı yanlış mı yaptın? Birkaç kısa soru sana bir sonraki adımını gösterir. Hesap yok, hiçbir şey kaydedilmez.",
   "home.start": "Başla",

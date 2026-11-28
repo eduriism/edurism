@@ -1,5 +1,10 @@
 {
   "app.name": "Edurism",
+  "answer.hint": "Escribe un número, por ejemplo 3, 0,5 o 1/2.",
+  "answer.submit": "Comprobar",
+  "answer.unreadable": "No pude leer eso. Escribe un número como 3, 0,5 o 1/2.",
+  "answer.empty": "Primero escribe tu respuesta.",
+  "answer.zeroDenominator": "No pude leer eso: el número debajo de la línea no puede ser 0.",
   "app.tagline": "Descubre dónde se rompió, y si es la matemática o el idioma.",
   "home.intro": "¿Te salió mal un ejercicio? Unas pocas preguntas cortas te muestran tu siguiente paso. Sin cuenta, no se guarda nada.",
   "home.start": "Empezar",
