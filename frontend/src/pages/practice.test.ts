@@ -19,7 +19,7 @@ function lcg(seed: number): () => number {
 }
 
 describe('freshQuestion on the real content', () => {
-  it('never repeats the last asked question in the same language when another exists', () => {
+  it('never picks a question answered right, nor repeats the last ask when another fits', () => {
     let checked = 0;
     for (const entry of index.content.entries) {
       for (const think of ['tr', 'en', 'de']) {
@@ -46,10 +46,33 @@ describe('freshQuestion on the real content', () => {
           const shownLang = pick.inClass ? CLASS : repairLanguage(d, think, CLASS);
           const lastLang = last.ask.lang === 'class' ? CLASS : think;
           expect(pick.question.concept).toBe(d.root);
-          expect(
-            pick.question.id === last.ask.questionId && shownLang === lastLang,
-            `${entry.id} think=${think} seed=${seed}`,
-          ).toBe(false);
+          const where = `${entry.id} think=${think} seed=${seed}`;
+          const asked = answers.filter((x) => x.ask.questionId === pick.question.id);
+          // Contract 7c.1: unasked, else not asked in the class language, else answered wrong.
+          // Never a question that was only ever answered right.
+          if (asked.length > 0 && !pick.inClass) {
+            expect(
+              asked.some((x) => !x.correct),
+              where,
+            ).toBe(true);
+          }
+          // The last asked question again, in the same language, only when nothing else fits:
+          // no unasked question, none missing the class language, no other wrong one.
+          if (pick.question.id === last.ask.questionId && shownLang === lastLang) {
+            const qs = index.questionsByConcept.get(d.root) ?? [];
+            const others = qs.filter((q) => q.id !== last.ask.questionId);
+            const askedIds = new Set(answers.map((x) => x.ask.questionId));
+            const classIds = new Set(
+              answers.filter((x) => x.ask.lang === 'class').map((x) => x.ask.questionId),
+            );
+            const wrongIds = new Set(
+              answers.filter((x) => !x.correct).map((x) => x.ask.questionId),
+            );
+            expect(
+              others.some((q) => !askedIds.has(q.id) || !classIds.has(q.id) || wrongIds.has(q.id)),
+              where,
+            ).toBe(false);
+          }
           checked++;
         }
       }

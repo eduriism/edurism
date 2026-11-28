@@ -135,7 +135,7 @@
   "landing.map.description": "Birbirinin üzerine kurulan fikirlerin haritası. Sorun doğrusal denklemlerde ortaya çıktı; iz, px + q = r gibi daha basit denklemlerden ve değişkenlerden geçerek harfli ifadelere iner: sıradaki adımın.",
   "landing.how.title": "Nasıl çalışır",
   "landing.how.1.title": "Konunu seç",
-  "landing.how.1.body": "Konuyu ya da problemi kendi sözlerinle yaz. Edurism kapsadığı en yakın matematik konusunu önerir ya da henüz kapsamadığını açıkça söyler. Sonra düşündüğün dili ve dersinin dilini seç.",
+  "landing.how.1.body": "Düşündüğün dili ve dersinin dilini seç. Sonra konuyu ya da problemi kendi sözlerinle yaz: Edurism kapsadığı en yakın matematik konusunu önerir ya da henüz kapsamadığını açıkça söyler.",
   "landing.how.2.title": "Kısa soruları cevapla",
   "landing.how.2.body": "Genellikle 9 kadar, asla 12'den fazla değil; cevabı sayı olarak yazarsın. Her cevaptan sonra Edurism en çok bilgi veren soruyu seçer. Tek bir dikkatsizlik ya da şanslı bir tahmin sonucu tek başına belirlemez.",
   "landing.how.3.title": "Önce eksik konuyu öğren",
@@ -189,5 +189,7 @@
   "landing.map.gap": "İfadeler",
   "result.nameAuto": "Bu ad otomatik çevrildi.",
   "result.map.namesAuto": "Kavram adları: otomatik çevrildi",
-  "block.mathTable": "Tablo (yana kaydırılabilir)"
+  "block.mathTable": "Tablo (yana kaydırılabilir)",
+  "repair.languageNoteSplit": "Açıklama {statement}, alıştırma sorusu {question} gösteriliyor. Engel olan kelimeler ayrı bir sayfada.",
+  "onboarding.classLang.missing": "Lütfen dersinin dilini seç."
 }

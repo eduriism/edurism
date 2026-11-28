@@ -165,7 +165,11 @@ export function Result() {
             <span
               aria-hidden="true"
               className={`mt-1.5 inline-block size-7 shrink-0 rounded-full border-[7px] sm:mt-2.5 ${
-                d.outcome === 'language' ? 'border-coral' : 'border-lime'
+                unknown
+                  ? 'border-navy-tint'
+                  : d.outcome === 'language'
+                    ? 'border-coral'
+                    : 'border-lime'
               }`}
             />
             <span>{summary}</span>

@@ -87,8 +87,8 @@ export interface PracticePick {
  * The new practice question on `conceptId` for the gap step (contract 7c.1), in content order:
  * 1. one not asked at all during the diagnosis;
  * 2. else one not asked in the class language (shown in the class language);
- * 3. else one answered wrong (another asked question of the concept before the one just
- *    answered).
+ * 3. else one answered wrong, never one answered right (the one just answered only when it is
+ *    the only wrong one).
  * Within each step, a question other than the last one asked wins when there is one.
  * Undefined when there is none (then the gap step goes straight to the retry; a question is
  * never invented).
@@ -111,12 +111,17 @@ export function freshQuestion(
   if (notAsked) return { question: notAsked, inClass: false };
   const notInClass = list.find((q) => !askedInClass.has(q.id));
   if (notInClass) return { question: notInClass, inClass: true };
-  // Fallback 3: answered wrong, but not the question just answered while another one exists.
-  const answeredWrong =
-    list.find((q) => q.id !== lastId && wrong.has(q.id)) ??
-    list.find((q) => q.id !== lastId) ??
-    list.find((q) => wrong.has(q.id));
-  return answeredWrong ? { question: answeredWrong, inClass: false } : undefined;
+  // Fallback 3: answered wrong (never a question answered right). A wrong one other than the
+  // last asked wins; the last asked one only when it is the only wrong one, and then in the
+  // class language if it was last answered in the think language.
+  const otherWrong = list.find((q) => q.id !== lastId && wrong.has(q.id));
+  if (otherWrong) return { question: otherWrong, inClass: false };
+  const last = answers[answers.length - 1];
+  if (last && wrong.has(last.ask.questionId)) {
+    const question = all.find((q) => q.id === last.ask.questionId);
+    if (question) return { question, inClass: last.ask.lang === 'think' };
+  }
+  return undefined;
 }
 
 /**

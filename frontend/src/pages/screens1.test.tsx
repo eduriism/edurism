@@ -203,9 +203,7 @@ describe('screens part 1', () => {
     });
   });
 
-  it('skips the reflection and claims nothing when no question can be asked', async () => {
-    // The class picker only offers prepared languages; a stored session from elsewhere could
-    // still hold an unprepared one. French has no prepared text and translation is off.
+  it('clears a stored class language that has no prepared content; the learner picks again', async () => {
     window.sessionStorage.setItem(
       'edurism.session.v2',
       JSON.stringify({
@@ -220,20 +218,43 @@ describe('screens part 1', () => {
       }),
     );
     renderApp();
-    const area = (await screen.findByTestId('covered-topics')).querySelector(
-      '[data-topic="entry_area_rect"]',
-    );
+    const [, cls] = await screen.findAllByRole('combobox');
+    expect(cls).toHaveValue('');
+    const area = screen
+      .getByTestId('covered-topics')
+      .querySelector('[data-topic="entry_area_rect"]');
     if (!area) throw new Error('no area topic');
     fireEvent.click(area);
-    const next = document.querySelector('a[href="/diagnosis"]');
-    if (!next) throw new Error('no link');
-    fireEvent.click(next);
+    expect(screen.getByText('Please choose the language of your class.')).toBeInTheDocument();
+    expect(screen.getByTestId('path')).toHaveTextContent(/^\/start$/);
+  });
+
+  it('skips the reflection and claims nothing when no question could be asked', async () => {
+    // Only reachable from a stored session (the class picker offers prepared languages only).
+    window.sessionStorage.setItem(
+      'edurism.session.v2',
+      JSON.stringify({
+        thinkLang: 'fr',
+        classLang: 'fr',
+        entryId: 'entry_area_rect',
+        seed: 2026,
+        answers: [],
+        diagnosis: {
+          outcome: 'unknown',
+          root: null,
+          languageBarrier: false,
+          confidence: 0,
+          pLanguageBarrier: 0,
+          mastered: [],
+          blockingTermIds: [],
+          questionsAsked: 0,
+        },
+        reflection: null,
+        repairStep: 0,
+      }),
+    );
+    renderApp('/diagnosis');
     expect(await screen.findByText('result')).toBeInTheDocument();
     expect(screen.getByTestId('path')).toHaveTextContent('/result');
-    expect(JSON.parse(window.sessionStorage.getItem('edurism.session.v2') ?? '{}')).toMatchObject({
-      thinkLang: 'fr',
-      classLang: 'fr',
-      diagnosis: { outcome: 'unknown', questionsAsked: 0 },
-    });
   });
 });

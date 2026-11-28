@@ -135,7 +135,7 @@
   "landing.map.description": "A map of ideas that build on each other. The problem showed up in linear equations; the trail leads down through simpler equations like px + q = r and variables to expressions with letters: your next step.",
   "landing.how.title": "How it works",
   "landing.how.1.title": "Choose your topic",
-  "landing.how.1.body": "Type the topic or the problem in your own words. Edurism suggests the closest maths topic it covers, or says honestly that it doesn't cover it yet. Then choose the language you think in and the language of your class.",
+  "landing.how.1.body": "Choose the language you think in and the language of your class. Then type the topic or the problem in your own words: Edurism suggests the closest maths topic it covers, or says honestly that it doesn't cover it yet.",
   "landing.how.2.title": "Answer short questions",
   "landing.how.2.body": "Usually about 9, never more than 12, and you answer with a number. After each answer, Edurism picks the question that tells it the most. One slip or lucky guess doesn't decide the result on its own.",
   "landing.how.3.title": "Learn the missing idea first",
@@ -189,5 +189,7 @@
   "landing.map.gap": "Expressions",
   "result.nameAuto": "This name is auto-translated.",
   "result.map.namesAuto": "Concept names: auto-translated",
-  "block.mathTable": "Table (scrolls sideways)"
+  "block.mathTable": "Table (scrolls sideways)",
+  "repair.languageNoteSplit": "The description is shown in {statement}, the practice question in {question}. The words that got in the way are on a separate page.",
+  "onboarding.classLang.missing": "Please choose the language of your class."
 }

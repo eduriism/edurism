@@ -185,6 +185,8 @@ export function Repair() {
   const rootName = rootShown?.text ?? (d.root ? conceptName(index, d.root, uiLang).text : '');
   const repair = d.root ? index.repairs.get(d.root) : undefined;
   const practice = d.root ? freshQuestion(index, d.root, state.answers) : undefined;
+  // The practice question's language: the class language for fallback 2, else the repair one.
+  const practiceLang = practice?.inClass ? state.classLang : lang;
   const statementLangs = [thinkLang, state.classLang, 'en'];
   // The language the official statement is actually shown in (it falls back when missing).
   const shownLang =
@@ -206,7 +208,14 @@ export function Repair() {
       {rootShown?.auto ? <p className="-mt-2 text-sm text-slate">{t('translation.auto')}</p> : null}
       {showLanguageNote ? (
         <p className="flex flex-wrap items-center gap-4 rounded-2xl border-s-4 border-coral bg-white p-4 text-base text-navy">
-          <span>{t('repair.languageNote', { language: languageName(shownLang, uiLang) })}</span>
+          <span>
+            {practiceLang === shownLang
+              ? t('repair.languageNote', { language: languageName(shownLang, uiLang) })
+              : t('repair.languageNoteSplit', {
+                  statement: languageName(shownLang, uiLang),
+                  question: languageName(practiceLang, uiLang),
+                })}
+          </span>
           <Link to="/words" className={BTN_SECONDARY}>
             {t('repair.wordsLink')}
           </Link>

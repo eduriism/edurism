@@ -135,7 +135,7 @@
   "landing.map.description": "Un mapa de ideas que se apoyan unas en otras. El problema apareció en las ecuaciones lineales; el camino baja por ecuaciones más sencillas como px + q = r y por las variables hasta las expresiones con letras: tu siguiente paso.",
   "landing.how.title": "Cómo funciona",
   "landing.how.1.title": "Elige tu tema",
-  "landing.how.1.body": "Escribe el tema o el problema con tus propias palabras. Edurism sugiere el tema de matemáticas más cercano que cubre, o te dice con honestidad que todavía no lo cubre. Luego elige el idioma en el que piensas y el idioma de tu clase.",
+  "landing.how.1.body": "Elige el idioma en el que piensas y el idioma de tu clase. Luego escribe el tema o el problema con tus propias palabras: Edurism sugiere el tema de matemáticas más cercano que cubre, o te dice con honestidad que todavía no lo cubre.",
   "landing.how.2.title": "Responde preguntas cortas",
   "landing.how.2.body": "Normalmente unas 9, nunca más de 12, y respondes con un número. Después de cada respuesta, Edurism elige la pregunta que más le dice. Un despiste o un acierto por suerte no decide el resultado por sí solo.",
   "landing.how.3.title": "Aprende primero la idea que falta",
@@ -189,5 +189,7 @@
   "landing.map.gap": "Expresiones",
   "result.nameAuto": "Este nombre está traducido automáticamente.",
   "result.map.namesAuto": "Nombres de los conceptos: traducidos automáticamente",
-  "block.mathTable": "Tabla (se desplaza de lado)"
+  "block.mathTable": "Tabla (se desplaza de lado)",
+  "repair.languageNoteSplit": "La descripción se muestra en {statement} y la pregunta de práctica en {question}. Las palabras que fueron un obstáculo están en otra página.",
+  "onboarding.classLang.missing": "Elige el idioma de tu clase."
 }

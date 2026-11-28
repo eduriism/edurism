@@ -135,7 +135,7 @@
   "landing.map.description": "Eine Karte von Ideen, die aufeinander aufbauen. Das Problem zeigte sich bei linearen Gleichungen; der Weg führt über einfachere Gleichungen wie px + q = r und Variablen hinunter zu Termen mit Buchstaben: dein nächster Schritt.",
   "landing.how.title": "So funktioniert es",
   "landing.how.1.title": "Wähle dein Thema",
-  "landing.how.1.body": "Schreib das Thema oder das Problem in deinen eigenen Worten. Edurism schlägt das passendste Mathe-Thema vor, das es abdeckt, oder sagt ehrlich, dass es das noch nicht abdeckt. Dann wählst du die Sprache, in der du denkst, und die Sprache deines Unterrichts.",
+  "landing.how.1.body": "Wähle die Sprache, in der du denkst, und die Sprache deines Unterrichts. Dann schreib das Thema oder das Problem in deinen eigenen Worten: Edurism schlägt das passendste Mathe-Thema vor, das es abdeckt, oder sagt ehrlich, dass es das noch nicht abdeckt.",
   "landing.how.2.title": "Beantworte kurze Fragen",
   "landing.how.2.body": "Meist etwa 9, nie mehr als 12, und du antwortest mit einer Zahl. Nach jeder Antwort wählt Edurism die Frage, die am meisten verrät. Ein Flüchtigkeitsfehler oder ein Glückstreffer entscheidet nicht allein.",
   "landing.how.3.title": "Lerne zuerst die fehlende Idee",
@@ -189,5 +189,7 @@
   "landing.map.gap": "Terme",
   "result.nameAuto": "Dieser Name ist automatisch übersetzt.",
   "result.map.namesAuto": "Namen der Konzepte: automatisch übersetzt",
-  "block.mathTable": "Tabelle (seitlich scrollbar)"
+  "block.mathTable": "Tabelle (seitlich scrollbar)",
+  "repair.languageNoteSplit": "Die Beschreibung wird auf {statement} gezeigt, die Übungsfrage auf {question}. Die Wörter, die im Weg waren, stehen auf einer eigenen Seite.",
+  "onboarding.classLang.missing": "Bitte wähle die Sprache deines Unterrichts."
 }

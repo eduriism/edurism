@@ -44,7 +44,7 @@ export function Start() {
 
   const [problem, setProblemText] = useState(state.problemText ?? '');
   const [think, setThink] = useState<string | null>(state.thinkLang);
-  const [cls, setCls] = useState<string>(state.classLang);
+  const [cls, setCls] = useState<string | null>(state.classLang);
   const [submitted, setSubmitted] = useState(false);
   const [search, setSearch] = useState<Search>(null);
   const [topicNeedsLang, setTopicNeedsLang] = useState(false);
@@ -71,17 +71,21 @@ export function Start() {
   const topics = coveredEntries(index.content);
   // The class language: only languages the content is shipped in (no AI during a diagnosis).
   const classCodes = preparedLanguages(index.content);
+  // A stored class language without prepared content (e.g. from an older session) is cleared:
+  // the learner picks again.
+  const clsValue = cls !== null && classCodes.includes(cls) ? cls : null;
+  const classMissing = (submitted || topicNeedsLang) && clsValue === null;
   const titleLangs = [uiLang, think, cls];
   const thinkMissing = (submitted || topicNeedsLang) && think === null;
   const problemMissing = submitted && problem.trim() === '';
 
   function begin(entryId: string) {
-    if (think === null) {
+    if (think === null || clsValue === null) {
       setTopicNeedsLang(true);
       return;
     }
     const text = problem.trim();
-    session.setLanguages(think, cls);
+    session.setLanguages(think, clsValue);
     session.setProblem(text === '' ? null : text);
     session.chooseEntry(entryId);
     void navigate('/exercise');
@@ -178,11 +182,16 @@ export function Start() {
           placeholder={t('onboarding.lang.placeholder')}
           noResultsText={t('onboarding.lang.noResults')}
           uiLang={uiLang}
-          value={cls}
+          value={clsValue}
           pinned={PINNED}
           codes={classCodes}
           onChange={setCls}
         />
+        {classMissing ? (
+          <p role="alert" className="-mt-6 text-base text-coral-ink">
+            {t('onboarding.classLang.missing')}
+          </p>
+        ) : null}
 
         <div className="flex flex-col gap-2">
           <label htmlFor={`${ids}-problem`} className="text-lg font-semibold text-navy">
