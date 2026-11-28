@@ -20,8 +20,8 @@ Ask before writing down what they say. Use first names only, or none. No persona
 **Task B: the maths case (2 min)** *(v2: the Leo derivative route is gone)*
 - Class language: German. Language you think in: English. Topic: one of the three covered ones.
 - They answer wrong in both languages on purpose.
-- Expected outcome: a root concept on the map, language ruled out, then the retry.
-- Also search for a topic that isn't covered: expected "We don't cover this topic yet".
+- Expected outcome: a root concept on the map, language ruled out, the official standard and one practice question, then the retry.
+- Also type a topic that is covered in other words: expected a suggestion to confirm, never an automatic start. And one that isn't covered: expected "We don't cover this topic yet".
 
 **Task C, optional: be yourself**
 - Class language: German. Language you think in: their own.

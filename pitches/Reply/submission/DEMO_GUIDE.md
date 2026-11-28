@@ -7,7 +7,7 @@
 3. Choose a topic: conditional probability, solving linear equations or area of rectangles (or search for one). You see a problem from that topic, taken from an openly licensed source. Search for any other topic and Edurism tells you it doesn't cover it yet.
 4. Answer each question with a number or a fraction (`0.5`, `0,5`, `1/2` all work). Some questions come again in your own language.
 5. Before the result, say where you think it broke.
-6. See the result: the root gap on the map, or “it's the language” with the words to work on. Then retry the original exercise in the class language.
+6. See the result: the map (✓ answered right, ✗ answered wrong, grey not asked, the next step marked, a language badge where it was the language), and either “it's the language” with the words to work on, or the official standard for the gap concept and one practice question. Then retry the original exercise in the class language.
 
 ## Two outcomes to try
 
@@ -29,7 +29,7 @@ Demo mode with a fixed seed: [`?demo=1`, confirm].
 | Prepared languages (German, Turkish, Spanish; English is the source) | Functional; machine translations checked in code, not yet reviewed by people |
 | Other languages, translated on demand | [Functional / off: confirm]; labelled “auto-translated” |
 | Retry of the original exercise | Functional |
-| Repair paths | Not in v2 (planned, from curated material) |
+| Gap step for a maths root | Functional: the official standard statement and one practice question; no worked examples (planned, from curated material) |
 | Teacher view | Sample data only, labelled as such |
 | The students in the pitch videos | Scripted personas with a fixed seed |
 | The benchmark students | Simulated |

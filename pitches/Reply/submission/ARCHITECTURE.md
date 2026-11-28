@@ -46,7 +46,7 @@ Hosting: S3 + CloudFront (frontend); the API on Lambda + HTTP API, deployed by `
 
 ## Adaptation (Level 3 property)
 
-Every question depends on all previous answers: the engine asks the one with the highest expected information gain. The same failed exercise leads two students down different paths (video 1: a language verdict in [N] questions; video 2: a maths root and a repair path).
+Every question depends on all previous answers: the engine asks the one with the highest expected information gain. The same failed exercise leads two students down different paths (video 1: a language verdict in [N] questions; video 2: a maths root, the official standard and one practice question).
 
 ## Prompts overview
 
@@ -59,4 +59,4 @@ Every question depends on all previous answers: the engine asks the one with the
 
 ## Screenshots
 
-[Add: onboarding, a question in the class language, the same in the student's language, the language verdict, the maths result on the map, the repair path, the teacher view (sample data).]
+[Add: onboarding, a question in the class language, the same in the student's language, the language verdict, the maths result on the map, the gap step, the teacher view (sample data).]

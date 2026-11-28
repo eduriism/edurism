@@ -31,8 +31,8 @@ Challenge → action → feedback → reflection → progress:
 1. **Challenge:** the exercise the student failed.
 2. **Action:** the student answers short questions (numbers or fractions), one at a time. Some come again in their own language.
 3. **Reflection:** before the result, the student guesses where they think it broke.
-4. **Feedback:** the map of concepts lights up: the root gap, or “it's the language”, with the words that blocked them and their translation.
-5. **Progress:** the blocking words with their translation, or the root concept on the map; then the original exercise again, in the class language. *(Repair paths from curated material are planned; v2 has none.)*
+4. **Feedback:** the map of concepts, marked from the student's own answers (✓ answered right, ✗ answered wrong, grey not asked, a language badge where a question was wrong in English but right in their language), with the next step marked; or “it's the language”, with the words that blocked them and their translation.
+5. **Progress:** the blocking words with their translation, or, for a maths root, the official standard statement for that concept and one practice question from it; then the original exercise again, in the class language. *(Worked examples from curated material are planned; v2 has none.)*
 
 Two different learner paths, same exercise: wrong in English but right in Spanish → “it's the English”; wrong in both → a maths gap (an earlier concept on the map) and back to the exercise.
 
@@ -49,7 +49,7 @@ Edurism never answers a question for the student. It asks. The student solves ev
 ## Who's in, who's out
 
 - **In:** three topics (conditional probability, solving linear equations, area of rectangles); any language (German, Turkish and Spanish prepared in advance, others translated on demand, all machine translations, labelled); on a phone, no account, no personal data stored, works offline once loaded [confirm].
-- **Not yet:** students weak in both languages (the check can't separate them); two gaps at once (one per run); any other topic (the app says “We don't cover this topic yet”); repair paths (planned); dyscalculia, anxiety and visual impairment are not modelled.
+- **Not yet:** students weak in both languages (the check can't separate them); two gaps at once (one per run); any other topic (the app says “We don't cover this topic yet”); worked examples (planned); dyscalculia, anxiety and visual impairment are not modelled.
 
 ## How we'll know it works
 

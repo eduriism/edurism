@@ -56,7 +56,7 @@ Each answer is 15–20 seconds. Answer, give one fact, stop. Source IDs refer to
 ## Questions worth preparing next
 
 - How long does one diagnosis take? *[time it in the app]*
-- What happens after the diagnosis: who teaches the repair path?
+- What happens after the diagnosis: who teaches the gap? *(v2: the app shows the official standard for the gap concept and one practice question, then the retry; teaching it is the tutor's job, and worked examples are planned.)*
 - What if the pupil can’t read well in their home language either? *(audio is a possible next step)*
 - How do you make questions in many languages, and who checks them? *(The questions come from openly licensed sources in English; AI translates them; code checks every translation: same numbers, same key terms, answer unchanged. No person has reviewed the translations yet.)*
 - Doesn’t translating the test just make it easier? *(No: dual-language test booklets did not raise scores (Abedi et al. 2006, CRESST TR 702). We use the pupil’s language to diagnose, then they retry in the class language. Source: section 7 of `edurism_imc_sources.md`.)*

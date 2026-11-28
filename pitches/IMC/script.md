@@ -50,7 +50,7 @@ A 3:00 speech over two silent demo videos, about 400 words. The times are target
 
 “[Six] questions later, [93%] sure: the gap is [root concept], an earlier step on the map. That’s maths, not language. And the tutor knows where to start.”
 
-`[Video: the map, then back to the original problem.]`
+`[Video: the map, the official standard for that step and one practice question, then back to the original problem.]`
 
 `[SLIDE 5]`
 
