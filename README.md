@@ -17,6 +17,7 @@ For **university students**, for **tutors and teachers**, and for **any number o
 | [`docs/ROADMAP.md`](docs/ROADMAP.md) | Hackathon plan to Sun 06:00, then the pilot and scale roadmap |
 | [`CLAUDE.md`](CLAUDE.md) | Rules for every Claude Code session on this repo |
 | [`docs/KICKOFF_PROMPT.md`](docs/KICKOFF_PROMPT.md) | Paste-ready kickoff prompt for Claude Code (main prompt + one block per role) |
+| [`docs/BUILD_PLAN.md`](docs/BUILD_PLAN.md) | **Current two-person build plan**: shared contracts, parts A1–A9 (backend + AWS) and F1–F9 (frontend), sync points |
 
 ## Repository structure
 
@@ -40,6 +41,8 @@ edurism/
 ```
 
 ## Roles
+
+**Right now (two people):** Aditya owns backend, content pipeline and AWS (`feat/backend`); Furkan owns the frontend and the TypeScript engine (`feat/frontend`). See [`docs/BUILD_PLAN.md`](docs/BUILD_PLAN.md). The full-team roles below apply once everyone is here.
 
 | Role | Owns | Name |
 |---|---|---|
