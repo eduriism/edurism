@@ -54,6 +54,17 @@ describe('AnswerInput', () => {
     expect(msg).toBeEmptyDOMElement();
   });
 
+  it.each(['1 1/2', '1 4/31', '1,200', '1.200'])(
+    'does not submit %s: "I couldn\'t read that" (used by diagnosis, practice and retry)',
+    (value) => {
+      const { onSubmit, input } = setup();
+      fireEvent.change(input, { target: { value } });
+      fireEvent.submit(input);
+      expect(onSubmit).not.toHaveBeenCalled();
+      expect(screen.getByText(/I couldn't read that/)).toBeInTheDocument();
+    },
+  );
+
   it('asks for an answer when empty and explains 1/0', () => {
     const { input } = setup();
     fireEvent.submit(input);
