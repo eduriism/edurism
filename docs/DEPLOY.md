@@ -54,6 +54,10 @@ Flags: `--no-wait` (don't wait for CloudFront to reach *Deployed*; skips the web
 **Frontend-only change** (no backend change): `deploy.py web`. **Backend-only change:** `deploy.py api`.
 An unchanged rerun uploads nothing: the Lambda zip is built reproducibly and compared with the live `CodeSha256`,
 S3 objects are compared by MD5, and CloudFront is only updated (and invalidated) when something differs.
+(Checked: a second `deploy.py all` on the same commit logged `code unchanged`, `configuration unchanged`,
+`CORS unchanged`, `cloudfront ... configuration unchanged`, `s3 sync: 0 uploaded, 142 unchanged, 0 deleted`, and
+AWS still held exactly one function, API, integration, route, stage, table, bucket, distribution and OAC.)
+A new commit with no backend change only updates the Lambda's `GIT_SHA` (no upload).
 
 ## 1. Credentials and settings
 
