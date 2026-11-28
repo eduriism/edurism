@@ -1,0 +1,25 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.pem
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# node
+node_modules/
+dist/
+.vite/
+
+# content copied into the frontend at build time
+frontend/public/content/
+
+# os / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
