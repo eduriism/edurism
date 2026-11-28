@@ -35,6 +35,8 @@ export const contentSchema: z.ZodType<Content> = z.object({
       concept: id,
       class_language: z.string().min(2),
       text: localizedText,
+      // Optional in the data contract; v2 entries carry them and they count as blocking words.
+      key_terms: z.array(z.object({ id, text: localizedText })).optional(),
     }),
   ),
   repairs: z.array(

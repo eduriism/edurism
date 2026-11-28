@@ -41,6 +41,8 @@ export interface Entry {
   concept: string;
   class_language: string;
   text: LocalizedText;
+  /** Optional; entry key terms count as blocking words when there is a language barrier. */
+  key_terms?: KeyTerm[];
 }
 
 export interface RepairStep {
