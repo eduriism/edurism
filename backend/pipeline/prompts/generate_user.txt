@@ -1,0 +1,13 @@
+Write {{count}} new diagnosis question(s) for this concept.
+
+Concept: {{concept_name}} (id: {{concept_id}})
+Builds on: {{prereqs}}
+Learner level: {{level}}
+
+Existing questions for this concept. Don't repeat them; vary the numbers and the setting:
+{{existing}}
+
+Key terms already used in the app (id: English word):
+{{glossary}}
+{{feedback}}
+Submit exactly {{count}} question(s) with the {{tool_name}} tool.
