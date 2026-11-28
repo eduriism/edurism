@@ -1,0 +1,98 @@
+{
+  "label": "Simulated learners test the search, not the teaching.",
+  "content_path": "content/content.json",
+  "content_version": "1.0",
+  "content_counts": {
+    "concepts": 21,
+    "questions": 60,
+    "entries": 2
+  },
+  "params": {
+    "n": 500,
+    "seed": 1,
+    "entries": [
+      {
+        "entry_id": "entry_derivative",
+        "think_lang": "en",
+        "class_lang": "de",
+        "roots": 17
+      },
+      {
+        "entry_id": "entry_rectangle",
+        "think_lang": "en",
+        "class_lang": "de",
+        "roots": 4
+      }
+    ],
+    "engine": {
+      "slip": 0.1,
+      "guess": 0.08,
+      "p_lang": 0.3,
+      "p_known": 0.9,
+      "stop_confidence": 0.9,
+      "max_questions": 12,
+      "tie_eps": 1e-12,
+      "learner_seed_offset": 1000003
+    },
+    "sampling": "entry round-robin; root uniform over C+none; barrier p=0.5 (none if think==class); engine seed floor(rng()*2^31); rng=mulberry32(seed)"
+  },
+  "overall": {
+    "n": 500,
+    "accuracy": {
+      "root": 0.946,
+      "lang": 0.854,
+      "both": 0.818
+    },
+    "questions_asked": {
+      "mean": 9.508,
+      "median": 10.0,
+      "max": 12
+    },
+    "stopped_by_confidence": 0.656,
+    "outcomes": {
+      "concept": 417,
+      "language": 46,
+      "none": 37
+    }
+  },
+  "by_entry": {
+    "entry_derivative": {
+      "n": 250,
+      "accuracy": {
+        "root": 0.936,
+        "lang": 0.92,
+        "both": 0.876
+      },
+      "questions_asked": {
+        "mean": 10.148,
+        "median": 11.0,
+        "max": 12
+      },
+      "stopped_by_confidence": 0.7,
+      "outcomes": {
+        "concept": 233,
+        "language": 9,
+        "none": 8
+      }
+    },
+    "entry_rectangle": {
+      "n": 250,
+      "accuracy": {
+        "root": 0.956,
+        "lang": 0.788,
+        "both": 0.76
+      },
+      "questions_asked": {
+        "mean": 8.868,
+        "median": 8.0,
+        "max": 12
+      },
+      "stopped_by_confidence": 0.612,
+      "outcomes": {
+        "concept": 184,
+        "language": 37,
+        "none": 29
+      }
+    }
+  }
+}

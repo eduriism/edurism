@@ -303,7 +303,7 @@ All in **`eu-central-1`**. Infra as code in `infra/template.yaml` (AWS SAM) so i
 
 ### 4.2 Stack (`infra/template.yaml`)
 - **DynamoDB** `TranslationsTable`: partition key `pk` (string), on-demand billing.
-- **Lambda** `ApiFunction`: Python 3.11, handler `app.main.handler`, 1024 MB, timeout 29 s, env vars `BEDROCK_MODEL_ID`, `TRANSLATIONS_TABLE`, `ALLOWED_ORIGINS`, `CONTENT_PATH`. Policies: `DynamoDBCrudPolicy` on the table, and `bedrock:InvokeModel` + `bedrock:Converse` on the inference profile and the foundation models it routes to. **Reserved concurrency 5** (cost and abuse cap).
+- **Lambda** `ApiFunction`: Python 3.11, handler `app.main.handler`, 1024 MB, timeout 29 s, env vars `BEDROCK_MODEL_ID`, `TRANSLATIONS_TABLE`, `ALLOWED_ORIGINS`, `CONTENT_PATH`. Policies: `DynamoDBCrudPolicy` on the table, and `bedrock:InvokeModel` (it also authorises the Converse API; there is no `bedrock:Converse` IAM action) on the inference profile and the foundation models it routes to. **Reserved concurrency 5** (cost and abuse cap).
 - **HTTP API** (API Gateway v2) with CORS (`ALLOWED_ORIGINS`) and stage throttling (rate 10/s, burst 20).
 - **Outputs:** `ApiUrl`.
 - No secrets in the stack: Bedrock goes through the Lambda role. The OpenRouter key is used only locally for the baseline.
