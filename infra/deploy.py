@@ -9,6 +9,7 @@ Usage (from the repo root, with a Python that has boto3, e.g. backend/.venv):
 
 Options:  --no-wait   don't wait for CloudFront to finish deploying (web/all)
           --skip-smoke  skip the HTTP smoke checks
+          --allow-dirty deploy uncommitted changes (GIT_SHA becomes <sha>-dirty)
 
 Settings: infra/deploy.env (KEY=VALUE, gitignored; see infra/deploy.env.example). Environment
 variables win over the file. Credentials come from the AWS profile, never from this repo.
@@ -547,7 +548,19 @@ class Aws:
 
     def client(self, name: str) -> Any:
         if name not in self._clients:
-            self._clients[name] = self.session.client(name)
+            from botocore.config import Config as BotoConfig
+
+            # The Lambda zip (~20 MB, ~27 MB base64) goes up in one request: on a slow uplink the
+            # default 60 s socket timeout (it also bounds each write) is too short.
+            slow = name == "lambda"
+            self._clients[name] = self.session.client(
+                name,
+                config=BotoConfig(
+                    connect_timeout=600 if slow else 60,
+                    read_timeout=600 if slow else 60,
+                    retries={"mode": "standard", "max_attempts": 3},
+                ),
+            )
         return self._clients[name]
 
 
@@ -614,7 +627,37 @@ def find_git_bash() -> str:
     return found
 
 
-def build_package() -> tuple[bytes, str]:
+def git_revision(allow_dirty: bool) -> str:
+    """Full commit SHA for GIT_SHA (GET /health "version"; infra/smoke.py --expect-sha checks it).
+
+    A tree with uncommitted changes to tracked files is refused unless allow_dirty, and then
+    deployed as "<sha>-dirty" so it can never be mistaken for the tagged commit.
+    """
+    git = ["git", "-C", str(ROOT_DIR)]
+    try:
+        sha = subprocess.run(
+            [*git, "rev-parse", "HEAD"], capture_output=True, text=True, check=True
+        ).stdout.strip()
+        dirty = subprocess.run(
+            [*git, "status", "--porcelain", "--untracked-files=no"],
+            capture_output=True,
+            text=True,
+            check=True,
+        ).stdout.strip()
+    except (OSError, subprocess.CalledProcessError) as exc:
+        raise DeployError(f"cannot read the git commit ({exc})") from exc
+    if dirty:
+        if not allow_dirty:
+            raise DeployError(
+                "uncommitted changes to tracked files; commit them (the deployed version must be "
+                "a commit) or pass --allow-dirty for a throwaway deploy"
+            )
+        log("WARNING: deploying a dirty tree; /health will report <sha>-dirty")
+        return f"{sha}-dirty"
+    return sha
+
+
+def build_package(git_sha: str) -> bytes:
     env = dict(os.environ)
     env.setdefault("PYTHON", sys.executable)  # pip from the interpreter running this script
     log("running infra/build.sh")
@@ -630,12 +673,15 @@ def build_package() -> tuple[bytes, str]:
             f"zip is {len(data) / 2**20:.1f} MB; direct Lambda upload is limited to 50 MB. "
             "Trim backend/requirements.txt or upload via S3."
         )
-    git_sha = (BUILD_DIR / "git_sha").read_text(encoding="utf-8").strip() or "dev"
+    # build.sh records a 12-char short SHA; the deployed GIT_SHA is the full one from git_revision.
+    staged = (BUILD_DIR / "git_sha").read_text(encoding="utf-8").strip()
+    if not git_sha.startswith(staged.removesuffix("-dirty")):
+        raise DeployError(f"build.sh staged {staged}, but HEAD is {git_sha}; rerun")
     log(
         f"package: {len(data) / 2**20:.1f} MB zipped, {unzipped / 2**20:.1f} MB unzipped, "
-        f"git_sha={git_sha}, CodeSha256={code_sha256(data)}"
+        f"GIT_SHA={git_sha}, CodeSha256={code_sha256(data)}"
     )
-    return data, git_sha
+    return data
 
 
 def ensure_table(aws: Aws) -> str:
@@ -726,6 +772,7 @@ def ensure_function(aws: Aws, zip_bytes: bytes, role_arn: str, env: dict[str, st
         current = None
 
     if current is None:
+        log(f"function {name}: uploading {len(zip_bytes) / 2**20:.1f} MB (slow links: minutes)")
         deadline = time.monotonic() + 120
         while True:
             try:
@@ -737,21 +784,29 @@ def ensure_function(aws: Aws, zip_bytes: bytes, role_arn: str, env: dict[str, st
                     Publish=False,
                     **settings,
                 )
-                break
+                log(f"function {name}: created")
+                lam.get_waiter("function_active_v2").wait(FunctionName=name)
+                ensure_concurrency(aws)
+                return fn["FunctionArn"]
             except lam.exceptions.InvalidParameterValueException as exc:
                 # A brand-new role takes a few seconds to become assumable by Lambda.
                 if "cannot be assumed" not in str(exc) or time.monotonic() > deadline:
                     raise
                 log("role not assumable yet (IAM propagation), retrying in 5 s")
                 time.sleep(5)
-        log(f"function {name}: created")
-        lam.get_waiter("function_active_v2").wait(FunctionName=name)
-        arn = fn["FunctionArn"]
-    else:
+            except lam.exceptions.ResourceConflictException:
+                # An SDK retry after a timed-out upload that did in fact create the function.
+                lam.get_waiter("function_active_v2").wait(FunctionName=name)
+                current = lam.get_function_configuration(FunctionName=name)
+                log(f"function {name}: already exists (earlier attempt); updating it")
+                break
+
+    if current is not None:
         arn = current["FunctionArn"]
         if current.get("CodeSha256") == code_sha256(zip_bytes):
             log(f"function {name}: code unchanged")
         else:
+            log(f"function {name}: uploading {len(zip_bytes) / 2**20:.1f} MB")
             lam.update_function_code(FunctionName=name, ZipFile=zip_bytes, Publish=False)
             lam.get_waiter("function_updated_v2").wait(FunctionName=name)
             log(f"function {name}: code updated")
@@ -902,8 +957,8 @@ def ensure_invoke_permission(aws: Aws, api_id: str) -> None:
     log(f"function: invoke permission for {source_arn}")
 
 
-def deploy_api(aws: Aws) -> dict[str, Any]:
-    zip_bytes, git_sha = build_package()
+def deploy_api(aws: Aws, git_sha: str) -> dict[str, Any]:
+    zip_bytes = build_package(git_sha)
     ensure_table(aws)
     ensure_log_group(aws)
     role_arn, _ = ensure_role(aws)
@@ -1279,9 +1334,13 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("command", choices=["api", "web", "all", "outputs"])
     parser.add_argument("--no-wait", action="store_true", help="don't wait for CloudFront")
     parser.add_argument("--skip-smoke", action="store_true", help="skip the HTTP smoke checks")
+    parser.add_argument(
+        "--allow-dirty", action="store_true", help="deploy uncommitted changes (as <sha>-dirty)"
+    )
     args = parser.parse_args(argv)
     try:
         cfg = load_config()
+        git_sha = git_revision(args.allow_dirty) if args.command in ("api", "all") else ""
         aws = Aws(cfg)
         log(
             f"account {aws.account_id}, region {cfg.region}, profile {cfg.profile}, "
@@ -1289,7 +1348,7 @@ def main(argv: list[str] | None = None) -> int:
         )
         ok = True
         if args.command in ("api", "all"):
-            api = deploy_api(aws)
+            api = deploy_api(aws, git_sha)
             if not args.skip_smoke:
                 ok &= smoke_api(api_url_of(api))
         if args.command in ("web", "all"):
