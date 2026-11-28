@@ -1,0 +1,1183 @@
+{
+  "lang": "es",
+  "items": {
+    "aliases:entry_area_rect": {
+      "source_lang": "en",
+      "source_hash": "346d003575ce4a8d",
+      "answer": "",
+      "text": "área\nrectángulo\nlargo por ancho\nmetros cuadrados\njardín\nsuelo",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "aliases:entry_cond_prob": {
+      "source_lang": "en",
+      "source_hash": "ac552ded07c91050",
+      "answer": "",
+      "text": "probabilidad condicionada\nP(A given B)\nP(A|B)\nprobabilidad dado\ntabla de doble entrada\neventos dependientes",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "aliases:entry_linear_eq": {
+      "source_lang": "en",
+      "source_hash": "b9bb65405d7c900b",
+      "answer": "",
+      "text": "ecuación lineal\nresolver para x\necuación\nincógnita\nreordenar\nequilibrio",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_3_md_c_6_1": {
+      "source_lang": "en",
+      "source_hash": "6d7439d64c8a6601",
+      "answer": "18",
+      "text": "Halla el área del rectángulo. Descripción de la imagen: Diagrama. Rectángulo dividido en 2 filas de 9 cuadrados del mismo tamaño.",
+      "key_terms": {
+        "area": "área",
+        "rectangle": "rectángulo",
+        "rows": "filas"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_3_md_c_6_2": {
+      "source_lang": "en",
+      "source_hash": "022c8c6c19810378",
+      "answer": "30",
+      "text": "Halla el área del rectángulo. Descripción de la imagen: Diagrama. Rectángulo dividido en 6 filas de 5 cuadrados del mismo tamaño.",
+      "key_terms": {
+        "area": "área",
+        "rectangle": "rectángulo",
+        "rows": "filas"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_3_md_c_6_3": {
+      "source_lang": "en",
+      "source_hash": "0038ab028949475f",
+      "answer": "40",
+      "text": "Halla el área del rectángulo. Descripción de la imagen: Diagrama. Rectángulo dividido en 5 filas de 8 cuadrados del mismo tamaño.",
+      "key_terms": {
+        "area": "área",
+        "rectangle": "rectángulo",
+        "rows": "filas"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_3_md_c_7_a_1": {
+      "source_lang": "en",
+      "source_hash": "926c54f496d93384",
+      "answer": "90",
+      "text": "Después de aprender sobre los azulejos en Portugal, Elena está haciendo su propia obra de arte con azulejos. Este rectángulo muestra el proyecto que Elena está embaldosando. Cada azulejo tiene un lado de 1 pulgada. ¿Cuántos azulejos se necesitan para embaldosar todo el rectángulo? Descripción de la imagen: Rectángulo. Fila 1, 10 azulejos. Fila 2, 4 azulejos. Fila 3, 3 azulejos. Fila 4, 2 azulejos. Filas 5 a 9, 1 azulejo cada una.",
+      "key_terms": {
+        "rectangle": "rectángulo",
+        "tiles": "azulejos"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_3_md_c_7_a_2": {
+      "source_lang": "en",
+      "source_hash": "de6cbbdfbe362bfa",
+      "answer": "32",
+      "text": "¿Cuál es el área del rectángulo en metros cuadrados? Las marcas de las lados del rectángulo están separadas 1 metro. Descripción de la imagen: Un rectángulo de 8 por 4 unidades.",
+      "key_terms": {
+        "area": "área",
+        "rectangle": "rectángulo"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_3_md_c_7_b_1": {
+      "source_lang": "en",
+      "source_hash": "19203bc353d4492c",
+      "answer": "40",
+      "text": "Halla el área del rectángulo. Descripción de la imagen: Un rectángulo. El lado izquierdo está marcado con 4 centímetros. El lado superior está marcado con 10 centímetros. Los otros lados no están marcados.",
+      "key_terms": {
+        "area": "área",
+        "rectangle": "rectángulo"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_3_md_c_7_b_2": {
+      "source_lang": "en",
+      "source_hash": "3d51f26a5057136a",
+      "answer": "8",
+      "text": "El área del rectángulo es de 40 centímetros cuadrados. Halla la longitud del lado que falta en el rectángulo. Descripción de la imagen: Un rectángulo. El lado izquierdo está marcado con 5 centímetros. La parte superior está marcada con un signo de interrogación. Los otros lados no tienen medidas.",
+      "key_terms": {
+        "area": "área",
+        "rectangle": "rectángulo",
+        "length": "longitud"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_3_md_c_7_b_3": {
+      "source_lang": "en",
+      "source_hash": "860f26d10914e8fe",
+      "answer": "18",
+      "text": "Mark hizo una pizarra que tiene 3 pies de ancho. Su largo es 2 veces su ancho. ¿Cuál es el área de la pizarra?",
+      "key_terms": {
+        "area": "área"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_3_oa_b_5_1": {
+      "source_lang": "en",
+      "source_hash": "3229734371f7c401",
+      "answer": "72",
+      "text": "Noah calcula $9 \\times 8$ haciendo $(10 \\times 8) - (1 \\times 8)$. Usa el método de Noah para calcular $9 \\times 8$.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_3_oa_b_5_2": {
+      "source_lang": "en",
+      "source_hash": "81553a51b51f1c7c",
+      "answer": "92",
+      "text": "Esta es la estrategia de Mai para calcular $4 \\times 21$: «Primero doblo 21 y da 42. Luego doblo 42 y da 84». Usa la estrategia de Mai para hallar $4 \\times 23$.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_6_ee_a_2_1": {
+      "source_lang": "en",
+      "source_hash": "c23dcb66adaf287d",
+      "answer": "15",
+      "text": "Calcula la expresión. $7 + 2^3$",
+      "key_terms": {
+        "expression": "expresión"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_6_ee_a_2_2": {
+      "source_lang": "en",
+      "source_hash": "651204430b46e2f0",
+      "answer": "72",
+      "text": "Evalúa la expresión. $2 \\cdot 6^2$",
+      "key_terms": {
+        "expression": "expresión"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_6_ee_a_2_3": {
+      "source_lang": "en",
+      "source_hash": "494e55887035432a",
+      "answer": "2",
+      "text": "Calcula el valor de la expresión. $8 \\cdot (\\frac{1}{2})^2$",
+      "key_terms": {
+        "expression": "expresión"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_6_ee_a_3_1": {
+      "source_lang": "en",
+      "source_hash": "cd00d4272fbc3d16",
+      "answer": "70",
+      "text": "Calcula mentalmente la expresión. $35\\cdot 91-35\\cdot 89$",
+      "key_terms": {
+        "expression": "expresión"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_6_ee_a_3_2": {
+      "source_lang": "en",
+      "source_hash": "9549ca9e1f444d7a",
+      "answer": "2200",
+      "text": "Calcula mentalmente la expresión. $22\\cdot 87+22\\cdot 13$",
+      "key_terms": {
+        "expression": "expresión"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_6_ee_a_3_3": {
+      "source_lang": "en",
+      "source_hash": "36cb2d9a2b804373",
+      "answer": "350",
+      "text": "Calcula mentalmente el valor de la expresión. $3.5\\cdot 40+3.5\\cdot 60$",
+      "key_terms": {
+        "expression": "expresión"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_6_ee_b_6_1": {
+      "source_lang": "en",
+      "source_hash": "59bee635c16cc5f6",
+      "answer": "19",
+      "text": "Las instrucciones de un proyecto de manualidades dicen que la longitud de un trozo de cinta roja debe ser 7 pulgadas menor que la longitud de un trozo de cinta azul. ¿Cuánto mide la cinta azul si la cinta roja mide 12 pulgadas?",
+      "key_terms": {
+        "length": "longitud"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_6_ee_b_6_2": {
+      "source_lang": "en",
+      "source_hash": "613ba176f942f826",
+      "answer": "6",
+      "text": "Tyler tiene 3 veces más libros que Mai. Tyler tiene 18 libros. ¿Cuántos libros tiene Mai?",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_6_ee_b_6_3": {
+      "source_lang": "en",
+      "source_hash": "80d322b25224a2d8",
+      "answer": "43",
+      "text": "La tía de Kiran tiene 17 años más que Kiran. ¿Cuántos años tendrá Kiran cuando su tía tenga 60 años?",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_6_ee_b_7_1": {
+      "source_lang": "en",
+      "source_hash": "c713d834c292d353",
+      "answer": "7",
+      "text": "Diego está intentando hallar el valor de $x$ en $5 \\cdot x = 35$. Halla el valor de $x$.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_6_ee_b_7_2": {
+      "source_lang": "en",
+      "source_hash": "d2fc42b23895a9bf",
+      "answer": "12.9",
+      "text": "Resuelve la ecuación. $y + 1.8 = 14.7$",
+      "key_terms": {
+        "equation": "ecuación"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_6_ee_b_7_3": {
+      "source_lang": "en",
+      "source_hash": "ad9eca6f8254d4c0",
+      "answer": "12",
+      "text": "Resuelve la ecuación. $6 = \\frac{1}{2} z$",
+      "key_terms": {
+        "equation": "ecuación"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_6_ns_b_4_1": {
+      "source_lang": "en",
+      "source_hash": "6003b57080520699",
+      "answer": "15",
+      "text": "Un coro escolar tiene 90 estudiantes de sexto grado y 75 estudiantes de séptimo grado. La directora de música quiere formar grupos de intérpretes. En cada grupo debe haber la misma combinación de estudiantes de sexto y de séptimo grado. Ella quiere formar la mayor cantidad posible de grupos. ¿Cuál es el mayor número de grupos que se pueden formar?",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_6_ns_b_4_2": {
+      "source_lang": "en",
+      "source_hash": "7ab0558df78f8b10",
+      "answer": "30",
+      "text": "¿Cuál es el mínimo común múltiplo de 10 y 15?",
+      "key_terms": {
+        "least_common_multiple": "mínimo común múltiplo"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_6_ns_b_4_3": {
+      "source_lang": "en",
+      "source_hash": "49e9f0270621d519",
+      "answer": "3",
+      "text": "¿Cuál es el máximo común divisor de 42 y 15?",
+      "key_terms": {
+        "greatest_common_factor": "máximo común divisor"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_6_rp_a_2_1": {
+      "source_lang": "en",
+      "source_hash": "e33fd51614573473",
+      "answer": "4",
+      "text": "Una granja te deja recoger 3 pintas de frambuesas por \\$12,00. ¿Cuál es el costo por pinta?",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_6_rp_a_2_2": {
+      "source_lang": "en",
+      "source_hash": "c5f85ed86c3af88e",
+      "answer": "1/4",
+      "text": "Una granja te deja recoger 3 pintas de frambuesas por \\$12,00. ¿Cuántas pintas obtienes por cada dólar?",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_6_rp_a_2_3": {
+      "source_lang": "en",
+      "source_hash": "253a965017e01171",
+      "answer": "525",
+      "text": "Un coche tiene 15 galones de gasolina en su depósito. El coche recorre 35 millas por galón de gasolina. Usa $\\frac{1}{35}$ de galón de gasolina para recorrer 1 milla. ¿Qué distancia puede recorrer el coche con 15 galones?",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_6_rp_a_3_1": {
+      "source_lang": "en",
+      "source_hash": "1f9d1dbb043be16a",
+      "answer": "11",
+      "text": "Diego puede escribir 140 palabras en 4 minutos. A este ritmo, ¿cuánto tiempo tardará en escribir 385 palabras?",
+      "key_terms": {
+        "rate": "ritmo"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_6_rp_a_3_2": {
+      "source_lang": "en",
+      "source_hash": "ffbafb3583d16a54",
+      "answer": "52",
+      "text": "Andrés pagó \\$13 por 3 libros. Diego compró 12 libros a el mismo ritmo de precio. ¿Cuánto pagó Diego por los 12 libros?",
+      "key_terms": {
+        "rate": "ritmo"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_6_rp_a_3_3": {
+      "source_lang": "en",
+      "source_hash": "ce53c20ad3ca998e",
+      "answer": "1200",
+      "text": "Una fotocopiadora puede imprimir 480 copias cada 4 minutos. ¿Cuántas copias puede imprimir en 10 minutos?",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_ee_a_1_1": {
+      "source_lang": "en",
+      "source_hash": "aeb028c819151067",
+      "answer": "30",
+      "text": "Escribe la expresión con menos términos. $3 \\cdot 15 + 4 \\cdot 15 - 5 \\cdot 15$",
+      "key_terms": {
+        "expression": "expresión"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_ee_a_1_2": {
+      "source_lang": "en",
+      "source_hash": "6d77da736b008c0b",
+      "answer": "-5",
+      "text": "Calcula mentalmente el valor de la expresión. $2 - (3 + 4)$",
+      "key_terms": {
+        "expression": "expresión"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_ee_a_1_3": {
+      "source_lang": "en",
+      "source_hash": "04121eda7c96f30a",
+      "answer": "-10",
+      "text": "Calcula mentalmente el valor de la expresión. $2 - 3 \\cdot 4$",
+      "key_terms": {
+        "expression": "expresión"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_ee_b_4_a_1": {
+      "source_lang": "en",
+      "source_hash": "cdcc20bc2aeee1b4",
+      "answer": "58",
+      "text": "La jirafa bebé pesaba 132 libras al nacer. Ganó peso a un ritmo constante durante los primeros 7 meses, hasta que su peso llegó a 538 libras. ¿Cuánto peso ganó cada mes?",
+      "key_terms": {
+        "rate": "ritmo"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_ee_b_4_a_2": {
+      "source_lang": "en",
+      "source_hash": "764d135dde245b88",
+      "answer": "15",
+      "text": "Seis equipos están en el campo jugando fútbol. Todos los equipos tienen el mismo número de jugadores. El entrenador principal pide a 2 jugadores de cada equipo que vengan a ayudarle a mover algo de equipo. Ahora hay 78 jugadores en el campo. Escribe una ecuación y resuélvela. La solución es el número de jugadores de cada equipo.",
+      "key_terms": {
+        "equation": "ecuación",
+        "solution": "solución"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_ee_b_4_a_3": {
+      "source_lang": "en",
+      "source_hash": "39d90edc6f76906b",
+      "answer": "-7",
+      "text": "Resuelve la ecuación. $-5(x-1) = 40$",
+      "key_terms": {
+        "equation": "ecuación"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_ns_a_3_1": {
+      "source_lang": "en",
+      "source_hash": "cec0520cebdf7a91",
+      "answer": "12",
+      "text": "Un banco cobra una tarifa de servicio de \\$7,50 al mes por una cuenta corriente. En una cuenta bancaria hay \\$85,00. Si no se deposita ni se retira dinero, excepto el cargo por servicio, ¿cuántos meses pasan hasta que el saldo de la cuenta sea negativo?",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_ns_a_3_2": {
+      "source_lang": "en",
+      "source_hash": "5474e3a6fa153636",
+      "answer": "120",
+      "text": "Un acuario grande se está llenando de agua con una manguera. Debido a un problema, el sensor no empieza a funcionar hasta algún tiempo después de iniciar el llenado. El sensor empieza a registrar en el tiempo cero minutos. Al principio, el sensor detecta que el tanque tiene 225 litros de agua. La manguera llena el acuario a un ritmo constante de 15 litros por minuto. Más tarde, alguien quiere usar los datos para hallar la cantidad de agua en tiempos anteriores a que el sensor empezara. ¿Qué debería haber marcado el sensor en el tiempo -7 minutos?",
+      "key_terms": {
+        "rate": "ritmo"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_ns_a_3_3": {
+      "source_lang": "en",
+      "source_hash": "dde91af2f6ba690c",
+      "answer": "-17",
+      "text": "Halla el valor de la expresión. $-22 -(-5)$",
+      "key_terms": {
+        "expression": "expresión"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_rp_a_1_1": {
+      "source_lang": "en",
+      "source_hash": "4ab3e563301ade36",
+      "answer": "12.5",
+      "text": "Una ciclista recorrió 3,75 millas en 0,3 horas. ¿A qué velocidad iba, en millas por hora?",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_rp_a_1_2": {
+      "source_lang": "en",
+      "source_hash": "a408d405a79a5d18",
+      "answer": "18",
+      "text": "Una granja de hormigas tarda 3 días en consumir $\\frac12$ de una manzana. Con ese ritmo, ¿en cuántos días la granja de hormigas consumirá 3 manzanas?",
+      "key_terms": {
+        "rate": "ritmo"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_rp_a_1_3": {
+      "source_lang": "en",
+      "source_hash": "03ee2b9d081116fe",
+      "answer": "24",
+      "text": "Para hacer un tono de pintura llamado verde jaspe, mezcla 4 cuartos de galón de pintura verde con $\\frac23$ tazas de pintura negra. ¿Cuánta pintura verde se debe mezclar con 4 tazas de pintura negra para hacer verde jaspe?",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_rp_a_2_1": {
+      "source_lang": "en",
+      "source_hash": "fc044895ad787654",
+      "answer": "3/7",
+      "text": "Un determinado tono de rosa se consigue añadiendo 3 tazas de pintura roja a 7 tazas de pintura blanca. ¿Cuántas tazas de pintura roja se deben añadir a 1 taza de pintura blanca?",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_rp_a_2_2": {
+      "source_lang": "en",
+      "source_hash": "6ca2d06249a56f54",
+      "answer": "97.5",
+      "text": "Un coche viaja por una autopista a una velocidad constante, descrita por la ecuación $d = 65t$, donde $d$ es la distancia, en millas, que recorre el coche a esta velocidad en $t$ horas. ¿Cuántas millas recorre el coche en 1,5 horas?",
+      "key_terms": {
+        "equation": "ecuación"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_rp_a_2_3": {
+      "source_lang": "en",
+      "source_hash": "80026cac710ce28a",
+      "answer": "867",
+      "text": "Elena tiene algunas botellas de agua. Cada botella contiene 17 fluid ounces. ¿Cuánta agua hay en 51 botellas?",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_rp_a_3_1": {
+      "source_lang": "en",
+      "source_hash": "bcedcdde6e9f9935",
+      "answer": "300",
+      "text": "Una panadería usó un 25% más de mantequilla este mes que el mes pasado. Si la panadería usó 240 kilogramos de mantequilla el mes pasado, ¿cuánta usó este mes?",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_rp_a_3_2": {
+      "source_lang": "en",
+      "source_hash": "29afb624d5ee495a",
+      "answer": "1.4",
+      "text": "La semana pasada, el precio de las naranjas en el mercado de agricultores era de \\$1,75 por libra. Esta semana, el precio ha bajado un 20 %. ¿Cuál es el precio de las naranjas esta semana?",
+      "key_terms": {
+        "price": "precio"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_rp_a_3_3": {
+      "source_lang": "en",
+      "source_hash": "b50acefc7b78cb15",
+      "answer": "138",
+      "text": "Un par de zapatillas de diseño se compró por \\$120. Desde que se compraron, su precio ha aumentado un 15 %. ¿Cuál es el nuevo precio?",
+      "key_terms": {
+        "price": "precio"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_sp_c_5_1": {
+      "source_lang": "en",
+      "source_hash": "1afa4016cc2cea59",
+      "answer": "0",
+      "text": "Una ruleta está dividida en 8 secciones iguales. 2 de ellas son de bronce, 1 es de plata y 5 son de oro. ¿Cuál es la probabilidad de que la ruleta caiga en platino?",
+      "key_terms": {
+        "spinner": "ruleta",
+        "probability": "probabilidad"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_sp_c_5_2": {
+      "source_lang": "en",
+      "source_hash": "21840298b6cf8282",
+      "answer": "0",
+      "text": "Una ruleta está dividida en 5 sectores iguales. 2 de ellos son rojos, 1 es naranja, 1 es amarillo y 1 es verde. ¿Cuál es la probabilidad de que la ruleta caiga en azul?",
+      "key_terms": {
+        "spinner": "ruleta",
+        "probability": "probabilidad"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_sp_c_6_1": {
+      "source_lang": "en",
+      "source_hash": "6c766ca364a1c3b8",
+      "answer": "5",
+      "text": "Una ruleta tiene cuatro sectores iguales, y en cada sector hay una letra de la palabra “MATH”. Haces girar la ruleta 20 veces. ¿Aproximadamente cuántas veces esperas que caiga en A?",
+      "key_terms": {
+        "spinner": "ruleta"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_sp_c_6_2": {
+      "source_lang": "en",
+      "source_hash": "43a62cf2c03c4923",
+      "answer": "43/60",
+      "text": "Andre saca un bloque de una bolsa 60 veces y anota que 43 de ellos eran verdes. ¿Qué debería estimar Andre como probabilidad de sacar un bloque verde de esta bolsa?",
+      "key_terms": {
+        "probability": "probabilidad"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_sp_c_6_3": {
+      "source_lang": "en",
+      "source_hash": "bf34e7cdad0df0d0",
+      "answer": "25",
+      "text": "Un libro de texto tiene 428 páginas numeradas en orden, empezando por 1. Abres el libro en una página al azar, de modo que es igual de probable que se detenga en cualquiera de las páginas. Si repites este experimento 50 veces, ¿aproximadamente cuántas veces esperas que te detengas en una página con número par?",
+      "key_terms": {
+        "random": "al azar"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_sp_c_7_1": {
+      "source_lang": "en",
+      "source_hash": "d8dec8f384cd7bb0",
+      "answer": "1/4",
+      "text": "¿Cuál es la probabilidad de elegir al azar un mes del año y que sea un mes que empieza con la letra “J”? Si te atascas, piensa en escribir el espacio muestral.",
+      "key_terms": {
+        "probability": "probabilidad",
+        "sample_space": "espacio muestral"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_sp_c_7_2": {
+      "source_lang": "en",
+      "source_hash": "fc3466eec6a94ee7",
+      "answer": "1/428",
+      "text": "Un libro de texto tiene 428 páginas numeradas en orden, empezando por 1. Abres el libro en una página al azar, de forma que es igual de probable que se detenga en cualquiera de las páginas. ¿Cuál es la probabilidad de que abras la página 45?",
+      "key_terms": {
+        "probability": "probabilidad",
+        "random": "al azar"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_sp_c_7_3": {
+      "source_lang": "en",
+      "source_hash": "5e1ed179b581783c",
+      "answer": "26",
+      "text": "Una computadora elige al azar una letra del alfabeto. ¿Cuántos resultados diferentes hay en el espacio muestral?",
+      "key_terms": {
+        "outcomes": "resultados",
+        "sample_space": "espacio muestral"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_sp_c_8_1": {
+      "source_lang": "en",
+      "source_hash": "63f9246c4f69ccda",
+      "answer": "1/20",
+      "text": "Una máquina expendedora tiene chicles de 5 colores (blanco, rojo, verde, azul y amarillo), y cada color tiene la misma probabilidad de salir. Una segunda máquina tiene 4 gomas elásticas diferentes con forma de animal (león, elefante, caballo y caimán), y cada una tiene la misma probabilidad de salir. Si compras un artículo de cada máquina, ¿cuál es la probabilidad de obtener un chicle amarillo y una goma con forma de león?",
+      "key_terms": {
+        "probability": "probabilidad"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_sp_c_8_2": {
+      "source_lang": "en",
+      "source_hash": "eaa3da1eb1f914b8",
+      "answer": "3/50",
+      "text": "Los números del 1 al 10 se meten en una bolsa. Los números del 5 al 14 se meten en otra bolsa. Si sacas un número de cada bolsa, ¿cuál es la probabilidad de que obtengas el mismo número?",
+      "key_terms": {
+        "probability": "probabilidad"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_sp_c_8_3": {
+      "source_lang": "en",
+      "source_hash": "d129731a8e8f72de",
+      "answer": "35/36",
+      "text": "Al lanzar 3 dados normales, la probabilidad de que los tres números sean iguales es $\\frac{6}{216}$. ¿Cuál es la probabilidad de que los tres números no sean todos iguales?",
+      "key_terms": {
+        "probability": "probabilidad"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_8_ee_c_7_b_1": {
+      "source_lang": "en",
+      "source_hash": "c2ad6baede5a3676",
+      "answer": "-4/3",
+      "text": "Resuelve $3(x-4)=12x$",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_8_ee_c_7_b_2": {
+      "source_lang": "en",
+      "source_hash": "1aaa1e18b1fa3b7b",
+      "answer": "-5",
+      "text": "Resuelve la ecuación. $2c-3=2(6-c)+7c$",
+      "key_terms": {
+        "equation": "ecuación"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_8_ee_c_7_b_3": {
+      "source_lang": "en",
+      "source_hash": "08530949cf11bda7",
+      "answer": "3",
+      "text": "Resuelve la ecuación y comprueba tu solución. $3(3-3x)=2(x+3)-30$",
+      "key_terms": {
+        "equation": "ecuación",
+        "solution": "solución"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_hss_cp_a_1_1": {
+      "source_lang": "en",
+      "source_hash": "206cf9e74c784848",
+      "answer": "12",
+      "text": "Un estudiante elige una letra al azar de la palabra \"cat\" y una letra al azar de la palabra \"meow\". ¿Cuántos resultados hay en el espacio muestral?",
+      "key_terms": {
+        "random": "al azar",
+        "outcomes": "resultados",
+        "sample_space": "espacio muestral"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_hss_cp_a_1_2": {
+      "source_lang": "en",
+      "source_hash": "e25487c4f59080d0",
+      "answer": "10/23",
+      "text": "Dos clases de primaria van de excursión y les darán un tentempié. Cada estudiante elige una opción de tentempié. La tabla resume la preferencia de tentempié de cada estudiante de la clase. $\\begin{array}{l|ccc}  & \\text{manzana} & \\text{palitos de zanahoria} & \\text{rodajas de melocotón} \\\\ \\hline \\text{clase A} & 4 & 6 & 12 \\\\ \\text{clase B} & 7 & 3 & 14 \\end{array}$ ¿Cuál es la probabilidad de que un estudiante elegido al azar prefiera una manzana o palitos de zanahoria como tentempié?",
+      "key_terms": {
+        "probability": "probabilidad"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_hss_cp_a_1_3": {
+      "source_lang": "en",
+      "source_hash": "ea2633a4dad1b683",
+      "answer": "3/46",
+      "text": "Dos clases de primaria van de excursión y les darán un bocadillo. Cada estudiante elige una opción de bocadillo. La tabla resume la preferencia de bocadillo de cada estudiante de la clase. $\\begin{array}{l|ccc}  & \\text{manzana} & \\text{palitos de zanahoria} & \\text{rodajas de melocotón} \\\\ \\hline \\text{clase A} & 4 & 6 & 12 \\\\ \\text{clase B} & 7 & 3 & 14 \\end{array}$ ¿Cuál es la probabilidad de que un estudiante elegido al azar esté en la clase B y prefiera los palitos de zanahoria como bocadillo?",
+      "key_terms": {
+        "probability": "probabilidad"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_hss_cp_a_3_1": {
+      "source_lang": "en",
+      "source_hash": "cae8d5c488abd98e",
+      "answer": "1/6",
+      "text": "Jada lanza un dado normal y luego lanza otro dado normal. ¿Cuál es la probabilidad de que la segunda tirada sea un 5, con la condición de que la primera tirada sea un 6?",
+      "key_terms": {
+        "probability": "probabilidad",
+        "condition": "condición"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_hss_cp_a_3_2": {
+      "source_lang": "en",
+      "source_hash": "af6cdc59db37be81",
+      "answer": "1/2",
+      "text": "Andre lanza una moneda justa y luego lanza otra moneda justa. ¿Cuál es la probabilidad de que salga cara en la segunda moneda, con la condición de que el primer lanzamiento sea cara?",
+      "key_terms": {
+        "probability": "probabilidad",
+        "condition": "condición"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_hss_cp_a_3_3": {
+      "source_lang": "en",
+      "source_hash": "c6acde5e581f4d9d",
+      "answer": "3/4",
+      "text": "La tabla de doble entrada muestra el número de condados en el noroeste de Iowa donde el rendimiento medio de maíz fue de más de 200 bushels por acre en los años 2016 y 2017. $\\begin{array}{l|cc}  & \\text{2016} & \\text{2017} \\\\ \\hline \\text{más de 200} & 9 & 6 \\\\ \\text{200 o menos} & 3 & 6 \\end{array}$ ¿Cuál es la probabilidad de que un condado del noroeste de Iowa elegido al azar tuviera un rendimiento medio de maíz de más de 200 bushels por acre, con la condición de que sea de 2016?",
+      "key_terms": {
+        "two_way_table": "tabla de doble entrada",
+        "probability": "probabilidad",
+        "condition": "condición"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "entry_area_rect": {
+      "source_lang": "en",
+      "source_hash": "daa6133b6745c55d",
+      "answer": "768",
+      "text": "Una ventana está formada por 8 paneles de vidrio. Cada panel tiene una longitud de 12 pulgadas y un ancho de 8 pulgadas. ¿Cuál es el área de la ventana?",
+      "key_terms": {
+        "area": "área",
+        "length": "longitud",
+        "width": "ancho"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "entry_cond_prob": {
+      "source_lang": "en",
+      "source_hash": "9ebbaf2ae328b0b9",
+      "answer": "14/31",
+      "text": "La tabla de doble entrada muestra el número de partidos jugados por un equipo, divididos en categorías según si el equipo calentó o no, y según si hizo más tiros de los que falló durante el partido. $\\begin{array}{l|cc}  & \\text{más tiros anotados} & \\text{más tiros fallados} \\\\ \\hline \\text{calentó} & 14 & 6 \\\\ \\text{no calentó} & 17 & 15 \\end{array}$ Uno de estos partidos se selecciona al azar. El suceso A es “partido jugado habiendo calentado” y el suceso B es “más tiros anotados que fallados”. Usa los datos para estimar $P(\\text{A | B})$.",
+      "key_terms": {
+        "two_way_table": "tabla de doble entrada",
+        "random": "al azar"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "entry_linear_eq": {
+      "source_lang": "en",
+      "source_hash": "2a970760fea37e9c",
+      "answer": "8",
+      "text": "Resuelve la ecuación y comprueba tu solución. $\\frac13(z+4)-6=\\frac23(5-z)$",
+      "key_terms": {
+        "equation": "ecuación",
+        "solution": "solución"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "labels:ccss_hss_cp_a_1_2": {
+      "source_lang": "en",
+      "source_hash": "feb7b0ed70921bd6",
+      "answer": "",
+      "text": "manzana\npalitos de zanahoria\nrodajas de melocotón\nclase A\nclase B",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "labels:ccss_hss_cp_a_1_3": {
+      "source_lang": "en",
+      "source_hash": "feb7b0ed70921bd6",
+      "answer": "",
+      "text": "manzana\npalitos de zanahoria\nrodajas de melocotón\nclase A\nclase B",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "labels:ccss_hss_cp_a_3_3": {
+      "source_lang": "en",
+      "source_hash": "e2843b9501352594",
+      "answer": "",
+      "text": "más de 200\n200 o menos",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "labels:entry_cond_prob": {
+      "source_lang": "en",
+      "source_hash": "d4c8243404fcc7e9",
+      "answer": "",
+      "text": "más tiros acertados\nmás tiros fallados\ncalentó\nno calentó",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_3_md_c_6": {
+      "source_lang": "en",
+      "source_hash": "d57cb71900f63f4f",
+      "answer": "",
+      "text": "Medir áreas contando cuadrados unitarios",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_3_md_c_7_a": {
+      "source_lang": "en",
+      "source_hash": "1d6967e451e34af1",
+      "answer": "",
+      "text": "Hallar el área de un rectángulo con teselado",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_3_md_c_7_b": {
+      "source_lang": "en",
+      "source_hash": "e17fa78006172752",
+      "answer": "",
+      "text": "Multiplicar las longitudes de los lados para hallar áreas de rectángulos",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_3_oa_b_5": {
+      "source_lang": "en",
+      "source_hash": "931680c2f8e45f81",
+      "answer": "",
+      "text": "Aplicar las propiedades de las operaciones para multiplicar y dividir",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_6_ee_a_2": {
+      "source_lang": "en",
+      "source_hash": "c933cf6055f211ad",
+      "answer": "",
+      "text": "Escribir, leer y evaluar expresiones con letras",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_6_ee_a_3": {
+      "source_lang": "en",
+      "source_hash": "f33d1fc43529f093",
+      "answer": "",
+      "text": "Aplicar propiedades de las operaciones para generar expresiones equivalentes",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_6_ee_b_6": {
+      "source_lang": "en",
+      "source_hash": "1c1b10431c0d13a1",
+      "answer": "",
+      "text": "Usar variables para representar números en expresiones",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_6_ee_b_7": {
+      "source_lang": "en",
+      "source_hash": "ad0d78c219066474",
+      "answer": "",
+      "text": "Resolver ecuaciones de la forma x + p = q y px = q",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_6_ns_b_4": {
+      "source_lang": "en",
+      "source_hash": "8ce5aec2e1a7ccbf",
+      "answer": "",
+      "text": "Hallar el máximo común divisor y el mínimo común múltiplo",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_6_rp_a_2": {
+      "source_lang": "en",
+      "source_hash": "05a741cad806568b",
+      "answer": "",
+      "text": "Entender el concepto de tasa unitaria",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_6_rp_a_3": {
+      "source_lang": "en",
+      "source_hash": "ea83d16e43bde68c",
+      "answer": "",
+      "text": "Usar el razonamiento con razones y tasas para resolver problemas",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_7_ee_a_1": {
+      "source_lang": "en",
+      "source_hash": "472fc3d23e30ee12",
+      "answer": "",
+      "text": "Sumar, restar, factorizar y desarrollar expresiones lineales",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_7_ee_b_4_a": {
+      "source_lang": "en",
+      "source_hash": "5001bd0aa9f8eb46",
+      "answer": "",
+      "text": "Resolver problemas verbales con px + q = r",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_7_ns_a_3": {
+      "source_lang": "en",
+      "source_hash": "22d796ee115ba5c6",
+      "answer": "",
+      "text": "Resolver problemas con operaciones con números racionales",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_7_rp_a_1": {
+      "source_lang": "en",
+      "source_hash": "072da4eec9eae0e4",
+      "answer": "",
+      "text": "Calcular tasas unitarias con razones de fracciones",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_7_rp_a_2": {
+      "source_lang": "en",
+      "source_hash": "7c9dac09e7543c6b",
+      "answer": "",
+      "text": "Reconocer y representar relaciones de proporcionalidad",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_7_rp_a_3": {
+      "source_lang": "en",
+      "source_hash": "ae4af9937c5b297b",
+      "answer": "",
+      "text": "Resolver problemas de razón y porcentaje de varios pasos",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_7_sp_c_5": {
+      "source_lang": "en",
+      "source_hash": "11e55e5049a053d7",
+      "answer": "",
+      "text": "La probabilidad es un número entre 0 y 1",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_7_sp_c_6": {
+      "source_lang": "en",
+      "source_hash": "90286e2d38d7c74a",
+      "answer": "",
+      "text": "Probabilidad aproximada a partir de la frecuencia relativa",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_7_sp_c_7": {
+      "source_lang": "en",
+      "source_hash": "deea7c0515535c80",
+      "answer": "",
+      "text": "Desarrollar un modelo de probabilidad para hallar probabilidades",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_7_sp_c_8": {
+      "source_lang": "en",
+      "source_hash": "b08884be60794688",
+      "answer": "",
+      "text": "Calcular probabilidades de sucesos compuestos",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_8_ee_c_7_b": {
+      "source_lang": "en",
+      "source_hash": "6418b9e37d19aa73",
+      "answer": "",
+      "text": "Resolver ecuaciones lineales con coeficientes racionales",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_hss_cp_a_1": {
+      "source_lang": "en",
+      "source_hash": "4ae4d73fbd79072f",
+      "answer": "",
+      "text": "Describir sucesos como subconjuntos de un espacio muestral",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_hss_cp_a_3": {
+      "source_lang": "en",
+      "source_hash": "050388c8ba92e4ff",
+      "answer": "",
+      "text": "Comprender la probabilidad condicional e independencia",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_3_md_c_6": {
+      "source_lang": "en",
+      "source_hash": "4e257bf2e185f703",
+      "answer": "",
+      "text": "Medir áreas contando cuadrados unitarios (centímetros cuadrados, metros cuadrados, pulgadas cuadradas, pies cuadrados y unidades improvisadas).",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_3_md_c_7_a": {
+      "source_lang": "en",
+      "source_hash": "1ffeaf4e933d0e15",
+      "answer": "",
+      "text": "Halla el área de un rectángulo con lados de longitud entera cubriéndolo con cuadrados, y muestra que el área es la misma que se obtiene al multiplicar las longitudes de los lados.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_3_md_c_7_b": {
+      "source_lang": "en",
+      "source_hash": "11a4469b8cb180bb",
+      "answer": "",
+      "text": "Multiplica las longitudes de los lados para hallar las áreas de rectángulos con longitudes de lados que sean números enteros, al resolver problemas de la vida real y de matemáticas, y representa los productos de números enteros como áreas rectangulares en el razonamiento matemático.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_3_oa_b_5": {
+      "source_lang": "en",
+      "source_hash": "a2d55acb8b51eb2f",
+      "answer": "",
+      "text": "Aplica las propiedades de las operaciones como estrategias para multiplicar y dividir.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_6_ee_a_2": {
+      "source_lang": "en",
+      "source_hash": "1f359b865b4c0d5a",
+      "answer": "",
+      "text": "Escribe, lee y evalúa expresiones en las que las letras representan números.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_6_ee_a_3": {
+      "source_lang": "en",
+      "source_hash": "be3c60124bcdf57c",
+      "answer": "",
+      "text": "Aplica las propiedades de las operaciones para obtener expresiones equivalentes. *Por ejemplo, aplica la propiedad distributiva a la expresión $3(2 + x)$ para obtener la expresión equivalente 6 + 3x; aplica la propiedad distributiva a la expresión 24x + 18y para obtener la expresión equivalente $6(4x + 3y)$; aplica las propiedades de las operaciones a y + y + y para obtener la expresión equivalente 3y.*",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_6_ee_b_6": {
+      "source_lang": "en",
+      "source_hash": "fd32b18814f644ff",
+      "answer": "",
+      "text": "Usa variables para representar números y escribe expresiones al resolver un problema de la vida real o un problema matemático; entiende que una variable puede representar un número desconocido o, según el propósito, cualquier número de un conjunto determinado.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_6_ee_b_7": {
+      "source_lang": "en",
+      "source_hash": "a93491b887869565",
+      "answer": "",
+      "text": "Resuelve problemas de la vida real y problemas matemáticos escribiendo y resolviendo ecuaciones de la forma $x + p = q$ y $px = q$, en los casos en que $p$, $q$ y $x$ sean todos números racionales no negativos.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_6_ns_b_4": {
+      "source_lang": "en",
+      "source_hash": "b84f537a5580e0b7",
+      "answer": "",
+      "text": "Halla el máximo común divisor de dos números enteros menores o iguales que 100 y el mínimo común múltiplo de dos números enteros menores o iguales que 12. Usa la propiedad distributiva para expresar una suma de dos números enteros de 1 a 100 con un factor común como un múltiplo de una suma de dos números enteros sin factor común. *Por ejemplo, expresa $36 + 8$ como $4(9 + 2)$.*",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_6_rp_a_2": {
+      "source_lang": "en",
+      "source_hash": "a765ce36f5f2d1e8",
+      "answer": "",
+      "text": "Comprende el concepto de tasa unitaria $\\frac{a}{b}$, asociada a la razón a:b con $b \\neq 0$, y usa el lenguaje de tasas en el contexto de una relación de razón.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_6_rp_a_3": {
+      "source_lang": "en",
+      "source_hash": "52ef1c9271bce1ba",
+      "answer": "",
+      "text": "Usa el razonamiento con razones y tasas para resolver problemas de la vida real y problemas matemáticos, por ejemplo, razonando sobre tablas de razones equivalentes, diagramas de cinta, diagramas de doble recta numérica o ecuaciones.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_7_ee_a_1": {
+      "source_lang": "en",
+      "source_hash": "3a8336725b9693a4",
+      "answer": "",
+      "text": "Aplica las propiedades de las operaciones como estrategias para sumar, restar, factorizar y desarrollar expresiones lineales con coeficientes racionales.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_7_ee_b_4_a": {
+      "source_lang": "en",
+      "source_hash": "d95cb45badd8b983",
+      "answer": "",
+      "text": "Resuelve problemas verbales que llevan a ecuaciones de la forma px + q = r y p(x + q) = r, donde p, q y r son números racionales concretos. Resuelve ecuaciones de estas formas con fluidez. Compara una solución algebraica con una solución aritmética, e identifica el orden de las operaciones usadas en cada método. *Por ejemplo, el perímetro de un rectángulo es 54 cm. Su largo es 6 cm. ¿Cuánto mide su ancho?*",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_7_ns_a_3": {
+      "source_lang": "en",
+      "source_hash": "d25bf9662415ad38",
+      "answer": "",
+      "text": "Resuelve problemas de la vida real y problemas matemáticos que impliquen las cuatro operaciones con números racionales.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_7_rp_a_1": {
+      "source_lang": "en",
+      "source_hash": "b325ec46ac018d83",
+      "answer": "",
+      "text": "Calcula las tasas unitarias asociadas a razones de fracciones, incluidas las razones de longitudes, áreas y otras cantidades medidas en unidades iguales o diferentes. *Por ejemplo, si una persona camina $\\frac{1}{2}$ milla en cada $\\frac{1}{4}$ de hora, calcula la tasa unitaria como la fracción compleja $\\frac{\\frac{1}{2}}{\\frac{1}{4}}$ millas por hora, que equivale a 2 millas por hora.*",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_7_rp_a_2": {
+      "source_lang": "en",
+      "source_hash": "bb682a2b76c9bc55",
+      "answer": "",
+      "text": "Reconocer y representar relaciones proporcionales entre cantidades.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_7_rp_a_3": {
+      "source_lang": "en",
+      "source_hash": "f1f8da2476952ee9",
+      "answer": "",
+      "text": "Usa relaciones proporcionales para resolver problemas de razones y porcentajes de varios pasos.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_7_sp_c_5": {
+      "source_lang": "en",
+      "source_hash": "ceb5901278e78c83",
+      "answer": "",
+      "text": "Comprende que la probabilidad de un suceso aleatorio es un número entre 0 y 1 que expresa lo probable que es que el suceso ocurra. Los números más grandes indican mayor probabilidad. Una probabilidad cercana a 0 indica un suceso poco probable, una probabilidad cercana a $\\frac{1}{2}$ indica un suceso que no es ni poco probable ni probable, y una probabilidad cercana a 1 indica un suceso probable.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_7_sp_c_6": {
+      "source_lang": "en",
+      "source_hash": "255c160eb578038d",
+      "answer": "",
+      "text": "Calcula de forma aproximada la probabilidad de un suceso aleatorio recogiendo datos sobre el proceso aleatorio que lo produce y observando su frecuencia relativa a largo plazo. Predice la frecuencia relativa aproximada dada la probabilidad. *Por ejemplo, al lanzar un dado de 600 veces, predice que saldrá un 3 o un 6 aproximadamente 200 veces, pero probablemente no exactamente 200 veces.*",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_7_sp_c_7": {
+      "source_lang": "en",
+      "source_hash": "1c1716e5e6a002a5",
+      "answer": "",
+      "text": "Desarrolla un modelo de probabilidad y úsalo para hallar las probabilidades de los sucesos. Compara las probabilidades del modelo con las frecuencias observadas. Si las dos no coinciden bien, explica las posibles causas de la diferencia.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_7_sp_c_8": {
+      "source_lang": "en",
+      "source_hash": "9e0f06f88355e9fd",
+      "answer": "",
+      "text": "Calcula las probabilidades de eventos compuestos usando listas organizadas, tablas, diagramas de árbol y simulaciones.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_8_ee_c_7_b": {
+      "source_lang": "en",
+      "source_hash": "338423f4b63d2fca",
+      "answer": "",
+      "text": "Resuelve ecuaciones lineales con coeficientes racionales, incluidas las ecuaciones cuya solución requiere desarrollar expresiones usando la propiedad distributiva y agrupar términos semejantes.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_hss_cp_a_1": {
+      "source_lang": "en",
+      "source_hash": "1f87f5bdd112b330",
+      "answer": "",
+      "text": "Describe los sucesos como subconjuntos de un espacio muestral (el conjunto de todos los resultados) usando características (o categorías) de los resultados, o como uniones, intersecciones o complementos de otros sucesos (\"o\", \"y\", \"no\").",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_hss_cp_a_3": {
+      "source_lang": "en",
+      "source_hash": "97f8b6298a892ac8",
+      "answer": "",
+      "text": "Comprende la probabilidad condicionada de A dado B como $\\frac{P(A and B)}{P(B)}$, e interpreta la independencia de A y B como que la probabilidad condicionada de A dado B es igual a la probabilidad de A, y que la probabilidad condicionada de B dado A es igual a la probabilidad de B.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "topic:entry_area_rect": {
+      "source_lang": "en",
+      "source_hash": "5b5e39fa2f1387aa",
+      "answer": "",
+      "text": "Área de rectángulos (problemas verbales)",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "topic:entry_cond_prob": {
+      "source_lang": "en",
+      "source_hash": "24b6cb6aa2b428c4",
+      "answer": "",
+      "text": "Probabilidad condicionada",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "topic:entry_linear_eq": {
+      "source_lang": "en",
+      "source_hash": "4e5abb7b9b0eb4f4",
+      "answer": "",
+      "text": "Resolución de ecuaciones lineales",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    }
+  }
+}

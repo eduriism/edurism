@@ -1,0 +1,1183 @@
+{
+  "lang": "tr",
+  "items": {
+    "aliases:entry_area_rect": {
+      "source_lang": "en",
+      "source_hash": "346d003575ce4a8d",
+      "answer": "",
+      "text": "alan\ndikdörtgen\nuzunluk çarpı genişlik\nmetrekare\nbahçe\nzemin",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "aliases:entry_cond_prob": {
+      "source_lang": "en",
+      "source_hash": "ac552ded07c91050",
+      "answer": "",
+      "text": "koşullu olasılık\nP(A given B)\nP(A|B)\nverilen olasılık\niki yönlü tablo\nbağımlı olaylar",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "aliases:entry_linear_eq": {
+      "source_lang": "en",
+      "source_hash": "b9bb65405d7c900b",
+      "answer": "",
+      "text": "doğrusal denklem\nx için çöz\ndenklem\nbilinmeyen\nyeniden düzenle\ndenge",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_3_md_c_6_1": {
+      "source_lang": "en",
+      "source_hash": "6d7439d64c8a6601",
+      "answer": "18",
+      "text": "Dikdörtgenin alanını bul. Resim açıklaması: Diyagram. Dikdörtgen, aynı büyüklükte 2 sıra ve her sırada 9 kareye bölünmüş.",
+      "key_terms": {
+        "area": "alan",
+        "rectangle": "dikdörtgen",
+        "rows": "sıra"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_3_md_c_6_2": {
+      "source_lang": "en",
+      "source_hash": "022c8c6c19810378",
+      "answer": "30",
+      "text": "Dikdörtgenin alanını bul. Görsel açıklaması: Diyagram. Dikdörtgen, eş büyüklükte 6 sıra ve her sırada 5 kare olacak şekilde bölünmüş.",
+      "key_terms": {
+        "area": "alan",
+        "rectangle": "dikdörtgen",
+        "rows": "sıra"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_3_md_c_6_3": {
+      "source_lang": "en",
+      "source_hash": "0038ab028949475f",
+      "answer": "40",
+      "text": "Dikdörtgenin alanını bul. Görsel açıklaması: Diyagram. Dikdörtgen, eşit büyüklükte karelerden oluşan 5 sıra ve her sırada 8 kare olacak şekilde bölünmüş.",
+      "key_terms": {
+        "area": "alan",
+        "rectangle": "dikdörtgen",
+        "rows": "sıra"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_3_md_c_7_a_1": {
+      "source_lang": "en",
+      "source_hash": "926c54f496d93384",
+      "answer": "90",
+      "text": "Elena, Portekiz'deki azulejoları öğrendikten sonra kendi çini sanat eserini yapıyor. Bu dikdörtgen, Elena'nın döşediği projeyi gösteriyor. Her karonun kenar uzunluğu 1 inç. Bütün dikdörtgeni döşemek için kaç karo gerekir? Resim açıklaması: Dikdörtgen. 1. sıra, 10 karo. 2. sıra, 4 karo. 3. sıra, 3 karo. 4. sıra, 2 karo. 5. ile 9. sıralar, her biri 1 karo.",
+      "key_terms": {
+        "rectangle": "dikdörtgen",
+        "tiles": "karo"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_3_md_c_7_a_2": {
+      "source_lang": "en",
+      "source_hash": "de6cbbdfbe362bfa",
+      "answer": "32",
+      "text": "Dikdörtgenin alanı kare metre cinsinden kaçtır? Dikdörtgenin kenarlarındaki çizgiler birbirinden 1 metre uzaklıktadır. Resim açıklaması: 8 birim uzunluğunda ve 4 birim genişliğinde bir dikdörtgen.",
+      "key_terms": {
+        "area": "alan",
+        "rectangle": "dikdörtgen"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_3_md_c_7_b_1": {
+      "source_lang": "en",
+      "source_hash": "19203bc353d4492c",
+      "answer": "40",
+      "text": "Dikdörtgenin alanını bul. Resim açıklaması: Bir dikdörtgen. Sol kenarı 4 santimetre olarak etiketlenmiş. Üst kenarı 10 santimetre olarak etiketlenmiş. Diğer kenarlar etiketlenmemiş.",
+      "key_terms": {
+        "area": "alan",
+        "rectangle": "dikdörtgen"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_3_md_c_7_b_2": {
+      "source_lang": "en",
+      "source_hash": "3d51f26a5057136a",
+      "answer": "8",
+      "text": "Dikdörtgenin alanı 40 santimetrekaredir. Dikdörtgenin eksik kenar uzunluğunu bulun. Resim açıklaması: Bir dikdörtgen. Sol kenarı 5 santimetre olarak etiketlenmiş. Üst kenarı soru işareti ile etiketlenmiş. Diğer kenarları etiketsiz.",
+      "key_terms": {
+        "area": "alan",
+        "rectangle": "dikdörtgen",
+        "length": "uzunluk"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_3_md_c_7_b_3": {
+      "source_lang": "en",
+      "source_hash": "860f26d10914e8fe",
+      "answer": "18",
+      "text": "Mark genişliği 3 fit olan bir yazı tahtası yaptı. Uzunluğu genişliğinin 2 katı. Yazı tahtasının alanı nedir?",
+      "key_terms": {
+        "area": "alan"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_3_oa_b_5_1": {
+      "source_lang": "en",
+      "source_hash": "3229734371f7c401",
+      "answer": "72",
+      "text": "Noah, $(10 \\times 8) - (1 \\times 8)$ işlemini yaparak $9 \\times 8$ sonucunu buluyor. Noah'ın yöntemini kullanarak $9 \\times 8$ işleminin sonucunu hesapla.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_3_oa_b_5_2": {
+      "source_lang": "en",
+      "source_hash": "81553a51b51f1c7c",
+      "answer": "92",
+      "text": "Mai'nin $4 \\times 21$ işlemini hesaplamak için kullandığı strateji şöyle: “Önce 21'i iki katına çıkarıyorum, 42 eder. Sonra 42'yi iki katına çıkarıyorum, 84 eder.” Mai'nin stratejisini kullanarak $4 \\times 23$ işleminin sonucunu bul.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_6_ee_a_2_1": {
+      "source_lang": "en",
+      "source_hash": "c23dcb66adaf287d",
+      "answer": "15",
+      "text": "Bu ifadeyi hesaplayın. $7 + 2^3$",
+      "key_terms": {
+        "expression": "ifade"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_6_ee_a_2_2": {
+      "source_lang": "en",
+      "source_hash": "651204430b46e2f0",
+      "answer": "72",
+      "text": "Bu ifadenin değerini bulun. $2 \\cdot 6^2$",
+      "key_terms": {
+        "expression": "ifade"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_6_ee_a_2_3": {
+      "source_lang": "en",
+      "source_hash": "494e55887035432a",
+      "answer": "2",
+      "text": "Şu ifadeyi hesaplayın. $8 \\cdot (\\frac{1}{2})^2$",
+      "key_terms": {
+        "expression": "ifade"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_6_ee_a_3_1": {
+      "source_lang": "en",
+      "source_hash": "cd00d4272fbc3d16",
+      "answer": "70",
+      "text": "Bu ifadeyi zihninden hesapla: $35\\cdot 91-35\\cdot 89$",
+      "key_terms": {
+        "expression": "ifade"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_6_ee_a_3_2": {
+      "source_lang": "en",
+      "source_hash": "9549ca9e1f444d7a",
+      "answer": "2200",
+      "text": "Bu ifadeyi zihninden hesapla: $22\\cdot 87+22\\cdot 13$",
+      "key_terms": {
+        "expression": "ifade"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_6_ee_a_3_3": {
+      "source_lang": "en",
+      "source_hash": "36cb2d9a2b804373",
+      "answer": "350",
+      "text": "Aşağıdaki ifadenin değerini zihinden bul. $3.5\\cdot 40+3.5\\cdot 60$",
+      "key_terms": {
+        "expression": "ifade"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_6_ee_b_6_1": {
+      "source_lang": "en",
+      "source_hash": "59bee635c16cc5f6",
+      "answer": "19",
+      "text": "Bir el işi projesinin talimatlarına göre, kırmızı bir şeridin uzunluğu, mavi bir şeridin uzunluğundan 7 inç eksik olmalıdır. Kırmızı şerit 12 inç ise mavi şerit ne kadar uzundur?",
+      "key_terms": {
+        "length": "uzunluk"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_6_ee_b_6_2": {
+      "source_lang": "en",
+      "source_hash": "613ba176f942f826",
+      "answer": "6",
+      "text": "Tyler'ın Mai'den 3 kat fazla kitabı var. Tyler'ın 18 kitabı var. Mai'nin kaç kitabı var?",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_6_ee_b_6_3": {
+      "source_lang": "en",
+      "source_hash": "80d322b25224a2d8",
+      "answer": "43",
+      "text": "Kiran'ın teyzesi, Kiran'dan 17 yaş büyüktür. Teyzesi 60 yaşında olduğunda Kiran kaç yaşında olacak?",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_6_ee_b_7_1": {
+      "source_lang": "en",
+      "source_hash": "c713d834c292d353",
+      "answer": "7",
+      "text": "Diego, $5 \\cdot x = 35$ eşitliğinde $x$ değerini bulmaya çalışıyor. $x$ değerini bul.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_6_ee_b_7_2": {
+      "source_lang": "en",
+      "source_hash": "d2fc42b23895a9bf",
+      "answer": "12.9",
+      "text": "Denklemi çözün. $y + 1.8 = 14.7$",
+      "key_terms": {
+        "equation": "denklem"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_6_ee_b_7_3": {
+      "source_lang": "en",
+      "source_hash": "ad9eca6f8254d4c0",
+      "answer": "12",
+      "text": "Denklemi çöz. $6 = \\frac{1}{2} z$",
+      "key_terms": {
+        "equation": "denklem"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_6_ns_b_4_1": {
+      "source_lang": "en",
+      "source_hash": "6003b57080520699",
+      "answer": "15",
+      "text": "Bir okul korosunda 90 altıncı sınıf öğrencisi ve 75 yedinci sınıf öğrencisi var. Müzik öğretmeni, her grupta altıncı ve yedinci sınıf öğrencilerinin aynı sayıda bulunduğu sahne grupları oluşturmak istiyor. Mümkün olduğunca çok grup oluşturmak istiyor. Oluşturulabilecek en büyük grup sayısı kaçtır?",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_6_ns_b_4_2": {
+      "source_lang": "en",
+      "source_hash": "7ab0558df78f8b10",
+      "answer": "30",
+      "text": "10 ve 15 sayılarının en küçük ortak katı nedir?",
+      "key_terms": {
+        "least_common_multiple": "en küçük ortak kat"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_6_ns_b_4_3": {
+      "source_lang": "en",
+      "source_hash": "49e9f0270621d519",
+      "answer": "3",
+      "text": "42 ve 15 sayılarının en büyük ortak çarpanı nedir?",
+      "key_terms": {
+        "greatest_common_factor": "en büyük ortak çarpan"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_6_rp_a_2_1": {
+      "source_lang": "en",
+      "source_hash": "e33fd51614573473",
+      "answer": "4",
+      "text": "Bir çiftlikte 12,00 \\$ karşılığında 3 pint ahududu toplayabilirsin. Bir pintin fiyatı nedir?",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_6_rp_a_2_2": {
+      "source_lang": "en",
+      "source_hash": "c5f85ed86c3af88e",
+      "answer": "1/4",
+      "text": "Bir çiftlikte \\$12,00 karşılığında 3 pint ahududu toplayabilirsin. Her dolar karşılığında kaç pint alırsın?",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_6_rp_a_2_3": {
+      "source_lang": "en",
+      "source_hash": "253a965017e01171",
+      "answer": "525",
+      "text": "Bir arabanın deposunda 15 galon benzin var. Araba her galon benzinle 35 mil yol gidiyor. Araba 1 mil gitmek için $\\frac{1}{35}$ galon benzin kullanıyor. Araba 15 galonla ne kadar yol gidebilir?",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_6_rp_a_3_1": {
+      "source_lang": "en",
+      "source_hash": "1f9d1dbb043be16a",
+      "answer": "11",
+      "text": "Diego 4 dakikada 140 kelimeyi yazabiliyor. Bu hızla 385 kelimeyi yazmak ona ne kadar sürer?",
+      "key_terms": {
+        "rate": "hız"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_6_rp_a_3_2": {
+      "source_lang": "en",
+      "source_hash": "ffbafb3583d16a54",
+      "answer": "52",
+      "text": "Andre 3 kitap için \\$13 ödedi. Diego, aynı hız üzerinden 12 kitap aldı. Diego 12 kitap için ne kadar ödedi?",
+      "key_terms": {
+        "rate": "hız"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_6_rp_a_3_3": {
+      "source_lang": "en",
+      "source_hash": "ce53c20ad3ca998e",
+      "answer": "1200",
+      "text": "Bir fotokopi makinesi her 4 dakikada 480 kopya yazdırabiliyor. 10 dakikada kaç kopya yazdırabilir?",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_ee_a_1_1": {
+      "source_lang": "en",
+      "source_hash": "aeb028c819151067",
+      "answer": "30",
+      "text": "Bu ifadeyi daha az terim içerecek şekilde yazın. $3 \\cdot 15 + 4 \\cdot 15 - 5 \\cdot 15$",
+      "key_terms": {
+        "expression": "ifade"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_ee_a_1_2": {
+      "source_lang": "en",
+      "source_hash": "6d77da736b008c0b",
+      "answer": "-5",
+      "text": "Aşağıdaki ifadenin değerini zihinden bul. $2 - (3 + 4)$",
+      "key_terms": {
+        "expression": "ifade"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_ee_a_1_3": {
+      "source_lang": "en",
+      "source_hash": "04121eda7c96f30a",
+      "answer": "-10",
+      "text": "Aşağıdaki ifadenin değerini zihinden hesapla. $2 - 3 \\cdot 4$",
+      "key_terms": {
+        "expression": "ifade"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_ee_b_4_a_1": {
+      "source_lang": "en",
+      "source_hash": "cdcc20bc2aeee1b4",
+      "answer": "58",
+      "text": "Bebek zürafa doğduğunda 132 pound ağırlığındaydı. İlk 7 ay boyunca sabit bir hızla kilo aldı ve ağırlığı 538 pound'a ulaştı. Her ay ne kadar kilo aldı?",
+      "key_terms": {
+        "rate": "hız"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_ee_b_4_a_2": {
+      "source_lang": "en",
+      "source_hash": "764d135dde245b88",
+      "answer": "15",
+      "text": "Altı takım sahada futbol oynuyor. Bütün takımların oyuncu sayısı aynı. Başantrenör her takımdan 2 oyuncunun bazı ekipmanları taşımasına yardım etmesini istiyor. Şimdi sahada 78 oyuncu var. Her takımdaki oyuncu sayısını veren bir denklem yazın ve çözün. Çözüm, her takımdaki oyuncu sayısıdır.",
+      "key_terms": {
+        "equation": "denklem",
+        "solution": "çözüm"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_ee_b_4_a_3": {
+      "source_lang": "en",
+      "source_hash": "39d90edc6f76906b",
+      "answer": "-7",
+      "text": "Denklemi çöz. $-5(x-1) = 40$",
+      "key_terms": {
+        "equation": "denklem"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_ns_a_3_1": {
+      "source_lang": "en",
+      "source_hash": "cec0520cebdf7a91",
+      "answer": "12",
+      "text": "Bir banka, vadesiz hesap için aylık \\$7,50 hizmet ücreti alıyor. Bir banka hesabında \\$85,00 var. Hizmet ücretinin dışında hesaba para yatırılmıyor ve hesaptan para çekilmiyorsa, hesap bakiyesi kaç ay sonra negatif olur?",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_ns_a_3_2": {
+      "source_lang": "en",
+      "source_hash": "5474e3a6fa153636",
+      "answer": "120",
+      "text": "Büyük bir akvaryum, bir hortumla suyla doldurulmaktadır. Bir sorun nedeniyle sensör, doldurma işleminin bir süre sonrasına kadar çalışmaya başlamaz. Sensör kaydına sıfırıncı dakikada başlar. Sensör başlangıçta tankta 225 litre su olduğunu algılar. Hortum akvaryumu dakikada 15 litre sabit bir hız ile doldurur. Daha sonra biri, sensörün başlamasından önceki zamanlardaki su miktarını bulmak için verileri kullanmak ister. Sensör -7 dakikada ne okumalıydı?",
+      "key_terms": {
+        "rate": "hız"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_ns_a_3_3": {
+      "source_lang": "en",
+      "source_hash": "dde91af2f6ba690c",
+      "answer": "-17",
+      "text": "$-22 -(-5)$ ifadesinin değerini bulun.",
+      "key_terms": {
+        "expression": "ifade"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_rp_a_1_1": {
+      "source_lang": "en",
+      "source_hash": "4ab3e563301ade36",
+      "answer": "12.5",
+      "text": "Bir bisikletçi 0,3 saatte 3,75 mil yol gitti. Saatte kaç mil hızla gidiyordu?",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_rp_a_1_2": {
+      "source_lang": "en",
+      "source_hash": "a408d405a79a5d18",
+      "answer": "18",
+      "text": "Bir karınca çiftliği $\\frac12$ elma tüketmek için 3 gün harcıyor. Bu hızla, karınca çiftliği 3 elmayı kaç günde tüketir?",
+      "key_terms": {
+        "rate": "hız"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_rp_a_1_3": {
+      "source_lang": "en",
+      "source_hash": "03ee2b9d081116fe",
+      "answer": "24",
+      "text": "Jasper yeşili adı verilen bir boya tonu yapmak için 4 quart yeşil boyayı $\\frac23$ fincan siyah boyayla karıştırın. Jasper yeşili yapmak için 4 fincan siyah boyayla ne kadar yeşil boya karıştırılmalıdır?",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_rp_a_2_1": {
+      "source_lang": "en",
+      "source_hash": "fc044895ad787654",
+      "answer": "3/7",
+      "text": "Belirli bir pembe tonu, 7 bardak beyaz boyaya 3 bardak kırmızı boya eklenerek elde edilir. 1 bardak beyaz boyaya kaç bardak kırmızı boya eklenmelidir?",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_rp_a_2_2": {
+      "source_lang": "en",
+      "source_hash": "6ca2d06249a56f54",
+      "answer": "97.5",
+      "text": "Bir araba otoyolda sabit bir hızla ilerliyor. Bu hız $d = 65t$ denklemiyle gösteriliyor. Burada $d$, arabanın bu hızla $t$ saatte aldığı mesafeyi mil cinsinden gösterir. Araba 1,5 saatte kaç mil yol alır?",
+      "key_terms": {
+        "equation": "denklem"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_rp_a_2_3": {
+      "source_lang": "en",
+      "source_hash": "80026cac710ce28a",
+      "answer": "867",
+      "text": "Elena'nın her biri 17 fluid ounce alan birkaç su şişesi var. 51 şişede ne kadar su var?",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_rp_a_3_1": {
+      "source_lang": "en",
+      "source_hash": "bcedcdde6e9f9935",
+      "answer": "300",
+      "text": "Bir fırın bu ay geçen aya göre %25 daha fazla tereyağı kullandı. Fırın geçen ay 240 kilogram tereyağı kullandıysa, bu ay ne kadar kullandı?",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_rp_a_3_2": {
+      "source_lang": "en",
+      "source_hash": "29afb624d5ee495a",
+      "answer": "1.4",
+      "text": "Geçen hafta çiftçi pazarında portakalın fiyatı pound başına \\$1,75 idi. Bu hafta fiyat %20 düştü. Bu hafta portakalın fiyatı nedir?",
+      "key_terms": {
+        "price": "fiyat"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_rp_a_3_3": {
+      "source_lang": "en",
+      "source_hash": "b50acefc7b78cb15",
+      "answer": "138",
+      "text": "Bir çift tasarımcı spor ayakkabı \\$120 karşılığında satın alındı. Satın alındığından beri fiyatı %15 arttı. Yeni fiyat nedir?",
+      "key_terms": {
+        "price": "fiyat"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_sp_c_5_1": {
+      "source_lang": "en",
+      "source_hash": "1afa4016cc2cea59",
+      "answer": "0",
+      "text": "Bir çark 8 eşit bölüme ayrılmıştır. Bunların 2 tanesi bronz, 1 tanesi gümüş ve 5 tanesi altın renktedir. Çarkın platin rengine gelme olasılığı nedir?",
+      "key_terms": {
+        "spinner": "çark",
+        "probability": "olasılık"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_sp_c_5_2": {
+      "source_lang": "en",
+      "source_hash": "21840298b6cf8282",
+      "answer": "0",
+      "text": "Bir çark 5 eşit bölüme ayrılmıştır. Bunlardan 2 tanesi kırmızı, 1 tanesi turuncu, 1 tanesi sarı ve 1 tanesi yeşildir. Çarkın mavi üzerinde durma olasılığı nedir?",
+      "key_terms": {
+        "spinner": "çark",
+        "probability": "olasılık"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_sp_c_6_1": {
+      "source_lang": "en",
+      "source_hash": "6c766ca364a1c3b8",
+      "answer": "5",
+      "text": "Bir çarkın dört eşit bölümü vardır ve her bölümde “MATH” kelimesindeki harflerden biri yazmaktadır. Çarkı 20 kez çeviriyorsun. Çark kaç kez A üzerine duracak sence yaklaşık olarak?",
+      "key_terms": {
+        "spinner": "çark"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_sp_c_6_2": {
+      "source_lang": "en",
+      "source_hash": "43a62cf2c03c4923",
+      "answer": "43/60",
+      "text": "Andre bir torbadan 60 kez bir blok çekiyor ve bunların 43 tanesinin yeşil olduğunu not ediyor. Andre, bu torbadan yeşil bir blok çekmenin olasılığını nasıl tahmin etmelidir?",
+      "key_terms": {
+        "probability": "olasılık"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_sp_c_6_3": {
+      "source_lang": "en",
+      "source_hash": "bf34e7cdad0df0d0",
+      "answer": "25",
+      "text": "Bir ders kitabında 1'den başlayarak sırayla numaralandırılmış 428 sayfa var. Kitapta rastgele bir sayfaya çeviriyorsun ve herhangi bir sayfada durma olasılığın eşit. Bu deneyi 50 kez tekrarlarsan, yaklaşık kaç kez çift numaralı bir sayfaya geleceğini bekliyorsun?",
+      "key_terms": {
+        "random": "rastgele"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_sp_c_7_1": {
+      "source_lang": "en",
+      "source_hash": "d8dec8f384cd7bb0",
+      "answer": "1/4",
+      "text": "Yılın rastgele bir ayını seçtiğimizde, adı “J” harfiyle başlayan bir ay gelme olasılığı nedir? Takılırsan, örnek uzayı yazmayı düşün.",
+      "key_terms": {
+        "probability": "olasılık",
+        "sample_space": "örnek uzay"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_sp_c_7_2": {
+      "source_lang": "en",
+      "source_hash": "fc3466eec6a94ee7",
+      "answer": "1/428",
+      "text": "Bir ders kitabında 1'den başlayarak sırayla numaralandırılmış 428 sayfa vardır. Kitabın içinde, her sayfada durma olasılığı eşit olacak şekilde rastgele bir sayfaya çeviriyorsun. 45. sayfaya gelme olasılığı nedir?",
+      "key_terms": {
+        "probability": "olasılık",
+        "random": "rastgele"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_sp_c_7_3": {
+      "source_lang": "en",
+      "source_hash": "5e1ed179b581783c",
+      "answer": "26",
+      "text": "Bir bilgisayar alfabeden rastgele bir harf seçer. Örnek uzayda kaç farklı sonuç vardır?",
+      "key_terms": {
+        "outcomes": "sonuç",
+        "sample_space": "örnek uzay"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_sp_c_8_1": {
+      "source_lang": "en",
+      "source_hash": "63f9246c4f69ccda",
+      "answer": "1/20",
+      "text": "Bir sakız makinesinde 5 renk (beyaz, kırmızı, yeşil, mavi ve sarı) sakız vardır ve her birinin çıkma şansı eşittir. İkinci bir makinede hayvan şeklinde 4 farklı lastik bant (aslan, fil, at ve timsah) vardır ve her birinin çıkma şansı eşittir. Her makineden birer ürün satın alırsan, sarı bir sakız ve aslan figürlü bir lastik bant alma olasılığı nedir?",
+      "key_terms": {
+        "probability": "olasılık"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_sp_c_8_2": {
+      "source_lang": "en",
+      "source_hash": "eaa3da1eb1f914b8",
+      "answer": "3/50",
+      "text": "1 ile 10 arasındaki sayılar bir torbaya konuluyor. 5 ile 14 arasındaki sayılar başka bir torbaya konuluyor. Her torbadan bir sayı seçtiğinizde, aynı sayıyı elde etme olasılığı nedir?",
+      "key_terms": {
+        "probability": "olasılık"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_7_sp_c_8_3": {
+      "source_lang": "en",
+      "source_hash": "d129731a8e8f72de",
+      "answer": "35/36",
+      "text": "3 normal zar atıldığında üç sayının hepsinin aynı gelme olasılığı $\\frac{6}{216}$ tir. Üç sayının hepsinin aynı olmama olasılığı nedir?",
+      "key_terms": {
+        "probability": "olasılık"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_8_ee_c_7_b_1": {
+      "source_lang": "en",
+      "source_hash": "c2ad6baede5a3676",
+      "answer": "-4/3",
+      "text": "$3(x-4)=12x$ denklemini çöz.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_8_ee_c_7_b_2": {
+      "source_lang": "en",
+      "source_hash": "1aaa1e18b1fa3b7b",
+      "answer": "-5",
+      "text": "Denklemi çöz. $2c-3=2(6-c)+7c$",
+      "key_terms": {
+        "equation": "denklem"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_8_ee_c_7_b_3": {
+      "source_lang": "en",
+      "source_hash": "08530949cf11bda7",
+      "answer": "3",
+      "text": "Denklemi çöz ve çözümünü kontrol et. $3(3-3x)=2(x+3)-30$",
+      "key_terms": {
+        "equation": "denklem",
+        "solution": "çözüm"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_hss_cp_a_1_1": {
+      "source_lang": "en",
+      "source_hash": "206cf9e74c784848",
+      "answer": "12",
+      "text": "Bir öğrenci \"cat\" kelimesinden rastgele bir harf ve \"meow\" kelimesinden rastgele bir harf seçiyor. Örnek uzayda kaç sonuç vardır?",
+      "key_terms": {
+        "random": "rastgele",
+        "outcomes": "sonuç",
+        "sample_space": "örnek uzay"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_hss_cp_a_1_2": {
+      "source_lang": "en",
+      "source_hash": "e25487c4f59080d0",
+      "answer": "10/23",
+      "text": "İki ilkokul sınıfı bir gezive çıkacak ve onlara atıştırmalık verilecek. Her öğrenci bir atıştırmalık seçeneği seçer. Tablo, sınıftaki her öğrencinin atıştırmalık tercihini özetlemektedir. $\\begin{array}{l|ccc}  & \\text{elma} & \\text{havuç çubukları} & \\text{şeftali dilimleri} \\\\ \\hline \\text{A sınıfı} & 4 & 6 & 12 \\\\ \\text{B sınıfı} & 7 & 3 & 14 \\end{array}$ Rastgele seçilen bir öğrencinin atıştırmalık olarak elma veya havuç çubuklarını tercih etme olasılığı nedir?",
+      "key_terms": {
+        "probability": "olasılık"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_hss_cp_a_1_3": {
+      "source_lang": "en",
+      "source_hash": "ea2633a4dad1b683",
+      "answer": "3/46",
+      "text": "İki ilkokul sınıfı gezi için yola çıkacak ve onlara atıştırmalık verilecek. Her öğrenci bir atıştırmalık seçeneği seçer. Tablo, sınıftaki her öğrencinin atıştırmalık tercihini özetlemektedir. $\\begin{array}{l|ccc}  & \\text{elma} & \\text{havuç çubukları} & \\text{şeftali dilimleri} \\\\ \\hline \\text{A sınıfı} & 4 & 6 & 12 \\\\ \\text{B sınıfı} & 7 & 3 & 14 \\end{array}$ Rastgele seçilen bir öğrencinin B sınıfında olması ve atıştırmalık olarak havuç çubuklarını tercih etmesi olasılığı nedir?",
+      "key_terms": {
+        "probability": "olasılık"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_hss_cp_a_3_1": {
+      "source_lang": "en",
+      "source_hash": "cae8d5c488abd98e",
+      "answer": "1/6",
+      "text": "Jada standart bir zar atıyor, sonra bir zar daha atıyor. İlk atış 6 olduğu koşulunda, ikinci atışın 5 olma olasılığı nedir?",
+      "key_terms": {
+        "probability": "olasılık",
+        "condition": "koşul"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_hss_cp_a_3_2": {
+      "source_lang": "en",
+      "source_hash": "af6cdc59db37be81",
+      "answer": "1/2",
+      "text": "Andre bir adil madeni parayı atıyor ve sonra bir adil madeni para daha atıyor. İlk atış yazı geldiği koşulunda, ikinci parada yazı gelme olasılığı nedir?",
+      "key_terms": {
+        "probability": "olasılık",
+        "condition": "koşul"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "ccss_hss_cp_a_3_3": {
+      "source_lang": "en",
+      "source_hash": "c6acde5e581f4d9d",
+      "answer": "3/4",
+      "text": "Aşağıdaki çift yönlü tablo, 2016 ve 2017 yıllarında ortalama mısır verimi dekar başına 200 bushel'in üzerinde olan kuzeybatı Iowa ilçelerinin sayısını göstermektedir. $\\begin{array}{l|cc}  & \\text{2016} & \\text{2017} \\\\ \\hline \\text{200'den fazla} & 9 & 6 \\\\ \\text{200 veya daha az} & 3 & 6 \\end{array}$ Kuzeybatı Iowa'da rastgele seçilen bir ilçenin, 2016 yılında olduğu koşulu altında ortalama mısır veriminin acre başına 200 bushel'in üzerinde olma olasılığı nedir?",
+      "key_terms": {
+        "two_way_table": "çift yönlü tablo",
+        "probability": "olasılık",
+        "condition": "koşul"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "entry_area_rect": {
+      "source_lang": "en",
+      "source_hash": "daa6133b6745c55d",
+      "answer": "768",
+      "text": "Bir pencere 8 cam parçasından oluşur. Her cam parçasının uzunluğu 12 inç, genişliği 8 inçtir. Pencerenin alanı nedir?",
+      "key_terms": {
+        "area": "alan",
+        "length": "uzunluk",
+        "width": "genişlik"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "entry_cond_prob": {
+      "source_lang": "en",
+      "source_hash": "9ebbaf2ae328b0b9",
+      "answer": "14/31",
+      "text": "Çift yönlü tablo, bir takımın oynadığı maçların, takım ısınma yapıp yapmadığına ve maç sırasında kaçırdığı atışlardan daha fazla isabetli atış yapıp yapmadığına göre kategorilere ayrılmış sayısını göstermektedir. $\\begin{array}{l|cc}  & \\text{daha fazla isabetli atış} & \\text{daha fazla kaçırılan atış} \\\\ \\hline \\text{ısındı} & 14 & 6 \\\\ \\text{ısınmadı} & 17 & 15 \\end{array}$ Bu maçlardan biri rastgele seçiliyor. A olayı \"ısınma yapılan maç\", B olayı ise \"kaçırılandan daha fazla isabetli atış yapılan maç\" olsun. Verileri kullanarak $P(\\text{A | B})$ değerini tahmin edin.\n\nNot: \\text{...} içindeki etiketler Türkçeye çevrilmiştir: \\text{daha fazla isabetli atış} -> \\text{daha fazla isabetli atış}, \\text{daha fazla kaçırılan atış} -> \\text{daha fazla kaçırılan atış}, \\text{ısındı} -> \\text{ısınma yapılan}, \\text{ısınmadı} -> \\text{ısınma yapılmayan}.",
+      "key_terms": {
+        "two_way_table": "çift yönlü tablo",
+        "random": "rastgele"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "entry_linear_eq": {
+      "source_lang": "en",
+      "source_hash": "2a970760fea37e9c",
+      "answer": "8",
+      "text": "Denklemi çözün ve çözümünüzü kontrol edin. $\\frac13(z+4)-6=\\frac23(5-z)$",
+      "key_terms": {
+        "equation": "denklem",
+        "solution": "çözüm"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "labels:ccss_hss_cp_a_1_2": {
+      "source_lang": "en",
+      "source_hash": "feb7b0ed70921bd6",
+      "answer": "",
+      "text": "elma\nhavuç çubukları\nşeftali dilimleri\nA sınıfı\nB sınıfı",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "labels:ccss_hss_cp_a_1_3": {
+      "source_lang": "en",
+      "source_hash": "feb7b0ed70921bd6",
+      "answer": "",
+      "text": "elma\nhavuç çubukları\nşeftali dilimleri\nA sınıfı\nB sınıfı",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "labels:ccss_hss_cp_a_3_3": {
+      "source_lang": "en",
+      "source_hash": "e2843b9501352594",
+      "answer": "",
+      "text": "200'den fazla\n200 veya daha az",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "labels:entry_cond_prob": {
+      "source_lang": "en",
+      "source_hash": "d4c8243404fcc7e9",
+      "answer": "",
+      "text": "daha fazla isabetli atış\ndaha fazla kaçırılan atış\nısındı\nısınmadı",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_3_md_c_6": {
+      "source_lang": "en",
+      "source_hash": "d57cb71900f63f4f",
+      "answer": "",
+      "text": "Birim karelerin sayılmasıyla alan ölçme",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_3_md_c_7_a": {
+      "source_lang": "en",
+      "source_hash": "1d6967e451e34af1",
+      "answer": "",
+      "text": "Döşeme ile dikdörtgenin alanını bulma",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_3_md_c_7_b": {
+      "source_lang": "en",
+      "source_hash": "e17fa78006172752",
+      "answer": "",
+      "text": "Dikdörtgenlerin alanlarını bulmak için kenar uzunluklarını çarpma",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_3_oa_b_5": {
+      "source_lang": "en",
+      "source_hash": "931680c2f8e45f81",
+      "answer": "",
+      "text": "Çarpma ve bölmede işlem özelliklerini uygulama",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_6_ee_a_2": {
+      "source_lang": "en",
+      "source_hash": "c933cf6055f211ad",
+      "answer": "",
+      "text": "Harfli ifadeleri yazma, okuma ve değerlendirme",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_6_ee_a_3": {
+      "source_lang": "en",
+      "source_hash": "f33d1fc43529f093",
+      "answer": "",
+      "text": "İşlem özelliklerini kullanarak eşdeğer ifadeler üretme",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_6_ee_b_6": {
+      "source_lang": "en",
+      "source_hash": "1c1b10431c0d13a1",
+      "answer": "",
+      "text": "İfadelerde sayıları temsil etmek için değişkenleri kullanma",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_6_ee_b_7": {
+      "source_lang": "en",
+      "source_hash": "ad0d78c219066474",
+      "answer": "",
+      "text": "x + p = q ve px = q biçimindeki denklemleri çözme",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_6_ns_b_4": {
+      "source_lang": "en",
+      "source_hash": "8ce5aec2e1a7ccbf",
+      "answer": "",
+      "text": "En büyük ortak bölen ve en küçük ortak katı bulma",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_6_rp_a_2": {
+      "source_lang": "en",
+      "source_hash": "05a741cad806568b",
+      "answer": "",
+      "text": "Birim oran kavramını anlama",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_6_rp_a_3": {
+      "source_lang": "en",
+      "source_hash": "ea83d16e43bde68c",
+      "answer": "",
+      "text": "Oran ve hız akıl yürütmesiyle problem çözme",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_7_ee_a_1": {
+      "source_lang": "en",
+      "source_hash": "472fc3d23e30ee12",
+      "answer": "",
+      "text": "Doğrusal ifadeleri toplama, çıkarma, çarpanlarına ayırma ve açma",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_7_ee_b_4_a": {
+      "source_lang": "en",
+      "source_hash": "5001bd0aa9f8eb46",
+      "answer": "",
+      "text": "px + q = r biçimindeki sözel problemleri çözme",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_7_ns_a_3": {
+      "source_lang": "en",
+      "source_hash": "22d796ee115ba5c6",
+      "answer": "",
+      "text": "Rasyonel sayılarla işlemler yapılarak problem çözme",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_7_rp_a_1": {
+      "source_lang": "en",
+      "source_hash": "072da4eec9eae0e4",
+      "answer": "",
+      "text": "Kesirlerin oranlarıyla birim oranları hesaplama",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_7_rp_a_2": {
+      "source_lang": "en",
+      "source_hash": "7c9dac09e7543c6b",
+      "answer": "",
+      "text": "Orantısal ilişkileri tanıma ve gösterme",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_7_rp_a_3": {
+      "source_lang": "en",
+      "source_hash": "ae4af9937c5b297b",
+      "answer": "",
+      "text": "Çok adımlı oran ve yüzde problemlerini çözme",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_7_sp_c_5": {
+      "source_lang": "en",
+      "source_hash": "11e55e5049a053d7",
+      "answer": "",
+      "text": "Olasılık, 0 ile 1 arasında bir sayıdır",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_7_sp_c_6": {
+      "source_lang": "en",
+      "source_hash": "90286e2d38d7c74a",
+      "answer": "",
+      "text": "Bağıl frekanstan yaklaşık olasılık",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_7_sp_c_7": {
+      "source_lang": "en",
+      "source_hash": "deea7c0515535c80",
+      "answer": "",
+      "text": "Olasılıkları bulmak için olasılık modeli geliştirme",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_7_sp_c_8": {
+      "source_lang": "en",
+      "source_hash": "b08884be60794688",
+      "answer": "",
+      "text": "Bileşik olayların olasılıklarını bulma",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_8_ee_c_7_b": {
+      "source_lang": "en",
+      "source_hash": "6418b9e37d19aa73",
+      "answer": "",
+      "text": "Rasyonel sayı katsayılı doğrusal denklemleri çözme",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_hss_cp_a_1": {
+      "source_lang": "en",
+      "source_hash": "4ae4d73fbd79072f",
+      "answer": "",
+      "text": "Olayları örneklem uzayının alt kümeleri olarak açıklama",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "name:ccss_hss_cp_a_3": {
+      "source_lang": "en",
+      "source_hash": "050388c8ba92e4ff",
+      "answer": "",
+      "text": "Koşullu olasılığı ve bağımsızlığı anlama",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_3_md_c_6": {
+      "source_lang": "en",
+      "source_hash": "4e257bf2e185f703",
+      "answer": "",
+      "text": "Alanları birim kareleri sayarak ölçmek (santimetre kare, metre kare, inç kare, fit kare ve kendi belirlediğimiz birimler).",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_3_md_c_7_a": {
+      "source_lang": "en",
+      "source_hash": "1ffeaf4e933d0e15",
+      "answer": "",
+      "text": "Tam sayı kenar uzunluklarına sahip bir dikdörtgenin alanını, onu karelerle döşeyerek bul ve alanın, kenar uzunluklarını çarparak bulunan alanla aynı olduğunu göster.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_3_md_c_7_b": {
+      "source_lang": "en",
+      "source_hash": "11a4469b8cb180bb",
+      "answer": "",
+      "text": "Tam sayı kenar uzunluklarına sahip dikdörtgenlerin alanlarını bulmak için kenar uzunluklarını çarp; bunu gerçek hayat ve matematik problemlerini çözerken yap. Tam sayılardan oluşan çarpımları matematiksel akıl yürütmede dikdörtgen alanları olarak göster.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_3_oa_b_5": {
+      "source_lang": "en",
+      "source_hash": "a2d55acb8b51eb2f",
+      "answer": "",
+      "text": "Çarpma ve bölmek için işlemlerin özelliklerini strateji olarak uygula.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_6_ee_a_2": {
+      "source_lang": "en",
+      "source_hash": "1f359b865b4c0d5a",
+      "answer": "",
+      "text": "Harflerin sayıları temsil ettiği ifadeleri yaz, oku ve değerlendir.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_6_ee_a_3": {
+      "source_lang": "en",
+      "source_hash": "be3c60124bcdf57c",
+      "answer": "",
+      "text": "Eşdeğer ifadeler üretmek için işlemlerin özelliklerini uygula. *Örneğin, $3(2 + x)$ ifadesine dağılma özelliğini uygulayarak eşdeğer ifade olan 6 + 3x elde et; 24x + 18y ifadesine dağılma özelliğini uygulayarak eşdeğer ifade olan $6(4x + 3y)$ elde et; y + y + y ifadesine işlemlerin özelliklerini uygulayarak eşdeğer ifade olan 3y elde et.*",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_6_ee_b_6": {
+      "source_lang": "en",
+      "source_hash": "fd32b18814f644ff",
+      "answer": "",
+      "text": "Gerçek hayattaki veya matematiksel bir problemi çözerken sayıları göstermek için değişkenler kullan ve ifadeler yaz. Bir değişkenin, bilinmeyen bir sayıyı ya da amaca bağlı olarak belirli bir kümedeki herhangi bir sayıyı temsil edebileceğini anla.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_6_ee_b_7": {
+      "source_lang": "en",
+      "source_hash": "a93491b887869565",
+      "answer": "",
+      "text": "Gerçek hayat ve matematik problemlerini, $x + p = q$ ve $px = q$ biçimindeki denklemleri yazarak ve çözerek çöz. Bu durum, $p$, $q$ ve $x$ hepsinin negatif olmayan rasyonel sayılar olduğu durumlar içindir.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_6_ns_b_4": {
+      "source_lang": "en",
+      "source_hash": "b84f537a5580e0b7",
+      "answer": "",
+      "text": "Küçük veya eşit 100 olan iki tam sayının en büyük ortak bölenini ve küçük veya eşit 12 olan iki tam sayının en küçük ortak katını bul. 1 ile 100 arasındaki iki tam sayının, ortak bir çarpanı olan toplamını, ortak çarpanı olmayan iki tam sayının toplamının bir katı olarak yazmak için dağılma özelliğini kullan. *Örneğin, $36 + 8$ ifadesini $4(9 + 2)$ olarak yaz.*",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_6_rp_a_2": {
+      "source_lang": "en",
+      "source_hash": "a765ce36f5f2d1e8",
+      "answer": "",
+      "text": "$b \\neq 0$ olmak üzere, a:b oranına karşılık gelen birim oran $\\frac{a}{b}$ kavramını anla ve bir oran ilişkisi bağlamında oran dilini kullan.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_6_rp_a_3": {
+      "source_lang": "en",
+      "source_hash": "52ef1c9271bce1ba",
+      "answer": "",
+      "text": "Gerçek hayattaki ve matematiksel problemleri çözmek için oran ve oran-birim muhakemesini kullan; örneğin eşdeğer oranların tablolarını, şerit diyagramlarını, çift sayı doğrusu diyagramlarını veya denklemleri düşünerek.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_7_ee_a_1": {
+      "source_lang": "en",
+      "source_hash": "3a8336725b9693a4",
+      "answer": "",
+      "text": "İşlem özelliklerini strateji olarak kullanarak rasyonel katsayılı doğrusal ifadeleri toplamak, çıkarmak, çarpanlarına ayırmak ve açmak.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_7_ee_b_4_a": {
+      "source_lang": "en",
+      "source_hash": "d95cb45badd8b983",
+      "answer": "",
+      "text": "px + q = r ve p(x + q) = r biçimindeki denklemlere yol açan sözel problemleri çöz. Burada p, q ve r belirli rasyonel sayılardır. Bu biçimlerdeki denklemleri akıcı biçimde çöz. Cebirsel çözümü aritmetik çözümle karşılaştır ve her yöntemde kullanılan işlemlerin sırasını belirle. *Örneğin, bir dikdörtgenin çevresi 54 cm'dir. Uzun kenarı 6 cm'dir. Kısa kenarı kaç cm'dir?*",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_7_ns_a_3": {
+      "source_lang": "en",
+      "source_hash": "d25bf9662415ad38",
+      "answer": "",
+      "text": "Günlük hayattan ve matematiksel problemleri, rasyonel sayılarla dört işlemi içeren şekilde çöz.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_7_rp_a_1": {
+      "source_lang": "en",
+      "source_hash": "b325ec46ac018d83",
+      "answer": "",
+      "text": "Kesirlerin oranlarıyla ilgili birim oranları hesapla. Bu, uzunluk, alan ve aynı veya farklı birimlerle ölçülen diğer büyüklüklerin oranlarını da kapsar. *Örneğin, bir kişi her $\\frac{1}{4}$ saatte $\\frac{1}{2}$ mil yürürse, birim oranı karmaşık kesir $\\frac{\\frac{1}{2}}{\\frac{1}{4}}$ mil bölü saat olarak hesapla; bu da saatte 2 mil ile aynıdır.*",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_7_rp_a_2": {
+      "source_lang": "en",
+      "source_hash": "bb682a2b76c9bc55",
+      "answer": "",
+      "text": "Büyüklükler arasındaki orantılı ilişkileri fark etmek ve göstermek.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_7_rp_a_3": {
+      "source_lang": "en",
+      "source_hash": "f1f8da2476952ee9",
+      "answer": "",
+      "text": "Çok adımlı oran ve yüzde problemlerini çözmek için orantısal ilişkileri kullan.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_7_sp_c_5": {
+      "source_lang": "en",
+      "source_hash": "ceb5901278e78c83",
+      "answer": "",
+      "text": "Bir şans olayının olasılığının, olayın gerçekleşme ihtimalini gösteren 0 ile 1 arasında bir sayı olduğunu anla. Daha büyük sayılar daha yüksek ihtimali gösterir. 0'a yakın bir olasılık olası olmayan bir olayı gösterir, $\\frac{1}{2}$ civarında bir olasılık ne olası olmayan ne de olası olan bir olayı gösterir ve 1'e yakın bir olasılık olası bir olayı gösterir.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_7_sp_c_6": {
+      "source_lang": "en",
+      "source_hash": "255c160eb578038d",
+      "answer": "",
+      "text": "Verilerin oluşmasına neden olan rastgele süreç hakkında veri toplayarak ve uzun vadeli bağıl frekansını gözlemleyerek bir şansa bağlı olayın olasılığını yaklaşık olarak bul. Olasılık verildiğinde bağıl frekansın yaklaşık değerini tahmin et. *Örneğin, bir zar 600 kez atıldığında, 3 veya 6 gelmesinin yaklaşık 200 kez olacağını, ama büyük ihtimalle tam olarak 200 kez olmayacağını tahmin et.*",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_7_sp_c_7": {
+      "source_lang": "en",
+      "source_hash": "1c1716e5e6a002a5",
+      "answer": "",
+      "text": "Bir olasılık modeli geliştir ve olayların olasılıklarını bulmak için bunu kullan. Modeldeki olasılıkları gözlenen frekanslarla karşılaştır. Uyum iyi değilse, farklılığın olası nedenlerini açıkla.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_7_sp_c_8": {
+      "source_lang": "en",
+      "source_hash": "9e0f06f88355e9fd",
+      "answer": "",
+      "text": "Düzenli listeler, tablolar, ağaç diyagramları ve simülasyon kullanarak bileşik olayların olasılıklarını bul.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_8_ee_c_7_b": {
+      "source_lang": "en",
+      "source_hash": "338423f4b63d2fca",
+      "answer": "",
+      "text": "Rasyonel sayı katsayılı doğrusal denklemleri çöz. Çözümün için ifadeleri dağılma özelliğiyle açman ve benzer terimleri toplaman gereken denklemleri de dahil et.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_hss_cp_a_1": {
+      "source_lang": "en",
+      "source_hash": "1f87f5bdd112b330",
+      "answer": "",
+      "text": "Olayları, sonuçların özelliklerini (veya kategorilerini) kullanarak ya da diğer olayların birleşimleri, kesişimleri veya tümleyenleri (\"veya\", \"ve\", \"değil\") olarak, bir örnek uzayın (tüm sonuçların kümesi) alt kümeleri şeklinde tanımla.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "statement:ccss_hss_cp_a_3": {
+      "source_lang": "en",
+      "source_hash": "97f8b6298a892ac8",
+      "answer": "",
+      "text": "A'nın B verildiğindeki koşullu olasılığını $\\frac{P(A and B)}{P(B)}$ olarak anla ve A ile B'nin bağımsızlığını şöyle yorumla: A'nın B verildiğindeki koşullu olasılığı, A'nın olasılığına eşittir ve B'nin A verildiğindeki koşullu olasılığı, B'nin olasılığına eşittir.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "topic:entry_area_rect": {
+      "source_lang": "en",
+      "source_hash": "5b5e39fa2f1387aa",
+      "answer": "",
+      "text": "Dikdörtgenlerin Alanı (Problem Çözme)",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "topic:entry_cond_prob": {
+      "source_lang": "en",
+      "source_hash": "24b6cb6aa2b428c4",
+      "answer": "",
+      "text": "Koşullu olasılık",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "topic:entry_linear_eq": {
+      "source_lang": "en",
+      "source_hash": "4e5abb7b9b0eb4f4",
+      "answer": "",
+      "text": "Doğrusal denklemleri çözme",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    }
+  }
+}
