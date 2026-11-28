@@ -1,0 +1,29 @@
+# Amplify Hosting custom headers (monorepo format). Applied on Git-connected builds.
+# Replace API_ID in connect-src with the ID from the stack output ApiUrl
+# (https://<API_ID>.execute-api.eu-central-1.amazonaws.com), see docs/DEPLOY.md step 9.
+# style-src needs 'unsafe-inline' because KaTeX and React Flow set inline style attributes.
+applications:
+  - appRoot: frontend
+    customHeaders:
+      - pattern: "**"
+        headers:
+          - key: Content-Security-Policy
+            value: >-
+              default-src 'self';
+              script-src 'self';
+              style-src 'self' 'unsafe-inline';
+              img-src 'self' data:;
+              font-src 'self' data:;
+              connect-src 'self' https://API_ID.execute-api.eu-central-1.amazonaws.com;
+              object-src 'none';
+              base-uri 'self';
+              form-action 'self';
+              frame-ancestors 'none'
+          - key: X-Content-Type-Options
+            value: nosniff
+          - key: Referrer-Policy
+            value: no-referrer
+          - key: X-Frame-Options
+            value: DENY
+          - key: Strict-Transport-Security
+            value: max-age=31536000; includeSubDomains

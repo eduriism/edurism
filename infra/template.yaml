@@ -1,0 +1,164 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Transform: AWS::Serverless-2016-10-31
+Description: >-
+  Edurism API (FastAPI on Lambda via Mangum, HTTP API, DynamoDB translation cache).
+  Build with infra/build.sh, deploy with infra/deploy.sh. See docs/DEPLOY.md.
+
+Parameters:
+  BedrockModelId:
+    Type: String
+    Description: >-
+      EU cross-region inference profile ID, copied from the Bedrock console
+      (Cross-region inference), e.g. eu.anthropic.claude-...-v1:0. Must start with "eu.".
+    AllowedPattern: "^eu\\.[a-z0-9-]+\\.[A-Za-z0-9.:-]+$"
+    ConstraintDescription: Must be an EU inference profile ID starting with "eu." (copy it from the console).
+  AllowedOrigins:
+    Type: String
+    Description: >-
+      Comma-separated browser origins allowed by CORS, without spaces or trailing slashes,
+      e.g. http://localhost:5173,https://main.d123abc.amplifyapp.com
+    Default: http://localhost:5173
+    AllowedPattern: "^https?://[^,\\s]+(,https?://[^,\\s]+)*$"
+    ConstraintDescription: Comma-separated http(s) origins, no spaces.
+  GitSha:
+    Type: String
+    Description: Git commit the package was built from (set by infra/deploy.sh). Shown by GET /health.
+    Default: dev
+    AllowedPattern: "^[A-Za-z0-9._-]{1,64}$"
+  LambdaRoleArn:
+    Type: String
+    Description: >-
+      Optional pre-made Lambda execution role ARN, for accounts where creating IAM roles is blocked.
+      Leave empty to let the stack create a least-privilege role.
+    Default: ""
+    AllowedPattern: "^$|^arn:aws[a-z-]*:iam::[0-9]{12}:role/.+$"
+  ReservedConcurrency:
+    Type: Number
+    Description: >-
+      Reserved concurrency for the API function (cost and abuse cap). 0 means "do not reserve"
+      (use it only if the account's concurrency quota is too low to reserve any).
+    Default: 5
+    MinValue: 0
+    MaxValue: 50
+
+Conditions:
+  UseExistingRole: !Not [!Equals [!Ref LambdaRoleArn, ""]]
+  HasReservedConcurrency: !Not [!Equals [!Ref ReservedConcurrency, 0]]
+
+Resources:
+  TranslationsTable:
+    Type: AWS::DynamoDB::Table
+    # A cache of machine translations: rebuildable, so it goes away with the stack (sam delete).
+    DeletionPolicy: Delete
+    UpdateReplacePolicy: Delete
+    Properties:
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - AttributeName: pk
+          AttributeType: S
+      KeySchema:
+        - AttributeName: pk
+          KeyType: HASH
+      PointInTimeRecoverySpecification:
+        PointInTimeRecoveryEnabled: false
+
+  ApiFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      Description: Edurism FastAPI app (GET /health, POST /translate)
+      # Staging dir filled by infra/build.sh (app code + content.json [+ Linux wheels]).
+      CodeUri: .build/api/
+      Handler: app.main.handler
+      Runtime: python3.11
+      Architectures:
+        - x86_64
+      MemorySize: 1024
+      Timeout: 29
+      ReservedConcurrentExecutions: !If
+        - HasReservedConcurrency
+        - !Ref ReservedConcurrency
+        - !Ref AWS::NoValue
+      Role: !If
+        - UseExistingRole
+        - !Ref LambdaRoleArn
+        - !Ref AWS::NoValue
+      Environment:
+        Variables:
+          BEDROCK_MODEL_ID: !Ref BedrockModelId
+          TRANSLATIONS_TABLE: !Ref TranslationsTable
+          ALLOWED_ORIGINS: !Ref AllowedOrigins
+          CONTENT_PATH: app/_content/content.json
+          GIT_SHA: !Ref GitSha
+      # Ignored when LambdaRoleArn is set (SAM only creates the role in the other case).
+      Policies:
+        - DynamoDBCrudPolicy:
+            TableName: !Ref TranslationsTable
+        - Version: "2012-10-17"
+          Statement:
+            # Converse is authorised by bedrock:InvokeModel (there is no bedrock:Converse action).
+            # Streaming (ConverseStream / InvokeModelWithResponseStream) is not used, so not granted.
+            - Sid: InvokeViaEuInferenceProfile
+              Effect: Allow
+              Action: bedrock:InvokeModel
+              Resource: !Sub arn:${AWS::Partition}:bedrock:${AWS::Region}:${AWS::AccountId}:inference-profile/${BedrockModelId}
+            - Sid: FoundationModelOnlyThroughProfile
+              Effect: Allow
+              Action: bedrock:InvokeModel
+              # The eu. profile routes to the same model in several EU regions.
+              Resource: !Sub
+                - arn:${AWS::Partition}:bedrock:eu-*::foundation-model/${FoundationModelId}
+                - FoundationModelId: !Select [1, !Split ["eu.", !Ref BedrockModelId]]
+              Condition:
+                StringEquals:
+                  bedrock:InferenceProfileArn: !Sub arn:${AWS::Partition}:bedrock:${AWS::Region}:${AWS::AccountId}:inference-profile/${BedrockModelId}
+      Events:
+        Api:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref HttpApi
+            # No Path/Method: the $default route sends every request to FastAPI.
+
+  ApiFunctionLogGroup:
+    Type: AWS::Logs::LogGroup
+    DeletionPolicy: Delete
+    UpdateReplacePolicy: Delete
+    Properties:
+      LogGroupName: !Sub /aws/lambda/${ApiFunction}
+      RetentionInDays: 14
+
+  HttpApi:
+    Type: AWS::Serverless::HttpApi
+    Properties:
+      Description: Edurism public API
+      # CORS lives in the OpenAPI body: SAM's CorsConfiguration mishandles an intrinsic
+      # (!Split) in AllowOrigins and would drop the other CORS settings.
+      DefinitionBody:
+        openapi: "3.0.1"
+        info:
+          title: !Ref AWS::StackName
+          version: "1.0"
+        paths: {}
+        x-amazon-apigateway-cors:
+          allowOrigins: !Split [",", !Ref AllowedOrigins]
+          allowMethods:
+            - GET
+            - POST
+            - OPTIONS
+          allowHeaders:
+            - content-type
+          maxAge: 600
+      DefaultRouteSettings:
+        ThrottlingRateLimit: 10
+        ThrottlingBurstLimit: 20
+      # No access logging on purpose: it would store client IPs (no personal data, DECISIONS P9).
+
+Outputs:
+  ApiUrl:
+    Description: Base URL of the API (use as VITE_API_BASE_URL, no trailing slash)
+    Value: !Sub https://${HttpApi}.execute-api.${AWS::Region}.${AWS::URLSuffix}
+  ApiFunctionName:
+    Description: Lambda function name (for logs - sam logs -n ApiFunction --stack-name <stack> --tail)
+    Value: !Ref ApiFunction
+  TranslationsTableName:
+    Description: DynamoDB translation cache table
+    Value: !Ref TranslationsTable
