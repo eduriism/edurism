@@ -10,6 +10,9 @@ import Exercise from './Exercise';
 import Onboarding from './Onboarding';
 import Reflect from './Reflect';
 
+// These flow tests script their answers for the mock engine; pin it (the real engine is the default).
+vi.mock('../engine', async () => ({ createEngine: (await import('../engine/mock')).createEngine }));
+
 function Where() {
   return <output data-testid="path">{useLocation().pathname}</output>;
 }

@@ -1,0 +1,6 @@
+{
+  "//": "Type-checks the Node scripts in this folder (used by eslint's project service and `npx tsc -p scripts`).",
+  "extends": "../tsconfig.json",
+  "compilerOptions": { "types": ["node"] },
+  "include": ["*.ts", "../src"]
+}
