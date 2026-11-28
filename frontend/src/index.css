@@ -1,0 +1,26 @@
+@import 'tailwindcss';
+
+/* The one palette (DECISIONS P10). Change colours only here. */
+@theme {
+  --color-primary: #2b59c3;
+  --color-primary-strong: #1e3f8f;
+  --color-surface: #f7f7f4;
+  --color-surface-raised: #ffffff;
+  --color-line: #d9dbe1;
+  --color-ink: #1b1f2a;
+  --color-ink-muted: #4b5565;
+  --color-success: #1f7a4d;
+  --color-warn: #9a5800;
+  --color-focus: #7c3aed;
+
+  --font-sans: 'Noto Sans', 'Noto Sans Arabic', 'Noto Sans Hebrew', system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    @apply bg-surface text-ink font-sans antialiased;
+  }
+  :focus-visible {
+    @apply outline-3 outline-offset-2 outline-focus;
+  }
+}
