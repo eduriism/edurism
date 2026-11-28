@@ -1,0 +1,59 @@
+{
+  "seed": 2026,
+  "entry_id": "entry_rectangle",
+  "think_lang": "tr",
+  "class_lang": "de",
+  "learner": {
+    "root": "none",
+    "lang_barrier": true
+  },
+  "steps": [
+    {
+      "i": 0,
+      "question_id": "area_rect_1",
+      "lang": "think",
+      "correct": true,
+      "top": "area_rect_word|0",
+      "top_p": 0.22959183673469388
+    },
+    {
+      "i": 1,
+      "question_id": "area_rect_word_1",
+      "lang": "think",
+      "correct": true,
+      "top": "none|0",
+      "top_p": 0.4526151095216808
+    },
+    {
+      "i": 2,
+      "question_id": "area_rect_word_2",
+      "lang": "class",
+      "correct": false,
+      "top": "none|1",
+      "top_p": 0.7051958131019661
+    },
+    {
+      "i": 3,
+      "question_id": "area_rect_word_3",
+      "lang": "think",
+      "correct": true,
+      "top": "none|1",
+      "top_p": 0.8566643280609054
+    },
+    {
+      "i": 4,
+      "question_id": "int_mul_1",
+      "lang": "class",
+      "correct": false,
+      "top": "none|1",
+      "top_p": 0.9654770385153708
+    }
+  ],
+  "result": {
+    "outcome": "language",
+    "root": null,
+    "language_barrier": true,
+    "confidence": 0.9654770385153708,
+    "questions_asked": 5
+  }
+}

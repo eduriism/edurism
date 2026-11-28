@@ -1,0 +1,35 @@
+{
+  "seed": 24,
+  "entry_id": "entry_rectangle",
+  "think_lang": "de",
+  "class_lang": "de",
+  "learner": {
+    "root": "none",
+    "lang_barrier": false
+  },
+  "steps": [
+    {
+      "i": 0,
+      "question_id": "area_rect_1",
+      "lang": "class",
+      "correct": true,
+      "top": "area_rect_word|0",
+      "top_p": 0.45918367346938777
+    },
+    {
+      "i": 1,
+      "question_id": "area_rect_word_3",
+      "lang": "class",
+      "correct": true,
+      "top": "none|0",
+      "top_p": 0.9052302190433617
+    }
+  ],
+  "result": {
+    "outcome": "none",
+    "root": null,
+    "language_barrier": false,
+    "confidence": 0.9052302190433617,
+    "questions_asked": 2
+  }
+}

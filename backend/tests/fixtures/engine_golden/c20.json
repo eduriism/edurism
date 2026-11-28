@@ -1,0 +1,107 @@
+{
+  "seed": 4294967295,
+  "entry_id": "entry_derivative",
+  "think_lang": "en",
+  "class_lang": "de",
+  "learner": {
+    "root": "deriv_sum",
+    "lang_barrier": false
+  },
+  "steps": [
+    {
+      "i": 0,
+      "question_id": "alg_frac_3",
+      "lang": "think",
+      "correct": true,
+      "top": "powers|0",
+      "top_p": 0.0568181818181818
+    },
+    {
+      "i": 1,
+      "question_id": "deriv_power_1",
+      "lang": "think",
+      "correct": true,
+      "top": "deriv_sum|0",
+      "top_p": 0.10348528209321338
+    },
+    {
+      "i": 2,
+      "question_id": "deriv_product_1",
+      "lang": "think",
+      "correct": true,
+      "top": "deriv_sum|0",
+      "top_p": 0.13405821620556033
+    },
+    {
+      "i": 3,
+      "question_id": "deriv_quotient_2",
+      "lang": "think",
+      "correct": true,
+      "top": "none|0",
+      "top_p": 0.4023684902040168
+    },
+    {
+      "i": 4,
+      "question_id": "deriv_quotient_2",
+      "lang": "class",
+      "correct": false,
+      "top": "none|1",
+      "top_p": 0.5615898173075776
+    },
+    {
+      "i": 5,
+      "question_id": "deriv_quotient_1",
+      "lang": "think",
+      "correct": false,
+      "top": "deriv_sum|0",
+      "top_p": 0.15330903332884743
+    },
+    {
+      "i": 6,
+      "question_id": "deriv_sum_1",
+      "lang": "think",
+      "correct": false,
+      "top": "deriv_sum|0",
+      "top_p": 0.3960735964042619
+    },
+    {
+      "i": 7,
+      "question_id": "alg_frac_2",
+      "lang": "class",
+      "correct": true,
+      "top": "deriv_sum|0",
+      "top_p": 0.6268712761525101
+    },
+    {
+      "i": 8,
+      "question_id": "deriv_power_1",
+      "lang": "class",
+      "correct": true,
+      "top": "deriv_sum|0",
+      "top_p": 0.7823277275779426
+    },
+    {
+      "i": 9,
+      "question_id": "deriv_sum_1",
+      "lang": "class",
+      "correct": false,
+      "top": "deriv_sum|0",
+      "top_p": 0.8709301250201202
+    },
+    {
+      "i": 10,
+      "question_id": "deriv_product_1",
+      "lang": "class",
+      "correct": true,
+      "top": "deriv_sum|0",
+      "top_p": 0.9453285840170734
+    }
+  ],
+  "result": {
+    "outcome": "concept",
+    "root": "deriv_sum",
+    "language_barrier": false,
+    "confidence": 0.9453285840170734,
+    "questions_asked": 11
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "seed": 14,
+  "entry_id": "entry_derivative",
+  "think_lang": "en",
+  "class_lang": "de",
+  "learner": {
+    "root": "deriv_quotient",
+    "lang_barrier": true
+  },
+  "steps": [
+    {
+      "i": 0,
+      "question_id": "alg_frac_2",
+      "lang": "think",
+      "correct": true,
+      "top": "powers|0",
+      "top_p": 0.0568181818181818
+    },
+    {
+      "i": 1,
+      "question_id": "deriv_power_1",
+      "lang": "think",
+      "correct": true,
+      "top": "deriv_sum|0",
+      "top_p": 0.10348528209321338
+    },
+    {
+      "i": 2,
+      "question_id": "deriv_product_1",
+      "lang": "think",
+      "correct": true,
+      "top": "deriv_sum|0",
+      "top_p": 0.13405821620556033
+    },
+    {
+      "i": 3,
+      "question_id": "deriv_quotient_1",
+      "lang": "think",
+      "correct": false,
+      "top": "deriv_sum|0",
+      "top_p": 0.17615442873687134
+    },
+    {
+      "i": 4,
+      "question_id": "deriv_sum_1",
+      "lang": "think",
+      "correct": true,
+      "top": "deriv_quotient|0",
+      "top_p": 0.26173213864874817
+    },
+    {
+      "i": 5,
+      "question_id": "alg_frac_1",
+      "lang": "think",
+      "correct": true,
+      "top": "deriv_quotient|0",
+      "top_p": 0.33218524760247625
+    },
+    {
+      "i": 6,
+      "question_id": "deriv_power_2",
+      "lang": "class",
+      "correct": true,
+      "top": "deriv_quotient|0",
+      "top_p": 0.5556075955577338
+    },
+    {
+      "i": 7,
+      "question_id": "deriv_sum_1",
+      "lang": "class",
+      "correct": false,
+      "top": "deriv_quotient|1",
+      "top_p": 0.43672812013952156
+    },
+    {
+      "i": 8,
+      "question_id": "deriv_product_1",
+      "lang": "class",
+      "correct": true,
+      "top": "deriv_quotient|0",
+      "top_p": 0.33013003202071173
+    },
+    {
+      "i": 9,
+      "question_id": "alg_frac_3",
+      "lang": "class",
+      "correct": true,
+      "top": "deriv_quotient|0",
+      "top_p": 0.4361630824479831
+    },
+    {
+      "i": 10,
+      "question_id": "deriv_power_1",
+      "lang": "class",
+      "correct": false,
+      "top": "deriv_quotient|1",
+      "top_p": 0.4047465467760257
+    },
+    {
+      "i": 11,
+      "question_id": "powers_1",
+      "lang": "class",
+      "correct": false,
+      "top": "deriv_quotient|1",
+      "top_p": 0.6480817221486039
+    }
+  ],
+  "result": {
+    "outcome": "concept",
+    "root": "deriv_quotient",
+    "language_barrier": true,
+    "confidence": 0.6480817221486039,
+    "questions_asked": 12
+  }
+}

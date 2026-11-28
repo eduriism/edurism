@@ -1,0 +1,115 @@
+{
+  "seed": 2026,
+  "entry_id": "entry_derivative",
+  "think_lang": "en",
+  "class_lang": "de",
+  "learner": {
+    "root": "frac_add",
+    "lang_barrier": false
+  },
+  "steps": [
+    {
+      "i": 0,
+      "question_id": "alg_frac_2",
+      "lang": "think",
+      "correct": false,
+      "top": "int_mul|0",
+      "top_p": 0.05066079295154188
+    },
+    {
+      "i": 1,
+      "question_id": "deriv_power_1",
+      "lang": "think",
+      "correct": true,
+      "top": "frac_concept|0",
+      "top_p": 0.0857782197911487
+    },
+    {
+      "i": 2,
+      "question_id": "frac_mul_1",
+      "lang": "think",
+      "correct": true,
+      "top": "frac_add|0",
+      "top_p": 0.1658559341348072
+    },
+    {
+      "i": 3,
+      "question_id": "frac_add_2",
+      "lang": "think",
+      "correct": false,
+      "top": "frac_add|0",
+      "top_p": 0.36114595761623586
+    },
+    {
+      "i": 4,
+      "question_id": "frac_mul_1",
+      "lang": "class",
+      "correct": false,
+      "top": "frac_add|1",
+      "top_p": 0.5340495049431615
+    },
+    {
+      "i": 5,
+      "question_id": "frac_mul_2",
+      "lang": "think",
+      "correct": false,
+      "top": "frac_concept|0",
+      "top_p": 0.1766904706326051
+    },
+    {
+      "i": 6,
+      "question_id": "frac_concept_1",
+      "lang": "think",
+      "correct": true,
+      "top": "frac_equiv|0",
+      "top_p": 0.2605936149567307
+    },
+    {
+      "i": 7,
+      "question_id": "frac_equiv_2",
+      "lang": "think",
+      "correct": true,
+      "top": "frac_add|1",
+      "top_p": 0.5501420898743443
+    },
+    {
+      "i": 8,
+      "question_id": "frac_add_1",
+      "lang": "think",
+      "correct": false,
+      "top": "frac_add|1",
+      "top_p": 0.7058194350706001
+    },
+    {
+      "i": 9,
+      "question_id": "frac_equiv_1",
+      "lang": "think",
+      "correct": true,
+      "top": "frac_add|1",
+      "top_p": 0.8252502968719126
+    },
+    {
+      "i": 10,
+      "question_id": "deriv_sum_1",
+      "lang": "class",
+      "correct": true,
+      "top": "frac_add|1",
+      "top_p": 0.6489776281401635
+    },
+    {
+      "i": 11,
+      "question_id": "frac_mul_2",
+      "lang": "class",
+      "correct": true,
+      "top": "frac_add|0",
+      "top_p": 0.5477325508749922
+    }
+  ],
+  "result": {
+    "outcome": "concept",
+    "root": "frac_add",
+    "language_barrier": false,
+    "confidence": 0.5477325508749922,
+    "questions_asked": 12
+  }
+}
