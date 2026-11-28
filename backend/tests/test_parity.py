@@ -12,6 +12,7 @@ Node/npx, the script or tsx is missing.
 
 import json
 import math
+import os
 import shutil
 import subprocess
 from pathlib import Path
@@ -24,7 +25,8 @@ from engine.trace import REPO_ROOT, resolve_content_path, trace_cases
 
 CASES_PATH = Path(__file__).parent / "fixtures" / "parity_cases.json"
 CASES_V2_PATH = Path(__file__).parent / "fixtures" / "parity_cases_v2.json"
-FRONTEND = REPO_ROOT / "frontend"
+# EDURISM_FRONTEND_DIR: check parity against another checkout's frontend (e.g. a branch).
+FRONTEND = Path(os.environ.get("EDURISM_FRONTEND_DIR") or REPO_ROOT / "frontend")
 SCRIPT = FRONTEND / "scripts" / "export-traces.ts"
 REAL_CONTENT = REPO_ROOT / "content" / "content.json"
 TOL = 1e-9
@@ -65,7 +67,7 @@ def _tsx_available() -> str | None:
     if shutil.which("node") is None or shutil.which("npx") is None:
         return "Node.js/npx not installed"
     if not SCRIPT.exists():
-        return f"{SCRIPT.relative_to(REPO_ROOT).as_posix()} not written yet (Furkan, F6)"
+        return f"{SCRIPT.as_posix()} not written yet (Furkan, F6)"
     bin_dir = FRONTEND / "node_modules" / ".bin"
     if not ((bin_dir / "tsx").exists() or (bin_dir / "tsx.cmd").exists()):
         return "tsx not installed in frontend/ (run `npm ci` in frontend/)"
@@ -111,8 +113,12 @@ def test_python_and_typescript_traces_match(cases_path, tmp_path):
         pytest.skip(f"TS parity skipped: {reason}")
 
     doc = json.loads(cases_path.read_text(encoding="utf-8"))
-    content = json.loads(resolve_content_path(doc).read_text(encoding="utf-8"))
+    content_path = resolve_content_path(doc)
+    content = json.loads(content_path.read_text(encoding="utf-8"))
     py_traces = trace_cases(content, doc["cases"])
+    # absolute content path, so a frontend from another checkout reads this content
+    cases_path = tmp_path / "cases.json"
+    cases_path.write_text(json.dumps({**doc, "content": str(content_path)}), encoding="utf-8")
     for case in doc["cases"]:
         py_traces[case["id"]]["result"]["blocking_term_ids"] = blocking_term_ids(content, case)
 
