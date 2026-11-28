@@ -1,4 +1,8 @@
-"""Reference engine tests (docs/BUILD_PLAN.md 1.3). Run on the A4 fixture and the real content."""
+"""Reference engine tests (docs/BUILD_PLAN.md 1.3).
+
+Tests that take `content` run on the A4 fixture and on the real content/content.json, with cases
+derived from the content (no hard-coded ids). Tests on demo routes and fixed ids take
+`fixture_content` (the v1 A4 fixture)."""
 
 import copy
 import json
@@ -77,6 +81,31 @@ def _rect(seed=DEMO_SEED, think="tr", root="none", barrier=True):
     }
 
 
+def _deep_entry(content) -> str:
+    """The entry with the longest route (most concepts to diagnose)."""
+    return max(
+        content["entries"], key=lambda e: len(Engine(content, e["id"], "en", "de", 0).concepts)
+    )["id"]
+
+
+def _generic_cases(content, per_entry=20):
+    """Cases for every entry: every root of its route plus "none", both barrier flags."""
+    cases = []
+    for e in content["entries"]:
+        roots = [*Engine(content, e["id"], "en", "de", 0).concepts, "none"]
+        for seed in range(per_entry):
+            cases.append(
+                {
+                    "seed": seed,
+                    "entry_id": e["id"],
+                    "think_lang": ("en", "tr")[seed % 2],
+                    "class_lang": "de",
+                    "learner": {"root": roots[seed % len(roots)], "lang_barrier": seed % 3 == 0},
+                }
+            )
+    return cases
+
+
 def _run_engine(content, case, has_text=None):
     """Run a case and return (engine, list of posteriors after each answer)."""
     eng = Engine(
@@ -95,14 +124,16 @@ def _run_engine(content, case, has_text=None):
 # ---- demo routes -------------------------------------------------------------------------------
 
 
-def test_leo_demo_seed_finds_frac_add(content):
+def test_leo_demo_seed_finds_frac_add(fixture_content):
+    content = fixture_content
     trace = run_diagnosis(content, _leo())
     assert trace["result"]["outcome"] == "concept"
     assert trace["result"]["root"] == "frac_add"
     assert trace["result"]["questions_asked"] <= MAX_QUESTIONS
 
 
-def test_rectangle_demo_seed_is_language(content):
+def test_rectangle_demo_seed_is_language(fixture_content):
+    content = fixture_content
     trace = run_diagnosis(content, _rect())
     assert trace["result"]["outcome"] == "language"
     assert trace["result"]["root"] is None
@@ -110,7 +141,8 @@ def test_rectangle_demo_seed_is_language(content):
     assert trace["result"]["confidence"] >= STOP_CONFIDENCE
 
 
-def test_rectangle_language_result_has_blocking_words(content):
+def test_rectangle_language_result_has_blocking_words(fixture_content):
+    content = fixture_content
     eng, _ = _run_engine(content, _rect())
     res = eng.result()
     entry = next(e for e in content["entries"] if e["id"] == "entry_rectangle")
@@ -133,7 +165,8 @@ def _all_cases():
 
 def test_invariants_on_many_runs(content):
     repairs = repair_exercise_ids(content)
-    for case in _all_cases():
+    is_fixture = any(e["id"] == "entry_derivative" for e in content["entries"])
+    for case in _generic_cases(content) + (_all_cases() if is_fixture else []):
         eng, posts = _run_engine(content, case)
         hist = eng.history()
         # stop rule
@@ -162,12 +195,16 @@ def test_invariants_on_many_runs(content):
 
 
 def test_determinism_same_seed_same_trace(content):
-    for case in CASES:
+    for case in _generic_cases(content, per_entry=7):
         assert run_diagnosis(content, case) == run_diagnosis(copy.deepcopy(content), case)
 
 
 def test_different_seeds_can_differ(content):
-    traces = {json.dumps(run_diagnosis(content, _leo(seed=s))["steps"]) for s in range(10)}
+    deep = _deep_entry(content)
+    cases = [{**c, "seed": s} for s, c in enumerate([_generic_cases(content, 1)[0]] * 10)]
+    cases = [{**c, "entry_id": deep, "learner": {"root": "none", "lang_barrier": False}}
+             for c in cases]  # fmt: skip
+    traces = {json.dumps(run_diagnosis(content, c)["steps"]) for c in cases}
     assert len(traces) > 1
 
 
@@ -175,25 +212,29 @@ def test_different_seeds_can_differ(content):
 
 
 def test_hypothesis_order_is_content_order_root_major(content):
-    eng = Engine(content, "entry_derivative", "en", "de", 1)
+    eng = Engine(content, _deep_entry(content), "en", "de", 1)
     concept_order = [c["id"] for c in content["concepts"]]
     assert eng.concepts == sorted(eng.concepts, key=concept_order.index)
     expected = [f"{r}|{b}" for r in [*eng.concepts, "none"] for b in (0, 1)]
     assert eng.hypotheses == expected
     assert list(eng.posterior()) == expected
+
+
+def test_hypotheses_are_the_entry_route(fixture_content):
+    eng = Engine(fixture_content, "entry_derivative", "en", "de", 1)
     assert "deriv_quotient" in eng.concepts and "frac_add" in eng.concepts
     assert "area_rect" not in eng.concepts and "lin_eq" not in eng.concepts
 
 
 def test_prior_is_uniform(content):
-    eng = Engine(content, "entry_rectangle", "tr", "de", 1)
+    eng = Engine(content, content["entries"][-1]["id"], "tr", "de", 1)
     post = eng.posterior()
     assert len(set(post.values())) == 1
     assert next(iter(post.values())) == 1.0 / len(post)
 
 
 def test_think_equals_class_only_no_barrier_hypotheses(content):
-    eng = Engine(content, "entry_derivative", "de", "de", 1)
+    eng = Engine(content, _deep_entry(content), "de", "de", 1)
     assert all(h.endswith("|0") for h in eng.hypotheses)
     assert len(eng.hypotheses) == len(eng.concepts) + 1
     assert all(a.lang == "class" for a in eng.actions)
@@ -204,7 +245,7 @@ def test_think_equals_class_only_no_barrier_hypotheses(content):
 
 
 def test_actions_content_order_class_before_think_and_text_exists(content):
-    eng = Engine(content, "entry_derivative", "tr", "de", 1)
+    eng = Engine(content, _deep_entry(content), "tr", "de", 1)
     qs = {q["id"]: q for q in content["questions"]}
     order = [q["id"] for q in content["questions"]]
     acts = eng.actions
@@ -222,7 +263,8 @@ def test_actions_content_order_class_before_think_and_text_exists(content):
         assert (Ask(qid, "think") in acts) == (eligible and "tr" in q["text"])
 
 
-def test_repair_exercises_are_never_actions(content):
+def test_repair_exercises_are_never_actions(fixture_content):
+    content = fixture_content
     repairs = repair_exercise_ids(content)
     assert repairs, "content should have repair exercises for this test to mean anything"
     for entry in content["entries"]:
@@ -269,7 +311,7 @@ def test_answer_rejects_unknown_and_repeated_actions(fixture_content):
 
 
 def test_rng_called_exactly_once_per_next(content):
-    eng = Engine(content, "entry_derivative", "en", "de", DEMO_SEED)
+    eng = Engine(content, _deep_entry(content), "en", "de", DEMO_SEED)
     inner = eng._rng
     count = [0]
 
@@ -278,7 +320,7 @@ def test_rng_called_exactly_once_per_next(content):
         return inner()
 
     eng._rng = counting
-    learner = SimulatedLearner(content, "frac_add", False, DEMO_SEED)
+    learner = SimulatedLearner(content, eng.concepts[0], False, DEMO_SEED)
     selections = 0
     while True:
         before = count[0]
