@@ -1,4 +1,7 @@
-# Dev + content pipeline tools. Runtime API deps (fastapi, mangum, ...) arrive in requirements.txt with A2.
+# Dev + content pipeline tools, on top of the runtime dependencies.
+-r requirements.txt
+httpx==0.29.0
+uvicorn==0.53.0
 jsonschema==4.26.0
 sympy==1.14.0
 pytest==9.2.0

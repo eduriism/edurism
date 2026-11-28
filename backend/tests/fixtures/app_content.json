@@ -1,0 +1,33 @@
+{
+  "version": "1.0",
+  "concepts": [
+    { "id": "frac_equiv", "layer": 0, "prereqs": [],
+      "name": { "en": "Equivalent fractions", "de": "Gleichwertige Brüche" } },
+    { "id": "frac_add", "layer": 1, "prereqs": ["frac_equiv"],
+      "name": { "en": "Adding fractions", "de": "Brüche addieren" } }
+  ],
+  "questions": [
+    { "id": "frac_equiv_1", "concept": "frac_equiv",
+      "answer": "6", "answer_type": "integer",
+      "text": { "de": "Ergänze: $\\frac{1}{2} = \\frac{?}{12}$.", "en": "Fill in: $\\frac{1}{2} = \\frac{?}{12}$." },
+      "translation_status": { "de": "machine", "en": "machine" }
+    },
+    { "id": "frac_add_1", "concept": "frac_add",
+      "answer": "7/12", "answer_type": "fraction",
+      "text": { "de": "Berechne $\\frac{1}{3} + \\frac{1}{4}$ und gib den Nenner 12 an.", "en": "Calculate $\\frac{1}{3} + \\frac{1}{4}$ using the denominator 12.", "tr": "$\\frac{1}{3} + \\frac{1}{4}$ işlemini payda 12 ile hesapla." },
+      "key_terms": [ { "id": "denominator", "text": { "de": "Nenner", "en": "denominator", "tr": "payda" } } ],
+      "mistakes": [ { "answer": "2/7", "misconception": "add_tops_bottoms" } ],
+      "translation_status": { "de": "human", "en": "reviewed", "tr": "machine" }
+    }
+  ],
+  "entries": [
+    { "id": "entry_garden", "persona": "child", "concept": "frac_add", "class_language": "de",
+      "text": { "de": "Ein Garten ist zu $\\frac{1}{3}$ mit Rosen und zu $\\frac{1}{4}$ mit Tulpen bepflanzt. Welcher Anteil ist bepflanzt?",
+                "en": "A garden is $\\frac{1}{3}$ roses and $\\frac{1}{4}$ tulips. What fraction is planted?" },
+      "answer": "7/12", "answer_type": "fraction", "attempt": "2/7",
+      "key_terms": [ { "id": "fraction", "text": { "de": "Anteil", "en": "fraction" } } ],
+      "translation_status": { "de": "human", "en": "machine" }
+    }
+  ],
+  "repairs": []
+}
