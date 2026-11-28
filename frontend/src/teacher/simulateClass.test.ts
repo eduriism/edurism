@@ -124,4 +124,13 @@ describe('summarize', () => {
     expect(s.languageBarrierCount).toBe(3);
     expect(s.languageBarrierShare).toBeCloseTo(3 / 8, 12);
   });
+
+  it("counts an 'unknown' result (nothing asked) as unclear, never as a starting point", () => {
+    const s = summarize(content, 0, [
+      learner(0, { outcome: 'unknown', confidence: 0.95, questionsAsked: 0 }),
+      learner(1, { outcome: 'concept', root: 'alg_frac' }),
+    ]);
+    expect(s.groups).toEqual({ concept: 1, language: 0, none: 0, unclear: 1 });
+    expect(s.reteachOrder.map((c) => c.conceptId)).toEqual(['alg_frac']);
+  });
 });
