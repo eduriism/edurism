@@ -23,7 +23,7 @@ class Settings(BaseSettings):
         extra="ignore",
     )
 
-    aws_region: str = "eu-central-1"
+    aws_region: str = "eu-west-1"
     bedrock_model_id: str = ""
     translations_table: str = ""
     # Comma-separated list of origins allowed by CORS.
