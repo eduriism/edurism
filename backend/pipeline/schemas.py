@@ -96,7 +96,7 @@ TRANSLATION_SCHEMA: dict = {
     "additionalProperties": False,
     "properties": {
         "lang": {"type": "string", "pattern": LANG_PATTERN},
-        "text": {"type": "string", "minLength": 1, "maxLength": 800},
+        "text": {"type": "string", "minLength": 1, "maxLength": 2000},
         "key_terms": {
             "type": "array",
             "items": {

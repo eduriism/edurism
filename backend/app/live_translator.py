@@ -62,10 +62,10 @@ from pipeline.schemas import (
 log = logging.getLogger("edurism.translate")
 
 SOURCE_LANG = "en"
-MAX_TOKENS = 600
+MAX_TOKENS = 1500  # v2 items are up to ~530 characters, with LaTeX tables
 # A second model call is only made if the first one finished within this many seconds.
 RETRY_BUDGET_S = 12.0
-MAX_TEXT_LEN = 800
+MAX_TEXT_LEN = 2000
 MAX_TERM_LEN = 60
 THROTTLE_CODES = frozenset(
     {"ThrottlingException", "TooManyRequestsException", "ServiceQuotaExceededException"}

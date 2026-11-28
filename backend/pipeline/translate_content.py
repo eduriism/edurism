@@ -80,7 +80,7 @@ PROMPT_FOR_KIND = {
     "statement": "translate_statement_user.txt",
     "aliases": "translate_aliases_user.txt",
 }
-TRANSLATE_MAX_TOKENS = 2000
+TRANSLATE_MAX_TOKENS = 4000
 
 # ----------------------------------------------------------------------------- checks
 
