@@ -5,6 +5,7 @@ import { useContent } from '../content/ContentProvider';
 import { localized } from '../content/load';
 import { useI18n } from '../i18n/useT';
 import { useSession } from '../state/session';
+import { NoNextStep } from '../components/NoNextStep';
 import {
   BTN_PRIMARY,
   BTN_SECONDARY,
@@ -36,16 +37,7 @@ export function Words() {
     );
 
   const d = state.diagnosis;
-  if (!d) {
-    return (
-      <section className="flow">
-        <p>{t('result.noDiagnosis')}</p>
-        <Link to="/start" className={`${BTN_PRIMARY} self-start`}>
-          {t('result.startLink')}
-        </Link>
-      </section>
-    );
-  }
+  if (d === null || d.outcome === 'unknown') return <NoNextStep diagnosis={d} />;
 
   const classLang = state.classLang;
   const thinkLang = state.thinkLang ?? classLang;

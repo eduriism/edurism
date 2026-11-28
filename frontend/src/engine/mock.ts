@@ -204,6 +204,20 @@ export function createEngine(content: Content, opts: EngineOptions): Engine {
         for (const kt of entry.key_terms ?? []) if (!blocking.includes(kt.id)) blocking.push(kt.id);
       }
 
+      if (log.length === 0) {
+        // Nothing could be asked: claim nothing, like the real engine.
+        return {
+          outcome: 'unknown',
+          root: null,
+          languageBarrier: false,
+          confidence: confidence(),
+          pLanguageBarrier,
+          mastered: [],
+          blockingTermIds: [],
+          questionsAsked: 0,
+        };
+      }
+
       return {
         outcome: t.outcome,
         root: t.root,

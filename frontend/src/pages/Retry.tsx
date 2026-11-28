@@ -7,9 +7,10 @@ import { useI18n } from '../i18n/useT';
 import { isCorrect } from '../lib/answer';
 import { textDirection } from '../lib/dir';
 import { useSession } from '../state/session';
+import { NoNextStep } from '../components/NoNextStep';
 import { SourceCredit } from '../components/SourceCredit';
 import { isMachineText } from '../content/machine';
-import { BTN_PRIMARY, BTN_SECONDARY, languageName, pickText, retryAnswer } from './flow';
+import { BTN_SECONDARY, languageName, pickText, retryAnswer } from './flow';
 
 type RetryState = 'open' | 'notYet' | 'solved';
 
@@ -43,23 +44,15 @@ export function Retry() {
 
   const { index } = content;
   const entry = state.entryId ? index.entries.get(state.entryId) : undefined;
-  if (!entry) {
-    return (
-      <section className="flow">
-        <p>{t('result.noDiagnosis')}</p>
-        <Link to="/start" className={`${BTN_PRIMARY} self-start`}>
-          {t('result.startLink')}
-        </Link>
-      </section>
-    );
-  }
+  if (!entry || state.diagnosis === null || state.diagnosis.outcome === 'unknown')
+    return <NoNextStep diagnosis={state.diagnosis} />;
 
   const classLang = state.classLang;
   const text = pickText(entry.text, classLang, entry.class_language);
   // Graded against the entry's own answer (v2 entries always carry one).
   const answer = retryAnswer(entry);
   const auto = text ? isMachineText(index.content, entry.translation_status, text.lang) : false;
-  const outcome = state.diagnosis?.outcome ?? 'none';
+  const outcome = state.diagnosis.outcome;
 
   function startOver() {
     session.reset();
@@ -132,8 +125,7 @@ export function Retry() {
                         {t('retry.backToRepair')}
                       </Link>
                     ) : null}
-                    {outcome === 'language' ||
-                    (state.diagnosis?.blockingTermIds.length ?? 0) > 0 ? (
+                    {outcome === 'language' || state.diagnosis.blockingTermIds.length > 0 ? (
                       <Link to="/words" className={BTN_SECONDARY}>
                         {t('retry.backToWords')}
                       </Link>

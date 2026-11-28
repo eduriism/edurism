@@ -58,8 +58,12 @@ export function Diagnosis() {
   }, [showsQuestion, waiting, beginDiagnosis]);
 
   useEffect(() => {
-    if (finished) void navigate('/reflect', { replace: true });
-  }, [finished, navigate]);
+    // Nothing could be asked ('unknown'): there is nothing to reflect on, go to the result.
+    if (finished)
+      void navigate(state.diagnosis?.outcome === 'unknown' ? '/result' : '/reflect', {
+        replace: true,
+      });
+  }, [finished, navigate, state.diagnosis?.outcome]);
 
   const wrap = (node: ReactNode) => <div className="flow">{node}</div>;
   if (content.status === 'loading') return wrap(<p role="status">{t('content.loading')}</p>);

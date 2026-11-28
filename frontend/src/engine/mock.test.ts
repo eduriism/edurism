@@ -34,6 +34,19 @@ function run(engine: Engine, correct: (ask: Ask) => boolean): Ask[] {
 }
 
 describe('mock engine', () => {
+  it('claims nothing when no question has text in the class language', () => {
+    const engine = createEngine(content, { ...leo, thinkLang: 'fr', classLang: 'fr' });
+    expect(engine.next()).toBeNull();
+    expect(engine.result()).toMatchObject({
+      outcome: 'unknown',
+      root: null,
+      languageBarrier: false,
+      mastered: [],
+      blockingTermIds: [],
+      questionsAsked: 0,
+    });
+  });
+
   it('walks down the map to the deepest wrong concept, asking each in both languages', () => {
     const engine = createEngine(content, leo);
     const asks = run(engine, () => false);

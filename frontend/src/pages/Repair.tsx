@@ -14,6 +14,7 @@ import { useI18n } from '../i18n/useT';
 import { isCorrect } from '../lib/answer';
 import { textDirection } from '../lib/dir';
 import { useSession } from '../state/session';
+import { NoNextStep } from '../components/NoNextStep';
 import {
   BTN_PRIMARY,
   BTN_SECONDARY,
@@ -164,16 +165,7 @@ export function Repair() {
 
   const { index } = content;
   const d = state.diagnosis;
-  if (!d) {
-    return (
-      <section className="flow">
-        <p>{t('result.noDiagnosis')}</p>
-        <Link to="/start" className={`${BTN_PRIMARY} self-start`}>
-          {t('result.startLink')}
-        </Link>
-      </section>
-    );
-  }
+  if (d === null || d.outcome === 'unknown') return <NoNextStep diagnosis={d} />;
 
   const thinkLang = state.thinkLang ?? state.classLang;
   const lang = repairLanguage(d, thinkLang, state.classLang);

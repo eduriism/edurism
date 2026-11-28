@@ -174,4 +174,30 @@ describe('screens part 1', () => {
       diagnosis: { outcome: 'language' },
     });
   });
+
+  it('skips the reflection and claims nothing when no question can be asked', async () => {
+    renderApp();
+    const [think, cls] = await screen.findAllByRole('combobox');
+    if (!think || !cls) throw new Error('no combobox');
+    // French has no prepared text, and translation is off (no API): nothing can be asked.
+    for (const box of [think, cls]) {
+      fireEvent.change(box, { target: { value: 'french' } });
+      fireEvent.keyDown(box, { key: 'Enter' });
+    }
+    const area = screen
+      .getByTestId('covered-topics')
+      .querySelector('[data-topic="entry_area_rect"]');
+    if (!area) throw new Error('no area topic');
+    fireEvent.click(area);
+    const next = document.querySelector('a[href="/diagnosis"]');
+    if (!next) throw new Error('no link');
+    fireEvent.click(next);
+    expect(await screen.findByText('result')).toBeInTheDocument();
+    expect(screen.getByTestId('path')).toHaveTextContent('/result');
+    expect(JSON.parse(window.sessionStorage.getItem('edurism.session.v2') ?? '{}')).toMatchObject({
+      thinkLang: 'fr',
+      classLang: 'fr',
+      diagnosis: { outcome: 'unknown', questionsAsked: 0 },
+    });
+  });
 });

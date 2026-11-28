@@ -11,7 +11,9 @@ export const BTN_SECONDARY = 'btn-secondary';
 
 export type NextRoute = '/repair' | '/words' | '/retry';
 
-export function nextAfterResult(outcome: Diagnosis['outcome']): NextRoute {
+/** The screen after the result; null for 'unknown' (nothing was asked, so no next step). */
+export function nextAfterResult(outcome: Diagnosis['outcome']): NextRoute | null {
+  if (outcome === 'unknown') return null;
   if (outcome === 'concept') return '/repair';
   if (outcome === 'language') return '/words';
   return '/retry';

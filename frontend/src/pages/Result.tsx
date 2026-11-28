@@ -188,7 +188,7 @@ export function Result() {
       </header>
 
       <div className="flex flex-wrap items-center gap-3">
-        {unknown ? (
+        {next === null ? (
           <Link to="/start" className={BTN_PRIMARY}>
             {t('result.startLink')}
           </Link>

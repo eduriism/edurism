@@ -156,6 +156,13 @@ describe('screens part 2 (real v2 content)', () => {
     seedSession(entryId, 'en', () => false);
     renderAt('/retry');
     await screen.findByRole('heading', { name: /try it again/ });
+    // Mixed-number or thousands-shaped input is unreadable, never "wrong".
+    // Spaces inside a plain number are still removed ("7 6 8" reads as 768, same in Python).
+    for (const odd of ['1 4/31', '1,200', '1 1/2']) {
+      submitAnswer(odd);
+      expect(screen.getByText(/I couldn't read that/)).toBeInTheDocument();
+      expect(screen.queryByText(/Not yet/)).toBeNull();
+    }
     submitAnswer(wrong);
     expect(screen.getByText(/Not yet/)).toBeInTheDocument();
     submitAnswer(right);
@@ -218,4 +225,34 @@ describe('screens part 2 (real v2 content)', () => {
     renderAt('/result');
     expect(await screen.findByText(/There is no result yet/)).toBeInTheDocument();
   });
+
+  it.each(['/repair', '/words', '/retry'])(
+    '%s offers no next step without a result or after an unknown one',
+    async (path) => {
+      // No diagnosis at all (direct navigation).
+      const first = renderAt(path);
+      expect(await screen.findByTestId('no-next-step')).toHaveTextContent(/There is no result yet/);
+      expect(screen.getByRole('link', { name: 'Go to the start' })).toHaveAttribute(
+        'href',
+        '/start',
+      );
+      first.unmount();
+
+      // 'unknown': nothing could be asked.
+      seedSession('entry_area_rect', 'de', () => false);
+      const stored = JSON.parse(
+        window.sessionStorage.getItem('edurism.session.v2') ?? '{}',
+      ) as SessionState;
+      if (!stored.diagnosis) throw new Error('no diagnosis');
+      stored.answers = [];
+      stored.diagnosis = { ...stored.diagnosis, outcome: 'unknown', root: null, mastered: [] };
+      window.sessionStorage.setItem('edurism.session.v2', JSON.stringify(stored));
+      renderAt(path);
+      expect(await screen.findByTestId('no-next-step')).toHaveTextContent(
+        "We couldn't check this yet.",
+      );
+      expect(screen.queryByRole('textbox')).toBeNull();
+      expect(document.body.textContent).not.toMatch(/next step/i);
+    },
+  );
 });
