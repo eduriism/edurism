@@ -1,0 +1,12 @@
+Translate this maths question from {{source_name}} ({{source_lang}}) into: {{targets}}.
+
+Question:
+{{text}}
+
+Key terms (id: {{source_name}} word):
+{{key_terms}}
+
+Required key-term translations (use exactly these):
+{{required_terms}}
+{{feedback}}
+Submit the translations with the {{tool_name}} tool.
