@@ -1,5 +1,8 @@
 """Merge hand-written content with the pipeline output into content/content.json, then validate.
 
+V1 ONLY: v2 content is built by pipeline.build_v2 from content/sources/. This merge (and its
+<concept>_g<N> generated-question handling) is not part of the v2 build path.
+
 Usage (from backend/):
     python -m pipeline.build_content --dry-run      # merge + validate, write nothing
     python -m pipeline.build_content                # merge + validate + write content.json

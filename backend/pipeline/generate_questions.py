@@ -1,5 +1,9 @@
 """Generate English diagnosis questions with Bedrock, validated in code.
 
+UNUSED IN V2: v2 content is curated only (cited, openly licensed questions; no AI-written
+maths content). Kept for reference and for its tests; pipeline.build_v2 never calls it and
+never reads pipeline/out/questions_en.json.
+
 Usage (from backend/):
     python -m pipeline.generate_questions                 # gap-fill: top up to 3 per concept
     python -m pipeline.generate_questions --all           # every concept, fewest questions first
