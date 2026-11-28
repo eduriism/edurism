@@ -101,7 +101,7 @@ const stateSchema: z.ZodType<SessionState> = z.object({
   answers: z.array(z.object({ ask: askSchema, raw: z.string(), correct: z.boolean() })),
   diagnosis: z
     .object({
-      outcome: z.enum(['concept', 'language', 'none']),
+      outcome: z.enum(['concept', 'language', 'none', 'unknown']),
       root: z.string().nullable(),
       languageBarrier: z.boolean(),
       confidence: z.number(),

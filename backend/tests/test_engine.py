@@ -276,13 +276,16 @@ def test_repair_exercises_are_never_actions(fixture_content):
 def test_has_text_hook_is_honoured(fixture_content):
     calls = []
 
-    def nothing(qid, lang):
+    def class_only(qid, lang):
         calls.append(lang)
-        return False
+        return lang == "de"
 
-    eng = Engine(fixture_content, "entry_derivative", "en", "de", 1, has_text=nothing)
-    assert all(a.lang == "class" for a in eng.actions)
-    assert calls and set(calls) == {"en"}
+    eng = Engine(fixture_content, "entry_derivative", "en", "de", 1, has_text=class_only)
+    assert eng.actions and all(a.lang == "class" for a in eng.actions)
+    # asked for the class language, then the think language, per question (as in TS)
+    assert calls and calls[:2] == ["de", "en"] and set(calls) == {"de", "en"}
+    eng = Engine(fixture_content, "entry_derivative", "en", "de", 1, has_text=lambda q, lang: False)
+    assert eng.actions == []
 
     # a cached translation for a language not in content.json enables think actions
     eng = Engine(fixture_content, "entry_derivative", "uk", "de", 1, has_text=lambda q, lang: True)
@@ -368,6 +371,32 @@ def test_no_actions_at_all(fixture_content):
     res = eng.result()
     assert res.questions_asked == 0
     assert res.confidence == 1.0 / len(eng.hypotheses)
+    # nothing asked: no diagnosis is claimed (not "concept", not "none" = no gap found)
+    assert res.outcome == "unknown"
+    assert res.root is None and res.language_barrier is False
+    assert res.mastered == [] and res.blocking_term_ids == []
+
+
+def test_no_class_language_text_means_no_class_actions(fixture_content):
+    eng = Engine(fixture_content, "entry_derivative", "fr", "fr", 1)  # nothing is in French
+    assert eng.actions == []
+    assert eng.result().outcome == "unknown"
+    eng = Engine(fixture_content, "entry_derivative", "en", "fr", 1)
+    assert eng.actions and all(a.lang == "think" for a in eng.actions)
+
+
+def test_answer_without_next_consumes_the_rng_like_next(fixture_content):
+    live = Engine(fixture_content, "entry_derivative", "en", "de", 7)
+    replay = Engine(fixture_content, "entry_derivative", "en", "de", 7)
+    for correct in [False, True, False, True]:
+        ask = live.next()
+        if ask is None:
+            break
+        live.answer(ask, correct)
+        replay.answer(ask, correct)  # no next() call
+    assert replay.history() == live.history()
+    assert replay.next() == live.next()
+    assert replay.posterior() == live.posterior()
 
 
 # ---- maths --------------------------------------------------------------------------------------

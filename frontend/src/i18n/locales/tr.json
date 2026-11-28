@@ -6,6 +6,8 @@
   "result.summary.languageDetail": "Bu tür bir soruyu çözebiliyorsun. {language} bazı kelimeler önüne engel oldu.",
   "result.summary.none": "Haritada bir boşluk bulamadık.",
   "result.summary.noneDetail": "Belki sadece bir dikkatsizlikti. Bir sonraki adımın: soruyu tekrar dene.",
+  "result.summary.unknown": "Bunu henüz kontrol edemedik.",
+  "result.summary.unknownDetail": "Dillerinde gösterebileceğimiz bir soru yoktu. Başka bir dil ya da başka bir alıştırma dene.",
   "result.summary.alsoLanguage": "Dil de engel olabilir, bu yüzden adımlarını {language} gösteriyoruz.",
   "result.confidence": "Edurism ne kadar emin: %{percent}",
   "result.reflection.title": "Tahminin",

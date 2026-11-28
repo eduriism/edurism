@@ -8,7 +8,8 @@ export interface Ask {
 }
 
 export interface Diagnosis {
-  outcome: 'concept' | 'language' | 'none';
+  /** 'unknown': no question could be asked, so nothing is claimed (no root, no barrier). */
+  outcome: 'concept' | 'language' | 'none' | 'unknown';
   root: string | null; // concept id, null when no math gap
   languageBarrier: boolean;
   confidence: number; // posterior of the top hypothesis

@@ -37,6 +37,9 @@
 //     bit; outcome = "concept" if root !== null, else "language" if languageBarrier, else
 //     "none". confidence = top posterior. pLanguageBarrier = Σ posterior of "|1" hypotheses.
 //     mastered = concepts of C (content order) mastered under the top root.
+//     Exception: no question asked (no action at all, e.g. no class-language text): outcome
+//     "unknown", root null, languageBarrier false, mastered and blockingTermIds empty;
+//     confidence and pLanguageBarrier still report the (prior) posterior. Same in Python.
 // 13. Blocking words (same as `_blocking_terms` in backend/engine/engine.py): empty unless the
 //     top hypothesis has a language barrier. Otherwise: for each question in content order that
 //     was answered wrong in the class language and right in the think language, its key_terms
@@ -257,6 +260,20 @@ export function createEngine(content: Content, opts: EngineOptions): Engine {
       let pLanguageBarrier = 0;
       for (let i = 0; i < hypotheses.length; i++)
         if ((hypotheses[i] as Hypothesis).langBarrier) pLanguageBarrier += post[i] as number;
+
+      if (log.length === 0) {
+        // Nothing was asked: the prior proves nothing, so no diagnosis is claimed.
+        return {
+          outcome: 'unknown',
+          root: null,
+          languageBarrier: false,
+          confidence: post[ti] as number,
+          pLanguageBarrier,
+          mastered: [],
+          blockingTermIds: [],
+          questionsAsked: 0,
+        };
+      }
 
       const answered = (questionId: string, lang: AskLang, correct: boolean) =>
         log.some(

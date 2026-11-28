@@ -187,3 +187,26 @@ describe('stop rule', () => {
     for (const a of asks) expect(closure.has(conceptOf.get(a.questionId) ?? '')).toBe(true);
   });
 });
+
+describe('no question possible', () => {
+  it('claims nothing when no question has text in the class language', () => {
+    const engine = createEngine(content, { ...leo, thinkLang: 'fr', classLang: 'fr' });
+    expect(engine.next()).toBeNull();
+    expect(engine.done()).toBe(true);
+    const d = engine.result();
+    expect(d.outcome).toBe('unknown');
+    expect(d.root).toBeNull();
+    expect(d.languageBarrier).toBe(false);
+    expect(d.mastered).toEqual([]);
+    expect(d.blockingTermIds).toEqual([]);
+    expect(d.questionsAsked).toBe(0);
+  });
+
+  it('asks only think-language questions when the class language has no text', () => {
+    const engine = createEngine(content, { ...leo, thinkLang: 'en', classLang: 'fr' });
+    const asks = run(engine, () => true);
+    expect(asks.length).toBeGreaterThan(0);
+    expect(asks.every((a) => a.lang === 'think')).toBe(true);
+    expect(engine.result().outcome).not.toBe('unknown');
+  });
+});

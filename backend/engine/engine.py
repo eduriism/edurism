@@ -30,10 +30,11 @@ Mastery
 Actions (BUILD_PLAN 1.3 "Actions", incl. the repair-exercise exclusion)
     Walk ``content.questions`` in array order. Skip a question if its concept is not in ``C`` or
     if its id appears in any ``repairs[].steps[].exercises`` (repair exercises stay fresh for the
-    repair path). For each remaining question append ``(id, "class")`` and then, only if
-    ``think_lang != class_lang`` and ``has_text(id, think_lang)``, ``(id, "think")``.
-    Default ``has_text(qid, lang)`` = ``lang in question.text``. The class action needs no text
-    check (spec), so ``has_text`` is only ever called with ``think_lang``.
+    repair path). For each remaining question append ``(id, "class")`` only if
+    ``has_text(id, class_lang)``, and then, only if ``think_lang != class_lang`` and
+    ``has_text(id, think_lang)``, ``(id, "think")``.
+    Default ``has_text(qid, lang)`` = ``question.text[lang]`` is a non-empty string (TS: same).
+    ``has_text`` is called with ``class_lang`` first, then ``think_lang``, per question.
     This list order is "content order" for tie collection. Each action is asked at most once.
 
 Likelihood of a correct answer for hypothesis h = (root, barrier) and action (q, lang)
@@ -64,6 +65,8 @@ Expected information gain of one action (``_eig``), all loops in hypothesis orde
     ``eig = h0 - (p_c * h_c + p_w * h_w)`` where ``h0`` = entropy of the current posterior.
 
 Next action (``next``)
+    0. ``answer()`` calls ``next()`` first when nothing is pending (TS rule 8), so replaying
+       stored answers without calling ``next()`` consumes the RNG exactly like a live run.
     1. If a selected action is still pending (``next()`` called again before ``answer()``), return
        it again without touching the RNG. This makes ``next()`` idempotent (React StrictMode).
     2. If ``done()`` -> return ``None``/``null`` without calling the RNG.
@@ -86,6 +89,10 @@ Result (``result``)
     ``p_language_barrier`` = sum of the ``|1`` hypotheses' posteriors, left to right in
     hypothesis order, starting from ``0.0`` (``0.0`` when there are no ``|1`` hypotheses).
     ``outcome``: root != none -> "concept"; none + barrier -> "language"; else "none".
+    Exception: no question was asked (no action at all, e.g. no question has text in the class
+    language): ``outcome`` = "unknown", ``root`` None, ``language_barrier`` False,
+    ``mastered`` and ``blocking_term_ids`` empty. The prior proves nothing, so nothing is
+    claimed. ``confidence``/``p_language_barrier`` still report the (prior) posterior.
     ``mastered``: concepts of ``C`` (content order) that are mastered under the top hypothesis.
     ``blocking_term_ids``: empty unless ``language_barrier`` is true. Otherwise: walk
     ``content.questions`` in array order; if the question was answered wrong in "class" AND right
@@ -122,7 +129,7 @@ from typing import Any, Literal
 from engine.rng import mulberry32
 
 AskLang = Literal["class", "think"]
-Outcome = Literal["concept", "language", "none"]
+Outcome = Literal["concept", "language", "none", "unknown"]
 
 SLIP = 0.10
 GUESS = 0.08
@@ -263,7 +270,8 @@ class Engine:
             texts = {q["id"]: q.get("text", {}) for q in content["questions"]}
 
             def has_text(qid: str, lang: str) -> bool:
-                return lang in texts.get(qid, {})
+                value = texts.get(qid, {}).get(lang)
+                return isinstance(value, str) and value != ""
 
         excluded = repair_exercise_ids(content)
         self._actions: list[Ask] = []
@@ -274,7 +282,9 @@ class Engine:
             if q["concept"] not in in_c or q["id"] in excluded:
                 continue
             self._concept_of[q["id"]] = q["concept"]
-            langs: list[AskLang] = ["class"]
+            langs: list[AskLang] = []
+            if has_text(q["id"], class_lang):
+                langs.append("class")
             if think_lang != class_lang and has_text(q["id"], think_lang):
                 langs.append("think")
             for lang in langs:
@@ -384,13 +394,15 @@ class Engine:
     # ---- update ------------------------------------------------------------------------------
 
     def answer(self, ask: Ask, correct: bool) -> None:
+        # Pick first when nothing is pending (porting notes, "Next action" 0 / TS rule 8): the
+        # RNG is then consumed the same way whether or not the caller called next().
+        if self._pending is None and self.next() is None:
+            raise ValueError("diagnosis is already finished")
         idx = self._index.get(ask)
         if idx is None:
             raise ValueError(f"{ask} is not a diagnosis action")
         if self._asked[idx]:
             raise ValueError(f"{ask} was already answered")
-        if self.done():
-            raise ValueError("diagnosis is already finished")
         lik = self._lik[idx] if correct else self._mis[idx]
         post = self._post
         n = len(post)
@@ -412,6 +424,18 @@ class Engine:
         for i, (_, b) in enumerate(self._hyps):
             if b:
                 p_lang += self._post[i]
+        if not self._history:
+            # Nothing was asked: the prior proves nothing, so no diagnosis is claimed.
+            return Diagnosis(
+                outcome="unknown",
+                root=None,
+                language_barrier=False,
+                confidence=self._post[ti],
+                p_language_barrier=p_lang,
+                mastered=[],
+                blocking_term_ids=[],
+                questions_asked=0,
+            )
         mastered = [c for c in self._concepts if is_mastered(c, root, self._closures)]
         if root != NONE_ROOT:
             outcome: Outcome = "concept"

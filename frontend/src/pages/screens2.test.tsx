@@ -144,6 +144,33 @@ describe('screens part 2', () => {
     expect(screen.getByRole('heading', { name: 'You solved it!' })).toBeInTheDocument();
   });
 
+  it('shows no next step when no question could be asked', async () => {
+    const engine = createEngine(content, {
+      entryId: 'entry_derivative',
+      thinkLang: 'fr',
+      classLang: 'fr',
+      seed: 2026,
+    });
+    const state: SessionState = {
+      thinkLang: 'fr',
+      classLang: 'fr',
+      entryId: 'entry_derivative',
+      seed: 2026,
+      answers: [],
+      diagnosis: { ...engine.result(), outcome: 'unknown', root: null, mastered: [] },
+      reflection: 'not_sure',
+      repairStep: 0,
+    };
+    window.sessionStorage.setItem('edurism.session.v1', JSON.stringify(state));
+    renderAt('/result');
+    expect(await screen.findByTestId('result-summary')).toHaveTextContent(
+      "We couldn't check this yet.",
+    );
+    expect(document.body.textContent).not.toMatch(/next step/i);
+    expect(screen.queryByText(/Start your steps|See the words|Try the exercise again/)).toBeNull();
+    expect(screen.getByRole('link', { name: 'Go to the start' })).toBeInTheDocument();
+  });
+
   it('asks for an exercise first when there is no result', async () => {
     renderAt('/result');
     expect(await screen.findByText(/There is no result yet/)).toBeInTheDocument();

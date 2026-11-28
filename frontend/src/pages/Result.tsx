@@ -71,9 +71,14 @@ export function Result() {
   const alsoLanguage =
     d.outcome === 'concept' && languageBarrierLikely(d) && thinkLang !== state.classLang;
 
+  // No question could be asked: nothing is claimed, and there is no "next step" (A7 guard).
+  const unknown = d.outcome === 'unknown';
   let summary: string;
   let detail: string;
-  if (d.outcome === 'concept' && rootName) {
+  if (unknown) {
+    summary = t('result.summary.unknown');
+    detail = t('result.summary.unknownDetail');
+  } else if (d.outcome === 'concept' && rootName) {
     summary = t('result.summary.concept', { concept: rootName });
     detail = t('result.summary.conceptDetail');
   } else if (d.outcome === 'language') {
@@ -85,7 +90,9 @@ export function Result() {
   }
 
   let reflection: string | null = null;
-  if (state.reflection === 'not_sure') {
+  if (unknown) {
+    reflection = null;
+  } else if (state.reflection === 'not_sure') {
     reflection = t('result.reflection.notSure');
   } else if (state.reflection) {
     const guess = conceptName(index, state.reflection, ...nameLangs).text;
@@ -122,9 +129,11 @@ export function Result() {
               {t('result.summary.alsoLanguage', { language: thinkLangName })}
             </p>
           ) : null}
-          <p className="text-sm text-ink-muted">
-            {t('result.confidence', { percent: Math.round(d.confidence * 100) })}
-          </p>
+          {unknown ? null : (
+            <p className="text-sm text-ink-muted">
+              {t('result.confidence', { percent: Math.round(d.confidence * 100) })}
+            </p>
+          )}
         </div>
         {reflection ? (
           <aside aria-labelledby={`${ids}-guess`} className="rounded-xl bg-primary/10 p-4">
@@ -137,9 +146,15 @@ export function Result() {
       </header>
 
       <div className="flex flex-wrap items-center gap-3">
-        <Link to={next} className={BTN_PRIMARY}>
-          {t(NEXT_KEY[next])}
-        </Link>
+        {unknown ? (
+          <Link to="/" className={BTN_PRIMARY}>
+            {t('result.startLink')}
+          </Link>
+        ) : (
+          <Link to={next} className={BTN_PRIMARY}>
+            {t(NEXT_KEY[next])}
+          </Link>
+        )}
         {alsoLanguage ? (
           <Link to="/words" className={BTN_SECONDARY}>
             {t('result.wordsLink')}
@@ -147,26 +162,28 @@ export function Result() {
         ) : null}
       </div>
 
-      <section aria-labelledby={`${ids}-map`} className="flex flex-col gap-3">
-        <h2 id={`${ids}-map`} className="text-lg font-semibold text-ink">
-          {t('result.map.heading')}
-        </h2>
-        <div className="rounded-xl border-2 border-line bg-surface-raised p-2 sm:p-4">
-          <ConceptMap
-            concepts={nodes}
-            rootId={d.outcome === 'concept' ? d.root : null}
-            mastered={d.mastered}
-            dir={uiDir}
-            labels={{
-              title: t('result.map.title'),
-              root: t('result.map.root'),
-              mastered: t('result.map.mastered'),
-              open: t('result.map.open'),
-              needs: (names) => t('result.map.needs', { names }),
-            }}
-          />
-        </div>
-      </section>
+      {unknown ? null : (
+        <section aria-labelledby={`${ids}-map`} className="flex flex-col gap-3">
+          <h2 id={`${ids}-map`} className="text-lg font-semibold text-ink">
+            {t('result.map.heading')}
+          </h2>
+          <div className="rounded-xl border-2 border-line bg-surface-raised p-2 sm:p-4">
+            <ConceptMap
+              concepts={nodes}
+              rootId={d.outcome === 'concept' ? d.root : null}
+              mastered={d.mastered}
+              dir={uiDir}
+              labels={{
+                title: t('result.map.title'),
+                root: t('result.map.root'),
+                mastered: t('result.map.mastered'),
+                open: t('result.map.open'),
+                needs: (names) => t('result.map.needs', { names }),
+              }}
+            />
+          </div>
+        </section>
+      )}
     </section>
   );
 }
