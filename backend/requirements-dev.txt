@@ -1,0 +1,5 @@
+# Dev + content pipeline tools. Runtime API deps (fastapi, mangum, ...) arrive in requirements.txt with A2.
+jsonschema==4.26.0
+sympy==1.14.0
+pytest==9.2.0
+ruff==0.17.6
