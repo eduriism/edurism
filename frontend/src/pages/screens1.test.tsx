@@ -52,7 +52,8 @@ describe('screens part 1', () => {
     const [think, cls] = await screen.findAllByRole('combobox');
     expect(cls).toHaveValue('German (Deutsch)');
     expect(think).toHaveValue('');
-    fireEvent.click(screen.getByRole('button', { name: 'Continue' }));
+    // By text: computing every button's accessible name trips jsdom on KaTeX markup.
+    fireEvent.click(screen.getByText('Continue'));
     expect(screen.getAllByRole('alert')).toHaveLength(2);
     expect(screen.getByTestId('path')).toHaveTextContent(/^\/$/);
   });
@@ -66,12 +67,15 @@ describe('screens part 1', () => {
     // The UI follows the think language: it is Turkish from here on.
     expect(document.documentElement.lang).toBe('tr');
 
-    const radios = screen.getAllByRole('radio');
-    expect(radios).toHaveLength(2);
-    const rectangle = radios[1];
-    if (!rectangle) throw new Error('no rectangle radio');
+    // Every covered topic is listed as a button; choosing one never starts on its own.
+    const topics = document.querySelectorAll('[data-entry]');
+    expect(topics).toHaveLength(2);
+    const rectangle = document.querySelector('[data-entry="entry_rectangle"]');
+    if (!rectangle) throw new Error('no rectangle topic');
     fireEvent.click(rectangle);
-    fireEvent.click(screen.getByRole('button'));
+    expect(rectangle).toHaveAttribute('aria-pressed', 'true');
+    expect(screen.getByTestId('path')).toHaveTextContent(/^\/$/);
+    fireEvent.submit(document.querySelector('form') as HTMLFormElement);
 
     // Entry exercise with the failed attempt.
     expect(screen.getByTestId('path')).toHaveTextContent('/exercise');
@@ -107,7 +111,7 @@ describe('screens part 1', () => {
     fireEvent.click(notSure);
     fireEvent.click(screen.getByRole('button'));
     expect(screen.getByTestId('path')).toHaveTextContent('/result');
-    expect(JSON.parse(window.sessionStorage.getItem('edurism.session.v1') ?? '{}')).toMatchObject({
+    expect(JSON.parse(window.sessionStorage.getItem('edurism.session.v2') ?? '{}')).toMatchObject({
       reflection: 'not_sure',
       thinkLang: 'tr',
       classLang: 'de',
