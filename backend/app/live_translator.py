@@ -155,7 +155,9 @@ class CachedBedrockTranslator:
         if not is_supported(lang):
             raise UnsupportedLanguage(f"Language {lang!r} is not supported.")
         source = _source(item)
-        pk = f"{item.id}#{lang.lower()}"
+        # Keyed by the base language: regional tags (uk-UA, uk-ZZ, uk-x1, ...) share one entry,
+        # so the cache bounds Bedrock calls at (#ids x #languages) whatever tags clients send.
+        pk = f"{item.id}#{base_language(lang)}"
 
         stored = self._cache_get(pk, source.hash, consistent=False)
         if stored is not None:
