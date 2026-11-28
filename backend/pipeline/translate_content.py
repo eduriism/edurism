@@ -40,6 +40,7 @@ from app.text_checks import (  # noqa: F401  (re-exported: tests and callers use
     DECIMAL_COMMA_LANGS,
     decimal_separator,
     numbers_in_text,
+    prompt_notes,
     translation_problems,
 )
 from pipeline import bedrock
@@ -235,7 +236,7 @@ def build_prompt(
         text=job.text,
         key_terms="\n".join(f"- {k}: {v}" for k, v in job.key_terms.items()) or "(none)",
         required_terms="\n".join(required) or "(none)",
-        feedback=fb,
+        feedback=prompt_notes(job.text) + fb,
         tool_name=TRANSLATE_TOOL_NAME,
     )
 

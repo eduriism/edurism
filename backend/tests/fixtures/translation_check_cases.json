@@ -232,6 +232,81 @@
       "term_ids": [],
       "terms": {},
       "expect": ["much longer"]
+    },
+    {
+      "name": "de_ok_translated_table_labels",
+      "source_text": "The table shows the snack choices. $\\begin{array}{l|cc} & \\text{apple} & \\text{peach} \\\\ \\hline \\text{class A} & 4 & 6 \\end{array}$ What is the probability of an apple?",
+      "source_terms": {
+        "probability": "probability"
+      },
+      "lang": "de",
+      "text": "Die Tabelle zeigt die Snacks. $\\begin{array}{l|cc} & \\text{Apfel} & \\text{Pfirsich} \\\\ \\hline \\text{Klasse A} & 4 & 6 \\end{array}$ Wie groß ist die Wahrscheinlichkeit für einen Apfel?",
+      "term_ids": [
+        "probability"
+      ],
+      "terms": {
+        "probability": "Wahrscheinlichkeit"
+      },
+      "expect": []
+    },
+    {
+      "name": "de_bad_number_changed_inside_array",
+      "source_text": "The table shows the snack choices. $\\begin{array}{l|cc} & \\text{apple} & \\text{peach} \\\\ \\hline \\text{class A} & 4 & 6 \\end{array}$ What is the probability of an apple?",
+      "source_terms": {
+        "probability": "probability"
+      },
+      "lang": "de",
+      "text": "Die Tabelle zeigt die Snacks. $\\begin{array}{l|cc} & \\text{Apfel} & \\text{Pfirsich} \\\\ \\hline \\text{Klasse A} & 4 & 7 \\end{array}$ Wie groß ist die Wahrscheinlichkeit für einen Apfel?",
+      "term_ids": [
+        "probability"
+      ],
+      "terms": {
+        "probability": "Wahrscheinlichkeit"
+      },
+      "expect": [
+        "LaTeX differs",
+        "numbers"
+      ]
+    },
+    {
+      "name": "de_bad_array_structure_changed",
+      "source_text": "The table shows the snack choices. $\\begin{array}{l|cc} & \\text{apple} & \\text{peach} \\\\ \\hline \\text{class A} & 4 & 6 \\end{array}$ What is the probability of an apple?",
+      "source_terms": {
+        "probability": "probability"
+      },
+      "lang": "de",
+      "text": "Die Tabelle zeigt die Snacks. $\\begin{array}{l|cc} & \\text{Apfel} & \\text{Pfirsich} \\\\ \\text{Klasse A} & 4 & 6 \\end{array}$ Wie groß ist die Wahrscheinlichkeit für einen Apfel?",
+      "term_ids": [
+        "probability"
+      ],
+      "terms": {
+        "probability": "Wahrscheinlichkeit"
+      },
+      "expect": [
+        "LaTeX differs"
+      ]
+    },
+    {
+      "name": "de_ok_currency_amount_with_comma",
+      "source_text": "A farm lets you pick 3 pints of raspberries for \\$12.00. What is the cost per pint?",
+      "source_terms": {},
+      "lang": "de",
+      "text": "Auf einem Hof kannst du 3 Pints Himbeeren für \\$12,00 pflücken. Was kostet ein Pint?",
+      "term_ids": [],
+      "terms": {},
+      "expect": []
+    },
+    {
+      "name": "de_bad_currency_amount_with_dot",
+      "source_text": "A farm lets you pick 3 pints of raspberries for \\$12.00. What is the cost per pint?",
+      "source_terms": {},
+      "lang": "de",
+      "text": "Auf einem Hof kannst du 3 Pints Himbeeren für \\$12.00 pflücken. Was kostet ein Pint?",
+      "term_ids": [],
+      "terms": {},
+      "expect": [
+        "numbers"
+      ]
     }
   ]
 }

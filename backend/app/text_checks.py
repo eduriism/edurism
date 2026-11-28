@@ -26,6 +26,7 @@ LENGTH_SLACK = 40
 
 _VALIDATOR_NUMBER = re.compile(r"(?<![0-9])[0-9]+(?:[.,][0-9]+)?")
 _MATH = re.compile(r"\$([^$]*)\$")
+_TEXT_LABEL = re.compile(r"(\\text\s*)\{[^{}]*\}")
 _MINUS = str.maketrans({"−": "-", "–": "-"})
 _WORD = re.compile(r"\w+")
 _DIGITS = str.maketrans(
@@ -41,12 +42,40 @@ def decimal_separator(lang: str) -> str:
     return "," if lang.split("-")[0].lower() in DECIMAL_COMMA_LANGS else "."
 
 
-def math_segments(text: str) -> list[str] | None:
-    """Return the $...$ segments (whitespace-normalised), or None if the $ are unbalanced."""
+def mask_text_labels(segment: str) -> str:
+    r"""`\text{apple}` -> `\text{}`: words inside \text{...} labels are translated, so only the
+    rest of the LaTeX (structure, symbols, numbers) has to match. Numbers anywhere in the text,
+    labels included, are still compared separately."""
+    return _TEXT_LABEL.sub(lambda m: m.group(1) + "{}", segment)
+
+
+def math_segments(text: str, *, mask_labels: bool = True) -> list[str] | None:
+    r"""Return the $...$ segments (whitespace-normalised), or None if the $ are unbalanced.
+
+    With `mask_labels` (the default, used by every comparison) the contents of \text{...}
+    labels are blanked, so a translated table label still counts as the same math."""
     stripped = text.replace("\\$", "")
     if stripped.count("$") % 2:
         return None
-    return [" ".join(m.split()) for m in _MATH.findall(stripped)]
+    segments = [" ".join(m.split()) for m in _MATH.findall(stripped)]
+    return [mask_text_labels(s) for s in segments] if mask_labels else segments
+
+
+def prompt_notes(source_text: str) -> str:
+    """Extra prompt rules for what a text contains (sent in the prompt's feedback slot)."""
+    notes = []
+    if _TEXT_LABEL.search(source_text):
+        notes.append(
+            "Inside $...$, translate the words inside each \\text{...} label (for example table "
+            "headings); keep everything else in $...$ exactly as it is, character for character."
+        )
+    if "\\$" in source_text:
+        notes.append(
+            "\\$ is a currency sign, not math: keep \\$, and write the amount after it like any "
+            "other number outside $...$, with the target language's decimal separator "
+            "(\\$12.00 becomes \\$12,00 in German, Turkish and Spanish)."
+        )
+    return "".join(f"\nNote: {n}\n" for n in notes)
 
 
 def numbers_in(text: str) -> Counter:

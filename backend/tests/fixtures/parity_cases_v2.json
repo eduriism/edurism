@@ -1,0 +1,270 @@
+{
+  "note": "Engine parity cases on the real v2 content (content/content.json, path relative to the repo root). Python: python -m engine.trace <this file> <out>. TS: npx tsx frontend/scripts/export-traces.ts <this file> <out>.",
+  "content": "content/content.json",
+  "cases": [
+    {
+      "id": "v01",
+      "seed": 2033,
+      "entry_id": "entry_cond_prob",
+      "think_lang": "en",
+      "class_lang": "de",
+      "learner": {
+        "root": "ccss_hss_cp_a_3",
+        "lang_barrier": false
+      }
+    },
+    {
+      "id": "v02",
+      "seed": 2040,
+      "entry_id": "entry_cond_prob",
+      "think_lang": "tr",
+      "class_lang": "de",
+      "learner": {
+        "root": "ccss_7_sp_c_8",
+        "lang_barrier": true
+      }
+    },
+    {
+      "id": "v03",
+      "seed": 2047,
+      "entry_id": "entry_cond_prob",
+      "think_lang": "es",
+      "class_lang": "de",
+      "learner": {
+        "root": "ccss_7_rp_a_3",
+        "lang_barrier": false
+      }
+    },
+    {
+      "id": "v04",
+      "seed": 2054,
+      "entry_id": "entry_cond_prob",
+      "think_lang": "de",
+      "class_lang": "de",
+      "learner": {
+        "root": "ccss_6_rp_a_2",
+        "lang_barrier": false
+      }
+    },
+    {
+      "id": "v05",
+      "seed": 2061,
+      "entry_id": "entry_cond_prob",
+      "think_lang": "tr",
+      "class_lang": "de",
+      "learner": {
+        "root": "ccss_7_sp_c_5",
+        "lang_barrier": false
+      }
+    },
+    {
+      "id": "v06",
+      "seed": 2068,
+      "entry_id": "entry_cond_prob",
+      "think_lang": "en",
+      "class_lang": "de",
+      "learner": {
+        "root": "none",
+        "lang_barrier": true
+      }
+    },
+    {
+      "id": "v07",
+      "seed": 2075,
+      "entry_id": "entry_cond_prob",
+      "think_lang": "es",
+      "class_lang": "de",
+      "learner": {
+        "root": "ccss_hss_cp_a_3",
+        "lang_barrier": false
+      }
+    },
+    {
+      "id": "v08",
+      "seed": 2082,
+      "entry_id": "entry_cond_prob",
+      "think_lang": "tr",
+      "class_lang": "de",
+      "learner": {
+        "root": "none",
+        "lang_barrier": true
+      }
+    },
+    {
+      "id": "v09",
+      "seed": 2089,
+      "entry_id": "entry_linear_eq",
+      "think_lang": "en",
+      "class_lang": "de",
+      "learner": {
+        "root": "ccss_8_ee_c_7_b",
+        "lang_barrier": false
+      }
+    },
+    {
+      "id": "v10",
+      "seed": 2096,
+      "entry_id": "entry_linear_eq",
+      "think_lang": "tr",
+      "class_lang": "de",
+      "learner": {
+        "root": "ccss_7_ee_a_1",
+        "lang_barrier": true
+      }
+    },
+    {
+      "id": "v11",
+      "seed": 2103,
+      "entry_id": "entry_linear_eq",
+      "think_lang": "es",
+      "class_lang": "de",
+      "learner": {
+        "root": "ccss_6_ee_a_2",
+        "lang_barrier": false
+      }
+    },
+    {
+      "id": "v12",
+      "seed": 2110,
+      "entry_id": "entry_linear_eq",
+      "think_lang": "de",
+      "class_lang": "de",
+      "learner": {
+        "root": "ccss_7_ns_a_3",
+        "lang_barrier": false
+      }
+    },
+    {
+      "id": "v13",
+      "seed": 2117,
+      "entry_id": "entry_linear_eq",
+      "think_lang": "tr",
+      "class_lang": "de",
+      "learner": {
+        "root": "ccss_3_oa_b_5",
+        "lang_barrier": false
+      }
+    },
+    {
+      "id": "v14",
+      "seed": 2124,
+      "entry_id": "entry_linear_eq",
+      "think_lang": "en",
+      "class_lang": "de",
+      "learner": {
+        "root": "none",
+        "lang_barrier": true
+      }
+    },
+    {
+      "id": "v15",
+      "seed": 2131,
+      "entry_id": "entry_linear_eq",
+      "think_lang": "es",
+      "class_lang": "de",
+      "learner": {
+        "root": "ccss_8_ee_c_7_b",
+        "lang_barrier": false
+      }
+    },
+    {
+      "id": "v16",
+      "seed": 2138,
+      "entry_id": "entry_linear_eq",
+      "think_lang": "tr",
+      "class_lang": "de",
+      "learner": {
+        "root": "none",
+        "lang_barrier": true
+      }
+    },
+    {
+      "id": "v17",
+      "seed": 2145,
+      "entry_id": "entry_area_rect",
+      "think_lang": "en",
+      "class_lang": "de",
+      "learner": {
+        "root": "ccss_3_md_c_7_b",
+        "lang_barrier": false
+      }
+    },
+    {
+      "id": "v18",
+      "seed": 2152,
+      "entry_id": "entry_area_rect",
+      "think_lang": "tr",
+      "class_lang": "de",
+      "learner": {
+        "root": "ccss_3_md_c_7_a",
+        "lang_barrier": true
+      }
+    },
+    {
+      "id": "v19",
+      "seed": 2159,
+      "entry_id": "entry_area_rect",
+      "think_lang": "es",
+      "class_lang": "de",
+      "learner": {
+        "root": "ccss_3_md_c_6",
+        "lang_barrier": false
+      }
+    },
+    {
+      "id": "v20",
+      "seed": 2166,
+      "entry_id": "entry_area_rect",
+      "think_lang": "de",
+      "class_lang": "de",
+      "learner": {
+        "root": "none",
+        "lang_barrier": false
+      }
+    },
+    {
+      "id": "v21",
+      "seed": 2173,
+      "entry_id": "entry_area_rect",
+      "think_lang": "tr",
+      "class_lang": "de",
+      "learner": {
+        "root": "ccss_3_md_c_7_b",
+        "lang_barrier": false
+      }
+    },
+    {
+      "id": "v22",
+      "seed": 2180,
+      "entry_id": "entry_area_rect",
+      "think_lang": "en",
+      "class_lang": "de",
+      "learner": {
+        "root": "ccss_3_md_c_7_a",
+        "lang_barrier": true
+      }
+    },
+    {
+      "id": "v23",
+      "seed": 2187,
+      "entry_id": "entry_area_rect",
+      "think_lang": "es",
+      "class_lang": "de",
+      "learner": {
+        "root": "ccss_3_md_c_6",
+        "lang_barrier": false
+      }
+    },
+    {
+      "id": "v24",
+      "seed": 2194,
+      "entry_id": "entry_area_rect",
+      "think_lang": "tr",
+      "class_lang": "de",
+      "learner": {
+        "root": "none",
+        "lang_barrier": true
+      }
+    }
+  ]
+}

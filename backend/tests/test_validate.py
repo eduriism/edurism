@@ -501,3 +501,22 @@ def test_concept_and_topic_status_cover_their_languages():
     assert_one_error_containing(errs, "concept ccss_3_md_c_7_a", "translation_status")
     errs = broken(lambda d: d["topics"][0]["translation_status"].pop("de"), v2_doc())
     assert_one_error_containing(errs, "topic entry_area_rect", "translation_status")
+
+
+BS = chr(92)
+
+
+def test_v2_table_labels_may_be_translated_but_numbers_may_not():
+    table_en = (
+        "Pick one. $" + BS + "begin{array}{l|c} " + BS + "text{apple} & 4 " + BS + "end{array}$"
+    )
+    table_de = "Wähle. $" + BS + "begin{array}{l|c} " + BS + "text{Apfel} & 4 " + BS + "end{array}$"
+
+    def mutate(d, de=table_de):
+        q = d["questions"][0]
+        q["text"] = {"en": table_en, "de": de}
+        q["answer"] = "12"
+
+    assert broken(mutate, v2_doc()) == []
+    errs = broken(lambda d: mutate(d, table_de.replace("& 4", "& 5")), v2_doc())
+    assert_one_error_containing(errs, "question ccss_3_md_c_7_a_1", "text.de", "math differs")

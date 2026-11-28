@@ -1,12 +1,13 @@
 """Python <-> TypeScript engine parity (docs/BUILD_PLAN.md 1.3).
 
 Runs ``npx tsx frontend/scripts/export-traces.ts <cases> <out_dir>`` (written by Furkan in F6)
-and compares its traces with the Python reference traces for the 20 fixed cases in
-``tests/fixtures/parity_cases.json``, on the A4 fixture content and (if present) on the real
-``content/content.json``.
+and compares its traces with the Python reference traces: the 20 fixed cases in
+``tests/fixtures/parity_cases.json`` on the A4 fixture content, and the cases in
+``tests/fixtures/parity_cases_v2.json`` on the real (v2) ``content/content.json``.
 
-Pass = identical question ids, langs, correctness, top hypotheses and result fields, and every
-probability within 1e-9. Skips (never fails) when Node/npx, the script or tsx is missing.
+Pass = identical question ids, langs, correctness, top hypotheses and result fields (including
+the blocking key-term ids), and every probability within 1e-9. Skips (never fails) when
+Node/npx, the script or tsx is missing.
 """
 
 import json
@@ -17,9 +18,12 @@ from pathlib import Path
 
 import pytest
 
+from engine.engine import Engine
+from engine.simulate import SimulatedLearner
 from engine.trace import REPO_ROOT, resolve_content_path, trace_cases
 
 CASES_PATH = Path(__file__).parent / "fixtures" / "parity_cases.json"
+CASES_V2_PATH = Path(__file__).parent / "fixtures" / "parity_cases_v2.json"
 FRONTEND = REPO_ROOT / "frontend"
 SCRIPT = FRONTEND / "scripts" / "export-traces.ts"
 REAL_CONTENT = REPO_ROOT / "content" / "content.json"
@@ -46,8 +50,8 @@ def compare_traces(py: dict, ts: dict, tol: float = TOL) -> list[str]:
         if diffs:
             break  # first divergence is what matters
     pr, tr = py["result"], ts.get("result", {})
-    for key in ("outcome", "root", "language_barrier", "questions_asked"):
-        if pr[key] != tr.get(key):
+    for key in ("outcome", "root", "language_barrier", "questions_asked", "blocking_term_ids"):
+        if key in pr and pr[key] != tr.get(key):
             diffs.append(f"result.{key}: py={pr[key]!r} ts={tr.get(key)!r}")
     if not isinstance(tr.get("confidence"), (int, float)) or not math.isclose(
         pr["confidence"], tr["confidence"], rel_tol=0, abs_tol=tol
@@ -68,34 +72,49 @@ def _tsx_available() -> str | None:
     return None
 
 
+def blocking_term_ids(content: dict, case: dict) -> list[str]:
+    """The Python engine's blocking key terms for a case (same run as engine.simulate)."""
+    seed = int(case["seed"])
+    eng = Engine(content, case["entry_id"], case["think_lang"], case["class_lang"], seed)
+    learner = SimulatedLearner(
+        content, case["learner"]["root"], bool(case["learner"]["lang_barrier"]), seed
+    )
+    while (ask := eng.next()) is not None:
+        eng.answer(ask, learner.answer(ask))
+    return list(eng.result().blocking_term_ids)
+
+
+def _is_v2(path: Path) -> bool:
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))["version"].startswith("2")
+    except (OSError, ValueError, KeyError):
+        return False
+
+
 def _content_variants():
-    variants = [pytest.param(None, id="fixture")]
-    variants.append(
+    return [
+        pytest.param(CASES_PATH, id="fixture"),
         pytest.param(
-            REAL_CONTENT,
+            CASES_V2_PATH,
             id="real",
             marks=pytest.mark.skipif(
-                not REAL_CONTENT.exists(), reason="content/content.json not present"
+                not _is_v2(REAL_CONTENT), reason="content/content.json is not v2 content"
             ),
-        )
-    )
-    return variants
+        ),
+    ]
 
 
-@pytest.mark.parametrize("content_override", _content_variants())
-def test_python_and_typescript_traces_match(content_override, tmp_path):
+@pytest.mark.parametrize("cases_path", _content_variants())
+def test_python_and_typescript_traces_match(cases_path, tmp_path):
     reason = _tsx_available()
     if reason:
         pytest.skip(f"TS parity skipped: {reason}")
 
-    doc = json.loads(CASES_PATH.read_text(encoding="utf-8"))
-    cases_path = CASES_PATH
-    if content_override is not None:
-        doc = {**doc, "content": str(Path(content_override).resolve())}
-        cases_path = tmp_path / "parity_cases.json"
-        cases_path.write_text(json.dumps(doc, indent=2), encoding="utf-8")
+    doc = json.loads(cases_path.read_text(encoding="utf-8"))
     content = json.loads(resolve_content_path(doc).read_text(encoding="utf-8"))
     py_traces = trace_cases(content, doc["cases"])
+    for case in doc["cases"]:
+        py_traces[case["id"]]["result"]["blocking_term_ids"] = blocking_term_ids(content, case)
 
     out = tmp_path / "ts"
     proc = subprocess.run(
@@ -140,3 +159,32 @@ def test_compare_traces_detects_differences():
     flipped = json.loads(json.dumps(py))
     flipped["steps"][0]["correct"] = not flipped["steps"][0]["correct"]
     assert compare_traces(py, flipped)
+
+
+def test_compare_traces_checks_blocking_terms():
+    doc = json.loads(CASES_PATH.read_text(encoding="utf-8"))
+    content = json.loads(resolve_content_path(doc).read_text(encoding="utf-8"))
+    case = doc["cases"][0]
+    py = trace_cases(content, [case])[case["id"]]
+    py["result"]["blocking_term_ids"] = ["area"]
+    ts = json.loads(json.dumps(py))
+    assert compare_traces(py, ts) == []
+    ts["result"]["blocking_term_ids"] = ["length"]
+    assert any("blocking_term_ids" in d for d in compare_traces(py, ts))
+
+
+@pytest.mark.skipif(not _is_v2(REAL_CONTENT), reason="content/content.json is not v2 content")
+def test_v2_parity_cases_match_the_real_content():
+    doc = json.loads(CASES_V2_PATH.read_text(encoding="utf-8"))
+    assert resolve_content_path(doc) == REAL_CONTENT.resolve()
+    content = json.loads(REAL_CONTENT.read_text(encoding="utf-8"))
+    entries = {e["id"] for e in content["entries"]}
+    concepts = {c["id"] for c in content["concepts"]}
+    cases = doc["cases"]
+    assert len({c["id"] for c in cases}) == len(cases) >= 20
+    assert {c["entry_id"] for c in cases} == entries
+    assert {c["learner"]["root"] for c in cases} <= concepts | {"none"}
+    assert {c["learner"]["lang_barrier"] for c in cases} == {True, False}
+    traces = trace_cases(content, cases)
+    assert {t["result"]["outcome"] for t in traces.values()} >= {"concept", "language"}
+    assert any(blocking_term_ids(content, c) for c in cases)

@@ -36,7 +36,12 @@ from botocore.exceptions import BotoCoreError, ClientError
 
 from app.content_store import TextItem
 from app.languages import base_language, is_supported, language_name
-from app.text_checks import decimal_separator, normalize_digits, translation_problems
+from app.text_checks import (
+    decimal_separator,
+    normalize_digits,
+    prompt_notes,
+    translation_problems,
+)
 from app.translator import (
     TranslatedTerm,
     Translation,
@@ -376,7 +381,7 @@ def _user_prompt(source: _Source, lang: str, feedback: list[str]) -> str:
     extra = (
         f"\nNumbers in {language_name(lang)}: outside $...$ use {sep_name} ({sep}) as the decimal "
         "separator, and write every number with the digits 0-9.\n"
-    )
+    ) + prompt_notes(source.text)
     if feedback:
         extra += (
             "\nYour previous translation was rejected; fix these problems:\n"

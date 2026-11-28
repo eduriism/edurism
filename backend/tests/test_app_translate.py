@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import json
 from collections.abc import Iterator
 
 import pytest
@@ -206,15 +207,22 @@ def real_client() -> Iterator[TestClient]:
         yield c
 
 
-def test_real_content_rectangle_entry_in_turkish(real_client: TestClient) -> None:
-    resp = post(real_client, "entry_rectangle", "tr")
+def _real_entry() -> dict:
+    content = json.loads(REAL_CONTENT.read_text(encoding="utf-8"))
+    return next(e for e in content["entries"] if e.get("key_terms") and "tr" in e["text"])
+
+
+def test_real_content_entry_in_turkish(real_client: TestClient) -> None:
+    entry = _real_entry()
+    resp = post(real_client, entry["id"], "tr")
     assert resp.status_code == 200
     body = resp.json()
     assert body["lang"] == "tr"
     assert body["cached"] is True
-    assert {t["id"] for t in body["key_terms"]} >= {"length", "width", "area"}
+    assert body["text"] == entry["text"]["tr"]
+    assert {t["id"] for t in body["key_terms"]} == {t["id"] for t in entry["key_terms"]}
     assert all(t["text"] for t in body["key_terms"])
 
 
 def test_real_content_unprepared_language(real_client: TestClient) -> None:
-    assert post(real_client, "entry_rectangle", "uk").status_code == 503
+    assert post(real_client, _real_entry()["id"], "uk").status_code == 503
