@@ -4,13 +4,13 @@ The editable deck is the Slides artifact “Edurism — Reply pitch” (link in 
 
 ## Look
 
-Same as the IMC deck: Domine (headings, 700) and Nunito Sans (text); ink `#16233A`, paper `#FAF7F0`, card `#F0EADF`, soft text `#4A5568`; **maths = blue `#2F6DB0`, language = orange `#C4651E`** everywhere, always with words too. Dark backgrounds for the cover and demo slides, paper for content, blue for the close. Type sizes 96 / 64 / 44 / 32 / 24 px on 1920×1080.
+Same as the IMC deck: Domine (headings, 700) and Nunito Sans (text); palette from `branding/README.md`, the same as the app: ink Midnight Navy `#102C40`, paper Cloud White `#F7FAFC`, card Mist `#DDE5EC`, soft text Slate `#566B7E`; **maths = navy (Electric Lime `#DBFF00` on dark grounds), language = coral `#F2603F` (`#B8401F` as text on light grounds)** everywhere, always with words too. Navy backgrounds for the cover and demo slides, Cloud White for content, Harbor `#1F4A68` for the close. Type sizes 96 / 64 / 44 / 32 / 24 px on 1920×1080.
 
 ## Presented slides
 
 ### 1 · Cover (dark)
 - Eyebrow: EDURISM · AI ON CAMPUS · HACKATUM 2026
-- Title: **Is it the maths, or the English?** (“maths” light blue, “English” light orange)
+- Title: **Is it the maths, or the English?** (“maths” in lime, “English” in coral)
 - Line: Edurism asks the same question in your own language — and finds out in about ten questions.
 - Footer: [Team names]
 
@@ -18,8 +18,8 @@ Same as the IMC deck: Domine (headings, 700) and Nunito Sans (text); ink `#16233
 - Eyebrow: WHY IT MATTERS AT TUM
 - Four cards, 2 × 2:
   - **45%** of TUM's students are international (grey edge)
-  - **10–15%** lower scores on the same maths test, taken in a second language (orange)
-  - **4,500+** international students surveyed: language and the first semesters are the critical points (orange)
+  - **10–15%** lower scores on the same maths test, taken in a second language (coral)
+  - **4,500+** international students surveyed: language and the first semesters are the critical points (coral)
   - **1,000+** students in one TUM intro lecture: far too many to diagnose one by one (grey)
 - Footer: Sources: TUM in figures, winter 2025/26 · Neville-Barton & Barton, TLRI, New Zealand · SeSaBa study (DAAD, IHF Bayern, FernUniversität in Hagen) · TUM press release, 17 Jul 2024
 
@@ -39,12 +39,12 @@ Same as the IMC deck: Domine (headings, 700) and Nunito Sans (text); ink `#16233
 
 ### 6 · Why a normal test can't do this (paper)
 - Title: **A fixed test still gets it wrong**
-- Chart “Full diagnosis correct” (1,000 simulated students, 30% with a language barrier): Edurism · 10.6 questions **82.2%** (blue) · Fixed test · all 32 questions 81.6% · Walking back one step at a time · 6.7 questions 39.2%
+- Chart “Full diagnosis correct” (1,000 simulated students, 30% with a language barrier): Edurism · 10.6 questions **82.2%** (navy) · Fixed test · all 32 questions 81.6% · Walking back one step at a time · 6.7 questions 39.2%
 - Callout: Students whose only problem was language, labelled “bad at maths”: **15.4%** fixed test · **0%** Edurism
 - Footer: Our simulation · answer noise deliberately misspecified · the language-only group is small · not yet tested with real students
 - The language-model comparison (A7) is on backup B5, not on this slide.
 
-### 7 · Close (blue)
+### 7 · Close (Harbor)
 - Title: **Is it the maths, or the language? Edurism finds out in about ten questions.**
 - Three columns: **Who it's for** Any exercise on the map / Any language, on your phone / No account, no data stored · **Not yet** Students weak in both languages / Two gaps at once / Topics off the map: it says so · **Not only maths** Any skill with prerequisites: a failed deployment can be Docker, networking — or the English in the docs
 - Next: a pilot in a TUM maths prep course, checked against tutors' judgement.
@@ -64,4 +64,4 @@ The timing table from `README.md`; its notes hold the Q&A owners and the checks 
 
 ## Editing rules
 
-One idea per slide; a new number needs a source in `edurism_reply_sources.md` first; keep blue = maths and orange = language.
+One idea per slide; a new number needs a source in `edurism_reply_sources.md` first; keep navy/lime = maths and coral = language.

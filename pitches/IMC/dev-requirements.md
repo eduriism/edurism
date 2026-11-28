@@ -22,7 +22,7 @@ What the IMC demo needs from the app. The demo is recorded as two videos (`demo-
 | # | Need | Why |
 |---|---|---|
 | 9 | A **tutor view**: one screen per pupil with where it broke, whether it’s the language and where to start | The impact slide promises exactly this (today: a simulated class, labelled “Sample data”) |
-| 10 | **Same colours as the slides:** maths = blue `#2F6DB0`, language = orange `#C4651E` | The demo and the slides read as one story |
+| 10 | **Same palette as the slides:** both now use `branding/README.md` (navy, lime for the found node, coral for the language question); the redesigned frontend already does | The demo and the slides read as one story |
 | 11 | The pasted text is **not stored and not logged** | Q&A on data about minors |
 
 ## Could

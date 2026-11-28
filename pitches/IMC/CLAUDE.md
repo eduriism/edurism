@@ -26,7 +26,7 @@ The IMC Charity Challenge pitch for Edurism: 3 minutes with a demo, then 2 minut
 ## Slide rules
 
 - 1920×1080 canvas, 128px margins, no text under 24px, one idea per slide, short titles.
-- Typefaces: Domine for headings, Nunito Sans for text. Colours: ink `#16233A`, paper `#FAF7F0`; maths = blue `#2F6DB0`, language = orange `#C4651E`, everywhere.
+- Typefaces: Domine for headings, Nunito Sans for text. Colours (from `branding/README.md`, the same palette as the app): ink Midnight Navy `#102C40`, paper Cloud White `#F7FAFC`, cards Mist `#DDE5EC`, soft text Slate `#566B7E`; maths = navy `#102C40` (Electric Lime `#DBFF00` on dark grounds), language = coral `#F2603F` (`#B8401F` for text on light grounds), closing statement on Harbor `#1F4A68`. Lime is never text on a light ground, everywhere.
 - Shared looks go in `deck.css` as classes. One `<section id>` per file, the file name is the id, notes in one `<aside>` (last child, at most 4,000 characters).
 
 ## Timing

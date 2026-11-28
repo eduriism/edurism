@@ -57,6 +57,7 @@ We also considered a quick poll of international TUM students at the hackathon; 
 ## 6. How the slides were made
 
 - Built as a Claude Slides artifact (HTML/CSS, one file per slide) with the IMC deck's design system: Domine + Nunito Sans; ink `#16233A`, paper `#FAF7F0`; maths blue `#2F6DB0`, language orange `#C4651E` (validated for colour-blind separation and contrast in the IMC work).
+- **28 Nov, evening:** the colours moved to the app's brand palette (`branding/README.md`): navy ink, Cloud White paper, maths = navy (lime on dark), language = coral, close on Harbor. Typefaces unchanged.
 - Source in `slides/source/project/`; `export.js` renders the PDF and PNGs with Playwright and local fonts (`@fontsource`), nothing fetched from the network.
 - Slides app limits that shaped the code: table fills go on rows, no `colspan`, no text under 24px, notes ≤ 4,000 characters, typographic apostrophes.
 - Backup B2's ratios come from the engine's own parameters: wrong in English and right in Spanish is 0.70 × 0.90 = 0.63 under “language in the way”, 0.10 × 0.90 = 0.09 under a slip (×7), 0.92 × 0.08 = 0.0736 under a maths gap (×8.6).

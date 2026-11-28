@@ -4,7 +4,8 @@ const React = require('react'); const RDS = require('react-dom/server'); const s
 const { FiSearch, FiGlobe, FiPlay } = require('react-icons/fi');
 const SRC = process.argv[2], OUT = process.argv[3];
 const notes = id => { const t = fs.readFileSync(path.join(SRC, 'slides', id + '.html'), 'utf8'); const m = t.match(/<aside>([\s\S]*?)<\/aside>/); return m ? m[1].trim() : ''; };
-const INK='16233A', PAPER='FAF7F0', CARD='F0EADF', SOFT='4A5568', SOFTD='C5CEDD', BLUE='2F6DB0', ORANGE='C4651E', BLUET='2B62A0', BLUEL='8DB8EC', ORANGEL='F0A365', GREY='7F8898';
+// Palette from branding/README.md (same as the app).
+const INK='102C40', PAPER='F7FAFC', CARD='DDE5EC', SOFT='566B7E', SOFTD='A9BDCE', BLUE='102C40', ORANGE='F2603F', BLUET='102C40', BLUEL='DBFF00', ORANGEL='F2603F', GREY='A9BDCE', HARBOR='1F4A68';
 const H='Domine', B='Nunito Sans';
 const icon = async (Comp, color) => { const svg = RDS.renderToStaticMarkup(React.createElement(Comp, { size: 256, color: '#' + color })); const buf = await sharp(Buffer.from(svg)).png().toBuffer(); return 'image/png;base64,' + buf.toString('base64'); };
 (async () => {
@@ -106,7 +107,7 @@ const icon = async (Comp, color) => { const svg = RDS.renderToStaticMarkup(React
   s.addNotes(notes('impact'));
 
   // 8 close
-  s = pres.addSlide(); s.background = { color: BLUE };
+  s = pres.addSlide(); s.background = { color: HARBOR };
   eyebrow(s, 'Edurism', PAPER);
   T(s, 'Is it the maths, or the language? Edurism finds out in about ten questions.', { x: M, y: 0.95, w: W, h: 1.4, fontFace: H, bold: true, fontSize: 32, color: PAPER });
   T(s, 'Next steps', { x: M, y: 2.7, w: W, h: 0.45, fontFace: H, bold: true, fontSize: 22, color: PAPER });

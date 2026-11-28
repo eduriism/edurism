@@ -17,7 +17,8 @@ const fs = require('fs'); const path = require('path');
 const SRC = process.argv[2] || 'project', OUT = process.argv[3] || '../Reply-pitch-deck.pptx', VID = process.argv[4] || '../videos';
 const decode = (t) => t.replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>');
 const notes = (id) => { const t = fs.readFileSync(path.join(SRC, 'slides', id + '.html'), 'utf8'); const m = t.match(/<aside>([\s\S]*?)<\/aside>/); return m ? decode(m[1].trim()) : ''; };
-const INK = '16233A', PAPER = 'FAF7F0', CARD = 'F0EADF', SOFT = '4A5568', SOFTD = 'C5CEDD', BLUE = '2F6DB0', ORANGE = 'C4651E', BLUET = '2B62A0', ORANGET = '9C4E16', BLUEL = '8DB8EC', ORANGEL = 'F0A365', GREY = '7F8898', RULE = 'D8D2C6';
+// Palette from branding/README.md (same as the app).
+const INK = '102C40', PAPER = 'F7FAFC', CARD = 'DDE5EC', SOFT = '566B7E', SOFTD = 'A9BDCE', BLUE = '102C40', ORANGE = 'F2603F', BLUET = '102C40', ORANGET = 'B8401F', BLUEL = 'DBFF00', ORANGEL = 'F2603F', GREY = 'A9BDCE', RULE = 'DDE5EC', HARBOR = '1F4A68';
 const H = 'Domine', B = 'Nunito Sans';
 
 const pres = new pptxgen(); pres.layout = 'LAYOUT_WIDE'; pres.title = 'Edurism — Reply pitch';
@@ -125,7 +126,7 @@ source(s, 'Our simulation · answer noise deliberately misspecified · the langu
 s.addNotes(notes('proof'));
 
 // 7 · close
-s = pres.addSlide(); s.background = { color: BLUE };
+s = pres.addSlide(); s.background = { color: HARBOR };
 eyebrow(s, 'Edurism', PAPER);
 T(s, 'Is it the maths, or the language? Edurism finds out in about ten questions.', { x: M, y: 0.95, w: 9.3, h: 1.4, fontFace: H, bold: true, fontSize: 32, color: PAPER });
 const ccw = (9.3 - 0.56) / 3;

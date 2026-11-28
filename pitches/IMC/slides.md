@@ -5,16 +5,16 @@ The editable deck is the Slides artifact “Edurism — IMC pitch” (link in `R
 ## Look
 
 - **Typefaces:** Domine (headings, 700) and Nunito Sans (text, 400/600/700), both from Google Fonts.
-- **Colours:** ink `#16233A`, paper `#FAF7F0`, card `#F0EADF`, soft text `#4A5568`.
-- **Meaning of colour, everywhere:** maths = blue `#2F6DB0`, language = orange `#C4651E`. This pair passed a colour-blind separation and contrast check on the paper background. Labels always say the same thing in words, so colour never carries meaning on its own.
-- **Backgrounds:** dark ink for the cover and demo slides, paper for content, blue for the closing statement.
+- **Colours** (`branding/README.md`, same as the app): ink Midnight Navy `#102C40`, paper Cloud White `#F7FAFC`, card Mist `#DDE5EC`, soft text Slate `#566B7E`.
+- **Meaning of colour, everywhere:** maths = navy `#102C40` (Electric Lime `#DBFF00` on dark grounds: the found node), language = coral `#F2603F` (`#B8401F` for text on light grounds), as in the app. Lime is never text on a light ground. Labels always say the same thing in words, so colour never carries meaning on its own.
+- **Backgrounds:** navy for the cover and demo slides, Cloud White for content, Harbor `#1F4A68` for the closing statement.
 - **Type sizes:** 96 / 64 / 44 / 32 / 24 px on a 1920×1080 slide.
 
 ## Slide by slide
 
 ### 1 · Cover (dark)
 - Eyebrow: EDURISM · IMC CHARITY CHALLENGE · HACKATUM 2026
-- Title: **Is it the maths, or the language?** (“maths” in light blue, “language” in light orange)
+- Title: **Is it the maths, or the language?** (“maths” in lime, “language” in coral)
 - Line: Edurism finds where a pupil’s maths broke — and whether language is in the way.
 - Footer: [Team names]
 
@@ -31,8 +31,8 @@ The editable deck is the Slides artifact “Edurism — IMC pitch” (link in `R
 
 | Bar | Value | Colour |
 |---|---|---|
-| Maths without words | +0.72 | blue (maths) |
-| Word problems | +0.44 | orange (language) |
+| Maths without words | +0.72 | navy (maths) |
+| Word problems | +0.44 | coral (language) |
 
 - Footer: Sources: The Bridge, tbli.nl · de Ree, Maggioni, Paulle, Rossignoli & Walentek (2021), SocArXiv
 
@@ -55,7 +55,7 @@ The editable deck is the Slides artifact “Edurism — IMC pitch” (link in `R
 
 | Strategy | Correct | Questions | Colour |
 |---|---|---|---|
-| Edurism (ours) | 82.2% | 10.6 | blue |
+| Edurism (ours) | 82.2% | 10.6 | navy |
 | Ask all 32 questions | 81.6% | 32 | grey |
 | Gap-finder without a language check | 62.3% | 8.8 | grey |
 | Naive walk-back | 39.2% | 6.7 | grey |
@@ -71,7 +71,7 @@ The editable deck is the Slides artifact “Edurism — IMC pitch” (link in `R
 - Band: Beyond Amsterdam: Bon Timoun, also sponsored by IMC, supports three primary schools in Haiti, where 95% are fluent only in Creole but lessons and exams are mostly in French.
 - Footer: Sources: The Bridge, tbli.nl · Bon Timoun, bontimoun.com · MIT-Haiti Initiative, haiti.mit.edu
 
-### 8 · Close (blue statement)
+### 8 · Close (Harbor statement)
 - Title: **Is it the maths, or the language? Edurism finds out in about ten questions.**
 - Next steps: 1. Pilot with The Bridge’s tutors — we’d love an intro · 2. A no-text version for pupils who only speak Dutch · 3. Validate with real pupils against tutors’ judgement
 - Footer: [Team names] · Thank you
@@ -82,5 +82,5 @@ The editable deck is the Slides artifact “Edurism — IMC pitch” (link in `R
 ## Editing rules
 
 - One idea per slide; keep titles short.
-- Keep blue = maths and orange = language everywhere, including in the app if the devs can.
+- Keep navy/lime = maths and coral = language everywhere, as in the app.
 - A new number on a slide needs a source in `edurism_imc_sources.md` first.

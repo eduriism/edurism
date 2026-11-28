@@ -1,17 +1,18 @@
-/* Edurism — IMC pitch. Ink #16233A, paper #FAF7F0, maths = blue #2F6DB0, language = orange #C4651E (pair validated for colour-blind separation and contrast on paper). */
+/* Edurism — IMC pitch. Palette from branding/README.md (same as the app): Midnight Navy #102C40 ink, Cloud White #F7FAFC paper; maths = navy (lime #DBFF00 on dark grounds), language = coral #F2603F (#B8401F for text on light grounds). Lime is never text on a light ground. */
 :root {
-  --ink: #16233A;
-  --paper: #FAF7F0;
-  --paper-2: #F0EADF;
-  --soft: #4A5568;
-  --soft-dark: #C5CEDD;
-  --maths: #2F6DB0;
-  --lang: #C4651E;
-  --maths-text: #2B62A0;
-  --lang-text: #9C4E16;
-  --maths-light: #8DB8EC;
-  --lang-light: #F0A365;
-  --neutral: #7F8898;
+  --ink: #102C40;
+  --paper: #F7FAFC;
+  --paper-2: #DDE5EC;
+  --soft: #566B7E;
+  --soft-dark: #A9BDCE;
+  --maths: #102C40;
+  --lang: #F2603F;
+  --maths-text: #102C40;
+  --lang-text: #B8401F;
+  --maths-light: #DBFF00;
+  --lang-light: #F2603F;
+  --neutral: #A9BDCE;
+  --statement: #1F4A68;
 }
 
 body { font-family: 'Nunito Sans', Arial, sans-serif; color: var(--ink); }
@@ -19,7 +20,7 @@ body { font-family: 'Nunito Sans', Arial, sans-serif; color: var(--ink); }
 section { box-sizing: border-box; padding: 128px; background: var(--paper); color: var(--ink); display: flex; flex-direction: column; }
 section.has-footer { padding: 128px 128px 160px; }
 section.dark { background: var(--ink); color: var(--paper); }
-section.statement { background: var(--maths); color: var(--paper); }
+section.statement { background: var(--statement); color: var(--paper); }
 section.divider { justify-content: center; }
 
 h1, h2, h3 { font-family: 'Domine', Georgia, serif; font-weight: 700; margin: 0; color: var(--ink); }

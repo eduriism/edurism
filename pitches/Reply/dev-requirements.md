@@ -24,7 +24,7 @@ What the Reply pitch needs from the app. Agree it with the devs together with `.
 | 9 | Keep the **interface in English** while the student thinks in Spanish (for the recording), or accept a Spanish interface | Picking Spanish switches the whole interface today; the jury reads English |
 | 10 | The typed text is **not stored and not logged** by `/intake` | Backup B6 and Q&A say so |
 | 11 | **Tests for `/intake`**: unknown `entry_id`, malformed model output, `no_topic` / `too_vague` → rejected or handled; no network in tests | Level 3 evidence (structured outputs); backup B5 |
-| 12 | Same colours as the slides: maths blue `#2F6DB0`, language orange `#C4651E` | Demo and slides read as one story |
+| 12 | Same palette as the slides: both now use `branding/README.md` (navy, lime, coral); the redesigned frontend already does | Demo and slides read as one story |
 | 13 | A screenshot of the teacher view (sample data, labelled) | Q&A on what tutors get |
 
 ## Answered on 28 Nov (from the repo)

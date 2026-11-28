@@ -53,6 +53,7 @@ The structure and timings are in `README.md`; the speech is in `script.md`.
 
 - Built as a Claude Slides artifact (HTML/CSS on a 1920×1080 canvas). Source in `slides/source/project/`.
 - Look: Domine (headings) + Nunito Sans (text); ink, paper, and one rule everywhere: **blue = maths, orange = language**. The blue/orange pair was checked for colour-blind separation and contrast.
+- **28 Nov, evening:** the colours moved to the app's brand palette (`branding/README.md`): navy ink, Cloud White paper, maths = navy (lime on dark), language = coral, close on Harbor. Typefaces unchanged.
 - Charts are plain bars with values in ink and direct labels; colour never carries meaning alone.
 - `slides/IMC-pitch-deck.pdf` and `slides/png/` are rendered from the source with `slides/source/export.js` (tested: it reproduces the files exactly).
 - `slides/IMC-pitch-deck.pptx` is an editable PowerPoint built to match, with native charts and the script in the speaker notes. **To present with it, install Domine and Nunito Sans** (free, Google Fonts) on the presenting laptop, or PowerPoint substitutes other fonts. It opens in Keynote, Google Slides and Canva too.
