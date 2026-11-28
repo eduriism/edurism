@@ -13,6 +13,8 @@ from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
+from app.text_checks import term_in_text  # noqa: F401  (re-exported for the pipeline)
+
 BACKEND_DIR = Path(__file__).resolve().parents[1]
 REPO_DIR = BACKEND_DIR.parent
 DEFAULT_CONTENT = REPO_DIR / "content" / "content.json"
@@ -129,17 +131,6 @@ def glossary_for(items: list[dict], lang: str) -> dict[str, str]:
             if text and term["id"] not in out:
                 out[term["id"]] = text
     return out
-
-
-def term_in_text(term: str, text: str) -> bool:
-    """Lenient presence check: the term's stem (allowing inflection endings) appears in the text."""
-    t, s = term.casefold().strip(), text.casefold()
-    if not t:
-        return False
-    if t in s:
-        return True
-    stem = t[: max(4, len(t) - 3)]
-    return len(stem) >= 4 and stem in s
 
 
 def render(template: str, **values: str) -> str:
