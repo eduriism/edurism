@@ -1,10 +1,11 @@
 # CLAUDE.md: conventions for every Claude Code session on Edurism
 
-Read `README.md` first. It holds the final decisions (section 2) and the data contract (section 4).
+Read these first: `docs/DECISIONS.md` (final decisions + the data contract), `docs/PRODUCT.md` (what we're building) and `docs/ROADMAP.md` (plan and deadlines).
 
 ## Rules
 - The product name is **Edurism**. Don't introduce other product names in code, UI or docs.
-- **Don't change the `content/` format** (README section 4) on your own. If it must change, update README section 4 in the same PR and tell the team.
+- **Don't change the `content/` format** (`docs/DECISIONS.md`, "Data contract") on your own. If it must change, update that section in the same PR and tell the team.
+- Edurism isn't tied to any single charity. Don't hard-code charity names in the product.
 - `main` must always run. Work on your own branch and open small PRs.
 - **Never commit secrets** (`.env`, AWS keys, OpenRouter keys). Use `backend/.env` locally.
 - **No AI calls during a diagnosis** in the frontend. The only learner-triggered AI call is `POST /translate` for unprepared languages, and its result is cached.

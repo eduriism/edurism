@@ -1,3 +1,3 @@
 # Frontend
 
-React + Vite + TypeScript + Tailwind. See the root README, sections 2 and 3.
+React + Vite + TypeScript + Tailwind. See docs/DECISIONS.md and the root README.
