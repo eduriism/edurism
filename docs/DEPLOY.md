@@ -1,358 +1,290 @@
 # Deploying Edurism on AWS
 
-Everything runs in **`eu-central-1`**. The backend is one SAM stack (`infra/template.yaml`): Lambda (FastAPI via
-Mangum) + HTTP API + a DynamoDB translation cache. The frontend is a static site on AWS Amplify Hosting.
-The frontend works without the backend (prepared languages, the diagnosis and both outcomes all run in the browser),
-so if AWS breaks, the demo still runs.
+Edurism runs in the event AWS account in **`eu-west-1`**. Every resource is named **`team14-edurism-*`**.
+The account denies CloudFormation (and Amplify, Budgets, Service Quotas, Cost Explorer), so SAM,
+`infra/deploy.sh` and `infra/budget.yaml` can't be used there. **`infra/deploy.py`** creates the same resources
+as `infra/template.yaml` directly with boto3, finds each one by name before creating it, and updates it in place
+on every rerun.
 
-> **Verification status.** This guide was written on a machine **without AWS credentials**. Nothing here has been
-> deployed and Bedrock has not been called. Each step is tagged:
-> **[verified locally]** = run on the dev machine (Windows 11, Git Bash) without AWS;
-> **[not verified]** = needs real credentials (or a console), so it has never been run; written from the AWS
-> documentation.
-> When you run a step for real, change its tag (and fix the command if it needed changing).
+The frontend works without the backend (prepared languages, the diagnosis and both outcomes all run in the
+browser). If the API breaks, the demo still runs; only on-demand translation of new languages stops.
 
-Commands are for **Git Bash** on Windows (they also work in a Linux/macOS shell). Run them from the repo root.
+> **Verification status.** Everything in sections 0-7 was run for real against the event account
+> (Windows 11, Git Bash and PowerShell) on 2026-11-28. Section 9 (SAM) is still the unverified path for accounts
+> that allow CloudFormation.
+
+**Live deployment (see `infra/.build/outputs.json`; rerun `python infra/deploy.py outputs` to refresh it):**
+
+| | |
+|---|---|
+| Web app | https://d2h3fdsl95u9lj.cloudfront.net (CloudFront `E3UGOXOYROQ8QA`) |
+| API | https://sfl0vm03ac.execute-api.eu-west-1.amazonaws.com (HTTP API `sfl0vm03ac`) |
 
 ---
 
-## 0. The short version (once the tools and credentials exist)
+## 0. The short version
+
+Run these from the repo root on a clean, committed tree. `deploy.py` refuses uncommitted changes, because
+`GET /health` must report the exact commit that is live.
 
 ```bash
-aws sts get-caller-identity --profile edurism                         # 1. credentials work
-cd backend && python -m scripts.bedrock_smoke --profile edurism \
-  --model-id <eu.profile-id> && cd ..                                  # 2. Bedrock works
-cp infra/deploy.env.example infra/deploy.env                           # 3. set BEDROCK_MODEL_ID in it
-infra/build.sh                                                         # 4. package (or --use-container)
-infra/deploy.sh                                                        # 5. deploy, prints ApiUrl + /health
+# Git Bash
+PY=backend/.venv/Scripts/python                      # any Python 3.11+ with boto3 (Linux/macOS: backend/.venv/bin/python)
+export NODE_DIR="$LOCALAPPDATA/Temp/node22/node-v22.23.5-win-x64"   # only if `node --version` < 20.19 (section 2)
+$PY infra/deploy.py all                              # api, then web; prints the URLs and smoke results
 ```
-
----
-
-## 1. Install the tools (Windows)
-
-**[not verified]** (installers, standard AWS instructions)
 
 ```powershell
-# PowerShell, once
-winget install -e --id Amazon.AWSCLI
-winget install -e --id Amazon.SAM-CLI
+# PowerShell
+$env:NODE_DIR = "$env:LOCALAPPDATA\Temp\node22\node-v22.23.5-win-x64"   # only if node is too old (section 2)
+backend\.venv\Scripts\python infra\deploy.py all
 ```
 
-Without winget: AWS CLI v2 MSI `https://awscli.amazonaws.com/AWSCLIV2.msi`, SAM CLI MSI
-`https://github.com/aws/aws-sam-cli/releases/latest/download/AWS_SAM_CLI_64_PY3.msi`.
-Open a **new** terminal afterwards, then check:
+| Command | What it does | Typical time |
+|---|---|---|
+| `deploy.py api` | build + deploy the backend, smoke the API | 2-5 min (most of it is the 20 MB upload) |
+| `deploy.py web` | build the frontend, upload to S3, CloudFront, CORS wiring, smoke the site | 2 min; first time + 5-15 min for CloudFront |
+| `deploy.py all` | `api` then `web` | |
+| `deploy.py outputs` | look everything up again and rewrite `infra/.build/outputs.json` | seconds |
+
+Flags: `--no-wait` (don't wait for CloudFront to reach *Deployed*; skips the web smoke), `--skip-smoke`,
+`--allow-dirty` (throwaway deploy of uncommitted changes; `/health` then reports `<sha>-dirty`).
+
+**After other branches merge into `main`:** `git checkout main && git pull`, then `deploy.py all`.
+**Frontend-only change** (no backend change): `deploy.py web`. **Backend-only change:** `deploy.py api`.
+An unchanged rerun uploads nothing: the Lambda zip is built reproducibly and compared with the live `CodeSha256`,
+S3 objects are compared by MD5, and CloudFront is only updated (and invalidated) when something differs.
+
+## 1. Credentials and settings
+
+Credentials live only in `~/.aws` (profile **`edurism`**, static keys). Never put them in the repo,
+`infra/deploy.env` or `backend/.env`.
 
 ```bash
-aws --version     # aws-cli/2.x
-sam --version     # SAM CLI, version 1.x
+aws sts get-caller-identity --profile edurism      # account 310318660222
 ```
 
-You also need: Python 3 with pip (any 3.x; the build fetches Python 3.11 wheels), Git Bash, `curl`.
-Docker Desktop is optional (`infra/build.sh --use-container`).
+(On Windows the AWS CLI is `"/c/Program Files/Amazon/AWSCLIV2/aws.exe"` in Git Bash if it's not on `PATH`.)
 
-## 2. Credentials
+Settings are in **`infra/deploy.env`** (gitignored; copy `infra/deploy.env.example`). Environment variables win
+over the file. What `deploy.py` reads:
 
-**[not verified]**
+| Key | Value here | Meaning |
+|---|---|---|
+| `AWS_PROFILE` | `edurism` | profile in `~/.aws` |
+| `AWS_REGION` | `eu-west-1` | the only region the account allows |
+| `NAME_PREFIX` | `team14-edurism` (default) | every resource name starts with it |
+| `BEDROCK_MODEL_ID` | `eu.anthropic.claude-haiku-5-5` | EU inference profile ID (must start with `eu.`) |
+| `ALLOWED_ORIGINS` | `http://localhost:5173` | extra CORS origins; the CloudFront origin is added automatically |
+| `RESERVED_CONCURRENCY` | `5` | Lambda cost cap (0 = don't reserve) |
+| `NODE_DIR` | empty | directory with `node`/`npm` if the Node on `PATH` is too old |
 
-```bash
-aws configure --profile edurism
-#   AWS Access Key ID:     <from Reply>
-#   AWS Secret Access Key: <from Reply>
-#   Default region name:   eu-central-1
-#   Default output format: json
-```
+`STACK_NAME`, `S3_BUCKET` and `LAMBDA_ROLE_ARN` are only for the SAM path (section 9).
 
-If the credentials are **temporary** (they come with a session token), add it too:
+## 2. Tools
 
-```bash
-aws configure set aws_session_token <token> --profile edurism
-```
+- **Python 3.11+ with boto3** (the backend venv: `cd backend && python -m venv .venv && .venv/Scripts/pip install -r requirements-dev.txt`).
+- **Git Bash** (`deploy.py` runs `infra/build.sh` with Git's `bash.exe`, never WSL's; override with `BASH=<path>`).
+- **Node ^20.19 or >= 22.12** for the Vite build. If the system Node is older (it was 20.12 here), use a portable
+  Node 22 without installing anything:
 
-Check who you are:
+  ```bash
+  # Git Bash: download, verify the checksum, unzip
+  V=v22.23.5; D="$LOCALAPPDATA/Temp/node22"; mkdir -p "$D" && cd "$D"
+  curl -fsSLO https://nodejs.org/dist/$V/node-$V-win-x64.zip
+  curl -fsSLO https://nodejs.org/dist/$V/SHASUMS256.txt
+  grep " node-$V-win-x64.zip\$" SHASUMS256.txt | sha256sum -c -      # must print: OK
+  unzip -q node-$V-win-x64.zip && cd -
+  export NODE_DIR="$LOCALAPPDATA/Temp/node22/node-$V-win-x64"
+  ```
 
-```bash
-aws sts get-caller-identity --profile edurism
-```
+  `deploy.py` puts `NODE_DIR` first on `PATH` only for the frontend build and checks the version.
+  `frontend/package-lock.json` was made on a Mac and lacks rolldown's Windows binary; after `npm ci`, `deploy.py`
+  installs `@rolldown/binding-win32-x64-msvc@<rolldown's version>` with `--no-save` (the lockfile and
+  `package.json` stay untouched).
 
-Temporary credentials expire. When a command fails with `ExpiredToken`, paste fresh values the same way.
-Credentials live in `~/.aws/` only. **Never** put them in the repo, `infra/deploy.env` or `backend/.env`.
+## 3. `deploy.py api`: what it creates
 
-### 2.1 What may these credentials do?
+1. **Package.** Runs `infra/build.sh` (Linux wheels for CPython 3.11, `content/content.json` and the pipeline
+   modules it stages into `infra/.build/api/`), then zips that directory reproducibly (sorted entries, fixed
+   timestamps) and refuses if the zip is >= 50 MB (Lambda direct upload limit) or the code >= 250 MB unzipped.
+   Currently about 20 MB zipped, 41 MB unzipped.
+2. **DynamoDB** `team14-edurism-translations`: partition key `pk` (S), on-demand. The translation cache;
+   rebuildable.
+3. **Log group** `/aws/lambda/team14-edurism-api`, retention 7 days. No API access logs (they would store client
+   IPs; DECISIONS P9).
+4. **IAM role** `team14-edurism-api-role`: trust `lambda.amazonaws.com` only, with
+   `aws:SourceAccount = 310318660222`. One inline policy (`edurism-api-least-privilege`), the same scoping as
+   `template.yaml`:
+   - `logs:CreateLogStream`, `logs:PutLogEvents` on that log group;
+   - `dynamodb:GetItem`, `dynamodb:PutItem` on that table;
+   - `bedrock:InvokeModel` on `arn:aws:bedrock:eu-west-1:310318660222:inference-profile/eu.anthropic.claude-haiku-5-5`;
+   - `bedrock:InvokeModel` on `arn:aws:bedrock:eu-*::foundation-model/anthropic.claude-haiku-5-5*` **only when**
+     `bedrock:InferenceProfileArn` is that profile (the Converse API is authorised by `InvokeModel`; streaming
+     isn't used or granted).
+5. **Lambda** `team14-edurism-api`: Python 3.11, x86_64, handler `app.main.handler`, 1024 MB, timeout 29 s,
+   reserved concurrency 5. Environment: `BEDROCK_MODEL_ID`, `TRANSLATIONS_TABLE`, `ALLOWED_ORIGINS`,
+   `CONTENT_PATH=app/_content/content.json`, `GIT_SHA` = the full commit SHA (`git rev-parse HEAD`).
+   Code is re-uploaded only when its SHA-256 changed; configuration only when it differs.
+6. **HTTP API** `team14-edurism-api` (API Gateway v2): Lambda proxy integration (payload 2.0), `$default` route,
+   `$default` stage with auto-deploy and throttling **10 req/s, burst 20**. CORS in API Gateway:
+   origins = `ALLOWED_ORIGINS` + the CloudFront origin, methods GET/POST/OPTIONS, header `content-type`,
+   max-age 600. API Gateway answers preflights itself. The Lambda permission for API Gateway is scoped to
+   `arn:aws:execute-api:eu-west-1:310318660222:<api-id>/*`.
+7. **Smoke:** `GET /health` → 200; `POST /translate {"question_id":"frac_add_1","lang":"de"}` → 200 (prepared
+   language, no Bedrock); `POST /translate` with `lang: "uk"` is printed for information (it needs Bedrock: 200
+   once the A6 code is deployed, 503 before).
 
-**[not verified]** Read-only checks. Each should print something (an empty list is fine) and not `AccessDenied`:
+## 4. `deploy.py web`: what it creates
 
-```bash
-P="--profile edurism --region eu-central-1"
-aws cloudformation list-stacks $P --max-items 1
-aws lambda list-functions $P --max-items 1
-aws apigatewayv2 get-apis $P
-aws dynamodb list-tables $P
-aws iam list-roles --profile edurism --max-items 1
-aws bedrock list-foundation-models $P --by-provider anthropic --query "modelSummaries[].modelId"
-aws amplify list-apps $P
-```
+1. **Build.** `npm ci`, then `npm run build` in `frontend/` with `VITE_API_BASE_URL=<API URL>` (the `prebuild`
+   script syncs `content/` into the app).
+2. **S3** `team14-edurism-web` in eu-west-1: private. Block Public Access all on, `BucketOwnerEnforced`, SSE-S3
+   default encryption (set where the account allows it; otherwise the AWS defaults for new buckets, which are the
+   same, are checked and reported). Bucket policy: only `s3:GetObject`, only for `cloudfront.amazonaws.com` with
+   `AWS:SourceArn` = this distribution.
+3. **CloudFront** (comment `team14-edurism-web`): origin access control `team14-edurism-web-oac` (SigV4),
+   default root object `index.html`, **403 and 404 → `/index.html` with 200** (BrowserRouter deep links such as
+   `/teacher`), managed cache policy `CachingOptimized`, managed response headers policy
+   `Managed-SecurityHeadersPolicy` (HSTS, nosniff, frame-options, referrer-policy, XSS), viewer HTTPS redirect,
+   HTTP/2 and HTTP/3, `PriceClass_100`.
+4. **Upload** `frontend/dist/` with a Content-Type per extension (`.json` → `application/json`, `.js`, `.css`,
+   `.html`, fonts, images; unknown → `application/octet-stream`). `assets/*` (hashed by Vite) get
+   `Cache-Control: public, max-age=31536000, immutable`; everything else (`index.html`, `content/content.json`, …)
+   `no-cache`. Objects no longer in `dist/` are deleted. Hashed assets go up before `index.html`.
+   Invalidation: `/*` on the first deploy, then `/`, `/index.html` and changed non-hashed files.
+5. **CORS wiring.** Adds `https://<distribution>.cloudfront.net` to the HTTP API's CORS origins and to the
+   Lambda's `ALLOWED_ORIGINS` (merged with `deploy.env`; the file itself isn't changed). `deploy.py api` keeps it
+   there on later runs because it looks the distribution up.
+6. **Wait** until the distribution is *Deployed* (first time 5-15 min), then **smoke:** `GET /` → 200 HTML,
+   `GET /some/deep/path` → 200 HTML (SPA fallback), and a CORS preflight `OPTIONS /translate` with
+   `Origin: <web URL>` → `access-control-allow-origin` echoes the web URL.
 
-These only prove read access. The real test of `iam:CreateRole` is the first deploy (step 6). If that fails with
-`not authorized to perform: iam:CreateRole` (or `iam:PutRolePolicy`), see **6.2 Pre-made Lambda role**.
-If Lambda or CloudFormation are blocked entirely, go to **Plan B** (step 12).
+`infra/.build/outputs.json` (gitignored) after each run:
+`api_url`, `web_url`, `distribution_id`, `bucket`, `function`, `table`, `role`, `region`.
 
-## 3. Bedrock model access and the model ID
-
-**[not verified]**
-
-1. Console → region **Europe (Frankfurt) eu-central-1** → Amazon Bedrock → **Model access**. Make sure a Claude
-   model is enabled (request access if needed; Anthropic models may ask for a short use-case form once per account).
-2. Find the **EU cross-region inference profile ID** for that model. It starts with **`eu.`**. Copy it exactly;
-   don't guess it. Either in the console (Bedrock → **Cross-region inference**) or:
-
-   ```bash
-   aws bedrock list-inference-profiles --profile edurism --region eu-central-1 \
-     --query "inferenceProfileSummaries[?starts_with(inferenceProfileId, 'eu.anthropic')].[inferenceProfileId,status]" \
-     --output table
-   ```
-
-Run the smoke test (step 4) **with your own credentials before the first deploy**. In some accounts the first call
-to a model sets up its subscription, which needs `aws-marketplace` permissions that the Lambda role deliberately
-doesn't have; after that one call, the Lambda only needs `bedrock:InvokeModel`.
-
-This ID is `BEDROCK_MODEL_ID` everywhere: `backend/.env` (local), `infra/deploy.env` (stack parameter
-`BedrockModelId`) and the smoke test.
-
-## 4. Bedrock smoke test
-
-**Script and offline test [verified locally]**; the live call **[not verified]**.
-
-One Converse call with a forced tool that must answer `{"ok": true}`. Run it before any pipeline work:
-
-```bash
-cd backend
-python -m pip install boto3            # or use the backend dev venv (requirements-dev.txt)
-python -m scripts.bedrock_smoke --profile edurism --region eu-central-1 --model-id <eu.profile-id>
-cd ..
-```
-
-It also reads `BEDROCK_MODEL_ID`, `AWS_REGION` and `AWS_PROFILE` from the environment.
-Success prints `Bedrock smoke test OK {...latency_ms, input_tokens, output_tokens}`; exit code 0.
-
-| Message | Meaning / fix |
-|---|---|
-| `No AWS credentials found` / `profile ... not found` (exit 2) | Step 2 |
-| `Wrong region` (exit 2) | An `eu.` profile needs an `eu-` region: `--region eu-central-1` |
-| `AccessDeniedException` (exit 1) | Model access not enabled (step 3), or the credentials lack `bedrock:InvokeModel` |
-| `ValidationException` / `ResourceNotFoundException` (exit 1) | Wrong model ID: copy the `eu.` ID again |
-| `ExpiredTokenException` (exit 1) | Fresh temporary credentials (step 2) |
-
-The offline test (stubbed client, no network) runs with the backend suite:
-`cd backend && python -m pytest tests/test_infra_bedrock_smoke.py`.
-
-## 5. Build the backend package
-
-**[verified locally]** for the no-Docker path (see "What was checked" below); `--use-container` **[not verified]**.
-
-```bash
-infra/build.sh                    # default, no Docker: pip downloads Linux wheels
-infra/build.sh --use-container    # alternative: `sam build --use-container` (Docker running)
-```
-
-What it does:
-
-1. Copies `content/content.json` → `backend/app/_content/content.json` (gitignored). Fails if the content is missing.
-2. Records the git commit as `GIT_SHA` (`infra/.build/git_sha`, `-dirty` if there are uncommitted changes);
-   `deploy.sh` passes it to the stack and `GET /health` returns it as `version`.
-3. Stages `backend/app/` into `infra/.build/api/`.
-4. Installs **only `backend/requirements.txt`** (fastapi, mangum, pydantic, pydantic-settings, boto3) as **Linux**
-   wheels. sympy and jsonschema are pipeline-only and never go into the Lambda (the script refuses if they do).
-   Without Docker it runs
-   `pip install -r backend/requirements.txt --platform manylinux2014_x86_64 --implementation cp --python-version 3.11 --only-binary=:all: -t infra/.build/api`
-   and checks that the Linux `pydantic_core` binary is there (a Windows wheel would crash the Lambda on import).
-   With `--use-container`, `sam build --use-container` does the pip install inside the official SAM Python 3.11
-   build image instead (output in `infra/.aws-sam/build/`).
-5. Writes the mode (`wheels` / `container`) to `infra/.build/mode` so `deploy.sh` deploys the right template.
-
-> **Why the default mode does not call `sam build`.** SAM's Python build copies the code directory with `*.so`
-> excluded (aws-lambda-builders `EXCLUDED_FILES`), so it silently strips the Linux `pydantic_core` binary from
-> pre-installed wheels and the Lambda would crash on import. Seen locally with SAM CLI 1.174.1. The staged
-> `infra/.build/api/` already is the complete package, so `deploy.sh` deploys `infra/template.yaml` directly
-> (`CodeUri: .build/api/`) and `sam deploy` zips that directory as is. No Python 3.11 is needed on your machine.
-
-**What was checked locally (no AWS):**
-- `infra/build.sh` (default mode) on Windows 11 / Git Bash with Python 3.12: builds a 40 MB package with the
-  Linux `pydantic_core` binary; fails clearly when `content/content.json` is missing.
-- The staged package was run in the official **`public.ecr.aws/lambda/python:3.11`** image (no network):
-  through the Lambda runtime interface emulator with handler `app.main.handler`, `GET /health` → 200 with the
-  `GIT_SHA`; directly, `POST /translate` (`frac_add_1`, `de`) → 200 from the packaged content, bad `lang` → 400.
-- `cfn-lint infra/template.yaml` and `sam validate --lint` are clean; the SAM transform was run offline to check the
-  generated IAM role, the conditional role (`LambdaRoleArn`), CORS and stage throttling.
-- `infra/deploy.sh` was run against a fake `sam` to check the exact `sam deploy` arguments and the `ApiUrl` parsing.
-  SAM's parameter parser accepts every value it passes (including an empty `LambdaRoleArn`).
-
-`infra/build.sh --use-container` was not run to completion here (the SAM build image download was too slow);
-it is the standard `sam build --use-container` flow, so treat it as **[not verified]** and prefer the default mode.
-
-## 6. Deploy the backend
-
-**[not verified]**
+## 5. Smoke checks by hand
 
 ```bash
-cp infra/deploy.env.example infra/deploy.env
-#   edit infra/deploy.env: BEDROCK_MODEL_ID=eu....  (the rest has sensible defaults)
-infra/deploy.sh
-```
-
-`deploy.sh` runs `sam deploy` for stack **`edurism-api`** in `eu-central-1` with every parameter passed explicitly
-(`BedrockModelId`, `AllowedOrigins`, `GitSha`, `LambdaRoleArn`, `ReservedConcurrency`), creates the SAM artifact
-bucket on first use (`--resolve-s3`), then prints **`ApiUrl`** and calls `/health`.
-Pass extra `sam deploy` flags at the end, e.g. `infra/deploy.sh --confirm-changeset` to review changes first.
-
-Every later deploy is the same two commands: `infra/build.sh && infra/deploy.sh`.
-
-> **Why no `sam deploy --guided` / `samconfig.toml`?** `sam deploy --guided` works too (it saves a
-> `samconfig.toml`, which is gitignored because it holds account-specific values). But `--parameter-overrides`
-> on a later `sam deploy` *replaces* the saved overrides, so passing the new git SHA would silently drop the model
-> ID. `deploy.sh` avoids that by always passing all parameters. If you prefer guided anyway:
-> `cd infra && sam deploy --guided --profile edurism --template-file template.yaml`
-> (after the default `infra/build.sh`; use `.aws-sam/build/template.yaml` after `--use-container`;
-> stack `edurism-api`, region `eu-central-1`, allow IAM role creation, `GitSha` = contents of `infra/.build/git_sha`,
-> save the config), then `sam deploy` from `infra/`.
-
-### 6.1 Check it
-
-```bash
-API=https://<api-id>.execute-api.eu-central-1.amazonaws.com     # printed by deploy.sh
-curl -sS "$API/health"
-#   {"status":"ok","version":"<git sha>"}
+API=$(python -c "import json;print(json.load(open('infra/.build/outputs.json'))['api_url'])")
+WEB=$(python -c "import json;print(json.load(open('infra/.build/outputs.json'))['web_url'])")
+curl -sS "$API/health"                                   # {"status":"ok","version":"<full git sha>"}
 curl -sS -X POST "$API/translate" -H "content-type: application/json" \
-  -d '{"question_id":"frac_add_1","lang":"de"}'
-#   200 with the German text (prepared language, answered from content.json, no Bedrock call)
-curl -sS -i -X OPTIONS "$API/translate" -H "origin: http://localhost:5173" \
-  -H "access-control-request-method: POST" -H "access-control-request-headers: content-type"
-#   204/200 with access-control-allow-origin: http://localhost:5173  (CORS preflight from API Gateway)
+  -d '{"question_id":"frac_add_1","lang":"de"}'          # 200, German text, no Bedrock call
+curl -sS -X POST "$API/translate" -H "content-type: application/json" \
+  -d '{"question_id":"frac_add_1","lang":"uk"}'          # 200 via Bedrock (cached: true the 2nd time)
+curl -sS -o /dev/null -w "%{http_code} %{content_type}\n" "$WEB/teacher"     # 200 text/html (SPA fallback)
+curl -sS -i -X OPTIONS "$API/translate" -H "origin: $WEB" \
+  -H "access-control-request-method: POST" -H "access-control-request-headers: content-type" \
+  | grep -i access-control-allow-origin                  # echoes $WEB
 ```
 
-Logs: `cd infra && sam logs --stack-name edurism-api --name ApiFunction --tail --profile edurism --region eu-central-1`.
+PowerShell:
 
-### 6.2 Pre-made Lambda role (only if `iam:CreateRole` is blocked)
+```powershell
+$o = Get-Content infra\.build\outputs.json | ConvertFrom-Json
+Invoke-RestMethod "$($o.api_url)/health"
+Invoke-RestMethod -Method Post "$($o.api_url)/translate" -ContentType "application/json" `
+  -Body '{"question_id":"frac_add_1","lang":"de"}'
+(Invoke-WebRequest "$($o.web_url)/teacher" -UseBasicParsing).StatusCode
+```
 
-Ask Reply for a role with **trust** `lambda.amazonaws.com` and these permissions, then set
-`LAMBDA_ROLE_ARN=arn:aws:iam::<account>:role/<name>` in `infra/deploy.env` and run `infra/deploy.sh` again
-(delete a `ROLLBACK_COMPLETE` stack first: `sam delete --stack-name edurism-api --profile edurism --region eu-central-1`).
+Logs (Git Bash needs `MSYS_NO_PATHCONV=1`, or it rewrites `/aws/...` into a Windows path):
 
-- AWS managed policy `service-role/AWSLambdaBasicExecutionRole` (CloudWatch Logs).
-- DynamoDB `GetItem, PutItem, UpdateItem, DeleteItem, Query, Scan, BatchGetItem, BatchWriteItem, DescribeTable,
-  ConditionCheckItem` on `arn:aws:dynamodb:eu-central-1:<account>:table/edurism-api-TranslationsTable-*`.
-- `bedrock:InvokeModel` on `arn:aws:bedrock:eu-central-1:<account>:inference-profile/<eu.profile-id>` and on
-  `arn:aws:bedrock:eu-*::foundation-model/<profile-id-without-eu.>`.
+```bash
+MSYS_NO_PATHCONV=1 aws logs tail /aws/lambda/team14-edurism-api --follow --profile edurism --region eu-west-1
+```
 
-With a pre-made role the stack creates no IAM resources; everything else is unchanged.
+## 6. Kill switch and cost caps
 
-### 6.3 Known deploy errors
+Caps that are always on: reserved concurrency 5, API throttling 10 req/s (burst 20), 7-day log retention,
+on-demand DynamoDB, PriceClass_100, the translation cache (each question/language pair is paid for once).
+AWS Budgets is denied in this account, so there is no budget alarm (`infra/budget.yaml` can't be deployed here).
 
-| Error | Fix |
+**Kill switch** (stops every Lambda invocation at once, so no Bedrock spend; API answers 503, the frontend keeps
+working with prepared languages):
+
+```bash
+aws lambda put-function-concurrency --function-name team14-edurism-api \
+  --reserved-concurrent-executions 0 --profile edurism --region eu-west-1
+```
+
+Undo: `aws lambda put-function-concurrency --function-name team14-edurism-api --reserved-concurrent-executions 5 --profile edurism --region eu-west-1`,
+or rerun `deploy.py api` (it always restores `RESERVED_CONCURRENCY`).
+
+## 7. Cleanup after the event
+
+Deletes every `team14-edurism` resource. Order matters (CloudFront must be disabled before it can be deleted, and
+that takes a few minutes). Not all delete actions may be allowed for the event user; whatever is left disappears
+with the event account. Git Bash (keep `MSYS_NO_PATHCONV=1` for the log group):
+
+```bash
+P="--profile edurism --region eu-west-1"
+O=infra/.build/outputs.json
+DIST=$(python -c "import json;print(json.load(open('$O'))['distribution_id'])")
+API_ID=$(python -c "import json;print(json.load(open('$O'))['api_url'].split('//')[1].split('.')[0])")
+
+# 1. CloudFront: disable, wait, delete; then the origin access control
+aws cloudfront get-distribution-config --id $DIST $P --query DistributionConfig > dist.json
+ETAG=$(aws cloudfront get-distribution-config --id $DIST $P --query ETag --output text)
+python -c "import json;c=json.load(open('dist.json'));c['Enabled']=False;json.dump(c,open('dist.json','w'))"
+aws cloudfront update-distribution --id $DIST --if-match $ETAG --distribution-config file://dist.json $P
+aws cloudfront wait distribution-deployed --id $DIST $P
+aws cloudfront delete-distribution --id $DIST --if-match \
+  $(aws cloudfront get-distribution --id $DIST $P --query ETag --output text) $P
+OAC=$(aws cloudfront list-origin-access-controls $P \
+  --query "OriginAccessControlList.Items[?Name=='team14-edurism-web-oac'].Id" --output text)
+aws cloudfront delete-origin-access-control --id $OAC --if-match \
+  $(aws cloudfront get-origin-access-control --id $OAC $P --query ETag --output text) $P
+rm dist.json
+
+# 2. Web bucket (empty it first)
+aws s3 rm s3://team14-edurism-web --recursive $P
+aws s3api delete-bucket --bucket team14-edurism-web $P
+
+# 3. API, Lambda, role, table, logs
+aws apigatewayv2 delete-api --api-id $API_ID $P
+aws lambda delete-function --function-name team14-edurism-api $P
+aws iam delete-role-policy --role-name team14-edurism-api-role --policy-name edurism-api-least-privilege --profile edurism
+aws iam delete-role --role-name team14-edurism-api-role --profile edurism
+aws dynamodb delete-table --table-name team14-edurism-translations $P
+MSYS_NO_PATHCONV=1 aws logs delete-log-group --log-group-name /aws/lambda/team14-edurism-api $P
+```
+
+Check nothing is left:
+
+```bash
+aws lambda list-functions $P --query "Functions[?starts_with(FunctionName,'team14-edurism')].FunctionName"
+aws apigatewayv2 get-apis $P --query "Items[?starts_with(Name,'team14-edurism')].Name"
+aws cloudfront list-distributions $P --query "DistributionList.Items[?Comment=='team14-edurism-web'].Id"
+aws dynamodb list-tables $P --query "TableNames[?starts_with(@,'team14-edurism')]"
+aws s3api list-buckets --query "Buckets[?starts_with(Name,'team14-edurism')].Name" --profile edurism
+```
+
+## 8. Known problems
+
+| Symptom | Fix |
 |---|---|
-| `Specified ReservedConcurrentExecutions ... decreases account's UnreservedConcurrentExecution below its minimum` | New accounts have a low concurrency quota. Set `RESERVED_CONCURRENCY=0` (no reservation; API throttling still caps load) |
-| `not authorized to perform: iam:CreateRole` | 6.2 |
-| `Parameter BedrockModelId failed to satisfy constraint` | It must start with `eu.` (step 3) |
-| `/translate` for a new language returns 503 with `AccessDeniedException` in the logs, on `foundation-model/...` | The account routes the profile to a model/region the policy doesn't cover. Check the log line's ARN against the template's `FoundationModelOnlyThroughProfile` statement |
-| Stack in `ROLLBACK_COMPLETE` | `sam delete --stack-name edurism-api ...`, fix, deploy again |
+| `uncommitted changes to tracked files` | Commit first, or `--allow-dirty` for a throwaway deploy |
+| `Node vX is too old for Vite` | Set `NODE_DIR` (section 2) |
+| `Cannot find native binding` from rolldown | Delete `frontend/node_modules`, rerun `deploy.py web` (it reinstalls the binding) |
+| Upload of the Lambda zip times out | The Lambda client already allows 10 min per request; on a very slow link, rerun (an unchanged zip is not re-uploaded once it is live) |
+| `zip is NN MB; direct Lambda upload is limited to 50 MB` | Something big got into `backend/requirements.txt`; keep the runtime deps small |
+| Web smoke: CORS preflight has no `access-control-allow-origin` | Rerun `deploy.py web` (it adds the CloudFront origin to API CORS) |
+| `/translate` for a new language → 503, `AccessDeniedException` on `foundation-model/...` in the logs | The profile routed to a model/region the policy doesn't cover; compare the ARN with section 3 step 4 |
+| `/translate` for a new language → 503 right after a fresh deploy | Bedrock throttling or the model not enabled; prepared languages keep working |
 
-## 7. Bedrock IAM, exactly
+## 9. Alternative: SAM (accounts that allow CloudFormation)
 
-The Converse API is authorised by **`bedrock:InvokeModel`** (there is no `bedrock:Converse` IAM action;
-`ConverseStream` would need `bedrock:InvokeModelWithResponseStream`, which we don't use and don't grant).
-A cross-region (`eu.`) inference profile needs permission on **both** the profile and the foundation model in every
-region it routes to. The stack grants:
-
-1. `bedrock:InvokeModel` on `arn:aws:bedrock:eu-central-1:<account>:inference-profile/<BedrockModelId>`;
-2. `bedrock:InvokeModel` on `arn:aws:bedrock:eu-*::foundation-model/<model id>` **only when**
-   `bedrock:InferenceProfileArn` equals that profile (so the Lambda can't call the model any other way).
-
-The foundation-model ID is derived from the parameter by removing the `eu.` prefix. This follows the AWS Bedrock
-user guide, "Prerequisites for inference profiles".
-
-## 8. Frontend on AWS Amplify Hosting
-
-**[not verified]** `amplify.yml` and `customHttp.yml` are at the repo root.
-
-**Preferred: Git-connected.** Console → AWS Amplify → *Create new app* → GitHub → `eduriism/edurism`, branch `main`.
-Tick **"My app is a monorepo"**, app root **`frontend`**. Amplify picks up `amplify.yml`:
-`npm ci` → `npm run sync-content` → `npm run build`, artifacts `frontend/dist`.
-This needs the Amplify GitHub App on the org. Without org admin rights, use the manual deploy below until it's sorted.
-
-**Manual deploy** (no GitHub app):
+**[not verified]** `infra/template.yaml` + `infra/build.sh` + `infra/deploy.sh` describe the same backend as a SAM
+stack (14-day logs there). With CloudFormation allowed:
 
 ```bash
-cd frontend && npm ci && npm run sync-content && npm run build && cd dist && zip -r ../../edurism-web.zip . && cd ../..
+infra/build.sh            # or --use-container with Docker
+infra/deploy.sh           # sam deploy, all parameters passed explicitly; prints ApiUrl and /health
 ```
 
-Console → Amplify → *Deploy without Git* → upload `edurism-web.zip`. (In Git Bash without `zip`, use
-PowerShell: `Compress-Archive -Path frontend/dist/* -DestinationPath edurism-web.zip`.)
-`customHttp.yml` only applies to Git-connected builds; for manual deploys set the headers in
-*Hosting → Custom headers* (paste the `customHeaders` part).
-
-**Environment variable:** *Hosting → Environment variables* → `VITE_API_BASE_URL` = the `ApiUrl` (no trailing slash).
-Redeploy the frontend after changing it (Vite bakes it in at build time).
-
-**SPA rewrite rule:** *Hosting → Rewrites and redirects* → *Add rewrite*. Source address:
-
-```text
-</^[^.]+$|\.(?!(css|gif|ico|jpg|js|png|txt|svg|woff|woff2|ttf|map|json)$)([^.]+$)/>
-```
-
-Target address `/index.html`, type **200 (Rewrite)**. Or paste this in the JSON editor:
-
-```json
-[{ "source": "</^[^.]+$|\\.(?!(css|gif|ico|jpg|js|png|txt|svg|woff|woff2|ttf|map|json)$)([^.]+$)/>",
-   "target": "/index.html", "status": "200", "condition": null }]
-```
-
-## 9. Connect frontend and backend
-
-**[not verified]**
-
-1. Put the Amplify domain into `ALLOWED_ORIGINS` in `infra/deploy.env`, comma-separated, no spaces, no trailing slash:
-   `ALLOWED_ORIGINS=http://localhost:5173,https://main.<appid>.amplifyapp.com`, then `infra/deploy.sh`.
-2. In `customHttp.yml`, replace `API_ID` in `connect-src` with the ID from `ApiUrl`
-   (`https://<API_ID>.execute-api.eu-central-1.amazonaws.com`), commit, and let Amplify rebuild.
-3. Open the Amplify URL, pick an unprepared language (e.g. Ukrainian), and check the browser network tab: `/translate`
-   returns 200 and the second call for the same question says `"cached": true`.
-
-## 10. Budget alarm ($20/month)
-
-**[not verified]** Account-level, so it's a separate tiny stack (`infra/budget.yaml`); skip it if the hackathon
-credentials can't create budgets (`budgets:ModifyBudget`).
-
-```bash
-aws cloudformation deploy --profile edurism --region eu-central-1 \
-  --stack-name edurism-budget --template-file infra/budget.yaml \
-  --parameter-overrides NotificationEmail=<team-email> MonthlyLimitUsd=20
-```
-
-It emails at 80% and 100% of actual cost and when the forecast passes 100%. Remove with
-`aws cloudformation delete-stack --stack-name edurism-budget --profile edurism --region eu-central-1`.
-Cost is also capped in the stack itself: reserved concurrency 5, API throttling 10 req/s (burst 20), and the
-translation cache means each (question, language) pair is paid for once.
-
-## 11. Teardown (after the hackathon)
-
-**[not verified]**
-
-```bash
-cd infra && sam delete --stack-name edurism-api --profile edurism --region eu-central-1 && cd ..
-aws cloudformation delete-stack --stack-name edurism-budget --profile edurism --region eu-central-1
-```
-
-`sam delete` also removes the DynamoDB cache and the log group (both `DeletionPolicy: Delete`; the cache is
-rebuildable). Delete the Amplify app in the console. The SAM artifact bucket
-(`aws-sam-cli-managed-default-...`) is a separate stack: `sam delete` asks about it, or delete the stack
-`aws-sam-cli-managed-default` (empty the bucket first).
-
-## 12. Plan B
-
-- **The backend can't go on Lambda** (no Lambda/CloudFormation rights, or deploy keeps failing): ship without it.
-  Leave `VITE_API_BASE_URL` unset. The app runs fully in the browser for the prepared languages (de, en, tr, es);
-  only on-demand translation is off, and we say so honestly in the pitch.
-- **Amplify blocked:** S3 static website + CloudFront, or Vercel (`DECISIONS.md` T4). For S3 (no CloudFront) the SPA
-  fallback is the bucket's error document = `index.html`.
-- **Bedrock blocked in the account:** content generation runs locally from a laptop with working credentials; the
-  deployed API still serves prepared languages from `content.json` and answers 503 for others (frontend falls back).
+Teardown: `cd infra && sam delete --stack-name <STACK_NAME> --profile <profile> --region <region>`.
+The frontend can then be hosted by Amplify (`amplify.yml`, `customHttp.yml` at the repo root; SPA rewrite to
+`/index.html`, `VITE_API_BASE_URL` set to the `ApiUrl`) or by `deploy.py web`. `infra/budget.yaml` adds a $20/month
+budget alarm where Budgets is allowed.
