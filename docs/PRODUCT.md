@@ -25,7 +25,7 @@ There's no chatbot. The learner solves every question. Edurism only decides whic
 
 | User | Situation | What they get |
 |---|---|---|
-| **University student** (e.g. first semester, often international) | Failed an exercise and doesn't know why | Whether it's the language, the concept where it broke, and the way back to the exercise (repair paths planned) |
+| **University student** (e.g. first semester, often international) | Failed an exercise and doesn't know why | Whether it's the language, the concept where it broke, what that concept means (the official standard), one practice question, and a retry of the exercise |
 | **Tutor or teacher** (university tutorials, schools, tutoring charities) | Many learners, no time for 1:1 diagnosis | An overview of where the group breaks, and who needs language support rather than more math |
 | **Child in tutoring or school**, including newcomers | Fails math taught in a language they're still learning | A fair diagnosis that doesn't confuse language with math ability |
 
@@ -39,8 +39,8 @@ There's no chatbot. The learner solves every question. Edurism only decides whic
 - A **map of concepts** and which ones **build towards** which. It comes from an expert graph, the **Math Coherence Map** (Student Achievement Partners, via the Learning Commons Knowledge Graph, CC0 / CC BY 4.0). We only use links that are in that data.
 - Today it covers **three topics**, each with the earlier concepts below it: **conditional probability**, **solving linear equations**, **area of rectangles** (word problems). Any other topic gets an honest "We don't cover this topic yet" screen that lists what is covered.
 - Each concept has **at least 2 short questions** with a **single numeric answer** (integer, decimal or fraction), so they can't be passed by guessing.
-- **Every question comes from a cited, openly licensed source**, word for word, with its answer from the source's answer key or computed and verified in code. Nothing is written by AI. Credits: `content/SOURCES.md`.
-- Each question exists in **several language versions**: English (the source), plus German, Turkish and Spanish prepared in advance. The learner can choose **any language in the world**; other languages are translated on demand.
+- **Every question comes from a cited, openly licensed curriculum**, with its wording kept (any change is marked as adapted), and its answer from the source's answer key or computed and verified in code. No question, answer or explanation is written by AI. Each concept shows a short label we shortened from the official standard text; the full official statement is shown with its source. Credits: `content/SOURCES.md`.
+- Everything a learner reads exists in **several language versions**: English (the source), plus German, Turkish and Spanish machine-translated in advance. The learner can choose **any language in the world**; other languages are translated on demand. Every machine translation is labelled "auto-translated".
 - **AI only translates**, in a fixed, structured format, and **code checks every translation**: same numbers, same maths, same key terms, and the answer never comes from the model.
 
 ### 2. The search (live, with no AI calls)
@@ -55,9 +55,9 @@ There's no chatbot. The learner solves every question. Edurism only decides whic
 
 ### 3. The result and the repair
 - **Reflection:** before seeing the result, the learner guesses where they think the problem is.
-- **The map lights up:** the root concept is highlighted, and mastered concepts are marked.
+- **The map:** each concept is marked from the learner's own answers: green ✓ = answered right, red ✗ = answered wrong, grey = not asked. The next step (the diagnosed gap) is marked separately, and a language badge shows where a question was wrong in the class language but right in the learner's language. Colour is never the only signal.
 - **If the root is the language:** the exact words that blocked them, with translations, then the original exercise again **in the class language**.
-- **If the root is a concept:** the map shows the concept where it broke and how it builds towards the failed exercise, then the learner **retries the original exercise**. *Planned:* a short repair path for each concept (teach the gap step with a worked example, then return to the original problem, following worked-example and subgoal-labelling research, Margulieux, Catrambone & Guzdial 2013), built from curated, licensed material. In v2 there are no repair paths: the v1 ones were AI-written and were removed.
+- **If the root is a concept:** the official standard statement for that concept (in the learner's language where translated, credited "Official standard (Common Core)", English original one click away), then **one new practice question** from that concept, then the learner **retries the original exercise**, graded against its answer. This follows the idea of teaching the gap step and then returning to the original problem (subgoal labelling and worked-example research, Margulieux, Catrambone & Guzdial 2013). *Planned:* worked examples from curated, licensed material; v2 has none, because the v1 repair paths were AI-written and were removed.
 - **Teacher view:** the overall picture of the group, e.g. "most failures in linear equations start at an earlier concept; three learners need language support" (sample data in v2).
 
 ---
@@ -65,18 +65,18 @@ There's no chatbot. The learner solves every question. Edurism only decides whic
 ## What's built (v2)
 
 - **Onboarding:** "Which language do you think in?" and "Which language is your class in?" come first.
-- **Topic choice:** pick or search one of the three covered topics (keyword and synonym matching, no AI). Anything else: "We don't cover this topic yet", with the list of covered topics.
+- **Topic choice:** the three covered topics are always listed. Search (keyword and synonym matching, no AI) suggests the closest covered topic and asks to confirm; it never starts by itself. Anything else: "We don't cover this topic yet", with the list of covered topics.
 - **Entry problem:** one sourced problem per topic.
 - **Diagnosis:** the Bayesian engine in the browser, with the "same question in your language" check. No AI calls.
-- **Result:** the map with the root concept, or the language verdict with the blocking words; then the retry in the class language.
+- **Result:** the map (✓ right, ✗ wrong, grey not asked, the next step marked, language badges), then either the language verdict with the blocking words, or the gap step (official standard statement, one practice question); then the retry of the original problem in the class language.
 - **Teacher view:** a simulated class, labelled as sample data.
 - **Content:** curated and sourced (`content/SOURCES.md`, `content/sources/QUESTIONS.md`); translations by AI, checked in code, marked `machine`, none human-reviewed yet.
-- **Not built yet:** repair paths, more topics, human-reviewed translations, a study with real learners.
+- **Not built yet:** worked examples, more topics, human-reviewed translations, a study with real learners.
 
 ## The demo
 
 1. **The language moment:** a juror gets an entry problem in a class language they can't read (Turkish) and fails it. Edurism asks the same maths in their own language and they solve it. The result says: *"It's not the math. It's the language"*, and shows the words that blocked them; then the juror retries in the class language. The juror has just felt what a newcomer child feels.
-2. **When it is the maths:** a learner gets a covered problem wrong in both languages. A few questions later the map shows the earlier concept where it broke, and the learner goes back to the original problem. *(Which concept and how many questions: say what the app shows.)*
+2. **When it is the maths:** a learner gets a covered problem wrong in both languages. A few questions later the map shows the earlier concept where it broke; the learner reads the official standard for it, solves one practice question, then retries the original problem. *(Which concept and how many questions: say what the app shows.)*
 3. **Honest coverage:** search for a topic we don't cover (e.g. "derivatives"). Edurism says so and lists the three topics it covers, instead of showing unrelated sums.
 4. **The numbers:** the benchmarks below, with their caveats.
 
