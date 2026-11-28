@@ -83,7 +83,10 @@ Start from `demo_graph.json`. If its field names differ, change **this section**
   ],
   "entries": [
     { "id": "entry_derivative", "persona": "leo", "concept": "deriv_quotient", "class_language": "de", "text": { "de": "…", "en": "…" } },
-    { "id": "entry_rectangle", "persona": "child", "concept": "area_rect_word", "class_language": "de", "text": { "de": "…", "en": "…", "tr": "…" } }
+    { "id": "entry_rectangle", "persona": "child", "concept": "area_rect_word", "class_language": "de", "text": { "de": "…", "en": "…", "tr": "…" },
+      "answer": "40", "answer_type": "integer", "attempt": "26",
+      "key_terms": [ { "id": "area", "text": { "de": "Flächeninhalt", "en": "area", "tr": "alan" } } ],
+      "translation_status": { "de": "machine", "en": "machine", "tr": "machine" } }
   ],
   "repairs": [
     { "concept": "frac_add", "steps": [ { "title": { "en": "…" }, "worked_example": { "en": "…" }, "exercises": ["frac_add_r1", "frac_add_r2"] } ] }
@@ -92,6 +95,10 @@ Start from `demo_graph.json`. If its field names differ, change **this section**
 ```
 - `answer_type`: `integer` | `decimal` | `fraction`
 - `translation_status`: `human` | `reviewed` | `machine` (machine = generated on demand and labelled "auto-translated")
+- **One file:** all content lives in `content/content.json`, holding exactly the object above.
+- **Schema:** `content/schema.json` is its JSON Schema (draft 2020-12). `backend/pipeline/validate.py` checks the schema plus ids, prerequisite cycles, answers and numbers across languages.
+- **Math in text:** any text field may contain inline LaTeX between `$…$` (e.g. `"Berechne $\\frac{1}{3} + \\frac{1}{4}$."`). The frontend renders it with KaTeX, always LTR.
+- **Entries, optional fields:** `answer` + `answer_type` (the original exercise's correct answer, for the retry; always together), `attempt` (the learner's failed answer, shown on the entry screen), `key_terms` and `translation_status` (same shape as on questions; entry key terms count as blocking words).
 
 ## Claims we can defend in the pitch
 - **Dropout:** about half of university bachelor students in mathematics and natural sciences (DZHW 2022, 2020 cohort).
@@ -102,3 +109,4 @@ Start from `demo_graph.json`. If its field names differ, change **this section**
 
 ## Changelog
 - 2026-11-28: v1.0 final decisions. Not tied to any single charity.
+- 2026-11-28: Data contract detail: one file `content/content.json` with `content/schema.json`; inline math as `$…$` LaTeX; optional `answer`, `answer_type`, `attempt`, `key_terms`, `translation_status` on entries (agreed by Aditya). Existing fields unchanged.

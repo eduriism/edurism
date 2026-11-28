@@ -1,0 +1,148 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/eduriism/edurism/content/schema.json",
+  "title": "Edurism content",
+  "description": "JSON Schema for content/content.json, the data contract in docs/DECISIONS.md. Referential checks (ids exist, no prereq cycles, answers parse, same numbers in every language) live in backend/pipeline/validate.py.",
+  "type": "object",
+  "required": ["version", "concepts", "questions", "entries", "repairs"],
+  "additionalProperties": false,
+  "properties": {
+    "version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+$" },
+    "concepts": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/concept" } },
+    "questions": { "type": "array", "items": { "$ref": "#/$defs/question" } },
+    "entries": { "type": "array", "items": { "$ref": "#/$defs/entry" } },
+    "repairs": { "type": "array", "items": { "$ref": "#/$defs/repair" } }
+  },
+  "$defs": {
+    "id": {
+      "description": "Lowercase snake_case identifier.",
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]*$"
+    },
+    "lang": {
+      "description": "BCP-47 language code, same pattern as POST /translate.",
+      "type": "string",
+      "pattern": "^[a-z]{2,3}(-[A-Za-z0-9]{2,8})*$"
+    },
+    "localizedText": {
+      "description": "Map from BCP-47 language code to text. Text may contain inline LaTeX between $...$.",
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": { "$ref": "#/$defs/lang" },
+      "additionalProperties": { "type": "string", "minLength": 1 }
+    },
+    "answer": {
+      "description": "Number or simple fraction, readable by the answer parser (docs/BUILD_PLAN.md 1.4).",
+      "type": "string",
+      "minLength": 1
+    },
+    "answerType": { "enum": ["integer", "decimal", "fraction"] },
+    "translationStatus": {
+      "description": "Per-language review state. machine = AI-generated, not checked by a human; labelled 'auto-translated'.",
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": { "$ref": "#/$defs/lang" },
+      "additionalProperties": { "enum": ["human", "reviewed", "machine"] }
+    },
+    "keyTerm": {
+      "type": "object",
+      "required": ["id", "text"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "text": { "$ref": "#/$defs/localizedText" }
+      }
+    },
+    "mistake": {
+      "type": "object",
+      "required": ["answer", "misconception"],
+      "additionalProperties": false,
+      "properties": {
+        "answer": { "$ref": "#/$defs/answer" },
+        "misconception": { "$ref": "#/$defs/id" }
+      }
+    },
+    "concept": {
+      "type": "object",
+      "required": ["id", "layer", "prereqs", "name"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "layer": { "type": "integer", "minimum": 0 },
+        "prereqs": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/id" } },
+        "name": {
+          "allOf": [{ "$ref": "#/$defs/localizedText" }, { "required": ["en"] }]
+        }
+      }
+    },
+    "question": {
+      "type": "object",
+      "required": ["id", "concept", "answer", "answer_type", "text", "translation_status"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "concept": { "$ref": "#/$defs/id" },
+        "answer": { "$ref": "#/$defs/answer" },
+        "answer_type": { "$ref": "#/$defs/answerType" },
+        "text": { "$ref": "#/$defs/localizedText" },
+        "key_terms": { "type": "array", "items": { "$ref": "#/$defs/keyTerm" } },
+        "mistakes": { "type": "array", "items": { "$ref": "#/$defs/mistake" } },
+        "translation_status": { "$ref": "#/$defs/translationStatus" }
+      }
+    },
+    "entry": {
+      "description": "A failed entry exercise. answer/answer_type/attempt/key_terms/translation_status are optional; answer and answer_type come together.",
+      "type": "object",
+      "required": ["id", "persona", "concept", "class_language", "text"],
+      "additionalProperties": false,
+      "dependentRequired": { "answer": ["answer_type"], "answer_type": ["answer"], "attempt": ["answer"] },
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "persona": { "$ref": "#/$defs/id" },
+        "concept": { "$ref": "#/$defs/id" },
+        "class_language": { "$ref": "#/$defs/lang" },
+        "text": { "$ref": "#/$defs/localizedText" },
+        "answer": { "$ref": "#/$defs/answer" },
+        "answer_type": { "$ref": "#/$defs/answerType" },
+        "attempt": {
+          "description": "The learner's failed answer, shown on the entry screen.",
+          "$ref": "#/$defs/answer"
+        },
+        "key_terms": { "type": "array", "items": { "$ref": "#/$defs/keyTerm" } },
+        "translation_status": { "$ref": "#/$defs/translationStatus" }
+      }
+    },
+    "repairStep": {
+      "type": "object",
+      "required": ["title", "worked_example", "exercises"],
+      "additionalProperties": false,
+      "properties": {
+        "title": { "$ref": "#/$defs/localizedText" },
+        "worked_example": { "$ref": "#/$defs/localizedText" },
+        "exercises": {
+          "description": "Two question ids (DECISIONS.md P7).",
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/id" }
+        }
+      }
+    },
+    "repair": {
+      "type": "object",
+      "required": ["concept", "steps"],
+      "additionalProperties": false,
+      "properties": {
+        "concept": { "$ref": "#/$defs/id" },
+        "steps": {
+          "description": "3-5 steps (DECISIONS.md P7).",
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 5,
+          "items": { "$ref": "#/$defs/repairStep" }
+        }
+      }
+    }
+  }
+}
