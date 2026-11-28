@@ -1,16 +1,20 @@
 """On-demand translation service used by POST /translate for languages that aren't prepared.
 
-The route depends on the `Translator` protocol, not on an implementation. Today the only
-implementation is `UnavailableTranslator` (always 503). The live version (BUILD_PLAN A6:
-DynamoDB cache + Bedrock structured output + validation) implements the same protocol and
-replaces `get_translator`; the route doesn't change.
+The route depends on the `Translator` protocol, not on an implementation:
+- `CachedBedrockTranslator` (app/live_translator.py, BUILD_PLAN A6: DynamoDB cache + Bedrock
+  structured output + validation) when TRANSLATIONS_TABLE and BEDROCK_MODEL_ID are both set;
+- `UnavailableTranslator` (always 503) otherwise, e.g. locally without AWS.
 """
 
 from __future__ import annotations
 
 from dataclasses import dataclass
-from typing import Literal, Protocol
+from functools import lru_cache
+from typing import Annotated, Literal, Protocol
 
+from fastapi import Depends
+
+from app.config import Settings, get_settings
 from app.content_store import TextItem
 
 TranslationStatus = Literal["human", "reviewed", "machine"]
@@ -51,6 +55,12 @@ class TranslationUnavailable(TranslationError):
     status_code = 503
 
 
+class UnsupportedLanguage(TranslationError):
+    """The language is not one the app offers (app/languages.py)."""
+
+    status_code = 400
+
+
 def prepared_translation(item: TextItem, lang: str) -> Translation | None:
     """The translation already in content, or None if `lang` isn't prepared for this item.
 
@@ -84,12 +94,29 @@ class Translator(Protocol):
 
 
 class UnavailableTranslator:
-    """Placeholder until on-demand translation is wired up (BUILD_PLAN A6)."""
+    """Used when on-demand translation is not configured (no table or no model id)."""
 
     def translate(self, item: TextItem, lang: str) -> Translation:
         raise TranslationUnavailable("On-demand translation is not available yet.")
 
 
-def get_translator() -> Translator:
-    """FastAPI dependency. Override in tests via `app.dependency_overrides`."""
+@lru_cache(maxsize=4)
+def _live_translator(table: str, model_id: str, region: str) -> Translator:
+    # Imported here: app.live_translator imports this module, and a process without the live
+    # configuration never needs it. One instance per process keeps its AWS clients warm.
+    from app.live_translator import CachedBedrockTranslator
+
+    return CachedBedrockTranslator(table=table, model_id=model_id, region=region)
+
+
+def get_translator(settings: Annotated[Settings, Depends(get_settings)]) -> Translator:
+    """FastAPI dependency. Override in tests via `app.dependency_overrides`.
+
+    No AWS client is created here: they are made lazily on the first cache lookup / model call,
+    so requests for prepared languages never pay for them.
+    """
+    if settings.translations_table and settings.bedrock_model_id:
+        return _live_translator(
+            settings.translations_table, settings.bedrock_model_id, settings.aws_region
+        )
     return UnavailableTranslator()
