@@ -4,17 +4,17 @@
 <div class="arch">
 <div class="arch-box main rise" style="--i:0">
 <h3>In the browser</h3>
-<p>React app, the diagnosis engine (TypeScript) and the questions. Works offline once loaded.</p>
+<p>React app, the diagnosis engine (TypeScript) and the questions. The diagnosis needs no server.</p>
 </div>
 <x-shape kind="arrow-right" class="arrow" style="align-self:center"></x-shape>
 <div class="arch-box rise" style="--i:1">
 <h3>API</h3>
-<p>FastAPI on AWS Lambda. Only needed for a language that isn’t prepared yet.</p>
+<p>FastAPI on AWS Lambda. Reads a typed problem once (POST /intake), and translates new languages.</p>
 </div>
 <x-shape kind="arrow-right" class="arrow" style="align-self:center"></x-shape>
 <div class="arch-box ai rise" style="--i:2">
 <h3>Amazon Bedrock</h3>
-<p>In the Frankfurt region. Translates a question once; code checks it.</p>
+<p>EU inference profile, called from Ireland. Reads an exercise once; translates a question once; code checks both.</p>
 </div>
 <x-shape kind="arrow-right" class="arrow" style="align-self:center"></x-shape>
 <div class="arch-box rise" style="--i:3">
@@ -23,11 +23,11 @@
 </div>
 </div>
 <div class="band rise" style="--i:4; margin-top:48px">
-<p class="band-text">No accounts · no names · the session stays in the browser · logs never contain answers · only question text goes to the model</p>
+<p class="band-text">No accounts · no names · answers never leave the browser · only the typed problem and question text go to the model</p>
 </div>
-<p class="source">Hosting: AWS Amplify · a Python reference engine with a parity test against the TypeScript one · [confirm with the devs what is deployed]</p>
+<p class="source">Hosting: S3 + CloudFront · API: Lambda + HTTP API in eu-west-1 · a Python reference engine with a parity test against the TypeScript one</p>
 <aside>BACKUP B6 · ARCHITECTURE AND DATA (only if asked)
-Say: “Everything a diagnosis needs runs in the browser: the app, the engine and the questions. The backend only matters when someone picks a language we haven’t prepared: then Bedrock in Frankfurt translates each question once, code checks it, and DynamoDB keeps it. No accounts, no names, and the student’s answers never leave the browser.”
+Say: “Everything a diagnosis needs runs in the browser: the app, the engine and the questions. The backend does two things before the diagnosis starts: it reads the problem you type and picks where to start, with one Bedrock call, and it translates questions for a language we haven’t prepared, once, checked in code and kept in DynamoDB. No accounts, no names, and the student’s answers never leave the browser.”
 
-This is the design in docs/BUILD_PLAN.md. Before the pitch, confirm with the devs: what is deployed, that the logs hold no answers, and that the app works with the Wi-Fi off once loaded. Remove anything that isn’t true of the build.</aside>
+Deployed per docs/DEPLOY.md (eu-west-1, S3 + CloudFront, Lambda + HTTP API, DynamoDB). Before the pitch, confirm with the devs: that /intake never logs the typed problem, and what still works without the network (if the API is down, the example exercises still work; typing a problem doesn’t).</aside>
 </section>

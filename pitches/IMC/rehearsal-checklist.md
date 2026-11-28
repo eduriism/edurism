@@ -6,7 +6,7 @@
 - [ ] Both demo videos play from inside the slides 3 times out of 3, and the speech keeps pace with them.
 - [ ] Every number in the script has its ID in `edurism_imc_sources.md`.
 - [ ] Everyone knows which questions are theirs (`qa.md`).
-- [ ] `[Team names]` and the bracketed demo numbers are filled in.
+- [ ] `[Team names]` filled in; the demo numbers in the script match the recorded videos.
 
 ## Roles (to decide)
 
@@ -22,7 +22,7 @@
 1. **Read-through with the script.** Time each block against the run of show in `README.md`. Mark the blocks that run long.
 2. **Full run with cue cards** (end of `script.md`), with the videos playing. Time it.
 3. **Run with a failure.** Pretend video 1 won’t play: the presenter tells the steps over the slide and moves on without stopping.
-4. **Q&A drill.** One person fires the 11 questions from `qa.md` in random order. Every answer under 20 seconds.
+4. **Q&A drill.** One person fires the 13 questions from `qa.md` in random order. Every answer under 20 seconds.
 5. **Final run** in front of someone outside the team, if possible. Ask them what they remember: it should be the one line.
 
 Over 3:00? Cut in the order listed in `script.md`.

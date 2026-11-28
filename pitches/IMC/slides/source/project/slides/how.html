@@ -29,10 +29,10 @@
 </div>
 </div>
 <div class="band rise" style="--i:4; margin-top:32px">
-<p class="band-text">In the browser · no AI calls in a session · private, nearly free per pupil</p>
+<p class="band-text">AI reads the problem once, to find where to start · then no AI calls: in the browser, private, nearly free per pupil</p>
 </div>
 <aside>1:30–1:55 · HOW IT WORKS
-Say: “How does it decide? Each hypothesis is a pair: where the knowledge broke, and whether language is in the way. Every answer updates the odds, allowing for slips and lucky guesses. The next question is always the one expected to tell us the most, and we stop at 90% sure. It all runs in the browser, with no AI calls during a session: private, and almost free per pupil.”
+Say: “How does it decide? Each hypothesis is a pair: where the knowledge broke, and whether language is in the way. Every answer updates the odds, and the next question is always the one expected to tell us the most. We stop at 90% sure. A pupil types the problem they’re stuck on; AI reads it once to find where to start. After that, no AI calls: the diagnosis runs in the browser, private, and almost free per pupil.”
 
-For Q&A (dev): the map is the prerequisite graph; AI is only used ahead of time to translate questions, and translations are cached, so cost grows with the question bank, not with the number of pupils.</aside>
+For Q&A (dev): the map is the prerequisite graph. AI is used only before a diagnosis: once to read the typed problem and pick the starting exercise (POST /intake; the answer must be an exercise we have, checked in code; the text is never logged), and to translate questions (checked in code, cached). Cost grows with the question bank, not with the number of pupils. Cost grows with the question bank, not with the number of pupils.</aside>
 </section>

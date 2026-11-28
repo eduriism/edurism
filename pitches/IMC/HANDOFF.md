@@ -69,8 +69,10 @@ The structure and timings are in `README.md`; the speech is in `script.md`.
 
 ## 7. The demo
 
-- Pupil 1 (language): Turkish class language, English as the pupil’s language, wrong answer 7 cm then 5 cm in English, verdict “it’s the language” with the words to work on. The numbers in brackets in the script come from the prototype.
-- Pupil 2 (maths): needs a 1F-level target (e.g. a fraction word problem); the prototype’s route ended at the quotient rule, which suits Reply, not The Bridge.
+- **The start flow (28 Nov, evening, final):** the frontend (`feat/frontend-redesign`) lets the learner type the problem they’re stuck on; `POST /intake` maps it to a starting exercise (one AI call, before the diagnosis), with the example exercises as fallback. The engine runs the diagnosis with no AI calls.
+- Pupil 1 (language): Turkish class language, English as the pupil’s language; the garden demo card in Turkish, answer 26; Turkish word problems wrong, the same problems in English right; verdict “it’s the language”, 94%, 7 questions, with the words to work on.
+- Pupil 2 (maths): starts from an adding-fractions exercise (needs a new entry in the content); root adding fractions, 95%, 6 questions. The path back must stop at adding fractions (not the quotient rule).
+- Routes and the answers to type are in `demo-videos.md`, checked against the shipped engine on 28 Nov. Re-check them after the content freeze.
 - What the app must do: `dev-requirements.md`. What to record: `demo-videos.md`. How it runs on stage and plan B: `demo-runsheet.md`.
 
 ## 8. Still open

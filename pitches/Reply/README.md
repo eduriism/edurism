@@ -38,7 +38,7 @@ They liked the idea. Their advice, and what we did with it:
 
 | Time | Block | On screen |
 |---|---|---|
-| 0:00–0:22 | Your story: “Is it the maths, or the English?” | Slide 1 |
+| 0:00–0:17 | Your story: “chart” = *carta* (the 5 s saved absorb the longer video lines) | Slide 1 |
 | 0:22–0:50 | The problem is real | Slide 2 |
 | 0:50–1:22 | Student 1: wrong in English, right in Spanish: “it’s the English” | Slide 3, video 1 |
 | 1:22–1:37 | Student 2: wrong in both: adding fractions, the way back | Slide 4, video 2 |
@@ -59,6 +59,7 @@ They liked the idea. Their advice, and what we did with it:
 7. Level 3: **lean AI** is the direction; structured outputs and adaptation are documented as properties of the design; no multi-agent, no integration.
 8. Testing: teammate playtesting (explicitly allowed by Reply), recorded in `docs/TESTING.md`. No street poll.
 9. Same design as the IMC deck. Who presents the rest: to decide.
+10. **New start flow (28 Nov, evening, final; frontend `feat/frontend-redesign`):** the student types or pastes the problem they're stuck on, any language, on `/start`; `POST /intake` reads it once and picks the starting exercise (or says it found no topic; any failure falls back to the examples); the engine then runs the diagnosis with no AI calls. “AI around the diagnosis, not inside it.” Both videos use it (`demo-videos.md`).
 
 ## Files
 
@@ -87,12 +88,14 @@ The benchmark behind slide 6 and backup B4 is shared with IMC: `../IMC/evidence/
 
 ## Open items
 
-- [ ] Slide 1 and `script.md`: the presenter’s name, course and one real example (an exercise or a word that tripped them up).
+- [x] Slide 1 and `script.md`: Daniel’s story, differential geometry at TUM, “chart” = *carta* (true, ~15 s).
 - [ ] `[Team names]` on the cover and close.
-- [ ] Bracketed numbers in the video lines (`[Four]`, `[94%]`) and the words shown on the verdict screen.
-- [ ] The app URL → QR code on slide 7.
-- [ ] Language-model comparison numbers (A7 in the build plan) → backup B5 and `submission/LEAN_AI.md`.
-- [ ] Benchmark re-run with the app’s engine (shared with IMC): update slide 6 and B4 in both decks if it changes.
+- [x] Video numbers filled from the shipped engine on scripted answers (eleven questions, 92%, the word “Suppose”; eight questions, 95%). Re-check after the content freeze.
+- [ ] The devs: key term `suppose` on `deriv_quotient_1`, the retry graded with 13/36, `/intake` live (`dev-requirements.md`).
+- [ ] The app URL → QR code on slide 7 (live per `docs/DEPLOY.md`: https://d2h3fdsl95u9lj.cloudfront.net).
+- [x] Language-model comparison numbers (A7) → backup B5 and `submission/LEAN_AI.md`.
+- [ ] Rebuild the PowerPoint, PDF and PNGs (`slides/source/`, needs Node): slides 5, 7, B5 and B6 changed.
+- [ ] Benchmark re-run with the app’s engine: ready in `../IMC/evidence/benchmark_app/` (the “0%” becomes about 1 in 10; a fixed test about 1 in 4). Update slide 6 and B4 once the question bank is final (`../AFTER_CONTENT_FREEZE.md`).
 - [ ] Teammate playtest recorded in `docs/TESTING.md`.
 - [ ] Record the two videos, put them in `slides/videos/` and rebuild the PowerPoint (`slides/source/README.md`).
 - [ ] Fill the `[…]` in `submission/` with the devs; put those files where Reply’s submission asks.

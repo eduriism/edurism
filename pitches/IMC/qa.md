@@ -37,25 +37,36 @@ Each answer is 15–20 seconds. Answer, give one fact, stop. Source IDs refer to
 *Backing: `evidence/benchmark/` (also 92.6% correct root concept). Limits to admit if asked: with two gaps at once, asking everything is more accurate (77.3% vs 71.2%, with three times the questions); the benchmark map goes up to a university target, not The Bridge’s 1F level.*
 
 ### 7. Why not just use an LLM?
-“An LLM can grade one answer, but it doesn’t plan which question to ask next to separate maths from language — our engine computes that, with a probability you can check. It also means no AI calls during a session: cheaper, private, and the same answers always give the same diagnosis. We only use AI ahead of time, to translate questions, and we cache the translations.”
+“We measured it. On the same 20 simulated learners, an LLM choosing the questions got the full diagnosis right 40% of the time, our engine 75% — and the LLM needed about 11 calls and 14 seconds per diagnosis, our engine none. So we use AI only before the diagnosis, where it’s good: reading the problem the pupil types, and translating questions. Code checks both. The diagnosis itself is maths you can check, and the same answers always give the same result.”
+*Backing: `backend/benchmark/results/comparison.md` (Claude Haiku 5.5 on Bedrock, n=20, wide intervals: say “on 20 learners”). Cost: USD 0.0017 per LLM diagnosis vs 0.*
 
 ### 8. Where does the map of concepts come from?
-“It’s a prerequisite graph: each concept, what it builds on, and a few short questions per concept in the class language and the pupil’s language. For the demo we built it ourselves. For The Bridge we’d align it with the Dutch 1F level they already teach to.”
-*[confirm the size of the graph and the question bank in the app]*
+“It’s a prerequisite graph: each concept, what it builds on, and a few short questions per concept in the class language and the pupil’s language. People decide the map, not an AI [if the devs import it: new school topics follow the Coherence Map, an open map of prerequisites built by curriculum experts, Q1]. For The Bridge we’d align it with the Dutch 1F level they already teach to.”
+*The fractions-to-derivatives part was built by our team; the Coherence Map covers school maths, not calculus. Bank size: fill from `../AFTER_CONTENT_FREEZE.md` step 1.*
 
 ### 9. What data do you keep about minors?
-“The diagnosis runs in the browser and needs no account and no name. A pilot would run under a data agreement with The Bridge and the consent they already ask from parents.”
-*[confirm with the devs what the app stores, and where]*
+“No account and no name. The problem the pupil types is read once to find where to start, and never logged; the pupil’s answers never leave the browser. A pilot would run under a data agreement with The Bridge and the consent they already ask from parents.”
 
 ### 10. What does it cost, and how does it scale?
-“Almost nothing per diagnosis, because the engine runs on the pupil’s device. Server costs are hosting, plus translating each new question once — translations are cached. So cost grows with the size of the question bank, not with the number of pupils.”
+“Almost nothing per diagnosis, because the engine runs on the pupil’s device. Per session there is one small AI call to read the problem; translating a question is paid once and cached; the diagnosis itself makes no AI calls. So cost grows with the question bank, not with the number of pupils.”
 
 ### 11. What’s real and what’s simulated?
-“Real: the app, the engine and the diagnoses you saw. The demo uses a fixed seed and scripted answers so it’s repeatable. Simulated: the benchmark learners. Testing with real pupils is the next step.”
+“Real: the app, the step that reads the typed problem, the engine and the diagnoses you saw. The demo uses a fixed seed and scripted answers so it’s repeatable. Simulated: the benchmark learners. Testing with real pupils is the next step.”
+
+### 11b. Where do the questions come from?
+“Each concept has a few short questions with one exact answer, in several languages, and code checks every answer and every translation before it reaches the app. New topics use openly licensed questions [Q5], and some word problems come with translations made by people [Q4].”
+*Only say “openly licensed” and “made by people” for what the devs actually added (`content/SOURCES.md`). If the seed questions were drafted with AI assistance, say so if asked: “drafted with AI help, every answer verified by code, pending teacher review”. Never “no AI-written questions”.*
+
+### 12. What if a topic isn’t there?
+“Then Edurism says it couldn’t find a topic it covers, and offers the examples. It never makes up questions on the spot: every question in a diagnosis comes from our checked bank. Adding a topic means adding its prerequisites and a few checked questions.”
+*[confirm the topics at the freeze: fractions to derivatives, plus whatever the devs add.]*
+
+### 13. So where is the AI?
+“Two kinds. The engine itself is probabilistic AI: it picks every question — the one expected to tell us the most — and decides when it’s sure. A language model only works before the diagnosis: it reads the problem you type, once, to pick where to start, and it translates questions, once. Code checks both. No language-model call during a diagnosis.”
 
 ## Questions worth preparing next
 
-- How long does one diagnosis take? *[time it in the app]*
+- How long does one diagnosis take? *[time it in the app: six to seven questions in the demo routes]*
 - What happens after the diagnosis: who teaches the repair path?
 - What if the pupil can’t read well in their home language either? *(audio is a possible next step)*
 - How do you make questions in many languages, and who checks them?

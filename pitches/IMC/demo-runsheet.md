@@ -8,7 +8,8 @@ The demo is two silent videos inside the slides (`demo-videos.md`): **video 1** 
 - [ ] Projector: **mirror** the screen, 1920×1080.
 - [ ] `slides/IMC-pitch-deck.pptx` open in presentation mode on slide 1, with Domine and Nunito Sans installed and both videos embedded.
 - [ ] Play both videos once in presentation mode to check they start, are silent and are readable.
-- [ ] The real app open in a separate browser window on Pupil 1’s first question, for the jury to try after the pitch **[confirm the build]**.
+- [ ] The real app open in a separate browser window on the start screen, for the jury to try after the pitch **[confirm the build]**. Suggest: “type a fraction, area or derivative problem, and pick a class language you can’t read”.
+- [ ] Network checked (reading the typed problem needs the API). Without it, use the example exercises.
 - [ ] Backups on a USB stick and a phone: the PowerPoint, the two MP4 files, the PDF.
 
 ## During the pitch

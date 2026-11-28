@@ -1,37 +1,39 @@
 # Reply pitch — what the app must do
 
-What the Reply pitch needs from the app. Most of it is already in `docs/BUILD_PLAN.md`; this is the pitch's view. Agree it with the devs together with `../IMC/dev-requirements.md`, so one build serves both.
+What the Reply pitch needs from the app. Agree it with the devs together with `../IMC/dev-requirements.md`, so one build serves both.
+
+**The flow both pitches now describe** (frontend `feat/frontend-redesign`): landing → `/start`, the student types the problem they're stuck on, any language, plus their two languages → `POST /intake` reads it **once** and returns a starting exercise (`entry_id` that exists in `content.json`), or `422 no_topic` / `too_vague`; any other failure falls back to the example exercises → the probabilistic engine runs the diagnosis in the browser, **with no AI calls** → result, path back or blocking words, retry.
 
 ## Must
 
 | # | Need | Done when |
 |---|---|---|
-| 1 | **Video 1, the language case.** The derivative exercise with **English as class language** and **Spanish** as think language: wrong in English → the same question in Spanish, right → verdict “language”, with confidence, number of questions and the words to work on (English → Spanish) → retry in English. | Same sequence 3 times out of 3 with the demo seed; readable from 5 m |
-| 2 | **Video 2, the maths case.** Same exercise and languages: wrong in English, wrong in Spanish → language ruled out → root “adding fractions” → 3-step path → original exercise solved. | Same sequence 3 times out of 3 |
-| 3 | **English works as class language** for the derivative entry (`DECISIONS.md` L4 says it's selectable; the default demo was German). Spanish texts on that route reviewed by the Spanish speakers. | Both runs show no untranslated text |
-| 4 | **A public URL** that works on a phone, for the QR on slide 7, and the app open on the laptop. | QR scanned and run on two phones |
-| 5 | **Works offline once loaded**, or a list of what needs the network (the jury may ask “the night before an exam?”). | Tested with the Wi-Fi off |
-| 6 | **Numbers:** benchmark re-run with the app's engine (shared with IMC); the language-model comparison (A7): accuracy, calls, tokens, p50/p95 time, cost per diagnosis, model and price date → backup B5 and `submission/LEAN_AI.md`. | Numbers in the repo; slides updated |
+| 1 | **`POST /intake` live** (backend), its output validated in code (the `entry_id` must exist), request body never logged; the frontend built with `VITE_INTAKE_ENABLED=1`. | The typed derivative exercise in `demo-videos.md` returns `entry_derivative` |
+| 2 | **No topic, said honestly; fallback works.** `422 no_topic` for an exercise outside the map; with the API off, the example exercises still run. | A programming exercise gives the “no topic” message; the examples run offline from the API |
+| 3 | **Video 1 route** (class English, thinks in Spanish): the 11 questions in `demo-videos.md`, verdict “language”, 92%, and the word **Suppose → Supongamos** on the words screen (key term `suppose` added to question `deriv_quotient_1`). | Same sequence 3 times out of 3 with `?demo=1` |
+| 4 | **Video 2 route:** the 8 questions in `demo-videos.md`, root adding fractions, 95%, 3-step path, then the retry **graded with 13/36** (today it is graded with −5). | Same sequence 3 times out of 3; 13/36 says “solved” |
+| 5 | **Content frozen before recording**, and both routes re-checked after the last change. | Routes match `demo-videos.md` |
+| 6 | **A public URL** for the QR on slide 7, working on a phone. Live today per `docs/DEPLOY.md`: https://d2h3fdsl95u9lj.cloudfront.net | QR scanned and run on two phones |
 | 7 | **Teammate playtest recorded** in `docs/TESTING.md` (Reply Level 2). | 3–5 observations, 2 screenshots, what changed |
+| 8 | **Benchmark numbers from the app's engine** for slide 6 and backup B4 (today they come from the prototype engine in `../IMC/evidence/benchmark/`). | Re-run, or the slide wording changes |
 
 ## Should
 
 | # | Need | Why |
 |---|---|---|
-| 8 | On the video-1 route, a question whose **English wording** is the hurdle (a negation, “at most”, a condition), not the maths | Research says syntax matters more than vocabulary (L2); it makes the language verdict believable |
-| 9 | **Structured-output validation tests** (missing fields, wrong types, unsupported values → rejected) documented | Level 3 evidence; backup B5 |
-| 10 | Same colours as the slides: maths blue `#2F6DB0`, language orange `#C4651E` | Demo and slides read as one story |
-| 11 | A screenshot of the teacher view (sample data, labelled) | Q&A on what tutors get |
+| 9 | Keep the **interface in English** while the student thinks in Spanish (for the recording), or accept a Spanish interface | Picking Spanish switches the whole interface today; the jury reads English |
+| 10 | The typed text is **not stored and not logged** by `/intake` | Backup B6 and Q&A say so |
+| 11 | **Tests for `/intake`**: unknown `entry_id`, malformed model output, `no_topic` / `too_vague` → rejected or handled; no network in tests | Level 3 evidence (structured outputs); backup B5 |
+| 12 | Same colours as the slides: maths blue `#2F6DB0`, language orange `#C4651E` | Demo and slides read as one story |
+| 13 | A screenshot of the teacher view (sample data, labelled) | Q&A on what tutors get |
 
-## Questions for the devs
+## Answered on 28 Nov (from the repo)
 
-- With the demo seed, what exact sequence do videos 1 and 2 show (questions, languages, answers to click)? How many questions, what confidence?
-- Which words does the verdict screen show for video 1?
-- Is the parity test between the TypeScript and Python engines green? (backup B3 says so)
-- What does the app store, where, and do the logs contain answers? (backup B6)
-- What is deployed: Lambda, Bedrock in eu-central-1, DynamoDB cache, Amplify? Remove from B6 what isn't true.
-- Which content was really drafted by a language model (map, questions, translations)? Backup B5's “Done by” column must match.
-- When will the A7 numbers be ready, and with which model?
+- Deployed: S3 + CloudFront (web) and Lambda + HTTP API + DynamoDB (API), all in **eu-west-1 (Ireland)**, Bedrock through the EU inference profile `eu.anthropic.claude-haiku-5-5`. Not Frankfurt, not Amplify.
+- Parity: a Python–TypeScript parity test exists on 20 fixed cases (`backend/tests/test_parity.py`); confirm it ran green on the final build.
+- Made by a model in this build: 8 of 68 questions (being removed) and all translations. The 60 seed questions were added by the team, probably drafted with AI assistance (confirm with Aditya). Nothing is human-reviewed yet (`translation_status: machine` everywhere).
+- Language-model comparison (A7): done, `backend/benchmark/results/comparison.md`; now on backup B5 and in `submission/LEAN_AI.md`.
+- Stored: no accounts, no names; the session lives in the browser tab. The server caches translations only.
 
 ## Reminder
 

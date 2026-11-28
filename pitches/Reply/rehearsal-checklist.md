@@ -23,7 +23,7 @@
 1. **Read-through with the script.** Time each block against the run of show in `README.md`.
 2. **Full run with cue cards** (end of `script.md`) and the videos. Time it.
 3. **Run with a failure:** video 1 won't play; tell it in one sentence and move on.
-4. **Q&A drill:** fire the 18 questions in `qa.md` in random order; every answer under 20 s; engine questions answered on the backup slides.
+4. **Q&A drill:** fire the 20 questions in `qa.md` in random order; every answer under 20 s; engine questions answered on the backup slides.
 5. **Final run** in front of someone outside the team. Ask what they remember: it should be the one line.
 
 Over 3:00? Cut in the order listed in `script.md`.
@@ -32,7 +32,7 @@ Over 3:00? Cut in the order listed in `script.md`.
 
 | Block | Target | Run 1 | Run 2 | Run 3 |
 |---|---|---|---|---|
-| Your story | 0:22 | | | |
+| Your story | 0:17 | | | |
 | The problem is real | 0:28 | | | |
 | Student 1 (video) | 0:32 | | | |
 | Student 2 (video) | 0:15 | | | |

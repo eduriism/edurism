@@ -3,11 +3,11 @@
 <h2>Run of show</h2>
 <table class="ros">
 <tr class="ros-head"><th style="width:14%">Time</th><th style="width:22%">Block</th><th style="width:18%">On screen</th><th style="width:46%">Key line</th></tr>
-<tr><td>0:00–0:22</td><td>Your story</td><td>Slide 1</td><td>“Is it the maths, or the English?”</td></tr>
+<tr><td>0:00–0:17</td><td>Your story</td><td>Slide 1</td><td>“Is it the maths, or the English?”</td></tr>
 <tr><td>0:22–0:50</td><td>The problem is real</td><td>Slide 2</td><td>45% · same test, 10–15% lower · language is a critical point</td></tr>
 <tr><td>0:50–1:22</td><td>Student 1: language</td><td>Slide 3, video 1</td><td>Wrong in English, right in Spanish: “it’s the English”</td></tr>
 <tr><td>1:22–1:37</td><td>Student 2: maths</td><td>Slide 4, video 2</td><td>Wrong in both: adding fractions, the way back</td></tr>
-<tr><td>1:37–2:00</td><td>How it decides</td><td>Slide 5</td><td>It never answers, it asks; AI before, not during</td></tr>
+<tr><td>1:37–2:00</td><td>How it decides</td><td>Slide 5</td><td>It never answers, it asks; AI around, not inside</td></tr>
 <tr><td>2:00–2:15</td><td>Why a normal test can’t</td><td>Slide 6</td><td>About 1 in 7 vs none, with a third of the questions</td></tr>
 <tr><td>2:15–2:45</td><td>Close</td><td>Slide 7</td><td>Who it’s for · not yet · not only maths · the line</td></tr>
 <tr><td>2:45–3:00</td><td>Buffer</td><td>Slide 7</td><td>The clock turns orange at 2:30</td></tr>
@@ -23,17 +23,18 @@ Q&A owners · presenter
 - Do first-years really get fractions wrong? One German entry test: 31% of 504 thought 1/(a−b) = 1/a − 1/b (U7).
 - Is the language effect real at university? 10–15% across five studies, one at university; grammar more than vocabulary (L1, L2). In German grade-10 maths exams, language was the background factor most linked to scores (L3).
 - When would a student use it? The September prep course, the first exercise sheets, before the exam as a readiness check (U8).
-- Data, or the night before an exam? No accounts, nothing stored; the diagnosis runs in the browser, offline once loaded [confirm].
+- Data, or the night before an exam? No accounts, nothing stored; the diagnosis runs in the browser. If our server is down, the example exercises still work; only reading a newly typed problem stops.
+- What if my exercise isn’t covered? It says it found no topic and offers the examples; it never makes up questions on the spot.
 - Who does it leave out? Weak in both languages, two gaps at once, topics outside the map; dyscalculia and anxiety aren’t modelled.
 - Tested with real students? Not yet: we playtested it in the team (TESTING.md). The first real test is a pilot, against tutors’ judgement.
 - Can we try it? The QR, or the laptop.
 
 Q&A owners · dev
-- How do you know it’s right? B4. How does it choose? B1–B3. Where’s the AI, isn’t it just Bayes? B5.
-- A wrong translation? Checked in code (same numbers, key terms and answer); prepared languages reviewed by people; others labelled “auto-translated”.
+- How do you know it’s right? B4. How does it choose? B1–B3. Where’s the AI, isn’t it just Bayes? B5. So the AI picks the questions? No: it only reads your problem to pick where to start; the engine picks every question.
+- A wrong translation? Checked in code (same numbers, key terms and answer); machine-made text is labelled; we review the demo languages before a pilot.
 - Another course, or programming? A new map of prerequisites; we haven’t built one for programming.
-- Cost? Near zero per diagnosis; cost grows with the question bank, not the students. Why Bedrock in Frankfurt? EU region; only question text goes to the model (B6).
+- Cost? Near zero per diagnosis; cost grows with the question bank, not the students. Why Bedrock? An EU inference profile, called from Ireland; only the pasted exercise and question text go to the model, never answers (B6).
 - Real or simulated? The app and engine are real; the students in the videos are scripted; the benchmark students are simulated.
 
-Check with the devs: both videos fixed by the seed (class language English, thinks in Spanish); Spanish reviewed by us; the words on the verdict screen; app URL for the QR; works with the Wi-Fi off; benchmark from the app’s engine; language-model comparison numbers (B5); teammate playtest recorded (TESTING.md).</aside>
+Check with the devs: typing a problem on /start on the live URL (/intake live, VITE_INTAKE_ENABLED=1); both videos fixed by the seed and the scripted answers (class language English, thinks in Spanish); Spanish reviewed by us; the word “suppose” on the verdict screen; app URL for the QR; what works without the network; benchmark from the app’s engine; teammate playtest recorded (TESTING.md).</aside>
 </section>

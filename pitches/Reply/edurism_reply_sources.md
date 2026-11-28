@@ -76,3 +76,22 @@ Checked on 28 Nov 2026. Every claim we make in the Reply pitch should come from 
 - That we have talked to the Vorkurs organisers, TUM or Reply about a pilot.
 - That international students drop out more **at TUM**: there are no public TUM figures (U9), and TUM’s own 2017 analysis found no systematic effect in master’s programmes (U11). No dropout numbers in the pitch.
 - 41% vs 28% as today’s dropout figure: newer official data (U10) shows a smaller gap.
+
+---
+
+## Q · The question bank (to fill when the papers arrive)
+
+The devs are grounding the question bank in research (typical misconceptions, language load in word problems). Fill one row per source **before** a claim goes on a slide or into an answer. ✓ only once someone has opened the source and checked the claim.
+
+| ID | Claim | Source | Notes |
+|---|---|---|---|
+| Q1 | The Math Coherence Map: expert-built prerequisite links for 406 Common Core maths standards (school to high school), published openly by the Chan Zuckerberg Initiative's Learning Commons. Licence CC0 / CC BY 4.0. It does not cover calculus. | [link from the research agent] | Backs “people decide the map” for school topics. Our fractions-to-derivatives map was built by the team. |
+| Q2 | Knowledge Space Theory, the method behind ALEKS, diagnoses what a learner knows from a prerequisite structure. | [paper, link] | Q&A only (“Isn't this ALEKS?”). Our engine is Bayesian with expected information gain, not KST itself: say “in the same family”. |
+| Q3 | Worked examples and subgoal labels help learners repair a skill and transfer it to the original problem. | [paper, link] | Backs the path back → retry. |
+| Q4 | MGSM: 250 grade-school word problems translated **by people** into 10 languages (incl. Spanish and German; no Turkish, Arabic or Persian). Licence MIT / CC BY-SA. | [link] | Only if the devs add MGSM items: then “some word problems have human translations”. |
+| Q5 | Illustrative Mathematics, 1st edition: CC BY 4.0, translation allowed; units on probability and linear equations. | [link] | **Unverified** that its practice problems can be downloaded. Use only if the devs add its items. |
+| Q6 | PISA 2022: a 53-point gap [between which groups: fill from the paper]. | [link] | Don't use until the groups and the subject are clear. |
+
+**Already here:** Prediger et al. on German maths exams = L3. **Reply rule:** no dropout numbers (the research agent's DZHW 50% is U1, Q&A only).
+
+**Don’t say** “every question is based on research” unless the devs confirm that for every question; say “the questions target errors documented in research [Q…]”.

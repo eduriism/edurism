@@ -3,7 +3,7 @@
 A 3:00 speech over two silent demo videos, about 400 words. The times are targets: rehearse until it runs 2:50–3:00.
 
 **Cues:** `[SLIDE n]` = show slide n · `[VIDEO n]` = a demo video plays on that slide while you talk · text in square brackets is an action, not words.
-**Numbers in brackets** (`[Four]`, `[94%]`, `[Six]`, `[93%]`) come from the prototype: say what the app shows.
+**Demo numbers** (seven questions, 94%; six questions, 95%) come from the engine the app ships, run on the scripted answers in `demo-videos.md`. If the recorded video shows other numbers, say what it shows.
 **Sources** for every fact: `edurism_imc_sources.md` (IDs in the margin notes below).
 
 ---
@@ -16,17 +16,17 @@ A 3:00 speech over two silent demo videos, about 400 words. The times are target
 
 ## 0:05–0:35 · Pupil 1, the language case · `[SLIDE 2 · VIDEO 1]`
 
-`[Start video 1. The question appears in Turkish. Let it sit about 3 seconds.]`
+`[Start video 1. The pupil types the exercise in Turkish. Let it sit about 3 seconds.]`
 
 “Anyone? Hard — but not because of the maths.”
 
-`[Video: the pupil answers 7 cm. Wrong.]`
+`[Video: the pupil’s answer, 26. Wrong.]`
 
-“A pupil answers 7 centimetres. Wrong. Instead of just marking it, Edurism asks the same maths in the pupil’s own language. Now it’s easy: 5.”
+“A pupil answers 26. Wrong. Edurism asks short questions, in Turkish and in the pupil’s own language. Word problems in Turkish: wrong. The same in English: right.”
 
-`[Video: the English version, 5 cm, the next questions, the verdict.]`
+`[Video: the questions, then the verdict and the words.]`
 
-“[Four] questions later, [94%] sure: it’s not the maths — it’s the language. And here are the exact words to work on.”
+“Seven questions later, 94% sure: it’s not the maths — it’s the language. And here are the exact words to work on.”
 
 “Now flip it: a pupil from Turkey, in a Dutch classroom. Every day.”
 
@@ -42,13 +42,13 @@ A 3:00 speech over two silent demo videos, about 400 words. The times are target
 
 ## 1:00–1:30 · Pupil 2, when it is the maths · `[SLIDE 4 · VIDEO 2]`
 
-`[Start video 2.]`
+`[Start video 2: the pupil types a fraction problem.]`
 
-“But sometimes it is the maths. This pupil is stuck on fraction word problems.”
+“But sometimes it is the maths. This pupil is stuck on fractions.”
 
 `[Video: the result screen and the map of concepts.]`
 
-“[Six] questions later, [93%] sure: the gap is adding fractions — one third plus one quarter, two sevenths. That’s maths, not language. And the tutor knows where to start.”
+“Six questions later, 95% sure: the gap is adding fractions — one third plus one quarter, two sevenths, even in English. That’s maths, not language. And the tutor knows where to start.”
 
 `[Video: the path back.]`
 
@@ -56,7 +56,7 @@ A 3:00 speech over two silent demo videos, about 400 words. The times are target
 
 ## 1:30–1:55 · How it works · `[SLIDE 5]`
 
-“How does it decide? Each hypothesis is a pair: where the knowledge broke, and whether language is in the way. Every answer updates the odds, allowing for slips and lucky guesses. The next question is always the one expected to tell us the most, and we stop at 90% sure. It all runs in the browser, with no AI calls during a session: private, and almost free per pupil.”
+“How does it decide? Each hypothesis is a pair: where the knowledge broke, and whether language is in the way. Every answer updates the odds, and the next question is always the one expected to tell us the most. We stop at 90% sure. A pupil types the problem they’re stuck on; AI reads it once to find where to start. After that, no AI calls: the diagnosis runs in the browser, private, and almost free per pupil.”
 
 `[SLIDE 6]`
 
@@ -94,17 +94,17 @@ A 3:00 speech over two silent demo videos, about 400 words. The times are target
 
 **If you run long, cut in this order:**
 1. “And here are the exact words to work on” (the screen shows them).
-2. “allowing for slips and lucky guesses”.
+2. “We stop at 90% sure.” (the slide shows it)
 3. The Bon Timoun sentence (about 12 seconds).
 4. Shorten the next steps to “a pilot with The Bridge’s tutors — we’d love an intro.”
 
 ## Cue cards (keywords only)
 
 1. **Cover:** quick maths test · ten seconds
-2. **Pupil 1:** anyone? · 7 cm, wrong · same maths, own language · 5 · [Four] questions, [94%] · the words · flip it: Turkey → Dutch classroom
+2. **Pupil 1:** anyone? · 26, wrong · short questions, Turkish and own language · Turkish wrong, English right · seven questions, 94% · the words · flip it: Turkey → Dutch classroom
 3. **The Bridge:** IMC sponsors · wordy maths · word-problem day · newcomers · 0.72 vs 0.44
-4. **Pupil 2:** sometimes it is the maths · fractions · [Six] questions, [93%] · ⅓ + ¼ = 2/7 · where to start
-5. **How:** a pair · update the odds · most informative question · 90% · browser, no AI calls
+4. **Pupil 2:** sometimes it is the maths · stuck on fractions · six questions, 95% · ⅓ + ¼ = 2/7, even in English · where to start
+5. **How:** a pair · update the odds · most informative question · 90% · type the problem, AI reads it once · then no AI calls, browser
 6. **Tested:** 1,000 simulated · noise wrong on purpose · as accurate as 32, a third · 100% → 0%
 7. **Impact:** 48 hours · 300 → 1,500 by 2029 · week one: where, language?, start · Haiti: 95% Creole, French exams
 8. **Close:** the line · pilot, intro · no-text version · real pupils · thank you

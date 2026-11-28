@@ -65,7 +65,7 @@ const icon = async (Comp, color) => { const svg = RDS.renderToStaticMarkup(React
     T(s, b, { x: x + 0.25, y: 4.1, w: sw - 0.5, h: 0.9, fontSize: 15 });
     if (i < 2) s.addShape(pres.shapes.RIGHT_ARROW, { x: x + sw + 0.15, y: 4.12, w: 0.4, h: 0.3, fill: { color: GREY }, line: { color: GREY } }); });
   card(s, M, 5.4, W, 0.6, INK);
-  T(s, 'In the browser · no AI calls in a session · private, nearly free per pupil', { x: M + 0.25, y: 5.52, w: W - 0.5, h: 0.4, fontSize: 16, color: PAPER });
+  T(s, 'AI reads the problem once, to find where to start · then no AI calls: in the browser, private, nearly free per pupil', { x: M + 0.25, y: 5.52, w: W - 0.5, h: 0.4, fontSize: 16, color: PAPER });
   s.addNotes(notes('how'));
 
   // 6 proof
@@ -124,7 +124,7 @@ const icon = async (Comp, color) => { const svg = RDS.renderToStaticMarkup(React
   const rows = [['Time', 'Block', 'On screen', 'Key line'],
     ['0:00–0:05', 'Cover', 'Slide 1', '“Quick maths test. You have ten seconds.”'], ['0:05–0:35', 'Pupil 1: language', 'App', 'Can’t read it, own language, “it’s the language”'],
     ['0:35–1:00', 'The real case', 'Slide 3', 'The Bridge: wordy maths, 0.72 vs 0.44'], ['1:00–1:30', 'Pupil 2: maths', 'App', 'Gap in adding fractions, where to start'],
-    ['1:30–1:55', 'How it works', 'Slide 5', 'A pair of hypotheses; ask, update, stop at 90%'], ['1:55–2:15', 'How we tested it', 'Slide 6', 'As accurate as 32 questions, with a third of them'],
+    ['1:30–1:55', 'How it works', 'Slide 5', 'A pair of hypotheses; ask, update, stop at 90%; AI only reads the problem'], ['1:55–2:15', 'How we tested it', 'Slide 6', 'As accurate as 32 questions, with a third of them'],
     ['2:15–2:45', 'Impact', 'Slide 7', 'Week one at The Bridge; Haiti'], ['2:45–3:00', 'Close', 'Slide 8', 'Tagline, next steps, ask for an intro'], ['3:00–5:00', 'Q&A', 'Slide 8', 'Owners in this slide’s notes']];
   s.addTable(rows.map((r, i) => r.map(c => ({ text: c, options: i === 0 ? { bold: true, fill: { color: CARD } } : {} }))), { x: M, y: 1.85, w: W, colW: [1.6, 2.4, 1.6, W - 5.6], fontFace: B, fontSize: 12, color: INK, border: { type: 'solid', pt: 0.5, color: 'D8D2C6' } });
   s.addNotes(notes('run-of-show'));

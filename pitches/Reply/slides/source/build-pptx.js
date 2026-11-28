@@ -103,7 +103,7 @@ const sw = (W - 2 * 0.7) / 3;
   T(s, b, { x: x + 0.25, y: 4.1, w: sw - 0.5, h: 0.9, fontSize: 15 });
   if (i < 2) arrow(s, x + sw + 0.15, 4.12);
 });
-band(s, 5.4, 0.95, 'AI works before the session, not during it: it drafts and translates the questions, code checks them, people review them. The diagnosis makes no language-model calls.', 15);
+band(s, 5.4, 0.95, 'AI works around the diagnosis, not inside it: it reads the problem you type, once, to find where to start, and it translates the questions. Code checks every output. The diagnosis makes no language-model calls.', 15);
 s.addNotes(notes('how'));
 
 // 6 · why a normal test can't
@@ -129,7 +129,7 @@ s = pres.addSlide(); s.background = { color: BLUE };
 eyebrow(s, 'Edurism', PAPER);
 T(s, 'Is it the maths, or the language? Edurism finds out in about ten questions.', { x: M, y: 0.95, w: 9.3, h: 1.4, fontFace: H, bold: true, fontSize: 32, color: PAPER });
 const ccw = (9.3 - 0.56) / 3;
-[['Who it’s for', 'Any language\nOn your phone\nNo account, no data stored'], ['Not yet', 'Students weak in both languages\nTwo gaps at once'], ['Not only maths', 'Any skill with prerequisites: a failed deployment can be Docker, networking — or the English in the docs']].forEach(([h, b], i) => {
+[['Who it’s for', 'Any exercise on the map\nAny language, on your phone\nNo account, no data stored'], ['Not yet', 'Students weak in both languages\nTwo gaps at once\nTopics off the map: it says so'], ['Not only maths', 'Any skill with prerequisites: a failed deployment can be Docker, networking — or the English in the docs']].forEach(([h, b], i) => {
   const x = M + i * (ccw + 0.28);
   s.addShape(pres.shapes.RECTANGLE, { x, y: 2.62, w: ccw, h: 0.03, fill: { color: PAPER }, line: { color: PAPER } });
   T(s, h, { x, y: 2.78, w: ccw, h: 0.4, fontFace: H, bold: true, fontSize: 18, color: PAPER });
@@ -207,23 +207,24 @@ s.addNotes(notes('backup-benchmark'));
 s = pres.addSlide(); s.background = { color: PAPER };
 eyebrow(s, 'Backup · Lean AI', BLUET); title(s, 'AI where it’s needed, and nowhere else');
 table(s, [['Task', 'Done by', 'Why'],
-  ['Draft the map of concepts', 'A language model drafts it; a person reviews it', 'Slow by hand; a wrong map means a wrong diagnosis'],
-  ['Write the questions', 'A language model, as structured output; code checks every answer', 'Many short questions; the answer must be exact'],
+  ['Draft the map of concepts', 'Our team, by hand (for a new course, a language model drafts it and a person reviews it)', 'A wrong map means a wrong diagnosis'],
+  ['Write the questions', 'Our team [confirm after the content freeze]; code checks every answer', 'The answer must be exact'],
   ['Translate a question', 'A language model, once per question and language; checked, then cached', 'Any language, paid for once'],
+  ['Read the problem you type', 'A language model, once per session; code checks it picks an exercise we have', 'Any wording, any language; says so when it finds no topic'],
   ['Choose the next question', 'The probability engine, no language model', 'Exact, explainable, instant, offline'],
   ['Check an answer', 'Code: an exact number match', 'No model needed']],
-  { right: [], opts: { y: 1.8, w: W, colW: [W * 0.26, W * 0.40, W * 0.34], fontSize: 13 } }, [], [4, 5]);
-band(s, 5.0, 0.95, 'Against a language model doing the diagnosis, on the same simulated students: accuracy [—] · model calls [—] · tokens [—] · time [—] · cost per diagnosis [—]. Edurism: 0 model calls per diagnosis.', 15);
-source(s, 'Lower cost alone isn’t proof of lower environmental impact: we report calls and tokens as proxies. Numbers: backend/benchmark/results/comparison.md [to fill].', 6.75);
+  { right: [], opts: { y: 1.7, w: W, colW: [W * 0.26, W * 0.40, W * 0.34], fontSize: 12 } }, [], [5, 6]);
+band(s, 5.2, 0.85, 'A language model choosing the questions itself, on the same 20 simulated students: full diagnosis right 40%, Edurism 75% · 10.8 model calls vs 0 · 13.7 s vs 12 ms · USD 0.0017 vs 0 per diagnosis.', 15);
+source(s, 'Claude Haiku 5.5 on Amazon Bedrock, n = 20 (wide intervals), prices checked 28 Nov 2026 · backend/benchmark/results/comparison.md · lower cost alone isn’t proof of lower environmental impact: calls and tokens are proxies.', 6.75);
 s.addNotes(notes('backup-lean-ai'));
 
 // 13 · B6 architecture
 s = pres.addSlide(); s.background = { color: PAPER };
 eyebrow(s, 'Backup · Architecture and data', BLUET); title(s, 'How it’s built');
 const bw = (W - 3 * 0.7) / 4;
-[['In the browser', 'React app, the diagnosis engine (TypeScript) and the questions. Works offline once loaded.', BLUE],
- ['API', 'FastAPI on AWS Lambda. Only needed for a language that isn’t prepared yet.', null],
- ['Amazon Bedrock', 'In the Frankfurt region. Translates a question once; code checks it.', ORANGE],
+[['In the browser', 'React app, the diagnosis engine (TypeScript) and the questions. The diagnosis needs no server.', BLUE],
+ ['API', 'FastAPI on AWS Lambda. Reads a typed problem once (POST /intake), and translates new languages.', null],
+ ['Amazon Bedrock', 'EU inference profile, called from Ireland. Reads an exercise once; translates a question once; code checks both.', ORANGE],
  ['DynamoDB', 'Stores each checked translation, so it’s paid for once.', null]].forEach(([h, b, c], i) => {
   const x = M + i * (bw + 0.7); card(s, x, 1.95, bw, 2.2);
   if (c) s.addShape(pres.shapes.RECTANGLE, { x, y: 1.95, w: bw, h: 0.07, fill: { color: c }, line: { color: c } });
@@ -231,19 +232,19 @@ const bw = (W - 3 * 0.7) / 4;
   T(s, b, { x: x + 0.2, y: 2.95, w: bw - 0.4, h: 1.1, fontSize: 13 });
   if (i < 3) arrow(s, x + bw + 0.15, 2.9);
 });
-band(s, 4.5, 0.8, 'No accounts · no names · the session stays in the browser · logs never contain answers · only question text goes to the model');
-source(s, 'Hosting: AWS Amplify · a Python reference engine with a parity test against the TypeScript one · [confirm with the devs what is deployed]', 6.85);
+band(s, 4.5, 0.8, 'No accounts · no names · answers never leave the browser · only the typed problem and question text go to the model');
+source(s, 'Hosting: S3 + CloudFront · API: Lambda + HTTP API in eu-west-1 · a Python reference engine with a parity test against the TypeScript one', 6.85);
 s.addNotes(notes('backup-architecture'));
 
 // 14 · run of show
 s = pres.addSlide(); s.background = { color: PAPER };
 eyebrow(s, 'Team only · not presented', BLUET); title(s, 'Run of show');
 table(s, [['Time', 'Block', 'On screen', 'Key line'],
-  ['0:00–0:22', 'Your story', 'Slide 1', '“Is it the maths, or the English?”'],
+  ['0:00–0:17', 'Your story', 'Slide 1', '“Is it the maths, or the English?”'],
   ['0:22–0:50', 'The problem is real', 'Slide 2', '45% · same test, 10–15% lower · language is a critical point'],
   ['0:50–1:22', 'Student 1: language', 'Slide 3, video 1', 'Wrong in English, right in Spanish: “it’s the English”'],
   ['1:22–1:37', 'Student 2: maths', 'Slide 4, video 2', 'Wrong in both: adding fractions, the way back'],
-  ['1:37–2:00', 'How it decides', 'Slide 5', 'It never answers, it asks; AI before, not during'],
+  ['1:37–2:00', 'How it decides', 'Slide 5', 'It never answers, it asks; AI around, not inside'],
   ['2:00–2:15', 'Why a normal test can’t', 'Slide 6', 'About 1 in 7 vs none, with a third of the questions'],
   ['2:15–2:45', 'Close', 'Slide 7', 'Who it’s for · not yet · not only maths · the line'],
   ['2:45–3:00', 'Buffer', 'Slide 7', 'The clock turns orange at 2:30'],

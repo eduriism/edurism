@@ -3,16 +3,16 @@
 A speech of about 370 words over two silent demo videos. The times are targets: rehearse until it runs 2:45–2:55. The clock turns orange at 2:30: be on slide 7 by then.
 
 **Cues:** `[SLIDE n]` = show slide n · `[VIDEO n]` = a demo video plays on that slide while you talk · text in square brackets is an action or a placeholder, not words.
-**Placeholders:** `[Name]`, `[course]`, `[your example]` come from the presenter; `[Four]`, `[94%]` come from the video: say what it shows.
+**Placeholders:** `[Name]`, `[course]`, `[your example]` come from the presenter. The demo numbers (eleven questions, 92%; eight questions, 95%) come from the engine the app ships, run on the scripted answers in `demo-videos.md`: if the recorded video shows others, say what it shows.
 **Sources** for every fact: `edurism_reply_sources.md` (IDs in the notes below). The same text is in the slides' speaker notes.
 
 ---
 
-## 0:00–0:22 · Your story · `[SLIDE 1]`
+## 0:00–0:17 · Your story · `[SLIDE 1]`
 
-“I'm [Name], an Erasmus student from Spain, studying [course] at TUM. Sometimes maths is harder for me here, in English, than at home in Spanish. [Your example: one sentence, the exercise or the word that tripped you up.] When I get an exercise wrong, I can't tell: is it the maths, or the English? And in a lecture with over a thousand students, nobody else can tell either.”
+“I'm Daniel, an Erasmus student from Spain. In differential geometry at TUM, I met the word ‘chart’. I was sure it was a new idea; it took me days. It was a *carta* — something I already knew in Spanish. And not even I could tell: was it the maths, or the English?”
 
-*Source: U4. Keep the example true and small: one course, one moment.*
+*True story, kept small: one course, one word. Pause after “it took me days”; say “carta” in Spanish. The 1,000+ students (U4) are on slide 2's card.*
 
 `[SLIDE 2]`
 
@@ -26,17 +26,21 @@ A speech of about 370 words over two silent demo videos. The times are targets: 
 
 ## 0:50–1:22 · Student 1, the language case · `[SLIDE 3 · VIDEO 1]`
 
-`[Start video 1: the exercise in English.]`
+`[Start video 1: the exercise pasted in English, with the student's wrong answer.]`
 
-“A student like me: wrong in English.”
+“A student like me pastes in an exercise: wrong in English.”
 
-`[Video: the same question in Spanish.]`
+`[Video: the first questions, in Spanish, all right.]`
 
-“Instead of just marking it, Edurism asks the same maths in Spanish. Right.”
+“In Spanish: right, right, right.”
 
-`[Video: the next questions, the verdict and the words.]`
+`[Video: an English question that starts “Suppose…”, wrong; the same question in Spanish, right.]`
 
-“[Four] questions later, [94%] sure: it's the English, not the maths — and here are the words to work on, before trying again in English.”
+“In English: wrong. The same question in Spanish: right.”
+
+`[Video: the verdict and the word.]`
+
+“Eleven questions later, 92% sure: it's the English, not the maths — and here's the word to work on, before trying again in English.”
 
 `[SLIDE 4]`
 
@@ -44,13 +48,13 @@ A speech of about 370 words over two silent demo videos. The times are targets: 
 
 `[Start video 2.]`
 
-“Sometimes it is the maths. Wrong in English — and wrong in Spanish. So it's not the language. The gap is adding fractions — and here's the way back.”
+“Sometimes it is the maths. Wrong in English — and the fractions are wrong in Spanish too. So it's not the language. The gap is adding fractions — and here's the way back.”
 
 `[SLIDE 5]`
 
 ## 1:37–2:00 · How it decides · `[SLIDE 5]`
 
-“How does it decide? It never gives answers; it asks. Each answer updates the odds of where the knowledge broke and whether language is in the way, and the next question is the one that rules out the most. AI writes and translates the questions beforehand, checked in code. The diagnosis itself makes no calls to a language model.”
+“How does it decide? It never gives answers; it asks. Each answer updates the odds of where the knowledge broke and whether language is in the way, and the next question is the one that rules out the most. AI reads your exercise once to find where to start, and translates the questions — all checked in code. The diagnosis itself makes no calls to a language model.”
 
 `[SLIDE 6]`
 
@@ -64,7 +68,7 @@ A speech of about 370 words over two silent demo videos. The times are targets: 
 
 ## 2:15–2:45 · Close · `[SLIDE 7]`
 
-“It works in any language, on your phone, with no account — not yet for students weak in both languages. And it isn't only maths: a failed deployment could be Docker, networking, or the English in the docs. Next: a pilot in a TUM maths prep course. Is it the maths, or the language? Edurism finds out in about ten questions. Thank you.”
+“Paste any exercise, in any language, on your phone, with no account — not yet for students weak in both languages. And it isn't only maths: a failed deployment could be Docker, networking, or the English in the docs. Next: a pilot in a TUM maths prep course. Is it the maths, or the language? Edurism finds out in about ten questions. Thank you.”
 
 `[Stay on slide 7 for questions: the jury can scan the QR. Backup slides 8–13 if asked → qa.md]`
 
@@ -85,10 +89,10 @@ A speech of about 370 words over two silent demo videos. The times are targets: 
 
 ## Cue cards (keywords only)
 
-1. **Story:** Erasmus, Spain, [course] · harder in English · [example] · maths or English? · a thousand students
+1. **Story:** Daniel, Erasmus, Spain · differential geometry · ‘chart’ · sure it was new · days · a carta, already knew it · not even I could tell: maths or English?
 2. **Problem:** here for a year · 45% · same test, two languages, 10–15% · 4,500 students: language, first semesters
-3. **Student 1:** like me · wrong in English · same maths in Spanish · right · [Four], [94%] · the words
-4. **Student 2:** sometimes it is the maths · wrong in both · adding fractions · way back
-5. **How:** never answers, asks · odds · rules out the most · AI before · no model calls
+3. **Student 1:** like me · pastes it, wrong in English · Spanish: right · “Suppose…” wrong, same in Spanish right · eleven, 92% · the word
+4. **Student 2:** sometimes it is the maths · wrong in English, fractions wrong in Spanish too · adding fractions · way back
+5. **How:** never answers, asks · odds · rules out the most · AI reads your exercise once, translates · no model calls
 6. **Test:** fixed test, 32 · one in seven · none · a third
-7. **Close:** any language, phone, no account · not yet: both weak · deployment · pilot · the line · thank you
+7. **Close:** any exercise, any language, phone, no account · not yet: both weak · deployment · pilot · the line · thank you

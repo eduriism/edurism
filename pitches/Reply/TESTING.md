@@ -6,48 +6,56 @@
 
 ---
 
-## Protocol (5 minutes per person)
+## Protocol (5–7 minutes per person)
 
 **Who:** teammates are enough (Reply asks for “teammate playtesting or a short test with other users”): each tries the flows they didn't build. Anyone else nearby who has 5 minutes is a bonus.
 Ask before writing down what they say. Use first names only, or none. No personal data in this file.
+**Build:** the deployed URL with `/start` and `/intake` live, in a private window. Don't explain the app first: say only “type or paste an exercise you got wrong and follow the screens”.
 
 **Task A: the language moment (2 min)**
-- Class language: Turkish, or any language the tester can't read.
-- "Language you think in": their own.
+- Class language: Turkish, or any language the tester can't read. “Language you think in”: their own.
+- Paste a word problem in that class language (e.g. the Turkish garden exercise in `../IMC/demo-videos.md`) and type any answer.
 - They answer honestly.
-- Expected outcome: "it's the language".
+- Expected outcome: “it's the language”, with the words.
+- Watch: do they understand what the paste screen wants? Do they notice that some questions come in their own language?
 
-**Task B: play Leo (2 min)**
-- Class language: German. Language you think in: English.
+**Task B: play the fractions student (2 min)**
+- Class language: English. Language you think in: their own (Spanish if they read it).
+- Paste the derivative exercise from `demo-videos.md`, answer `2/13`.
 - They answer honestly, with one exception: when a sum of fractions appears, they add the tops and the bottoms (1/3 + 1/4 = 2/7).
-- Expected outcome: root "adding fractions", the repair path, then the retry.
+- Expected outcome: root “adding fractions”, the repair path, then the retry.
 
-**Task C, optional: be yourself**
-- Class language: German. Language you think in: their own.
-- They answer honestly.
-- Expected outcome: probably "no gap found".
+**Task C: their own exercise (1–2 min)**
+- They paste a real exercise they once got wrong, any topic, any language.
+- Expected outcome: a diagnosis if it's on the map (fractions to derivatives), or the “not covered yet” screen.
+- Watch: was the topic placed right? If not covered, did the screen feel honest or disappointing? Write down the topic either way: it tells us what to add next.
+
+**Task D, optional: be yourself**
+- Class language: English or German. Language you think in: their own. They answer honestly.
+- Expected outcome: probably “no gap found”.
 
 **Afterwards, ask three questions (1 min):**
 1. Did the result match what you'd expect? (yes / partly / no)
 2. Which question or word confused you?
-3. Would you use this before an exercise sheet or an exam? Why, or why not?
+3. Was it clear what to paste, and did Edurism place your exercise where you expected?
+4. Would you use this before an exercise sheet or an exam? Why, or why not?
 
-**The observer writes down:** time to the result, number of questions, where they hesitated, any bug, and a screenshot of the result screen (save it in `docs/testing/`).
+**The observer writes down:** time to the result, number of questions, where they hesitated, any bug, the topic placed by Edurism (or “not covered”), and a screenshot of the result screen (save it in `docs/testing/`).
 
 ---
 
 ## Results
 
-| # | Tester (first language · studies) | Task | Outcome shown | Matched what they expected? | Questions | Time | What confused them | Would they use it? | Bugs / notes |
-|---|---|---|---|---|---|---|---|---|---|
-| 1 | | | | | | | | | |
-| 2 | | | | | | | | | |
-| 3 | | | | | | | | | |
-| 4 | | | | | | | | | |
-| 5 | | | | | | | | | |
-| 6 | | | | | | | | | |
-| 7 | | | | | | | | | |
-| 8 | | | | | | | | | |
+| # | Tester (first language · studies) | Task | Topic placed (or not covered) | Outcome shown | Matched what they expected? | Questions | Time | What confused them | Would they use it? | Bugs / notes |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | | | | | | | | | | |
+| 2 | | | | | | | | | | |
+| 3 | | | | | | | | | | |
+| 4 | | | | | | | | | | |
+| 5 | | | | | | | | | | |
+| 6 | | | | | | | | | | |
+| 7 | | | | | | | | | | |
+| 8 | | | | | | | | | | |
 
 ## Quotes (with permission)
 
@@ -114,5 +122,6 @@ Fill this in after the last test. Only real numbers.
 - We tested with **[N]** people; **[k]** of [N] got the outcome we expected.
 - **[m]** of [N] said they would use it before an exercise sheet or an exam.
 - Poll: **[k] of [N]** international TUM students have lost marks in maths because of the wording; **[m]** of them couldn’t tell at the time.
+- Edurism placed **[p] of [q]** pasted exercises on the topic the tester expected; **[r]** got “not covered yet” (topics: …).
 - The main thing we changed after testing: …
 - **Limits:** the testers were hackathon participants, not first-semester students who are struggling, and task B uses a scripted persona.

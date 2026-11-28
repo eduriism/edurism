@@ -7,7 +7,7 @@
 <tr><td>0:05–0:35</td><td>Pupil 1: language</td><td>Slide 2, video 1</td><td>Can’t read it, own language, “it’s the language”</td></tr>
 <tr><td>0:35–1:00</td><td>The real case</td><td>Slide 3</td><td>The Bridge: wordy maths, 0.72 vs 0.44</td></tr>
 <tr><td>1:00–1:30</td><td>Pupil 2: maths</td><td>Slide 4, video 2</td><td>Gap in adding fractions, where to start</td></tr>
-<tr><td>1:30–1:55</td><td>How it works</td><td>Slide 5</td><td>A pair of hypotheses; ask, update, stop at 90%</td></tr>
+<tr><td>1:30–1:55</td><td>How it works</td><td>Slide 5</td><td>A pair of hypotheses; ask, update, stop at 90%; AI only reads the problem</td></tr>
 <tr><td>1:55–2:15</td><td>How we tested it</td><td>Slide 6</td><td>As accurate as 32 questions, with a third of them</td></tr>
 <tr><td>2:15–2:45</td><td>Impact</td><td>Slide 7</td><td>Week one at The Bridge; Haiti</td></tr>
 <tr><td>2:45–3:00</td><td>Close</td><td>Slide 8</td><td>Tagline, next steps, ask for an intro</td></tr>
@@ -19,8 +19,8 @@ Demos are two silent videos on slides 2 and 4 (demo-videos.md); the presenter ta
 
 Q&A owners
 Presenter: Have you talked to The Bridge? · What if the pupil only speaks Dutch? · Would it work in Haiti now? · Isn’t 0.44 vs 0.72 just harder word problems? · What about Weekendschool?
-Dev: How do you know it’s right? · Why not an LLM? · Where does the map of concepts come from? · What data do you keep on minors? · What does it cost and how does it scale? · What’s real and what’s simulated?
+Dev: How do you know it’s right? · Why not an LLM? · Where does the map of concepts come from? · What data do you keep on minors? · What does it cost and how does it scale? · What’s real and what’s simulated? · What if a topic isn’t there? · So where is the AI?
 Short answers to the presenter’s questions: edurism_imc_sources.md, section 6.
 
-To check with the devs before the pitch: languages of the demo route; both pupils fixed by the seed; result screen readable on a projector; a tutor view or not; a Pupil 2 route with a 1F-level target; benchmark numbers from the app’s engine; what the app stores and whether it works offline.</aside>
+To check with the devs before the pitch: typing a problem on /start works on the deployed URL (POST /intake live, VITE_INTAKE_ENABLED=1 in the build); both videos fixed by the demo seed and the scripted answers in demo-videos.md; the repair path for Pupil 2 stops at adding fractions (no quotient rule); result screen readable on a projector; benchmark numbers from the app’s engine; what still works without the network.</aside>
 </section>

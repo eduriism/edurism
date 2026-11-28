@@ -10,6 +10,9 @@ Each answer is 15–20 seconds: answer, one fact, stop. Source IDs refer to `edu
 “TUM doesn't publish it, and its own analysis found no systematic difference in master's programmes. So we're not selling a dropout fix. We fix one specific mistake: reading a language problem as a maths problem.”
 *Backing: U9, U11. Only if pressed: across Germany, 16% vs 13% within the first three semesters (U10). Never 41% vs 28% as today's figure.*
 
+### 1b. Wouldn't a dictionary have fixed your ‘chart’ problem?
+“Only if I'd known the word was the problem — and I didn't. I thought the idea was new. That's the point: one question in Spanish would have shown me it was the language.”
+
 ### 2. Isn't this just ALEKS, or any adaptive test?
 “Adaptive diagnosis exists — ALEKS proves it works. What we found no product doing is telling you whether you failed because of the maths or the language. A paper this year says no system separates them; the one research demo since reads the student's words. We ask the same maths in two languages.”
 *Backing: N1, N2, N3. Say “we found no product that does”, not “ALEKS can't”.*
@@ -31,8 +34,8 @@ Each answer is 15–20 seconds: answer, one fact, stop. Source IDs refer to `edu
 *Backing: U8. Reply's brief suggests a “readiness check” itself. No contact with the Vorkurs: it's a proposal.*
 
 ### 7. Who owns the data? What if it's down the night before an exam?
-“There's no data to own: no account, no name, the diagnosis runs in the browser. It doesn't need our server, and once loaded it works offline.”
-*[Confirm offline and storage with the devs before saying it.]*
+“There's no data to own: no account, no name, and your answers never leave the browser. The problem you type is read once to find where to start, and never logged. If our server is down the night before an exam, the example exercises still work; only typing a new problem needs it.”
+*[Confirm with the devs that /intake never logs the text, and what works without the network, before saying it.]*
 
 ### 8. Who does it leave out?
 “Students weak in both languages: then the check can't separate anything. Two gaps at once: it finds one per run. Topics outside the map. And we don't model dyscalculia or anxiety.”
@@ -54,20 +57,31 @@ Each answer is 15–20 seconds: answer, one fact, stop. Source IDs refer to `edu
 Backup B1–B3: hypotheses × Bayes; the answer model; expected information gain, from which both the halving of the map and the language check follow.
 
 ### 13. Where's the AI? Isn't it just Bayes?
-“Choosing the question is probabilistic AI: it plans under uncertainty and can explain every step. We use a language model where it's needed — writing and translating questions, checked in code — and we measured a language model doing the whole diagnosis: [A7 numbers].”
+“Choosing the question is probabilistic AI: it plans under uncertainty and can explain every step. We use a language model where it's needed — reading the problem you type, once, and translating questions, all checked in code. And we measured a language model choosing the questions itself: on the same 20 simulated students it got 40% of diagnoses fully right, we got 75%, and it needed about 11 calls and 14 seconds per diagnosis.”
 *Backup B5.*
 
 ### 14. What if a translation is wrong?
-“Every translation is checked in code: same numbers, same key terms, same answer. The prepared languages are reviewed by people; anything else is labelled ‘auto-translated’. A bad translation would push towards ‘language’, which is exactly why we review.”
+“Every translation is checked in code: same numbers, same key terms, same answer, and machine-made text is labelled. A bad translation would push towards ‘language’, so before a pilot native speakers review the languages we use.”
+*Today nothing is human-reviewed (`translation_status: machine`). Don't say “reviewed by people” unless someone has done it.*
 
 ### 15. Would it work for another course, or for programming?
 “The engine only needs a map of prerequisites and short questions with checkable answers. A language model drafts the map from a syllabus and a lecturer reviews it. We haven't built a programming map yet.”
 
 ### 16. What does it cost? Does it scale?
-“Almost nothing per diagnosis: it runs on the student's device. Cost grows with the question bank — each question is translated once and cached — not with the number of students.”
+“Almost nothing per diagnosis: it runs on the student's device. Per session there's one small call to read your problem; each question is translated once and cached. So cost grows with the question bank, not with the number of students.”
 
-### 17. Why Bedrock in Frankfurt?
-“An EU region, and only question text ever goes to the model, never a student's answer.” *Backup B6.*
+### 17. Why Bedrock? Where does the data go?
+“Amazon Bedrock through its EU inference profile, called from Ireland. Only the problem you type and our question text go to the model, never a student's answer.” *Backup B6.*
 
 ### 18. What's real and what's simulated?
-“Real: the app, the engine and the diagnoses you saw. The students in the videos are scripted personas with a fixed seed, so the demo is repeatable. The benchmark students are simulated.”
+“Real: the app, the step that reads your problem, the engine and the diagnoses you saw. The students in the videos are scripted personas with a fixed seed, so the demo is repeatable. The benchmark students are simulated.”
+
+### 18b. Where do the questions come from?
+“Each concept has a few short questions with one exact answer, in several languages. They target errors that research has documented [Q…], and code checks every answer and translation before it reaches the app.”
+*[Fill from section Q of `edurism_reply_sources.md` when the papers arrive; until then, drop the research clause.]*
+
+### 19. What if my exercise isn't covered?
+“Then Edurism says it couldn't find a topic it covers, and offers the examples. It never makes up questions on the spot: every question in a diagnosis comes from our checked bank. Today the map runs from fractions to derivatives: 21 concepts, 68 questions.”
+
+### 20. So the AI picks the questions?
+“No. The language model only reads your problem and picks the exercise to start from. From there, the engine picks every question and decides when it's sure. We tried letting a language model pick the questions: it was less accurate, slower and dearer (B5).”

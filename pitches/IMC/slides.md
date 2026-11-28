@@ -46,7 +46,7 @@ The editable deck is the Slides artifact “Edurism — IMC pitch” (link in `R
 - Title: **How Edurism decides**
 - Pair of hypotheses: **Where did it break?** A concept on the map of prerequisites — or nowhere. **×** **Is language in the way?** Yes or no: the same maths, asked in the pupil’s own language.
 - Three steps with arrows: **1 · Ask** the question expected to tell us the most → **2 · Update** the odds of every pair, allowing for slips and lucky guesses → **3 · Stop** at 90% sure, or after 12 questions
-- Band: In the browser · no AI calls in a session · private, nearly free per pupil
+- Band: AI reads the problem once, to find where to start · then no AI calls: in the browser, private, nearly free per pupil
 
 ### 6 · How we tested it (paper)
 - Eyebrow: HOW WE KNOW IT WORKS

@@ -14,7 +14,7 @@ Sources: `../edurism_reply_sources.md` (U3, U4, U6, U8, L1, L2).
 
 ## A real moment
 
-An Erasmus student at TUM, in [course], taught in English, gets an exercise wrong that they would solve in Spanish. [The presenter's real example.] They can't tell whether it's the maths or the English, and in a lecture of a thousand students nobody else can either.
+An Erasmus student from Spain, in differential geometry at TUM, taught in English, meets the word “chart” in a definition. He is sure it is a new idea and spends days rebuilding the intuition, until he realises it is a *carta*, a concept he already knew in Spanish. The maths was never the problem, but not even he could tell it was the language, and in lectures of over a thousand students nobody else can tell either. (A true story, from our presenter.)
 
 ## Target learner and users
 
@@ -28,7 +28,7 @@ Find, in about ten questions, the earliest concept where the student's knowledge
 ## The learning interaction
 
 Challenge → action → feedback → reflection → progress:
-1. **Challenge:** the exercise the student failed.
+1. **Challenge:** the exercise the student failed, typed or pasted on the start screen in any language. Edurism picks where on the map to start, or says honestly that it found no topic it covers.
 2. **Action:** the student answers short questions (numbers or fractions), one at a time. Some come again in their own language.
 3. **Reflection:** before the result, the student guesses where they think it broke.
 4. **Feedback:** the map of concepts lights up: the root gap, or “it's the language”, with the words that blocked them and their translation.
@@ -39,8 +39,9 @@ Two different learner paths, same exercise: wrong in English but right in Spanis
 ## Role of the AI
 
 - **During a diagnosis, a probabilistic engine** keeps every explanation — where it broke × language yes/no — and updates them after each answer with Bayes' rule, allowing for slips and lucky guesses. It picks the question expected to rule out the most (expected information gain), which is where “the same question in your language” comes from, and stops at 90% confidence or 12 questions. It never gives answers: the student does all the thinking.
-- **Before any session, a language model** drafts the concept map and the questions, and translates them into any language, as structured output. Code checks every version (same numbers, same answer, schema), people review the prepared languages, and results are cached.
-- **What AI changes:** a fixed test needs all its questions and still labels about one in seven language-only students “bad at maths” in our simulation; a rule-based walk back down the map gets the diagnosis right 39% of the time. Edurism: 82% in about 10.6 questions, and no language-only student labelled “bad at maths”.
+- **Once, at the start of a session, a language model** reads the problem the student typed and picks the starting exercise (one we have, checked in code), or says it found no topic. It never picks the questions: the engine does.
+- **Before any session, a language model** translates the questions into any language, as structured output. Code checks every version (same numbers, same answer, schema) and results are cached. [After the content freeze: who wrote the questions, and which sources the new topics use.]
+- **What AI changes:** a fixed test needs all its questions and still labels about one in seven language-only students “bad at maths” in our simulation; a rule-based walk back down the map gets the diagnosis right 39% of the time. Edurism: 82% in about 10.6 questions, and no language-only student labelled “bad at maths”. A language model choosing the questions itself got 40% of diagnoses fully right against our engine's 75%, on the same 20 simulated students (`LEAN_AI.md`).
 
 ## Support, not substitution
 
@@ -48,8 +49,8 @@ Edurism never answers a question for the student. It asks. The student solves ev
 
 ## Who's in, who's out
 
-- **In:** any language (prepared languages reviewed by people; others auto-translated and labelled), on a phone, no account, no personal data stored, works offline once loaded [confirm].
-- **Not yet:** students weak in both languages (the check can't separate them); two gaps at once (one per run); topics outside the map; dyscalculia, anxiety and visual impairment are not modelled.
+- **In:** any exercise on the map (fractions to derivatives today), in any language (four prepared; others auto-translated and labelled), on a phone, no account, no personal data stored. If the server is down, the built-in examples still work.
+- **Not yet:** students weak in both languages (the check can't separate them); two gaps at once (one per run); topics outside the map (Edurism says so instead of improvising); dyscalculia, anxiety and visual impairment are not modelled.
 
 ## How we'll know it works
 

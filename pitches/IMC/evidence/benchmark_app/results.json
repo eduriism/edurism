@@ -1,0 +1,139 @@
+{
+  "meta": {
+    "content": "/home/daniel/Hackaton/edurism/content/content.json",
+    "content_version": "1.0",
+    "concepts_in_map": 16,
+    "questions_in_bank": 68,
+    "entry": "entry_derivative",
+    "think_lang": "en",
+    "class_lang": "de",
+    "n": 1000,
+    "seed": 2026
+  },
+  "main": {
+    "edurism": {
+      "label": "Edurism (the app's engine)",
+      "full_diagnosis_correct": 85.9,
+      "root_correct": 93.1,
+      "language_correct": 90.3,
+      "questions_mean": 10.1,
+      "questions_p90": 12,
+      "language_only_learners": 13,
+      "false_math_diagnosis": 15.4
+    },
+    "no_language": {
+      "label": "Gap finder without language check",
+      "full_diagnosis_correct": 60.5,
+      "root_correct": 65.8,
+      "language_correct": 65.4,
+      "questions_mean": 8.1,
+      "questions_p90": 12,
+      "language_only_learners": 13,
+      "false_math_diagnosis": 100.0
+    },
+    "ask_all": {
+      "label": "Ask everything (2 per concept)",
+      "full_diagnosis_correct": 80.8,
+      "root_correct": 83.8,
+      "language_correct": 96.8,
+      "questions_mean": 32,
+      "questions_p90": 32,
+      "language_only_learners": 13,
+      "false_math_diagnosis": 46.2
+    },
+    "walk_back": {
+      "label": "Naive walk-back",
+      "full_diagnosis_correct": 44.4,
+      "root_correct": 48.9,
+      "language_correct": 65.4,
+      "questions_mean": 8.0,
+      "questions_p90": 10,
+      "language_only_learners": 13,
+      "false_math_diagnosis": 100.0
+    }
+  },
+  "stress": {
+    "edurism": {
+      "label": "Edurism (the app's engine)",
+      "full_diagnosis_correct": 75.2,
+      "root_correct": 90.7,
+      "language_correct": 81.8,
+      "questions_mean": 10.5,
+      "questions_p90": 12,
+      "language_only_learners": 16,
+      "false_math_diagnosis": 12.5
+    },
+    "no_language": {
+      "label": "Gap finder without language check",
+      "full_diagnosis_correct": 61.6,
+      "root_correct": 67.2,
+      "language_correct": 68.6,
+      "questions_mean": 8.3,
+      "questions_p90": 12,
+      "language_only_learners": 16,
+      "false_math_diagnosis": 100.0
+    },
+    "ask_all": {
+      "label": "Ask everything (2 per concept)",
+      "full_diagnosis_correct": 78.1,
+      "root_correct": 84.2,
+      "language_correct": 92.5,
+      "questions_mean": 32,
+      "questions_p90": 32,
+      "language_only_learners": 16,
+      "false_math_diagnosis": 18.8
+    },
+    "walk_back": {
+      "label": "Naive walk-back",
+      "full_diagnosis_correct": 48.5,
+      "root_correct": 53.0,
+      "language_correct": 68.6,
+      "questions_mean": 8.2,
+      "questions_p90": 10,
+      "language_only_learners": 16,
+      "false_math_diagnosis": 100.0
+    }
+  },
+  "language_only": {
+    "edurism": {
+      "label": "Edurism (the app's engine)",
+      "full_diagnosis_correct": 81.8,
+      "root_correct": 89.9,
+      "language_correct": 89.6,
+      "questions_mean": 9.4,
+      "questions_p90": 12,
+      "language_only_learners": 1000,
+      "false_math_diagnosis": 10.1
+    },
+    "no_language": {
+      "label": "Gap finder without language check",
+      "full_diagnosis_correct": 0.0,
+      "root_correct": 1.6,
+      "language_correct": 0.0,
+      "questions_mean": 8.5,
+      "questions_p90": 12,
+      "language_only_learners": 1000,
+      "false_math_diagnosis": 98.4
+    },
+    "ask_all": {
+      "label": "Ask everything (2 per concept)",
+      "full_diagnosis_correct": 74.6,
+      "root_correct": 75.5,
+      "language_correct": 98.5,
+      "questions_mean": 32,
+      "questions_p90": 32,
+      "language_only_learners": 1000,
+      "false_math_diagnosis": 24.5
+    },
+    "walk_back": {
+      "label": "Naive walk-back",
+      "full_diagnosis_correct": 0.0,
+      "root_correct": 0.0,
+      "language_correct": 0.0,
+      "questions_mean": 8.6,
+      "questions_p90": 10,
+      "language_only_learners": 1000,
+      "false_math_diagnosis": 100.0
+    }
+  }
+}

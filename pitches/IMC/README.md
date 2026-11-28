@@ -42,6 +42,7 @@ IMC’s judges are engineers and traders at a quantitative firm. The probabilist
 4. The Bridge is the main case. Bon Timoun (Haiti) gets one sentence. Weekendschool is not used; answer only if asked (see `qa.md`).
 5. Close with next steps and an ask for an intro to The Bridge.
 6. Who presents: not decided yet. It doesn’t change the material.
+7. **New start flow (28 Nov, evening, final):** the pupil types the problem they’re stuck on, in any language; `POST /intake` reads it once and picks the starting exercise (or the pupil picks an example); the exercise screen shows “What you wrote”; then the diagnosis (no AI calls), reflection, result map, path back or words, and the retry, as before. AI only works before the diagnosis (reading the problem, translating). Both videos use it (`demo-videos.md`).
 
 ## Files
 
@@ -55,22 +56,26 @@ IMC’s judges are engineers and traders at a quantitative firm. The probabilist
 | `slides/IMC-pitch-deck.pdf` | The deck as a PDF (a rendered copy, slides 1–9) |
 | `slides/png/` | One PNG per slide |
 | `demo-runsheet.md` | How the demo videos run during the pitch, and plan B |
-| `qa.md` | The 11 likely questions, with short answers and owners |
+| `qa.md` | The 13 likely questions, with short answers and owners |
 | `demo-videos.md` | What to record in the two demo videos, and how to put them in the slides |
 | `rehearsal-checklist.md` | Rehearsal plan, definition of done and day-of checklist |
 | `dev-requirements.md` | What the app must do for this pitch |
 | `edurism_imc_sources.md` | Every fact we say, with its source (IDs like B5, C3) |
 | `slides/source/` | The deck’s source (HTML/CSS) and `export.js`, to rebuild the slides or regenerate the PDF |
-| `evidence/benchmark/` | The benchmark behind slide 6: script, engine, results and its limits |
+| `evidence/benchmark/` | The prototype benchmark behind slide 6 today: script, engine, results and its limits |
+| `evidence/benchmark_app/` | The same benchmark with the engine the app ships, on the app’s content: the numbers slide 6 will move to |
+| `../tools/check_video_routes.py` | Re-checks the demo routes of both pitches against the current content |
+| `../AFTER_CONTENT_FREEZE.md` | What to update once the question bank is final |
 
 **The editable deck** is the Slides artifact “Edurism — IMC pitch”: https://claude.ai/artifact/JY9m6hsBoeyUA2kxaBVeCs (private to its owner until shared). Edit it there and export a PDF or PowerPoint from its Share menu. Its speaker notes hold the same script as `script.md`; if you change one, change the other.
 
 ## Open items
 
 - [ ] Fill `[Team names]` on the cover and close slides.
-- [ ] Replace the bracketed demo numbers (`[Four]`, `[94%]`, `[Six]`, `[93%]`) with what the app shows.
-- [ ] Go through `dev-requirements.md` with the devs, above all a Pupil 2 route at 1F level.
-- [ ] Re-run the benchmark with the engine the app ships (`evidence/benchmark/`), and update slide 6 and `script.md` if the numbers change.
+- [x] Demo numbers filled from the shipped engine on scripted answers (seven questions, 94%; six questions, 95%). Re-check after the content freeze.
+- [ ] Go through `dev-requirements.md` with the devs: the start flow, the retry grading, the Pupil 2 path stopping at adding fractions.
+- [ ] Rebuild the PowerPoint, PDF and PNGs (`slides/source/`, needs Node): the slide 5 band changed.
+- [ ] Slide 6: the re-run with the app’s engine is ready (`evidence/benchmark_app/`, results and proposed wording in its README). Update slide 6 and `script.md` once the question bank is final (`../AFTER_CONTENT_FREEZE.md`).
 - [ ] Record the two demo videos and put them in slides 2 and 4 (`demo-videos.md`).
 - [ ] Decide who presents, who drives the demo and who takes the technical questions.
 - [ ] Rehearse until it runs 2:50–3:00 twice in a row (`rehearsal-checklist.md`).

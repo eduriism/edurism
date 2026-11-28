@@ -67,6 +67,12 @@ We also considered a quick poll of international TUM students at the hackathon; 
 - Slide text ↔ `slides.md`; speaker notes ↔ `script.md`; numbers ↔ `edurism_reply_sources.md`; benchmark ↔ `../IMC/evidence/benchmark/` (and the IMC deck, which shows the same numbers).
 - The artifact and `slides/source/` are two copies: change both, or republish the source.
 
-## 8. What's still open
+## 8. The open-ended change (28 Nov, evening)
+
+The team decided the learner types (or pastes) the problem they're stuck on, instead of picking one of two fixed examples. The frontend (`feat/frontend-redesign`) has a landing page and `/start`; `POST /intake` reads the text **once**, before the diagnosis, and returns a starting exercise that exists in the content (checked in code), or `422 no_topic` / `too_vague`; anything else falls back to the examples. The probabilistic engine then picks every question and decides, with no model calls. Rejected along the way: a language model picking the questions (A7 measured it: 40% vs 75%), and open-ended answers graded by a model during the diagnosis.
+
+What changed in this folder: slide 5's band (“AI works around the diagnosis, not inside it”), slide 7's columns, backups B5 (real A7 numbers) and B6 (eu-west-1, S3 + CloudFront, the paste step), the video scripts with routes checked against the shipped engine (`demo-videos.md`), `qa.md` (19, 20), `dev-requirements.md` and `submission/`. The PowerPoint, PDF and PNGs must be rebuilt from `slides/source/` (needs Node).
+
+## 9. What's still open
 
 See `README.md`, “Open items”. The biggest: the presenter's real example, the app URL for the QR, the language-model comparison numbers (A7), the benchmark re-run with the app's engine, the videos, the teammate playtest, and the `[…]` in `submission/`.
