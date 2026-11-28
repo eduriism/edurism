@@ -105,6 +105,7 @@
   "notFound.back": "Başa dön",
   "nav.skipToContent": "İçeriğe geç",
   "common.loading": "Yükleniyor…",
+  "translation.auto": "otomatik çevrildi",
   "teacher.title": "Sınıf görünümü",
   "teacher.sampleBadge": "Örnek veriler",
   "teacher.sampleNote": "Bu, tarayıcında simüle edilen {count} öğrencilik uydurma bir sınıftır. Gerçek öğrenci verisi içermez.",

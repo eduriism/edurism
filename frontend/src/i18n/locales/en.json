@@ -105,6 +105,7 @@
   "notFound.back": "Back to the start",
   "nav.skipToContent": "Skip to content",
   "common.loading": "Loading…",
+  "translation.auto": "auto-translated",
   "teacher.title": "Class overview",
   "teacher.sampleBadge": "Sample data",
   "teacher.sampleNote": "This is a made-up class of {count} learners, simulated in your browser. It contains no real learner data.",

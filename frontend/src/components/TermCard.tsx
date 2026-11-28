@@ -20,14 +20,14 @@ export function TermCard({ term, translation, translationLanguageName }: TermCar
       aria-labelledby={`${id}-term`}
       className="flex flex-col gap-2 rounded-xl border-2 border-line bg-surface-raised p-4"
     >
-      <h3
+      <h2
         id={`${id}-term`}
         lang={term.lang}
         dir={textDirection(term.lang)}
         className="text-xl font-bold text-ink"
       >
         {term.text}
-      </h3>
+      </h2>
       {translation ? (
         <p className="flex flex-wrap items-baseline gap-x-2 text-lg text-ink">
           <span className="text-sm font-medium text-ink-muted">

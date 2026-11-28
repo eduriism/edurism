@@ -15,6 +15,8 @@ import { z } from 'zod';
 import { useContent } from '../content/ContentProvider';
 import type { Content } from '../content/types';
 import { createEngine, type Ask, type Diagnosis, type Engine } from '../engine';
+import { idsToTranslate } from '../api/prefetch';
+import { translator } from '../api/translate';
 
 export interface AnswerRecord {
   ask: Ask;
@@ -31,6 +33,11 @@ export interface SessionState {
   diagnosis: Diagnosis | null;
   reflection: string | null; // concept id or 'not_sure'
   repairStep: number;
+  /**
+   * Question/entry ids with a cached machine translation in the think language (F8).
+   * Only updated before the first answer, so replaying the answers stays deterministic.
+   */
+  translatedIds?: string[];
 }
 
 export interface SessionApi {
@@ -87,6 +94,7 @@ const stateSchema: z.ZodType<SessionState> = z.object({
     .nullable(),
   reflection: z.string().nullable(),
   repairStep: z.number().int().min(0),
+  translatedIds: z.array(z.string()).optional(),
 });
 
 function loadState(): SessionState {
@@ -114,11 +122,17 @@ function saveState(state: SessionState): void {
 function buildEngine(content: Content | null, s: SessionState, answers = s.answers): Engine | null {
   if (content === null || s.entryId === null) return null;
   try {
+    const thinkLang = s.thinkLang ?? s.classLang;
+    const questions = new Map(content.questions.map((q) => [q.id, q]));
+    const translated = new Set(s.translatedIds ?? []);
     const engine = createEngine(content, {
       entryId: s.entryId,
-      thinkLang: s.thinkLang ?? s.classLang,
+      thinkLang,
       classLang: s.classLang,
       seed: s.seed,
+      // Prepared text, plus think-language translations fetched before the first answer.
+      hasText: (id, lang) =>
+        (questions.get(id)?.text[lang] ?? '') !== '' || (lang === thinkLang && translated.has(id)),
     });
     for (const a of answers) engine.answer(a.ask, a.correct);
     return engine;
@@ -138,6 +152,7 @@ type Action =
   | { type: 'answer'; record: AnswerRecord; diagnosis: Diagnosis | null }
   | { type: 'setReflection'; value: string }
   | { type: 'advanceRepair' }
+  | { type: 'setTranslated'; ids: string[] }
   | { type: 'reset' };
 
 const freshRun = {
@@ -145,6 +160,7 @@ const freshRun = {
   diagnosis: null,
   reflection: null,
   repairStep: 0,
+  translatedIds: [],
 } satisfies Partial<SessionState>;
 
 function reducer(s: SessionState, action: Action): SessionState {
@@ -162,6 +178,13 @@ function reducer(s: SessionState, action: Action): SessionState {
       return { ...s, reflection: action.value };
     case 'advanceRepair':
       return { ...s, repairStep: s.repairStep + 1 };
+    case 'setTranslated': {
+      // Frozen once the diagnosis started: the engine's actions must not change mid-run.
+      if (s.answers.length > 0 || s.diagnosis !== null) return s;
+      const prev = s.translatedIds ?? [];
+      const same = action.ids.length === prev.length && action.ids.every((id, i) => prev[i] === id);
+      return same ? s : { ...s, translatedIds: action.ids };
+    }
     case 'reset':
       return initialState();
   }
@@ -185,6 +208,24 @@ export function SessionProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     saveState(state);
   }, [state]);
+
+  // F8: after onboarding, fetch machine translations for an unprepared think language
+  // (POST /translate, cached). Never once the diagnosis started; errors are quiet.
+  const started = state.answers.length > 0 || state.diagnosis !== null;
+  const noTranslations = (state.translatedIds ?? []).length === 0;
+  const { entryId, thinkLang, classLang } = state;
+  useEffect(() => {
+    if (content === null || started || !translator.enabled || thinkLang === null) return;
+    const ids = idsToTranslate(content, entryId, thinkLang, classLang);
+    if (ids.length === 0) return;
+    let cancelled = false;
+    void translator.prefetch(ids, thinkLang).then((done) => {
+      if (!cancelled) dispatch({ type: 'setTranslated', ids: done });
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [content, entryId, thinkLang, classLang, started, noTranslations]);
 
   const engine = useMemo(() => buildEngine(content, state), [content, state]);
   const currentAsk = engine?.next() ?? null;

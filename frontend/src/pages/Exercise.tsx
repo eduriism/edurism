@@ -3,6 +3,7 @@ import { Link, Navigate } from 'react-router';
 import { MathText } from '../components/MathText';
 import { useContent } from '../content/ContentProvider';
 import { localized } from '../content/load';
+import { textFor } from '../api/prefetch';
 import { useI18n } from '../i18n/useT';
 import { textDirection } from '../lib/dir';
 import { useSession } from '../state/session';
@@ -30,7 +31,9 @@ export function Exercise() {
 
   const thinkLang = state.thinkLang ?? state.classLang;
   const classText = localized(entry.text, state.classLang, entry.class_language, 'en');
-  const thinkText = thinkLang !== state.classLang ? localized(entry.text, thinkLang) : null;
+  // Prepared text, or a cached machine translation (fetched after onboarding).
+  const thinkText =
+    thinkLang !== state.classLang ? textFor(entry.text, entry.id, [thinkLang]) : null;
   const shown = showThink && thinkText ? thinkText : classText;
   const other = showThink ? classText : thinkText;
 
@@ -55,6 +58,9 @@ export function Exercise() {
           >
             <MathText text={shown.text} />
           </p>
+        ) : null}
+        {showThink && thinkText?.auto ? (
+          <p className="-mt-2 text-sm text-ink-muted">{t('translation.auto')}</p>
         ) : null}
         {other && thinkText ? (
           <button
