@@ -15,6 +15,7 @@ import { z } from 'zod';
 import { useContent } from '../content/ContentProvider';
 import type { Content } from '../content/types';
 import { createEngine, type Ask, type Diagnosis, type Engine } from '../engine';
+import { withDemoDefaults } from '../demo/demo';
 import { idsToTranslate } from '../api/prefetch';
 import { translator } from '../api/translate';
 
@@ -59,7 +60,8 @@ export const DEFAULT_SEED = 2026;
 const STORAGE_KEY = 'edurism.session.v1';
 
 function initialState(): SessionState {
-  return {
+  // `?demo=1` pre-fills the languages and pins the seed (src/demo/demo.ts).
+  return withDemoDefaults({
     thinkLang: null,
     classLang: DEFAULT_CLASS_LANG,
     entryId: null,
@@ -68,7 +70,7 @@ function initialState(): SessionState {
     diagnosis: null,
     reflection: null,
     repairStep: 0,
-  };
+  });
 }
 
 // --- persistence ---------------------------------------------------------------
@@ -102,7 +104,7 @@ function loadState(): SessionState {
     const raw = window.sessionStorage.getItem(STORAGE_KEY);
     if (raw === null) return initialState();
     const parsed = stateSchema.safeParse(JSON.parse(raw));
-    return parsed.success ? parsed.data : initialState();
+    return parsed.success ? withDemoDefaults(parsed.data) : initialState();
   } catch {
     return initialState();
   }

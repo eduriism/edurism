@@ -91,6 +91,7 @@
   "reflect.missing": "Lütfen bir seçenek seç.",
   "reflect.continue": "Bir sonraki adımımı göster",
   "app.name": "Edurism",
+  "demo.badge": "Demo modu",
   "answer.hint": "Bir sayı yaz, örneğin 3, 0,5 veya 1/2.",
   "answer.submit": "Kontrol et",
   "answer.unreadable": "Bunu okuyamadım. Lütfen 3, 0,5 veya 1/2 gibi bir sayı yaz.",
