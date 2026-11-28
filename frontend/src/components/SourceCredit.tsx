@@ -11,7 +11,8 @@ export interface SourceCreditProps {
 /**
  * Small provenance line under a question, entry or official statement (contract 4 and 7c.5):
  * "Source: <name>, <licence>" linked to the source page, plus "adapted: <note>" and
- * "auto-translated from English" when they apply. Renders nothing without a `source`.
+ * "auto-translated from English" when they apply, and the source's own attribution notice.
+ * Renders nothing without a `source`.
  * Source names and notes are citation records: kept as they are, in English, LTR.
  */
 export function SourceCredit({ source, auto = false, className = '' }: SourceCreditProps) {
@@ -49,6 +50,11 @@ export function SourceCredit({ source, auto = false, className = '' }: SourceCre
         </>
       ) : null}
       {auto ? <span> · {t('source.autoFrom')}</span> : null}
+      {source.attribution ? (
+        <span className="block" lang="en" dir="ltr" data-testid="source-attribution">
+          {source.attribution}
+        </span>
+      ) : null}
     </p>
   );
 }

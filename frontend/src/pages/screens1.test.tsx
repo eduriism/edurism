@@ -159,6 +159,10 @@ describe('screens part 1', () => {
     expect(document.body.textContent).toContain(entry.text.de.slice(0, 30));
     expect(screen.getByTestId('source-credit')).toHaveTextContent('GSM8K');
     expect(screen.getByTestId('source-credit')).toHaveTextContent('MIT');
+    expect(screen.getByTestId('source-attribution')).toHaveTextContent(
+      '© 2021 OpenAI, MIT License',
+    );
+    expect(screen.getByTestId('source-attribution')).toHaveAttribute('lang', 'en');
     // No failed attempt in v2 content: the panel is hidden.
     expect(screen.queryByText('Verilen cevap')).toBeNull();
     const next = document.querySelector('a[href="/diagnosis"]');
