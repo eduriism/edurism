@@ -1545,7 +1545,7 @@
         "license": "CC BY 4.0",
         "attribution": "© 2019 Illustrative Mathematics®, licensed under CC BY 4.0 (IM 9–12 Math, Geometry).",
         "adapted": true,
-        "note": "multi-part problem reduced to this part (the four probabilities reduced to $P(\\text{A | B})$); 'For each question,' removed; {TABLE}; answer computed and verified by code (source answer key requires a teacher login)"
+        "note": "multi-part problem reduced to this part (the four probabilities reduced to $P(\\text{A | B})$); 'For each question,' removed; two-way table reproduced in the text as a LaTeX array (same labels and numbers); answer computed and verified by code (source answer key requires a teacher login)"
       }
     },
     {
