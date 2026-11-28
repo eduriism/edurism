@@ -1,0 +1,8 @@
+Translate this name of a school maths topic from {{source_name}} ({{source_lang}}) into: {{targets}}.
+
+It is a short label, like a chapter title in a school maths book. Keep it short and use the usual school term in each language.
+
+Topic name:
+{{text}}
+{{feedback}}
+Submit the translations with the {{tool_name}} tool. Return an empty key_terms list for each language.

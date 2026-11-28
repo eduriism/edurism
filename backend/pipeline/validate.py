@@ -12,10 +12,13 @@ Checks:
   6. Key terms: text in every language of the item, same text for the same id everywhere.
   7. Every language version of a text has the same $...$ math and the same numbers as the
      reference language (the entry's class language, else de, else en).
-  8. Sources: any `source` must have an allowed licence (CC0, CC BY x, CC BY-SA x, MIT, Public
-     Domain; nothing NC or ND). In v2 content (version "2.x") every concept, question and entry
-     needs a `source` with a name, an http(s) url and a licence; a concept's source also needs
-     its standard `code`, and every concept needs at least 2 diagnosis questions.
+  8. Sources: any `source` needs a name, an https url, `adapted` and an allowed licence
+     (ALLOWED_LICENSES; nothing NC or ND; no banned source).
+  9. Topics: every topic names an existing entry, once.
+ 10. v2 content (version "2.x"): every concept, question and entry has a `source`; concept id =
+     "ccss_" + normalized source.code; question id = <concept>_<n>; entries have an answer;
+     every entry has a topic; every concept has >= 2 questions and lies on an entry's route;
+     translation_status.en is "human"; English is the reference language for numbers/math.
 
 Exit code 0 when valid, 1 otherwise. Errors name the failing id.
 """
@@ -38,14 +41,34 @@ from pipeline.answer import normalize, parse_answer
 
 _KIND = {"concepts": "concept", "questions": "question", "entries": "entry", "repairs": "repair"}
 
-# Licences allowed for v2 content (docs/DECISIONS.md, "Data contract"): CC0, CC BY x,
-# CC BY-SA x, MIT, public domain. Anything non-commercial (NC) or no-derivatives (ND) is out.
-_ALLOWED_LICENSE = re.compile(
-    r"^(?:CC0(?: 1\.0)?|CC BY(?:-SA)? \d(?:\.\d)?|MIT|(?:US )?Public Domain)$", re.IGNORECASE
+# Licence strings allowed in sources (v2 build contract 7b.7). Anything non-commercial (NC) or
+# no-derivatives (ND) is out, and so are sources whose terms conflict with Edurism (contract 2).
+ALLOWED_LICENSES = frozenset(
+    {
+        "CC0",
+        "CC0 1.0",
+        "CC BY 3.0",
+        "CC BY 4.0",
+        "CC BY-SA 4.0",
+        "MIT",
+        "Public Domain",
+        "US Public Domain",
+    }
 )
 _FORBIDDEN_LICENSE = re.compile(r"\b(?:NC|ND)\b|non-?commercial|no-?deriv", re.IGNORECASE)
-_URL = re.compile(r"^https?://\S+$")
+_BANNED_SOURCE = re.compile(
+    r"tasks\.illustrativemathematics\.org|engageny|eureka\s*math|greatminds\.org|openstax"
+    r"|\beedi\b|khanacademy|khan academy|\bck-?12\b|assistments|artofproblemsolving|\bAoPS\b",
+    re.IGNORECASE,
+)
+_URL = re.compile(r"^https://\S+$")
+_NON_ALNUM = re.compile(r"[^a-z0-9]+")
 MIN_QUESTIONS_PER_CONCEPT = 2
+
+
+def ccss_id(code: str) -> str:
+    """Concept id for a standard code: 7.SP.C.5 -> ccss_7_sp_c_5, HSS-CP.A.3 -> ccss_hss_cp_a_3."""
+    return "ccss_" + _NON_ALNUM.sub("_", code.lower()).strip("_")
 
 
 class Report:
@@ -205,6 +228,13 @@ def check_key_terms(
                 )
 
 
+def check_source_status(report: Report, where: str, item: dict) -> None:
+    """v2: the English text is the cited source, written by its authors (status human)."""
+    status = item.get("translation_status", {}).get("en")
+    if status != "human":
+        report.error(where, f"translation_status.en is {status!r}; v2 source text is 'human'")
+
+
 def check_status(report: Report, where: str, item: dict) -> None:
     status = item.get("translation_status")
     if status is None:
@@ -269,12 +299,12 @@ def license_problem(license_: str) -> str | None:
     value = " ".join(str(license_).split())
     if _FORBIDDEN_LICENSE.search(value):
         return f"licence {license_!r} is non-commercial or no-derivatives (not allowed)"
-    if not _ALLOWED_LICENSE.match(value):
-        return f"licence {license_!r} is not one of CC0, CC BY x, CC BY-SA x, MIT, Public Domain"
+    if value not in ALLOWED_LICENSES:
+        return f"licence {license_!r} is not one of {sorted(ALLOWED_LICENSES)}"
     return None
 
 
-def check_source(report: Report, where: str, item: dict, *, required: bool, code: bool) -> None:
+def check_source(report: Report, where: str, item: dict, *, required: bool) -> None:
     source = item.get("source")
     if source is None:
         if required:
@@ -283,11 +313,47 @@ def check_source(report: Report, where: str, item: dict, *, required: bool, code
     if not str(source.get("name", "")).strip():
         report.error(where, "source has no name")
     if not _URL.match(str(source.get("url", ""))):
-        report.error(where, f"source url {source.get('url')!r} is not an http(s) URL")
+        report.error(where, f"source url {source.get('url')!r} is not an https URL")
     if problem := license_problem(source.get("license", "")):
         report.error(where, f"source {problem}")
-    if code and not str(source.get("code", "")).strip():
-        report.error(where, "source has no standard code")
+    if _BANNED_SOURCE.search(f"{source.get('url', '')} {source.get('name', '')}"):
+        report.error(where, f"source {source.get('name')!r} is on the banned list (contract 2)")
+
+
+def check_v2_ids(report: Report, data: dict) -> None:
+    """v2 ids: concept = ccss_ + its standard code; question = <concept>_<n>."""
+    for c in data["concepts"]:
+        code = str(c.get("source", {}).get("code", "")).strip()
+        if not code:
+            report.error(f"concept {c['id']}", "source has no standard code")
+        elif c["id"] != ccss_id(code):
+            report.error(
+                f"concept {c['id']}", f"id should be {ccss_id(code)!r} for standard {code}"
+            )
+        if "statement" not in c:
+            report.error(f"concept {c['id']}", "no statement (the official standard text)")
+    for q in data["questions"]:
+        if not re.fullmatch(re.escape(q["concept"]) + r"_[1-9][0-9]*", q["id"]):
+            report.error(f"question {q['id']}", f"id must be {q['concept']}_<n>")
+
+
+def check_topics(report: Report, data: dict, v2: bool) -> None:
+    entries = {e["id"] for e in data["entries"]}
+    seen = Counter(t["entry_id"] for t in data.get("topics", []))
+    for t in data.get("topics", []):
+        where = f"topic {t['entry_id']}"
+        if t["entry_id"] not in entries:
+            report.error(where, f"unknown entry {t['entry_id']!r}")
+        if seen[t["entry_id"]] > 1:
+            report.error(where, "more than one topic for this entry")
+        if missing := sorted(set(t["title"]) - set(t["aliases"])):
+            report.error(where, f"aliases missing for title languages {missing}")
+        status = t.get("translation_status")
+        if status is not None and set(status) != set(t["title"]):
+            report.error(where, "translation_status languages don't match title languages")
+    if v2:
+        for eid in sorted(entries - set(seen)):
+            report.error(f"entry {eid}", "no topic (v2 lists every covered topic in `topics`)")
 
 
 # --------------------------------------------------------------------------- main checks
@@ -328,14 +394,34 @@ def referential_checks(data: dict) -> Report:
     if cycle:
         report.error("concepts", "prerequisite cycle: " + " -> ".join(cycle))
 
+    # concept names, statements and their translation status
+    for c in data["concepts"]:
+        where = f"concept {c['id']}"
+        langs = set(c["name"])
+        if "statement" in c:
+            if set(c["statement"]) != langs:
+                report.error(where, "statement and name have different languages")
+            check_localized(report, where, "statement", c["statement"], preferred="en")
+            stated = c.get("source", {}).get("statement")
+            if stated is not None and c["statement"]["en"] != stated:
+                report.error(where, "statement.en differs from source.statement")
+        status = c.get("translation_status")
+        if status is not None and set(status) != langs:
+            report.error(where, "translation_status languages don't match name languages")
+
     # sources (required in v2)
     v2 = is_v2(data)
     for c in data["concepts"]:
-        check_source(report, f"concept {c['id']}", c, required=v2, code=v2)
+        check_source(report, f"concept {c['id']}", c, required=v2)
     for q in data["questions"]:
-        check_source(report, f"question {q['id']}", q, required=v2, code=False)
+        check_source(report, f"question {q['id']}", q, required=v2)
     for e in data["entries"]:
-        check_source(report, f"entry {e['id']}", e, required=v2, code=False)
+        check_source(report, f"entry {e['id']}", e, required=v2)
+    if v2:
+        check_v2_ids(report, data)
+    check_topics(report, data, v2)
+    # v2: English is the cited source text (status human) and the reference language
+    ref_pref = "en" if v2 else None
 
     # questions
     questions = {q["id"]: q for q in data["questions"]}
@@ -348,7 +434,9 @@ def referential_checks(data: dict) -> Report:
         check_mistakes(report, where, q.get("mistakes", []), correct)
         check_status(report, where, q)
         check_key_terms(report, where, q, global_terms)
-        check_localized(report, where, "text", q["text"])
+        check_localized(report, where, "text", q["text"], preferred=ref_pref)
+        if v2:
+            check_source_status(report, where, q)
 
     # entries
     for e in data["entries"]:
@@ -358,6 +446,8 @@ def referential_checks(data: dict) -> Report:
         if e["class_language"] not in e["text"]:
             report.error(where, f"no text in its class language {e['class_language']!r}")
         correct = None
+        if v2 and "answer" not in e:
+            report.error(where, "no answer (v2 entries need answer and answer_type)")
         if "answer" in e:
             correct = check_answer(report, where, e["answer"], e["answer_type"])
         if "attempt" in e:
@@ -368,7 +458,9 @@ def referential_checks(data: dict) -> Report:
                 report.error(where, f"attempt {e['attempt']!r} equals the correct answer")
         check_status(report, where, e)
         check_key_terms(report, where, e, global_terms)
-        check_localized(report, where, "text", e["text"], preferred=e["class_language"])
+        check_localized(report, where, "text", e["text"], preferred=ref_pref or e["class_language"])
+        if v2:
+            check_source_status(report, where, e)
 
     # repairs
     for r in data["repairs"]:
@@ -396,6 +488,11 @@ def referential_checks(data: dict) -> Report:
                     f"has {per_concept[cid]} question(s); v2 needs at least "
                     f"{MIN_QUESTIONS_PER_CONCEPT}",
                 )
+        # no orphans: every concept lies on some entry's route
+        on_route = set().union(set(), *(closure(e["concept"], prereqs) for e in data["entries"]))
+        for cid in concepts:
+            if cid not in on_route:
+                report.error(f"concept {cid}", "is not on any entry's route (orphan concept)")
 
     # coverage warnings (not errors): the engine can't test concepts without questions
     with_questions = {q["concept"] for q in data["questions"]}

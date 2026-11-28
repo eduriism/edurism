@@ -74,6 +74,12 @@ log = logging.getLogger("pipeline.translate")
 
 SOURCE_LANG = "en"
 DEFAULT_LANGS = "de,tr,es"
+# User-prompt template per job kind (questions and entries use translate_user.txt).
+PROMPT_FOR_KIND = {
+    "name": "translate_name_user.txt",
+    "statement": "translate_statement_user.txt",
+    "aliases": "translate_aliases_user.txt",
+}
 TRANSLATE_MAX_TOKENS = 2000
 
 # ----------------------------------------------------------------------------- checks
@@ -84,7 +90,7 @@ _TRANSLATION_VALIDATOR = Draft202012Validator(TRANSLATION_SCHEMA)
 @dataclass
 class Job:
     item_id: str
-    kind: str  # "generated" | "handwritten"
+    kind: str  # "generated" | "handwritten"; v2 build: "entry" | "name" | "statement" | "aliases"
     text: str
     key_terms: dict[str, str]  # id -> source-language word
     answer: str
@@ -147,7 +153,7 @@ def _job_for(item: dict, kind: str) -> Job | None:
         if SOURCE_LANG not in t["text"]:
             return None
         terms[t["id"]] = t["text"][SOURCE_LANG]
-    return Job(item["id"], kind, text, terms, item["answer"], [])
+    return Job(item["id"], kind, text, terms, item.get("answer", ""), [])
 
 
 def collect_jobs(
@@ -222,7 +228,7 @@ def build_prompt(
             + "\n"
         )
     return render(
-        load_prompt("translate_user.txt"),
+        load_prompt(PROMPT_FOR_KIND.get(job.kind, "translate_user.txt")),
         source_name=lang_name(SOURCE_LANG),
         source_lang=SOURCE_LANG,
         targets=", ".join(f"{lang_name(lang)} ({lang})" for lang in langs),

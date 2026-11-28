@@ -1,0 +1,8 @@
+Translate this official school maths standard (a learning goal from a curriculum) from {{source_name}} ({{source_lang}}) into: {{targets}}.
+
+Translate it faithfully and completely, in clear, simple language a learner can follow. Keep every number. Don't add examples or explanations.
+
+Standard:
+{{text}}
+{{feedback}}
+Submit the translations with the {{tool_name}} tool. Return an empty key_terms list for each language.

@@ -5,7 +5,7 @@ from pathlib import Path
 
 import pytest
 
-from pipeline.validate import is_v2, license_problem, main, validate
+from pipeline.validate import ccss_id, is_v2, license_problem, main, validate
 
 ROOT = Path(__file__).resolve().parents[2]
 CONTENT_PATH = ROOT / "content" / "content.json"
@@ -67,15 +67,11 @@ def test_nothing_is_marked_reviewed():
 v2_only = pytest.mark.skipif(not is_v2(CONTENT), reason="content/content.json is not v2 yet")
 
 
-def _ccss_id(code: str) -> str:
-    return "ccss_" + re.sub(r"[^a-z0-9]+", "_", code.lower()).strip("_")
-
-
 @v2_only
 def test_v2_concepts_come_from_the_standards_graph():
     for c in CONTENT["concepts"]:
-        assert c["id"] == _ccss_id(c["source"]["code"]), c["id"]
-        assert c["source"].get("statement"), c["id"]
+        assert c["id"] == ccss_id(c["source"]["code"]), c["id"]
+        assert c["statement"]["en"] == c["source"]["statement"], c["id"]
 
 
 @v2_only
@@ -84,6 +80,7 @@ def test_v2_covered_topics_have_entries_with_answers():
     assert {"entry_cond_prob", "entry_linear_eq", "entry_area_rect"} <= set(entries)
     for e in entries.values():
         assert e.get("answer") and e["class_language"] in e["text"], e["id"]
+    assert {t["entry_id"] for t in CONTENT["topics"]} == set(entries)
 
 
 @v2_only
@@ -247,7 +244,7 @@ def test_validate_content_api():
     assert any("frac_add_1" in e for e in validate_content(bad))
 
 
-# ------------------------------------------------------------------ v2 sources
+# ------------------------------------------------------------------ v2 rules
 
 
 def _src(**extra):
@@ -255,18 +252,19 @@ def _src(**extra):
         "name": "Example source, Lesson 1, Problem 2",
         "url": "https://example.org/lesson-1",
         "license": "CC BY 4.0",
+        "adapted": False,
         **extra,
     }
 
 
-def _q(qid, concept_id, answer="12"):
+def _q(qid, answer="12"):
     return {
         "id": qid,
-        "concept": concept_id,
+        "concept": qid.rsplit("_", 1)[0],
         "answer": answer,
         "answer_type": "integer",
-        "text": {"en": f"What is {answer}?"},
-        "translation_status": {"en": "human"},
+        "text": {"en": f"What is {answer}?", "de": f"Was ist {answer}?"},
+        "translation_status": {"en": "human", "de": "machine"},
         "source": _src(),
     }
 
@@ -279,7 +277,9 @@ def v2_doc():
                 "id": "ccss_3_md_c_7_a",
                 "layer": 0,
                 "prereqs": [],
-                "name": {"en": "Area by tiling"},
+                "name": {"en": "Area by tiling", "de": "Fläche durch Auslegen"},
+                "statement": {"en": "Find the area of a rectangle.", "de": "Finde die Fläche."},
+                "translation_status": {"en": "human", "de": "machine"},
                 "source": _src(code="3.MD.C.7.a", statement="Find the area of a rectangle."),
             },
             {
@@ -287,14 +287,15 @@ def v2_doc():
                 "layer": 1,
                 "prereqs": ["ccss_3_md_c_7_a"],
                 "name": {"en": "Area by multiplying"},
+                "statement": {"en": "Multiply side lengths."},
                 "source": _src(code="3.MD.C.7.b"),
             },
         ],
         "questions": [
-            _q("ccss_3_md_c_7_a_1", "ccss_3_md_c_7_a"),
-            _q("ccss_3_md_c_7_a_2", "ccss_3_md_c_7_a", "15"),
-            _q("ccss_3_md_c_7_b_1", "ccss_3_md_c_7_b", "24"),
-            _q("ccss_3_md_c_7_b_2", "ccss_3_md_c_7_b", "40"),
+            _q("ccss_3_md_c_7_a_1"),
+            _q("ccss_3_md_c_7_a_2", "15"),
+            _q("ccss_3_md_c_7_b_1", "24"),
+            _q("ccss_3_md_c_7_b_2", "40"),
         ],
         "entries": [
             {
@@ -310,6 +311,14 @@ def v2_doc():
             }
         ],
         "repairs": [],
+        "topics": [
+            {
+                "entry_id": "entry_area_rect",
+                "title": {"en": "Area of rectangles", "de": "Flächeninhalt von Rechtecken"},
+                "aliases": {"en": ["area", "rectangle"], "de": ["Fläche"]},
+                "translation_status": {"en": "human", "de": "machine"},
+            }
+        ],
     }
 
 
@@ -342,7 +351,15 @@ def test_v1_needs_no_source():
 
 @pytest.mark.parametrize(
     "license_",
-    ["CC BY-NC-SA 4.0", "CC BY-ND 4.0", "CC BY-NC 4.0", "All rights reserved", "OpenStax"],
+    [
+        "CC BY-NC-SA 4.0",
+        "CC BY-ND 4.0",
+        "CC BY-NC 4.0",
+        "CC BY 2.0",
+        "CC BY-SA 3.0",
+        "cc by 4.0",
+        "All rights reserved",
+    ],
 )
 def test_v2_rejects_disallowed_licences(license_):
     def mutate(d):
@@ -354,10 +371,32 @@ def test_v2_rejects_disallowed_licences(license_):
 
 @pytest.mark.parametrize(
     "license_",
-    ["CC0", "CC0 1.0", "CC BY 4.0", "CC BY 3.0", "CC BY-SA 4.0", "MIT", "Public Domain"],
+    [
+        "CC0",
+        "CC0 1.0",
+        "CC BY 3.0",
+        "CC BY 4.0",
+        "CC BY-SA 4.0",
+        "MIT",
+        "Public Domain",
+        "US Public Domain",
+    ],
 )
 def test_allowed_licences(license_):
     assert license_problem(license_) is None
+
+
+@pytest.mark.parametrize(
+    "url",
+    [
+        "https://tasks.illustrativemathematics.org/content-standards/3/MD/C/7/tasks/1",
+        "https://www.engageny.org/resource/grade-3-mathematics",
+        "https://openstax.org/books/prealgebra",
+    ],
+)
+def test_banned_sources_are_rejected(url):
+    errs = broken(lambda d: d["questions"][0]["source"].update(url=url), v2_doc())
+    assert_one_error_containing(errs, "question ccss_3_md_c_7_a_1", "banned")
 
 
 def test_licence_is_checked_on_v1_sources_too():
@@ -367,11 +406,13 @@ def test_licence_is_checked_on_v1_sources_too():
     assert_one_error_containing(broken(mutate), "licence", "non-commercial")
 
 
-def test_v2_source_needs_http_url_and_name():
-    errs = broken(lambda d: d["questions"][0]["source"].update(url="ftp://x.org/a"), v2_doc())
+def test_v2_source_needs_https_url_name_and_adapted():
+    errs = broken(lambda d: d["questions"][0]["source"].update(url="http://x.org/a"), v2_doc())
     assert_one_error_containing(errs, "schema question ccss_3_md_c_7_a_1", "url")
     errs = broken(lambda d: d["questions"][0]["source"].update(name=""), v2_doc())
     assert_one_error_containing(errs, "schema question ccss_3_md_c_7_a_1", "name")
+    errs = broken(lambda d: d["questions"][0]["source"].pop("adapted"), v2_doc())
+    assert_one_error_containing(errs, "schema question ccss_3_md_c_7_a_1", "adapted")
 
 
 def test_v2_source_rejects_unknown_fields():
@@ -379,11 +420,84 @@ def test_v2_source_rejects_unknown_fields():
     assert_one_error_containing(errs, "schema entry entry_area_rect", "author")
 
 
-def test_v2_concept_source_needs_its_standard_code():
+def test_v2_concept_needs_its_standard_code_and_matching_id():
     errs = broken(lambda d: d["concepts"][1]["source"].pop("code"), v2_doc())
     assert_one_error_containing(errs, "concept ccss_3_md_c_7_b", "standard code")
+    errs = broken(lambda d: d["concepts"][1]["source"].update(code="3.MD.C.7.c"), v2_doc())
+    assert_one_error_containing(errs, "concept ccss_3_md_c_7_b", "ccss_3_md_c_7_c")
+
+
+def test_ccss_id():
+    assert ccss_id("7.SP.C.5") == "ccss_7_sp_c_5"
+    assert ccss_id("HSS-CP.A.3") == "ccss_hss_cp_a_3"
+    assert ccss_id("8.EE.C.7.b") == "ccss_8_ee_c_7_b"
+
+
+def test_v2_concept_needs_a_statement_matching_the_source():
+    errs = broken(lambda d: d["concepts"][1].pop("statement"), v2_doc())
+    assert_one_error_containing(errs, "concept ccss_3_md_c_7_b", "no statement")
+    errs = broken(lambda d: d["concepts"][0]["statement"].update(en="Other."), v2_doc())
+    assert_one_error_containing(errs, "concept ccss_3_md_c_7_a", "source.statement")
+    errs = broken(lambda d: d["concepts"][0]["statement"].pop("de"), v2_doc())
+    assert_one_error_containing(errs, "concept ccss_3_md_c_7_a", "different languages")
+
+
+def test_v2_question_id_is_concept_and_number():
+    errs = broken(lambda d: d["questions"][0].update(id="area_q1"), v2_doc())
+    assert_one_error_containing(errs, "question area_q1", "ccss_3_md_c_7_a_<n>")
 
 
 def test_v2_concept_needs_two_questions():
     errs = broken(lambda d: d["questions"].pop(), v2_doc())
     assert_one_error_containing(errs, "concept ccss_3_md_c_7_b", "1 question(s)", "at least 2")
+
+
+def test_v2_entry_needs_an_answer():
+    def mutate(d):
+        d["entries"][0].pop("answer")
+        d["entries"][0].pop("answer_type")
+
+    errs = broken(mutate, v2_doc())
+    assert_one_error_containing(errs, "entry entry_area_rect", "no answer")
+
+
+def test_v2_orphan_concept():
+    def mutate(d):
+        d["concepts"][1]["prereqs"] = []
+        d["concepts"][1]["layer"] = 0
+
+    errs = broken(mutate, v2_doc())
+    assert_one_error_containing(errs, "concept ccss_3_md_c_7_a", "orphan")
+
+
+def test_v2_english_is_human_source_text():
+    errs = broken(lambda d: d["questions"][0]["translation_status"].update(en="machine"), v2_doc())
+    assert_one_error_containing(errs, "question ccss_3_md_c_7_a_1", "translation_status.en")
+
+
+def test_v2_english_is_the_reference_language():
+    # the German text drops a number: reported against English, not the other way round
+    errs = broken(lambda d: d["questions"][0]["text"].update(de="Was ist das?"), v2_doc())
+    assert_one_error_containing(errs, "question ccss_3_md_c_7_a_1", "text.de", "differ from en")
+
+
+def test_topics_must_name_an_entry_once():
+    errs = broken(lambda d: d["topics"][0].update(entry_id="entry_nope"), v2_doc())
+    assert_one_error_containing(errs, "topic entry_nope", "unknown entry")
+    assert_one_error_containing(errs, "entry entry_area_rect", "no topic")
+    errs = broken(lambda d: d["topics"].append(copy.deepcopy(d["topics"][0])), v2_doc())
+    assert_one_error_containing(errs, "topic entry_area_rect", "more than one")
+
+
+def test_topic_needs_aliases_for_every_title_language():
+    errs = broken(lambda d: d["topics"][0]["aliases"].pop("de"), v2_doc())
+    assert_one_error_containing(errs, "topic entry_area_rect", "aliases missing")
+    errs = broken(lambda d: d["topics"][0]["aliases"].pop("en"), v2_doc())
+    assert_one_error_containing(errs, "schema", "en")
+
+
+def test_concept_and_topic_status_cover_their_languages():
+    errs = broken(lambda d: d["concepts"][0]["translation_status"].pop("de"), v2_doc())
+    assert_one_error_containing(errs, "concept ccss_3_md_c_7_a", "translation_status")
+    errs = broken(lambda d: d["topics"][0]["translation_status"].pop("de"), v2_doc())
+    assert_one_error_containing(errs, "topic entry_area_rect", "translation_status")

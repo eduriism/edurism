@@ -1,0 +1,8 @@
+Translate these search words for one school maths topic from {{source_name}} ({{source_lang}}) into: {{targets}}.
+
+A learner types such words to find the topic. There is one search word or phrase per line. For each line, give the word or phrase a learner would type in that language, one per line, in the same order. Keep formulas such as P(A|B) unchanged. Use plain text only: no numbering, no bullets, no explanations.
+
+Search words:
+{{text}}
+{{feedback}}
+Submit the translations with the {{tool_name}} tool. The text of each translation is the translated lines. Return an empty key_terms list for each language.

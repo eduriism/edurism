@@ -11,7 +11,8 @@
     "concepts": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/concept" } },
     "questions": { "type": "array", "items": { "$ref": "#/$defs/question" } },
     "entries": { "type": "array", "items": { "$ref": "#/$defs/entry" } },
-    "repairs": { "type": "array", "items": { "$ref": "#/$defs/repair" } }
+    "repairs": { "type": "array", "items": { "$ref": "#/$defs/repair" } },
+    "topics": { "type": "array", "items": { "$ref": "#/$defs/topic" } }
   },
   "$defs": {
     "id": {
@@ -65,11 +66,11 @@
     "source": {
       "description": "Where an item comes from (v2 content: required on every concept, question and entry; pipeline/validate.py also checks the licence). Concepts carry the standard code and its official statement.",
       "type": "object",
-      "required": ["name", "url", "license"],
+      "required": ["name", "url", "license", "adapted"],
       "additionalProperties": false,
       "properties": {
         "name": { "type": "string", "minLength": 1 },
-        "url": { "type": "string", "pattern": "^https?://[^ ]+$" },
+        "url": { "type": "string", "pattern": "^https://[^ ]+$" },
         "license": { "type": "string", "minLength": 1 },
         "attribution": { "type": "string", "minLength": 1 },
         "code": { "type": "string", "minLength": 1 },
@@ -88,6 +89,14 @@
         "prereqs": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/id" } },
         "name": {
           "allOf": [{ "$ref": "#/$defs/localizedText" }, { "required": ["en"] }]
+        },
+        "statement": {
+          "description": "v2: the official standard text (en = source.statement, verbatim) and its translations.",
+          "allOf": [{ "$ref": "#/$defs/localizedText" }, { "required": ["en"] }]
+        },
+        "translation_status": {
+          "description": "Covers name and statement; same languages as name.",
+          "$ref": "#/$defs/translationStatus"
         },
         "source": { "$ref": "#/$defs/source" }
       }
@@ -129,6 +138,31 @@
         "key_terms": { "type": "array", "items": { "$ref": "#/$defs/keyTerm" } },
         "translation_status": { "$ref": "#/$defs/translationStatus" },
         "source": { "$ref": "#/$defs/source" }
+      }
+    },
+    "topic": {
+      "description": "A covered topic (v2): what a learner can search for. entry_id names the entry that starts its diagnosis; aliases are search words per language.",
+      "type": "object",
+      "required": ["entry_id", "title", "aliases"],
+      "additionalProperties": false,
+      "properties": {
+        "entry_id": { "$ref": "#/$defs/id" },
+        "title": {
+          "allOf": [{ "$ref": "#/$defs/localizedText" }, { "required": ["en"] }]
+        },
+        "aliases": {
+          "type": "object",
+          "required": ["en"],
+          "propertyNames": { "$ref": "#/$defs/lang" },
+          "additionalProperties": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1 }
+          }
+        },
+        "translation_status": {
+          "description": "Covers title and aliases; same languages as title.",
+          "$ref": "#/$defs/translationStatus"
+        }
       }
     },
     "repairStep": {
