@@ -42,10 +42,13 @@ The API code is identical in `179aa0f` and `main`; only frontend files changed a
 - Frontend: vitest 319 passed; typecheck, build and prettier clean; lint 0 errors (7 old warnings).
 
 ## Still to do (in order)
-1. **Cache warm-up:** a warm-up for `uk,ar,ru,pl,ro,fa,ps,ku,ti,so,sq,fr,it` was started from the previous
-   laptop. If unsure, re-run it; pass 2 should be all cached, and 422 rows are fine (those items show the class
-   language):
-   `python infra/smoke.py --skip-checks --warm uk,ar --passes 2`
+1. **Cache warm-up: done** for `uk,ar,ru,pl,ro,fa,ps,ku,ti,so,sq,fr,it` against the current API.
+   - Result: 880 of 923 cached, pass 2 all cached, `smoke: OK`.
+   - 43 were rejected by the checks; those items show the class language. Most are Tigrinya (ti), plus the
+     two-way-table item `ccss_hss_cp_a_3_3` in 12 languages.
+   - A redeploy without a `TRANSLATION_VERSION` change keeps the cache.
+   - Re-run only after changing the prompts or checks:
+     `python infra/smoke.py --skip-checks --warm uk,ar --passes 2`
 2. **Browser demo flows** (`docs/FREEZE.md` §5) on laptop and phone, in a private window. They were never clicked
    through in a real browser; only automated flow tests over the real content ran.
 3. **Freeze tag** (§6): redeploy the API from `main` first so `/health` reports the tagged commit
