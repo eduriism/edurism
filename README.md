@@ -21,22 +21,22 @@ More sources, and what we must not claim: [`docs/DECISIONS.md`](docs/DECISIONS.m
 
 ## What Edurism covers today
 
-Three topics. A learner picks one (or searches for it; the search matches keywords and synonyms, with no AI) and starts from a real problem taken from an openly licensed source.
+Three topics, always listed as buttons. A learner picks one, or types what they're stuck on: the search matches keywords and synonyms (no AI), **suggests the closest covered topic and asks to confirm** ("Closest topic we cover: … — is this what you need?"). It never starts a topic by itself. Each topic starts from a real problem taken from an openly licensed source.
 
 | Topic | Entry problem | Target standard (Common Core) |
 |---|---|---|
-| **Conditional probability** | `entry_cond_prob` | HSS-CP.A.3 (HSS-CP.B.6 is also on the map) |
+| **Conditional probability** | `entry_cond_prob` | HSS-CP.A.3 |
 | **Solving linear equations** | `entry_linear_eq` | 8.EE.C.7.b |
 | **Area of rectangles** (word problems) | `entry_area_rect` | 3.MD.C.7.b |
 
-Below each topic, the map holds the earlier concepts that **build towards** it in the expert graph (for example, compound probability below conditional probability). The graph extract has 33 concepts and 43 "builds towards" links across the three topics (at most 12 standards per topic). A concept stays in the app only if it has at least 2 sourced questions, so the shipped map can be smaller. Exact counts: [`content/sources/README.md`](content/sources/README.md) (graph) and [`content/sources/QUESTIONS.md`](content/sources/QUESTIONS.md) (questions).
+Below each topic, the map holds the earlier concepts that **build towards** it in the expert graph (for example, compound probability below conditional probability). The graph extract keeps at most 12 standards per topic. A concept stays in the app only if it has at least 2 sourced questions; when one is dropped, every earlier concept that no longer leads to the topic is dropped with it (links are never invented or rewired), so the shipped map is smaller than the extract. Each concept shows a short label we shortened from the official standard text; the full official statement is shown with its source. Exact counts: [`content/sources/README.md`](content/sources/README.md) (graph) and [`content/sources/QUESTIONS.md`](content/sources/QUESTIONS.md) (questions).
 
 ## Not covered yet
 
 - **Any other topic as a starting problem.** Edurism shows a clear **"We don't cover this topic yet"** screen that lists the three covered topics. It never shows random or unrelated sums instead.
 - **Earlier concepts as their own topic.** They appear only as steps on the map below a covered topic.
 - **Answers that aren't a single number:** algebraic expressions, multiple choice, proofs, answers with units. Answers are integers, decimals or fractions.
-- **Repair paths.** The v1 repair paths were AI-written and were removed. A maths root is shown on the map and the learner goes to the retry. Repair paths from curated, licensed sources are planned.
+- **Worked examples and multi-step repair paths.** The v1 repair paths were AI-written and were removed. In v2 a maths root gets the official standard statement for that concept, one practice question from it, and then the retry. Worked examples from curated, licensed sources are planned.
 - **Human-reviewed translations.** English is the source language; every other language is machine-translated and marked as such.
 - **Real learners.** No study with real learners yet; the benchmark uses simulated ones.
 - **Not modelled:** two gaps at once (one per run), learners weak in both languages, dyscalculia, anxiety, visual impairment.
@@ -44,15 +44,16 @@ Below each topic, the map holds the earlier concepts that **build towards** it i
 ## How the content is made (curated, not generated)
 
 - **The map** comes from an expert graph: the **Math Coherence Map** by Student Achievement Partners, via the **Learning Commons Knowledge Graph v1.17.0** (progressions CC0, graph export CC BY 4.0; standards text: Common Core State Standards, CC BY 4.0 via Common Good Learning Tools). Only its directional "builds towards" links become prerequisites; we never add a link that isn't in the data. Extraction: `backend/scripts/extract_graph.py`, described in `content/sources/README.md`.
-- **Questions and entry problems** come only from cited, openly licensed sources (CC0, CC BY, CC BY-SA, MIT, US public domain; nothing NC or ND). The wording is kept verbatim; any change is marked `adapted` with a note. Answers come from the source's answer key, or are computed and verified in code. Every item carries a `source` object (name, URL, licence) in `content/content.json`.
+- **Questions and entry problems** come only from cited, openly licensed sources (CC0, CC BY, CC BY-SA, MIT, US public domain; nothing NC or ND). The wording is kept as in the source; any change is marked `adapted` with a note. Answers come from the source's answer key, or are computed and verified in code. Every item carries a `source` object (name, URL, licence) in `content/content.json`.
 - **Credits:** [`content/SOURCES.md`](content/SOURCES.md) (graph and source credits, allowed licences) and [`content/sources/QUESTIONS.md`](content/sources/QUESTIONS.md) (every item, with its source and licence).
 
 ## AI only translates (checked in code)
 
 Edurism uses AI for **one job: translating curated text** into other languages. It doesn't write questions, answers, explanations or the map.
 
-- **Before the demo:** German, Turkish and Spanish versions are made with Amazon Bedrock (Claude Haiku, `eu-west-1`) and marked `machine`.
-- **On demand:** any other language is translated once by `POST /translate`, cached, and labelled "auto-translated".
+- **Before the demo:** German, Turkish and Spanish versions of everything a learner reads (questions, entry problems, key terms, concept names and statements, topic titles) are made with Amazon Bedrock (Claude Haiku, `eu-west-1`) and marked `machine`.
+- **On demand:** any other language is translated once by `POST /translate` and cached.
+- **Always labelled:** every machine translation, shipped or on demand, shows "auto-translated" in the app. No person has reviewed them yet.
 - **Every translation is checked in code before it is used:** the same numbers as the source, identical `$…$` maths, the same key-term ids with each term present in the text, and the answer never comes from the model. A translation that fails a check is retried once, then rejected, and the app keeps the class language.
 - **No AI during a diagnosis.** Choosing the next question is a Bayesian engine in the browser.
 
@@ -71,11 +72,11 @@ As of v2. "In the browser" means no server and no AI call is involved.
 |---|---|---|
 | **Diagnosis** | **Real.** Bayesian engine in the browser (TypeScript): next question by maximum expected information gain, stops at 90% confidence or 12 questions. No AI call during a diagnosis. | `frontend/src/engine/engine.ts` |
 | Plan B engine | Off by default. `?engine=mock` switches to a scripted walk down the map (emergencies only). | `frontend/src/engine/mock.ts`, `index.ts` |
-| **Topic choice** | **Real**, in the browser: pick or search one of the three covered topics (keyword and synonym matching, no AI). Anything else gets the "We don't cover this topic yet" screen. | `frontend/src/pages/` |
-| Answers, result map, blocking words, retry | **Real**, in the browser, from static content. | `frontend/src/pages/` |
-| **Content** | **Static file, curated.** Concepts and links from the Math Coherence Map; questions and entry problems from openly licensed sources, each with a `source` object. **No AI-written maths.** English is the source text; German, Turkish and Spanish are machine translations, checked in code and marked `machine` (none human-reviewed yet). | `content/content.json`, `content/sources/` |
+| **Topic choice** | **Real**, in the browser: the three covered topics are always listed; search (keyword and synonym matching, no AI) suggests the closest one and asks to confirm, never starts by itself. Anything else gets the "We don't cover this topic yet" screen. | `frontend/src/pages/` |
+| Answers, result map, blocking words, retry | **Real**, in the browser, from static content. The result map marks each concept from the learner's own answers: green ✓ = answered right, red ✗ = answered wrong, grey = not asked. The next step (the diagnosed gap) is marked separately, and a language badge shows where a question was wrong in the class language but right in the learner's language. Colour is never the only signal. The retry is graded against the original problem's answer. | `frontend/src/pages/` |
+| **Content** | **Static file, curated.** Concepts and links from the Math Coherence Map; questions and entry problems from openly licensed sources, each with a `source` object. **No AI-written maths.** English is the source text (`human`); German, Turkish and Spanish are machine translations, checked in code, marked `machine` and labelled "auto-translated" (none human-reviewed yet). | `content/content.json`, `content/sources/` |
 | Entry problems | **One sourced problem per covered topic.** | `content/content.json` (`entries`) |
-| Repair paths | **None in v2** (`repairs` is empty). A maths root is shown on the map, then the retry. | `frontend/src/pages/` |
+| Gap step (maths root) | **Real:** the official standard statement for the gap concept (credited, "auto-translated" where machine-translated, English original one click away), then one new practice question from that concept, then the retry. No worked examples (`repairs` is empty in v2). | `frontend/src/pages/` |
 | **On-demand translation** (any other language) | **Live AI when the API is deployed:** `POST /translate` → Bedrock (Claude Haiku) → automatic checks → DynamoDB cache, so each item and language is paid for once. Labelled "auto-translated". Any error → the app quietly keeps the class language. Called only after onboarding, never during a diagnosis. **Status at the freeze:** *(fill in: live / off)* | `backend/app/`, `frontend/src/api/translate.ts` |
 | App interface text | English, German, Turkish, Spanish. Other thinking languages see the interface in English (the exercises themselves are translated). | `frontend/src/i18n/` |
 | **Teacher view** | **Simulated.** A made-up class, generated in the browser from a fixed seed with the real engine, labelled "Sample data". No real learner data exists anywhere. | `frontend/src/teacher/simulateClass.ts` |
