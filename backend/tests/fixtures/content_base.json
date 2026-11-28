@@ -1,0 +1,1735 @@
+{
+  "version": "1.0",
+  "concepts": [
+    {
+      "id": "int_mul",
+      "layer": 0,
+      "prereqs": [],
+      "name": {
+        "en": "Multiplying whole numbers",
+        "de": "Ganze Zahlen multiplizieren"
+      }
+    },
+    {
+      "id": "neg_numbers",
+      "layer": 0,
+      "prereqs": [],
+      "name": {
+        "en": "Negative numbers",
+        "de": "Negative Zahlen"
+      }
+    },
+    {
+      "id": "frac_concept",
+      "layer": 0,
+      "prereqs": [],
+      "name": {
+        "en": "What a fraction is",
+        "de": "Was ein Bruch ist"
+      }
+    },
+    {
+      "id": "frac_equiv",
+      "layer": 1,
+      "prereqs": [
+        "frac_concept",
+        "int_mul"
+      ],
+      "name": {
+        "en": "Equivalent fractions",
+        "de": "Brüche erweitern und kürzen"
+      }
+    },
+    {
+      "id": "order_ops",
+      "layer": 1,
+      "prereqs": [
+        "int_mul",
+        "neg_numbers"
+      ],
+      "name": {
+        "en": "Order of operations",
+        "de": "Rechenreihenfolge"
+      }
+    },
+    {
+      "id": "powers",
+      "layer": 1,
+      "prereqs": [
+        "int_mul"
+      ],
+      "name": {
+        "en": "Powers",
+        "de": "Potenzen"
+      }
+    },
+    {
+      "id": "area_rect",
+      "layer": 1,
+      "prereqs": [
+        "int_mul"
+      ],
+      "name": {
+        "en": "Area of a rectangle",
+        "de": "Flächeninhalt eines Rechtecks"
+      }
+    },
+    {
+      "id": "frac_add",
+      "layer": 2,
+      "prereqs": [
+        "frac_equiv"
+      ],
+      "name": {
+        "en": "Adding fractions",
+        "de": "Brüche addieren"
+      }
+    },
+    {
+      "id": "frac_mul",
+      "layer": 2,
+      "prereqs": [
+        "frac_equiv"
+      ],
+      "name": {
+        "en": "Multiplying fractions",
+        "de": "Brüche multiplizieren"
+      }
+    },
+    {
+      "id": "frac_div",
+      "layer": 2,
+      "prereqs": [
+        "frac_equiv"
+      ],
+      "name": {
+        "en": "Dividing fractions",
+        "de": "Brüche dividieren"
+      }
+    },
+    {
+      "id": "var_expr",
+      "layer": 2,
+      "prereqs": [
+        "order_ops"
+      ],
+      "name": {
+        "en": "Variables and expressions",
+        "de": "Variablen und Terme"
+      }
+    },
+    {
+      "id": "area_rect_word",
+      "layer": 2,
+      "prereqs": [
+        "area_rect"
+      ],
+      "name": {
+        "en": "Rectangle word problems",
+        "de": "Textaufgaben zum Rechteck"
+      }
+    },
+    {
+      "id": "lin_eq",
+      "layer": 3,
+      "prereqs": [
+        "var_expr"
+      ],
+      "name": {
+        "en": "Linear equations",
+        "de": "Lineare Gleichungen"
+      }
+    },
+    {
+      "id": "alg_frac",
+      "layer": 3,
+      "prereqs": [
+        "frac_add",
+        "frac_mul",
+        "var_expr"
+      ],
+      "name": {
+        "en": "Algebraic fractions",
+        "de": "Bruchterme"
+      }
+    },
+    {
+      "id": "func_concept",
+      "layer": 3,
+      "prereqs": [
+        "var_expr"
+      ],
+      "name": {
+        "en": "What a function is",
+        "de": "Was eine Funktion ist"
+      }
+    },
+    {
+      "id": "func_linear",
+      "layer": 4,
+      "prereqs": [
+        "func_concept",
+        "lin_eq"
+      ],
+      "name": {
+        "en": "Linear functions",
+        "de": "Lineare Funktionen"
+      }
+    },
+    {
+      "id": "deriv_concept",
+      "layer": 4,
+      "prereqs": [
+        "func_concept"
+      ],
+      "name": {
+        "en": "What a derivative is",
+        "de": "Was eine Ableitung ist"
+      }
+    },
+    {
+      "id": "deriv_power",
+      "layer": 5,
+      "prereqs": [
+        "deriv_concept",
+        "powers"
+      ],
+      "name": {
+        "en": "Power rule",
+        "de": "Potenzregel"
+      }
+    },
+    {
+      "id": "deriv_sum",
+      "layer": 5,
+      "prereqs": [
+        "deriv_concept"
+      ],
+      "name": {
+        "en": "Sum rule",
+        "de": "Summenregel"
+      }
+    },
+    {
+      "id": "deriv_product",
+      "layer": 5,
+      "prereqs": [
+        "deriv_concept"
+      ],
+      "name": {
+        "en": "Product rule",
+        "de": "Produktregel"
+      }
+    },
+    {
+      "id": "deriv_quotient",
+      "layer": 6,
+      "prereqs": [
+        "deriv_power",
+        "deriv_sum",
+        "deriv_product",
+        "alg_frac"
+      ],
+      "name": {
+        "en": "Quotient rule",
+        "de": "Quotientenregel"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "int_mul_1",
+      "concept": "int_mul",
+      "answer": "56",
+      "answer_type": "integer",
+      "text": {
+        "de": "Berechne $7 \\cdot 8$.",
+        "en": "Calculate $7 \\cdot 8$.",
+        "tr": "$7 \\cdot 8$ işlemini hesapla.",
+        "es": "Calcula $7 \\cdot 8$."
+      },
+      "mistakes": [
+        {
+          "answer": "15",
+          "misconception": "added_instead_of_multiplied"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
+      }
+    },
+    {
+      "id": "int_mul_2",
+      "concept": "int_mul",
+      "answer": "72",
+      "answer_type": "integer",
+      "text": {
+        "de": "Berechne $12 \\cdot 6$.",
+        "en": "Calculate $12 \\cdot 6$.",
+        "tr": "$12 \\cdot 6$ işlemini hesapla.",
+        "es": "Calcula $12 \\cdot 6$."
+      },
+      "mistakes": [
+        {
+          "answer": "18",
+          "misconception": "added_instead_of_multiplied"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
+      }
+    },
+    {
+      "id": "int_mul_3",
+      "concept": "int_mul",
+      "answer": "126",
+      "answer_type": "integer",
+      "text": {
+        "de": "Berechne $9 \\cdot 14$.",
+        "en": "Calculate $9 \\cdot 14$.",
+        "tr": "$9 \\cdot 14$ işlemini hesapla.",
+        "es": "Calcula $9 \\cdot 14$."
+      },
+      "mistakes": [
+        {
+          "answer": "23",
+          "misconception": "added_instead_of_multiplied"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
+      }
+    },
+    {
+      "id": "neg_numbers_1",
+      "concept": "neg_numbers",
+      "answer": "5",
+      "answer_type": "integer",
+      "text": {
+        "de": "Berechne $-3 + 8$.",
+        "en": "Calculate $-3 + 8$."
+      },
+      "mistakes": [
+        {
+          "answer": "-11",
+          "misconception": "sign_error"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "neg_numbers_2",
+      "concept": "neg_numbers",
+      "answer": "-5",
+      "answer_type": "integer",
+      "text": {
+        "de": "Berechne $4 - 9$.",
+        "en": "Calculate $4 - 9$."
+      },
+      "mistakes": [
+        {
+          "answer": "5",
+          "misconception": "sign_error"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "neg_numbers_3",
+      "concept": "neg_numbers",
+      "answer": "24",
+      "answer_type": "integer",
+      "text": {
+        "de": "Berechne $(-6) \\cdot (-4)$.",
+        "en": "Calculate $(-6) \\cdot (-4)$."
+      },
+      "mistakes": [
+        {
+          "answer": "-24",
+          "misconception": "sign_rule_product"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "frac_concept_1",
+      "concept": "frac_concept",
+      "answer": "3/8",
+      "answer_type": "fraction",
+      "text": {
+        "de": "Eine Pizza wird in 8 gleich große Stücke geteilt. Du isst 3 Stücke. Welchen Bruchteil der Pizza hast du gegessen?",
+        "en": "A pizza is cut into 8 equal slices. You eat 3 slices. What fraction of the pizza have you eaten?"
+      },
+      "mistakes": [
+        {
+          "answer": "3/5",
+          "misconception": "part_to_rest_ratio"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "frac_concept_2",
+      "concept": "frac_concept",
+      "answer": "3",
+      "answer_type": "integer",
+      "text": {
+        "de": "Wie viel ist $\\frac{1}{4}$ von $12$?",
+        "en": "What is $\\frac{1}{4}$ of $12$?"
+      },
+      "mistakes": [
+        {
+          "answer": "48",
+          "misconception": "multiplied_by_denominator"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "frac_concept_3",
+      "concept": "frac_concept",
+      "answer": "8",
+      "answer_type": "integer",
+      "text": {
+        "de": "Wie viele Achtel ergeben zusammen ein Ganzes?",
+        "en": "How many eighths make one whole?"
+      },
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "frac_equiv_1",
+      "concept": "frac_equiv",
+      "answer": "8",
+      "answer_type": "integer",
+      "text": {
+        "de": "Welche Zahl gehört in das Kästchen? $\\frac{2}{3} = \\frac{\\square}{12}$",
+        "en": "Which number goes in the box? $\\frac{2}{3} = \\frac{\\square}{12}$"
+      },
+      "mistakes": [
+        {
+          "answer": "11",
+          "misconception": "added_instead_of_multiplied"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "frac_equiv_2",
+      "concept": "frac_equiv",
+      "answer": "4",
+      "answer_type": "integer",
+      "text": {
+        "de": "Welche Zahl gehört in das Kästchen? $\\frac{18}{24} = \\frac{3}{\\square}$",
+        "en": "Which number goes in the box? $\\frac{18}{24} = \\frac{3}{\\square}$"
+      },
+      "mistakes": [
+        {
+          "answer": "9",
+          "misconception": "subtracted_instead_of_divided"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "frac_equiv_3",
+      "concept": "frac_equiv",
+      "answer": "15",
+      "answer_type": "integer",
+      "text": {
+        "de": "Erweitere $\\frac{3}{4}$ auf den Nenner $20$. Wie lautet der neue Zähler?",
+        "en": "Rewrite $\\frac{3}{4}$ with the denominator $20$. What is the new numerator?"
+      },
+      "key_terms": [
+        {
+          "id": "numerator",
+          "text": {
+            "de": "Zähler",
+            "en": "numerator"
+          }
+        },
+        {
+          "id": "denominator",
+          "text": {
+            "de": "Nenner",
+            "en": "denominator"
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "answer": "19",
+          "misconception": "added_instead_of_multiplied"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "order_ops_1",
+      "concept": "order_ops",
+      "answer": "23",
+      "answer_type": "integer",
+      "text": {
+        "de": "Berechne $3 + 4 \\cdot 5$.",
+        "en": "Calculate $3 + 4 \\cdot 5$."
+      },
+      "mistakes": [
+        {
+          "answer": "35",
+          "misconception": "left_to_right"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "order_ops_2",
+      "concept": "order_ops",
+      "answer": "19",
+      "answer_type": "integer",
+      "text": {
+        "de": "Berechne $(2 + 3) \\cdot 4 - 1$.",
+        "en": "Calculate $(2 + 3) \\cdot 4 - 1$."
+      },
+      "mistakes": [
+        {
+          "answer": "15",
+          "misconception": "wrong_grouping"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "order_ops_3",
+      "concept": "order_ops",
+      "answer": "5",
+      "answer_type": "integer",
+      "text": {
+        "de": "Berechne $10 - 2 \\cdot 3 + 1$.",
+        "en": "Calculate $10 - 2 \\cdot 3 + 1$."
+      },
+      "mistakes": [
+        {
+          "answer": "25",
+          "misconception": "left_to_right"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "powers_1",
+      "concept": "powers",
+      "answer": "32",
+      "answer_type": "integer",
+      "text": {
+        "de": "Berechne $2^5$.",
+        "en": "Calculate $2^5$."
+      },
+      "mistakes": [
+        {
+          "answer": "10",
+          "misconception": "multiplied_base_exponent"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "powers_2",
+      "concept": "powers",
+      "answer": "7",
+      "answer_type": "integer",
+      "text": {
+        "de": "Welche Zahl gehört in das Kästchen? $x^3 \\cdot x^4 = x^{\\square}$",
+        "en": "Which number goes in the box? $x^3 \\cdot x^4 = x^{\\square}$"
+      },
+      "mistakes": [
+        {
+          "answer": "12",
+          "misconception": "multiplied_exponents"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "powers_3",
+      "concept": "powers",
+      "answer": "64",
+      "answer_type": "integer",
+      "text": {
+        "de": "Berechne $4^3$.",
+        "en": "Calculate $4^3$."
+      },
+      "mistakes": [
+        {
+          "answer": "12",
+          "misconception": "multiplied_base_exponent"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "area_rect_1",
+      "concept": "area_rect",
+      "answer": "21",
+      "answer_type": "integer",
+      "text": {
+        "de": "Ein Rechteck hat die Seiten $a = 7$ und $b = 3$. Berechne $A = a \\cdot b$.",
+        "en": "A rectangle has sides $a = 7$ and $b = 3$. Calculate $A = a \\cdot b$.",
+        "tr": "Bir dikdörtgenin kenarları $a = 7$ ve $b = 3$. $A = a \\cdot b$ değerini hesapla.",
+        "es": "Un rectángulo tiene los lados $a = 7$ y $b = 3$. Calcula $A = a \\cdot b$."
+      },
+      "mistakes": [
+        {
+          "answer": "10",
+          "misconception": "added_sides"
+        },
+        {
+          "answer": "20",
+          "misconception": "perimeter_instead_of_area"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
+      }
+    },
+    {
+      "id": "area_rect_2",
+      "concept": "area_rect",
+      "answer": "54",
+      "answer_type": "integer",
+      "text": {
+        "de": "Rechteck: $a = 9$, $b = 6$. Berechne $A = a \\cdot b$.",
+        "en": "Rectangle: $a = 9$, $b = 6$. Calculate $A = a \\cdot b$.",
+        "tr": "Dikdörtgen: $a = 9$, $b = 6$. $A = a \\cdot b$ değerini hesapla.",
+        "es": "Rectángulo: $a = 9$, $b = 6$. Calcula $A = a \\cdot b$."
+      },
+      "mistakes": [
+        {
+          "answer": "30",
+          "misconception": "perimeter_instead_of_area"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
+      }
+    },
+    {
+      "id": "area_rect_3",
+      "concept": "area_rect",
+      "answer": "60",
+      "answer_type": "integer",
+      "text": {
+        "de": "Ein Rechteck hat die Seiten $a = 12$ und $b = 5$. Berechne $A = a \\cdot b$.",
+        "en": "A rectangle has sides $a = 12$ and $b = 5$. Calculate $A = a \\cdot b$.",
+        "tr": "Bir dikdörtgenin kenarları $a = 12$ ve $b = 5$. $A = a \\cdot b$ değerini hesapla.",
+        "es": "Un rectángulo tiene los lados $a = 12$ y $b = 5$. Calcula $A = a \\cdot b$."
+      },
+      "mistakes": [
+        {
+          "answer": "34",
+          "misconception": "perimeter_instead_of_area"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
+      }
+    },
+    {
+      "id": "frac_add_1",
+      "concept": "frac_add",
+      "answer": "7/12",
+      "answer_type": "fraction",
+      "text": {
+        "de": "Berechne $\\frac{1}{3} + \\frac{1}{4}$.",
+        "en": "Calculate $\\frac{1}{3} + \\frac{1}{4}$."
+      },
+      "mistakes": [
+        {
+          "answer": "2/7",
+          "misconception": "add_tops_bottoms"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "frac_add_2",
+      "concept": "frac_add",
+      "answer": "1/2",
+      "answer_type": "fraction",
+      "text": {
+        "de": "Berechne $\\frac{2}{5} + \\frac{1}{10}$.",
+        "en": "Calculate $\\frac{2}{5} + \\frac{1}{10}$."
+      },
+      "mistakes": [
+        {
+          "answer": "3/15",
+          "misconception": "add_tops_bottoms"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "frac_add_3",
+      "concept": "frac_add",
+      "answer": "2/3",
+      "answer_type": "fraction",
+      "text": {
+        "de": "Berechne $\\frac{1}{2} + \\frac{1}{6}$.",
+        "en": "Calculate $\\frac{1}{2} + \\frac{1}{6}$."
+      },
+      "mistakes": [
+        {
+          "answer": "2/8",
+          "misconception": "add_tops_bottoms"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "frac_mul_1",
+      "concept": "frac_mul",
+      "answer": "1/2",
+      "answer_type": "fraction",
+      "text": {
+        "de": "Berechne $\\frac{2}{3} \\cdot \\frac{3}{4}$.",
+        "en": "Calculate $\\frac{2}{3} \\cdot \\frac{3}{4}$."
+      },
+      "mistakes": [
+        {
+          "answer": "8/9",
+          "misconception": "cross_multiplied"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "frac_mul_2",
+      "concept": "frac_mul",
+      "answer": "6",
+      "answer_type": "integer",
+      "text": {
+        "de": "Berechne $\\frac{3}{5} \\cdot 10$.",
+        "en": "Calculate $\\frac{3}{5} \\cdot 10$."
+      },
+      "mistakes": [
+        {
+          "answer": "30/50",
+          "misconception": "multiplied_numerator_and_denominator"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "frac_mul_3",
+      "concept": "frac_mul",
+      "answer": "2/7",
+      "answer_type": "fraction",
+      "text": {
+        "de": "Berechne $\\frac{1}{2} \\cdot \\frac{4}{7}$.",
+        "en": "Calculate $\\frac{1}{2} \\cdot \\frac{4}{7}$."
+      },
+      "mistakes": [
+        {
+          "answer": "7/8",
+          "misconception": "cross_multiplied"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "var_expr_1",
+      "concept": "var_expr",
+      "answer": "17",
+      "answer_type": "integer",
+      "text": {
+        "de": "Berechne $3x + 2$ für $x = 5$.",
+        "en": "Calculate $3x + 2$ for $x = 5$."
+      },
+      "mistakes": [
+        {
+          "answer": "37",
+          "misconception": "concatenated_coefficient"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "var_expr_2",
+      "concept": "var_expr",
+      "answer": "14",
+      "answer_type": "integer",
+      "text": {
+        "de": "Berechne $2(x + 3)$ für $x = 4$.",
+        "en": "Calculate $2(x + 3)$ for $x = 4$."
+      },
+      "mistakes": [
+        {
+          "answer": "11",
+          "misconception": "distribution_error"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "var_expr_3",
+      "concept": "var_expr",
+      "answer": "6",
+      "answer_type": "integer",
+      "text": {
+        "de": "Welche Zahl gehört in das Kästchen? $4a + 3a - a = \\square \\cdot a$",
+        "en": "Which number goes in the box? $4a + 3a - a = \\square \\cdot a$"
+      },
+      "mistakes": [
+        {
+          "answer": "7",
+          "misconception": "dropped_term"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "area_rect_word_1",
+      "concept": "area_rect_word",
+      "answer": "15",
+      "answer_type": "integer",
+      "text": {
+        "de": "Ein Teppich hat eine Länge von 5 m und eine Breite von 3 m. Wie groß ist sein Flächeninhalt in m²?",
+        "en": "A rug has a length of 5 m and a width of 3 m. What is its area in m²?",
+        "tr": "Bir halının uzunluğu 5 m, genişliği 3 m'dir. Halının alanı kaç m²'dir?",
+        "es": "Una alfombra tiene un largo de 5 m y un ancho de 3 m. ¿Cuál es su área en m²?"
+      },
+      "key_terms": [
+        {
+          "id": "length",
+          "text": {
+            "de": "Länge",
+            "en": "length",
+            "tr": "uzunluk",
+            "es": "largo"
+          }
+        },
+        {
+          "id": "width",
+          "text": {
+            "de": "Breite",
+            "en": "width",
+            "tr": "genişlik",
+            "es": "ancho"
+          }
+        },
+        {
+          "id": "area",
+          "text": {
+            "de": "Flächeninhalt",
+            "en": "area",
+            "tr": "alan",
+            "es": "área"
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "answer": "16",
+          "misconception": "perimeter_instead_of_area"
+        },
+        {
+          "answer": "8",
+          "misconception": "added_sides"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
+      }
+    },
+    {
+      "id": "area_rect_word_2",
+      "concept": "area_rect_word",
+      "answer": "24",
+      "answer_type": "integer",
+      "text": {
+        "de": "Ein Zimmer hat eine Länge von 6 m und eine Breite von 4 m. Sein Umfang beträgt 20 m. Wie groß ist sein Flächeninhalt in m²?",
+        "en": "A room has a length of 6 m and a width of 4 m. Its perimeter is 20 m. What is its area in m²?",
+        "tr": "Bir odanın uzunluğu 6 m, genişliği 4 m'dir. Odanın çevresi 20 m'dir. Odanın alanı kaç m²'dir?",
+        "es": "Una habitación tiene un largo de 6 m y un ancho de 4 m. Su perímetro es de 20 m. ¿Cuál es su área en m²?"
+      },
+      "key_terms": [
+        {
+          "id": "length",
+          "text": {
+            "de": "Länge",
+            "en": "length",
+            "tr": "uzunluk",
+            "es": "largo"
+          }
+        },
+        {
+          "id": "width",
+          "text": {
+            "de": "Breite",
+            "en": "width",
+            "tr": "genişlik",
+            "es": "ancho"
+          }
+        },
+        {
+          "id": "perimeter",
+          "text": {
+            "de": "Umfang",
+            "en": "perimeter",
+            "tr": "çevre",
+            "es": "perímetro"
+          }
+        },
+        {
+          "id": "area",
+          "text": {
+            "de": "Flächeninhalt",
+            "en": "area",
+            "tr": "alan",
+            "es": "área"
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "answer": "20",
+          "misconception": "perimeter_instead_of_area"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
+      }
+    },
+    {
+      "id": "area_rect_word_3",
+      "concept": "area_rect_word",
+      "answer": "4",
+      "answer_type": "integer",
+      "text": {
+        "de": "Ein rechteckiges Beet hat einen Flächeninhalt von 32 m² und eine Länge von 8 m. Wie groß ist seine Breite in m?",
+        "en": "A rectangular flower bed has an area of 32 m² and a length of 8 m. What is its width in m?",
+        "tr": "Dikdörtgen biçimindeki bir çiçek tarhının alanı 32 m², uzunluğu 8 m'dir. Tarhın genişliği kaç m'dir?",
+        "es": "Un parterre rectangular tiene un área de 32 m² y un largo de 8 m. ¿Cuál es su ancho en m?"
+      },
+      "key_terms": [
+        {
+          "id": "area",
+          "text": {
+            "de": "Flächeninhalt",
+            "en": "area",
+            "tr": "alan",
+            "es": "área"
+          }
+        },
+        {
+          "id": "length",
+          "text": {
+            "de": "Länge",
+            "en": "length",
+            "tr": "uzunluk",
+            "es": "largo"
+          }
+        },
+        {
+          "id": "width",
+          "text": {
+            "de": "Breite",
+            "en": "width",
+            "tr": "genişlik",
+            "es": "ancho"
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "answer": "24",
+          "misconception": "subtracted_instead_of_divided"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
+      }
+    },
+    {
+      "id": "alg_frac_1",
+      "concept": "alg_frac",
+      "answer": "2",
+      "answer_type": "integer",
+      "text": {
+        "de": "Welche Zahl gehört in das Kästchen? $\\frac{1}{x} + \\frac{1}{x+1} = \\frac{\\square x + 1}{x(x+1)}$",
+        "en": "Which number goes in the box? $\\frac{1}{x} + \\frac{1}{x+1} = \\frac{\\square x + 1}{x(x+1)}$"
+      },
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "alg_frac_2",
+      "concept": "alg_frac",
+      "answer": "5",
+      "answer_type": "integer",
+      "text": {
+        "de": "Welche Zahl gehört in das Kästchen? $\\frac{x}{2} + \\frac{x}{3} = \\frac{\\square x}{6}$",
+        "en": "Which number goes in the box? $\\frac{x}{2} + \\frac{x}{3} = \\frac{\\square x}{6}$"
+      },
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "alg_frac_3",
+      "concept": "alg_frac",
+      "answer": "5",
+      "answer_type": "integer",
+      "text": {
+        "de": "Welche Zahl gehört in das Kästchen? $\\frac{3}{x} - \\frac{1}{2x} = \\frac{\\square}{2x}$",
+        "en": "Which number goes in the box? $\\frac{3}{x} - \\frac{1}{2x} = \\frac{\\square}{2x}$"
+      },
+      "mistakes": [
+        {
+          "answer": "2",
+          "misconception": "subtracted_without_common_denominator"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "func_concept_1",
+      "concept": "func_concept",
+      "answer": "11",
+      "answer_type": "integer",
+      "text": {
+        "de": "Gegeben ist $f(x) = 2x + 3$. Berechne $f(4)$.",
+        "en": "Let $f(x) = 2x + 3$. Calculate $f(4)$."
+      },
+      "mistakes": [
+        {
+          "answer": "27",
+          "misconception": "concatenated_coefficient"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "func_concept_2",
+      "concept": "func_concept",
+      "answer": "7",
+      "answer_type": "integer",
+      "text": {
+        "de": "Gegeben ist $f(x) = 5 - x$. Berechne $f(-2)$.",
+        "en": "Let $f(x) = 5 - x$. Calculate $f(-2)$."
+      },
+      "mistakes": [
+        {
+          "answer": "3",
+          "misconception": "sign_error"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "func_concept_3",
+      "concept": "func_concept",
+      "answer": "-4",
+      "answer_type": "integer",
+      "text": {
+        "de": "Gegeben ist $f(x) = 3x - 4$. Berechne $f(0)$.",
+        "en": "Let $f(x) = 3x - 4$. Calculate $f(0)$."
+      },
+      "mistakes": [
+        {
+          "answer": "-1",
+          "misconception": "substituted_one_for_zero"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "deriv_concept_1",
+      "concept": "deriv_concept",
+      "answer": "3",
+      "answer_type": "integer",
+      "text": {
+        "de": "Die Tangente an den Graphen von $f$ an der Stelle $x = 2$ hat die Gleichung $y = 3x - 1$. Wie groß ist $f'(2)$?",
+        "en": "The tangent to the graph of $f$ at $x = 2$ has the equation $y = 3x - 1$. What is $f'(2)$?"
+      },
+      "key_terms": [
+        {
+          "id": "tangent",
+          "text": {
+            "de": "Tangente",
+            "en": "tangent"
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "answer": "5",
+          "misconception": "evaluated_tangent"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "deriv_concept_2",
+      "concept": "deriv_concept",
+      "answer": "5",
+      "answer_type": "integer",
+      "text": {
+        "de": "Die Funktion $f(x) = 5x + 2$ hat überall dieselbe Steigung. Wie groß ist $f'(x)$?",
+        "en": "The function $f(x) = 5x + 2$ has the same slope everywhere. What is $f'(x)$?"
+      },
+      "key_terms": [
+        {
+          "id": "slope",
+          "text": {
+            "de": "Steigung",
+            "en": "slope"
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "answer": "2",
+          "misconception": "took_intercept"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "deriv_concept_3",
+      "concept": "deriv_concept",
+      "answer": "4",
+      "answer_type": "integer",
+      "text": {
+        "de": "Berechne die mittlere Steigung von $f(x) = 4x + 1$ zwischen $x = 1$ und $x = 3$, also $\\frac{f(3) - f(1)}{3 - 1}$.",
+        "en": "Calculate the average slope of $f(x) = 4x + 1$ between $x = 1$ and $x = 3$, that is $\\frac{f(3) - f(1)}{3 - 1}$."
+      },
+      "key_terms": [
+        {
+          "id": "slope",
+          "text": {
+            "de": "Steigung",
+            "en": "slope"
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "answer": "8",
+          "misconception": "forgot_to_divide"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "deriv_power_1",
+      "concept": "deriv_power",
+      "answer": "12",
+      "answer_type": "integer",
+      "text": {
+        "de": "Gegeben ist $f(x) = x^3$. Berechne $f'(2)$.",
+        "en": "Let $f(x) = x^3$. Calculate $f'(2)$."
+      },
+      "mistakes": [
+        {
+          "answer": "8",
+          "misconception": "evaluated_function"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "deriv_power_2",
+      "concept": "deriv_power",
+      "answer": "24",
+      "answer_type": "integer",
+      "text": {
+        "de": "Gegeben ist $f(x) = 4x^2$. Berechne $f'(3)$.",
+        "en": "Let $f(x) = 4x^2$. Calculate $f'(3)$."
+      },
+      "mistakes": [
+        {
+          "answer": "36",
+          "misconception": "evaluated_function"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "deriv_power_3",
+      "concept": "deriv_power",
+      "answer": "-1/4",
+      "answer_type": "fraction",
+      "text": {
+        "de": "Gegeben ist $f(x) = \\frac{1}{x}$. Berechne $f'(2)$.",
+        "en": "Let $f(x) = \\frac{1}{x}$. Calculate $f'(2)$."
+      },
+      "mistakes": [
+        {
+          "answer": "1/4",
+          "misconception": "lost_minus_sign"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "deriv_sum_1",
+      "concept": "deriv_sum",
+      "answer": "8",
+      "answer_type": "integer",
+      "text": {
+        "de": "Es gilt $g'(2) = 3$ und $h'(2) = 5$. Es ist $f(x) = g(x) + h(x)$. Berechne $f'(2)$.",
+        "en": "Suppose $g'(2) = 3$ and $h'(2) = 5$. Let $f(x) = g(x) + h(x)$. Calculate $f'(2)$."
+      },
+      "mistakes": [
+        {
+          "answer": "15",
+          "misconception": "multiplied_derivatives"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "deriv_sum_2",
+      "concept": "deriv_sum",
+      "answer": "5",
+      "answer_type": "integer",
+      "text": {
+        "de": "Es gilt $g'(1) = 4$ und $h'(1) = -1$. Es ist $f(x) = g(x) - h(x)$. Berechne $f'(1)$.",
+        "en": "Suppose $g'(1) = 4$ and $h'(1) = -1$. Let $f(x) = g(x) - h(x)$. Calculate $f'(1)$."
+      },
+      "mistakes": [
+        {
+          "answer": "3",
+          "misconception": "sign_error"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "deriv_sum_3",
+      "concept": "deriv_sum",
+      "answer": "9",
+      "answer_type": "integer",
+      "text": {
+        "de": "Es gilt $g'(0) = 2$. Es ist $f(x) = g(x) + 7x$. Berechne $f'(0)$.",
+        "en": "Suppose $g'(0) = 2$. Let $f(x) = g(x) + 7x$. Calculate $f'(0)$."
+      },
+      "mistakes": [
+        {
+          "answer": "2",
+          "misconception": "dropped_term"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "deriv_product_1",
+      "concept": "deriv_product",
+      "answer": "19",
+      "answer_type": "integer",
+      "text": {
+        "de": "Es gilt $u(2) = 3$, $u'(2) = 1$, $v(2) = 4$ und $v'(2) = 5$. Es ist $f(x) = u(x) \\cdot v(x)$. Berechne $f'(2)$.",
+        "en": "Suppose $u(2) = 3$, $u'(2) = 1$, $v(2) = 4$ and $v'(2) = 5$. Let $f(x) = u(x) \\cdot v(x)$. Calculate $f'(2)$."
+      },
+      "mistakes": [
+        {
+          "answer": "5",
+          "misconception": "multiplied_derivatives"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "deriv_product_2",
+      "concept": "deriv_product",
+      "answer": "13",
+      "answer_type": "integer",
+      "text": {
+        "de": "Es gilt $u(1) = 2$, $u'(1) = 3$, $v(1) = 5$ und $v'(1) = -1$. Es ist $f(x) = u(x) \\cdot v(x)$. Berechne $f'(1)$.",
+        "en": "Suppose $u(1) = 2$, $u'(1) = 3$, $v(1) = 5$ and $v'(1) = -1$. Let $f(x) = u(x) \\cdot v(x)$. Calculate $f'(1)$."
+      },
+      "mistakes": [
+        {
+          "answer": "-3",
+          "misconception": "multiplied_derivatives"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "deriv_product_3",
+      "concept": "deriv_product",
+      "answer": "7",
+      "answer_type": "integer",
+      "text": {
+        "de": "Gegeben ist $f(x) = x \\cdot (x + 1)$. Berechne $f'(3)$ mit der Produktregel.",
+        "en": "Let $f(x) = x \\cdot (x + 1)$. Calculate $f'(3)$ with the product rule."
+      },
+      "mistakes": [
+        {
+          "answer": "1",
+          "misconception": "multiplied_derivatives"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "deriv_quotient_1",
+      "concept": "deriv_quotient",
+      "answer": "-5",
+      "answer_type": "integer",
+      "text": {
+        "de": "Es gilt $u(1) = 2$, $u'(1) = 3$, $v(1) = 1$ und $v'(1) = 4$. Es ist $f(x) = \\frac{u(x)}{v(x)}$. Berechne $f'(1)$.",
+        "en": "Suppose $u(1) = 2$, $u'(1) = 3$, $v(1) = 1$ and $v'(1) = 4$. Let $f(x) = \\frac{u(x)}{v(x)}$. Calculate $f'(1)$."
+      },
+      "mistakes": [
+        {
+          "answer": "3/4",
+          "misconception": "divided_derivatives"
+        },
+        {
+          "answer": "5",
+          "misconception": "swapped_numerator_terms"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "deriv_quotient_2",
+      "concept": "deriv_quotient",
+      "answer": "1/4",
+      "answer_type": "fraction",
+      "text": {
+        "de": "Gegeben ist $f(x) = \\frac{x}{x+1}$. Berechne $f'(1)$.",
+        "en": "Let $f(x) = \\frac{x}{x+1}$. Calculate $f'(1)$."
+      },
+      "mistakes": [
+        {
+          "answer": "-1/4",
+          "misconception": "swapped_numerator_terms"
+        },
+        {
+          "answer": "1",
+          "misconception": "divided_derivatives"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "deriv_quotient_3",
+      "concept": "deriv_quotient",
+      "answer": "-1/2",
+      "answer_type": "fraction",
+      "text": {
+        "de": "Gegeben ist $f(x) = \\frac{x+2}{x}$. Berechne $f'(2)$.",
+        "en": "Let $f(x) = \\frac{x+2}{x}$. Calculate $f'(2)$."
+      },
+      "mistakes": [
+        {
+          "answer": "1/2",
+          "misconception": "swapped_numerator_terms"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "frac_add_r1",
+      "concept": "frac_add",
+      "answer": "7/10",
+      "answer_type": "fraction",
+      "text": {
+        "de": "Berechne $\\frac{1}{2} + \\frac{1}{5}$.",
+        "en": "Calculate $\\frac{1}{2} + \\frac{1}{5}$."
+      },
+      "mistakes": [
+        {
+          "answer": "2/7",
+          "misconception": "add_tops_bottoms"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "frac_add_r2",
+      "concept": "frac_add",
+      "answer": "5/6",
+      "answer_type": "fraction",
+      "text": {
+        "de": "Berechne $\\frac{2}{3} + \\frac{1}{6}$.",
+        "en": "Calculate $\\frac{2}{3} + \\frac{1}{6}$."
+      },
+      "mistakes": [
+        {
+          "answer": "3/9",
+          "misconception": "add_tops_bottoms"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "alg_frac_r1",
+      "concept": "alg_frac",
+      "answer": "3",
+      "answer_type": "integer",
+      "text": {
+        "de": "Welche Zahl gehört in das Kästchen? $\\frac{1}{x} + \\frac{1}{2x} = \\frac{\\square}{2x}$",
+        "en": "Which number goes in the box? $\\frac{1}{x} + \\frac{1}{2x} = \\frac{\\square}{2x}$"
+      },
+      "mistakes": [
+        {
+          "answer": "2",
+          "misconception": "added_numerators_without_common_denominator"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "alg_frac_r2",
+      "concept": "alg_frac",
+      "answer": "3",
+      "answer_type": "integer",
+      "text": {
+        "de": "Welche Zahl gehört in das Kästchen? $\\frac{2}{x} + \\frac{1}{x-1} = \\frac{\\square x - 2}{x(x-1)}$",
+        "en": "Which number goes in the box? $\\frac{2}{x} + \\frac{1}{x-1} = \\frac{\\square x - 2}{x(x-1)}$"
+      },
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "deriv_quotient_r1",
+      "concept": "deriv_quotient",
+      "answer": "-5/4",
+      "answer_type": "fraction",
+      "text": {
+        "de": "Gegeben ist $f(x) = \\frac{1}{x} + \\frac{1}{x+1}$. Berechne $f'(1)$.",
+        "en": "Let $f(x) = \\frac{1}{x} + \\frac{1}{x+1}$. Calculate $f'(1)$."
+      },
+      "mistakes": [
+        {
+          "answer": "-2/5",
+          "misconception": "add_tops_bottoms"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "deriv_quotient_r2",
+      "concept": "deriv_quotient",
+      "answer": "17/36",
+      "answer_type": "fraction",
+      "text": {
+        "de": "Gegeben ist $f(x) = \\frac{x}{x+1} + \\frac{x}{x+2}$. Berechne $f'(1)$.",
+        "en": "Let $f(x) = \\frac{x}{x+1} + \\frac{x}{x+2}$. Calculate $f'(1)$."
+      },
+      "mistakes": [
+        {
+          "answer": "3/13",
+          "misconception": "add_tops_bottoms"
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    }
+  ],
+  "entries": [
+    {
+      "id": "entry_derivative",
+      "persona": "leo",
+      "concept": "deriv_quotient",
+      "class_language": "de",
+      "text": {
+        "de": "Bestimme die Ableitung von $f(x) = \\frac{x}{x+1} - \\frac{1}{x}$ und berechne $f'(2)$.",
+        "en": "Find the derivative of $f(x) = \\frac{x}{x+1} - \\frac{1}{x}$ and calculate $f'(2)$."
+      },
+      "answer": "13/36",
+      "answer_type": "fraction",
+      "attempt": "2/13",
+      "key_terms": [
+        {
+          "id": "derivative",
+          "text": {
+            "de": "Ableitung",
+            "en": "derivative"
+          }
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine"
+      }
+    },
+    {
+      "id": "entry_rectangle",
+      "persona": "child",
+      "concept": "area_rect_word",
+      "class_language": "de",
+      "text": {
+        "de": "Ein rechteckiger Garten hat eine Länge von 8 m und eine Breite von 5 m. Wie groß ist der Flächeninhalt des Gartens in m²?",
+        "en": "A rectangular garden has a length of 8 m and a width of 5 m. What is the area of the garden in m²?",
+        "tr": "Dikdörtgen biçimindeki bir bahçenin uzunluğu 8 m, genişliği 5 m'dir. Bahçenin alanı kaç m²'dir?",
+        "es": "Un jardín rectangular tiene un largo de 8 m y un ancho de 5 m. ¿Cuál es el área del jardín en m²?"
+      },
+      "answer": "40",
+      "answer_type": "integer",
+      "attempt": "26",
+      "key_terms": [
+        {
+          "id": "length",
+          "text": {
+            "de": "Länge",
+            "en": "length",
+            "tr": "uzunluk",
+            "es": "largo"
+          }
+        },
+        {
+          "id": "width",
+          "text": {
+            "de": "Breite",
+            "en": "width",
+            "tr": "genişlik",
+            "es": "ancho"
+          }
+        },
+        {
+          "id": "area",
+          "text": {
+            "de": "Flächeninhalt",
+            "en": "area",
+            "tr": "alan",
+            "es": "área"
+          }
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "machine",
+        "tr": "machine",
+        "es": "machine"
+      }
+    }
+  ],
+  "repairs": [
+    {
+      "concept": "frac_add",
+      "steps": [
+        {
+          "title": {
+            "de": "Brüche addieren: erst denselben Nenner",
+            "en": "Adding fractions: same denominator first"
+          },
+          "worked_example": {
+            "de": "Bei $\\frac{1}{3} + \\frac{1}{4}$ darfst du Zähler und Nenner nicht einzeln addieren: Das ergäbe $\\frac{2}{7}$, und das stimmt nicht. Bringe beide Brüche zuerst auf den gemeinsamen Nenner $12$: $\\frac{1}{3} = \\frac{4}{12}$ und $\\frac{1}{4} = \\frac{3}{12}$. Dann addierst du nur die Zähler: $\\frac{4}{12} + \\frac{3}{12} = \\frac{7}{12}$.",
+            "en": "In $\\frac{1}{3} + \\frac{1}{4}$ you can't add the numerators and the denominators separately: that would give $\\frac{2}{7}$, which is not right. First rewrite both fractions with the common denominator $12$: $\\frac{1}{3} = \\frac{4}{12}$ and $\\frac{1}{4} = \\frac{3}{12}$. Then add only the numerators: $\\frac{4}{12} + \\frac{3}{12} = \\frac{7}{12}$."
+          },
+          "exercises": [
+            "frac_add_r1",
+            "frac_add_r2"
+          ]
+        },
+        {
+          "title": {
+            "de": "Bruchterme addieren",
+            "en": "Adding algebraic fractions"
+          },
+          "worked_example": {
+            "de": "Mit Variablen gilt dieselbe Regel. Bei $\\frac{1}{x} + \\frac{1}{x+2}$ ist der gemeinsame Nenner $x(x+2)$: $\\frac{x+2}{x(x+2)} + \\frac{x}{x(x+2)} = \\frac{2x+2}{x(x+2)}$.",
+            "en": "The same rule works with variables. For $\\frac{1}{x} + \\frac{1}{x+2}$ the common denominator is $x(x+2)$: $\\frac{x+2}{x(x+2)} + \\frac{x}{x(x+2)} = \\frac{2x+2}{x(x+2)}$."
+          },
+          "exercises": [
+            "alg_frac_r1",
+            "alg_frac_r2"
+          ]
+        },
+        {
+          "title": {
+            "de": "Zurück zur Quotientenregel",
+            "en": "Back to the quotient rule"
+          },
+          "worked_example": {
+            "de": "Für $f(x) = \\frac{x}{x+1} - \\frac{1}{x}$ liefert die Quotientenregel $f'(x) = \\frac{1}{(x+1)^2} + \\frac{1}{x^2}$. An der Stelle $x = 3$ addierst du zwei Brüche: $\\frac{1}{16} + \\frac{1}{9} = \\frac{9}{144} + \\frac{16}{144} = \\frac{25}{144}$.",
+            "en": "For $f(x) = \\frac{x}{x+1} - \\frac{1}{x}$ the quotient rule gives $f'(x) = \\frac{1}{(x+1)^2} + \\frac{1}{x^2}$. At $x = 3$ you add two fractions: $\\frac{1}{16} + \\frac{1}{9} = \\frac{9}{144} + \\frac{16}{144} = \\frac{25}{144}$."
+          },
+          "exercises": [
+            "deriv_quotient_r1",
+            "deriv_quotient_r2"
+          ]
+        }
+      ]
+    }
+  ]
+}

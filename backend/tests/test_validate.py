@@ -199,7 +199,7 @@ def test_key_term_inconsistent_across_questions():
 
 
 def test_translation_status_must_match_text_languages():
-    errs = broken(lambda d: question(d, "frac_add_1")["translation_status"].update(tr="machine"))
+    errs = broken(lambda d: question(d, "frac_add_1")["translation_status"].update(ar="machine"))
     assert_one_error_containing(errs, "question frac_add_1", "translation_status")
 
 

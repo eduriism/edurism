@@ -15,7 +15,9 @@ from pipeline.common import source_hash
 from pipeline.translate_content import Job, apply_glossary, check_translation, numbers_in_text
 
 ROOT = Path(__file__).resolve().parents[2]
-CONTENT_PATH = ROOT / "content" / "content.json"
+# Hand-written content as it was before any real pipeline run (content/content.json minus
+# generated questions and machine translations), so these tests do not depend on what a run added.
+CONTENT_PATH = Path(__file__).parent / "fixtures" / "content_base.json"
 CONTENT = json.loads(CONTENT_PATH.read_text(encoding="utf-8"))
 FAKE = json.loads(
     (Path(__file__).parent / "fixtures" / "pipeline_fake_bedrock.json").read_text(encoding="utf-8")
@@ -254,11 +256,21 @@ def test_cli_end_to_end_with_stub(tmp_path, monkeypatch):
 
 
 def test_cli_dry_run_makes_no_calls(tmp_path, capsys):
+    # Drop powers_1's Turkish text so there is work to plan, whatever the real content holds.
+    data = json.loads(CONTENT_PATH.read_text(encoding="utf-8"))
+    q = next(q for q in data["questions"] if q["id"] == "powers_1")
+    q["text"].pop("tr", None)
+    q["translation_status"].pop("tr", None)
+    content = tmp_path / "content.json"
+    content.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+    out_dir = tmp_path / "out"
+    out_dir.mkdir()
+
     client = StubBedrockClient(fake_translator)
     rc = tc.main(
-        ["--dry-run", "--handwritten", "--content", str(CONTENT_PATH), "--out-dir", str(tmp_path)],
+        ["--dry-run", "--handwritten", "--content", str(content), "--out-dir", str(out_dir)],
         client=client,
     )
     assert rc == 0 and client.calls == []
     assert "powers_1" in capsys.readouterr().out
-    assert list(tmp_path.iterdir()) == []
+    assert list(out_dir.iterdir()) == []
