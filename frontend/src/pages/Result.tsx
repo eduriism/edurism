@@ -1,8 +1,16 @@
-import { useEffect, useId, useMemo, useRef } from 'react';
+import { useEffect, useId, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router';
 import { ConceptMap, type ConceptMapNode } from '../components/ConceptMap';
-import { subgraphIds } from '../components/conceptMapLayout';
+import {
+  evidenceFromAnswers,
+  statusOf,
+  subgraphIds,
+  type ConceptEvidence,
+} from '../components/conceptMapLayout';
+import { OfficialStatement } from '../components/OfficialStatement';
 import { useContent } from '../content/ContentProvider';
+import { shown } from '../content/machine';
+import { textDirection } from '../lib/dir';
 import { useI18n } from '../i18n/useT';
 import { useSession } from '../state/session';
 import {
@@ -27,6 +35,8 @@ export function Result() {
   const { state } = useSession();
   const ids = useId();
   const headingRef = useRef<HTMLHeadingElement>(null);
+  // Concept whose details are open (a click on a map node opens and scrolls to it).
+  const [selected, setSelected] = useState<string | null>(null);
 
   const index = content.status === 'ready' ? content.index : null;
   const entry = index && state.entryId ? index.entries.get(state.entryId) : undefined;
@@ -45,9 +55,24 @@ export function Result() {
       }));
   }, [index, entry, uiLang, thinkLang, state.classLang]);
 
+  // Colours come from the actual answers: right, wrong, and wrong in class but right in think.
+  const evidence = useMemo(
+    () =>
+      index
+        ? evidenceFromAnswers(state.answers, (id) => index.questions.get(id)?.concept)
+        : new Map<string, ConceptEvidence>(),
+    [index, state.answers],
+  );
+
   useEffect(() => {
     headingRef.current?.focus();
   }, []);
+
+  useEffect(() => {
+    if (selected === null) return;
+    const el = document.getElementById(`${ids}-detail-${selected}`);
+    if (el && typeof el.scrollIntoView === 'function') el.scrollIntoView({ block: 'nearest' });
+  }, [selected, ids]);
 
   if (content.status === 'loading') return <p role="status">{t('content.loading')}</p>;
   if (content.status === 'error') return <p role="alert">{t('content.error')}</p>;
@@ -155,17 +180,76 @@ export function Result() {
           <ConceptMap
             concepts={nodes}
             rootId={d.outcome === 'concept' ? d.root : null}
-            mastered={d.mastered}
+            evidence={evidence}
             dir={uiDir}
+            onSelect={setSelected}
             labels={{
               title: t('result.map.title'),
+              correct: t('result.map.correct'),
+              wrong: t('result.map.wrong'),
+              untested: t('result.map.untested'),
               root: t('result.map.root'),
-              mastered: t('result.map.mastered'),
-              open: t('result.map.open'),
+              language: t('result.map.language'),
               needs: (names) => t('result.map.needs', { names }),
             }}
           />
         </div>
+      </section>
+
+      <section aria-labelledby={`${ids}-details`} className="flex flex-col gap-3">
+        <h2 id={`${ids}-details`} className="text-lg font-semibold text-ink">
+          {t('result.details.heading')}
+        </h2>
+        <p className="text-sm text-ink-muted">{t('result.details.intro')}</p>
+        <ul className="flex flex-col gap-2" data-testid="concept-details">
+          {[...nodes].reverse().map((node) => {
+            const concept = index.concepts.get(node.id);
+            if (!concept) return null;
+            const name = shown(index.content, concept.name, concept.translation_status, [
+              uiLang,
+              thinkLang,
+              state.classLang,
+            ]);
+            const st = statusOf(evidence.get(node.id));
+            const isRoot = d.outcome === 'concept' && node.id === d.root;
+            const statusText = [
+              t(`result.map.${st}`),
+              ...(isRoot ? [t('result.map.root')] : []),
+              ...(evidence.get(node.id)?.languageBadge ? [t('result.map.language')] : []),
+            ].join(' · ');
+            return (
+              <li key={node.id}>
+                <details
+                  id={`${ids}-detail-${node.id}`}
+                  open={selected === node.id || undefined}
+                  className="rounded-xl border-2 border-line bg-surface-raised p-3"
+                  data-concept={node.id}
+                >
+                  <summary className="min-h-11 cursor-pointer py-2">
+                    <span
+                      lang={name?.lang}
+                      dir={name ? textDirection(name.lang) : undefined}
+                      className="font-semibold text-ink"
+                    >
+                      {name?.text ?? node.id}
+                    </span>
+                    {name?.auto ? (
+                      <span className="text-xs text-ink-muted"> · {t('translation.auto')}</span>
+                    ) : null}
+                    <span className="block text-sm text-ink-muted">{statusText}</span>
+                  </summary>
+                  <div className="pt-2">
+                    <OfficialStatement
+                      content={index.content}
+                      concept={concept}
+                      langs={[thinkLang, state.classLang, uiLang]}
+                    />
+                  </div>
+                </details>
+              </li>
+            );
+          })}
+        </ul>
       </section>
     </section>
   );

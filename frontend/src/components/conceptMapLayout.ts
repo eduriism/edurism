@@ -176,21 +176,16 @@ export function layoutConceptMap(
   return { nodes, edges, width, height, nodeWidth, nodeHeight };
 }
 
-/** Greedy word wrap for SVG labels; long words are hard-cut. */
+/**
+ * Greedy word wrap for SVG labels. Words are never cut: a word longer than `maxChars` gets a
+ * line of its own. If more than `maxLines` lines are needed, the label ends after the last whole
+ * word that fits, followed by "…" (the full name is shown in the details below the map).
+ */
 export function wrapLabel(text: string, maxChars: number, maxLines: number): string[] {
   const words = text.split(/\s+/).filter(Boolean);
   const lines: string[] = [];
   let current = '';
-  for (const raw of words) {
-    let word = raw;
-    while (word.length > maxChars) {
-      if (current) {
-        lines.push(current);
-        current = '';
-      }
-      lines.push(word.slice(0, maxChars));
-      word = word.slice(maxChars);
-    }
+  for (const word of words) {
     if (!current) current = word;
     else if (current.length + 1 + word.length <= maxChars) current += ` ${word}`;
     else {
@@ -201,18 +196,64 @@ export function wrapLabel(text: string, maxChars: number, maxLines: number): str
   if (current) lines.push(current);
   if (lines.length <= maxLines) return lines;
   const kept = lines.slice(0, maxLines);
-  const last = kept[maxLines - 1] ?? '';
-  kept[maxLines - 1] = `${last.slice(0, Math.max(0, maxChars - 1))}…`;
+  kept[maxLines - 1] = `${kept[maxLines - 1] ?? ''}…`;
   return kept;
 }
 
-export type ConceptStatus = 'root' | 'mastered' | 'open';
+/**
+ * What the learner's answers say about one concept.
+ * `languageBadge`: some question of it was answered wrong in the class language and right in
+ * the think language (the language, not the maths, got in the way there).
+ */
+export interface ConceptEvidence {
+  right: number;
+  wrong: number;
+  languageBadge: boolean;
+}
 
-export function statusOf(
-  id: string,
-  rootId: string | null,
-  mastered: ReadonlySet<string>,
-): ConceptStatus {
-  if (id === rootId) return 'root';
-  return mastered.has(id) ? 'mastered' : 'open';
+/** One recorded answer, as the session stores it. */
+export interface AnswerLike {
+  ask: { questionId: string; lang: 'class' | 'think' };
+  correct: boolean;
+}
+
+/** Evidence per concept from the recorded answers. Concepts never asked are absent. */
+export function evidenceFromAnswers(
+  answers: readonly AnswerLike[],
+  conceptOf: (questionId: string) => string | undefined,
+): Map<string, ConceptEvidence> {
+  const out = new Map<string, ConceptEvidence>();
+  const classWrong = new Set<string>();
+  const thinkRight = new Set<string>();
+  for (const a of answers) {
+    const concept = conceptOf(a.ask.questionId);
+    if (concept === undefined) continue;
+    const e = out.get(concept) ?? { right: 0, wrong: 0, languageBadge: false };
+    if (a.correct) e.right++;
+    else e.wrong++;
+    out.set(concept, e);
+    if (a.ask.lang === 'class' && !a.correct) classWrong.add(a.ask.questionId);
+    if (a.ask.lang === 'think' && a.correct) thinkRight.add(a.ask.questionId);
+  }
+  for (const id of classWrong) {
+    if (!thinkRight.has(id)) continue;
+    const concept = conceptOf(id);
+    const e = concept === undefined ? undefined : out.get(concept);
+    if (e) e.languageBadge = true;
+  }
+  return out;
+}
+
+/**
+ * Colour of a concept from the learner's actual answers (contract 7c.3):
+ * - `correct` (green, ✓): asked, and every answer on it was right.
+ * - `wrong` (red, ✗): at least one answer on it was wrong.
+ * - `untested` (grey, dashed): not asked; anything shown about it is inferred.
+ * The diagnosed gap (root) is marked separately, on top of this.
+ */
+export type ConceptStatus = 'correct' | 'wrong' | 'untested';
+
+export function statusOf(evidence: ConceptEvidence | undefined): ConceptStatus {
+  if (!evidence || evidence.right + evidence.wrong === 0) return 'untested';
+  return evidence.wrong > 0 ? 'wrong' : 'correct';
 }
