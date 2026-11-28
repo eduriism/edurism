@@ -1,0 +1,418 @@
+"""Validate content/content.json against the data contract (docs/DECISIONS.md).
+
+Usage (from backend/):
+    python -m pipeline.validate ../content/content.json [--schema ../content/schema.json]
+
+Checks:
+  1. JSON Schema (content/schema.json, draft 2020-12).
+  2. Unique ids; every referenced concept / prereq / repair exercise exists.
+  3. No prerequisite cycles; every prereq sits on a lower layer than the concept.
+  4. Every answer, attempt and mistake parses (pipeline.answer) and matches its answer_type.
+  5. translation_status covers exactly the languages in text.
+  6. Key terms: text in every language of the item, same text for the same id everywhere.
+  7. Every language version of a text has the same $...$ math and the same numbers as the
+     reference language (the entry's class language, else de, else en).
+
+Exit code 0 when valid, 1 otherwise. Errors name the failing id.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sys
+from collections import Counter
+from fractions import Fraction
+from pathlib import Path
+from typing import Any
+
+from jsonschema import Draft202012Validator
+
+from pipeline.answer import normalize, parse_answer
+
+_NUMBER = re.compile(r"(?<![0-9])[0-9]+(?:[.,][0-9]+)?")
+_MATH = re.compile(r"\$([^$]*)\$")
+_KIND = {"concepts": "concept", "questions": "question", "entries": "entry", "repairs": "repair"}
+
+
+class Report:
+    def __init__(self) -> None:
+        self.errors: list[str] = []
+        self.warnings: list[str] = []
+
+    def error(self, where: str, message: str) -> None:
+        self.errors.append(f"[{where}] {message}")
+
+    def warn(self, where: str, message: str) -> None:
+        self.warnings.append(f"[{where}] {message}")
+
+
+# --------------------------------------------------------------------------- schema
+
+
+def schema_errors(data: Any, schema: dict) -> list[str]:
+    validator = Draft202012Validator(schema)
+    out = []
+    for err in sorted(validator.iter_errors(data), key=lambda e: list(map(str, e.absolute_path))):
+        path = "/".join(str(p) for p in err.absolute_path) or "(root)"
+        where = _describe_path(data, list(err.absolute_path))
+        out.append(f"[schema {where}] {path}: {err.message}")
+    return out
+
+
+def _describe_path(data: Any, path: list) -> str:
+    """Turn ['questions', 3, 'answer'] into 'question frac_add_1' when an id is available."""
+    if len(path) >= 2 and isinstance(path[0], str) and isinstance(path[1], int):
+        try:
+            item = data[path[0]][path[1]]
+        except (KeyError, IndexError, TypeError):
+            return path[0]
+        kind = _KIND.get(path[0], path[0])
+        if isinstance(item, dict):
+            ident = item.get("id") or item.get("concept")
+            if isinstance(ident, str):
+                return f"{kind} {ident}"
+        return f"{kind} #{path[1]}"
+    return "content"
+
+
+# --------------------------------------------------------------------------- text helpers
+
+
+def math_segments(text: str) -> list[str] | None:
+    """Return the $...$ segments (whitespace-normalised), or None if the $ are unbalanced."""
+    stripped = text.replace("\\$", "")
+    if stripped.count("$") % 2:
+        return None
+    return [" ".join(m.split()) for m in _MATH.findall(stripped)]
+
+
+def numbers_in(text: str) -> Counter:
+    return Counter(Fraction(n.replace(",", ".")) for n in _NUMBER.findall(text))
+
+
+def _fmt(counter: Counter) -> str:
+    return "[" + ", ".join(str(x) for x in sorted(counter.elements())) + "]"
+
+
+def reference_lang(langs: list[str], preferred: str | None = None) -> str:
+    for candidate in (preferred, "de", "en"):
+        if candidate and candidate in langs:
+            return candidate
+    return sorted(langs)[0]
+
+
+def check_localized(
+    report: Report, where: str, field: str, texts: dict[str, str], preferred: str | None = None
+) -> None:
+    langs = list(texts)
+    ref = reference_lang(langs, preferred)
+    ref_math = math_segments(texts[ref])
+    ref_numbers = numbers_in(texts[ref])
+    for lang, value in texts.items():
+        math = math_segments(value)
+        if math is None:
+            report.error(where, f"{field}.{lang}: unbalanced $ (inline math must be $...$)")
+            continue
+        if lang == ref or ref_math is None:
+            continue
+        if Counter(math) != Counter(ref_math):
+            missing = list((Counter(ref_math) - Counter(math)).elements())
+            extra = list((Counter(math) - Counter(ref_math)).elements())
+            report.error(
+                where, f"{field}.{lang}: math differs from {ref} (missing {missing}, extra {extra})"
+            )
+        numbers = numbers_in(value)
+        if numbers != ref_numbers:
+            report.error(
+                where,
+                f"{field}.{lang}: numbers {_fmt(numbers)} differ from {ref} {_fmt(ref_numbers)}",
+            )
+
+
+# --------------------------------------------------------------------------- answers
+
+
+def check_answer(report: Report, where: str, answer: str, answer_type: str) -> Fraction | None:
+    value = parse_answer(answer)
+    if value is None:
+        report.error(where, f"answer {answer!r} can't be parsed")
+        return None
+    s = normalize(answer)
+    if answer_type == "integer":
+        if value.denominator != 1 or "/" in s or "." in s:
+            report.error(where, f"answer {answer!r} is not an integer (answer_type integer)")
+    elif answer_type == "decimal":
+        if "." not in s or "/" in s:
+            report.error(
+                where, f"answer {answer!r} is not written as a decimal (answer_type decimal)"
+            )
+    elif answer_type == "fraction":
+        if "/" not in s:
+            report.error(
+                where, f"answer {answer!r} is not written as a fraction (answer_type fraction)"
+            )
+        elif value.denominator == 1:
+            report.error(where, f"answer {answer!r} is a whole number; use answer_type integer")
+        else:
+            canonical = f"{value.numerator}/{value.denominator}"
+            if s.lstrip("+") != canonical:
+                report.error(
+                    where, f"answer {answer!r} should be written in lowest terms as {canonical!r}"
+                )
+    return value
+
+
+def check_mistakes(report: Report, where: str, mistakes: list[dict], correct: Fraction | None):
+    seen: set[Fraction] = set()
+    for m in mistakes:
+        value = parse_answer(m["answer"])
+        if value is None:
+            report.error(where, f"mistake answer {m['answer']!r} can't be parsed")
+            continue
+        if correct is not None and value == correct:
+            report.error(where, f"mistake answer {m['answer']!r} equals the correct answer")
+        if value in seen:
+            report.error(where, f"mistake answer {m['answer']!r} is listed twice")
+        seen.add(value)
+
+
+# --------------------------------------------------------------------------- key terms
+
+
+def check_key_terms(
+    report: Report, where: str, item: dict, global_terms: dict[str, dict[str, tuple[str, str]]]
+) -> None:
+    text_langs = set(item["text"])
+    ids_seen: set[str] = set()
+    for term in item.get("key_terms", []):
+        tid = term["id"]
+        if tid in ids_seen:
+            report.error(where, f"key term {tid!r} is listed twice")
+        ids_seen.add(tid)
+        missing = sorted(text_langs - set(term["text"]))
+        if missing:
+            report.error(where, f"key term {tid!r} has no text in {missing}")
+        for lang, value in term["text"].items():
+            known = global_terms.setdefault(tid, {}).get(lang)
+            if known is None:
+                global_terms[tid][lang] = (value, where)
+            elif known[0] != value:
+                report.error(
+                    where,
+                    f"key term {tid!r}.{lang} is {value!r} here but {known[0]!r} in {known[1]}",
+                )
+
+
+def check_status(report: Report, where: str, item: dict) -> None:
+    status = item.get("translation_status")
+    if status is None:
+        return
+    if set(status) != set(item["text"]):
+        report.error(
+            where,
+            f"translation_status languages {sorted(status)} don't match "
+            f"text languages {sorted(item['text'])}",
+        )
+
+
+# --------------------------------------------------------------------------- graph
+
+
+def find_cycle(prereqs: dict[str, list[str]]) -> list[str] | None:
+    WHITE, GREY, BLACK = 0, 1, 2
+    colour = dict.fromkeys(prereqs, WHITE)
+    stack: list[str] = []
+
+    def visit(node: str) -> list[str] | None:
+        colour[node] = GREY
+        stack.append(node)
+        for nxt in prereqs.get(node, []):
+            if nxt not in colour:
+                continue  # unknown prereq, reported elsewhere
+            if colour[nxt] == GREY:
+                return stack[stack.index(nxt) :] + [nxt]
+            if colour[nxt] == WHITE and (cycle := visit(nxt)):
+                return cycle
+        stack.pop()
+        colour[node] = BLACK
+        return None
+
+    for node in prereqs:
+        if colour[node] == WHITE and (cycle := visit(node)):
+            return cycle
+    return None
+
+
+def closure(concept: str, prereqs: dict[str, list[str]]) -> set[str]:
+    seen: set[str] = set()
+    todo = [concept]
+    while todo:
+        c = todo.pop()
+        if c in seen or c not in prereqs:
+            continue
+        seen.add(c)
+        todo.extend(prereqs[c])
+    return seen
+
+
+# --------------------------------------------------------------------------- main checks
+
+
+def referential_checks(data: dict) -> Report:
+    report = Report()
+    concepts = {c["id"]: c for c in data["concepts"]}
+    prereqs = {c["id"]: c["prereqs"] for c in data["concepts"]}
+
+    # unique ids
+    for cid, n in Counter(c["id"] for c in data["concepts"]).items():
+        if n > 1:
+            report.error(f"concept {cid}", f"concept id used {n} times")
+    item_ids = [q["id"] for q in data["questions"]] + [e["id"] for e in data["entries"]]
+    for iid, n in Counter(item_ids).items():
+        if n > 1:
+            report.error(iid, f"id used {n} times across questions and entries")
+    for rc, n in Counter(r["concept"] for r in data["repairs"]).items():
+        if n > 1:
+            report.error(f"repair {rc}", f"{n} repairs for the same concept")
+
+    # graph
+    for cid, c in concepts.items():
+        where = f"concept {cid}"
+        for p in c["prereqs"]:
+            if p == cid:
+                report.error(where, "is its own prerequisite")
+            elif p not in concepts:
+                report.error(where, f"unknown prereq {p!r}")
+            elif concepts[p]["layer"] >= c["layer"]:
+                report.error(
+                    where,
+                    f"layer {c['layer']} must be higher than prereq {p!r} "
+                    f"(layer {concepts[p]['layer']})",
+                )
+    cycle = find_cycle(prereqs)
+    if cycle:
+        report.error("concepts", "prerequisite cycle: " + " -> ".join(cycle))
+
+    # questions
+    questions = {q["id"]: q for q in data["questions"]}
+    global_terms: dict[str, dict[str, tuple[str, str]]] = {}
+    for q in data["questions"]:
+        where = f"question {q['id']}"
+        if q["concept"] not in concepts:
+            report.error(where, f"unknown concept {q['concept']!r}")
+        correct = check_answer(report, where, q["answer"], q["answer_type"])
+        check_mistakes(report, where, q.get("mistakes", []), correct)
+        check_status(report, where, q)
+        check_key_terms(report, where, q, global_terms)
+        check_localized(report, where, "text", q["text"])
+
+    # entries
+    for e in data["entries"]:
+        where = f"entry {e['id']}"
+        if e["concept"] not in concepts:
+            report.error(where, f"unknown concept {e['concept']!r}")
+        if e["class_language"] not in e["text"]:
+            report.error(where, f"no text in its class language {e['class_language']!r}")
+        correct = None
+        if "answer" in e:
+            correct = check_answer(report, where, e["answer"], e["answer_type"])
+        if "attempt" in e:
+            attempt = parse_answer(e["attempt"])
+            if attempt is None:
+                report.error(where, f"attempt {e['attempt']!r} can't be parsed")
+            elif correct is not None and attempt == correct:
+                report.error(where, f"attempt {e['attempt']!r} equals the correct answer")
+        check_status(report, where, e)
+        check_key_terms(report, where, e, global_terms)
+        check_localized(report, where, "text", e["text"], preferred=e["class_language"])
+
+    # repairs
+    for r in data["repairs"]:
+        where = f"repair {r['concept']}"
+        if r["concept"] not in concepts:
+            report.error(where, f"unknown concept {r['concept']!r}")
+        for i, step in enumerate(r["steps"], start=1):
+            swhere = f"{where} step {i}"
+            if set(step["title"]) != set(step["worked_example"]):
+                report.error(swhere, "title and worked_example have different languages")
+            for ex in step["exercises"]:
+                if ex not in questions:
+                    report.error(swhere, f"unknown exercise question {ex!r}")
+            check_localized(report, swhere, "title", step["title"])
+            check_localized(report, swhere, "worked_example", step["worked_example"])
+
+    # coverage warnings (not errors): the engine can't test concepts without questions
+    with_questions = {q["concept"] for q in data["questions"]}
+    for e in data["entries"]:
+        untested = sorted(closure(e["concept"], prereqs) - with_questions)
+        if untested:
+            report.warn(f"entry {e['id']}", f"concepts on its route without questions: {untested}")
+    # any concept on an entry's route can be diagnosed as the root and then needs a repair path
+    on_routes = set().union(*(closure(e["concept"], prereqs) for e in data["entries"]))
+    if repairless := sorted(on_routes - {r["concept"] for r in data["repairs"]}):
+        report.warn(
+            "repairs",
+            f"{len(repairless)} possible root concepts without a repair path: {repairless}",
+        )
+
+    return report
+
+
+def validate(data: Any, schema: dict) -> Report:
+    errors = schema_errors(data, schema)
+    if errors:
+        report = Report()
+        report.errors = errors  # referential checks assume a schema-valid document
+        return report
+    return referential_checks(data)
+
+
+DEFAULT_SCHEMA_PATH = Path(__file__).resolve().parents[2] / "content" / "schema.json"
+
+
+def validate_content(content: Any, schema: dict | None = None) -> list[str]:
+    """Errors for a content dict (empty list = valid). Uses content/schema.json by default."""
+    if schema is None:
+        schema = json.loads(DEFAULT_SCHEMA_PATH.read_text(encoding="utf-8"))
+    return validate(content, schema).errors
+
+
+def summary(data: dict) -> str:
+    return (
+        f"{len(data['concepts'])} concepts, {len(data['questions'])} questions, "
+        f"{len(data['entries'])} entries, {len(data['repairs'])} repairs"
+    )
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description="Validate Edurism content.json")
+    parser.add_argument("content", type=Path)
+    parser.add_argument(
+        "--schema", type=Path, default=None, help="defaults to schema.json next to the content file"
+    )
+    args = parser.parse_args(argv)
+    schema_path = args.schema or args.content.with_name("schema.json")
+
+    try:
+        data = json.loads(args.content.read_text(encoding="utf-8"))
+        schema = json.loads(schema_path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        print(f"ERROR: can't load content or schema: {exc}", file=sys.stderr)
+        return 1
+
+    report = validate(data, schema)
+    for w in report.warnings:
+        print(f"warning: {w}")
+    if report.errors:
+        for e in report.errors:
+            print(f"ERROR {e}", file=sys.stderr)
+        print(f"FAILED: {len(report.errors)} error(s) in {args.content}", file=sys.stderr)
+        return 1
+    print(f"OK: {args.content} ({summary(data)})")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
