@@ -76,7 +76,11 @@ class BedrockConfigError(BedrockError):
 
 
 class StructuredOutputError(BedrockError):
-    """The model answered, but not with a usable call of the forced tool."""
+    """The model answered, but not with a usable call of the forced tool.
+
+    `stop_reason` is the reply's stopReason ("max_tokens": the reply was cut off)."""
+
+    stop_reason: str | None = None
 
 
 @dataclass(frozen=True)
@@ -222,8 +226,13 @@ def extract_tool_input(response: dict, tool_name: str) -> dict:
             return data
     reason = response.get("stopReason")
     if reason == "max_tokens":
-        raise StructuredOutputError("the reply hit maxTokens before the tool call was complete")
-    raise StructuredOutputError(f"no {tool_name!r} tool call in the reply (stopReason={reason})")
+        err = StructuredOutputError("the reply hit maxTokens before the tool call was complete")
+    else:
+        err = StructuredOutputError(
+            f"no {tool_name!r} tool call in the reply (stopReason={reason})"
+        )
+    err.stop_reason = reason
+    raise err
 
 
 def _error_code(exc: ClientError) -> str:
