@@ -72,12 +72,7 @@
       "text_en": "Andre paid \\$13 for 3 books. Diego bought 12 books priced at the same rate. How much did Diego pay for the 12 books?",
       "answer": "52",
       "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "rate",
-          "text_en": "rate"
-        }
-      ],
+      "key_terms": [],
       "source": {
         "name": "Illustrative Mathematics, IM 6–8 Math, Grade 6, Unit 2, Lesson 16, Practice Problem 4 (From Unit 2, Lesson 10)",
         "url": "https://im.kendallhunt.com/MS/students/1/2/16/practice.html",

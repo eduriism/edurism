@@ -310,12 +310,10 @@
     },
     "ccss_6_rp_a_3_2": {
       "source_lang": "en",
-      "source_hash": "ffbafb3583d16a54",
+      "source_hash": "d68e3d4ea1096996",
       "answer": "52",
-      "text": "Andrés pagó \\$13 por 3 libros. Diego compró 12 libros a el mismo ritmo de precio. ¿Cuánto pagó Diego por los 12 libros?",
-      "key_terms": {
-        "rate": "ritmo"
-      },
+      "text": "Andrés pagó \\$13 por 3 libros. Diego compró 12 libros al mismo precio por libro. ¿Cuánto pagó Diego por los 12 libros?",
+      "key_terms": {},
       "model_id": "eu.anthropic.claude-haiku-5-5"
     },
     "ccss_6_rp_a_3_3": {
@@ -687,7 +685,7 @@
       "source_lang": "en",
       "source_hash": "c6acde5e581f4d9d",
       "answer": "3/4",
-      "text": "La tabla de doble entrada muestra el número de condados en el noroeste de Iowa donde el rendimiento medio de maíz fue de más de 200 bushels por acre en los años 2016 y 2017. $\\begin{array}{l|cc}  & \\text{2016} & \\text{2017} \\\\ \\hline \\text{más de 200} & 9 & 6 \\\\ \\text{200 o menos} & 3 & 6 \\end{array}$ ¿Cuál es la probabilidad de que un condado del noroeste de Iowa elegido al azar tuviera un rendimiento medio de maíz de más de 200 bushels por acre, con la condición de que sea de 2016?",
+      "text": "La tabla de doble entrada muestra el número de condados del noroeste de Iowa donde el rendimiento medio de maíz fue superior a 200 bushels por acre en los años 2016 y 2017. $\\begin{array}{l|cc}  & \\text{2016} & \\text{2017} \\\\ \\hline \\text{más de 200} & 9 & 6 \\\\ \\text{200 o menos} & 3 & 6 \\end{array}$ ¿Cuál es la probabilidad de que un condado del noroeste de Iowa, elegido al azar, tuviera un rendimiento medio de maíz superior a 200 bushels por acre, con la condición de que sea de 2016?",
       "key_terms": {
         "two_way_table": "tabla de doble entrada",
         "probability": "probabilidad",

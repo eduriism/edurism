@@ -310,12 +310,10 @@
     },
     "ccss_6_rp_a_3_2": {
       "source_lang": "en",
-      "source_hash": "ffbafb3583d16a54",
+      "source_hash": "d68e3d4ea1096996",
       "answer": "52",
-      "text": "Andre hat \\$13 für 3 Bücher bezahlt. Diego hat 12 Bücher zu demselben Tempo gekauft. Wie viel hat Diego für die 12 Bücher bezahlt?",
-      "key_terms": {
-        "rate": "Tempo"
-      },
+      "text": "Andre hat \\$13 für 3 Bücher bezahlt. Diego kaufte 12 Bücher zum gleichen Preis pro Buch. Wie viel hat Diego für die 12 Bücher bezahlt?",
+      "key_terms": {},
       "model_id": "eu.anthropic.claude-haiku-5-5"
     },
     "ccss_6_rp_a_3_3": {
@@ -469,7 +467,7 @@
       "source_lang": "en",
       "source_hash": "29afb624d5ee495a",
       "answer": "1.4",
-      "text": "Letzte Woche kostete das Kilo Orangen auf dem Bauernmarkt \\$1,75 pro Pfund. Diese Woche ist der Preis um 20 % gesunken. Wie hoch ist der Preis für Orangen diese Woche?",
+      "text": "Letzte Woche kostete der Preis für Orangen auf dem Bauernmarkt \\$1,75 pro Pound. Diese Woche ist der Preis um 20 % gesunken. Was kosten die Orangen diese Woche?",
       "key_terms": {
         "price": "Preis"
       },
@@ -687,7 +685,7 @@
       "source_lang": "en",
       "source_hash": "c6acde5e581f4d9d",
       "answer": "3/4",
-      "text": "Die Häufigkeitstabelle zeigt die Anzahl der Landkreise im Nordwesten von Iowa, in denen der durchschnittliche Maisertrag für die Jahre 2016 und 2017 mehr als 200 Bushel pro Acre betrug. $\\begin{array}{l|cc}  & \\text{Jahr 2016} & \\text{Jahr 2017} \\\\ \\hline \\text{mehr als 200} & 9 & 6 \\\\ \\text{200 oder weniger} & 3 & 6 \\end{array}$ Wie groß ist die Wahrscheinlichkeit, dass ein zufällig ausgewählter Landkreis im Nordwesten von Iowa einen durchschnittlichen Maisertrag von mehr als 200 Bushel pro Acre hatte, unter der Bedingung, dass er aus dem Jahr 2016 stammt?",
+      "text": "Die Häufigkeitstabelle zeigt die Anzahl der Landkreise im Nordwesten von Iowa, in denen der durchschnittliche Maisertrag für die Jahre 2016 und 2017 mehr als 200 Bushel pro Acre betrug. $\\begin{array}{l|cc}  & \\text{2016} & \\text{2017} \\\\ \\hline \\text{mehr als 200} & 9 & 6 \\\\ \\text{200 oder weniger} & 3 & 6 \\end{array}$ Wie groß ist die Wahrscheinlichkeit, dass ein zufällig ausgewählter Landkreis im Nordwesten von Iowa einen durchschnittlichen Maisertrag von mehr als 200 Bushel pro Acre hatte, unter der Bedingung, dass es sich um 2016 handelt?",
       "key_terms": {
         "two_way_table": "Häufigkeitstabelle",
         "probability": "Wahrscheinlichkeit",
