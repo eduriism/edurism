@@ -1,0 +1,233 @@
+{
+  "note": "20 fixed engine parity cases (docs/BUILD_PLAN.md 1.3). 'content' is relative to the repo root. Python: python -m engine.trace <this file> <out>. TS: npx tsx frontend/scripts/export-traces.ts <this file> <out>. Trace file name: <id>.json.",
+  "content": "backend/tests/fixtures/engine_content.json",
+  "cases": [
+    {
+      "id": "c01",
+      "seed": 2026,
+      "entry_id": "entry_derivative",
+      "think_lang": "en",
+      "class_lang": "de",
+      "learner": {
+        "root": "frac_add",
+        "lang_barrier": false
+      },
+      "note": "Leo demo seed"
+    },
+    {
+      "id": "c02",
+      "seed": 7,
+      "entry_id": "entry_derivative",
+      "think_lang": "en",
+      "class_lang": "de",
+      "learner": {
+        "root": "frac_add",
+        "lang_barrier": true
+      }
+    },
+    {
+      "id": "c03",
+      "seed": 11,
+      "entry_id": "entry_derivative",
+      "think_lang": "en",
+      "class_lang": "de",
+      "learner": {
+        "root": "none",
+        "lang_barrier": false
+      }
+    },
+    {
+      "id": "c04",
+      "seed": 12,
+      "entry_id": "entry_derivative",
+      "think_lang": "en",
+      "class_lang": "de",
+      "learner": {
+        "root": "none",
+        "lang_barrier": true
+      }
+    },
+    {
+      "id": "c05",
+      "seed": 13,
+      "entry_id": "entry_derivative",
+      "think_lang": "en",
+      "class_lang": "de",
+      "learner": {
+        "root": "alg_frac",
+        "lang_barrier": false
+      }
+    },
+    {
+      "id": "c06",
+      "seed": 14,
+      "entry_id": "entry_derivative",
+      "think_lang": "en",
+      "class_lang": "de",
+      "learner": {
+        "root": "deriv_quotient",
+        "lang_barrier": true
+      }
+    },
+    {
+      "id": "c07",
+      "seed": 15,
+      "entry_id": "entry_derivative",
+      "think_lang": "tr",
+      "class_lang": "de",
+      "learner": {
+        "root": "frac_add",
+        "lang_barrier": false
+      },
+      "note": "think text only on some questions"
+    },
+    {
+      "id": "c08",
+      "seed": 16,
+      "entry_id": "entry_derivative",
+      "think_lang": "tr",
+      "class_lang": "de",
+      "learner": {
+        "root": "frac_equiv",
+        "lang_barrier": true
+      }
+    },
+    {
+      "id": "c09",
+      "seed": 17,
+      "entry_id": "entry_derivative",
+      "think_lang": "de",
+      "class_lang": "de",
+      "learner": {
+        "root": "frac_add",
+        "lang_barrier": false
+      },
+      "note": "think == class: lang=no hypotheses only"
+    },
+    {
+      "id": "c10",
+      "seed": 18,
+      "entry_id": "entry_derivative",
+      "think_lang": "de",
+      "class_lang": "de",
+      "learner": {
+        "root": "deriv_power",
+        "lang_barrier": false
+      },
+      "note": "think == class"
+    },
+    {
+      "id": "c11",
+      "seed": 19,
+      "entry_id": "entry_derivative",
+      "think_lang": "en",
+      "class_lang": "de",
+      "learner": {
+        "root": "frac_concept",
+        "lang_barrier": false
+      }
+    },
+    {
+      "id": "c12",
+      "seed": 20,
+      "entry_id": "entry_derivative",
+      "think_lang": "en",
+      "class_lang": "de",
+      "learner": {
+        "root": "var_expr",
+        "lang_barrier": true
+      }
+    },
+    {
+      "id": "c13",
+      "seed": 2026,
+      "entry_id": "entry_rectangle",
+      "think_lang": "tr",
+      "class_lang": "de",
+      "learner": {
+        "root": "none",
+        "lang_barrier": true
+      },
+      "note": "rectangle demo seed"
+    },
+    {
+      "id": "c14",
+      "seed": 21,
+      "entry_id": "entry_rectangle",
+      "think_lang": "tr",
+      "class_lang": "de",
+      "learner": {
+        "root": "none",
+        "lang_barrier": false
+      }
+    },
+    {
+      "id": "c15",
+      "seed": 22,
+      "entry_id": "entry_rectangle",
+      "think_lang": "en",
+      "class_lang": "de",
+      "learner": {
+        "root": "area_rect",
+        "lang_barrier": false
+      }
+    },
+    {
+      "id": "c16",
+      "seed": 23,
+      "entry_id": "entry_rectangle",
+      "think_lang": "tr",
+      "class_lang": "de",
+      "learner": {
+        "root": "area_rect_word",
+        "lang_barrier": true
+      }
+    },
+    {
+      "id": "c17",
+      "seed": 24,
+      "entry_id": "entry_rectangle",
+      "think_lang": "de",
+      "class_lang": "de",
+      "learner": {
+        "root": "none",
+        "lang_barrier": false
+      },
+      "note": "think == class"
+    },
+    {
+      "id": "c18",
+      "seed": 25,
+      "entry_id": "entry_rectangle",
+      "think_lang": "tr",
+      "class_lang": "de",
+      "learner": {
+        "root": "int_mul",
+        "lang_barrier": false
+      }
+    },
+    {
+      "id": "c19",
+      "seed": 26,
+      "entry_id": "entry_rectangle",
+      "think_lang": "en",
+      "class_lang": "de",
+      "learner": {
+        "root": "none",
+        "lang_barrier": true
+      }
+    },
+    {
+      "id": "c20",
+      "seed": 4294967295,
+      "entry_id": "entry_derivative",
+      "think_lang": "en",
+      "class_lang": "de",
+      "learner": {
+        "root": "deriv_sum",
+        "lang_barrier": false
+      },
+      "note": "max uint32 seed: learner seed wraps mod 2^32"
+    }
+  ]
+}
