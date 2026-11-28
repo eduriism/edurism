@@ -27,7 +27,7 @@ describe('resolveUiLang', () => {
 
 describe('translate', () => {
   it('returns the message in the UI language', () => {
-    expect(translate('de', 'start.submit')).toBe('Meinen nächsten Schritt finden');
+    expect(translate('de', 'start.submit')).toBe('Mein Thema finden');
   });
 
   it('fills placeholders and leaves unknown ones', () => {

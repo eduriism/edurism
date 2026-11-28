@@ -3,6 +3,8 @@ import { Navigate, useNavigate } from 'react-router';
 import { AnswerInput } from '../components/AnswerInput';
 import { MathText } from '../components/MathText';
 import { ProgressDots } from '../components/ProgressDots';
+import { SourceCredit } from '../components/SourceCredit';
+import { withStatus } from '../content/machine';
 import { useContent } from '../content/ContentProvider';
 import { textFor } from '../api/prefetch';
 import { useI18n } from '../i18n/useT';
@@ -103,7 +105,10 @@ export function Diagnosis() {
   const askLang = currentAsk.lang === 'think' ? thinkLang : state.classLang;
   // Engine only offers "think" when the text exists; the fallbacks are a safety net.
   // A think-language text may be a cached machine translation (fetched after the start screen).
-  const text = textFor(question.text, question.id, [askLang, state.classLang, 'en']);
+  const text = withStatus(
+    textFor(question.text, question.id, [askLang, state.classLang, 'en']),
+    question.translation_status,
+  );
   const ask = currentAsk;
   const n = state.answers.length + 1;
   // The language check: the same question again, now in the learner's own language.
@@ -150,6 +155,7 @@ export function Diagnosis() {
             >
               <MathText text={text.text} />
             </h2>
+            <SourceCredit source={question.source} auto={text.auto} />
           </div>
         ) : null}
 

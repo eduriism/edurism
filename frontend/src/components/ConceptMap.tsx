@@ -3,6 +3,7 @@ import {
   layoutConceptMap,
   statusOf,
   wrapLabel,
+  type ConceptEvidence,
   type ConceptStatus,
   type MapConcept,
 } from './conceptMapLayout';
@@ -15,9 +16,16 @@ export interface ConceptMapNode extends MapConcept {
 export interface ConceptMapLabels {
   /** Accessible name of the whole map. */
   title: string;
+  /** Answered, every answer right (✓). */
+  correct: string;
+  /** At least one answer wrong (✗). */
+  wrong: string;
+  /** Not asked: inferred from the other answers. */
+  untested: string;
+  /** The diagnosed gap: "Your next step". */
   root: string;
-  mastered: string;
-  open: string;
+  /** Language badge: wrong in the class language, right in the think language. */
+  language: string;
   /** "needs: {list}" style prefix for the text alternative; gets the names joined. */
   needs: (names: string) => string;
 }
@@ -25,15 +33,24 @@ export interface ConceptMapLabels {
 export interface ConceptMapProps {
   /** The concepts to show (usually the entry concept and its prerequisites). */
   concepts: readonly ConceptMapNode[];
+  /** The gap found by the diagnosis, or null. */
   rootId: string | null;
-  mastered: readonly string[];
+  /** What the learner's answers say per concept (see `evidenceFromAnswers`). */
+  evidence: ReadonlyMap<string, ConceptEvidence>;
   labels: ConceptMapLabels;
   /** Text direction of the concept names (math-free plain text). */
   dir?: 'ltr' | 'rtl';
+  /**
+   * Called when a node is clicked (mouse/touch). Keyboard and screen-reader users reach the same
+   * details through the page's concept list; the picture itself is hidden from them.
+   */
+  onSelect?: (id: string) => void;
 }
 
-const NODE_W = 150;
-const NODE_H = 64;
+const NODE_W = 160;
+const NODE_H = 84;
+const LABEL_CHARS = 19;
+const LABEL_LINES = 4;
 
 function perRowFor(width: number): number {
   if (width < 480) return 2;
@@ -42,18 +59,36 @@ function perRowFor(width: number): number {
 }
 
 const NODE_CLASS: Record<ConceptStatus, string> = {
-  root: 'fill-navy stroke-navy',
-  mastered: 'fill-mist stroke-mist',
-  open: 'fill-white stroke-slate/50',
+  correct: 'fill-right/10 stroke-right',
+  wrong: 'fill-wrong/10 stroke-wrong',
+  untested: 'fill-cloud stroke-slate/70',
 };
-const TEXT_CLASS: Record<ConceptStatus, string> = {
-  root: 'fill-cloud',
-  mastered: 'fill-navy',
-  open: 'fill-navy',
+const ICON: Record<ConceptStatus, string> = { correct: '✓', wrong: '✗', untested: '?' };
+const ICON_CLASS: Record<ConceptStatus, string> = {
+  correct: 'fill-right',
+  wrong: 'fill-wrong',
+  untested: 'fill-slate',
 };
+const SWATCH_CLASS: Record<ConceptStatus, string> = {
+  correct: 'border border-right bg-right/10 text-right',
+  wrong: 'border border-wrong bg-wrong/10 text-wrong',
+  untested: 'border border-dashed border-slate bg-cloud text-slate',
+};
+const STATUSES: readonly ConceptStatus[] = ['correct', 'wrong', 'untested'];
+/** Dashes for concepts no question was asked about. */
+const DASH = '6 4';
+/** Language badge text: the same in every language, explained in the legend. */
+const LANGUAGE_BADGE = 'Aa';
 
 /** Custom SVG prerequisite map with a screen-reader list alternative. */
-export function ConceptMap({ concepts, rootId, mastered, labels, dir = 'ltr' }: ConceptMapProps) {
+export function ConceptMap({
+  concepts,
+  rootId,
+  evidence,
+  labels,
+  dir = 'ltr',
+  onSelect,
+}: ConceptMapProps) {
   const containerRef = useRef<HTMLDivElement>(null);
   const [width, setWidth] = useState(1024);
   const uid = useId();
@@ -75,22 +110,22 @@ export function ConceptMap({ concepts, rootId, mastered, labels, dir = 'ltr' }: 
     };
   }, []);
 
-  const masteredSet = useMemo(() => new Set(mastered), [mastered]);
   const layout = useMemo(
     () =>
       layoutConceptMap(concepts, {
         maxPerRow: perRowFor(width),
         nodeWidth: NODE_W,
         nodeHeight: NODE_H,
+        padding: 20,
       }),
     [concepts, width],
   );
   const pos = useMemo(() => new Map(layout.nodes.map((n) => [n.id, n])), [layout]);
   const byId = useMemo(() => new Map(concepts.map((c) => [c.id, c])), [concepts]);
   const statusLabel: Record<ConceptStatus, string> = {
-    root: labels.root,
-    mastered: labels.mastered,
-    open: labels.open,
+    correct: labels.correct,
+    wrong: labels.wrong,
+    untested: labels.untested,
   };
 
   // Text alternative: top layer first, like the picture.
@@ -144,58 +179,100 @@ export function ConceptMap({ concepts, rootId, mastered, labels, dir = 'ltr' }: 
           </g>
           <g>
             {layout.nodes.map((n) => {
-              const status = statusOf(n.id, rootId, masteredSet);
+              const ev = evidence.get(n.id);
+              const st = statusOf(ev);
+              const isRoot = n.id === rootId;
               const name = byId.get(n.id)?.name ?? n.id;
-              const lines = wrapLabel(name, 17, 3);
-              const lineH = 16;
+              const lines = wrapLabel(name, LABEL_CHARS, LABEL_LINES);
+              const lineH = 15;
               const firstY = n.y - ((lines.length - 1) * lineH) / 2;
+              const left = n.x - NODE_W / 2;
+              const top = n.y - NODE_H / 2;
               return (
-                <g key={n.id} data-status={status} data-concept={n.id}>
+                <g
+                  key={n.id}
+                  data-status={st}
+                  data-root={isRoot ? 'true' : undefined}
+                  data-language={ev?.languageBadge ? 'true' : undefined}
+                  data-concept={n.id}
+                  onClick={
+                    onSelect
+                      ? () => {
+                          onSelect(n.id);
+                        }
+                      : undefined
+                  }
+                  className={onSelect ? 'cursor-pointer' : undefined}
+                >
+                  <title>{name}</title>
+                  {isRoot ? (
+                    <rect
+                      x={left - 6}
+                      y={top - 6}
+                      width={NODE_W + 12}
+                      height={NODE_H + 12}
+                      rx={16}
+                      className="fill-none stroke-navy"
+                      strokeWidth={3}
+                    />
+                  ) : null}
                   {/* Opaque base so edges passing behind a node don't show through the tint. */}
                   <rect
-                    x={n.x - NODE_W / 2}
-                    y={n.y - NODE_H / 2}
+                    x={left}
+                    y={top}
                     width={NODE_W}
                     height={NODE_H}
                     rx={12}
                     className="fill-surface-raised"
                   />
                   <rect
-                    x={n.x - NODE_W / 2}
-                    y={n.y - NODE_H / 2}
+                    x={left}
+                    y={top}
                     width={NODE_W}
                     height={NODE_H}
                     rx={12}
-                    className={NODE_CLASS[status]}
-                    strokeWidth={status === 'root' ? 3 : 1.5}
-                    strokeDasharray={status === 'open' ? '5 4' : undefined}
+                    className={NODE_CLASS[st]}
+                    strokeWidth={isRoot ? 2.5 : 1.5}
+                    strokeDasharray={st === 'untested' ? DASH : undefined}
                   />
-                  {status !== 'open' && (
-                    <g transform={`translate(${n.x + NODE_W / 2 - 4}, ${n.y - NODE_H / 2 + 4})`}>
-                      {status === 'root' ? (
-                        <>
-                          <circle r={11} className="fill-navy stroke-white" strokeWidth={2} />
-                          <circle r={4.5} className="fill-lime" />
-                        </>
-                      ) : (
-                        <>
-                          <circle r={11} className="fill-white stroke-navy" strokeWidth={1.5} />
-                          <path
-                            d="M-4.5 0.5 L-1.2 3.6 L4.6 -3"
-                            className="fill-none stroke-navy"
-                            strokeWidth={2.2}
-                            strokeLinecap="round"
-                            strokeLinejoin="round"
-                          />
-                        </>
-                      )}
+                  <g transform={`translate(${left + NODE_W - 4}, ${top + 4})`}>
+                    <circle r={11} className={ICON_CLASS[st]} />
+                    <text
+                      textAnchor="middle"
+                      dominantBaseline="central"
+                      className="fill-surface-raised text-[13px] font-bold"
+                    >
+                      {ICON[st]}
+                    </text>
+                  </g>
+                  {isRoot ? (
+                    <g transform={`translate(${left + 4}, ${top + 4})`} data-testid="root-mark">
+                      <circle r={11} className="fill-navy stroke-white" strokeWidth={2} />
+                      <circle r={4.5} className="fill-lime" />
                     </g>
-                  )}
+                  ) : null}
+                  {ev?.languageBadge ? (
+                    <g
+                      transform={`translate(${left + NODE_W / 2 - 15}, ${top + NODE_H - 9})`}
+                      data-testid="language-badge"
+                    >
+                      <rect width={30} height={18} rx={9} className="fill-coral-ink" />
+                      <text
+                        x={15}
+                        y={9}
+                        textAnchor="middle"
+                        dominantBaseline="central"
+                        className="fill-surface-raised text-[11px] font-bold"
+                      >
+                        {LANGUAGE_BADGE}
+                      </text>
+                    </g>
+                  ) : null}
                   <text
                     textAnchor="middle"
                     direction={dir}
-                    className={`${TEXT_CLASS[status]} text-[14px]`}
-                    fontWeight={status === 'root' ? 600 : 400}
+                    className="fill-navy text-[13px]"
+                    fontWeight={isRoot ? 700 : 500}
                   >
                     {lines.map((line, i) => (
                       <tspan key={i} x={n.x} y={firstY + i * lineH} dominantBaseline="central">
@@ -211,42 +288,52 @@ export function ConceptMap({ concepts, rootId, mastered, labels, dir = 'ltr' }: 
       </div>
 
       <figcaption
-        className="mt-4 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm text-navy"
+        className="mt-3 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm text-navy"
         dir={dir}
       >
         <span id={titleId} className="sr-only">
           {labels.title}
         </span>
-        <span className="inline-flex items-center gap-2">
-          <span aria-hidden="true" className="found-node size-4" />
+        {STATUSES.map((st) => (
+          <span key={st} className="inline-flex items-center gap-2" data-legend={st}>
+            <span
+              aria-hidden="true"
+              className={`inline-flex size-5 items-center justify-center rounded text-xs font-bold ${SWATCH_CLASS[st]}`}
+            >
+              {ICON[st]}
+            </span>
+            {statusLabel[st]}
+          </span>
+        ))}
+        <span className="inline-flex items-center gap-2" data-legend="root">
+          <span aria-hidden="true" className="found-node size-5" />
           {labels.root}
         </span>
-        <span className="inline-flex items-center gap-2">
-          <span aria-hidden="true" className="inline-block size-4 rounded bg-mist" />
-          {labels.mastered}
-        </span>
-        <span className="inline-flex items-center gap-2">
+        <span className="inline-flex items-center gap-2" data-legend="language">
           <span
             aria-hidden="true"
-            className="inline-block size-4 rounded border border-dashed border-slate bg-white"
-          />
-          {labels.open}
+            className="inline-flex h-[18px] items-center rounded-full bg-coral-ink px-1.5 text-[11px] font-bold text-surface-raised"
+          >
+            {LANGUAGE_BADGE}
+          </span>
+          {labels.language}
         </span>
       </figcaption>
 
       <ul className="sr-only" aria-labelledby={titleId} dir={dir}>
         {listOrder.map((n) => {
           const concept = byId.get(n.id);
-          const status = statusOf(n.id, rootId, masteredSet);
+          const ev = evidence.get(n.id);
           const needs = (concept?.prereqs ?? [])
             .map((p) => byId.get(p)?.name)
             .filter((x): x is string => x !== undefined);
-          return (
-            <li key={n.id}>
-              {concept?.name ?? n.id}: {statusLabel[status]}
-              {needs.length > 0 ? `. ${labels.needs(needs.join(', '))}` : ''}
-            </li>
-          );
+          const parts = [
+            `${concept?.name ?? n.id}: ${statusLabel[statusOf(ev)]}`,
+            ...(n.id === rootId ? [labels.root] : []),
+            ...(ev?.languageBadge ? [labels.language] : []),
+            ...(needs.length > 0 ? [labels.needs(needs.join(', '))] : []),
+          ];
+          return <li key={n.id}>{parts.join('. ')}</li>;
         })}
       </ul>
     </figure>

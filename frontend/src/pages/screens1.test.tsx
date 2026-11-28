@@ -1,7 +1,8 @@
 import { fireEvent, render, screen, within } from '@testing-library/react';
 import { MemoryRouter, Route, Routes, useLocation } from 'react-router';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import fixture from '../content/fixture/content.json';
+// The real v2 content pack (content/content.json), not a fixture.
+import fixture from '../../../content/content.json';
 import { ContentProvider } from '../content/ContentProvider';
 import { I18nProvider } from '../i18n/I18nProvider';
 import { SessionProvider } from '../state/session';
@@ -47,39 +48,75 @@ afterEach(() => {
 });
 
 describe('screens part 1', () => {
-  it('asks for the problem and the think language before continuing', async () => {
+  it('asks for the topic and the think language before searching', async () => {
     renderApp();
     const [think, cls] = await screen.findAllByRole('combobox');
     expect(cls).toHaveValue('German (Deutsch)');
     expect(think).toHaveValue('');
-    fireEvent.click(screen.getByRole('button', { name: 'Find my next step' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Find my topic' }));
     expect(screen.getAllByRole('alert')).toHaveLength(2);
-    expect(screen.getByRole('textbox', { name: 'What are you stuck on?' })).toHaveAttribute(
-      'aria-invalid',
-      'true',
-    );
+    expect(
+      screen.getByRole('textbox', { name: 'What are you stuck on in maths?' }),
+    ).toHaveAttribute('aria-invalid', 'true');
     expect(screen.getByTestId('path')).toHaveTextContent(/^\/start$/);
   });
 
-  it('falls back to the examples while the intake backend is not there', async () => {
+  it('always lists every covered topic as a button', async () => {
+    renderApp();
+    const list = await screen.findByTestId('covered-topics');
+    const names = within(list)
+      .getAllByRole('button')
+      .map((b) => b.textContent);
+    expect(names).toEqual([
+      'Conditional probability',
+      'Solving linear equations',
+      'Area of rectangles (word problems)',
+    ]);
+  });
+
+  it('suggests the closest topic and waits for the learner to confirm it', async () => {
     renderApp();
     const [think] = await screen.findAllByRole('combobox');
     if (!think) throw new Error('no combobox');
     fireEvent.change(think, { target: { value: 'engl' } });
     fireEvent.keyDown(think, { key: 'Enter' });
-    fireEvent.change(screen.getByRole('textbox', { name: 'What are you stuck on?' }), {
-      target: { value: 'Differentiate x/(x+1). I got 2/13.' },
+    fireEvent.change(screen.getByRole('textbox', { name: 'What are you stuck on in maths?' }), {
+      target: { value: 'I never get P(A|B) right' },
     });
-    fireEvent.click(screen.getByRole('button', { name: 'Find my next step' }));
-    expect(await screen.findByText(/can't read typed exercises yet/)).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Find my topic' }));
+    const suggestion = await screen.findByTestId('topic-suggestion');
+    expect(suggestion).toHaveTextContent('Closest topic we cover: Conditional probability');
+    expect(suggestion).toHaveTextContent('Is this what you need?');
+    // Never starts by itself.
     expect(screen.getByTestId('path')).toHaveTextContent(/^\/start$/);
-    // The learner's words are kept for the next screen.
+    expect(within(screen.getByTestId('covered-topics')).getAllByRole('button')).toHaveLength(3);
+    fireEvent.click(within(suggestion).getByRole('button', { name: 'Yes, start with this topic' }));
+    expect(screen.getByTestId('path')).toHaveTextContent('/exercise');
     expect(JSON.parse(window.sessionStorage.getItem('edurism.session.v2') ?? '{}')).toMatchObject({
-      problemText: 'Differentiate x/(x+1). I got 2/13.',
+      entryId: 'entry_cond_prob',
+      problemText: 'I never get P(A|B) right',
     });
   });
 
-  it('runs the rectangle flow from onboarding to the result', async () => {
+  it('says honestly when a topic is not covered, and still lists the covered ones', async () => {
+    renderApp();
+    const [think] = await screen.findAllByRole('combobox');
+    if (!think) throw new Error('no combobox');
+    fireEvent.change(think, { target: { value: 'engl' } });
+    fireEvent.keyDown(think, { key: 'Enter' });
+    fireEvent.change(screen.getByRole('textbox', { name: 'What are you stuck on in maths?' }), {
+      target: { value: 'derivatives with the quotient rule' },
+    });
+    fireEvent.click(screen.getByRole('button', { name: 'Find my topic' }));
+    expect(await screen.findByTestId('topic-not-covered')).toHaveTextContent(
+      "We don't cover this topic yet",
+    );
+    expect(screen.queryByTestId('topic-suggestion')).toBeNull();
+    expect(within(screen.getByTestId('covered-topics')).getAllByRole('button')).toHaveLength(3);
+    expect(screen.getByTestId('path')).toHaveTextContent(/^\/start$/);
+  });
+
+  it('runs the area flow from the start screen to the result (language barrier)', async () => {
     renderApp();
     const [think] = await screen.findAllByRole('combobox');
     if (!think) throw new Error('no combobox');
@@ -88,40 +125,43 @@ describe('screens part 1', () => {
     // The UI follows the think language: it is Turkish from here on.
     expect(document.documentElement.lang).toBe('tr');
 
-    // Start from the rectangle example (its text now shows in Turkish).
-    const rectangle = screen.getByText(/Bir çiçek tarhı/).closest('button');
-    if (!rectangle) throw new Error('no rectangle example');
-    fireEvent.click(rectangle);
+    const list = screen.getByTestId('covered-topics');
+    const area = list.querySelector('[data-topic="entry_area_rect"]');
+    if (!area) throw new Error('no area topic');
+    // Topic titles in Turkish are machine translations: labelled.
+    expect(area).toHaveTextContent('otomatik çevrildi');
+    fireEvent.click(area);
 
-    // Entry exercise with the failed attempt.
+    // The entry exercise in the class language, with its source and the auto-translated label.
     expect(screen.getByTestId('path')).toHaveTextContent('/exercise');
-    expect(screen.getByText(/Ein Beet ist 6 m lang/)).toBeInTheDocument();
-    expect(document.body.textContent).toContain('22');
-    fireEvent.click(screen.getByRole('button', { name: /Türkçe/ }));
-    expect(screen.getByText(/Bir çiçek tarhı/)).toBeInTheDocument();
-    const next = screen.getAllByRole('link')[0];
+    const entry = fixture.entries.find((e) => e.id === 'entry_area_rect');
+    if (!entry) throw new Error('no entry');
+    expect(document.body.textContent).toContain(entry.text.de.slice(0, 30));
+    expect(screen.getByTestId('source-credit')).toHaveTextContent('GSM8K');
+    expect(screen.getByTestId('source-credit')).toHaveTextContent('MIT');
+    // No failed attempt in v2 content: the panel is hidden.
+    expect(screen.queryByText('Verilen cevap')).toBeNull();
+    const next = document.querySelector('a[href="/diagnosis"]');
     if (!next) throw new Error('no link');
     fireEvent.click(next);
 
-    // Diagnosis: one question per screen, first in the class language.
+    // Diagnosis (mock engine): the first question, first in the class language.
     expect(screen.getByTestId('path')).toHaveTextContent('/diagnosis');
-    expect(screen.getByRole('progressbar')).toHaveAttribute('aria-valuenow', '1');
     expect(screen.getByRole('heading', { level: 2 })).toHaveAttribute('lang', 'de');
-    fireEvent.change(screen.getByRole('textbox'), { target: { value: '22' } });
+    fireEvent.change(screen.getByRole('textbox'), { target: { value: '0' } });
     fireEvent.submit(screen.getByRole('textbox').closest('form') as HTMLFormElement);
 
-    // Then in the think language.
-    expect(screen.getByRole('progressbar')).toHaveAttribute('aria-valuenow', '2');
+    // Then the same question in the think language: answer it right.
     expect(screen.getByRole('heading', { level: 2 })).toHaveAttribute('lang', 'tr');
-    fireEvent.change(screen.getByRole('textbox'), { target: { value: '24' } });
+    const first = fixture.questions.find((q) => q.concept === 'ccss_3_md_c_7_b');
+    if (!first) throw new Error('no question');
+    fireEvent.change(screen.getByRole('textbox'), { target: { value: first.answer } });
     fireEvent.submit(screen.getByRole('textbox').closest('form') as HTMLFormElement);
 
     // Reflection.
     expect(await screen.findByRole('group')).toBeInTheDocument();
     expect(screen.getByTestId('path')).toHaveTextContent('/reflect');
-    const group = screen.getByRole('group');
-    const options = within(group).getAllByRole('radio');
-    expect(options.length).toBeGreaterThanOrEqual(2);
+    const options = within(screen.getByRole('group')).getAllByRole('radio');
     const notSure = options[options.length - 1];
     if (!notSure) throw new Error('no option');
     fireEvent.click(notSure);

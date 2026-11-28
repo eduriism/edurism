@@ -5,10 +5,10 @@
 export interface TrailMapLabels {
   failedCaption: string;
   found: string;
-  derivatives: string;
-  powers: string;
-  equations: string;
-  fractions: string;
+  top: string;
+  second: string;
+  third: string;
+  gap: string;
   /** Text alternative for the whole picture. */
   description: string;
 }
@@ -129,7 +129,7 @@ export function TrailMap({ labels, className }: { labels: TrailMapLabels; classN
         <text x={NODES.der[0] + 28} y={NODES.der[1] - 26} className="fill-navy-tint" fontSize={18}>
           {labels.failedCaption}
         </text>
-        {label('der', labels.derivatives, { delay: 0 })}
+        {label('der', labels.top, { delay: 0 })}
 
         <circle
           cx={NODES.pow[0]}
@@ -138,7 +138,7 @@ export function TrailMap({ labels, className }: { labels: TrailMapLabels; classN
           className="trail-fade fill-cloud"
           style={{ animationDelay: '700ms' }}
         />
-        {label('pow', labels.powers, { delay: 750 })}
+        {label('pow', labels.second, { delay: 750 })}
         <circle
           cx={NODES.equ[0]}
           cy={NODES.equ[1]}
@@ -146,7 +146,7 @@ export function TrailMap({ labels, className }: { labels: TrailMapLabels; classN
           className="trail-fade fill-cloud"
           style={{ animationDelay: '1150ms' }}
         />
-        {label('equ', labels.equations, { delay: 1200 })}
+        {label('equ', labels.third, { delay: 1200 })}
 
         {/* The found node */}
         <g
@@ -157,7 +157,7 @@ export function TrailMap({ labels, className }: { labels: TrailMapLabels; classN
           <circle cx={fx} cy={fy} r={20} className="fill-lime" />
           <circle cx={fx} cy={fy} r={8.4} className="fill-navy" />
         </g>
-        {label('fra', labels.fractions, { delay: 1800, big: true })}
+        {label('fra', labels.gap, { delay: 1800, big: true })}
         <g className="trail-fade" style={{ animationDelay: '2100ms' }}>
           <rect x={fx + 38} y={fy + 26} width={170} height={38} rx={19} className="fill-lime" />
           <text

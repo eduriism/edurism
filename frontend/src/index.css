@@ -24,6 +24,9 @@
   --color-coral-ink: #b8401f;
   /* Muted text on navy (from branding/build.py). */
   --color-navy-tint: #a9bdce;
+  /* Answer marks on the result map (always with ✓/✗ and text, never colour alone). */
+  --color-right: #1f7a4d;
+  --color-wrong: #b42318;
 
   /* Semantic aliases used across the app */
   --color-primary: var(--color-navy);

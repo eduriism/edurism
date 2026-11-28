@@ -1,11 +1,11 @@
 import { useEffect, useId, useRef, useState, type SubmitEvent } from 'react';
 import { useNavigate } from 'react-router';
-import { submitProblem } from '../api/intake';
 import { LanguagePicker } from '../components/LanguagePicker';
-import { MathText } from '../components/MathText';
 import { useContent } from '../content/ContentProvider';
-import { localized } from '../content/load';
-import type { MessageKey } from '../i18n/translate';
+import type { ContentIndex } from '../content/load';
+import { shown } from '../content/machine';
+import { coveredEntries, isMeaningfulQuery, searchTopics, topicInfo } from '../content/topicSearch';
+import type { Entry } from '../content/types';
 import { useI18n } from '../i18n/useT';
 import { textDirection } from '../lib/dir';
 import { useSession } from '../state/session';
@@ -13,18 +13,26 @@ import { useSession } from '../state/session';
 /** Prepared languages, listed first while the search is empty. */
 const PINNED = ['de', 'en', 'tr', 'es'] as const;
 
-type Notice = null | 'unavailable' | 'no_topic' | 'too_vague';
+/** What the local topic search found for the learner's words. */
+type Search =
+  null | { kind: 'match'; best: string; others: string[] } | { kind: 'none'; query: string };
 
-const NOTICE_KEYS: Record<Exclude<Notice, null>, MessageKey> = {
-  unavailable: 'start.notice.unavailable',
-  no_topic: 'start.notice.noTopic',
-  too_vague: 'start.notice.tooVague',
-};
+/** Title of an entry's topic in the best language, with its "auto-translated" flag. */
+function topicTitle(index: ContentIndex, entry: Entry, langs: readonly (string | null)[]) {
+  const content = index.content;
+  const topic = content.topics?.find((tp) => tp.entry_id === entry.id);
+  const title = topicInfo(content, entry).title;
+  const hit = shown(content, title, topic?.translation_status, langs);
+  if (hit) return hit;
+  const concept = index.concepts.get(entry.concept);
+  return concept ? shown(content, concept.name, concept.translation_status, langs) : null;
+}
 
 /**
- * Start: the learner describes the problem they're stuck on and their two languages.
- * The free text goes to the backend (TODO, see api/intake.ts), which picks the starting point
- * for the diagnosis. Until that exists, the learner picks the closest example.
+ * Start: the learner names what they're stuck on in maths and their two languages.
+ * The words are matched against the covered topics right here in the browser (keywords and
+ * synonyms, no AI, no network). The match is only a suggestion: the learner confirms it or
+ * picks another topic from the full list, which is always shown.
  */
 export function Start() {
   const { t, lang: uiLang, setLang } = useI18n();
@@ -38,14 +46,13 @@ export function Start() {
   const [think, setThink] = useState<string | null>(state.thinkLang);
   const [cls, setCls] = useState<string>(state.classLang);
   const [submitted, setSubmitted] = useState(false);
-  const [sending, setSending] = useState(false);
-  const [notice, setNotice] = useState<Notice>(null);
-  const [exampleNeedsLang, setExampleNeedsLang] = useState(false);
-  const examplesRef = useRef<HTMLHeadingElement>(null);
+  const [search, setSearch] = useState<Search>(null);
+  const [topicNeedsLang, setTopicNeedsLang] = useState(false);
+  const resultRef = useRef<HTMLHeadingElement>(null);
 
   useEffect(() => {
-    if (notice !== null) examplesRef.current?.focus();
-  }, [notice]);
+    if (search !== null) resultRef.current?.focus();
+  }, [search]);
 
   if (content.status === 'loading')
     return (
@@ -61,40 +68,68 @@ export function Start() {
     );
 
   const { index } = content;
-  const entries = index.content.entries;
-  const thinkMissing = submitted && think === null;
+  const topics = coveredEntries(index.content);
+  const titleLangs = [uiLang, think, cls];
+  const thinkMissing = (submitted || topicNeedsLang) && think === null;
   const problemMissing = submitted && problem.trim() === '';
 
-  function begin(entryId: string, problemText: string | null) {
-    if (think === null) return;
+  function begin(entryId: string) {
+    if (think === null) {
+      setTopicNeedsLang(true);
+      return;
+    }
+    const text = problem.trim();
     session.setLanguages(think, cls);
-    session.setProblem(problemText);
+    session.setProblem(text === '' ? null : text);
     session.chooseEntry(entryId);
     void navigate('/exercise');
   }
 
-  async function onSubmit(e: SubmitEvent<HTMLFormElement>) {
+  function onSubmit(e: SubmitEvent<HTMLFormElement>) {
     e.preventDefault();
     setSubmitted(true);
-    if (think === null || problem.trim() === '' || sending) return;
-    setSending(true);
-    setNotice(null);
-    session.setProblem(problem.trim());
-    const result = await submitProblem({
-      problem: problem.trim(),
-      thinkLang: think,
-      classLang: cls,
-    });
-    setSending(false);
-    if (result.status === 'matched' && index.entries.has(result.entryId)) {
-      begin(result.entryId, problem.trim());
-    } else if (result.status === 'unclear') {
-      setNotice(result.reason);
-    } else {
-      // TODO(backend): once POST /intake is live this is only the network-error path.
-      setNotice('unavailable');
-    }
+    const query = problem.trim();
+    if (query === '') return;
+    const matches = isMeaningfulQuery(query) ? searchTopics(index.content, query) : [];
+    const [best, ...others] = matches;
+    setSearch(
+      best
+        ? { kind: 'match', best: best.entry.id, others: others.map((m) => m.entry.id) }
+        : { kind: 'none', query },
+    );
   }
+
+  const topicButton = (entry: Entry, compact = false) => {
+    const title = topicTitle(index, entry, titleLangs);
+    return (
+      <button
+        type="button"
+        data-topic={entry.id}
+        onClick={() => {
+          begin(entry.id);
+        }}
+        className={
+          compact
+            ? 'btn-secondary'
+            : 'group flex w-full flex-col items-start gap-1 rounded-2xl border-2 border-mist bg-white px-5 py-4 text-start transition-colors hover:border-navy'
+        }
+      >
+        <span
+          lang={title?.lang}
+          dir={title ? textDirection(title.lang) : undefined}
+          className="font-semibold text-navy"
+        >
+          {title?.text ?? entry.id}
+        </span>
+        {!compact && title?.auto ? (
+          <span className="text-sm text-slate">{t('translation.auto')}</span>
+        ) : null}
+      </button>
+    );
+  };
+
+  const bestEntry = search?.kind === 'match' ? index.entries.get(search.best) : undefined;
+  const bestTitle = bestEntry ? topicTitle(index, bestEntry, titleLangs) : null;
 
   return (
     <div className="flow step-enter">
@@ -106,7 +141,7 @@ export function Start() {
       </header>
 
       <form
-        onSubmit={(e) => void onSubmit(e)}
+        onSubmit={onSubmit}
         noValidate
         aria-labelledby={`${ids}-title`}
         className="flex flex-col gap-8"
@@ -120,7 +155,7 @@ export function Start() {
           </p>
           <textarea
             id={`${ids}-problem`}
-            rows={5}
+            rows={3}
             value={problem}
             dir="auto"
             placeholder={t('start.problem.placeholder')}
@@ -129,7 +164,7 @@ export function Start() {
             onChange={(e) => {
               setProblemText(e.target.value);
             }}
-            className="field mt-1 min-h-36 resize-y leading-relaxed"
+            className="field mt-1 min-h-24 resize-y leading-relaxed"
           />
           {problemMissing ? (
             <p id={`${ids}-problem-error`} role="alert" className="text-base text-coral-ink">
@@ -172,92 +207,86 @@ export function Start() {
         />
 
         <div className="flex flex-col items-start gap-3">
-          <button type="submit" className="btn-primary min-h-14 px-8 text-lg" disabled={sending}>
-            {sending ? t('start.sending') : t('start.submit')}
+          <button type="submit" className="btn-primary min-h-14 px-8 text-lg">
+            {t('start.submit')}
           </button>
           <p className="text-sm text-slate">{t('landing.privacy')}</p>
         </div>
       </form>
 
-      <section
-        aria-labelledby={`${ids}-examples`}
-        className="flex flex-col gap-4 border-t border-mist pt-8"
-      >
-        {notice ? (
-          <p
-            role="status"
-            className="rounded-xl border-s-4 border-coral bg-white px-4 py-3 text-base text-navy"
-          >
-            {t(NOTICE_KEYS[notice])}
-          </p>
-        ) : null}
-        <div className="flex flex-col gap-1">
+      {search?.kind === 'match' && bestEntry ? (
+        <section
+          aria-labelledby={`${ids}-result`}
+          className="flex flex-col gap-4 rounded-3xl border-2 border-navy bg-white p-5 sm:p-7"
+          data-testid="topic-suggestion"
+        >
           <h2
-            id={`${ids}-examples`}
-            ref={examplesRef}
+            id={`${ids}-result`}
+            ref={resultRef}
             tabIndex={-1}
             className="text-step-1 font-semibold text-navy"
           >
-            {t('start.examples.title')}
+            {t('start.suggest.title', { topic: bestTitle?.text ?? bestEntry.id })}
           </h2>
-          <p className="text-base text-slate">{t('start.examples.hint')}</p>
-        </div>
-        {exampleNeedsLang && think === null ? (
-          <p role="alert" className="text-base text-coral-ink">
-            {t('onboarding.thinkLang.missing')}
+          <p className="text-base text-navy">{t('start.suggest.question')}</p>
+          <button
+            type="button"
+            onClick={() => {
+              begin(bestEntry.id);
+            }}
+            className="btn-primary self-start"
+          >
+            {t('start.suggest.yes')}
+          </button>
+          {search.others.length > 0 ? (
+            <div className="flex flex-col gap-2">
+              <p className="text-sm font-medium text-slate">{t('start.suggest.also')}</p>
+              <ul className="flex flex-wrap gap-2">
+                {search.others.map((id) => {
+                  const entry = index.entries.get(id);
+                  return entry ? <li key={id}>{topicButton(entry, true)}</li> : null;
+                })}
+              </ul>
+            </div>
+          ) : null}
+          <p className="text-sm text-slate">{t('start.suggest.orList')}</p>
+        </section>
+      ) : null}
+
+      {search?.kind === 'none' ? (
+        <section
+          aria-labelledby={`${ids}-result`}
+          className="flex flex-col gap-2 rounded-3xl border-s-4 border-coral bg-white p-5 sm:p-7"
+          data-testid="topic-not-covered"
+        >
+          <h2
+            id={`${ids}-result`}
+            ref={resultRef}
+            tabIndex={-1}
+            className="text-step-1 font-semibold text-navy"
+          >
+            {t('start.notCovered.title')}
+          </h2>
+          <p className="text-base text-navy">
+            {t('start.notCovered.body', { query: search.query })}
           </p>
-        ) : null}
-        <ul className="flex flex-col gap-3">
-          {entries.map((entry) => {
-            const concept = index.concepts.get(entry.concept);
-            const name = concept ? localized(concept.name, uiLang, think ?? '', cls, 'en') : null;
-            const text = localized(
-              entry.text,
-              think ?? '',
-              uiLang,
-              cls,
-              entry.class_language,
-              'en',
-            );
-            return (
-              <li key={entry.id}>
-                <button
-                  type="button"
-                  aria-labelledby={name ? `${ids}-ex-${entry.id}` : undefined}
-                  aria-describedby={text ? `${ids}-ex-${entry.id}-text` : undefined}
-                  onClick={() => {
-                    if (think === null) {
-                      setExampleNeedsLang(true);
-                      return;
-                    }
-                    begin(entry.id, null);
-                  }}
-                  className="group flex w-full flex-col items-start gap-1 rounded-2xl border-2 border-mist bg-white px-5 py-4 text-start transition-colors hover:border-navy"
-                >
-                  {name ? (
-                    <span
-                      id={`${ids}-ex-${entry.id}`}
-                      lang={name.lang}
-                      dir={textDirection(name.lang)}
-                      className="font-semibold text-navy"
-                    >
-                      {name.text}
-                    </span>
-                  ) : null}
-                  {text ? (
-                    <span
-                      id={`${ids}-ex-${entry.id}-text`}
-                      lang={text.lang}
-                      dir={textDirection(text.lang)}
-                      className="text-base leading-relaxed text-slate"
-                    >
-                      <MathText text={text.text} />
-                    </span>
-                  ) : null}
-                </button>
-              </li>
-            );
-          })}
+        </section>
+      ) : null}
+
+      <section
+        aria-labelledby={`${ids}-topics`}
+        className="flex flex-col gap-4 border-t border-mist pt-8"
+      >
+        <div className="flex flex-col gap-1">
+          <h2 id={`${ids}-topics`} className="text-step-1 font-semibold text-navy">
+            {t('start.topics.title')}
+          </h2>
+          <p className="text-base text-slate">{t('start.topics.hint')}</p>
+        </div>
+        <ul className="flex flex-col gap-3" data-testid="covered-topics">
+          {topics.map((entry) => (
+            <li key={entry.id}>{topicButton(entry)}</li>
+          ))}
         </ul>
       </section>
     </div>

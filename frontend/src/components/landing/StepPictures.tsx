@@ -129,7 +129,7 @@ export function LearnPicture() {
         <circle cx="70" cy="118" r="13" className="fill-lime" />
         <circle cx="70" cy="118" r="5.5" className="fill-navy" />
         <text x="96" y="108" className="fill-cloud" fontSize="19" fontWeight="600">
-          {t('landing.map.fractions')}
+          {t('landing.map.gap')}
         </text>
         <rect x="96" y="120" width="96" height="28" rx="14" className="fill-lime" />
         <text

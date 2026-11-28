@@ -42,10 +42,10 @@ export function Landing() {
             labels={{
               failedCaption: t('landing.map.failed'),
               found: t('landing.map.found'),
-              derivatives: t('landing.map.derivatives'),
-              powers: t('landing.map.powers'),
-              equations: t('landing.map.equations'),
-              fractions: t('landing.map.fractions'),
+              top: t('landing.map.top'),
+              second: t('landing.map.second'),
+              third: t('landing.map.third'),
+              gap: t('landing.map.gap'),
               description: t('landing.map.description'),
             }}
           />

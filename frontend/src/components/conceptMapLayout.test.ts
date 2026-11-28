@@ -1,5 +1,12 @@
 import { describe, expect, it } from 'vitest';
-import { computeDepths, layoutConceptMap, subgraphIds, wrapLabel } from './conceptMapLayout';
+import {
+  computeDepths,
+  evidenceFromAnswers,
+  layoutConceptMap,
+  statusOf,
+  subgraphIds,
+  wrapLabel,
+} from './conceptMapLayout';
 
 const concepts = [
   { id: 'frac_concept', prereqs: [] },
@@ -98,5 +105,42 @@ describe('wrapLabel', () => {
     const out = wrapLabel('one two three four five six', 7, 2);
     expect(out).toHaveLength(2);
     expect(out[1]?.endsWith('…')).toBe(true);
+  });
+});
+
+describe('wrapLabel never cuts a word', () => {
+  it('keeps a long word whole on its own line and ends after a whole word', () => {
+    expect(wrapLabel('Wahrscheinlichkeitsrechnung verstehen', 10, 3)).toEqual([
+      'Wahrscheinlichkeitsrechnung',
+      'verstehen',
+    ]);
+    expect(wrapLabel('one two three four five six', 7, 2)).toEqual(['one two', 'three…']);
+  });
+});
+
+describe('statuses from the actual answers', () => {
+  const conceptOf = (q: string) => q.split('#')[0];
+  const ev = evidenceFromAnswers(
+    [
+      { ask: { questionId: 'a#1', lang: 'class' }, correct: true },
+      { ask: { questionId: 'a#2', lang: 'class' }, correct: true },
+      { ask: { questionId: 'b#1', lang: 'class' }, correct: false },
+      { ask: { questionId: 'c#1', lang: 'class' }, correct: false },
+      { ask: { questionId: 'c#1', lang: 'think' }, correct: true },
+    ],
+    conceptOf,
+  );
+
+  it('green when every answer was right, red when at least one was wrong, grey when not asked', () => {
+    expect(statusOf(ev.get('a'))).toBe('correct');
+    expect(statusOf(ev.get('b'))).toBe('wrong');
+    expect(statusOf(ev.get('c'))).toBe('wrong');
+    expect(statusOf(ev.get('d'))).toBe('untested');
+  });
+
+  it('adds the language badge only for wrong in class and right in think on the same question', () => {
+    expect(ev.get('c')?.languageBadge).toBe(true);
+    expect(ev.get('b')?.languageBadge).toBe(false);
+    expect(ev.get('a')?.languageBadge).toBe(false);
   });
 });

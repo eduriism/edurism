@@ -1,7 +1,8 @@
 import { fireEvent, render, screen } from '@testing-library/react';
 import { MemoryRouter, Route, Routes, useLocation } from 'react-router';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import fixtureJson from '../content/fixture/content.json';
+// The real v2 content pack (content/content.json), not a fixture.
+import fixtureJson from '../../../content/content.json';
 import { ContentProvider } from '../content/ContentProvider';
 import { parseContent } from '../content/load';
 import { createEngine } from '../engine';
@@ -54,7 +55,7 @@ function renderAt(path: string) {
         <ContentProvider>
           <SessionProvider>
             <Routes>
-              <Route path="/" element={<p>start</p>} />
+              <Route path="/start" element={<p>start</p>} />
               <Route path="/result" element={<Result />} />
               <Route path="/repair" element={<Repair />} />
               <Route path="/words" element={<Words />} />
@@ -85,36 +86,59 @@ afterEach(() => {
   vi.unstubAllGlobals();
 });
 
-describe('screens part 2', () => {
-  it('Leo: result → frac_add repair → retry → start over', async () => {
-    seedSession('entry_derivative', 'en', () => false);
+describe('screens part 2 (real v2 content)', () => {
+  it('concept gap: coloured map → official statement → one new question → retry', async () => {
+    seedSession('entry_linear_eq', 'tr', () => false);
+    const asked = new Set(
+      (
+        JSON.parse(window.sessionStorage.getItem('edurism.session.v2') ?? '{}') as SessionState
+      ).answers.map((a) => a.ask.questionId),
+    );
     renderAt('/result');
 
-    expect(await screen.findByTestId('result-summary')).toHaveTextContent(
-      'Your next step: Adding fractions.',
+    const summary = await screen.findByTestId('result-summary');
+    expect(summary).toHaveTextContent(/^Your next step: /);
+    // Every asked concept was answered wrong: red with ✗, never colour alone.
+    const svg = screen.getByTestId('concept-map-svg');
+    expect(svg.querySelectorAll('[data-status="wrong"]').length).toBeGreaterThan(0);
+    expect(svg.querySelectorAll('[data-status="untested"]').length).toBeGreaterThan(0);
+    expect(svg.querySelectorAll('[data-root="true"]')).toHaveLength(1);
+    const srList = screen.getByRole('list', { name: /Concept map/ });
+    expect(srList).toHaveTextContent('Asked: at least one answer not right yet');
+    expect(srList).toHaveTextContent('Your next step');
+    // Full names and the official description are one click away.
+    expect(screen.getByTestId('concept-details').querySelectorAll('details').length).toBe(
+      svg.querySelectorAll('[data-concept]').length,
     );
-    expect(screen.getByText(/You weren't sure/)).toBeInTheDocument();
-    expect(screen.getByRole('list', { name: /Concept map/ })).toBeInTheDocument();
-    fireEvent.click(screen.getByRole('link', { name: 'Start your steps' }));
+
+    fireEvent.click(screen.getByRole('link', { name: 'Go to your next step' }));
     expect(screen.getByTestId('path')).toHaveTextContent('/repair');
 
-    const repair = content.repairs.find((r) => r.concept === 'frac_add');
-    if (!repair) throw new Error('no repair');
-    const answers = new Map(content.questions.map((q) => [q.id, q.answer]));
-    repair.steps.forEach((step, i) => {
-      expect(screen.getByText(`Step ${i + 1} of ${repair.steps.length}`)).toBeInTheDocument();
-      for (const id of step.exercises) submitAnswer(answers.get(id) ?? '');
-      const last = i === repair.steps.length - 1;
-      fireEvent.click(
-        screen.getByRole('button', { name: last ? 'Try the original exercise' : 'Next step' }),
-      );
-    });
+    // Official statement in the think language (machine: labelled), English one click away.
+    const statement = screen.getByTestId('official-statement');
+    expect(statement).toHaveTextContent('Official standard (Common Core)');
+    expect(statement).toHaveTextContent('auto-translated');
+    expect(statement.querySelector('blockquote')).toHaveAttribute('lang', 'tr');
+    fireEvent.click(screen.getByRole('button', { name: 'Show the English original' }));
+    expect(statement.querySelector('blockquote')).toHaveAttribute('lang', 'en');
+
+    // One new practice question from the gap concept, not asked during the diagnosis.
+    const practice = screen.getByTestId('repair-practice');
+    const qid = practice.getAttribute('data-question') ?? '';
+    const q = content.questions.find((x) => x.id === qid);
+    if (!q) throw new Error('no practice question');
+    expect(asked.has(qid)).toBe(false);
+    expect(practice).toHaveTextContent('Source:');
+    submitAnswer(q.answer);
+    expect(screen.getByText('Correct!')).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('link', { name: 'Try the original exercise' }));
     expect(screen.getByTestId('path')).toHaveTextContent('/retry');
 
-    submitAnswer('1');
+    // Graded against the entry's own answer (8), not some question's.
+    submitAnswer('-4/3');
     expect(screen.getByText(/Not yet. Try once more/)).toBeInTheDocument();
     expect(screen.queryByText(/behind/)).toBeNull();
-    submitAnswer('0,25');
+    submitAnswer('8');
     expect(screen.getByRole('heading', { name: 'You solved it!' })).toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: 'Start over' }));
     expect(screen.getByTestId('path')).toHaveTextContent(/^\/start$/);
@@ -124,28 +148,41 @@ describe('screens part 2', () => {
     });
   });
 
-  it('rectangle: result → blocking words with translations → retry in German', async () => {
-    seedSession('entry_rectangle', 'tr', (lang) => lang === 'think');
+  it.each([
+    ['entry_cond_prob', '1/6', '14/31'],
+    ['entry_linear_eq', '-4/3', '8'],
+    ['entry_area_rect', '40', '768'],
+  ])('%s: the retry is graded against entry.answer', async (entryId, wrong, right) => {
+    seedSession(entryId, 'en', () => false);
+    renderAt('/retry');
+    await screen.findByRole('heading', { name: /try it again/ });
+    submitAnswer(wrong);
+    expect(screen.getByText(/Not yet/)).toBeInTheDocument();
+    submitAnswer(right);
+    expect(screen.getByRole('heading', { name: 'You solved it!' })).toBeInTheDocument();
+  });
+
+  it('language barrier: badge on the map → blocking words incl. entry terms → retry in German', async () => {
+    seedSession('entry_area_rect', 'tr', (lang) => lang === 'think');
     renderAt('/result');
 
     expect(await screen.findByTestId('result-summary')).toHaveTextContent(
       'The language got in the way.',
     );
+    expect(screen.getAllByTestId('language-badge').length).toBeGreaterThan(0);
     fireEvent.click(screen.getByRole('link', { name: 'See the words' }));
     expect(screen.getByTestId('path')).toHaveTextContent('/words');
 
-    expect(screen.getByRole('heading', { name: 'Quadratmeter' })).toBeInTheDocument();
-    expect(screen.getByText('metrekare')).toHaveAttribute('lang', 'tr');
+    // "width" only occurs on the entry: it must be listed too.
+    const entry = content.entries.find((e) => e.id === 'entry_area_rect');
+    const width = entry?.key_terms?.find((kt) => kt.id === 'width');
+    if (!width?.text.de || !width.text.tr) throw new Error('no width term');
+    expect(screen.getByRole('heading', { name: width.text.de })).toBeInTheDocument();
+    expect(screen.getAllByText(width.text.tr)[0]).toHaveAttribute('lang', 'tr');
+    // The German and Turkish words are machine translations: labelled.
+    expect(screen.getAllByText('auto-translated').length).toBeGreaterThan(0);
     fireEvent.click(screen.getByRole('link', { name: 'Try again in German' }));
     expect(screen.getByTestId('path')).toHaveTextContent('/retry');
-
-    expect(screen.getByText(/Beet ist 6 m lang/)).toBeInTheDocument();
-    submitAnswer('24');
-    expect(screen.getByRole('heading', { name: 'You solved it!' })).toBeInTheDocument();
-  });
-
-  it('asks for an exercise first when there is no result', async () => {
-    renderAt('/result');
-    expect(await screen.findByText(/There is no result yet/)).toBeInTheDocument();
+    expect(screen.getByTestId('source-credit')).toHaveTextContent('GSM8K');
   });
 });

@@ -1,4 +1,6 @@
 // Pure helpers shared by the result, repair, words and retry pages (F5).
+import { cachedKeyTerm } from '../api/prefetch';
+import { translator, type Translator } from '../api/translate';
 import { localized, type ContentIndex } from '../content/load';
 import type { Entry, KeyTerm, LocalizedText, Question } from '../content/types';
 import type { Diagnosis } from '../engine/types';
@@ -49,24 +51,68 @@ export function conceptName(
 }
 
 /**
- * The question used to grade the retry of the entry exercise. The contract has
- * no answer on entries, so (like the entry exercise screen) we use the first
- * question of the entry concept, which is the same task.
+ * The answer the retry of the entry exercise is graded against: the entry's own `answer`
+ * (required in v2 content). Undefined without one: the retry then says the exercise is missing
+ * instead of grading against some other item.
  */
-export function retryQuestion(index: ContentIndex, entry: Entry): Question | undefined {
-  return index.questionsByConcept.get(entry.concept)?.[0];
+export function retryAnswer(entry: Entry): string | undefined {
+  return entry.answer !== undefined && entry.answer !== '' ? entry.answer : undefined;
 }
 
-/** Key terms for `ids`, in the given order; the first definition of each id wins. */
+/**
+ * The new practice question on `conceptId` for the repair fallback (contract 7c.1), in content
+ * order: one not asked at all during the diagnosis; else one not asked in the class language;
+ * else one answered wrong. Undefined when there is none (then the repair goes straight to the
+ * retry; a question is never invented).
+ */
+export function freshQuestion(
+  index: ContentIndex,
+  conceptId: string,
+  answers: readonly { ask: { questionId: string; lang: 'class' | 'think' }; correct: boolean }[],
+): Question | undefined {
+  const list = index.questionsByConcept.get(conceptId) ?? [];
+  const asked = new Set(answers.map((a) => a.ask.questionId));
+  const askedInClass = new Set(
+    answers.filter((a) => a.ask.lang === 'class').map((a) => a.ask.questionId),
+  );
+  const wrong = new Set(answers.filter((a) => !a.correct).map((a) => a.ask.questionId));
+  return (
+    list.find((q) => !asked.has(q.id)) ??
+    list.find((q) => !askedInClass.has(q.id)) ??
+    list.find((q) => wrong.has(q.id))
+  );
+}
+
+/**
+ * Key terms for `ids`, in the given order; the first definition of each id wins (questions
+ * first, then entries: entry key terms count as blocking words too).
+ */
 export function blockingTerms(index: ContentIndex, ids: readonly string[]): KeyTerm[] {
   const found = new Map<string, KeyTerm>();
   const wanted = new Set(ids);
-  for (const q of index.content.questions) {
-    for (const kt of q.key_terms) {
+  const lists = [
+    ...index.content.questions.map((q) => q.key_terms),
+    ...index.content.entries.map((e) => e.key_terms ?? []),
+  ];
+  for (const list of lists) {
+    for (const kt of list) {
       if (wanted.has(kt.id) && !found.has(kt.id)) found.set(kt.id, kt);
     }
   }
   return ids.map((id) => found.get(id)).filter((kt): kt is KeyTerm => kt !== undefined);
+}
+
+/**
+ * True when key term `termId` in `lang` is a shipped machine translation: some question or entry
+ * that carries the term has `translation_status[lang] === "machine"`.
+ */
+export function keyTermIsMachine(index: ContentIndex, termId: string, lang: string): boolean {
+  const items = [...index.content.questions, ...index.content.entries];
+  return items.some(
+    (item) =>
+      (item.key_terms ?? []).some((kt) => kt.id === termId && kt.text[lang] !== undefined) &&
+      item.translation_status?.[lang] === 'machine',
+  );
 }
 
 export function languageName(code: string, uiLang: string): string {
@@ -75,4 +121,24 @@ export function languageName(code: string, uiLang: string): string {
   } catch {
     return code;
   }
+}
+
+/**
+ * A key term in `lang` from a cached machine translation (POST /translate) of any question or
+ * entry that uses it. Entry key terms (e.g. "width") only occur on entries.
+ */
+export function cachedTerm(
+  index: ContentIndex,
+  termId: string,
+  lang: string,
+  t: Translator = translator,
+): { text: string; lang: string } | null {
+  const fromQuestions = cachedKeyTerm(index.content, termId, lang, t);
+  if (fromQuestions) return fromQuestions;
+  for (const e of index.content.entries) {
+    if (!(e.key_terms ?? []).some((kt) => kt.id === termId)) continue;
+    const hit = t.cached(e.id, lang)?.keyTerms.find((kt) => kt.id === termId);
+    if (hit && hit.text !== '') return { text: hit.text, lang };
+  }
+  return null;
 }

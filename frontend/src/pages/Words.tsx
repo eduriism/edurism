@@ -3,10 +3,17 @@ import { Link } from 'react-router';
 import { TermCard } from '../components/TermCard';
 import { useContent } from '../content/ContentProvider';
 import { localized } from '../content/load';
-import { cachedKeyTerm } from '../api/prefetch';
 import { useI18n } from '../i18n/useT';
 import { useSession } from '../state/session';
-import { BTN_PRIMARY, BTN_SECONDARY, blockingTerms, languageName, pickText } from './flow';
+import {
+  BTN_PRIMARY,
+  BTN_SECONDARY,
+  blockingTerms,
+  cachedTerm,
+  keyTermIsMachine,
+  languageName,
+  pickText,
+} from './flow';
 
 /** The words that blocked the learner, with translations, then a retry in the class language. */
 export function Words() {
@@ -70,9 +77,7 @@ export function Words() {
             // Translation in the think language; English as a last resort if that's missing.
             // Unprepared think language: the key term from a cached machine translation (F8).
             const prepared = localized(kt.text, thinkLang);
-            const machine = prepared
-              ? null
-              : cachedKeyTerm(content.index.content, kt.id, thinkLang);
+            const machine = prepared ? null : cachedTerm(content.index, kt.id, thinkLang);
             const translation =
               thinkLang !== term.lang
                 ? (prepared ?? machine ?? (term.lang !== 'en' ? localized(kt.text, 'en') : null))
@@ -81,11 +86,13 @@ export function Words() {
               <li key={kt.id}>
                 <TermCard
                   term={term}
+                  termAuto={keyTermIsMachine(content.index, kt.id, term.lang)}
                   translation={translation}
                   translationLanguageName={
                     !translation
                       ? ''
-                      : translation === machine
+                      : translation === machine ||
+                          keyTermIsMachine(content.index, kt.id, translation.lang)
                         ? `${languageName(translation.lang, uiLang)} · ${t('translation.auto')}`
                         : languageName(translation.lang, uiLang)
                   }

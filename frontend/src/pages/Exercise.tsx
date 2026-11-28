@@ -1,8 +1,10 @@
 import { useId, useState } from 'react';
 import { Link, Navigate } from 'react-router';
 import { MathText } from '../components/MathText';
+import { SourceCredit } from '../components/SourceCredit';
 import { useContent } from '../content/ContentProvider';
 import { localized } from '../content/load';
+import { isMachineText, withStatus } from '../content/machine';
 import { textFor } from '../api/prefetch';
 import { useI18n } from '../i18n/useT';
 import { textDirection } from '../lib/dir';
@@ -37,14 +39,22 @@ export function Exercise() {
   const classText = localized(entry.text, state.classLang, entry.class_language, 'en');
   // Prepared text, or a cached machine translation (fetched after the start screen).
   const thinkText =
-    thinkLang !== state.classLang ? textFor(entry.text, entry.id, [thinkLang]) : null;
+    thinkLang !== state.classLang
+      ? withStatus(textFor(entry.text, entry.id, [thinkLang]), entry.translation_status)
+      : null;
   const shown = showThink && thinkText ? thinkText : classText;
   const other = showThink ? classText : thinkText;
 
-  // The failed attempt is the first known mistake on the entry concept's question
-  // (the same task as the entry exercise).
-  const attempt =
-    content.index.questionsByConcept.get(entry.concept)?.[0]?.mistakes[0]?.answer ?? null;
+  const shownAuto =
+    showThink && thinkText
+      ? thinkText.auto
+      : classText
+        ? isMachineText(content.index.content, entry.translation_status, classText.lang)
+        : false;
+
+  // A failed answer is shown only when the entry itself carries one (`attempt`); it is never
+  // borrowed from another item.
+  const attempt = entry.attempt ?? null;
   const problem = state.problemText?.trim() ?? '';
 
   return (
@@ -78,7 +88,7 @@ export function Exercise() {
           <div className="flex flex-col gap-2">
             <p className="text-sm font-medium text-slate">
               {languageName(shown.lang, uiLang)}
-              {showThink && thinkText?.auto ? ` (${t('translation.auto')})` : null}
+              {shownAuto ? ` (${t('translation.auto')})` : null}
             </p>
             <p
               lang={shown.lang}
@@ -88,6 +98,7 @@ export function Exercise() {
             >
               <MathText text={shown.text} />
             </p>
+            <SourceCredit source={entry.source} auto={shownAuto} />
           </div>
         ) : null}
         {other && thinkText ? (

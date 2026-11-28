@@ -58,3 +58,15 @@ export function displayStatement(text: string): string {
       (_m, math: string) => `$${math.replace(/ ([A-Za-z]{2,}) /g, '\\text{ $1 }')}$`,
     );
 }
+
+/**
+ * Marks a text picked by `textFor` (api/prefetch.ts) as "auto-translated" when the shipped text
+ * in that language is a machine translation too, not only a POST /translate result (7c.2).
+ */
+export function withStatus<T extends { lang: string; auto: boolean }>(
+  hit: T | null,
+  status: StatusMap,
+): T | null {
+  if (hit === null || hit.auto) return hit;
+  return status?.[hit.lang] === 'machine' ? { ...hit, auto: true } : hit;
+}

@@ -40,7 +40,8 @@ export function sourceTags(content: Content): Map<string, string> {
     tags.set(q.id, shortHash(JSON.stringify([q.text.en ?? '', terms, q.answer])));
   }
   for (const e of content.entries) {
-    tags.set(e.id, shortHash(JSON.stringify([e.text.en ?? '', [], ''])));
+    const terms = (e.key_terms ?? []).map((kt) => [kt.id, kt.text.en ?? '']);
+    tags.set(e.id, shortHash(JSON.stringify([e.text.en ?? '', terms, e.answer ?? ''])));
   }
   return tags;
 }

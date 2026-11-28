@@ -7,7 +7,9 @@ import { useI18n } from '../i18n/useT';
 import { isCorrect } from '../lib/answer';
 import { textDirection } from '../lib/dir';
 import { useSession } from '../state/session';
-import { BTN_PRIMARY, BTN_SECONDARY, languageName, pickText, retryQuestion } from './flow';
+import { SourceCredit } from '../components/SourceCredit';
+import { isMachineText } from '../content/machine';
+import { BTN_PRIMARY, BTN_SECONDARY, languageName, pickText, retryAnswer } from './flow';
 
 type RetryState = 'open' | 'notYet' | 'solved';
 
@@ -54,7 +56,9 @@ export function Retry() {
 
   const classLang = state.classLang;
   const text = pickText(entry.text, classLang, entry.class_language);
-  const question = retryQuestion(index, entry);
+  // Graded against the entry's own answer (v2 entries always carry one).
+  const answer = retryAnswer(entry);
+  const auto = text ? isMachineText(index.content, entry.translation_status, text.lang) : false;
   const outcome = state.diagnosis?.outcome ?? 'none';
 
   function startOver() {
@@ -83,8 +87,14 @@ export function Retry() {
             <MathText text={text.text} />
           </p>
         ) : null}
+        {text ? (
+          <div className="-mt-2 flex flex-col gap-1">
+            {auto ? <p className="text-sm text-slate">{t('translation.auto')}</p> : null}
+            <SourceCredit source={entry.source} auto={auto} />
+          </div>
+        ) : null}
 
-        {!question ? (
+        {answer === undefined ? (
           <p role="alert">{t('retry.noExercise')}</p>
         ) : status === 'solved' ? (
           <div className="flex flex-col gap-3 rounded-2xl bg-navy p-5 text-cloud">
@@ -109,7 +119,7 @@ export function Retry() {
             <AnswerInput
               label={t('retry.yourAnswer')}
               onSubmit={(raw) => {
-                setStatus(isCorrect(raw, question.answer) === true ? 'solved' : 'notYet');
+                setStatus(isCorrect(raw, answer) === true ? 'solved' : 'notYet');
               }}
             />
             <div aria-live="polite" className="flex flex-col gap-3">
