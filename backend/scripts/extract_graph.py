@@ -441,12 +441,12 @@ def main(argv: list[str] | None = None) -> int:
     cmap = CoherenceMap(nodes, rels)
     graph, report = build(cmap, TOPICS, args.max_per_topic)
     check(graph)
-    args.out.write_text(json.dumps(graph, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    text = json.dumps(graph, ensure_ascii=False, indent=2) + "\n"
+    args.out.write_text(text, encoding="utf-8", newline="\n")
     if args.subset_out:
         recs = subset_records(cmap, report)
-        args.subset_out.write_text(
-            "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in recs), encoding="utf-8"
-        )
+        text = "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in recs)
+        args.subset_out.write_text(text, encoding="utf-8", newline="\n")
     print(summary(report))
     return 0
 
