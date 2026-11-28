@@ -7,11 +7,11 @@ These are **final** unless the whole team agrees to change a line. Record every 
 |---|---|
 | P1 | **Web app**, mobile-first, that also looks good on a laptop. |
 | P2 | **Onboarding asks:** "Which language do you think in?" (searchable list of **any language in the world**) and "Which language is your class in?" |
-| P3 | **Covered topics (v2).** The learner brings a problem from one of three covered topics: **conditional probability**, **solving linear equations**, **area of rectangles (word problems)**. Each topic has one entry problem taken from an openly licensed source (`entry_cond_prob`, `entry_linear_eq`, `entry_area_rect`). Topic search is keyword and synonym matching, with no AI call. *(v1 had two AI-written demo exercises, "Leo's derivative" and "the rectangle word problem"; both were removed on 2026-11-28.)* |
-| P4 | **One concept map from an expert graph.** Concepts and "builds towards" links come from the **Math Coherence Map** (Student Achievement Partners, via the Learning Commons Knowledge Graph v1.17.0). Only edges that exist in that data are used; a concept stays only if it has at least 2 sourced questions. **Honest coverage:** any topic outside the three gets a clear "We don't cover this topic yet" screen that lists the covered topics. Edurism never shows random or unrelated sums. |
+| P3 | **Covered topics (v2).** The learner brings a problem from one of three covered topics: **conditional probability**, **solving linear equations**, **area of rectangles (word problems)**. Each topic has one entry problem taken from an openly licensed source (`entry_cond_prob`, `entry_linear_eq`, `entry_area_rect`). **Topic search** is keyword and synonym matching (the `topics` aliases in `content.json`), with no AI call. It only **suggests** the closest covered topic and asks the learner to confirm ("Closest topic we cover: … — is this what you need?"); it never starts a topic by itself. All covered topics are always listed as buttons. *(v1 had two AI-written demo exercises, "Leo's derivative" and "the rectangle word problem"; both were removed on 2026-11-28.)* |
+| P4 | **One concept map from an expert graph.** Concepts and "builds towards" links come from the **Math Coherence Map** (Student Achievement Partners, via the Learning Commons Knowledge Graph v1.17.0). Only edges that exist in that data are used; a concept stays only if it has at least 2 sourced questions, and every concept lies on the route to some entry. **Honest coverage:** any topic outside the three gets a clear "We don't cover this topic yet" screen that lists the covered topics. Edurism never shows random or unrelated sums. |
 | P5 | **Answers:** typed numbers or simple fractions only. The parser accepts `0,5`, `0.5`, `1/2`, `2/4`, `−` and spaces. No algebraic expressions are graded. |
 | P6 | **Screens:** onboarding → failed entry exercise → diagnosis questions → reflection ("Where do you think it broke?") → result map → repair path *or* blocking words → **retry the original exercise** → teacher view. |
-| P7 | **Two outcomes.** *Concept root*: 3–5 step repair path, each step with a worked example and 2 exercises. *Language root*: the blocking words with translations, then a retry in the class language. *(v2: no repair paths ship, because the v1 ones were AI-written; `repairs` is `[]`. A concept root shows the concept on the map and goes to the retry. Repair paths from curated, licensed sources are planned.)* |
+| P7 | **Two outcomes.** *Concept root:* the official standard statement for that concept (in the learner's language where a translation exists, credited "Official standard (Common Core)", labelled "auto-translated" when machine-translated, with the English original one click away), then **one new practice question from that concept** (no worked examples in v2; if no unused question exists, straight to the retry), then the **retry of the original problem, graded against its answer**. *Language root:* the blocking words with translations, then a retry in the class language. *(v1's 3–5 step repair paths with worked examples were AI-written and were removed; `repairs` is `[]` in v2. Worked examples from curated, licensed sources are planned.)* |
 | P8 | **Teacher view:** minimal, built on a **simulated class** and labelled as sample data. |
 | P9 | **No accounts, no stored personal data**, and no "you're X years behind" labels. |
 | P10 | **Colours:** any consistent palette for now. Finalise later in one place (Tailwind theme). |
@@ -26,7 +26,7 @@ These are **final** unless the whole team agrees to change a line. Record every 
 | # | Decision |
 |---|---|
 | L1 | Learners can choose **any language**. Language names come from the browser's built-in `Intl.DisplayNames`, so no list ships with the app. |
-| L2 | **Prepared and human-reviewed:** German, English, Turkish, Spanish, plus any language a teammate can review. *(v2: English is the source language; German, Turkish and Spanish come from the translation pipeline and stay marked `machine` until a person reviews them.)* |
+| L2 | **Prepared (shipped):** English (source), German, Turkish, Spanish (machine, not yet reviewed). Any language a teammate reviews moves to `reviewed`. |
 | L3 | **Any other language** is translated **once on demand** by the backend (Bedrock), checked automatically (same numbers, same answer), **cached**, and labelled *"auto-translated"*. |
 | L4 | **The class language is selectable.** The demo uses German, which fits Munich. Turkish is used only for the jury's language moment. |
 | L5 | **Right-to-left** scripts (Arabic, Persian, Urdu, Hebrew) get `dir="rtl"` on text; math stays left-to-right. Use Noto fonts. |
@@ -75,7 +75,7 @@ This section is the contract for `content/content.json`. Change it only with tea
                   "url": "https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl",
                   "license": "CC BY 4.0", "code": "3.MD.C.7.b",
                   "statement": "Multiply side lengths to find areas of rectangles with whole-number side lengths in the context of solving real world and mathematical problems, and represent whole-number products as rectangular areas in mathematical reasoning.",
-                  "adapted": true, "note": "label shortened from the standard text" } }
+                  "adapted": false, "note": "label shortened from the standard text" } }
   ],
   "questions": [
     { "id": "ccss_3_md_c_7_b_1", "concept": "ccss_3_md_c_7_b",
@@ -93,16 +93,22 @@ This section is the contract for `content/content.json`. Change it only with tea
       "translation_status": { "en": "human", "de": "machine" },
       "source": { "name": "…", "url": "https://…", "license": "CC BY 4.0", "adapted": false } }
   ],
-  "repairs": []
+  "repairs": [],
+  "topics": [
+    { "entry_id": "entry_area_rect",
+      "title": { "en": "Area of rectangles", "de": "…" },
+      "aliases": { "en": ["area", "rectangle", "length times width"], "de": ["…"] } }
+  ]
 }
 ```
 The `…` values are placeholders, not content. The real items, with their sources, are in `content/content.json` and listed in `content/sources/QUESTIONS.md`.
 
 - `answer_type`: `integer` | `decimal` | `fraction`
-- `translation_status`: `human` | `reviewed` | `machine` (machine = generated on demand and labelled "auto-translated")
+- `translation_status`: `human` | `reviewed` | `machine`. `machine` = AI translation (shipped pipeline or on-demand `/translate`), always labelled "auto-translated" in the UI; `en` is the source text (`human`). `reviewed` = a machine translation a person has checked.
 - **One file:** all content lives in `content/content.json`, holding exactly the object above.
 - **Schema:** `content/schema.json` is its JSON Schema (draft 2020-12). `backend/pipeline/validate.py` checks the schema plus ids, prerequisite cycles, answers and numbers across languages.
 - **Math in text:** any text field may contain inline LaTeX between `$…$` (e.g. `"Berechne $\\frac{1}{3} + \\frac{1}{4}$."`). The frontend renders it with KaTeX, always LTR.
+- **`topics`** (optional root field, added in v2.0): one per entry a learner can choose. `entry_id` must be an existing entry; `title` and `aliases` are localized (`aliases` = a list of search words per language). Titles and aliases in other languages are machine translations (status `machine`). The app uses them for topic search and for the list of covered topics.
 - **Entries, optional fields:** `answer` + `answer_type` (the original exercise's correct answer, for the retry; always together), `attempt` (the learner's failed answer, shown on the entry screen), `key_terms` and `translation_status` (same shape as on questions; entry key terms count as blocking words).
 
 ### `source` (added in v2.0)
@@ -123,17 +129,20 @@ An optional `source` object on concepts, questions and entries. Its shape:
 - **Required:** `name` (the exact item or standard), `url` (a page someone on the team actually opened), `license` (exact, e.g. `CC BY 4.0`).
 - **Optional:** `attribution`; `code` (the standard code; **required on concepts**); `statement` (the official standard text, on concepts); `adapted` (`true` if anything was changed; set it whenever wording or answer differ from the source); `note` (what was changed, or how the answer was obtained).
 - `content/schema.json` holds the exact shape; `backend/pipeline/validate.py` also checks the licence.
-- **Allowed licences:** CC0, CC BY 4.0 and 3.0, CC BY-SA 4.0 (marked; share-alike applies to those items), MIT, US public domain. Nothing NC or ND. The full list, and the sources we can't use, are in `content/SOURCES.md`.
+- **Allowed licence strings (v2):** `CC0`, `CC0 1.0`, `CC BY 3.0`, `CC BY 4.0`, `CC BY-SA 4.0` (items marked; share-alike applies to them), `MIT`, `Public Domain`, `US Public Domain`. Nothing NC or ND. `url` must be `https`. Not accepted, among others: OpenStax, IM v.360, IM Tasks (tasks.illustrativemathematics.org), EngageNY / Eureka Math. Full list: `content/SOURCES.md`.
 
 ### Rules for v2.0 content
 - `version` is `"2.0"`.
 - **`source` is required** on every concept, question and entry. The validator (`backend/pipeline/validate.py`) rejects v2 content without it. (In the format it stays optional, so v1 files still parse.)
-- **No AI-written maths.** Questions, entries, answers and concept labels come from the cited source. Wording stays verbatim; any change (for example a multi-part problem reduced to one part, or units removed from the answer) sets `adapted: true` and is described in `note`.
+- **No AI-written maths.** Questions, entries and answers come from the cited source. Their wording stays verbatim; any change (for example a multi-part problem reduced to one part, or units removed from the answer) sets `adapted: true` and is described in `note`.
+- **Concept labels are ours, statements are verbatim.** `name.en` is a short label shortened from the official standard text (our wording, never claimed as verbatim; `note: "label shortened from the standard text"`). The full official statement is kept verbatim in `source.statement` and shown with its source, so the concept's `source.adapted` is `false`.
 - **Answers:** the source's answer key when it has one. Otherwise the answer is computed and verified in code (sympy / exact fractions), with `adapted: true` and `note: "answer computed and verified by code"`.
-- **Concepts** come from the Math Coherence Map. `id` = `ccss_` + the standard code in lower case, with every run of non-alphanumeric characters replaced by `_` (`8.EE.C.7.b` → `ccss_8_ee_c_7_b`). `prereqs` use only `buildsTowards` edges from the data; never add an edge that isn't there. `layer` = the longest path from a root in the selected subgraph. `name.en` is a short label faithful to the standard (`note: "label shortened from the standard text"`); the full text goes in `source.statement`.
-- **At least 2 questions per concept.** A concept with fewer is dropped, and its prereq edges are rewired transitively, only through edges that exist in the data.
+- **Concepts** come from the Math Coherence Map. `id` = `ccss_` + the standard code in lower case, with every run of non-alphanumeric characters replaced by `_` (`8.EE.C.7.b` → `ccss_8_ee_c_7_b`). `prereqs` use only `buildsTowards` edges from the data; never add an edge that isn't there. `layer` = the longest path from a root in the selected subgraph.
+- **At least 2 questions per concept (pruning rule, no invented edges, ever).** A concept with fewer than 2 sourced questions is dropped **together with every ancestor that no longer reaches the topic target through kept concepts**. Edges are never rewired or added.
+- **No orphan concepts:** every concept lies on the route to some entry's target.
+- **Entries require `answer` + `answer_type`** in v2 (the retry is graded against them), plus `key_terms` where the text has subject words, and `source`.
 - **Question id** = `<concept id>_<n>` (n = 1, 2, …).
-- **`text` / `name`:** `en` is the source language. Other languages are added by the translation pipeline (AI, status `machine`).
+- **`text` / `name` / `title`:** `en` is the source language, with `translation_status.en = "human"` (written by the source's authors). Everything a learner reads is translated by the pipeline: questions, entries (text and key terms), concept names and statements, topic titles (AI, status `machine`, labelled "auto-translated").
 - **`key_terms`** (0–3 per item): subject words that literally occur in the source text; `id` = the English word in snake_case.
 - **`mistakes`:** only when the source itself names a typical wrong answer; otherwise omitted.
 - **`repairs`** may be empty, and is `[]` in v2.
@@ -155,7 +164,7 @@ Only these, with these sources. The pitch teams keep their own checked lists in 
 **How we build it**
 - **Translating tests:** the ITC Guidelines for Translating and Adapting Tests, 2nd ed. (2017), https://www.intestcom.org/files/guideline_test_adaptation_2ed.pdf, support our approach: numbers and terms stay fixed, and every translation is checked.
 - **Closest academic work:** *Mathe sicher können – multilingual* (Universität Duisburg-Essen, IfSM, and TU Dortmund) uses machine-translated diagnostic tests for newcomers. Cite it as validation of the idea, not as a competitor.
-- **Method:** the adaptive diagnosis builds on Knowledge Space Theory (Doignon & Falmagne 1985; the basis of ALEKS). Teaching the gap step and then returning to the original problem follows subgoal labelling and worked-example research (Margulieux, Catrambone & Guzdial 2013); in v2 the return to the original problem is built, the gap-step teaching is planned.
+- **Method:** the adaptive diagnosis builds on Knowledge Space Theory (Doignon & Falmagne 1985; the basis of ALEKS). Teaching the gap step and then returning to the original problem follows subgoal labelling and worked-example research (Margulieux, Catrambone & Guzdial 2013); in v2 the gap step is the official standard statement plus one practice question, followed by the retry of the original problem; worked examples are planned.
 - **Graph:** the Math Coherence Map by Student Achievement Partners, via the Learning Commons Knowledge Graph (progressions CC0, export CC BY 4.0).
 
 **Why not an AI tutor**
@@ -171,3 +180,4 @@ Only these, with these sources. The pitch teams keep their own checked lists in 
 - 2026-11-28: Data contract detail: one file `content/content.json` with `content/schema.json`; inline math as `$…$` LaTeX; optional `answer`, `answer_type`, `attempt`, `key_terms`, `translation_status` on entries (agreed by Aditya). Existing fields unchanged.
 - 2026-11-28: Region `eu-west-1` (A1) and a script-based deploy (`infra/deploy.py`, boto3), because the event AWS account allows only `eu-west-1` and denies CloudFormation/SAM and Amplify. Frontend hosting is S3 + CloudFront (BUILD_PLAN 4.6 Plan B, already allowed by T4). Details in `docs/DEPLOY.md`.
 - 2026-11-28: **v2: curated content only** (decided by Aditya, the project owner). **No AI-generated maths content.** All 68 previous questions (60 seed + 8 generated `_g`) were AI-written and are removed, together with the previous entries, concept map and repair paths. Concepts now come from the expert graph (Math Coherence Map, Learning Commons Knowledge Graph v1.17.0); questions and entries come only from cited, openly licensed sources, each with a `source` object. AI is used only to translate curated text (status `machine`, checked in code). Covered topics: conditional probability, solving linear equations, area of rectangles; anything else gets an honest "We don't cover this topic yet" screen. Data contract v2.0: optional `source` object (required on all v2 content), at least 2 questions per concept, `repairs` may be empty. Updated P3, P4, P7, L2, A1, A6 and the claims list.
+- 2026-11-28: v2 amendments after review (contract §7b/§7c, decided by the coordinator for the project owner). Data contract: optional root `topics` field; `translation_status.en = "human"` for sourced text, `machine` = any AI translation, always labelled "auto-translated"; everything a learner reads is translated (entries, concept names and statements, topic titles); pruning drops a concept with < 2 questions together with ancestors that no longer reach the target (no rewired edges); no orphan concepts; entries require `answer` + `answer_type`; exact licence allow-list, https only. Concept labels are our shortening of the standard text (concept `source.adapted = false`, statement verbatim). P7: concept root = official standard statement → one new practice question → retry graded against the entry's answer. P3: topic search suggests and asks to confirm, never auto-starts. L2 reworded.
