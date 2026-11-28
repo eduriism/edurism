@@ -12,5 +12,8 @@
   "content.error": "Die Aufgaben konnten nicht geladen werden. Bitte lade die Seite neu.",
   "notFound.title": "Seite nicht gefunden",
   "notFound.back": "Zurück zum Anfang",
-  "nav.skipToContent": "Zum Inhalt springen"
+  "nav.skipToContent": "Zum Inhalt springen",
+  "common.loading": "Wird geladen…",
+  "teacher.title": "Klassenübersicht",
+  "teacher.comingSoon": "Die Klassenübersicht mit Beispieldaten kommt bald."
 }
