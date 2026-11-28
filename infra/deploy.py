@@ -1358,6 +1358,11 @@ def smoke_web(web_url: str, api_url: str) -> bool:
 
 
 def main(argv: list[str] | None = None) -> int:
+    # Smoke output can contain any script (a uk/ar translation). Windows consoles and pipes
+    # default to cp1252, which would crash on it after a successful deploy.
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8", errors="replace")
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     parser.add_argument("command", choices=["api", "web", "all", "outputs"])
     parser.add_argument("--no-wait", action="store_true", help="don't wait for CloudFront")
