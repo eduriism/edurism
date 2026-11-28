@@ -23,3 +23,11 @@ frontend/public/content/
 Thumbs.db
 .vscode/
 .idea/
+
+# infra build output (infra/build.sh, sam build)
+backend/app/_content/
+infra/.build/
+.aws-sam/
+# account-specific SAM settings; infra/deploy.sh passes every parameter explicitly
+samconfig.toml
+infra/deploy.env
