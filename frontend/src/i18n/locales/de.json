@@ -91,6 +91,7 @@
   "reflect.missing": "Bitte wähle eine Option.",
   "reflect.continue": "Meinen nächsten Schritt zeigen",
   "app.name": "Edurism",
+  "demo.badge": "Demo-Modus",
   "answer.hint": "Gib eine Zahl ein, zum Beispiel 3, 0,5 oder 1/2.",
   "answer.submit": "Prüfen",
   "answer.unreadable": "Das konnte ich nicht lesen. Bitte gib eine Zahl wie 3, 0,5 oder 1/2 ein.",
