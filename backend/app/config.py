@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import logging
+import os
 from functools import lru_cache
 from pathlib import Path
 
@@ -11,9 +13,12 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 # so the app behaves the same whatever the working directory is (uvicorn, pytest, Lambda).
 BACKEND_DIR = Path(__file__).resolve().parent.parent
 
-# Packaged content (copied in by infra/build.sh for Lambda) wins over the repo copy.
+# Packaged content (copied in by infra/build.sh for Lambda) is used on Lambda; everywhere else
+# the repo copy, so a stale copy left behind by a local build.sh never shadows content edits.
 PACKAGED_CONTENT = Path("app/_content/content.json")
 REPO_CONTENT = Path("../content/content.json")
+
+log = logging.getLogger("edurism.config")
 
 
 class Settings(BaseSettings):
@@ -28,7 +33,8 @@ class Settings(BaseSettings):
     translations_table: str = ""
     # Comma-separated list of origins allowed by CORS.
     allowed_origins: str = "http://localhost:5173"
-    # Empty = auto: packaged content if present, else the repo's content/content.json.
+    # Empty = auto: on Lambda (AWS_LAMBDA_FUNCTION_NAME set) the packaged copy, otherwise the
+    # repo's content/content.json. The deploy sets CONTENT_PATH explicitly anyway.
     content_path: str = ""
     # Reported by GET /health; the deploy sets it to the commit SHA.
     git_sha: str = "dev"
@@ -44,8 +50,17 @@ class Settings(BaseSettings):
     def resolved_content_path(self) -> Path:
         if self.content_path:
             return _resolve(Path(self.content_path))
-        packaged = _resolve(PACKAGED_CONTENT)
-        return packaged if packaged.is_file() else _resolve(REPO_CONTENT)
+        packaged, repo = _resolve(PACKAGED_CONTENT), _resolve(REPO_CONTENT)
+        if os.environ.get("AWS_LAMBDA_FUNCTION_NAME"):
+            return packaged if packaged.is_file() else repo
+        if packaged.is_file() and repo.is_file() and packaged.read_bytes() != repo.read_bytes():
+            log.warning(
+                "%s differs from %s (a stale infra/build.sh copy); using %s",
+                PACKAGED_CONTENT,
+                REPO_CONTENT,
+                REPO_CONTENT,
+            )
+        return repo if repo.is_file() else packaged
 
 
 def _resolve(path: Path) -> Path:
