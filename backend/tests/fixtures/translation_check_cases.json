@@ -325,6 +325,79 @@
       "expect": [
         "labels were not translated"
       ]
+    },
+    {
+      "name": "de_ok_numeric_labels_kept_worded_label_translated",
+      "source_text": "The table shows counties. $\\begin{array}{l|cc} & \\text{2016} & \\text{2017} \\\\ \\hline \\text{more than 200} & 9 & 6 \\end{array}$ Estimate $P(\\text{A | B})$.",
+      "source_terms": {},
+      "lang": "de",
+      "term_ids": [],
+      "terms": {},
+      "text": "Die Tabelle zeigt Landkreise. $\\begin{array}{l|cc} & \\text{2016} & \\text{2017} \\\\ \\hline \\text{mehr als 200} & 9 & 6 \\end{array}$ Schätze $P(\\text{A | B})$.",
+      "expect": []
+    },
+    {
+      "name": "de_bad_numeric_table_labels_swapped",
+      "source_text": "The table shows counties. $\\begin{array}{l|cc} & \\text{2016} & \\text{2017} \\\\ \\hline \\text{more than 200} & 9 & 6 \\end{array}$ Estimate $P(\\text{A | B})$.",
+      "source_terms": {},
+      "lang": "de",
+      "term_ids": [],
+      "terms": {},
+      "text": "Die Tabelle zeigt Landkreise. $\\begin{array}{l|cc} & \\text{2017} & \\text{2016} \\\\ \\hline \\text{mehr als 200} & 9 & 6 \\end{array}$ Schätze $P(\\text{A | B})$.",
+      "expect": [
+        "LaTeX differs"
+      ]
+    },
+    {
+      "name": "de_bad_symbolic_label_changed",
+      "source_text": "The table shows counties. $\\begin{array}{l|cc} & \\text{2016} & \\text{2017} \\\\ \\hline \\text{more than 200} & 9 & 6 \\end{array}$ Estimate $P(\\text{A | B})$.",
+      "source_terms": {},
+      "lang": "de",
+      "term_ids": [],
+      "terms": {},
+      "text": "Die Tabelle zeigt Landkreise. $\\begin{array}{l|cc} & \\text{2016} & \\text{2017} \\\\ \\hline \\text{mehr als 200} & 9 & 6 \\end{array}$ Schätze $P(\\text{B | A})$.",
+      "expect": [
+        "LaTeX differs"
+      ]
+    },
+    {
+      "name": "de_bad_numeric_label_got_words",
+      "source_text": "The table shows counties. $\\begin{array}{l|cc} & \\text{2016} & \\text{2017} \\\\ \\hline \\text{more than 200} & 9 & 6 \\end{array}$ Estimate $P(\\text{A | B})$.",
+      "source_terms": {},
+      "lang": "de",
+      "term_ids": [],
+      "terms": {},
+      "text": "Die Tabelle zeigt Landkreise. $\\begin{array}{l|cc} & \\text{Jahr 2016} & \\text{2017} \\\\ \\hline \\text{mehr als 200} & 9 & 6 \\end{array}$ Schätze $P(\\text{A | B})$.",
+      "expect": [
+        "LaTeX differs"
+      ]
+    },
+    {
+      "name": "de_bad_translator_note_appended",
+      "source_text": "The table shows counties. $\\begin{array}{l|cc} & \\text{2016} & \\text{2017} \\\\ \\hline \\text{more than 200} & 9 & 6 \\end{array}$ Estimate $P(\\text{A | B})$.",
+      "source_terms": {},
+      "lang": "de",
+      "term_ids": [],
+      "terms": {},
+      "text": "Die Tabelle zeigt Landkreise. $\\begin{array}{l|cc} & \\text{2016} & \\text{2017} \\\\ \\hline \\text{mehr als 200} & 9 & 6 \\end{array}$ Schätze $P(\\text{A | B})$.\n\nHinweis: Die Beschriftungen in \\text{...} wurden übersetzt: \\text{more than 200} -> \\text{mehr als 200}.",
+      "expect": [
+        "LaTeX commands outside",
+        "arrow",
+        "line breaks",
+        "numbers"
+      ]
+    },
+    {
+      "name": "de_bad_arrow_in_prose",
+      "source_text": "The table shows counties. $\\begin{array}{l|cc} & \\text{2016} & \\text{2017} \\\\ \\hline \\text{more than 200} & 9 & 6 \\end{array}$ Estimate $P(\\text{A | B})$.",
+      "source_terms": {},
+      "lang": "de",
+      "term_ids": [],
+      "terms": {},
+      "text": "Die Tabelle zeigt Landkreise. $\\begin{array}{l|cc} & \\text{2016} & \\text{2017} \\\\ \\hline \\text{mehr als 200} & 9 & 6 \\end{array}$ Daten -> schätze $P(\\text{A | B})$.",
+      "expect": [
+        "arrow"
+      ]
     }
   ]
 }

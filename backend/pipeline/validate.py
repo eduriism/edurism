@@ -36,7 +36,7 @@ from typing import Any
 
 from jsonschema import Draft202012Validator
 
-from app.text_checks import math_segments, numbers_in
+from app.text_checks import math_segments, numbers_in, prose_problems
 from pipeline.answer import normalize, parse_answer
 
 _KIND = {"concepts": "concept", "questions": "question", "entries": "entry", "repairs": "repair"}
@@ -140,6 +140,8 @@ def check_localized(
             continue
         if lang == ref or ref_math is None:
             continue
+        for problem in prose_problems(texts[ref], value):
+            report.error(where, f"{field}.{lang}: {problem} (compared with {ref})")
         if Counter(math) != Counter(ref_math):
             missing = list((Counter(ref_math) - Counter(math)).elements())
             extra = list((Counter(math) - Counter(ref_math)).elements())

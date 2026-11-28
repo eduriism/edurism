@@ -520,3 +520,24 @@ def test_v2_table_labels_may_be_translated_but_numbers_may_not():
     assert broken(mutate, v2_doc()) == []
     errs = broken(lambda d: mutate(d, table_de.replace("& 4", "& 5")), v2_doc())
     assert_one_error_containing(errs, "question ccss_3_md_c_7_a_1", "text.de", "math differs")
+
+
+def test_v2_translator_notes_are_rejected():
+    note = "Was ist 12?" + chr(10) + "Hinweis: " + BS + "text{a} -> " + BS + "text{b}"
+    errs = broken(lambda d: d["questions"][0]["text"].update(de=note), v2_doc())
+    for fragment in ("LaTeX commands outside", "arrow", "line breaks"):
+        assert_one_error_containing(errs, "question ccss_3_md_c_7_a_1", "text.de", fragment)
+
+
+def test_v2_numeric_table_labels_must_stay_in_place():
+    def table(a, b):
+        return ("Pick. $" + BS + "begin{array}{l|cc} & " + BS + "text{" + a + "} & " + BS
+                + "text{" + b + "} " + BS + "end{array}$")  # fmt: skip
+
+    def mutate(d, de):
+        q = d["questions"][0]
+        q["text"] = {"en": table("2016", "2017") + " 12", "de": de + " 12"}
+
+    assert broken(lambda d: mutate(d, table("2016", "2017")), v2_doc()) == []
+    errs = broken(lambda d: mutate(d, table("2017", "2016")), v2_doc())
+    assert_one_error_containing(errs, "question ccss_3_md_c_7_a_1", "text.de", "math differs")

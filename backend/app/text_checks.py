@@ -28,7 +28,10 @@ _VALIDATOR_NUMBER = re.compile(r"(?<![0-9])[0-9]+(?:[.,][0-9]+)?")
 _MATH = re.compile(r"\$([^$]*)\$")
 _TEXT_LABEL = re.compile(r"(\\text\s*)\{[^{}]*\}")
 _LABEL = re.compile(r"\\text\s*\{([^{}]*)\}")
-_LABEL_WORD = re.compile(r"[A-Za-z]{3}")
+# A worded label: a run of 3+ letters, or any non-Latin letter (short CJK words). Labels without
+# one (\text{2016}, \text{A | B}) are data and must stay verbatim.
+_LABEL_WORD = re.compile(r"[^\W\d_]{3}|[^\W\d_A-Za-z]")
+_COMMAND = re.compile(r"\\[A-Za-z]+")
 _MINUS = str.maketrans({"−": "-", "–": "-"})
 _WORD = re.compile(r"\w+")
 _DIGITS = str.maketrans(
@@ -45,10 +48,37 @@ def decimal_separator(lang: str) -> str:
 
 
 def mask_text_labels(segment: str) -> str:
-    r"""`\text{apple}` -> `\text{}`: words inside \text{...} labels are translated, so only the
-    rest of the LaTeX (structure, symbols, numbers) has to match. Numbers anywhere in the text,
-    labels included, are still compared separately."""
-    return _TEXT_LABEL.sub(lambda m: m.group(1) + "{}", segment)
+    r"""`\text{apple}` -> `\text{}`: worded \text{...} labels are translated, so only the rest
+    of the LaTeX has to match. Labels without words (\text{2016}, \text{A | B}) are not masked:
+    they must stay verbatim and in place. Numbers anywhere in the text, labels included, are
+    still compared separately."""
+
+    def mask(m: re.Match[str]) -> str:
+        label = m.group(0)[len(m.group(1)) :]
+        return m.group(1) + "{}" if _LABEL_WORD.search(label) else m.group(0)
+
+    return _TEXT_LABEL.sub(mask, segment)
+
+
+def prose_of(text: str) -> str:
+    """The text outside $...$ (inline math replaced by a space, \\$ currency signs dropped)."""
+    return _MATH.sub(" ", text.replace("\\$", ""))
+
+
+def prose_problems(source_text: str, text: str) -> list[str]:
+    """What a translation must not add outside $...$: LaTeX commands, arrows, line breaks.
+
+    Catches translator notes such as "Note: the \\text{...} labels were translated: a -> b".
+    """
+    problems = []
+    src, out = prose_of(source_text), prose_of(text)
+    if added := sorted(set(_COMMAND.findall(out)) - set(_COMMAND.findall(src))):
+        problems.append(f"LaTeX commands outside $...$ that the source doesn't have: {added}")
+    if any(arrow in out and arrow not in src for arrow in ("->", "→")):
+        problems.append("an arrow (-> or →) outside $...$ that the source doesn't have")
+    if text.count("\n") > source_text.count("\n"):
+        problems.append("more line breaks than the source (an added note?)")
+    return problems
 
 
 def math_segments(text: str, *, mask_labels: bool = True) -> list[str] | None:
@@ -61,6 +91,11 @@ def math_segments(text: str, *, mask_labels: bool = True) -> list[str] | None:
         return None
     segments = [" ".join(m.split()) for m in _MATH.findall(stripped)]
     return [mask_text_labels(s) for s in segments] if mask_labels else segments
+
+
+def is_worded_label(label: str) -> bool:
+    """A label with words (translated), as opposed to data like 2016 or A | B (verbatim)."""
+    return _LABEL_WORD.search(label) is not None
 
 
 def text_labels(text: str) -> list[str]:
@@ -76,8 +111,10 @@ def prompt_notes(source_text: str) -> str:
         notes.append(
             "Exception to the $...$ rule: the words inside each \\text{...} label are part of "
             "the question (for example table headings like \\text{warmed up}) and MUST be "
-            "translated, e.g. \\text{warmed up} -> \\text{aufgewärmt} in German. Keep everything "
-            "else in $...$ exactly as it is, character for character, including the numbers."
+            "translated (in German, \\text{warmed up} becomes \\text{aufgewärmt}). Labels "
+            "without words, such as \\text{2016} or \\text{A | B}, stay exactly as they are. "
+            "Keep everything else in $...$ exactly as it is, character for character, including "
+            "the numbers. Return only the translated question, with no notes or comments."
         )
     if "\\$" in source_text:
         notes.append(
@@ -186,12 +223,14 @@ def translation_problems(
     elif lang.split("-")[0] != source_lang.split("-")[0]:
         # labels with words (e.g. table headings) must be translated: reject when all of them
         # were copied unchanged
-        worded = [w for w in text_labels(source_text) if _LABEL_WORD.search(w)]
+        worded = [w for w in text_labels(source_text) if is_worded_label(w)]
         if worded and all(w in text_labels(text) for w in worded):
             problems.append(
                 "the words inside the \\text{...} labels were not translated (translate those "
                 "words; keep the rest of $...$ unchanged)"
             )
+    if math is not None:
+        problems += prose_problems(source_text, text)
 
     src_numbers, numbers = numbers_in_text(source_text, source_lang), numbers_in_text(text, lang)
     if numbers != src_numbers:
