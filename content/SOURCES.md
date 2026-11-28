@@ -4,10 +4,11 @@ Edurism's maths content is **curated, not generated**. No question, answer or ex
 
 ## Changes we make (read with every credit below)
 
-CC BY and CC BY-SA require us to say when we changed a work. We change the sources in three ways:
+CC BY and CC BY-SA require us to say when we changed a work. We change or annotate the sources in four ways:
 
 1. **Machine translation.** German, Turkish, Spanish and any language translated on demand are machine translations (Amazon Bedrock) of the English source text. They are modifications of the original work, made by Edurism, checked in code (same numbers, same maths, same key terms, answer unchanged) and marked `machine` in `translation_status`. No person has reviewed them yet.
-2. **Adapted items.** Where we changed a question or entry (for example a multi-part problem reduced to one part, data from a figure written out as text, units or a percent sign removed from the answer, or an answer computed because the source has no answer key), the item is marked `adapted: true` and `source.note` describes the change. Items with `adapted: false` keep the source's wording; their English text is marked `human` (written by the source's authors).
+2. **Adapted items.** Where we changed a question or entry (for example a multi-part problem reduced to one part, data from a figure written out as text, units or a percent sign removed from the answer, or an answer computed because the source has no answer key), the item is marked `adapted: true` and `source.note` describes the change. **Every Illustrative Mathematics answer was computed and verified by code**, because IM's answer keys need a teacher login, so every IM item is `adapted: true`. Notation-only conversions (for example `\( \)` to `$ $`, currency `$` to `\$`) apply to all items. Items with `adapted: false` keep the source's wording; the English text of every item is marked `human` (written by the source's authors, not machine-translated).
+4. **Alignment to standards.** Items are aligned to standards during curation. Most follow the standards the source lesson addresses; a few alignments are ours, and they are listed in `sources/QUESTIONS.md` ("Alignment by the curator").
 3. **Short concept labels.** The label shown for each concept is our shortening of the official standard text. The standard text itself is kept verbatim in `source.statement` and shown with its source, and the concept's `source.adapted` is `false`.
 
 ## The concept map
@@ -22,20 +23,26 @@ CC BY and CC BY-SA require us to say when we changed a work. We change the sourc
 
 ## Questions and entry problems
 
-Every question and entry problem comes from a cited, openly licensed source page, opened and checked during curation (the URL is recorded). The full list, item by item, with each source's URL and licence: **[`sources/QUESTIONS.md`](sources/QUESTIONS.md)**.
+Every question and entry problem comes from a cited, openly licensed source page, opened and checked during curation (the URL is recorded). Two sources are used: Illustrative Mathematics curricula and the GSM8K dataset. The full list, item by item, with each item's URL, licence and changes, plus the counts: **[`sources/QUESTIONS.md`](sources/QUESTIONS.md)**. The counts in the app are those after pruning (see `docs/DECISIONS.md`, "Data contract").
 
-- Answers come from the source's answer key. Where a source has none, the answer is computed and verified in code (sympy / exact fractions) and marked `adapted: true`, with the note "answer computed and verified by code".
-- Items under **CC BY-SA** are marked as such in `sources/QUESTIONS.md`; share-alike applies to those items and their translations.
+- Answers: GSM8K answers come from the dataset's own answer key. Illustrative Mathematics answers were computed and verified in code (see "Changes we make").
 
-### Illustrative Mathematics materials
+### Illustrative Mathematics (CC BY 4.0)
 
-If `sources/QUESTIONS.md` lists items from Illustrative Mathematics' curricula on im.kendallhunt.com, these notices apply. They are quoted from the footers of those pages as opened on 28 Nov 2026; each item's own page is the reference for its edition.
+Quoted from the page footers as shown in `sources/QUESTIONS.md`. Pages used: im.kendallhunt.com (first-edition curricula, not IM v.360).
 
-- **IM 6–8 Math:** "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, and is copyright 2017-2019 by Open Up Resources. It is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). Adaptations and updates to IM 6–8 Math are copyright 2019 by Illustrative Mathematics, and are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0)." Open Up Resources' curriculum: https://openupresources.org/math-curriculum/
-- **IM 9–12 Math:** "© 2019 Illustrative Mathematics®. Licensed under the Creative Commons Attribution 4.0 license."
-- **IM K–5 Math:** "© 2021 Illustrative Mathematics®. Licensed under the Creative Commons Attribution 4.0 license."
-- **Trademark:** "The Illustrative Mathematics name and logo are not subject to the Creative Commons license and may not be used without the prior and express written consent of Illustrative Mathematics." Edurism is not affiliated with or endorsed by Illustrative Mathematics or Open Up Resources.
-- Not every IM product is open: see the list below.
+- **IM 6–8 Math** (Grades 6, 7, 8): "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, and is copyright 2017-2019 by Open Up Resources. It is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). OUR's 6–8 Math Curriculum is available at https://openupresources.org/math-curriculum/. Adaptations and updates to IM 6–8 Math are copyright 2019 by Illustrative Mathematics, and are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0)."
+- **IM 9–12 Math, Geometry, Unit 8** (conditional probability): "© 2019 Illustrative Mathematics®. Licensed under the Creative Commons Attribution 4.0 license."
+- **IM K–5 Math** (Grades 1 and 3): "© 2021 Illustrative Mathematics®. Licensed under the Creative Commons Attribution 4.0 license."
+- **Trademark:** "The Illustrative Mathematics name and logo are not subject to the Creative Commons license and may not be used without the prior and express written consent of Illustrative Mathematics." We use the name only for attribution. Edurism is not affiliated with or endorsed by Illustrative Mathematics or Open Up Resources.
+
+### GSM8K (MIT)
+
+**GSM8K** (Grade School Math 8K), `main` config, by OpenAI: https://github.com/openai/grade-school-math. Licence: MIT License, "Copyright (c) 2021 OpenAI" (https://raw.githubusercontent.com/openai/grade-school-math/master/LICENSE). A dataset, not a curriculum: it supplies 3 items, including the area-of-rectangles entry problem. Answers come from the dataset's own answer key (`#### n`).
+
+### Share-alike
+
+No item in v2 is under CC BY-SA. If one is added, it is marked in `sources/QUESTIONS.md`, and share-alike applies to it and its translations.
 
 ## Licences we accept
 
