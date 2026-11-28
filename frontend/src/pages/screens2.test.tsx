@@ -12,6 +12,9 @@ import Result from './Result';
 import Retry from './Retry';
 import Words from './Words';
 
+// These flow tests script their answers for the mock engine; pin it (the real engine is the default).
+vi.mock('../engine', async () => ({ createEngine: (await import('../engine/mock')).createEngine }));
+
 const content = parseContent(fixtureJson).content;
 
 function Where() {

@@ -10,6 +10,9 @@ const contentState: { current: ContentState } = {
   current: { status: 'ready', index: parseContent(fixture) },
 };
 
+// These tests script their answers for the mock engine; pin it (the real engine is the default).
+vi.mock('../engine', async () => ({ createEngine: (await import('../engine/mock')).createEngine }));
+
 vi.mock('../content/ContentProvider', () => ({
   useContent: () => contentState.current,
 }));
