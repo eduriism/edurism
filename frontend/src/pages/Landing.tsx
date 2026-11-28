@@ -60,15 +60,6 @@ export function Landing() {
       </section>
 
       <HowItWorks />
-
-      <footer className="flex-1 border-t border-mist bg-cloud">
-        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-5 py-8">
-          <p className="text-base text-slate">{t('landing.tutors.body')}</p>
-          <Link to="/teacher" className="btn-secondary">
-            {t('landing.tutors.link')}
-          </Link>
-        </div>
-      </footer>
     </div>
   );
 }
