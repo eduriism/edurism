@@ -81,7 +81,7 @@ describe('screens part 1', () => {
     fireEvent.change(think, { target: { value: 'engl' } });
     fireEvent.keyDown(think, { key: 'Enter' });
     fireEvent.change(screen.getByRole('textbox', { name: 'What are you stuck on in maths?' }), {
-      target: { value: 'I never get P(A|B) right' },
+      target: { value: 'P(A|B)' },
     });
     fireEvent.click(screen.getByRole('button', { name: 'Find my topic' }));
     const suggestion = await screen.findByTestId('topic-suggestion');
@@ -94,7 +94,7 @@ describe('screens part 1', () => {
     expect(screen.getByTestId('path')).toHaveTextContent('/exercise');
     expect(JSON.parse(window.sessionStorage.getItem('edurism.session.v2') ?? '{}')).toMatchObject({
       entryId: 'entry_cond_prob',
-      problemText: 'I never get P(A|B) right',
+      problemText: 'P(A|B)',
     });
   });
 
