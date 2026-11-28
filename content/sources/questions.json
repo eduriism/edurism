@@ -773,7 +773,7 @@
         "license": "CC BY 4.0",
         "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
         "adapted": true,
-        "note": "one expression selected from the list; 'each' changed to 'the'; curator alignment to 6.EE.A.3: computed with the distributive property (IM Grade 6 Unit 6 Lesson 9, The Distributive Property, Part 1); answer computed and verified by code (source answer key requires a teacher login)"
+        "note": "one expression selected from the list; 'each' changed to 'the'; origin lesson (Grade 6 Unit 6 Lesson 9, The Distributive Property, Part 1) builds towards 6.EE.A.3; reappears in Lesson 10, which addresses it; answer computed and verified by code (source answer key requires a teacher login)"
       }
     },
     {
@@ -794,7 +794,7 @@
         "license": "CC BY 4.0",
         "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
         "adapted": true,
-        "note": "one expression selected from the list; 'each' changed to 'the'; curator alignment to 6.EE.A.3: computed with the distributive property (IM Grade 6 Unit 6 Lesson 9, The Distributive Property, Part 1); answer computed and verified by code (source answer key requires a teacher login)"
+        "note": "one expression selected from the list; 'each' changed to 'the'; origin lesson (Grade 6 Unit 6 Lesson 9, The Distributive Property, Part 1) builds towards 6.EE.A.3; reappears in Lesson 10, which addresses it; answer computed and verified by code (source answer key requires a teacher login)"
       }
     },
     {
@@ -815,7 +815,7 @@
         "license": "CC BY 4.0",
         "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
         "adapted": true,
-        "note": "one expression selected from the list; 'each' changed to 'the'; curator alignment to 6.EE.A.3: computed with the distributive property (IM Grade 6 Unit 6 Lesson 9, The Distributive Property, Part 1); answer computed and verified by code (source answer key requires a teacher login)"
+        "note": "one expression selected from the list; 'each' changed to 'the'; origin lesson (Grade 6 Unit 6 Lesson 9, The Distributive Property, Part 1) builds towards 6.EE.A.3; reappears as a review problem in Grade 6 Unit 7 Lesson 18, which addresses 6.NS.B.4; answer computed and verified by code (source answer key requires a teacher login)"
       }
     },
     {
@@ -1038,27 +1038,6 @@
         "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
         "adapted": true,
         "note": "one expression selected from the list; 'each' changed to 'the'; answer computed and verified by code (source answer key requires a teacher login)"
-      }
-    },
-    {
-      "id": "ccss_7_ee_a_1_1",
-      "concept": "ccss_7_ee_a_1",
-      "text_en": "Write the expression with fewer terms. $3 \\cdot 15 + 4 \\cdot 15 - 5 \\cdot 15$",
-      "answer": "30",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "expression",
-          "text_en": "expression"
-        }
-      ],
-      "source": {
-        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 6, Lesson 22, Activity 22.3 (Seeing Structure and Factoring), part 1",
-        "url": "https://im.kendallhunt.com/MS/students/2/6/22/index.html",
-        "license": "CC BY 4.0",
-        "attribution": "IM 6–8 Math was originally developed by Open Up Resources and authored by Illustrative Mathematics®, copyright 2017-2019 by Open Up Resources, CC BY 4.0. Adaptations and updates copyright 2019 by Illustrative Mathematics, CC BY 4.0.",
-        "adapted": true,
-        "note": "one expression selected from the list; 'each' changed to 'the'; 'Show or explain your reasoning.' removed; the typed answer is the single-term form (the number); answer computed and verified by code (source answer key requires a teacher login)"
       }
     },
     {
@@ -1310,7 +1289,7 @@
     {
       "id": "ccss_3_md_c_6_1",
       "concept": "ccss_3_md_c_6",
-      "text_en": "Find the area of the rectangle and include the units. Image description: Diagram. Rectangle partitioned into 2 rows of 9 of the same size squares.",
+      "text_en": "Find the area of the rectangle. Image description: Diagram. Rectangle partitioned into 2 rows of 9 of the same size squares.",
       "answer": "18",
       "answer_type": "integer",
       "key_terms": [
@@ -1333,13 +1312,13 @@
         "license": "CC BY 4.0",
         "attribution": "© 2021 Illustrative Mathematics®, licensed under CC BY 4.0 (IM K–5 Math).",
         "adapted": true,
-        "note": "one of four rectangles selected; 'each' changed to 'the'; figure replaced by the source's own image description (alt text); 'Explain or show your reasoning.' removed; answer in square units; lesson addresses 3.MD.C.6; answer computed and verified by code (source answer key requires a teacher login)"
+        "note": "one of four rectangles selected; 'each' changed to 'the'; figure replaced by the source's own image description (alt text); 'Explain or show your reasoning.' removed; units instruction removed; typed number only; answer in square units; lesson addresses 3.MD.C.6; answer computed and verified by code (source answer key requires a teacher login)"
       }
     },
     {
       "id": "ccss_3_md_c_6_2",
       "concept": "ccss_3_md_c_6",
-      "text_en": "Find the area of the rectangle and include the units. Image description: Diagram. Rectangle partitioned into 6 rows of 5 of the same size squares.",
+      "text_en": "Find the area of the rectangle. Image description: Diagram. Rectangle partitioned into 6 rows of 5 of the same size squares.",
       "answer": "30",
       "answer_type": "integer",
       "key_terms": [
@@ -1362,7 +1341,7 @@
         "license": "CC BY 4.0",
         "attribution": "© 2021 Illustrative Mathematics®, licensed under CC BY 4.0 (IM K–5 Math).",
         "adapted": true,
-        "note": "one of four rectangles selected; 'each' changed to 'the'; figure replaced by the source's own image description (alt text); 'Explain or show your reasoning.' removed; answer in square units; lesson addresses 3.MD.C.6; answer computed and verified by code (source answer key requires a teacher login)"
+        "note": "one of four rectangles selected; 'each' changed to 'the'; figure replaced by the source's own image description (alt text); 'Explain or show your reasoning.' removed; units instruction removed; typed number only; answer in square units; lesson addresses 3.MD.C.6; answer computed and verified by code (source answer key requires a teacher login)"
       }
     },
     {
