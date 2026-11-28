@@ -1,0 +1,86 @@
+{
+  "title": "From fractions to derivatives (demo map, to be reviewed by a tutor)",
+  "nodes": [
+    {"id": "arith", "name": "Integer arithmetic & order of operations"},
+    {"id": "negatives", "name": "Negative numbers & signs",
+     "items": [
+       {"id": "negatives#1",
+        "text": {"de": "Vereinfache: -3 - (-5) * 2",
+                 "en": "Compute: -3 - (-5) * 2"},
+        "answer": "7", "key_terms": ["vereinfache"]}
+     ]},
+    {"id": "frac_concept", "name": "What a fraction is; equivalent fractions"},
+    {"id": "frac_addsub", "name": "Adding & subtracting fractions",
+     "items": [
+       {"id": "frac_addsub#1",
+        "text": {"de": "Berechne 1/3 + 1/4 und gib das Ergebnis als vollständig gekürzten Bruch an.",
+                 "en": "Add the fractions: 1/3 + 1/4 = ?"},
+        "answer": "7/12", "key_terms": ["gekürzt", "Bruch"]}
+     ]},
+    {"id": "frac_muldiv", "name": "Multiplying & dividing fractions"},
+    {"id": "powers", "name": "Powers & exponent laws",
+     "items": [
+       {"id": "powers#1",
+        "text": {"de": "Schreibe x^3 * x^(-5) als eine einzige Potenz von x.",
+                 "en": "Write x^3 * x^(-5) as a single power of x."},
+        "answer": "x^(-2)", "key_terms": ["Potenz"]}
+     ]},
+    {"id": "expand_factor", "name": "Expanding & factoring expressions"},
+    {"id": "linear_eq", "name": "Solving linear equations"},
+    {"id": "rational_expr", "name": "Algebraic fractions (simplify, combine)"},
+    {"id": "functions", "name": "Functions & f(x) notation"},
+    {"id": "slope", "name": "Slope / rate of change",
+     "items": [
+       {"id": "slope#1",
+        "text": {"de": "Wie groß ist die Steigung der Geraden durch (1|2) und (3|8)?",
+                 "en": "What is the slope of the line through (1, 2) and (3, 8)?"},
+        "answer": "3", "key_terms": ["Steigung", "Gerade"]}
+     ]},
+    {"id": "limits", "name": "Limits (basic)"},
+    {"id": "diff_quotient", "name": "Difference quotient (f(x+h) - f(x)) / h"},
+    {"id": "deriv_def", "name": "Derivative as a limit"},
+    {"id": "power_rule", "name": "Power rule"},
+    {"id": "quotient_rule", "name": "Product & quotient rule",
+     "items": [
+       {"id": "quotient_rule#1",
+        "text": {"de": "Bestimme die Ableitung von f(x) = (3x^2 + 1) / (x - 2).",
+                 "en": "Find the derivative f'(x) of f(x) = (3x^2 + 1) / (x - 2)."},
+        "answer": "(3x^2 - 12x - 1) / (x - 2)^2", "key_terms": ["Ableitung", "bestimme"]}
+     ]},
+    {"id": "composition", "name": "Composition of functions"},
+    {"id": "chain_rule", "name": "Chain rule"},
+    {"id": "roots", "name": "Roots as fractional powers"}
+  ],
+  "edges": [
+    ["arith", "negatives"],
+    ["arith", "frac_concept"],
+    ["arith", "powers"],
+    ["frac_concept", "frac_addsub"],
+    ["frac_concept", "frac_muldiv"],
+    ["negatives", "expand_factor"],
+    ["powers", "expand_factor"],
+    ["negatives", "linear_eq"],
+    ["frac_addsub", "linear_eq"],
+    ["frac_addsub", "rational_expr"],
+    ["frac_muldiv", "rational_expr"],
+    ["expand_factor", "rational_expr"],
+    ["linear_eq", "functions"],
+    ["functions", "slope"],
+    ["frac_muldiv", "slope"],
+    ["functions", "limits"],
+    ["rational_expr", "limits"],
+    ["slope", "diff_quotient"],
+    ["rational_expr", "diff_quotient"],
+    ["limits", "deriv_def"],
+    ["diff_quotient", "deriv_def"],
+    ["deriv_def", "power_rule"],
+    ["powers", "power_rule"],
+    ["power_rule", "quotient_rule"],
+    ["rational_expr", "quotient_rule"],
+    ["functions", "composition"],
+    ["power_rule", "chain_rule"],
+    ["composition", "chain_rule"],
+    ["powers", "roots"],
+    ["frac_muldiv", "roots"]
+  ]
+}

@@ -1,0 +1,69 @@
+{
+ "v": 5,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-11-28T17:45:03Z"
+ },
+ "lists": "css",
+ "format": {
+  "v": 1,
+  "shared": [
+   "project/deck.css"
+  ]
+ },
+ "title": "Edurism — Reply pitch",
+ "cover": "cover",
+ "order": [
+  "cover",
+  "problem",
+  "demo-language",
+  "demo-maths",
+  "how",
+  "proof",
+  "close",
+  "backup-hypotheses",
+  "backup-answer-model",
+  "backup-next-question",
+  "backup-benchmark",
+  "backup-lean-ai",
+  "backup-architecture",
+  "run-of-show"
+ ],
+ "sections": {
+  "s1": {
+   "description": "Hook: my story, and why the problem is real at TUM",
+   "start": "cover"
+  },
+  "s2": {
+   "description": "Demo: two students, two outcomes (two silent videos)",
+   "start": "demo-language"
+  },
+  "s3": {
+   "description": "How Edurism decides, and why a normal test can’t",
+   "start": "how"
+  },
+  "s4": {
+   "description": "Close: who it’s for, not yet, not only maths, next step",
+   "start": "close"
+  },
+  "s5": {
+   "description": "Backup for Q&A: the engine, the benchmark, lean AI, architecture",
+   "start": "backup-hypotheses"
+  },
+  "s6": {
+   "description": "Team appendix: run of show and Q&A owners",
+   "start": "run-of-show"
+  }
+ },
+ "faces": {
+  "domine": {
+   "family": "Domine",
+   "href": "https://fonts.googleapis.com/css2?family=Domine:wght@400..700&display=swap"
+  },
+  "nunito-sans": {
+   "family": "Nunito Sans",
+   "href": "https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&display=swap"
+  }
+ },
+ "designSystems": []
+}

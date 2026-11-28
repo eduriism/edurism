@@ -1,0 +1,21 @@
+<section id="backup-lean-ai" class="has-footer" data-transition="fade">
+<p class="eyebrow">Backup · Lean AI</p>
+<h2 style="margin-bottom:32px">AI where it’s needed, and nowhere else</h2>
+<table class="data rise" style="--i:0">
+<tr class="head"><th style="width:26%">Task</th><th style="width:40%">Done by</th><th style="width:34%">Why</th></tr>
+<tr><td>Draft the map of concepts</td><td>A language model drafts it; a person reviews it</td><td>Slow by hand; a wrong map means a wrong diagnosis</td></tr>
+<tr><td>Write the questions</td><td>A language model, as structured output; code checks every answer</td><td>Many short questions; the answer must be exact</td></tr>
+<tr><td>Translate a question</td><td>A language model, once per question and language; checked, then cached</td><td>Any language, paid for once</td></tr>
+<tr class="ours"><td>Choose the next question</td><td>The probability engine, no language model</td><td>Exact, explainable, instant, offline</td></tr>
+<tr class="ours"><td>Check an answer</td><td>Code: an exact number match</td><td>No model needed</td></tr>
+</table>
+<div class="band rise" style="--i:1; margin-top:36px">
+<p class="band-text">Against a language model doing the diagnosis, on the same simulated students: accuracy [—] · model calls [—] · tokens [—] · time [—] · cost per diagnosis [—]. Edurism: 0 model calls per diagnosis.</p>
+</div>
+<p class="source">Lower cost alone isn’t proof of lower environmental impact: we report calls and tokens as proxies. Numbers: backend/benchmark/results/comparison.md [to fill].</p>
+<aside>BACKUP B5 · LEAN AI (only if asked; this is our Level 3 direction)
+Say: “We asked which parts genuinely need AI. Writing and translating questions in any language does, so a language model does it once, ahead of time, as structured output that code checks and a person reviews. Choosing the next question doesn’t: maths does it exactly, instantly and offline. We compared that with a language model doing the whole diagnosis: [numbers].”
+
+Fill the band from comparison.md (A7 in the build plan): accuracy (root and language), model calls, input and output tokens, p50/p95 time, cost per complete diagnosis, with the model and the date the prices were checked. Report the numbers as they come out.
+Confirm with the devs which rows were really done by a model in this build (the demo map may be hand-made); change the “Done by” column to match.</aside>
+</section>

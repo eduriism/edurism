@@ -1,0 +1,16 @@
+<section id="backup-next-question" data-transition="fade">
+<p class="eyebrow">Backup · The engine (3/3)</p>
+<h2>Which question next?</h2>
+<p class="formula rise" style="--i:0">Expected information gain = H(now) − Σ P(answer) · H(after that answer)</p>
+<ul class="points">
+<li class="rise" style="--i:1"><b>Every candidate question is scored</b>, in both languages, by how much it is expected to shrink the uncertainty. The best one is asked.</li>
+<li class="rise" style="--i:2"><b>Two behaviours come out of this one rule:</b> halving the map (it asks in the middle of the remaining suspects) and the language check (the same question in your language, while language is still in doubt).</li>
+<li class="rise" style="--i:3"><b>It stops</b> at 90% confidence or after 12 questions. Same answers, same diagnosis: ties are broken with a fixed seed.</li>
+<li class="rise" style="--i:4"><b>It runs in the browser</b> (TypeScript). A Python reference engine must give identical results on 20 fixed test cases.</li>
+</ul>
+<aside>BACKUP B3 · CHOOSING THE NEXT QUESTION (only if asked)
+Say: “The next question is the one with the highest expected information gain: how much uncertainty we expect to remove, averaged over a right and a wrong answer. Nobody hard-codes the order. Two behaviours fall out of that one rule: it halves the map, asking in the middle of the remaining suspects, and it asks the same question in your language while language is still in doubt. It stops at 90% or after 12 questions.”
+
+H is the entropy of the probabilities over all pairs, in bits; the answer is right or wrong.
+Confirm with the devs that the parity test between the TypeScript and Python engines passes before saying the last line.</aside>
+</section>

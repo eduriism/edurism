@@ -1,0 +1,26 @@
+<section id="backup-benchmark" class="has-footer" data-transition="fade">
+<p class="eyebrow">Backup · How we tested it</p>
+<h2 style="margin-bottom:32px">The full benchmark</h2>
+<table class="data rise" style="--i:0">
+<tr class="head"><th style="width:34%">Strategy</th><th class="num" style="width:13%">Full diagnosis</th><th class="num" style="width:13%">Root concept</th><th class="num" style="width:13%">Language part</th><th class="num" style="width:11%">Questions</th><th class="num" style="width:16%">Language-only labelled “bad at maths”</th></tr>
+<tr class="group"><td>One gap per student</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="ours"><td>Edurism</td><td class="num">82.2%</td><td class="num">92.6%</td><td class="num">87.8%</td><td class="num">10.6</td><td class="num">0%</td></tr>
+<tr><td>Fixed test, 2 questions per concept</td><td class="num">81.6%</td><td class="num">86.6%</td><td class="num">94.2%</td><td class="num">32</td><td class="num">15.4%</td></tr>
+<tr><td>Gap-finder without a language check</td><td class="num">62.3%</td><td class="num">68.4%</td><td class="num">65.4%</td><td class="num">8.8</td><td class="num">100%</td></tr>
+<tr><td>Walking back one step at a time</td><td class="num">39.2%</td><td class="num">42.1%</td><td class="num">65.4%</td><td class="num">6.7</td><td class="num">100%</td></tr>
+<tr class="group"><td>Stress test: 25% with a second gap</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="ours"><td>Edurism</td><td class="num">71.2%</td><td class="num">85.1%</td><td class="num">81.5%</td><td class="num">10.8</td><td class="num">6.2%</td></tr>
+<tr><td>Fixed test, 2 questions per concept</td><td class="num">77.3%</td><td class="num">83.8%</td><td class="num">92.4%</td><td class="num">32</td><td class="num">6.2%</td></tr>
+<tr><td>Gap-finder without a language check</td><td class="num">57.5%</td><td class="num">61.9%</td><td class="num">67.7%</td><td class="num">9.3</td><td class="num">100%</td></tr>
+<tr><td>Walking back one step at a time</td><td class="num">45.3%</td><td class="num">48.2%</td><td class="num">67.7%</td><td class="num">6.6</td><td class="num">100%</td></tr>
+</table>
+<p class="source">1,000 simulated students, seed 2026, 30% with a language barrier. The engine assumes slip 10%, guess 8%, 30% right under a barrier; the students draw slip 5–15%, guess 3–12%, 15–45%. Stress test: right if either gap is found. Reference engine: re-run with the app’s engine before the pitch.</p>
+<aside>BACKUP B4 · THE FULL BENCHMARK (only if asked)
+Say what the table shows, and admit the limits before they’re pointed out:
+- With one gap, Edurism is as accurate as the fixed test with a third of the questions, and never calls a language-only student bad at maths.
+- With two gaps at once, the fixed test is more accurate (77.3% vs 71.2%), with three times the questions. Edurism finds one gap per run; the student runs it again after repairing the first.
+- The fixed test reads the language part better (94.2% vs 87.8%), because it asks everything in both languages.
+- These are simulated students, not real ones, and the language-only group is small. The next test is real students against tutors’ judgement.
+
+Source: evidence/benchmark (benchmark_output.txt). Same numbers as the IMC deck: if the app’s engine gives different ones, change both decks.</aside>
+</section>

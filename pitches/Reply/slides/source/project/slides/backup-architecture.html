@@ -1,0 +1,33 @@
+<section id="backup-architecture" class="has-footer" data-transition="fade">
+<p class="eyebrow">Backup · Architecture and data</p>
+<h2>How it’s built</h2>
+<div class="arch">
+<div class="arch-box main rise" style="--i:0">
+<h3>In the browser</h3>
+<p>React app, the diagnosis engine (TypeScript) and the questions. Works offline once loaded.</p>
+</div>
+<x-shape kind="arrow-right" class="arrow" style="align-self:center"></x-shape>
+<div class="arch-box rise" style="--i:1">
+<h3>API</h3>
+<p>FastAPI on AWS Lambda. Only needed for a language that isn’t prepared yet.</p>
+</div>
+<x-shape kind="arrow-right" class="arrow" style="align-self:center"></x-shape>
+<div class="arch-box ai rise" style="--i:2">
+<h3>Amazon Bedrock</h3>
+<p>In the Frankfurt region. Translates a question once; code checks it.</p>
+</div>
+<x-shape kind="arrow-right" class="arrow" style="align-self:center"></x-shape>
+<div class="arch-box rise" style="--i:3">
+<h3>DynamoDB</h3>
+<p>Stores each checked translation, so it’s paid for once.</p>
+</div>
+</div>
+<div class="band rise" style="--i:4; margin-top:48px">
+<p class="band-text">No accounts · no names · the session stays in the browser · logs never contain answers · only question text goes to the model</p>
+</div>
+<p class="source">Hosting: AWS Amplify · a Python reference engine with a parity test against the TypeScript one · [confirm with the devs what is deployed]</p>
+<aside>BACKUP B6 · ARCHITECTURE AND DATA (only if asked)
+Say: “Everything a diagnosis needs runs in the browser: the app, the engine and the questions. The backend only matters when someone picks a language we haven’t prepared: then Bedrock in Frankfurt translates each question once, code checks it, and DynamoDB keeps it. No accounts, no names, and the student’s answers never leave the browser.”
+
+This is the design in docs/BUILD_PLAN.md. Before the pitch, confirm with the devs: what is deployed, that the logs hold no answers, and that the app works with the Wi-Fi off once loaded. Remove anything that isn’t true of the build.</aside>
+</section>

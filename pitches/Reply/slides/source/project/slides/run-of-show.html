@@ -1,0 +1,39 @@
+<section id="run-of-show" data-transition="fade">
+<p class="eyebrow">Team only · not presented</p>
+<h2>Run of show</h2>
+<table class="ros">
+<tr class="ros-head"><th style="width:14%">Time</th><th style="width:22%">Block</th><th style="width:18%">On screen</th><th style="width:46%">Key line</th></tr>
+<tr><td>0:00–0:22</td><td>Your story</td><td>Slide 1</td><td>“Is it the maths, or the English?”</td></tr>
+<tr><td>0:22–0:50</td><td>The problem is real</td><td>Slide 2</td><td>45% · same test, 10–15% lower · language is a critical point</td></tr>
+<tr><td>0:50–1:22</td><td>Student 1: language</td><td>Slide 3, video 1</td><td>Wrong in English, right in Spanish: “it’s the English”</td></tr>
+<tr><td>1:22–1:37</td><td>Student 2: maths</td><td>Slide 4, video 2</td><td>Wrong in both: adding fractions, the way back</td></tr>
+<tr><td>1:37–2:00</td><td>How it decides</td><td>Slide 5</td><td>It never answers, it asks; AI before, not during</td></tr>
+<tr><td>2:00–2:15</td><td>Why a normal test can’t</td><td>Slide 6</td><td>About 1 in 7 vs none, with a third of the questions</td></tr>
+<tr><td>2:15–2:45</td><td>Close</td><td>Slide 7</td><td>Who it’s for · not yet · not only maths · the line</td></tr>
+<tr><td>2:45–3:00</td><td>Buffer</td><td>Slide 7</td><td>The clock turns orange at 2:30</td></tr>
+<tr><td>Q&amp;A</td><td>Questions</td><td>Slide 7, backup 8–13</td><td>Owners in this slide’s notes</td></tr>
+</table>
+<aside>TEAM NOTES (not presented)
+About 360 words over two silent videos. Rehearse to 2:45–2:55, twice in a row: Reply’s rule is three minutes, no more. You open with slide 1 (your story). Who presents the rest: [to decide].
+
+Q&A owners · presenter
+- Do internationals drop out more at TUM? “TUM doesn’t publish it, and its own 2017 analysis found no systematic difference in master’s. We’re not selling a dropout fix: we fix one mistake, reading a language problem as a maths problem.” (U9, U11. Germany-wide, 16% vs 13% in three semesters, U10: only if pressed.)
+- Isn’t this ALEKS? Adaptive diagnosis exists; we found no product that tells maths from language (N1–N3).
+- Why not ChatGPT? Practice +48%, exam −17% (A1); TUM’s own trial: better scores, same learning (A2).
+- Do first-years really get fractions wrong? One German entry test: 31% of 504 thought 1/(a−b) = 1/a − 1/b (U7).
+- Is the language effect real at university? 10–15% across five studies, one at university; grammar more than vocabulary (L1, L2). In German grade-10 maths exams, language was the background factor most linked to scores (L3).
+- When would a student use it? The September prep course, the first exercise sheets, before the exam as a readiness check (U8).
+- Data, or the night before an exam? No accounts, nothing stored; the diagnosis runs in the browser, offline once loaded [confirm].
+- Who does it leave out? Weak in both languages, two gaps at once, topics outside the map; dyscalculia and anxiety aren’t modelled.
+- Tested with real students? Not yet: we playtested it in the team (TESTING.md). The first real test is a pilot, against tutors’ judgement.
+- Can we try it? The QR, or the laptop.
+
+Q&A owners · dev
+- How do you know it’s right? B4. How does it choose? B1–B3. Where’s the AI, isn’t it just Bayes? B5.
+- A wrong translation? Checked in code (same numbers, key terms and answer); prepared languages reviewed by people; others labelled “auto-translated”.
+- Another course, or programming? A new map of prerequisites; we haven’t built one for programming.
+- Cost? Near zero per diagnosis; cost grows with the question bank, not the students. Why Bedrock in Frankfurt? EU region; only question text goes to the model (B6).
+- Real or simulated? The app and engine are real; the students in the videos are scripted; the benchmark students are simulated.
+
+Check with the devs: both videos fixed by the seed (class language English, thinks in Spanish); Spanish reviewed by us; the words on the verdict screen; app URL for the QR; works with the Wi-Fi off; benchmark from the app’s engine; language-model comparison numbers (B5); teammate playtest recorded (TESTING.md).</aside>
+</section>

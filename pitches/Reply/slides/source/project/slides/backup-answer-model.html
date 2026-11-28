@@ -1,0 +1,19 @@
+<section id="backup-answer-model" class="has-footer" data-transition="fade">
+<p class="eyebrow">Backup · The engine (2/3)</p>
+<h2>How likely is a right answer?</h2>
+<table class="model rise" style="--i:0">
+<tr class="head"><th style="width:46%">If the student…</th><th style="width:27%">asked in the class language</th><th style="width:27%">asked in their own language</th></tr>
+<tr><td>hasn’t mastered the concept</td><td class="c">8%</td><td class="c">8%</td></tr>
+<tr><td>has mastered it, but language is in the way</td><td class="c l">30%</td><td class="c">90%</td></tr>
+<tr><td>has mastered it, no language problem</td><td class="c">90%</td><td class="c">90%</td></tr>
+</table>
+<p style="margin-top:24px">8% is a lucky guess; 90% leaves room for a 10% careless slip. Answers are numbers or fractions, so guessing rarely works.</p>
+<div class="band rise" style="--i:1; margin-top:40px">
+<p class="band-text">Wrong in English, right in Spanish: “language in the way” becomes 7 times more likely than a slip, and about 8½ times more likely than a gap in the maths.</p>
+</div>
+<p class="source">These rates are assumptions. The benchmark tests the engine against simulated students whose rates are deliberately different (backup B4).</p>
+<aside>BACKUP B2 · THE ANSWER MODEL (only if asked)
+Say: “For each kind of student we assume how likely a right answer is. If you haven’t mastered the concept, 8%: a lucky guess. If you have, 90%, leaving room for slips. If you’ve mastered it but language is in the way, only 30% in the class language and 90% in your own. So one wrong answer in English followed by a right one in Spanish makes ‘language in the way’ 7 times more likely than a slip, and about 8½ times more likely than a maths gap.”
+
+The arithmetic: language in the way 0.70 × 0.90 = 0.63; a slip 0.10 × 0.90 = 0.09 (ratio 7); a maths gap 0.92 × 0.08 = 0.0736 (ratio 8.6). Parameters: docs/DECISIONS.md, E2.</aside>
+</section>

@@ -1,0 +1,78 @@
+{
+  "main": {
+    "bisect": {
+      "label": "Bisect (this project)",
+      "full_diagnosis_correct": 82.2,
+      "root_correct": 92.6,
+      "language_correct": 87.8,
+      "questions_mean": 10.6,
+      "questions_p90": 12,
+      "false_math_diagnosis": 0.0
+    },
+    "no_language": {
+      "label": "Gap finder without language check",
+      "full_diagnosis_correct": 62.3,
+      "root_correct": 68.4,
+      "language_correct": 65.4,
+      "questions_mean": 8.8,
+      "questions_p90": 12,
+      "false_math_diagnosis": 100.0
+    },
+    "ask_all": {
+      "label": "Ask everything (2 per concept)",
+      "full_diagnosis_correct": 81.6,
+      "root_correct": 86.6,
+      "language_correct": 94.2,
+      "questions_mean": 32,
+      "questions_p90": 32,
+      "false_math_diagnosis": 15.4
+    },
+    "walk_back": {
+      "label": "Naive walk-back",
+      "full_diagnosis_correct": 39.2,
+      "root_correct": 42.1,
+      "language_correct": 65.4,
+      "questions_mean": 6.7,
+      "questions_p90": 9,
+      "false_math_diagnosis": 100.0
+    }
+  },
+  "stress": {
+    "bisect": {
+      "label": "Bisect (this project)",
+      "full_diagnosis_correct": 71.2,
+      "root_correct": 85.1,
+      "language_correct": 81.5,
+      "questions_mean": 10.8,
+      "questions_p90": 12,
+      "false_math_diagnosis": 6.2
+    },
+    "no_language": {
+      "label": "Gap finder without language check",
+      "full_diagnosis_correct": 57.5,
+      "root_correct": 61.9,
+      "language_correct": 67.7,
+      "questions_mean": 9.3,
+      "questions_p90": 12,
+      "false_math_diagnosis": 100.0
+    },
+    "ask_all": {
+      "label": "Ask everything (2 per concept)",
+      "full_diagnosis_correct": 77.3,
+      "root_correct": 83.8,
+      "language_correct": 92.4,
+      "questions_mean": 32,
+      "questions_p90": 32,
+      "false_math_diagnosis": 6.2
+    },
+    "walk_back": {
+      "label": "Naive walk-back",
+      "full_diagnosis_correct": 45.3,
+      "root_correct": 48.2,
+      "language_correct": 67.7,
+      "questions_mean": 6.6,
+      "questions_p90": 9,
+      "false_math_diagnosis": 100.0
+    }
+  }
+}

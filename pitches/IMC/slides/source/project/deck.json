@@ -1,0 +1,64 @@
+{
+ "v": 5,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-11-28T15:03:21Z"
+ },
+ "lists": "css",
+ "format": {
+  "v": 1,
+  "shared": [
+   "project/deck.css"
+  ]
+ },
+ "title": "Edurism — IMC pitch",
+ "cover": "cover",
+ "order": [
+  "cover",
+  "demo-language",
+  "bridge",
+  "demo-maths",
+  "how",
+  "proof",
+  "impact",
+  "close",
+  "run-of-show"
+ ],
+ "sections": {
+  "s1": {
+   "description": "Hook: the jury tries a maths question in a language they can’t read",
+   "start": "cover"
+  },
+  "s2": {
+   "description": "The real case: The Bridge, a charity IMC sponsors",
+   "start": "bridge"
+  },
+  "s3": {
+   "description": "When it is the maths: a second pupil",
+   "start": "demo-maths"
+  },
+  "s4": {
+   "description": "How Edurism decides, and why to trust it",
+   "start": "how"
+  },
+  "s5": {
+   "description": "Impact and next steps",
+   "start": "impact"
+  },
+  "s6": {
+   "description": "Team appendix: run of show and Q&A owners",
+   "start": "run-of-show"
+  }
+ },
+ "faces": {
+  "domine": {
+   "family": "Domine",
+   "href": "https://fonts.googleapis.com/css2?family=Domine:wght@400..700&display=swap"
+  },
+  "nunito-sans": {
+   "family": "Nunito Sans",
+   "href": "https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&display=swap"
+  }
+ },
+ "designSystems": []
+}
