@@ -402,7 +402,7 @@ export function LanguagePicker({
         }}
         onBlur={closeAndRestore}
         onKeyDown={onKeyDown}
-        className="mt-2 block min-h-11 w-full rounded-lg border-2 border-line bg-surface-raised px-3 py-2 text-base text-ink focus:border-primary"
+        className="mt-2 block min-h-11 w-full rounded-lg border-2 border-ink-muted bg-surface-raised px-3 py-2 text-base text-ink focus:border-primary"
       />
       <div
         ref={listRef}

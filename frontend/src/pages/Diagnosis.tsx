@@ -4,7 +4,7 @@ import { AnswerInput } from '../components/AnswerInput';
 import { MathText } from '../components/MathText';
 import { ProgressDots } from '../components/ProgressDots';
 import { useContent } from '../content/ContentProvider';
-import { localized } from '../content/load';
+import { textFor } from '../api/prefetch';
 import { useI18n } from '../i18n/useT';
 import { isCorrect } from '../lib/answer';
 import { textDirection } from '../lib/dir';
@@ -50,7 +50,8 @@ export function Diagnosis() {
   const thinkLang = state.thinkLang ?? state.classLang;
   const askLang = currentAsk.lang === 'think' ? thinkLang : state.classLang;
   // Engine only offers "think" when the text exists; the fallbacks are a safety net.
-  const text = localized(question.text, askLang, state.classLang, 'en');
+  // A think-language text may be a cached machine translation (fetched after onboarding).
+  const text = textFor(question.text, question.id, [askLang, state.classLang, 'en']);
   const ask = currentAsk;
   const n = state.answers.length + 1;
 
@@ -75,6 +76,7 @@ export function Diagnosis() {
           <>
             <p className="text-sm font-medium text-ink-muted">
               {t('diagnosis.inLanguage', { language: languageName(text.lang, uiLang) })}
+              {text.auto ? ` · ${t('translation.auto')}` : null}
             </p>
             <h2
               id={`${ids}-q`}

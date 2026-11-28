@@ -105,6 +105,7 @@
   "notFound.back": "Volver al inicio",
   "nav.skipToContent": "Saltar al contenido",
   "common.loading": "Cargando…",
+  "translation.auto": "traducido automáticamente",
   "teacher.title": "Vista de la clase",
   "teacher.sampleBadge": "Datos de ejemplo",
   "teacher.sampleNote": "Esta es una clase inventada de {count} estudiantes, simulada en tu navegador. No contiene datos reales de estudiantes.",

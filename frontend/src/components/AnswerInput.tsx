@@ -89,7 +89,7 @@ export function AnswerInput({
             setRaw(e.target.value);
             if (error !== null) setError(null);
           }}
-          className="block min-h-11 w-full min-w-0 rounded-lg border-2 border-line bg-surface-raised px-3 py-2 text-lg text-ink focus:border-primary focus:outline-none focus-visible:ring-4 focus-visible:ring-focus disabled:opacity-60 aria-invalid:border-warn"
+          className="block min-h-11 w-full min-w-0 rounded-lg border-2 border-ink-muted bg-surface-raised px-3 py-2 text-lg text-ink focus:border-primary focus:outline-none focus-visible:ring-4 focus-visible:ring-focus disabled:opacity-60 aria-invalid:border-warn"
         />
         <button
           type="submit"

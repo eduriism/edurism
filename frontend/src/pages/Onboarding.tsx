@@ -123,7 +123,11 @@ export function Onboarding() {
                 />
                 <span className="flex flex-col gap-1">
                   {name ? (
-                    <span lang={name.lang} className="font-semibold text-ink">
+                    <span
+                      lang={name.lang}
+                      dir={textDirection(name.lang)}
+                      className="font-semibold text-ink"
+                    >
                       {name.text}
                     </span>
                   ) : null}

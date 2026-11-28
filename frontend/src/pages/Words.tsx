@@ -3,6 +3,7 @@ import { Link } from 'react-router';
 import { TermCard } from '../components/TermCard';
 import { useContent } from '../content/ContentProvider';
 import { localized } from '../content/load';
+import { cachedKeyTerm } from '../api/prefetch';
 import { useI18n } from '../i18n/useT';
 import { useSession } from '../state/session';
 import { BTN_PRIMARY, BTN_SECONDARY, blockingTerms, languageName, pickText } from './flow';
@@ -57,10 +58,14 @@ export function Words() {
           {terms.map((kt) => {
             const term = pickText(kt.text, classLang) ?? { text: kt.id, lang: classLang };
             // Translation in the think language; English as a last resort if that's missing.
+            // Unprepared think language: the key term from a cached machine translation (F8).
+            const prepared = localized(kt.text, thinkLang);
+            const machine = prepared
+              ? null
+              : cachedKeyTerm(content.index.content, kt.id, thinkLang);
             const translation =
               thinkLang !== term.lang
-                ? (localized(kt.text, thinkLang) ??
-                  (term.lang !== 'en' ? localized(kt.text, 'en') : null))
+                ? (prepared ?? machine ?? (term.lang !== 'en' ? localized(kt.text, 'en') : null))
                 : null;
             return (
               <li key={kt.id}>
@@ -68,7 +73,11 @@ export function Words() {
                   term={term}
                   translation={translation}
                   translationLanguageName={
-                    translation ? languageName(translation.lang, uiLang) : ''
+                    !translation
+                      ? ''
+                      : translation === machine
+                        ? `${languageName(translation.lang, uiLang)} · ${t('translation.auto')}`
+                        : languageName(translation.lang, uiLang)
                   }
                 />
               </li>

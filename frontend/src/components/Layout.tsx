@@ -14,7 +14,10 @@ export function Layout({ children }: { children: ReactNode }) {
       </a>
       <header className="border-b border-line bg-surface-raised">
         <div className="mx-auto flex max-w-3xl items-center px-4 py-3">
-          <Link to="/" className="text-lg font-bold text-primary-strong">
+          <Link
+            to="/"
+            className="inline-flex min-h-11 items-center text-lg font-bold text-primary-strong"
+          >
             {t('app.name')}
           </Link>
         </div>
