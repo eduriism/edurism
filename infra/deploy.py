@@ -8,6 +8,9 @@ Usage (from the repo root, with a Python that has boto3, e.g. backend/.venv):
     python infra/deploy.py outputs  # print infra/.build/outputs.json (looked up again from AWS)
     python infra/deploy.py kill     # KILL SWITCH: reserved concurrency 0, the API stops answering
                                     # (the frontend keeps working); `deploy.py api` undoes it
+    python infra/deploy.py translate-off  # TRANSLATE_ENABLED=false: no Bedrock calls; prepared
+                                          # languages and /health keep working
+    python infra/deploy.py translate-on   # back on (so does `deploy.py api`)
 
 Options:  --no-wait   don't wait for CloudFront to finish deploying (web/all)
           --skip-smoke  skip the HTTP smoke checks
@@ -64,8 +67,14 @@ CONTENT_PATH = "app/_content/content.json"
 CORS_METHODS = ["GET", "OPTIONS", "POST"]
 CORS_HEADERS = ["content-type"]
 CORS_MAX_AGE = 600
-THROTTLE_RATE = 50.0  # stage-wide; the cache bounds Bedrock cost, not this limit
+THROTTLE_RATE = 50.0  # stage default (every route)
 THROTTLE_BURST = 100
+# POST /translate is the only route that can call Bedrock: its own, lower limit.
+TRANSLATE_ROUTE_KEY = "POST /translate"
+TRANSLATE_THROTTLE_RATE = 5.0
+TRANSLATE_THROTTLE_BURST = 10
+# DynamoDB TTL attribute of the translation cache's rejection markers (app/live_translator.py).
+TTL_ATTRIBUTE = "expires_at"
 ASSET_CACHE_CONTROL = "public, max-age=31536000, immutable"
 NO_CACHE = "no-cache"
 CACHE_POLICY_NAME = "CachingOptimized"  # listed as "Managed-CachingOptimized"
@@ -731,7 +740,24 @@ def ensure_table(aws: Aws) -> str:
     if table["TableStatus"] != "ACTIVE":
         ddb.get_waiter("table_exists").wait(TableName=name, WaiterConfig={"Delay": 3})
         log(f"table {name}: ACTIVE")
+    ensure_ttl(ddb, name)
     return table["TableArn"]
+
+
+def ensure_ttl(ddb: Any, name: str) -> None:
+    """TTL on `expires_at`, so expired rejection markers are deleted (idempotent)."""
+    ttl = ddb.describe_time_to_live(TableName=name).get("TimeToLiveDescription", {})
+    if ttl.get("AttributeName") == TTL_ATTRIBUTE and ttl.get("TimeToLiveStatus") in (
+        "ENABLED",
+        "ENABLING",
+    ):
+        log(f"table {name}: TTL on {TTL_ATTRIBUTE} already enabled")
+        return
+    ddb.update_time_to_live(
+        TableName=name,
+        TimeToLiveSpecification={"Enabled": True, "AttributeName": TTL_ATTRIBUTE},
+    )
+    log(f"table {name}: TTL enabled on {TTL_ATTRIBUTE}")
 
 
 def ensure_log_group(aws: Aws) -> None:
@@ -877,6 +903,27 @@ def ensure_concurrency(aws: Aws) -> None:
             log(f"WARNING: could not remove reserved concurrency ({err_code(exc) or exc})")
 
 
+def set_translate_enabled(aws: Aws, enabled: bool) -> None:
+    """Set TRANSLATE_ENABLED on the Lambda without touching code or the other variables."""
+    lam = aws.client("lambda")
+    name = aws.cfg.function_name
+    current = lam.get_function_configuration(FunctionName=name)
+    variables = dict(current.get("Environment", {}).get("Variables", {}))
+    if enabled:
+        if variables.pop("TRANSLATE_ENABLED", None) is None:
+            log(f"function {name}: on-demand translation already on")
+            return
+    elif variables.get("TRANSLATE_ENABLED") == "false":
+        log(f"function {name}: on-demand translation already off")
+        return
+    else:
+        variables["TRANSLATE_ENABLED"] = "false"
+    lam.update_function_configuration(FunctionName=name, Environment={"Variables": variables})
+    lam.get_waiter("function_updated_v2").wait(FunctionName=name)
+    state = "ON" if enabled else "OFF (TRANSLATE_ENABLED=false)"
+    log(f"function {name}: on-demand translation {state}")
+
+
 def update_function_origins(aws: Aws, origins: list[str]) -> None:
     """Set ALLOWED_ORIGINS on the Lambda without touching code or the other variables."""
     lam = aws.client("lambda")
@@ -925,35 +972,70 @@ def ensure_api(aws: Aws, function_arn: str, origins: list[str]) -> dict[str, Any
     target = f"integrations/{integration['IntegrationId']}"
 
     routes = apigw.get_routes(ApiId=api_id).get("Items", [])
-    route = next((r for r in routes if r["RouteKey"] == "$default"), None)
-    if route is None:
-        apigw.create_route(ApiId=api_id, RouteKey="$default", Target=target)
-        log("http api: $default route created")
-    elif route.get("Target") != target:
-        apigw.update_route(ApiId=api_id, RouteId=route["RouteId"], Target=target)
-        log("http api: $default route retargeted")
+    # $default sends everything to FastAPI; POST /translate is its own route (same target) only
+    # so that it can have its own, lower throttle.
+    for key in ("$default", TRANSLATE_ROUTE_KEY):
+        route = next((r for r in routes if r["RouteKey"] == key), None)
+        if route is None:
+            apigw.create_route(ApiId=api_id, RouteKey=key, Target=target)
+            log(f"http api: {key} route created")
+        elif route.get("Target") != target:
+            apigw.update_route(ApiId=api_id, RouteId=route["RouteId"], Target=target)
+            log(f"http api: {key} route retargeted")
 
-    route_settings = {"ThrottlingRateLimit": THROTTLE_RATE, "ThrottlingBurstLimit": THROTTLE_BURST}
+    default_settings, route_settings = stage_throttling()
     stages = apigw.get_stages(ApiId=api_id).get("Items", [])
     stage = next((s for s in stages if s["StageName"] == "$default"), None)
+    summary = (
+        f"throttling {THROTTLE_RATE:g} rps / burst {THROTTLE_BURST}, {TRANSLATE_ROUTE_KEY} "
+        f"{TRANSLATE_THROTTLE_RATE:g} rps / burst {TRANSLATE_THROTTLE_BURST}"
+    )
     if stage is None:
         apigw.create_stage(
-            ApiId=api_id, StageName="$default", AutoDeploy=True, DefaultRouteSettings=route_settings
+            ApiId=api_id,
+            StageName="$default",
+            AutoDeploy=True,
+            DefaultRouteSettings=default_settings,
+            RouteSettings=route_settings,
         )
-        log("http api: $default stage created (auto-deploy, throttling 10 rps / burst 20)")
-    else:
-        live = stage.get("DefaultRouteSettings", {})
-        if not stage.get("AutoDeploy") or any(live.get(k) != v for k, v in route_settings.items()):
-            apigw.update_stage(
-                ApiId=api_id,
-                StageName="$default",
-                AutoDeploy=True,
-                DefaultRouteSettings=route_settings,
-            )
-            log("http api: $default stage updated")
+        log(f"http api: $default stage created (auto-deploy, {summary})")
+    elif not stage.get("AutoDeploy") or not throttling_matches(stage):
+        apigw.update_stage(
+            ApiId=api_id,
+            StageName="$default",
+            AutoDeploy=True,
+            DefaultRouteSettings=default_settings,
+            RouteSettings=route_settings,
+        )
+        log(f"http api: $default stage updated ({summary})")
 
     ensure_invoke_permission(aws, api_id)
     return apigw.get_api(ApiId=api_id)
+
+
+def stage_throttling() -> tuple[dict[str, Any], dict[str, dict[str, Any]]]:
+    """(DefaultRouteSettings, RouteSettings) for the $default stage."""
+    default = {"ThrottlingRateLimit": THROTTLE_RATE, "ThrottlingBurstLimit": THROTTLE_BURST}
+    per_route = {
+        TRANSLATE_ROUTE_KEY: {
+            "ThrottlingRateLimit": TRANSLATE_THROTTLE_RATE,
+            "ThrottlingBurstLimit": TRANSLATE_THROTTLE_BURST,
+        }
+    }
+    return default, per_route
+
+
+def throttling_matches(stage: Mapping[str, Any]) -> bool:
+    default, per_route = stage_throttling()
+    live_default = stage.get("DefaultRouteSettings", {})
+    if any(live_default.get(k) != v for k, v in default.items()):
+        return False
+    live_routes = stage.get("RouteSettings", {})
+    return all(
+        live_routes.get(key, {}).get(k) == v
+        for key, wanted in per_route.items()
+        for k, v in wanted.items()
+    )
 
 
 def set_api_cors(aws: Aws, api: Mapping[str, Any], origins: list[str]) -> None:
@@ -1391,7 +1473,10 @@ def main(argv: list[str] | None = None) -> int:
         if hasattr(stream, "reconfigure"):
             stream.reconfigure(encoding="utf-8", errors="replace")
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    parser.add_argument("command", choices=["api", "web", "all", "outputs", "kill"])
+    parser.add_argument(
+        "command",
+        choices=["api", "web", "all", "outputs", "kill", "translate-off", "translate-on"],
+    )
     parser.add_argument("--no-wait", action="store_true", help="don't wait for CloudFront")
     parser.add_argument("--skip-smoke", action="store_true", help="skip the HTTP smoke checks")
     parser.add_argument(
@@ -1414,6 +1499,9 @@ def main(argv: list[str] | None = None) -> int:
                 f"KILL SWITCH ON: {cfg.function_name} reserved concurrency 0. The API no longer "
                 "answers; the frontend falls back to the class language. Undo: deploy.py api"
             )
+            return 0
+        if args.command in ("translate-off", "translate-on"):
+            set_translate_enabled(aws, args.command == "translate-on")
             return 0
         ok = True
         if args.command in ("api", "all"):

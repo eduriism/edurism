@@ -8,6 +8,7 @@ import json
 import sys
 import zipfile
 from pathlib import Path
+from typing import Any
 
 import pytest
 
@@ -397,3 +398,185 @@ def test_smoke_probe_of_the_real_content_is_prepared() -> None:
     content = json.loads((deploy.ROOT_DIR / "content" / "content.json").read_text("utf-8"))
     items = {i["id"]: i for i in content["questions"] + content["entries"]}
     assert lang in items[item_id]["text"]
+
+
+# --- AWS calls with fake clients ------------------------------------------------------------------
+
+
+class FakeApigw:
+    """Just enough of apigatewayv2 for ensure_api: one API, its integrations, routes and stage."""
+
+    def __init__(self, stage: dict[str, Any] | None = None) -> None:
+        self.calls: list[tuple[str, dict[str, Any]]] = []
+        self.api: dict[str, Any] | None = None
+        self.routes: list[dict[str, Any]] = []
+        self.stages: list[dict[str, Any]] = [stage] if stage else []
+
+    def __getattr__(self, name: str) -> Any:
+        if name.startswith("_"):
+            raise AttributeError(name)
+
+        def call(**kw: Any) -> Any:
+            self.calls.append((name, kw))
+            return getattr(self, "_" + name)(**kw)
+
+        return call
+
+    def _get_apis(self, **kw: Any) -> dict[str, Any]:
+        return {"Items": [self.api] if self.api else []}
+
+    def _create_api(self, **kw: Any) -> dict[str, Any]:
+        self.api = {
+            "ApiId": "api1",
+            "Name": kw["Name"],
+            "ApiEndpoint": "https://api1.example",
+            "CorsConfiguration": kw["CorsConfiguration"],
+        }
+        return self.api
+
+    def _update_api(self, **kw: Any) -> dict[str, Any]:
+        assert self.api is not None
+        self.api["CorsConfiguration"] = kw["CorsConfiguration"]
+        return self.api
+
+    def _get_api(self, **kw: Any) -> dict[str, Any]:
+        return self.api or {}
+
+    def _get_integrations(self, **kw: Any) -> dict[str, Any]:
+        return {"Items": []}
+
+    def _create_integration(self, **kw: Any) -> dict[str, Any]:
+        return {"IntegrationId": "int1"}
+
+    def _get_routes(self, **kw: Any) -> dict[str, Any]:
+        return {"Items": list(self.routes)}
+
+    def _create_route(self, **kw: Any) -> dict[str, Any]:
+        self.routes.append({"RouteId": f"r{len(self.routes)}", **kw})
+        return {}
+
+    def _get_stages(self, **kw: Any) -> dict[str, Any]:
+        return {"Items": list(self.stages)}
+
+    def _create_stage(self, **kw: Any) -> dict[str, Any]:
+        self.stages = [kw]
+        return kw
+
+    def _update_stage(self, **kw: Any) -> dict[str, Any]:
+        self.stages = [kw]
+        return kw
+
+
+class FakeAws:
+    def __init__(self, **clients: Any) -> None:
+        self.cfg = deploy.Config.from_values(BASE)
+        self.account_id = ACCOUNT
+        self._clients = clients
+
+    def client(self, name: str) -> Any:
+        return self._clients[name]
+
+
+def test_translate_route_gets_its_own_lower_throttle(monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setattr(deploy, "ensure_invoke_permission", lambda aws, api_id: None)
+    apigw = FakeApigw()
+    aws = FakeAws(apigatewayv2=apigw)
+    deploy.ensure_api(aws, "arn:aws:lambda:eu-west-1:1:function:f", ["http://localhost:5173"])
+    assert {r["RouteKey"] for r in apigw.routes} == {"$default", "POST /translate"}
+    assert all(r["Target"] == "integrations/int1" for r in apigw.routes)
+    (stage,) = apigw.stages
+    assert stage["DefaultRouteSettings"] == {
+        "ThrottlingRateLimit": 50.0,
+        "ThrottlingBurstLimit": 100,
+    }
+    assert stage["RouteSettings"] == {
+        "POST /translate": {"ThrottlingRateLimit": 5.0, "ThrottlingBurstLimit": 10}
+    }
+    # a rerun changes nothing
+    apigw.calls.clear()
+    deploy.ensure_api(aws, "arn:aws:lambda:eu-west-1:1:function:f", ["http://localhost:5173"])
+    changed = {name for name, _ in apigw.calls} & {"create_route", "update_stage", "create_stage"}
+    assert changed == set()
+
+
+def test_stage_with_old_throttling_is_updated(monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setattr(deploy, "ensure_invoke_permission", lambda aws, api_id: None)
+    old = {
+        "StageName": "$default",
+        "AutoDeploy": True,
+        "DefaultRouteSettings": {"ThrottlingRateLimit": 50.0, "ThrottlingBurstLimit": 100},
+    }
+    apigw = FakeApigw(stage=old)
+    deploy.ensure_api(FakeAws(apigatewayv2=apigw), "arn:f", ["http://localhost:5173"])
+    assert [name for name, _ in apigw.calls].count("update_stage") == 1
+    assert apigw.stages[0]["RouteSettings"]["POST /translate"]["ThrottlingRateLimit"] == 5.0
+
+
+class FakeDynamoAdmin:
+    def __init__(self, ttl: dict[str, Any] | None = None) -> None:
+        self.ttl = ttl or {"TimeToLiveStatus": "DISABLED"}
+        self.updates: list[dict[str, Any]] = []
+
+    def describe_time_to_live(self, **kw: Any) -> dict[str, Any]:
+        return {"TimeToLiveDescription": self.ttl}
+
+    def update_time_to_live(self, **kw: Any) -> dict[str, Any]:
+        self.updates.append(kw)
+        self.ttl = {"TimeToLiveStatus": "ENABLING", "AttributeName": "expires_at"}
+        return {}
+
+
+def test_ttl_is_enabled_once_on_expires_at() -> None:
+    ddb = FakeDynamoAdmin()
+    deploy.ensure_ttl(ddb, "t")
+    deploy.ensure_ttl(ddb, "t")
+    assert ddb.updates == [
+        {
+            "TableName": "t",
+            "TimeToLiveSpecification": {"Enabled": True, "AttributeName": "expires_at"},
+        }
+    ]
+    # the live translator's rejection markers use the same attribute
+    from app import live_translator
+
+    assert "expires_at" in live_translator.__doc__
+
+
+class FakeLambda:
+    def __init__(self, variables: dict[str, str]) -> None:
+        self.variables = dict(variables)
+        self.updates = 0
+
+    def get_function_configuration(self, **kw: Any) -> dict[str, Any]:
+        return {"Environment": {"Variables": dict(self.variables)}}
+
+    def update_function_configuration(self, **kw: Any) -> dict[str, Any]:
+        self.variables = kw["Environment"]["Variables"]
+        self.updates += 1
+        return {}
+
+    def get_waiter(self, name: str) -> Any:
+        class W:
+            def wait(self, **kw: Any) -> None:
+                pass
+
+        return W()
+
+
+def test_translate_off_and_on_only_touch_translate_enabled() -> None:
+    lam = FakeLambda({"GIT_SHA": "abc", "ALLOWED_ORIGINS": "x"})
+    aws = FakeAws(**{"lambda": lam})
+    deploy.set_translate_enabled(aws, False)
+    assert lam.variables == {"GIT_SHA": "abc", "ALLOWED_ORIGINS": "x", "TRANSLATE_ENABLED": "false"}
+    deploy.set_translate_enabled(aws, False)  # idempotent
+    deploy.set_translate_enabled(aws, True)
+    assert lam.variables == {"GIT_SHA": "abc", "ALLOWED_ORIGINS": "x"}
+    assert lam.updates == 2
+
+
+def test_role_policy_still_needs_only_get_and_put_item() -> None:
+    policy = deploy.lambda_role_policy(
+        region="eu-west-1", account_id=ACCOUNT, table_name="t", log_group="g", model_id=MODEL
+    )
+    actions = [s["Action"] for s in policy["Statement"] if s["Sid"] == "TranslationCache"]
+    assert actions == [["dynamodb:GetItem", "dynamodb:PutItem"]]

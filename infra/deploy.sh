@@ -7,7 +7,7 @@
 #
 # Settings (environment variables win over infra/deploy.env; see infra/deploy.env.example):
 #   AWS_PROFILE (edurism), AWS_REGION (eu-central-1), STACK_NAME (edurism-api),
-#   BEDROCK_MODEL_ID (required), ALLOWED_ORIGINS, LAMBDA_ROLE_ARN, RESERVED_CONCURRENCY (5),
+#   BEDROCK_MODEL_ID (required), ALLOWED_ORIGINS, LAMBDA_ROLE_ARN, RESERVED_CONCURRENCY (10),
 #   S3_BUCKET (upload bucket; empty = SAM creates its own)
 #
 # All parameters are passed explicitly on every deploy, so no samconfig.toml is needed and a
@@ -37,7 +37,7 @@ AWS_REGION="${AWS_REGION:-eu-central-1}"
 STACK_NAME="${STACK_NAME:-edurism-api}"
 ALLOWED_ORIGINS="${ALLOWED_ORIGINS:-http://localhost:5173}"
 LAMBDA_ROLE_ARN="${LAMBDA_ROLE_ARN:-}"
-RESERVED_CONCURRENCY="${RESERVED_CONCURRENCY:-5}"
+RESERVED_CONCURRENCY="${RESERVED_CONCURRENCY:-10}"
 S3_BUCKET="${S3_BUCKET:-}"
 BEDROCK_MODEL_ID="${BEDROCK_MODEL_ID:-}"
 
