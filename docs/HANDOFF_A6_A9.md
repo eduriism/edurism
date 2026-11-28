@@ -1,5 +1,7 @@
 # Handoff: backend parts A6–A9
 
+> **Note (2026-11-28):** the AWS facts in this file (`eu-central-1`, SAM, Amplify, `infra/deploy.sh`) are superseded by `docs/DEPLOY.md` (`eu-west-1`, `infra/deploy.py`, S3 + CloudFront).
+
 For whoever takes over the backend after A1–A5. Paste the prompt below into a new Claude Code session opened in
 your clone of the repo, on branch `feat/backend` (or your own branch cut from it).
 
