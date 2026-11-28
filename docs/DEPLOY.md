@@ -114,8 +114,10 @@ over the file. What `deploy.py` reads:
    timestamps) and refuses if the zip is >= 50 MB (Lambda direct upload limit) or the code >= 250 MB unzipped.
    Currently about 20 MB zipped, 33 MB unzipped. pip's Windows `.exe` launcher hashes are dropped from
    `*.dist-info/RECORD` while zipping (build.sh deletes `bin/` anyway), so the zip is byte-identical across builds.
-2. **DynamoDB** `team14-edurism-translations`: partition key `pk` (S), on-demand. The translation cache;
-   rebuildable.
+2. **DynamoDB** `team14-edurism-translations`: partition key `pk` (S), on-demand, TTL on `expires_at`
+   (enabled idempotently on every `deploy.py api`). The translation cache; rebuildable. Rejected translations are
+   stored as short-lived markers (`status: rejected`, `expires_at` = now + 6 h), so a pair that fails the checks
+   is not sent to Bedrock again for 6 hours.
 3. **Log group** `/aws/lambda/team14-edurism-api`, retention 7 days. No API access logs (they would store client
    IPs; DECISIONS P9).
 4. **IAM role** `team14-edurism-api-role`: trust `lambda.amazonaws.com` only, with
@@ -130,9 +132,12 @@ over the file. What `deploy.py` reads:
 5. **Lambda** `team14-edurism-api`: Python 3.11, x86_64, handler `app.main.handler`, 1024 MB, timeout 29 s,
    reserved concurrency 10. Environment: `BEDROCK_MODEL_ID`, `TRANSLATIONS_TABLE`, `ALLOWED_ORIGINS`,
    `CONTENT_PATH=app/_content/content.json`, `GIT_SHA` = the full commit SHA (`git rev-parse HEAD`).
+   `/docs`, `/redoc` and `/openapi.json` are only served when `GIT_SHA` is `dev` (local development).
    Code is re-uploaded only when its SHA-256 changed; configuration only when it differs.
-6. **HTTP API** `team14-edurism-api` (API Gateway v2): Lambda proxy integration (payload 2.0), `$default` route,
-   `$default` stage with auto-deploy and throttling **50 req/s, burst 100**. CORS in API Gateway:
+6. **HTTP API** `team14-edurism-api` (API Gateway v2): Lambda proxy integration (payload 2.0), `$default` route
+   plus a `POST /translate` route (same integration, only so it can have its own throttle), `$default` stage with
+   auto-deploy and throttling **50 req/s, burst 100** (stage default) and **5 req/s, burst 10 on
+   `POST /translate`**. CORS in API Gateway:
    origins = `ALLOWED_ORIGINS` + the CloudFront origin, methods GET/POST/OPTIONS, header `content-type`,
    max-age 600. The `$default` route also sends preflights (OPTIONS) to the Lambda, where FastAPI's
    CORSMiddleware answers them; API Gateway then applies its own CORS headers. Both origin lists are kept in
@@ -204,11 +209,31 @@ MSYS_NO_PATHCONV=1 aws logs tail /aws/lambda/team14-edurism-api --follow --profi
 
 ## 6. Kill switch and cost caps
 
-Caps that are always on: reserved concurrency 10, API throttling 50 req/s (burst 100), 7-day log retention,
-on-demand DynamoDB, PriceClass_100, `maxTokens` 600 per call, and the translation cache: one entry per
-(question, base language), so regional tags (`uk-UA`, `uk-ZZ`, ...) can't mint new Bedrock calls and total
-spend is bounded by 70 ids × 141 languages (about $2 at the A7 prices). AWS Budgets is denied in this account,
-so there is no budget alarm (`infra/budget.yaml` can't be deployed here).
+Caps that are always on: reserved concurrency 10, API throttling 50 req/s (burst 100) and 5 req/s (burst 10) on
+`POST /translate`, 7-day log retention, on-demand DynamoDB, PriceClass_100, `maxTokens` 1500 per call (3000 for
+the one retry after a reply was cut off), at most two model calls per request and only while they fit a 25 s
+deadline, and the translation cache: one entry per (id, base language). Only the base language reaches the
+model and the cache (the API accepts `language[-Script][-REGION]` tags only), and a rejected pair is remembered for
+6 hours, so a successful pair costs one Bedrock round ever (per source/model/`TRANSLATION_VERSION`) and a
+rejected one at most one round per 6 hours: spend is bounded by 71 ids × 141 languages (about $2 at the A7
+prices), plus retries of rejected pairs at most every 6 hours. AWS Budgets is denied in this account, so there is
+no budget alarm (`infra/budget.yaml` can't be deployed here).
+
+**Translation off** (keeps the API up; only stops Bedrock calls): unprepared languages answer 503 and the frontend
+keeps the class language and the prepared languages; `/health` and prepared languages keep working.
+
+```bash
+backend/.venv/bin/python infra/deploy.py translate-off   # sets TRANSLATE_ENABLED=false on the Lambda
+backend/.venv/bin/python infra/deploy.py translate-on    # removes it again (so does `deploy.py api`)
+```
+
+Locally: `TRANSLATE_ENABLED=false` in `backend/.env`.
+
+**Live cache version.** The live cache's source hash includes `TRANSLATION_VERSION`
+(`backend/app/live_translator.py`) and the model id. Changing either (and the first deploy of this change)
+makes every stored live translation a miss: the cache refills on demand, one Bedrock round per (id, language)
+on first use. Re-warm the languages you will demo (e.g. request `uk` and `ar` for the demo entry's ids once)
+after such a deploy.
 
 **Kill switch** (stops every Lambda invocation at once, so no Bedrock spend; the browser's requests fail and the
 frontend quietly keeps the class language and the prepared languages):
@@ -289,7 +314,7 @@ aws s3api list-buckets --query "Buckets[?starts_with(Name,'team14-edurism')].Nam
 ## 9. Alternative: SAM (accounts that allow CloudFormation)
 
 **[not verified]** `infra/template.yaml` + `infra/build.sh` + `infra/deploy.sh` describe the same backend as a SAM
-stack (14-day logs there). With CloudFormation allowed:
+stack (same caps: 7-day logs, reserved concurrency 10, the same throttles and IAM). With CloudFormation allowed:
 
 ```bash
 infra/build.sh            # or --use-container with Docker

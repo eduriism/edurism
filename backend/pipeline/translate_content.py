@@ -462,7 +462,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         "--force", action="store_true", help="re-translate even if an up-to-date translation exists"
     )
     p.add_argument("--model-id", default=None, help="overrides BEDROCK_MODEL_ID")
-    p.add_argument("--region", default=None, help="overrides AWS_REGION (default eu-central-1)")
+    p.add_argument("--region", default=None, help="overrides AWS_REGION (default eu-west-1)")
     p.add_argument(
         "--dry-run",
         action="store_true",

@@ -3,7 +3,8 @@
 The route depends on the `Translator` protocol, not on an implementation:
 - `CachedBedrockTranslator` (app/live_translator.py, BUILD_PLAN A6: DynamoDB cache + Bedrock
   structured output + validation) when TRANSLATIONS_TABLE and BEDROCK_MODEL_ID are both set;
-- `UnavailableTranslator` (always 503) otherwise, e.g. locally without AWS.
+- `UnavailableTranslator` (always 503) otherwise, e.g. locally without AWS, or when
+  TRANSLATE_ENABLED=false (the cost switch in docs/DEPLOY.md).
 """
 
 from __future__ import annotations
@@ -65,7 +66,8 @@ def prepared_translation(item: TextItem, lang: str) -> Translation | None:
     """The translation already in content, or None if `lang` isn't prepared for this item.
 
     - Exact language match first; a regional tag (`de-AT`) falls back to its base language
-      (`de`). `Translation.lang` is the language actually served.
+      (`de`) for the lookup. `Translation.lang` echoes the requested tag (the frontend checks
+      that the response is for the language it asked for), as the live translator does.
     - A key term without text in that language is left out rather than shown in another
       language (`pipeline.validate` rejects such content, so this only guards bad files).
     - A missing `translation_status` counts as `machine`: never claim a review that isn't recorded.
@@ -75,7 +77,7 @@ def prepared_translation(item: TextItem, lang: str) -> Translation | None:
         return None
     status = item.translation_status.get(served, "machine")
     return Translation(
-        lang=served,
+        lang=lang,
         text=item.text[served],
         key_terms=tuple(
             TranslatedTerm(id=term.id, text=term.text[served])
@@ -115,6 +117,8 @@ def get_translator(settings: Annotated[Settings, Depends(get_settings)]) -> Tran
     No AWS client is created here: they are made lazily on the first cache lookup / model call,
     so requests for prepared languages never pay for them.
     """
+    if not settings.translate_enabled:
+        return UnavailableTranslator()
     if settings.translations_table and settings.bedrock_model_id:
         return _live_translator(
             settings.translations_table, settings.bedrock_model_id, settings.aws_region

@@ -185,4 +185,37 @@ describe('screens part 2 (real v2 content)', () => {
     expect(screen.getByTestId('path')).toHaveTextContent('/retry');
     expect(screen.getByTestId('source-credit')).toHaveTextContent('GSM8K');
   });
+
+  it('shows no next step when no question could be asked', async () => {
+    const engine = createEngine(content, {
+      entryId: 'entry_area_rect',
+      thinkLang: 'de',
+      classLang: 'de',
+      seed: 2026,
+    });
+    const state: SessionState = {
+      thinkLang: 'de',
+      classLang: 'de',
+      entryId: 'entry_area_rect',
+      seed: 2026,
+      answers: [],
+      diagnosis: { ...engine.result(), outcome: 'unknown', root: null, mastered: [] },
+      reflection: 'not_sure',
+      repairStep: 0,
+    };
+    window.sessionStorage.setItem('edurism.session.v2', JSON.stringify(state));
+    renderAt('/result');
+    expect(await screen.findByTestId('result-summary')).toHaveTextContent(
+      "We couldn't check this yet.",
+    );
+    expect(document.body.textContent).not.toMatch(/next step/i);
+    expect(screen.queryByText(/Start your steps|See the words|Try the exercise again/)).toBeNull();
+    expect(screen.queryByText(/How sure Edurism is/)).toBeNull();
+    expect(screen.getByRole('link', { name: 'Go to the start' })).toBeInTheDocument();
+  });
+
+  it('asks for an exercise first when there is no result', async () => {
+    renderAt('/result');
+    expect(await screen.findByText(/There is no result yet/)).toBeInTheDocument();
+  });
 });

@@ -37,3 +37,21 @@ def test_equal_forms():
 def test_non_string_is_none():
     assert parse_answer(None) is None  # type: ignore[arg-type]
     assert parse_answer(5) is None  # type: ignore[arg-type]
+
+
+CONTENT = json.loads(
+    (Path(__file__).resolve().parents[2] / "content" / "content.json").read_text(encoding="utf-8")
+)
+
+
+def _content_answers() -> list[str]:
+    out = [q["answer"] for q in CONTENT["questions"]]
+    out += [m["answer"] for q in CONTENT["questions"] for m in q.get("mistakes", [])]
+    out += [e[k] for e in CONTENT["entries"] for k in ("answer", "attempt") if k in e]
+    return out
+
+
+@pytest.mark.parametrize("answer", sorted(set(_content_answers())))
+def test_every_shipped_answer_still_parses_to_itself(answer):
+    # Typing the canonical answer exactly as stored must always be read as that number.
+    assert parse_answer(answer) == Fraction(answer)

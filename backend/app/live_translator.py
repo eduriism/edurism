@@ -8,20 +8,28 @@ The source is always the English text and English key-term words. Validation is 
 plus `app.text_checks.translation_problems` (no jsonschema/sympy: they are not in the Lambda).
 
 DynamoDB item (table key `pk`):
-    pk                  "<item id>#<lang, lowercased>"
-    lang                the language, lowercased
+    pk                  "<item id>#<base language>"
+    lang                the base language
     text                the translated text
     key_terms           List of Maps {id, text}, in the item's key-term order
-    source_hash         pipeline.common.source_hash(en text, en terms, answer); a different hash
-                        means the source changed and the stored text is stale
+    source_hash         live_source_hash(): pipeline.common.source_hash(en text, en terms,
+                        answer) plus TRANSLATION_VERSION and the model id; a different hash means
+                        the source, the checks or the model changed and the stored text is stale
     model_id, created_at (ISO 8601 UTC), translation_status ("machine")
 
+A rejected translation is remembered too (negative cache), so a pair that fails the checks
+costs at most one Bedrock round per REJECTION_TTL_S:
+    pk, source_hash, status ("rejected"), expires_at (epoch seconds; the table's TTL attribute,
+    and checked in code because DynamoDB deletes expired items lazily)
+
 Logs one JSON line per translation on the `edurism.translate` logger: ids, language, outcome,
-attempts, latency and tokens. Never the learner's input or any text.
+attempts, latency, tokens and, on rejection, fixed problem codes (app.text_checks.Problem).
+Never the learner's input or any text.
 """
 
 from __future__ import annotations
 
+import hashlib
 import json
 import logging
 import sys
@@ -37,10 +45,11 @@ from botocore.exceptions import BotoCoreError, ClientError
 from app.content_store import TextItem
 from app.languages import base_language, is_supported, language_name
 from app.text_checks import (
+    Problem,
     decimal_separator,
     normalize_digits,
     prompt_notes,
-    translation_problems,
+    translation_issues,
 )
 from app.translator import (
     TranslatedTerm,
@@ -67,9 +76,22 @@ from pipeline.schemas import (
 log = logging.getLogger("edurism.translate")
 
 SOURCE_LANG = "en"
+# Part of the live cache's source hash: bump it when the prompt or the checks change in a way
+# that should retranslate everything (it invalidates every cached live translation).
+TRANSLATION_VERSION = "2"
 MAX_TOKENS = 1500  # v2 items are up to ~530 characters, with LaTeX tables
-# A second model call is only made if the first one finished within this many seconds.
-RETRY_BUDGET_S = 12.0
+MAX_TOKENS_RETRY = 3000  # the retry after a reply cut off at MAX_TOKENS
+# The whole request must finish within DEADLINE_S (the frontend gives up after 25 s; API
+# Gateway after 30 s). A model call can take up to CALL_BUDGET_S (connect + read timeout), so
+# the retry is only made while elapsed + CALL_BUDGET_S <= DEADLINE_S.
+DEADLINE_S = 25.0
+BEDROCK_CONNECT_TIMEOUT_S = 2
+BEDROCK_READ_TIMEOUT_S = 12
+CALL_BUDGET_S = float(BEDROCK_CONNECT_TIMEOUT_S + BEDROCK_READ_TIMEOUT_S)
+# The consistent read after a lost put race is skipped when less than this is left.
+CACHE_READ_BUDGET_S = 3.0
+# How long a rejected (item, language) pair is answered from the negative cache.
+REJECTION_TTL_S = 6 * 3600
 MAX_TEXT_LEN = 2000
 MAX_TERM_LEN = 60
 THROTTLE_CODES = frozenset(
@@ -118,7 +140,8 @@ class CachedBedrockTranslator:
     """`Translator` backed by a DynamoDB cache and Amazon Bedrock (see the module docstring).
 
     Clients are created lazily (on the first cache lookup / model call) and reused; tests pass
-    stubs. `clock` is injectable so tests can exhaust the retry budget.
+    stubs. `clock` (monotonic, for the deadline) and `wall_clock` (epoch seconds, for the
+    negative cache's expiry) are injectable for tests.
     """
 
     def __init__(
@@ -130,7 +153,8 @@ class CachedBedrockTranslator:
         bedrock_client: Any = None,
         dynamodb_client: Any = None,
         clock: Callable[[], float] = time.monotonic,
-        retry_budget_s: float = RETRY_BUDGET_S,
+        wall_clock: Callable[[], float] = time.time,
+        deadline_s: float = DEADLINE_S,
     ) -> None:
         self.table = table
         self.model_id = model_id
@@ -138,7 +162,8 @@ class CachedBedrockTranslator:
         self._bedrock_client = bedrock_client
         self._dynamodb_client = dynamodb_client
         self._clock = clock
-        self._retry_budget_s = retry_budget_s
+        self._wall_clock = wall_clock
+        self._deadline_s = deadline_s
         self._lock = threading.Lock()
         _configure_log()
 
@@ -159,16 +184,23 @@ class CachedBedrockTranslator:
     def _translate(self, item: TextItem, lang: str, run: _Run) -> Translation:
         if not is_supported(lang):
             raise UnsupportedLanguage(f"Language {lang!r} is not supported.")
-        source = _source(item)
-        # Keyed by the base language: regional tags (uk-UA, uk-ZZ, uk-x1, ...) share one entry,
-        # so the cache bounds Bedrock calls at (#ids x #languages) whatever tags clients send.
-        pk = f"{item.id}#{base_language(lang)}"
+        source = _source(item, self.model_id)
+        # Keyed by, and translated into, the base language: regional tags (uk-UA, uk-ZZ, ...)
+        # share one entry, so the cache bounds Bedrock calls at (#ids x #languages) whatever tags
+        # clients send. Only the base language reaches the prompt: a crafted tag can't steer the
+        # model ("uk-pirate") and then poison the entry every other learner of `uk` is served.
+        base = base_language(lang)
+        pk = f"{item.id}#{base}"
 
         stored = self._cache_get(pk, source.hash, consistent=False)
         if stored is not None:
             return _with_lang(stored, lang, cached=True)
 
-        text, terms = self._from_model(source, lang, run)
+        try:
+            text, terms = self._from_model(source, base, run)
+        except TranslationRejected:
+            self._remember_rejection(pk, source.hash)
+            raise
         fresh = Translation(
             lang=lang,
             text=text,
@@ -176,33 +208,52 @@ class CachedBedrockTranslator:
             translation_status="machine",
             cached=False,
         )
-        winner = self._cache_put(pk, lang, source.hash, fresh, run)
+        winner = self._cache_put(pk, base, source.hash, fresh, run)
         return _with_lang(winner, lang, cached=True) if winner is not None else fresh
 
+    def _remaining(self, run: _Run) -> float:
+        return self._deadline_s - (self._clock() - run.started)
+
     def _from_model(self, source: _Source, lang: str, run: _Run) -> tuple[str, dict[str, str]]:
-        """Up to two model calls; the second one carries the first one's rejection reasons."""
-        feedback: list[str] = []
+        """Up to two model calls; the second one carries the first one's rejection reasons.
+
+        `lang` is the base language. The retry is skipped when it might not finish before the
+        deadline; a reply cut off at MAX_TOKENS is retried with MAX_TOKENS_RETRY.
+        """
+        feedback: list[Problem] = []
+        codes: set[str] = set()
+        max_tokens = MAX_TOKENS
         for attempt in (1, 2):
-            if attempt == 2 and self._clock() - run.started >= self._retry_budget_s:
-                run.extra["retry_skipped"] = "time budget"
+            if attempt == 2 and self._remaining(run) < CALL_BUDGET_S:
+                run.extra["retry_skipped"] = "deadline"
                 break
             run.attempts = attempt
             try:
                 data, usage = converse_structured(
-                    _user_prompt(source, lang, feedback),
+                    _user_prompt(source, lang, [p.message for p in feedback]),
                     TRANSLATE_TOOL_SCHEMA,
                     tool_name=TRANSLATE_TOOL_NAME,
                     tool_description=TRANSLATE_TOOL_DESCRIPTION,
                     system=_system_prompt(),
                     client=self._bedrock(),
                     model_id=self.model_id,
-                    max_tokens=MAX_TOKENS,
+                    max_tokens=max_tokens,
                     temperature=0.0,
                     max_attempts=1,
                 )
             except StructuredOutputError as exc:
                 run.add_usage(exc.usage)
-                feedback = [f"you did not call the {TRANSLATE_TOOL_NAME} tool correctly"]
+                if exc.stop_reason == "max_tokens":
+                    max_tokens = MAX_TOKENS_RETRY
+                    feedback = [Problem("max_tokens", "your reply was cut off; keep it short")]
+                else:
+                    feedback = [
+                        Problem(
+                            "no_tool_call",
+                            f"you did not call the {TRANSLATE_TOOL_NAME} tool correctly",
+                        )
+                    ]
+                codes.update(p.code for p in feedback)
                 continue
             except BedrockConfigError as exc:
                 raise TranslationUnavailable("Translation is not configured.") from exc
@@ -220,7 +271,7 @@ class CachedBedrockTranslator:
             if parsed is not None:
                 text, term_ids, terms = parsed
                 text = normalize_digits(text)
-                problems = translation_problems(
+                problems = translation_issues(
                     source.text,
                     source.terms,
                     lang,
@@ -233,7 +284,10 @@ class CachedBedrockTranslator:
                 if not problems:
                     return text, terms
             feedback = problems
-        run.extra["problems"] = len(feedback)  # a count only: reasons can quote the text
+            codes.update(p.code for p in problems)
+        # Counts and fixed codes only: the messages can quote the text.
+        run.extra["problems"] = len(feedback)
+        run.extra["problem_codes"] = sorted(codes)
         raise TranslationRejected("The translation did not pass the checks.")
 
     # ------------------------------------------------------------------------ DynamoDB
@@ -248,7 +302,7 @@ class CachedBedrockTranslator:
         except (BotoCoreError, ClientError) as exc:
             log.warning(json.dumps({"event": "translate_cache_get_failed", "error": _code(exc)}))
             return None
-        return _from_item(resp.get("Item"), wanted_hash)
+        return _from_item(resp.get("Item"), wanted_hash, now=self._wall_clock())
 
     def _cache_put(
         self, pk: str, lang: str, h: str, tr: Translation, run: _Run
@@ -258,20 +312,48 @@ class CachedBedrockTranslator:
             self._dynamodb().put_item(
                 TableName=self.table,
                 Item=_to_item(pk, lang, h, tr, self.model_id),
-                ConditionExpression="attribute_not_exists(pk) OR source_hash <> :h",
-                ExpressionAttributeValues={":h": {"S": h}},
+                **_put_condition(h),
             )
             return None
         except ClientError as exc:
             if _code(exc) == _CONDITION_FAILED:
                 # A concurrent request stored this translation first: serve that one, so every
-                # learner sees the same text.
+                # learner sees the same text (unless the deadline is too close for the read).
                 run.extra["race"] = True
-                return self._cache_get(pk, h, consistent=True)
+                if self._remaining(run) < CACHE_READ_BUDGET_S:
+                    run.extra["race_read_skipped"] = True
+                    return None
+                try:
+                    return self._cache_get(pk, h, consistent=True)
+                except TranslationRejected:
+                    return None
             log.warning(json.dumps({"event": "translate_cache_put_failed", "error": _code(exc)}))
         except BotoCoreError as exc:
             log.warning(json.dumps({"event": "translate_cache_put_failed", "error": _code(exc)}))
         return None
+
+    def _remember_rejection(self, pk: str, h: str) -> None:
+        """Negative cache: the same (item, language, source) is not sent to Bedrock again
+        until the entry expires. Never overwrites a good translation of the same source."""
+        expires = int(self._wall_clock()) + REJECTION_TTL_S
+        try:
+            self._dynamodb().put_item(
+                TableName=self.table,
+                Item={
+                    "pk": {"S": pk},
+                    "source_hash": {"S": h},
+                    "status": {"S": "rejected"},
+                    "expires_at": {"N": str(expires)},
+                },
+                **_put_condition(h),
+            )
+        except ClientError as exc:
+            if _code(exc) != _CONDITION_FAILED:
+                log.warning(
+                    json.dumps({"event": "translate_reject_put_failed", "error": _code(exc)})
+                )
+        except BotoCoreError as exc:
+            log.warning(json.dumps({"event": "translate_reject_put_failed", "error": _code(exc)}))
 
     # ------------------------------------------------------------------------ clients
 
@@ -282,8 +364,8 @@ class CachedBedrockTranslator:
                     self._bedrock_client = _make_client(
                         "bedrock-runtime",
                         self.region,
-                        connect_timeout=2,
-                        read_timeout=10,
+                        connect_timeout=BEDROCK_CONNECT_TIMEOUT_S,
+                        read_timeout=BEDROCK_READ_TIMEOUT_S,
                         max_attempts=1,  # one model call per attempt; our retry is the 2nd attempt
                     )
         return self._bedrock_client
@@ -348,7 +430,32 @@ def _code(exc: Exception) -> str:
     return type(exc).__name__
 
 
-def _source(item: TextItem) -> _Source:
+def live_source_hash(text: str, terms: dict[str, str], answer: str, model_id: str) -> str:
+    """The live cache's source hash: the pipeline's source hash plus TRANSLATION_VERSION and the
+    model id, so a new version or model makes every stored translation a miss."""
+    blob = json.dumps(
+        {
+            "source": source_hash(text, terms, answer),
+            "version": TRANSLATION_VERSION,
+            "model": model_id,
+        },
+        sort_keys=True,
+    )
+    return hashlib.sha256(blob.encode("utf-8")).hexdigest()[:16]
+
+
+def _put_condition(h: str) -> dict[str, Any]:
+    """Write unless a good translation of this same source is already stored (a stale one, a
+    rejection marker or no item at all may be replaced)."""
+    return {
+        "ConditionExpression": "attribute_not_exists(pk) OR source_hash <> :h "
+        "OR attribute_exists(#st)",
+        "ExpressionAttributeNames": {"#st": "status"},
+        "ExpressionAttributeValues": {":h": {"S": h}},
+    }
+
+
+def _source(item: TextItem, model_id: str) -> _Source:
     text = item.text.get(SOURCE_LANG)
     if not text:
         raise TranslationUnavailable("This item has no English source text.")
@@ -358,7 +465,9 @@ def _source(item: TextItem) -> _Source:
         if not word:
             raise TranslationUnavailable("A key term has no English source word.")
         terms[term.id] = word
-    return _Source(text, terms, item.answer, source_hash(text, terms, item.answer or ""))
+    return _Source(
+        text, terms, item.answer, live_source_hash(text, terms, item.answer or "", model_id)
+    )
 
 
 _PROMPTS: dict[str, str] = {}
@@ -403,32 +512,33 @@ def _user_prompt(source: _Source, lang: str, feedback: list[str]) -> str:
 
 def _parse(
     data: Mapping[str, Any], lang: str
-) -> tuple[tuple[str, list[str], dict[str, str]] | None, list[str]]:
-    """Hand-check the tool input (it is not guaranteed to match the schema).
+) -> tuple[tuple[str, list[str], dict[str, str]] | None, list[Problem]]:
+    """Hand-check the tool input (it is not guaranteed to match the schema). `lang` is a base
+    language.
 
     Returns ((text, term ids as returned, id -> word), []) or (None, problems).
     """
     entries = data.get("translations")
     if not isinstance(entries, list):
-        return None, ["the tool input has no 'translations' list"]
-    wanted, base = lang.lower(), base_language(lang)
+        return None, [Problem("malformed", "the tool input has no 'translations' list")]
+    wanted = base_language(lang)  # the prompt asks for the base language only
     candidates = [e for e in entries if isinstance(e, dict) and isinstance(e.get("lang"), str)]
     entry = next((e for e in candidates if e["lang"].lower() == wanted), None)
+    if entry is None:  # the model may still answer with a regional tag (pt-BR for pt)
+        entry = next((e for e in candidates if base_language(e["lang"]) == wanted), None)
     if entry is None:
-        entry = next((e for e in candidates if e["lang"].lower() == base), None)
-    if entry is None:
-        return None, [f"no translation with lang {lang!r} was returned"]
+        return None, [Problem("malformed", f"no translation with lang {lang!r} was returned")]
 
     text = entry.get("text")
     if not isinstance(text, str) or not text.strip():
-        return None, ["'text' must be a non-empty string"]
+        return None, [Problem("malformed", "'text' must be a non-empty string")]
     text = text.strip()
     if len(text) > MAX_TEXT_LEN:
-        return None, [f"'text' is longer than {MAX_TEXT_LEN} characters"]
+        return None, [Problem("malformed", f"'text' is longer than {MAX_TEXT_LEN} characters")]
 
     raw_terms = entry.get("key_terms")
     if not isinstance(raw_terms, list):
-        return None, ["'key_terms' must be a list of {id, text}"]
+        return None, [Problem("malformed", "'key_terms' must be a list of {id, text}")]
     term_ids: list[str] = []
     terms: dict[str, str] = {}
     for raw in raw_terms:
@@ -438,7 +548,12 @@ def _parse(
             and isinstance(raw.get("text"), str)
             and 1 <= len(raw["text"].strip()) <= MAX_TERM_LEN
         ):
-            return None, [f"each key term must be {{id, text}} with 1-{MAX_TERM_LEN} characters"]
+            return None, [
+                Problem(
+                    "malformed",
+                    f"each key term must be {{id, text}} with 1-{MAX_TERM_LEN} characters",
+                )
+            ]
         term_ids.append(raw["id"])
         terms.setdefault(raw["id"], raw["text"].strip())
     return (text, term_ids, terms), []
@@ -470,13 +585,21 @@ def _to_item(pk: str, lang: str, h: str, tr: Translation, model_id: str) -> dict
     }
 
 
-def _from_item(item: Mapping[str, Any] | None, wanted_hash: str) -> Translation | None:
-    """A stored translation if it is present, well-formed and made from the current source."""
+def _from_item(
+    item: Mapping[str, Any] | None, wanted_hash: str, *, now: float
+) -> Translation | None:
+    """A stored translation if it is present, well-formed and made from the current source.
+
+    Raises TranslationRejected for an unexpired rejection of the current source."""
     if not item:
         return None
     try:
         if item["source_hash"]["S"] != wanted_hash:
             return None  # the source changed since: stale, translate again
+        if "status" in item:
+            if item["status"]["S"] == "rejected" and float(item["expires_at"]["N"]) > now:
+                raise TranslationRejected("The translation did not pass the checks.")
+            return None  # an expired rejection (TTL deletes it lazily): try again
         terms = tuple(
             TranslatedTerm(t["M"]["id"]["S"], t["M"]["text"]["S"]) for t in item["key_terms"]["L"]
         )
@@ -487,6 +610,6 @@ def _from_item(item: Mapping[str, Any] | None, wanted_hash: str) -> Translation 
             translation_status="machine",
             cached=True,
         )
-    except (KeyError, TypeError):
+    except (KeyError, TypeError, ValueError):
         log.warning(json.dumps({"event": "translate_cache_item_malformed"}))
         return None

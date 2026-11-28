@@ -96,6 +96,17 @@ rectangle and the tick-mark rectangle are the tiling-to-multiplication step of 3
 These gaps were **not** filled by writing questions. Under §7b.4 the integrator drops them
 together with any ancestor that no longer reaches a target.
 
+## Known limitations (post-freeze)
+
+- **`ccss_3_md_c_7_a_1` (answer 90) can be misread without the figure.** The source's figure is
+  replaced by its own image description ("row 1, 10 tiles. row 2, 4 tiles. ... rows 5 through
+  9, 1 tile."). The question asks for the tiles needed for the *whole* rectangle (9 rows of 10 =
+  90), but a learner who reads only the text may count the tiles that are listed (10 + 4 + 3 +
+  2 + 5 = 24) and be marked wrong for reading, not for maths. The text is kept as sourced (no
+  rewriting, contract §1.1). **Plan after the freeze:** replace it with another sourced, openly
+  licensed 3.MD.C.7.a item whose text states the side lengths (no figure needed), with its own
+  id (`ccss_3_md_c_7_a_3`), and drop this one.
+
 ## Items
 
 One row per item: the entries first, then the questions. The source link is the page the text

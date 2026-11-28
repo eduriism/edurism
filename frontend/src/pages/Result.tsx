@@ -106,9 +106,14 @@ export function Result() {
   const alsoLanguage =
     d.outcome === 'concept' && languageBarrierLikely(d) && thinkLang !== state.classLang;
 
+  // No question could be asked: nothing is claimed, and there is no "next step" (A7 guard).
+  const unknown = d.outcome === 'unknown';
   let summary: string;
   let detail: string;
-  if (d.outcome === 'concept' && rootName) {
+  if (unknown) {
+    summary = t('result.summary.unknown');
+    detail = t('result.summary.unknownDetail');
+  } else if (d.outcome === 'concept' && rootName) {
     summary = t('result.summary.concept', { concept: rootName });
     detail = t('result.summary.conceptDetail');
   } else if (d.outcome === 'language') {
@@ -120,7 +125,9 @@ export function Result() {
   }
 
   let reflection: string | null = null;
-  if (state.reflection === 'not_sure') {
+  if (unknown) {
+    reflection = null;
+  } else if (state.reflection === 'not_sure') {
     reflection = t('result.reflection.notSure');
   } else if (state.reflection) {
     const guess = conceptName(index, state.reflection, ...nameLangs).text;
@@ -161,9 +168,11 @@ export function Result() {
               {t('result.summary.alsoLanguage', { language: thinkLangName })}
             </p>
           ) : null}
-          <p className="text-sm text-navy-tint">
-            {t('result.confidence', { percent: Math.round(d.confidence * 100) })}
-          </p>
+          {unknown ? null : (
+            <p className="text-sm text-navy-tint">
+              {t('result.confidence', { percent: Math.round(d.confidence * 100) })}
+            </p>
+          )}
         </div>
         {reflection ? (
           <aside
@@ -179,9 +188,15 @@ export function Result() {
       </header>
 
       <div className="flex flex-wrap items-center gap-3">
-        <Link to={next} className={BTN_PRIMARY}>
-          {t(NEXT_KEY[next])}
-        </Link>
+        {unknown ? (
+          <Link to="/start" className={BTN_PRIMARY}>
+            {t('result.startLink')}
+          </Link>
+        ) : (
+          <Link to={next} className={BTN_PRIMARY}>
+            {t(NEXT_KEY[next])}
+          </Link>
+        )}
         {alsoLanguage ? (
           <Link to="/words" className={BTN_SECONDARY}>
             {t('result.wordsLink')}
@@ -189,94 +204,100 @@ export function Result() {
         ) : null}
       </div>
 
-      <section aria-labelledby={`${ids}-map`} className="flex flex-col gap-3">
-        <h2 id={`${ids}-map`} className="text-step-1 font-semibold text-navy">
-          {t('result.map.heading')}
-        </h2>
-        <div className="rounded-3xl border-2 border-mist bg-white p-3 sm:p-5">
-          <ConceptMap
-            concepts={nodes}
-            rootId={d.outcome === 'concept' ? d.root : null}
-            evidence={evidence}
-            dir={uiDir}
-            onSelect={setSelected}
-            labels={{
-              title: t('result.map.title'),
-              correct: t('result.map.correct'),
-              wrong: t('result.map.wrong'),
-              untested: t('result.map.untested'),
-              root: t('result.map.root'),
-              language: t('result.map.language'),
-              needs: (names) => t('result.map.needs', { names }),
-            }}
-          />
-        </div>
-      </section>
+      {unknown ? null : (
+        <>
+          <section aria-labelledby={`${ids}-map`} className="flex flex-col gap-3">
+            <h2 id={`${ids}-map`} className="text-step-1 font-semibold text-navy">
+              {t('result.map.heading')}
+            </h2>
+            <div className="rounded-3xl border-2 border-mist bg-white p-3 sm:p-5">
+              <ConceptMap
+                concepts={nodes}
+                rootId={d.outcome === 'concept' ? d.root : null}
+                evidence={evidence}
+                dir={uiDir}
+                onSelect={setSelected}
+                labels={{
+                  title: t('result.map.title'),
+                  correct: t('result.map.correct'),
+                  wrong: t('result.map.wrong'),
+                  untested: t('result.map.untested'),
+                  root: t('result.map.root'),
+                  language: t('result.map.language'),
+                  needs: (names) => t('result.map.needs', { names }),
+                }}
+              />
+            </div>
+          </section>
 
-      <section aria-labelledby={`${ids}-details`} className="flex flex-col gap-3">
-        <h2 id={`${ids}-details`} className="text-step-1 font-semibold text-navy">
-          {t('result.details.heading')}
-        </h2>
-        <p className="text-base text-slate">{t('result.details.intro')}</p>
-        <ul className="flex flex-col gap-2" data-testid="concept-details">
-          {[...nodes].reverse().map((node) => {
-            const concept = index.concepts.get(node.id);
-            if (!concept) return null;
-            const name = shown(index.content, concept.name, concept.translation_status, [
-              uiLang,
-              thinkLang,
-              state.classLang,
-            ]);
-            const ev = evidence.get(node.id);
-            const st = statusOf(ev);
-            const isRoot = d.outcome === 'concept' && node.id === d.root;
-            const statusText = [
-              t(`result.map.${st}`),
-              ...(isRoot ? [t('result.map.root')] : []),
-              ...(ev?.languageBadge ? [t('result.map.language')] : []),
-            ].join(' · ');
-            return (
-              <li key={node.id}>
-                <details
-                  id={`${ids}-detail-${node.id}`}
-                  open={selected === node.id || undefined}
-                  className={`rounded-2xl border-2 bg-white px-4 py-2 ${isRoot ? 'border-navy' : 'border-mist'}`}
-                  data-concept={node.id}
-                >
-                  <summary className="flex min-h-11 cursor-pointer flex-col justify-center py-2">
-                    <span className="flex flex-wrap items-center gap-2">
-                      {isRoot ? <span aria-hidden="true" className="found-node size-4" /> : null}
-                      <span
-                        lang={name?.lang}
-                        dir={name ? textDirection(name.lang) : undefined}
-                        className="font-semibold text-navy"
-                      >
-                        {name?.text ?? node.id}
-                      </span>
-                      {name?.auto ? (
-                        <span className="text-sm text-slate">· {t('translation.auto')}</span>
-                      ) : null}
-                    </span>
-                    <span className="text-sm text-slate">
-                      <span aria-hidden="true">
-                        {st === 'correct' ? '✓ ' : st === 'wrong' ? '✗ ' : '? '}
-                      </span>
-                      {statusText}
-                    </span>
-                  </summary>
-                  <div className="pt-2 pb-3">
-                    <OfficialStatement
-                      content={index.content}
-                      concept={concept}
-                      langs={[thinkLang, state.classLang, uiLang]}
-                    />
-                  </div>
-                </details>
-              </li>
-            );
-          })}
-        </ul>
-      </section>
+          <section aria-labelledby={`${ids}-details`} className="flex flex-col gap-3">
+            <h2 id={`${ids}-details`} className="text-step-1 font-semibold text-navy">
+              {t('result.details.heading')}
+            </h2>
+            <p className="text-base text-slate">{t('result.details.intro')}</p>
+            <ul className="flex flex-col gap-2" data-testid="concept-details">
+              {[...nodes].reverse().map((node) => {
+                const concept = index.concepts.get(node.id);
+                if (!concept) return null;
+                const name = shown(index.content, concept.name, concept.translation_status, [
+                  uiLang,
+                  thinkLang,
+                  state.classLang,
+                ]);
+                const ev = evidence.get(node.id);
+                const st = statusOf(ev);
+                const isRoot = d.outcome === 'concept' && node.id === d.root;
+                const statusText = [
+                  t(`result.map.${st}`),
+                  ...(isRoot ? [t('result.map.root')] : []),
+                  ...(ev?.languageBadge ? [t('result.map.language')] : []),
+                ].join(' · ');
+                return (
+                  <li key={node.id}>
+                    <details
+                      id={`${ids}-detail-${node.id}`}
+                      open={selected === node.id || undefined}
+                      className={`rounded-2xl border-2 bg-white px-4 py-2 ${isRoot ? 'border-navy' : 'border-mist'}`}
+                      data-concept={node.id}
+                    >
+                      <summary className="flex min-h-11 cursor-pointer flex-col justify-center py-2">
+                        <span className="flex flex-wrap items-center gap-2">
+                          {isRoot ? (
+                            <span aria-hidden="true" className="found-node size-4" />
+                          ) : null}
+                          <span
+                            lang={name?.lang}
+                            dir={name ? textDirection(name.lang) : undefined}
+                            className="font-semibold text-navy"
+                          >
+                            {name?.text ?? node.id}
+                          </span>
+                          {name?.auto ? (
+                            <span className="text-sm text-slate">· {t('translation.auto')}</span>
+                          ) : null}
+                        </span>
+                        <span className="text-sm text-slate">
+                          <span aria-hidden="true">
+                            {st === 'correct' ? '✓ ' : st === 'wrong' ? '✗ ' : '? '}
+                          </span>
+                          {statusText}
+                        </span>
+                      </summary>
+                      <div className="pt-2 pb-3">
+                        <OfficialStatement
+                          content={index.content}
+                          concept={concept}
+                          langs={[thinkLang, state.classLang, uiLang]}
+                        />
+                      </div>
+                    </details>
+                  </li>
+                );
+              })}
+            </ul>
+          </section>
+        </>
+      )}
     </section>
   );
 }

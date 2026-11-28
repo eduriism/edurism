@@ -37,6 +37,7 @@ def test_settings() -> Settings:
         git_sha="test-sha",
         translations_table="",
         bedrock_model_id="",
+        translate_enabled=True,
     )
 
 

@@ -630,7 +630,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         help="discard earlier generated questions (ids are still never reused)",
     )
     p.add_argument("--model-id", default=None, help="overrides BEDROCK_MODEL_ID")
-    p.add_argument("--region", default=None, help="overrides AWS_REGION (default eu-central-1)")
+    p.add_argument("--region", default=None, help="overrides AWS_REGION (default eu-west-1)")
     p.add_argument("--temperature", type=float, default=0.7)
     p.add_argument(
         "--dry-run",

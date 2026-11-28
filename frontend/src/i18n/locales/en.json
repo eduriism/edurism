@@ -6,6 +6,8 @@
   "result.summary.languageDetail": "You can solve this kind of exercise. Some words in {language} got in the way.",
   "result.summary.none": "We didn't find a gap on the map.",
   "result.summary.noneDetail": "Maybe it was just a slip. Your next step: try the exercise again.",
+  "result.summary.unknown": "We couldn't check this yet.",
+  "result.summary.unknownDetail": "There were no questions we could show in your languages. Try another language or another exercise.",
   "result.summary.alsoLanguage": "The language may also be getting in the way, so your steps are shown in {language}.",
   "result.confidence": "How sure Edurism is: {percent}%",
   "result.reflection.title": "Your guess",

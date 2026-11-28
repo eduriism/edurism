@@ -6,6 +6,8 @@
   "result.summary.languageDetail": "Sabes resolver este tipo de ejercicio. Algunas palabras en {language} te bloquearon.",
   "result.summary.none": "No encontramos ningún hueco en el mapa.",
   "result.summary.noneDetail": "Quizá fue solo un despiste. Tu siguiente paso: intenta el ejercicio otra vez.",
+  "result.summary.unknown": "Todavía no pudimos comprobarlo.",
+  "result.summary.unknownDetail": "No había preguntas que pudiéramos mostrar en tus idiomas. Prueba con otro idioma u otro ejercicio.",
   "result.summary.alsoLanguage": "Puede que el idioma también te frene, así que tus pasos están en {language}.",
   "result.confidence": "Seguridad de Edurism: {percent} %",
   "result.reflection.title": "Tu suposición",

@@ -62,11 +62,12 @@ export interface ClassSummary {
  * than all other explanations together (confidence < CLEAR_CONFIDENCE), so we don't
  * count it as a starting point.
  */
-export type LearnerGroup = Diagnosis['outcome'] | 'unclear';
+export type LearnerGroup = Exclude<Diagnosis['outcome'], 'unknown'> | 'unclear';
 export const CLEAR_CONFIDENCE = 0.5;
 
 export function groupOf(d: Diagnosis): LearnerGroup {
-  return d.confidence < CLEAR_CONFIDENCE ? 'unclear' : d.outcome;
+  // 'unknown' (nothing could be asked) is never a starting point either.
+  return d.outcome === 'unknown' || d.confidence < CLEAR_CONFIDENCE ? 'unclear' : d.outcome;
 }
 
 export interface SimulateClassOptions {

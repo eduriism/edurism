@@ -6,6 +6,8 @@
   "result.summary.languageDetail": "Du kannst diese Art von Aufgabe lösen. Einige Wörter auf {language} waren im Weg.",
   "result.summary.none": "Wir haben keine Lücke auf der Karte gefunden.",
   "result.summary.noneDetail": "Vielleicht war es nur ein Flüchtigkeitsfehler. Dein nächster Schritt: Versuch die Aufgabe noch einmal.",
+  "result.summary.unknown": "Das konnten wir noch nicht prüfen.",
+  "result.summary.unknownDetail": "Es gab keine Fragen, die wir in deinen Sprachen zeigen konnten. Versuch eine andere Sprache oder eine andere Aufgabe.",
   "result.summary.alsoLanguage": "Vielleicht ist auch die Sprache im Weg. Deshalb zeigen wir deine Schritte auf {language}.",
   "result.confidence": "So sicher ist Edurism: {percent} %",
   "result.reflection.title": "Deine Vermutung",

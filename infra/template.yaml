@@ -37,7 +37,7 @@ Parameters:
     Description: >-
       Reserved concurrency for the API function (cost and abuse cap). 0 means "do not reserve"
       (use it only if the account's concurrency quota is too low to reserve any).
-    Default: 5
+    Default: 10
     MinValue: 0
     MaxValue: 50
 
@@ -61,6 +61,10 @@ Resources:
           KeyType: HASH
       PointInTimeRecoverySpecification:
         PointInTimeRecoveryEnabled: false
+      # Rejection markers of the live translator (negative cache) expire via TTL.
+      TimeToLiveSpecification:
+        AttributeName: expires_at
+        Enabled: true
 
   ApiFunction:
     Type: AWS::Serverless::Function
@@ -91,10 +95,15 @@ Resources:
           GIT_SHA: !Ref GitSha
       # Ignored when LambdaRoleArn is set (SAM only creates the role in the other case).
       Policies:
-        - DynamoDBCrudPolicy:
-            TableName: !Ref TranslationsTable
         - Version: "2012-10-17"
           Statement:
+            # The translation cache is only read and written by key (infra/deploy.py: same).
+            - Sid: TranslationCache
+              Effect: Allow
+              Action:
+                - dynamodb:GetItem
+                - dynamodb:PutItem
+              Resource: !GetAtt TranslationsTable.Arn
             # Converse is authorised by bedrock:InvokeModel (there is no bedrock:Converse action).
             # Streaming (ConverseStream / InvokeModelWithResponseStream) is not used, so not granted.
             - Sid: InvokeViaEuInferenceProfile
@@ -106,7 +115,7 @@ Resources:
               Action: bedrock:InvokeModel
               # The eu. profile routes to the same model in several EU regions.
               Resource: !Sub
-                - arn:${AWS::Partition}:bedrock:eu-*::foundation-model/${FoundationModelId}
+                - arn:${AWS::Partition}:bedrock:eu-*::foundation-model/${FoundationModelId}*
                 - FoundationModelId: !Select [1, !Split ["eu.", !Ref BedrockModelId]]
               Condition:
                 StringEquals:
@@ -117,6 +126,13 @@ Resources:
           Properties:
             ApiId: !Ref HttpApi
             # No Path/Method: the $default route sends every request to FastAPI.
+        Translate:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref HttpApi
+            # Same function; its own route only so that it gets its own, lower throttle.
+            Path: /translate
+            Method: POST
 
   ApiFunctionLogGroup:
     Type: AWS::Logs::LogGroup
@@ -124,7 +140,7 @@ Resources:
     UpdateReplacePolicy: Delete
     Properties:
       LogGroupName: !Sub /aws/lambda/${ApiFunction}
-      RetentionInDays: 14
+      RetentionInDays: 7
 
   HttpApi:
     Type: AWS::Serverless::HttpApi
@@ -148,8 +164,13 @@ Resources:
             - content-type
           maxAge: 600
       DefaultRouteSettings:
-        ThrottlingRateLimit: 10
-        ThrottlingBurstLimit: 20
+        ThrottlingRateLimit: 50
+        ThrottlingBurstLimit: 100
+      # POST /translate is the only route that can call Bedrock.
+      RouteSettings:
+        "POST /translate":
+          ThrottlingRateLimit: 5
+          ThrottlingBurstLimit: 10
       # No access logging on purpose: it would store client IPs (no personal data, DECISIONS P9).
 
 Outputs:

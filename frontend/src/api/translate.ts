@@ -52,12 +52,14 @@ export interface Translator {
   readonly enabled: boolean;
 }
 
-export const TIMEOUT_MS = 8000;
+// A live translation can take two model calls; the backend gives up after about 25 s.
+export const TIMEOUT_MS = 25000;
 export const MAX_CONCURRENT = 4;
 // v2: the key ends in the source tag. Old v1 keys are simply never read again.
 const CACHE_PREFIX = 'edurism.translation.v2:';
 const NO_TAG = '-';
-const LANG_RE = /^[a-z]{2,3}(-[A-Za-z0-9]{2,8})*$/;
+// Same as backend/app/routes/translate.py LANG_PATTERN: language, optional script, optional region.
+const LANG_RE = /^[a-z]{2,3}(-[A-Z][a-z]{3})?(-(?:[A-Z]{2}|[0-9]{3}))?$/;
 
 const responseSchema = z.object({
   question_id: z.string(),

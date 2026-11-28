@@ -14,9 +14,16 @@ from botocore.stub import ANY, Stubber
 from fastapi import FastAPI
 from fastapi.testclient import TestClient
 
+import app.live_translator as lt
 from app.config import Settings
 from app.content_store import ContentStore, KeyTerm, TextItem
-from app.live_translator import MAX_TOKENS, CachedBedrockTranslator
+from app.live_translator import (
+    MAX_TOKENS,
+    MAX_TOKENS_RETRY,
+    REJECTION_TTL_S,
+    CachedBedrockTranslator,
+    live_source_hash,
+)
 from app.translator import (
     TranslationRejected,
     TranslationThrottled,
@@ -27,14 +34,14 @@ from app.translator import (
     get_translator,
 )
 from pipeline.bedrock import StubBedrockClient, client_error
-from pipeline.common import load_prompt, source_hash
+from pipeline.common import load_prompt
 
 TABLE = "team-translations"
 MODEL = "eu.anthropic.claude-haiku-5-5"
 EN = "Calculate $\\frac{1}{3} + \\frac{1}{4}$ using the denominator 12."
 UK = "Обчисли $\\frac{1}{3} + \\frac{1}{4}$, використовуючи знаменник 12."
 UK_BAD = "Обчисли $\\frac{1}{3} + \\frac{1}{4}$, використовуючи знаменник 13."
-HASH = source_hash(EN, {"denominator": "denominator"}, "7/12")
+HASH = live_source_hash(EN, {"denominator": "denominator"}, "7/12", MODEL)
 
 
 def tool_input(text: str = UK, lang: str = "uk", term: str = "знаменник") -> dict:
@@ -70,7 +77,13 @@ class FakeDynamo:
         if self.concurrent_item is not None:
             self.items[pk] = self.concurrent_item
         existing = self.items.get(pk)
-        if existing and existing["source_hash"]["S"] == kw["ExpressionAttributeValues"][":h"]["S"]:
+        # attribute_not_exists(pk) OR source_hash <> :h OR attribute_exists(status)
+        assert kw["ExpressionAttributeNames"] == {"#st": "status"}
+        if (
+            existing
+            and existing["source_hash"]["S"] == kw["ExpressionAttributeValues"][":h"]["S"]
+            and "status" not in existing
+        ):
             raise client_error("ConditionalCheckFailedException", 400, "PutItem")
         self.items[pk] = kw["Item"]
         return {}
@@ -90,11 +103,14 @@ def stored_item(text: str, h: str = HASH, pk: str = "frac_add_1#uk") -> dict:
 
 
 class Clock:
-    def __init__(self) -> None:
-        self.now = 1000.0
+    def __init__(self, now: float = 1000.0) -> None:
+        self.now = now
 
     def __call__(self) -> float:
         return self.now
+
+
+WALL = 1_800_000_000.0  # epoch seconds used as "now" for the negative cache
 
 
 @pytest.fixture
@@ -112,7 +128,7 @@ def dynamo() -> FakeDynamo:
 Responder = Callable[[dict], Any]
 
 
-def make(dynamo: Any, responder: Responder, clock: Clock | None = None):
+def make(dynamo: Any, responder: Responder, clock: Clock | None = None, wall: Clock | None = None):
     bedrock = StubBedrockClient(responder)
     translator = CachedBedrockTranslator(
         table=TABLE,
@@ -121,6 +137,7 @@ def make(dynamo: Any, responder: Responder, clock: Clock | None = None):
         bedrock_client=bedrock,
         dynamodb_client=dynamo,
         clock=clock or Clock(),
+        wall_clock=wall or Clock(WALL),
     )
     return translator, bedrock
 
@@ -161,7 +178,9 @@ def test_miss_translates_stores_and_then_hits(item: TextItem, dynamo: FakeDynamo
     assert stored["model_id"] == {"S": MODEL}
     assert stored["created_at"]["S"].endswith("+00:00")
     put = next(kw for name, kw in dynamo.calls if name == "put_item")
-    assert put["ConditionExpression"] == "attribute_not_exists(pk) OR source_hash <> :h"
+    assert put["ConditionExpression"] == (
+        "attribute_not_exists(pk) OR source_hash <> :h OR attribute_exists(#st)"
+    )
     assert put["ExpressionAttributeValues"] == {":h": {"S": HASH}}
 
     second = translator.translate(item, "uk")
@@ -294,7 +313,9 @@ def test_prompt_is_one_target_with_its_number_rule(item: TextItem, dynamo: FakeD
 # --------------------------------------------------------------------------- validation + retry
 
 
-def test_rejected_twice_is_422_and_nothing_is_stored(item: TextItem, dynamo: FakeDynamo) -> None:
+def test_rejected_twice_is_422_and_only_a_rejection_is_stored(
+    item: TextItem, dynamo: FakeDynamo
+) -> None:
     translator, bedrock = make(dynamo, lambda req: tool_input(UK_BAD))
     with pytest.raises(TranslationRejected) as exc:
         translator.translate(item, "uk")
@@ -303,7 +324,14 @@ def test_rejected_twice_is_422_and_nothing_is_stored(item: TextItem, dynamo: Fak
     retry_prompt = bedrock.calls[1]["messages"][0]["content"][0]["text"]
     assert "Your previous translation was rejected" in retry_prompt
     assert "- uk: numbers" in retry_prompt
-    assert dynamo.items == {}
+    assert dynamo.items == {
+        "frac_add_1#uk": {
+            "pk": {"S": "frac_add_1#uk"},
+            "source_hash": {"S": HASH},
+            "status": {"S": "rejected"},
+            "expires_at": {"N": str(int(WALL) + REJECTION_TTL_S)},
+        }
+    }
 
 
 def test_retry_with_feedback_can_fix_it(item: TextItem, dynamo: FakeDynamo) -> None:
@@ -348,17 +376,127 @@ def test_malformed_tool_input_is_rejected(item: TextItem, dynamo: FakeDynamo, ba
     assert len(bedrock.calls) == 2
 
 
-def test_no_retry_once_the_time_budget_is_spent(item: TextItem, dynamo: FakeDynamo) -> None:
+@pytest.mark.parametrize(
+    ("first_call_s", "calls"),
+    [(lt.DEADLINE_S - lt.CALL_BUDGET_S, 2), (lt.DEADLINE_S - lt.CALL_BUDGET_S + 0.5, 1)],
+)
+def test_retry_only_when_it_fits_before_the_deadline(
+    item: TextItem, dynamo: FakeDynamo, translate_log: list[dict], first_call_s: float, calls: int
+) -> None:
     clock = Clock()
 
     def slow_bad(req: dict) -> dict:
-        clock.now += 12.5
+        clock.now += first_call_s
         return tool_input(UK_BAD)
 
     translator, bedrock = make(dynamo, slow_bad, clock)
     with pytest.raises(TranslationRejected):
         translator.translate(item, "uk")
+    assert len(bedrock.calls) == calls
+    assert ("retry_skipped" in translate_log[-1]) is (calls == 1)
+
+
+def test_race_read_is_skipped_near_the_deadline(item: TextItem, dynamo: FakeDynamo) -> None:
+    clock = Clock()
+    dynamo.concurrent_item = stored_item("winner 12 $\\frac{1}{3} + \\frac{1}{4}$")
+
+    def slow_good(req: dict) -> dict:
+        clock.now += lt.DEADLINE_S - 1
+        return tool_input()
+
+    translator, _ = make(dynamo, slow_good, clock)
+    result = translator.translate(item, "uk")
+    assert result.text == UK and result.cached is False  # our own fresh text, no extra read
+    assert [name for name, _ in dynamo.calls] == ["get_item", "put_item"]
+
+
+# --------------------------------------------------------------------------- negative cache
+
+
+def test_rejected_pair_is_not_sent_to_bedrock_again(item: TextItem, dynamo: FakeDynamo) -> None:
+    translator, bedrock = make(dynamo, lambda req: tool_input(UK_BAD))
+    with pytest.raises(TranslationRejected):
+        translator.translate(item, "uk")
+    assert len(bedrock.calls) == 2
+    with pytest.raises(TranslationRejected) as exc:
+        translator.translate(item, "uk-UA")
+    assert exc.value.status_code == 422
+    assert len(bedrock.calls) == 2  # answered from the negative cache
+
+
+def test_expired_rejection_calls_bedrock_again(item: TextItem, dynamo: FakeDynamo) -> None:
+    wall = Clock(WALL)
+    answers = iter([tool_input(UK_BAD), tool_input(UK_BAD), tool_input(UK)])
+    translator, bedrock = make(dynamo, lambda req: next(answers), wall=wall)
+    with pytest.raises(TranslationRejected):
+        translator.translate(item, "uk")
+    wall.now += REJECTION_TTL_S + 1  # expired, but DynamoDB has not deleted it yet
+    result = translator.translate(item, "uk")
+    assert result.text == UK and result.cached is False
+    assert len(bedrock.calls) == 3
+    assert "status" not in dynamo.items["frac_add_1#uk"]  # the good text replaced the marker
+
+
+def test_rejection_never_overwrites_a_good_translation(item: TextItem, dynamo: FakeDynamo) -> None:
+    good = stored_item(UK)
+
+    def put_good_first(req: dict) -> dict:
+        dynamo.items["frac_add_1#uk"] = good  # another request succeeded meanwhile
+        return tool_input(UK_BAD)
+
+    translator, _ = make(dynamo, put_good_first)
+    with pytest.raises(TranslationRejected):
+        translator.translate(item, "uk")
+    assert dynamo.items["frac_add_1#uk"] is good
+
+
+# --------------------------------------------------------------------------- source hash
+
+
+def test_version_or_model_change_makes_stored_items_a_miss(
+    item: TextItem, dynamo: FakeDynamo, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    dynamo.items["frac_add_1#uk"] = stored_item(UK)
+    translator, bedrock = make(dynamo, lambda req: tool_input())
+    assert translator.translate(item, "uk").cached is True
+    monkeypatch.setattr(lt, "TRANSLATION_VERSION", lt.TRANSLATION_VERSION + "-next")
+    assert translator.translate(item, "uk").cached is False
     assert len(bedrock.calls) == 1
+    assert live_source_hash(EN, {"denominator": "denominator"}, "7/12", "other-model") != HASH
+
+
+# --------------------------------------------------------------------------- max_tokens
+
+
+class CutOffClient:
+    """First reply is cut off at maxTokens (no tool call), the second one is good."""
+
+    def __init__(self) -> None:
+        self.calls: list[dict] = []
+        self.good = StubBedrockClient(lambda req: tool_input())
+
+    def converse(self, **request: Any) -> dict:
+        self.calls.append(request)
+        if len(self.calls) == 1:
+            return {
+                "output": {"message": {"role": "assistant", "content": [{"text": "Обчисли"}]}},
+                "stopReason": "max_tokens",
+                "usage": {"inputTokens": 10, "outputTokens": MAX_TOKENS},
+            }
+        return self.good.converse(**request)
+
+
+def test_max_tokens_is_retried_with_more_tokens(item: TextItem, dynamo: FakeDynamo) -> None:
+    client = CutOffClient()
+    translator = CachedBedrockTranslator(
+        table=TABLE, model_id=MODEL, region="eu-west-1", bedrock_client=client,
+        dynamodb_client=dynamo, clock=Clock(), wall_clock=Clock(WALL),
+    )  # fmt: skip
+    assert translator.translate(item, "uk").text == UK
+    assert [c["inferenceConfig"]["maxTokens"] for c in client.calls] == [
+        MAX_TOKENS,
+        MAX_TOKENS_RETRY,
+    ]
 
 
 class NoToolUseClient:
@@ -451,7 +589,9 @@ def test_rejection_log_has_no_reasons(
     assert line["outcome"] == "rejected" and line["attempts"] == 2
     assert line["input_tokens"] == 200
     assert line["problems"] == 1  # a count; the reasons quote the text, so they aren't logged
+    assert line["problem_codes"] == ["numbers"]  # fixed category codes only
     assert "differ" not in json.dumps(line)
+    assert "Обчисли" not in json.dumps(line, ensure_ascii=False)
 
 
 # --------------------------------------------------------------------------- real DynamoDB API
@@ -476,7 +616,10 @@ def test_dynamodb_params_match_the_real_api(item: TextItem) -> None:
             expected_params={
                 "TableName": TABLE,
                 "Item": ANY,
-                "ConditionExpression": "attribute_not_exists(pk) OR source_hash <> :h",
+                "ConditionExpression": (
+                    "attribute_not_exists(pk) OR source_hash <> :h OR attribute_exists(#st)"
+                ),
+                "ExpressionAttributeNames": {"#st": "status"},
                 "ExpressionAttributeValues": {":h": {"S": HASH}},
             },
         )
@@ -525,6 +668,30 @@ def test_get_translator_needs_table_and_model() -> None:
         assert live._bedrock_client is None and live._dynamodb_client is None  # lazy
     finally:
         _live_translator.cache_clear()
+
+
+def test_translate_enabled_false_switches_live_translation_off(app_content: dict) -> None:
+    from app.content_store import get_content_store
+    from app.main import create_app
+
+    _live_translator.cache_clear()
+    settings = Settings(
+        _env_file=None, translations_table=TABLE, bedrock_model_id=MODEL, translate_enabled=False
+    )
+    assert isinstance(get_translator(settings), UnavailableTranslator)
+    app = create_app(settings)
+    store = ContentStore(app_content)
+    app.dependency_overrides[get_content_store] = lambda: store
+    with TestClient(app) as client:
+        assert post(client, "frac_add_1", "uk").status_code == 503
+        assert post(client, "frac_add_1", "de").status_code == 200  # prepared: still served
+        assert client.get("/health").status_code == 200
+    assert Settings(_env_file=None).translate_enabled is True
+
+
+def test_translate_enabled_reads_the_environment(monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setenv("TRANSLATE_ENABLED", "false")
+    assert Settings(_env_file=None).translate_enabled is False
 
 
 @pytest.fixture
@@ -579,7 +746,9 @@ def test_route_maps_throttling_and_rejection(app: FastAPI, dynamo: FakeDynamo) -
         translator, _ = make(dynamo, lambda req: tool_input(UK_BAD))
         app.dependency_overrides[get_translator] = lambda: translator
         assert post(client, "frac_add_1", "uk").status_code == 422
-        translator, _ = make(dynamo, lambda req: client_error("ServiceUnavailableException", 503))
+        translator, _ = make(
+            FakeDynamo(), lambda req: client_error("ServiceUnavailableException", 503)
+        )
         app.dependency_overrides[get_translator] = lambda: translator
         assert post(client, "frac_add_1", "uk").status_code == 503
 
@@ -591,4 +760,25 @@ def test_route_echoes_regional_tag(live_app) -> None:
     app.dependency_overrides[get_translator] = lambda: translator
     with TestClient(app) as client:
         body = post(client, "frac_add_1", "pt-BR").json()
+        prepared = post(client, "frac_add_1", "de-AT").json()
     assert body["lang"] == "pt-BR"
+    # prepared languages echo the regional tag too (looked up by the base language)
+    assert prepared["lang"] == "de-AT" and prepared["cached"] is True
+
+
+def test_regional_tag_never_reaches_the_prompt(item: TextItem, dynamo: FakeDynamo) -> None:
+    translator, bedrock = make(dynamo, lambda req: tool_input())
+    result = translator.translate(item, "uk-UA")
+    assert result.lang == "uk-UA"
+    prompt = bedrock.calls[0]["messages"][0]["content"][0]["text"]
+    assert "Ukrainian (uk)" in prompt
+    assert "UA" not in prompt
+    assert list(dynamo.items) == ["frac_add_1#uk"]
+    assert dynamo.items["frac_add_1#uk"]["lang"] == {"S": "uk"}
+
+
+def test_crafted_tag_text_never_reaches_bedrock(item: TextItem, dynamo: FakeDynamo) -> None:
+    # The route refuses such tags (LANG_PATTERN); the translator must not trust them either.
+    translator, bedrock = make(dynamo, lambda req: tool_input())
+    translator.translate(item, "uk-pirate")
+    assert "pirate" not in json.dumps(bedrock.calls, ensure_ascii=False)

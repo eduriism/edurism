@@ -171,9 +171,9 @@ def test_model_id_and_region_from_env(monkeypatch):
     monkeypatch.delenv("AWS_REGION", raising=False)
     assert bedrock.resolve_model_id() == "eu.from-env"
     assert bedrock.resolve_model_id("explicit") == "explicit"
-    assert bedrock.resolve_region() == "eu-central-1"
-    monkeypatch.setenv("AWS_REGION", "eu-west-1")
     assert bedrock.resolve_region() == "eu-west-1"
+    monkeypatch.setenv("AWS_REGION", "eu-central-1")
+    assert bedrock.resolve_region() == "eu-central-1"
     assert bedrock.resolve_region("us-east-1") == "us-east-1"
 
 

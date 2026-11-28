@@ -56,12 +56,34 @@ def test_absolute_content_path_is_kept(tmp_path: Path) -> None:
     assert make(content_path=str(target)).resolved_content_path == target
 
 
-def test_default_content_path_prefers_packaged_copy(
+def test_default_content_path_is_the_repo_copy_off_lambda(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch, caplog: pytest.LogCaptureFixture
+) -> None:
+    monkeypatch.delenv("CONTENT_PATH", raising=False)
+    monkeypatch.delenv("AWS_LAMBDA_FUNCTION_NAME", raising=False)
+    packaged = tmp_path / "content.json"
+    monkeypatch.setattr(config, "PACKAGED_CONTENT", packaged)
+    repo = BACKEND_DIR.parent / "content" / "content.json"
+    assert make().resolved_content_path == repo
+    packaged.write_text("{}", encoding="utf-8")  # a stale local build.sh copy
+    with caplog.at_level("WARNING", logger="edurism.config"):
+        assert make().resolved_content_path == repo
+    assert "differs" in caplog.text
+
+
+def test_default_content_path_on_lambda_is_the_packaged_copy(
     tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
     monkeypatch.delenv("CONTENT_PATH", raising=False)
+    monkeypatch.setenv("AWS_LAMBDA_FUNCTION_NAME", "team14-edurism-api")
     packaged = tmp_path / "content.json"
     monkeypatch.setattr(config, "PACKAGED_CONTENT", packaged)
-    assert make().resolved_content_path == BACKEND_DIR.parent / "content" / "content.json"
     packaged.write_text("{}", encoding="utf-8")
     assert make().resolved_content_path == packaged
+
+
+def test_explicit_content_path_wins_on_lambda(monkeypatch: pytest.MonkeyPatch) -> None:
+    # deploy.py sets CONTENT_PATH=app/_content/content.json on the Lambda
+    monkeypatch.setenv("AWS_LAMBDA_FUNCTION_NAME", "team14-edurism-api")
+    monkeypatch.setenv("CONTENT_PATH", "app/_content/content.json")
+    assert make().resolved_content_path == BACKEND_DIR / "app" / "_content" / "content.json"

@@ -1,5 +1,5 @@
 {
-  "note": "Shared answer-parser cases (docs/BUILD_PLAN.md 1.4), used by backend/tests/test_answer.py and the frontend parser tests. 'accept' inputs must parse to the exact reduced fraction num/den (den > 0). 'reject' inputs must return null/None ('I couldn't read that'). JSON escapes: \\u00a0 NBSP, \\u2009 thin space, \\u202f narrow NBSP, \\u2212 minus sign, \\u2013 en dash.",
+  "note": "Shared answer-parser cases (docs/BUILD_PLAN.md 1.4), used by backend/tests/test_answer.py and the frontend parser tests. 'accept' inputs must parse to the exact reduced fraction num/den (den > 0). 'reject' inputs must return null/None ('I couldn't read that'). JSON escapes: \\u00a0 NBSP, \\u2009 thin space, \\u202f narrow NBSP, \\u2212 minus sign, \\u2013 en dash. Mixed numbers ('1 1/2') and ambiguous thousands separators ('1,200', '1.200') are rejected; whitespace is the explicit class in pipeline/answer.py (WHITESPACE), so U+200B is removed but U+001C and U+0085 are not whitespace. More escapes: \\u200b zero-width space, \\u001c, \\u0085, \\u3000 ideographic space.",
   "accept": [
     { "input": "0,5", "num": 1, "den": 2 },
     { "input": "0.5", "num": 1, "den": 2 },
@@ -31,9 +31,21 @@
     { "input": "- 5", "num": -5, "den": 1 },
     { "input": "1 000", "num": 1000, "den": 1 },
     { "input": "\t2/3\n", "num": 2, "den": 3 },
-    { "input": "1 / 2", "num": 1, "den": 2 },
-    { "input": "0 , 5", "num": 1, "den": 2 },
-    { "input": " 40 ", "num": 40, "den": 1 }
+    { "input": "1\u00a0/\u00a02", "num": 1, "den": 2 },
+    { "input": "0\u2009,\u20095", "num": 1, "den": 2 },
+    { "input": "\u202f40\u202f", "num": 40, "den": 1 },
+    { "input": "− 1/2", "num": -1, "den": 2 },
+    { "input": "1,25", "num": 5, "den": 4 },
+    { "input": "0.125", "num": 1, "den": 8 },
+    { "input": "2.50", "num": 5, "den": 2 },
+    { "input": "6/2", "num": 3, "den": 1 },
+    { "input": "1 / 4", "num": 1, "den": 4 },
+    { "input": "0,125", "num": 1, "den": 8 },
+    { "input": "1 200", "num": 1200, "den": 1 },
+    { "input": "1\u200b/2", "num": 1, "den": 2 },
+    { "input": "\u30001/2", "num": 1, "den": 2 },
+    { "input": "1\u2028", "num": 1, "den": 1 },
+    { "input": "\u205f-3\u1680", "num": -3, "den": 1 }
   ],
   "reject": [
     "",
@@ -62,6 +74,23 @@
     "x=2",
     "Infinity",
     "NaN",
-    "0x10"
+    "0x10",
+    "1..5",
+    "1.5/2",
+    "--1",
+    "x=1/2",
+    "2/",
+    "1 1/2",
+    "-2 3/4",
+    "−2 3/4",
+    " 1  1 / 2 ",
+    "1,200",
+    "1.200",
+    "12.500",
+    "-1.200.000",
+    "5\u001c",
+    "\u00855",
+    "1\u001c/2",
+    "1\u0085/2"
   ]
 }

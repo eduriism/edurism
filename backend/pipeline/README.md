@@ -39,7 +39,7 @@ From `backend/`, with the dev requirements installed. PowerShell:
 
 ```powershell
 $env:AWS_PROFILE = "edurism"                 # or the default credential chain
-$env:AWS_REGION = "eu-central-1"             # the default
+$env:AWS_REGION = "eu-west-1"                # the default
 $env:BEDROCK_MODEL_ID = "<EU inference profile id from the Bedrock console, starts with eu.>"
 
 python -m pipeline.generate_questions --dry-run          # plan + token estimate, no calls

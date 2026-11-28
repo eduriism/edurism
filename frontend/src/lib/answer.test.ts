@@ -3,54 +3,27 @@ import { describe, expect, it } from 'vitest';
 import { answersEqual, isCorrect, normalizeAnswer, parseAnswer, parseFraction } from './answer';
 import { fraction, fractionToString } from './fraction';
 
-/**
- * Inline copy of the shared cases (BUILD_PLAN 1.4) until A1 lands
- * `backend/tests/fixtures/answers.json`. `null` = "I couldn't read that".
- */
-const CASES: ReadonlyArray<{ input: string; expected: string | null }> = [
-  { input: '0,5', expected: '1/2' },
-  { input: '0.5', expected: '1/2' },
-  { input: '1/2', expected: '1/2' },
-  { input: '2/4', expected: '1/2' },
-  { input: ' 1 / 2 ', expected: '1/2' },
-  { input: '−1/2', expected: '-1/2' },
-  { input: '− 1/2', expected: '-1/2' },
-  { input: '–1/2', expected: '-1/2' },
-  { input: '-0,5', expected: '-1/2' },
-  { input: '-0.5', expected: '-1/2' },
-  { input: '7/12', expected: '7/12' },
-  { input: '14/24', expected: '7/12' },
-  { input: '3', expected: '3' },
-  { input: '-3', expected: '-3' },
-  { input: '6/2', expected: '3' },
-  { input: '0', expected: '0' },
-  { input: '-0', expected: '0' },
-  { input: '0/5', expected: '0' },
-  { input: '1,25', expected: '5/4' },
-  { input: '0.125', expected: '1/8' },
-  { input: '2.50', expected: '5/2' },
-  { input: '1 000', expected: '1000' },
-  { input: '1 / 4', expected: '1/4' },
-  { input: '1/0', expected: null },
-  { input: '', expected: null },
-  { input: '   ', expected: null },
-  { input: 'abc', expected: null },
-  { input: '1/2/3', expected: null },
-  { input: '1..5', expected: null },
-  { input: '1.5/2', expected: null },
-  { input: '1/-2', expected: null },
-  { input: '--1', expected: null },
-  { input: 'x=1/2', expected: null },
-  { input: '1e3', expected: null },
-  { input: '½', expected: null },
-  { input: '/2', expected: null },
-  { input: '2/', expected: null },
-];
+// The shared cases (BUILD_PLAN 1.4), the same file backend/tests/test_answer.py runs, so the
+// two parsers can't drift apart. 'reject' = "I couldn't read that".
+import shared from '../../../backend/tests/fixtures/answers.json';
+
+const CASES: { accept: { input: string; num: number; den: number }[]; reject: string[] } = shared;
 
 describe('parseFraction (shared cases)', () => {
-  it.each(CASES)('$input → $expected', ({ input, expected }) => {
+  it.each(CASES.accept)('$input → $num/$den', ({ input, num, den }) => {
     const f = parseFraction(input);
-    expect(f === null ? null : fractionToString(f)).toBe(expected);
+    expect(f === null ? null : fractionToString(f)).toBe(den === 1 ? String(num) : `${num}/${den}`);
+  });
+
+  it.each(CASES.reject)('rejects %j', (input) => {
+    expect(parseFraction(input)).toBeNull();
+  });
+
+  it('has cases for mixed numbers, thousands separators and the whitespace class', () => {
+    for (const r of ['1 1/2', '-2 3/4', '1,200', '1.200', '12.500', '5\x1c', '\x855']) {
+      expect(CASES.reject).toContain(r);
+    }
+    expect(CASES.accept.map((c) => c.input)).toContain('1\u200b/2');
   });
 });
 

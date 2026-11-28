@@ -1,11 +1,12 @@
 /**
  * Answer parser (BUILD_PLAN 1.4). Must behave exactly like the Python
- * `answer.py`; shared cases live in `backend/tests/fixtures/answers.json`.
+ * `backend/pipeline/answer.py`; shared cases live in `backend/tests/fixtures/answers.json`.
  *
- * Steps: trim, remove all whitespace (incl. NBSP, thin space), map `−`
- * (U+2212) and `–` (U+2013) to `-`, map a decimal comma to a dot. Accept an
- * optional sign followed by an integer, a decimal, or `a/b` with integers
- * (`b ≠ 0`). The result is an exact reduced fraction; floats are never used.
+ * Steps: a mixed number (`1 1/2`) is unreadable; remove all whitespace (the explicit
+ * WHITESPACE class, the same as in Python: the languages' own `\s` differ); map `−` (U+2212)
+ * and `–` (U+2013) to `-`; map a decimal comma to a dot; an ambiguous thousands separator
+ * (`1,200`, `1.200`) is unreadable. Accept an optional sign followed by an integer, a decimal,
+ * or `a/b` with integers (`b ≠ 0`). The result is an exact reduced fraction; floats are never used.
  */
 import { fraction, fractionEquals, type Fraction } from './fraction';
 
@@ -17,15 +18,23 @@ export type ParseResult =
   | { readonly ok: true; readonly value: Fraction }
   | { readonly ok: false; readonly error: ParseError };
 
-const INTEGER = /^([+-]?)(\d+)$/;
-const DECIMAL = /^([+-]?)(\d*)\.(\d+)$/;
-const RATIO = /^([+-]?)(\d+)\/(\d+)$/;
+// tab, LF, VT, FF, CR, space, NBSP, ogham space, U+2000-U+200B, line/paragraph separator,
+// narrow NBSP, medium math space, ideographic space, BOM.
+const WS =
+  '\\t\\n\\v\\f\\r \\u00a0\\u1680\\u2000-\\u200b\\u2028\\u2029\\u202f\\u205f\\u3000\\ufeff';
+const WHITESPACE = new RegExp(`[${WS}]+`, 'g');
+const MIXED_NUMBER = new RegExp(
+  `^[${WS}]*[+\\-\\u2212\\u2013]?[${WS}]*[0-9]+[${WS}]+[0-9]+[${WS}]*/[${WS}]*[0-9]+[${WS}]*$`,
+);
+const THOUSANDS = /^[+-]?[1-9][0-9]{0,2}(?:[.,][0-9]{3})+$/;
+const INTEGER = /^([+-]?)([0-9]+)$/;
+const DECIMAL = /^([+-]?)([0-9]*)\.([0-9]+)$/;
+const RATIO = /^([+-]?)([0-9]+)\/([0-9]+)$/;
 
 /** Whitespace removal + sign/comma normalisation (exported for tests). */
 export function normalizeAnswer(raw: string): string {
   return raw
-    .trim()
-    .replace(/[\s\u00a0\u2009\u202f\u200b\ufeff]+/g, '')
+    .replace(WHITESPACE, '')
     .replace(/[\u2212\u2013]/g, '-')
     .replace(/,/g, '.');
 }
@@ -40,8 +49,10 @@ function ok(value: Fraction | null): ParseResult {
 
 /** Parse a learner's answer. Never throws. */
 export function parseAnswer(raw: string): ParseResult {
+  if (MIXED_NUMBER.test(raw)) return { ok: false, error: 'unreadable' };
   const s = normalizeAnswer(raw);
   if (s === '') return { ok: false, error: 'empty' };
+  if (THOUSANDS.test(s)) return { ok: false, error: 'unreadable' };
 
   let m = INTEGER.exec(s);
   if (m) return ok(fraction(signed(m[1] ?? '', BigInt(m[2] ?? '0'))));

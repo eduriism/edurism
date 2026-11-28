@@ -18,7 +18,13 @@ Checks:
  10. v2 content (version "2.x"): every concept, question and entry has a `source`; concept id =
      "ccss_" + normalized source.code; question id = <concept>_<n>; entries have an answer;
      every entry has a topic; every concept has >= 2 questions and lies on an entry's route;
-     translation_status.en is "human"; English is the reference language for numbers/math.
+     translation_status.en is "human" (questions, entries, concepts and topics, which all need
+     a translation_status); English is the reference language for numbers/math; concepts carry
+     source.code and source.statement and are not adapted; an adapted source explains how in
+     source.note.
+ 11. Every non-English text of a question, entry, concept name/statement and topic title passes
+     the translation checks the pipeline and the live /translate use
+     (app.text_checks.translation_problems, against the English text, key terms and answer).
 
 Exit code 0 when valid, 1 otherwise. Errors name the failing id.
 """
@@ -36,7 +42,7 @@ from typing import Any
 
 from jsonschema import Draft202012Validator
 
-from app.text_checks import math_segments, numbers_in, prose_problems
+from app.text_checks import math_segments, numbers_in, prose_problems, translation_problems
 from pipeline.answer import normalize, parse_answer
 
 _KIND = {"concepts": "concept", "questions": "question", "entries": "entry", "repairs": "repair"}
@@ -154,6 +160,29 @@ def check_localized(
                 where,
                 f"{field}.{lang}: numbers {_fmt(numbers)} differ from {ref} {_fmt(ref_numbers)}",
             )
+
+
+def check_translations(
+    report: Report,
+    where: str,
+    field: str,
+    texts: dict[str, str],
+    key_terms: list[dict] | None = None,
+    answer: str | None = None,
+) -> None:
+    """The shared translation checks for every non-English version of an English text."""
+    source = texts.get("en")
+    if source is None:
+        return
+    source_terms = {t["id"]: t["text"]["en"] for t in key_terms or [] if "en" in t["text"]}
+    for lang, value in texts.items():
+        if lang == "en":
+            continue
+        terms = {t["id"]: t["text"][lang] for t in key_terms or [] if lang in t["text"]}
+        for problem in translation_problems(
+            source, source_terms, lang, value, list(terms), terms, answer=answer
+        ):
+            report.error(where, f"{field}.{lang}: {problem}")
 
 
 # --------------------------------------------------------------------------- answers
@@ -312,6 +341,8 @@ def check_source(report: Report, where: str, item: dict, *, required: bool) -> N
         if required:
             report.error(where, "no source (v2 content needs a cited, openly licensed source)")
         return
+    if source.get("adapted") is True and not str(source.get("note", "")).strip():
+        report.error(where, "source is adapted but has no note saying how")
     if not str(source.get("name", "")).strip():
         report.error(where, "source has no name")
     if not _URL.match(str(source.get("url", ""))):
@@ -334,9 +365,25 @@ def check_v2_ids(report: Report, data: dict) -> None:
             )
         if "statement" not in c:
             report.error(f"concept {c['id']}", "no statement (the official standard text)")
+        source = c.get("source", {})
+        if not str(source.get("statement", "")).strip():
+            report.error(f"concept {c['id']}", "source has no statement (the standard's text)")
+        if source.get("adapted") is not False:
+            report.error(
+                f"concept {c['id']}", "source.adapted must be false (the graph as published)"
+            )
+        check_v2_status(report, f"concept {c['id']}", c)
     for q in data["questions"]:
         if not re.fullmatch(re.escape(q["concept"]) + r"_[1-9][0-9]*", q["id"]):
             report.error(f"question {q['id']}", f"id must be {q['concept']}_<n>")
+
+
+def check_v2_status(report: Report, where: str, item: dict) -> None:
+    """v2 concepts and topics need a translation_status, with en == "human"."""
+    if "translation_status" not in item:
+        report.error(where, "no translation_status (v2 needs one, with en: human)")
+    else:
+        check_source_status(report, where, item)
 
 
 def check_topics(report: Report, data: dict, v2: bool) -> None:
@@ -355,6 +402,9 @@ def check_topics(report: Report, data: dict, v2: bool) -> None:
         status = t.get("translation_status")
         if status is not None and set(status) != set(t["title"]):
             report.error(where, "translation_status languages don't match title languages")
+        check_translations(report, where, "title", t["title"])
+        if v2:
+            check_v2_status(report, where, t)
     if v2:
         for eid in sorted(entries - set(seen)):
             report.error(f"entry {eid}", "no topic (v2 lists every covered topic in `topics`)")
@@ -406,9 +456,11 @@ def referential_checks(data: dict) -> Report:
             if set(c["statement"]) != langs:
                 report.error(where, "statement and name have different languages")
             check_localized(report, where, "statement", c["statement"], preferred="en")
+            check_translations(report, where, "statement", c["statement"])
             stated = c.get("source", {}).get("statement")
             if stated is not None and c["statement"]["en"] != stated:
                 report.error(where, "statement.en differs from source.statement")
+        check_translations(report, where, "name", c["name"])
         status = c.get("translation_status")
         if status is not None and set(status) != langs:
             report.error(where, "translation_status languages don't match name languages")
@@ -439,6 +491,7 @@ def referential_checks(data: dict) -> Report:
         check_status(report, where, q)
         check_key_terms(report, where, q, global_terms)
         check_localized(report, where, "text", q["text"], preferred=ref_pref)
+        check_translations(report, where, "text", q["text"], q.get("key_terms"), q["answer"])
         if v2:
             check_source_status(report, where, q)
 
@@ -463,6 +516,7 @@ def referential_checks(data: dict) -> Report:
         check_status(report, where, e)
         check_key_terms(report, where, e, global_terms)
         check_localized(report, where, "text", e["text"], preferred=ref_pref or e["class_language"])
+        check_translations(report, where, "text", e["text"], e.get("key_terms"), e.get("answer"))
         if v2:
             check_source_status(report, where, e)
 

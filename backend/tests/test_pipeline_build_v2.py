@@ -59,7 +59,11 @@ def question(qid, answer, text, terms=()):
 
 def staging():
     """a -> b -> c -> d and a -> d; f -> b; e alone. b has one question, so b is dropped, and
-    f (which reached d only through b) and e (no route) go too. Kept: a, c, d."""
+    f (which reached d only through b) and e (no route) go too. Kept: a, c, d.
+
+    Every English text has fewer than 5 distinct prose words of 4+ letters: fake_model "translates"
+    by prefixing the language, and the untranslated check (app.text_checks) only judges longer
+    texts."""
     graph = {
         "source": KG,
         "topics": [
@@ -80,7 +84,7 @@ def staging():
             question("ccss_a_1", "6", "Find the area of a 2 by 3 rectangle.", ["area"]),
             question("ccss_a_2", "12", "Find the area of a 3 by 4 rectangle.", ["area"]),
             question("ccss_b_1", "5", "Solve x + 1 = 6."),
-            question("ccss_c_1", "1/2", "Toss a coin. Find the probability of heads."),
+            question("ccss_c_1", "1/2", "Toss a coin: probability of heads?"),
             question("ccss_c_2", "1/6", "Roll a die. Find the probability of a 6."),
             question("ccss_d_2", "3", "Solve the equation 2x + 1 = 7.", ["equation"]),
             question("ccss_d_1", "4", "Solve the equation 3x = 12.", ["equation"]),
@@ -407,7 +411,7 @@ TABLE = (
     + BS
     + "text{class A} & 4 "
     + BS
-    + "end{array}$ Find the probability."
+    + "end{array}$ Probability?"
 )
 
 

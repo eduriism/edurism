@@ -265,6 +265,39 @@
         "root": "none",
         "lang_barrier": true
       }
+    },
+    {
+      "id": "v_fr1",
+      "seed": 2101,
+      "entry_id": "entry_cond_prob",
+      "think_lang": "fr",
+      "class_lang": "fr",
+      "learner": {
+        "root": "none",
+        "lang_barrier": false
+      }
+    },
+    {
+      "id": "v_fr2",
+      "seed": 2102,
+      "entry_id": "entry_cond_prob",
+      "think_lang": "en",
+      "class_lang": "fr",
+      "learner": {
+        "root": "ccss_7_sp_c_8",
+        "lang_barrier": false
+      }
+    },
+    {
+      "id": "v_fr3",
+      "seed": 2103,
+      "entry_id": "entry_area_rect",
+      "think_lang": "en",
+      "class_lang": "fr",
+      "learner": {
+        "root": "none",
+        "lang_barrier": true
+      }
     }
   ]
 }

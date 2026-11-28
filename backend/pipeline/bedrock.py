@@ -9,7 +9,7 @@ must validate `data` in code (CLAUDE.md). Forced tool choice needs a model that 
 
 Config (env, with explicit overrides as keyword arguments):
   BEDROCK_MODEL_ID  required, e.g. the EU inference profile id from the console (starts with "eu.")
-  AWS_REGION        default eu-central-1
+  AWS_REGION        default eu-west-1
   AWS_PROFILE       optional named profile; otherwise the default boto3 credential chain
 
 boto3/botocore only, so the /translate Lambda (A6) can import it.
@@ -36,7 +36,7 @@ from botocore.exceptions import (
 
 log = logging.getLogger("pipeline.bedrock")
 
-DEFAULT_REGION = "eu-central-1"
+DEFAULT_REGION = "eu-west-1"
 RETRYABLE_CODES = frozenset(
     {
         "ThrottlingException",
@@ -76,7 +76,11 @@ class BedrockConfigError(BedrockError):
 
 
 class StructuredOutputError(BedrockError):
-    """The model answered, but not with a usable call of the forced tool."""
+    """The model answered, but not with a usable call of the forced tool.
+
+    `stop_reason` is the reply's stopReason ("max_tokens": the reply was cut off)."""
+
+    stop_reason: str | None = None
 
 
 @dataclass(frozen=True)
@@ -141,7 +145,7 @@ def resolve_model_id(model_id: str | None = None) -> str:
     if not value:
         raise BedrockConfigError(
             "BEDROCK_MODEL_ID is not set. Copy the EU inference profile id of an enabled Claude "
-            "model from the Bedrock console (eu-central-1) and set BEDROCK_MODEL_ID, or pass "
+            "model from the Bedrock console (eu-west-1) and set BEDROCK_MODEL_ID, or pass "
             "--model-id."
         )
     return value
@@ -222,8 +226,13 @@ def extract_tool_input(response: dict, tool_name: str) -> dict:
             return data
     reason = response.get("stopReason")
     if reason == "max_tokens":
-        raise StructuredOutputError("the reply hit maxTokens before the tool call was complete")
-    raise StructuredOutputError(f"no {tool_name!r} tool call in the reply (stopReason={reason})")
+        err = StructuredOutputError("the reply hit maxTokens before the tool call was complete")
+    else:
+        err = StructuredOutputError(
+            f"no {tool_name!r} tool call in the reply (stopReason={reason})"
+        )
+    err.stop_reason = reason
+    raise err
 
 
 def _error_code(exc: ClientError) -> str:

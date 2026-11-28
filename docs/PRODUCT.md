@@ -88,9 +88,11 @@ There's no chatbot. The learner solves every question. Edurism only decides whic
 >
 > **v2 content, 500 simulated learners** (engine's own noise model, `backend/benchmark/results/engine.json`): root and language both correct 85.4% (root 93.4%, language 89.6%), 9.2 questions on average.
 
+**v1 history (not a current topic):** the table below is from v1, before the sourced v2 content. Derivatives are not a v2 topic; the run tests the search strategy, not today's content.
+
 1,000 simulated learners who failed a derivative exercise, each with a known gap. Their answers are noisy: slips 5–15% and guesses 3–12%, deliberately different from the engine's own assumptions. 30% have a language barrier.
 
-| Strategy | Correct diagnosis (gap + language) | Questions (avg.) |
+| Strategy (v1 derivative map) | Correct diagnosis (gap + language) | Questions (avg.) |
 |---|---|---|
 | **Edurism** | **82%** | **10.6** |
 | Ask everything (2 questions per concept) | 82% | 32 |
