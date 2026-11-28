@@ -1,0 +1,373 @@
+{
+  "version": "0.0-fixture",
+  "concepts": [
+    {
+      "id": "int_mul",
+      "layer": 0,
+      "prereqs": [],
+      "name": { "en": "Multiplying whole numbers", "de": "Ganze Zahlen multiplizieren" }
+    },
+    {
+      "id": "neg_numbers",
+      "layer": 0,
+      "prereqs": [],
+      "name": { "en": "Negative numbers", "de": "Negative Zahlen" }
+    },
+    {
+      "id": "frac_concept",
+      "layer": 0,
+      "prereqs": [],
+      "name": { "en": "What a fraction is", "de": "Was ein Bruch ist" }
+    },
+    {
+      "id": "frac_equiv",
+      "layer": 1,
+      "prereqs": ["frac_concept", "int_mul"],
+      "name": { "en": "Equivalent fractions", "de": "Brüche erweitern und kürzen" }
+    },
+    {
+      "id": "order_ops",
+      "layer": 1,
+      "prereqs": ["int_mul", "neg_numbers"],
+      "name": { "en": "Order of operations", "de": "Rechenreihenfolge" }
+    },
+    {
+      "id": "powers",
+      "layer": 1,
+      "prereqs": ["int_mul"],
+      "name": { "en": "Powers", "de": "Potenzen" }
+    },
+    {
+      "id": "area_rect",
+      "layer": 1,
+      "prereqs": ["int_mul"],
+      "name": { "en": "Area of a rectangle", "de": "Flächeninhalt eines Rechtecks" }
+    },
+    {
+      "id": "frac_add",
+      "layer": 2,
+      "prereqs": ["frac_equiv"],
+      "name": { "en": "Adding fractions", "de": "Brüche addieren" }
+    },
+    {
+      "id": "frac_mul",
+      "layer": 2,
+      "prereqs": ["frac_concept", "int_mul"],
+      "name": { "en": "Multiplying fractions", "de": "Brüche multiplizieren" }
+    },
+    {
+      "id": "frac_div",
+      "layer": 2,
+      "prereqs": ["frac_mul"],
+      "name": { "en": "Dividing fractions", "de": "Brüche dividieren" }
+    },
+    {
+      "id": "var_expr",
+      "layer": 2,
+      "prereqs": ["order_ops"],
+      "name": { "en": "Expressions with variables", "de": "Terme mit Variablen" }
+    },
+    {
+      "id": "area_rect_word",
+      "layer": 2,
+      "prereqs": ["area_rect"],
+      "name": { "en": "Area word problems", "de": "Textaufgaben zum Flächeninhalt" }
+    },
+    {
+      "id": "lin_eq",
+      "layer": 3,
+      "prereqs": ["var_expr"],
+      "name": { "en": "Linear equations", "de": "Lineare Gleichungen" }
+    },
+    {
+      "id": "alg_frac",
+      "layer": 3,
+      "prereqs": ["frac_add", "var_expr"],
+      "name": { "en": "Algebraic fractions", "de": "Bruchterme" }
+    },
+    {
+      "id": "func_concept",
+      "layer": 3,
+      "prereqs": ["var_expr"],
+      "name": { "en": "What a function is", "de": "Was eine Funktion ist" }
+    },
+    {
+      "id": "func_linear",
+      "layer": 4,
+      "prereqs": ["func_concept", "lin_eq"],
+      "name": { "en": "Linear functions", "de": "Lineare Funktionen" }
+    },
+    {
+      "id": "deriv_concept",
+      "layer": 4,
+      "prereqs": ["func_linear"],
+      "name": { "en": "What a derivative is", "de": "Was eine Ableitung ist" }
+    },
+    {
+      "id": "deriv_power",
+      "layer": 5,
+      "prereqs": ["deriv_concept", "powers"],
+      "name": { "en": "Power rule", "de": "Potenzregel" }
+    },
+    {
+      "id": "deriv_sum",
+      "layer": 5,
+      "prereqs": ["deriv_power"],
+      "name": { "en": "Sum rule", "de": "Summenregel" }
+    },
+    {
+      "id": "deriv_product",
+      "layer": 5,
+      "prereqs": ["deriv_sum"],
+      "name": { "en": "Product rule", "de": "Produktregel" }
+    },
+    {
+      "id": "deriv_quotient",
+      "layer": 6,
+      "prereqs": ["deriv_product", "alg_frac"],
+      "name": { "en": "Quotient rule", "de": "Quotientenregel" }
+    }
+  ],
+  "questions": [
+    {
+      "id": "frac_concept_1",
+      "concept": "frac_concept",
+      "answer": "3/8",
+      "answer_type": "fraction",
+      "text": {
+        "de": "Eine Pizza hat 8 gleich große Stücke. Du isst 3 Stücke. Welcher Bruchteil der Pizza ist das?",
+        "en": "A pizza has 8 equal slices. You eat 3 slices. What fraction of the pizza is that?"
+      },
+      "key_terms": [{ "id": "fraction", "text": { "de": "Bruchteil", "en": "fraction" } }],
+      "mistakes": [{ "answer": "8/3", "misconception": "flip_parts_whole" }],
+      "translation_status": { "de": "machine", "en": "machine" }
+    },
+    {
+      "id": "frac_equiv_1",
+      "concept": "frac_equiv",
+      "answer": "8",
+      "answer_type": "integer",
+      "text": {
+        "de": "Ergänze: $\\frac{2}{3} = \\frac{?}{12}$",
+        "en": "Fill in: $\\frac{2}{3} = \\frac{?}{12}$"
+      },
+      "key_terms": [],
+      "mistakes": [{ "answer": "11", "misconception": "add_instead_of_scale" }],
+      "translation_status": { "de": "machine", "en": "machine" }
+    },
+    {
+      "id": "frac_add_1",
+      "concept": "frac_add",
+      "answer": "7/12",
+      "answer_type": "fraction",
+      "text": {
+        "de": "Berechne $\\frac{1}{3} + \\frac{1}{4}$.",
+        "en": "Calculate $\\frac{1}{3} + \\frac{1}{4}$."
+      },
+      "key_terms": [{ "id": "denominator", "text": { "de": "Nenner", "en": "denominator" } }],
+      "mistakes": [{ "answer": "2/7", "misconception": "add_tops_bottoms" }],
+      "translation_status": { "de": "machine", "en": "machine" }
+    },
+    {
+      "id": "frac_add_2",
+      "concept": "frac_add",
+      "answer": "5/6",
+      "answer_type": "fraction",
+      "text": {
+        "de": "Berechne $\\frac{1}{2} + \\frac{1}{3}$.",
+        "en": "Calculate $\\frac{1}{2} + \\frac{1}{3}$."
+      },
+      "key_terms": [],
+      "mistakes": [{ "answer": "2/5", "misconception": "add_tops_bottoms" }],
+      "translation_status": { "de": "machine", "en": "machine" }
+    },
+    {
+      "id": "frac_add_3",
+      "concept": "frac_add",
+      "answer": "1/2",
+      "answer_type": "fraction",
+      "text": {
+        "de": "Berechne $\\frac{2}{5} + \\frac{1}{10}$.",
+        "en": "Calculate $\\frac{2}{5} + \\frac{1}{10}$."
+      },
+      "key_terms": [],
+      "mistakes": [{ "answer": "3/15", "misconception": "add_tops_bottoms" }],
+      "translation_status": { "de": "machine", "en": "machine" }
+    },
+    {
+      "id": "alg_frac_1",
+      "concept": "alg_frac",
+      "answer": "1/2",
+      "answer_type": "fraction",
+      "text": {
+        "de": "Vereinfache $\\frac{1}{x} + \\frac{1}{2x}$ und setze $x = 3$ ein.",
+        "en": "Simplify $\\frac{1}{x} + \\frac{1}{2x}$ and substitute $x = 3$."
+      },
+      "key_terms": [{ "id": "substitute", "text": { "de": "einsetzen", "en": "substitute" } }],
+      "mistakes": [{ "answer": "2/9", "misconception": "add_tops_bottoms" }],
+      "translation_status": { "de": "machine", "en": "machine" }
+    },
+    {
+      "id": "alg_frac_2",
+      "concept": "alg_frac",
+      "answer": "5/6",
+      "answer_type": "fraction",
+      "text": {
+        "de": "Berechne $\\frac{1}{x} + \\frac{1}{x+1}$ für $x = 2$.",
+        "en": "Calculate $\\frac{1}{x} + \\frac{1}{x+1}$ for $x = 2$."
+      },
+      "key_terms": [],
+      "mistakes": [{ "answer": "2/5", "misconception": "add_tops_bottoms" }],
+      "translation_status": { "de": "machine", "en": "machine" }
+    },
+    {
+      "id": "deriv_quotient_1",
+      "concept": "deriv_quotient",
+      "answer": "1/4",
+      "answer_type": "fraction",
+      "text": {
+        "de": "Gegeben ist $f(x) = \\frac{x}{x+1}$. Berechne $f'(1)$.",
+        "en": "Let $f(x) = \\frac{x}{x+1}$. Calculate $f'(1)$."
+      },
+      "key_terms": [{ "id": "derivative", "text": { "de": "Ableitung", "en": "derivative" } }],
+      "mistakes": [{ "answer": "1", "misconception": "derive_top_and_bottom" }],
+      "translation_status": { "de": "machine", "en": "machine" }
+    },
+    {
+      "id": "area_rect_1",
+      "concept": "area_rect",
+      "answer": "28",
+      "answer_type": "integer",
+      "text": {
+        "de": "Ein Rechteck ist 4 cm lang und 7 cm breit. Wie groß ist sein Flächeninhalt in cm²?",
+        "en": "A rectangle is 4 cm long and 7 cm wide. What is its area in cm²?",
+        "tr": "Bir dikdörtgenin uzunluğu 4 cm, genişliği 7 cm'dir. Alanı kaç cm²'dir?"
+      },
+      "key_terms": [
+        { "id": "area", "text": { "de": "Flächeninhalt", "en": "area", "tr": "alan" } }
+      ],
+      "mistakes": [{ "answer": "22", "misconception": "perimeter_for_area" }],
+      "translation_status": { "de": "machine", "en": "machine", "tr": "machine" }
+    },
+    {
+      "id": "area_rect_word_1",
+      "concept": "area_rect_word",
+      "answer": "24",
+      "answer_type": "integer",
+      "text": {
+        "de": "Ein Garten ist 8 m lang und 3 m breit. Wie viele Quadratmeter Rasen braucht man, um ihn ganz zu bedecken?",
+        "en": "A garden is 8 m long and 3 m wide. How many square metres of grass do you need to cover it completely?",
+        "tr": "Bir bahçe 8 m uzunluğunda ve 3 m genişliğindedir. Bahçeyi tamamen kaplamak için kaç metrekare çim gerekir?"
+      },
+      "key_terms": [
+        {
+          "id": "square_metre",
+          "text": { "de": "Quadratmeter", "en": "square metre", "tr": "metrekare" }
+        },
+        { "id": "cover", "text": { "de": "bedecken", "en": "cover", "tr": "kaplamak" } }
+      ],
+      "mistakes": [{ "answer": "22", "misconception": "perimeter_for_area" }],
+      "translation_status": { "de": "machine", "en": "machine", "tr": "machine" }
+    },
+    {
+      "id": "area_rect_word_2",
+      "concept": "area_rect_word",
+      "answer": "10",
+      "answer_type": "integer",
+      "text": {
+        "de": "Ein Teppich hat die Länge 5 m und die Breite 2 m. Welchen Flächeninhalt hat der Teppich in m²?",
+        "en": "A carpet has a length of 5 m and a width of 2 m. What is the area of the carpet in m²?",
+        "tr": "Bir halının uzunluğu 5 m, genişliği 2 m'dir. Halının alanı kaç m²'dir?"
+      },
+      "key_terms": [
+        { "id": "length", "text": { "de": "Länge", "en": "length", "tr": "uzunluk" } },
+        { "id": "width", "text": { "de": "Breite", "en": "width", "tr": "genişlik" } }
+      ],
+      "mistakes": [{ "answer": "14", "misconception": "perimeter_for_area" }],
+      "translation_status": { "de": "machine", "en": "machine", "tr": "machine" }
+    },
+    {
+      "id": "frac_add_r1",
+      "concept": "frac_add",
+      "answer": "5/8",
+      "answer_type": "fraction",
+      "text": {
+        "de": "Berechne $\\frac{1}{8} + \\frac{4}{8}$.",
+        "en": "Calculate $\\frac{1}{8} + \\frac{4}{8}$."
+      },
+      "key_terms": [],
+      "mistakes": [{ "answer": "5/16", "misconception": "add_tops_bottoms" }],
+      "translation_status": { "de": "machine", "en": "machine" }
+    },
+    {
+      "id": "frac_add_r2",
+      "concept": "frac_add",
+      "answer": "3/4",
+      "answer_type": "fraction",
+      "text": {
+        "de": "Berechne $\\frac{1}{2} + \\frac{1}{4}$.",
+        "en": "Calculate $\\frac{1}{2} + \\frac{1}{4}$."
+      },
+      "key_terms": [],
+      "mistakes": [{ "answer": "2/6", "misconception": "add_tops_bottoms" }],
+      "translation_status": { "de": "machine", "en": "machine" }
+    }
+  ],
+  "entries": [
+    {
+      "id": "entry_derivative",
+      "persona": "leo",
+      "concept": "deriv_quotient",
+      "class_language": "de",
+      "text": {
+        "de": "Leite ab: $f(x) = \\frac{x}{x+1}$. Berechne $f'(1)$.",
+        "en": "Differentiate $f(x) = \\frac{x}{x+1}$. Calculate $f'(1)$."
+      }
+    },
+    {
+      "id": "entry_rectangle",
+      "persona": "child",
+      "concept": "area_rect_word",
+      "class_language": "de",
+      "text": {
+        "de": "Ein Beet ist 6 m lang und 4 m breit. Wie viele Quadratmeter Erde braucht man, um es zu bedecken?",
+        "en": "A flower bed is 6 m long and 4 m wide. How many square metres of soil do you need to cover it?",
+        "tr": "Bir çiçek tarhı 6 m uzunluğunda ve 4 m genişliğindedir. Üzerini örtmek için kaç metrekare toprak gerekir?"
+      }
+    }
+  ],
+  "repairs": [
+    {
+      "concept": "frac_add",
+      "steps": [
+        {
+          "title": {
+            "en": "Same denominator: add the tops",
+            "de": "Gleicher Nenner: Zähler addieren"
+          },
+          "worked_example": {
+            "en": "$\\frac{1}{5} + \\frac{2}{5} = \\frac{3}{5}$. The pieces are the same size, so only the count changes.",
+            "de": "$\\frac{1}{5} + \\frac{2}{5} = \\frac{3}{5}$. Die Stücke sind gleich groß, nur die Anzahl ändert sich."
+          },
+          "exercises": ["frac_add_r1"]
+        },
+        {
+          "title": { "en": "Make the denominators match", "de": "Nenner gleich machen" },
+          "worked_example": {
+            "en": "$\\frac{1}{2} + \\frac{1}{6} = \\frac{3}{6} + \\frac{1}{6} = \\frac{4}{6} = \\frac{2}{3}$.",
+            "de": "$\\frac{1}{2} + \\frac{1}{6} = \\frac{3}{6} + \\frac{1}{6} = \\frac{4}{6} = \\frac{2}{3}$."
+          },
+          "exercises": ["frac_add_r2"]
+        },
+        {
+          "title": { "en": "Any two fractions", "de": "Zwei beliebige Brüche" },
+          "worked_example": {
+            "en": "$\\frac{1}{3} + \\frac{1}{4} = \\frac{4}{12} + \\frac{3}{12} = \\frac{7}{12}$.",
+            "de": "$\\frac{1}{3} + \\frac{1}{4} = \\frac{4}{12} + \\frac{3}{12} = \\frac{7}{12}$."
+          },
+          "exercises": ["frac_add_2", "frac_add_3"]
+        }
+      ]
+    }
+  ]
+}
