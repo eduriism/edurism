@@ -15,15 +15,25 @@ export function Words() {
   const { state } = useSession();
   const ids = useId();
 
-  if (content.status === 'loading') return <p role="status">{t('content.loading')}</p>;
-  if (content.status === 'error') return <p role="alert">{t('content.error')}</p>;
+  if (content.status === 'loading')
+    return (
+      <div className="flow">
+        <p role="status">{t('content.loading')}</p>
+      </div>
+    );
+  if (content.status === 'error')
+    return (
+      <div className="flow">
+        <p role="alert">{t('content.error')}</p>
+      </div>
+    );
 
   const d = state.diagnosis;
   if (!d) {
     return (
-      <section className="flex flex-col gap-4">
+      <section className="flow">
         <p>{t('result.noDiagnosis')}</p>
-        <Link to="/" className={`${BTN_PRIMARY} self-start`}>
+        <Link to="/start" className={`${BTN_PRIMARY} self-start`}>
           {t('result.startLink')}
         </Link>
       </section>
@@ -43,18 +53,18 @@ export function Words() {
   );
 
   return (
-    <section aria-labelledby={`${ids}-title`} className="flex flex-col gap-6">
+    <section aria-labelledby={`${ids}-title`} className="flow step-enter">
       <header className="flex flex-col gap-2">
-        <h1 id={`${ids}-title`} className="text-2xl font-bold text-ink sm:text-3xl">
+        <h1 id={`${ids}-title`} className="page-title">
           {t('words.title')}
         </h1>
         {terms.length > 0 ? (
-          <p className="text-base text-ink">{t('words.intro', { language: classLangName })}</p>
+          <p className="lead">{t('words.intro', { language: classLangName })}</p>
         ) : null}
       </header>
 
       {terms.length > 0 ? (
-        <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+        <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
           {terms.map((kt) => {
             const term = pickText(kt.text, classLang) ?? { text: kt.id, lang: classLang };
             // Translation in the think language; English as a last resort if that's missing.
@@ -85,10 +95,10 @@ export function Words() {
           })}
         </ul>
       ) : (
-        <p className="text-base text-ink">{t('words.none')}</p>
+        <p className="text-base text-navy">{t('words.none')}</p>
       )}
 
-      <div className="flex flex-wrap items-center gap-3">
+      <div className="flex flex-wrap items-center gap-4">
         {fromRepair ? (
           <Link to="/repair" className={BTN_PRIMARY}>
             {t('words.backToRepair')}

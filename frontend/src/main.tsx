@@ -1,6 +1,8 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { BrowserRouter } from 'react-router';
+import '@fontsource-variable/lexend';
+// Noto covers scripts Lexend doesn't (Cyrillic, Greek extended, Arabic, Hebrew) (DECISIONS L5).
 import '@fontsource/noto-sans/400.css';
 import '@fontsource/noto-sans/700.css';
 import '@fontsource/noto-sans-arabic/400.css';

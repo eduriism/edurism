@@ -27,4 +27,4 @@ Lime is never used as text on white.
 
 - `build.py`: palette and logo source. `python branding/build.py` rewrites `logos/`.
 - `banner.py`: the Devpost banner. `python branding/banner.py` rewrites `banner-devpost.png` (needs chromium).
-- The frontend still uses its old palette; migrating it is a separate PR.
+- The frontend uses this palette and Lexend: tokens live in `frontend/src/index.css` (`@theme`).

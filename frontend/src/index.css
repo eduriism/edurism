@@ -1,26 +1,201 @@
 @import 'tailwindcss';
 
-/* The one palette (DECISIONS P10). Change colours only here. */
+/*
+ * The one palette (DECISIONS P10), from branding/README.md. Change colours only here.
+ *
+ * Rules carried over from the brand:
+ * - Navy is the ink and the action colour. Lime is "the found node": the learner's next
+ *   step and the active state. Lime is never text on a light ground, and on light grounds
+ *   it always sits inside a navy edge.
+ * - Coral is rare: only the language question ("same question, in your language").
+ */
 @theme {
-  --color-primary: #2b59c3;
-  --color-primary-strong: #1e3f8f;
-  --color-surface: #f7f7f4;
-  --color-surface-raised: #ffffff;
-  --color-line: #d9dbe1;
-  --color-ink: #1b1f2a;
-  --color-ink-muted: #4b5565;
-  --color-success: #1f7a4d;
-  --color-warn: #9a5800;
-  --color-focus: #7c3aed;
+  /* Brand */
+  --color-navy: #102c40;
+  --color-navy-deep: #0a1d2b;
+  --color-harbor: #1f4a68;
+  --color-cloud: #f7fafc;
+  --color-slate: #566b7e;
+  --color-mist: #dde5ec;
+  --color-lime: #dbff00;
+  --color-lime-wash: #f1ffb3;
+  --color-coral: #f2603f;
+  /* Coral darkened for text on light grounds (4.6:1 on white). */
+  --color-coral-ink: #b8401f;
+  /* Muted text on navy (from branding/build.py). */
+  --color-navy-tint: #a9bdce;
 
-  --font-sans: 'Noto Sans', 'Noto Sans Arabic', 'Noto Sans Hebrew', system-ui, sans-serif;
+  /* Semantic aliases used across the app */
+  --color-primary: var(--color-navy);
+  --color-primary-strong: var(--color-harbor);
+  --color-surface: var(--color-cloud);
+  --color-surface-raised: #ffffff;
+  --color-line: var(--color-mist);
+  --color-ink: var(--color-navy);
+  --color-ink-muted: var(--color-slate);
+  --color-success: var(--color-navy);
+  --color-warn: var(--color-coral-ink);
+  --color-focus: var(--color-harbor);
+
+  --font-sans:
+    'Lexend Variable', 'Lexend', 'Noto Sans', 'Noto Sans Arabic', 'Noto Sans Hebrew', system-ui,
+    sans-serif;
+
+  /* Type scale: major third (1.25) from 1rem. */
+  --text-step-1: 1.25rem;
+  --text-step-2: 1.5625rem;
+  --text-step-3: 1.953rem;
+  --text-step-4: 2.441rem;
+  --text-step-5: 3.052rem;
+
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+:root {
+  /* App header height. The landing hero fills the rest of the first screen. */
+  --header-h: 4.25rem;
 }
 
 @layer base {
   html {
     @apply bg-surface text-ink font-sans antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    line-height: 1.55;
+  }
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+    letter-spacing: -0.015em;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  ::selection {
+    background: var(--color-lime-wash);
+    color: var(--color-navy);
   }
   :focus-visible {
-    @apply outline-3 outline-offset-2 outline-focus;
+    outline: 3px solid var(--color-harbor);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+  /* On navy grounds the focus ring turns lime. */
+  .on-navy :focus-visible {
+    outline-color: var(--color-lime);
+  }
+  .katex {
+    font-size: 1.08em;
+  }
+}
+
+/* Buttons: pill-shaped, like the "Start here" chip on the banner. */
+@utility btn {
+  @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-full px-6 py-2.5 text-base font-medium whitespace-nowrap transition-colors duration-150 select-none disabled:cursor-not-allowed disabled:opacity-50;
+}
+@utility btn-primary {
+  @apply btn bg-navy text-cloud hover:bg-harbor;
+}
+/* The one lime button: the main call to action on a navy ground. */
+@utility btn-lime {
+  @apply btn bg-lime text-navy hover:bg-lime-wash;
+}
+@utility btn-secondary {
+  @apply btn border-2 border-navy/80 bg-transparent text-navy hover:bg-navy/5;
+}
+@utility btn-quiet {
+  @apply inline-flex min-h-11 items-center gap-2 rounded-md px-1 text-base font-medium text-slate underline decoration-mist decoration-2 underline-offset-4 hover:text-navy hover:decoration-navy;
+}
+
+/* Narrow reading column used by every step of the flow. */
+@utility flow {
+  @apply mx-auto flex w-full max-w-[40rem] flex-col gap-8 px-5 py-10 sm:py-14;
+}
+@utility page-title {
+  @apply text-step-3 leading-tight font-semibold text-navy sm:text-step-4;
+}
+@utility lead {
+  @apply text-step-1 leading-relaxed text-slate;
+}
+
+/* Text inputs share one look: a white field with a soft navy edge. */
+@utility field {
+  @apply block min-h-12 w-full min-w-0 rounded-xl border-2 border-mist bg-white px-4 py-3 text-lg text-navy transition-colors placeholder:text-slate/70 hover:border-slate/50 focus:border-navy focus:outline-none aria-invalid:border-coral-ink;
+}
+
+/* Small marker for the learner's next step: the found node as a navy disc with a lime centre. */
+@utility found-node {
+  @apply relative inline-block shrink-0 rounded-full bg-navy;
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 28%;
+    border-radius: 9999px;
+    background: var(--color-lime);
+  }
+}
+
+/* Landing hero: the trail draws itself once, then the found node lands. */
+.trail-draw {
+  stroke-dashoffset: var(--trail-len);
+  animation: trail-draw 520ms var(--ease-out-soft) forwards;
+}
+.trail-fade {
+  opacity: 0;
+  animation: trail-fade 420ms ease-out forwards;
+}
+.trail-found {
+  opacity: 0;
+  animation: trail-found 640ms var(--ease-out-soft) forwards;
+}
+@keyframes trail-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes trail-fade {
+  to {
+    opacity: 1;
+  }
+}
+@keyframes trail-found {
+  0% {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+  70% {
+    opacity: 1;
+    transform: scale(1.08);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* A new step of the flow slides in a little: it answers the learner's action. */
+.step-enter {
+  animation: step-enter 260ms var(--ease-out-soft);
+}
+@keyframes step-enter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .trail-draw {
+    stroke-dashoffset: 0;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0s !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }

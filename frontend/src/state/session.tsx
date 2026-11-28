@@ -43,6 +43,8 @@ export interface SessionState {
   translatedIds?: string[];
   /** True once the first diagnosis question was shown (`beginDiagnosis`). */
   diagnosisStarted?: boolean;
+  /** The problem the learner typed on the start screen, in their own words (this tab only). */
+  problemText?: string | null;
 }
 
 /** Translation prefetch still running before the diagnosis: `done` of `total` ids settled. */
@@ -63,6 +65,8 @@ export interface SessionApi {
   /** Marks the first question as shown: from now on the question set only changes with answers. */
   beginDiagnosis: () => void;
   setLanguages(think: string, cls: string): void;
+  /** Keeps the learner's own description of the problem (null clears it). */
+  setProblem(text: string | null): void;
   /** Resets the answers and creates the engine. */
   chooseEntry(entryId: string): void;
   /** Feeds the engine; sets `diagnosis` when it stops. Ignored if `ask` isn't the current ask. */
@@ -115,6 +119,7 @@ const stateSchema: z.ZodType<SessionState> = z.object({
   repairStep: z.number().int().min(0),
   translatedIds: z.array(z.string()).optional(),
   diagnosisStarted: z.boolean().optional(),
+  problemText: z.string().nullable().optional(),
 });
 
 function loadState(): SessionState {
@@ -187,6 +192,7 @@ function union(prev: readonly string[], more: readonly string[]): string[] {
 
 type Action =
   | { type: 'setLanguages'; think: string; cls: string }
+  | { type: 'setProblem'; text: string | null }
   | { type: 'chooseEntry'; entryId: string; diagnosis: Diagnosis | null; translatedIds: string[] }
   | { type: 'answer'; record: AnswerRecord; diagnosis: Diagnosis | null; translatedIds: string[] }
   | { type: 'setReflection'; value: string }
@@ -211,6 +217,8 @@ function reducer(s: SessionState, action: Action): SessionState {
       // Changing languages invalidates a run in progress.
       return { ...s, ...freshRun, thinkLang: action.think, classLang: action.cls };
     }
+    case 'setProblem':
+      return s.problemText === action.text ? s : { ...s, problemText: action.text };
     case 'chooseEntry':
       return {
         ...s,
@@ -311,6 +319,13 @@ export function SessionProvider({ children }: { children: ReactNode }) {
     [send],
   );
 
+  const setProblem = useCallback(
+    (text: string | null) => {
+      send({ type: 'setProblem', text });
+    },
+    [send],
+  );
+
   const chooseEntry = useCallback(
     (entryId: string) => {
       const { state: s, content: c } = latest.current;
@@ -378,6 +393,7 @@ export function SessionProvider({ children }: { children: ReactNode }) {
       preparing,
       beginDiagnosis,
       setLanguages,
+      setProblem,
       chooseEntry,
       answer,
       setReflection,
@@ -390,6 +406,7 @@ export function SessionProvider({ children }: { children: ReactNode }) {
       preparing,
       beginDiagnosis,
       setLanguages,
+      setProblem,
       chooseEntry,
       answer,
       setReflection,

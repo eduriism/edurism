@@ -3,10 +3,9 @@ import { localized, type ContentIndex } from '../content/load';
 import type { Entry, KeyTerm, LocalizedText, Question } from '../content/types';
 import type { Diagnosis } from '../engine/types';
 
-export const BTN_PRIMARY =
-  'inline-flex min-h-11 items-center justify-center rounded-lg bg-primary px-6 py-2 text-base font-semibold text-surface-raised hover:bg-primary-strong';
-export const BTN_SECONDARY =
-  'inline-flex min-h-11 items-center justify-center rounded-lg border-2 border-primary px-4 py-2 text-base font-semibold text-primary hover:bg-primary/10';
+/** Button styles (utilities defined in index.css). */
+export const BTN_PRIMARY = 'btn-primary';
+export const BTN_SECONDARY = 'btn-secondary';
 
 export type NextRoute = '/repair' | '/words' | '/retry';
 

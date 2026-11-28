@@ -50,7 +50,7 @@ export function RepairStep({
   return (
     <section aria-labelledby={`${id}-title`} className="flex flex-col gap-5">
       <header className="flex flex-col gap-1">
-        <p className="text-sm font-medium text-ink-muted">
+        <p className="text-sm font-medium text-slate">
           {t('repair.progress', { current: stepNumber, total })}
         </p>
         <h2
@@ -59,25 +59,27 @@ export function RepairStep({
           tabIndex={-1}
           lang={title?.lang}
           dir={title ? textDirection(title.lang) : undefined}
-          className="text-xl font-bold text-ink sm:text-2xl"
+          className="text-step-2 leading-snug font-semibold text-navy"
         >
           {title ? <MathText text={title.text} /> : null}
         </h2>
       </header>
 
       {example ? (
-        <div className="flex flex-col gap-2 rounded-xl border-s-4 border-primary bg-surface-raised p-4">
-          <h3 className="text-sm font-semibold uppercase tracking-wide text-ink-muted">
-            {t('repair.example')}
-          </h3>
-          <p lang={example.lang} dir={textDirection(example.lang)} className="text-lg text-ink">
+        <div className="flex flex-col gap-3 rounded-3xl bg-navy p-5 text-cloud sm:p-7">
+          <h3 className="text-sm font-medium text-navy-tint">{t('repair.example')}</h3>
+          <p
+            lang={example.lang}
+            dir={textDirection(example.lang)}
+            className="text-lg leading-relaxed text-cloud"
+          >
             <MathText text={example.text} />
           </p>
         </div>
       ) : null}
 
       <div className="flex flex-col gap-4">
-        <h3 className="text-lg font-semibold text-ink">{t('repair.yourTurn')}</h3>
+        <h3 className="text-step-1 font-semibold text-navy">{t('repair.yourTurn')}</h3>
         <ol className="flex flex-col gap-4">
           {exercises.map((q, i) => {
             const text = pickText(q.text, ...langs);
@@ -86,20 +88,23 @@ export function RepairStep({
               <li
                 key={q.id}
                 aria-labelledby={`${id}-ex-${i}`}
-                className="flex flex-col gap-3 rounded-xl border-2 border-line bg-surface-raised p-4"
+                className={`flex flex-col gap-3 rounded-2xl border-2 bg-white p-5 ${state === 'solved' ? 'border-navy' : 'border-mist'}`}
                 data-state={state}
               >
-                <p id={`${id}-ex-${i}`} className="text-sm font-medium text-ink-muted">
+                <p id={`${id}-ex-${i}`} className="text-sm font-medium text-slate">
                   {t('repair.exercise', { n: i + 1 })}
                 </p>
                 {text ? (
-                  <p lang={text.lang} dir={textDirection(text.lang)} className="text-lg text-ink">
+                  <p lang={text.lang} dir={textDirection(text.lang)} className="text-lg text-navy">
                     <MathText text={text.text} />
                   </p>
                 ) : null}
                 {state === 'solved' ? (
-                  <p role="status" className="text-base font-semibold text-success">
-                    <span aria-hidden="true">✓ </span>
+                  <p
+                    role="status"
+                    className="inline-flex items-center gap-2 text-base font-semibold text-navy"
+                  >
+                    <span aria-hidden="true" className="found-node size-5" />
                     {t('repair.correct')}
                   </p>
                 ) : (
@@ -113,7 +118,7 @@ export function RepairStep({
                         );
                       }}
                     />
-                    <p aria-live="polite" className="min-h-6 text-base text-warn">
+                    <p aria-live="polite" className="min-h-6 text-base text-coral-ink">
                       {state === 'notYet' ? t('repair.notYet') : null}
                     </p>
                   </>
@@ -125,11 +130,7 @@ export function RepairStep({
       </div>
 
       {allSolved ? (
-        <button
-          type="button"
-          onClick={onNext}
-          className="inline-flex min-h-11 items-center justify-center self-start rounded-lg bg-primary px-6 py-2 text-base font-semibold text-surface-raised hover:bg-primary-strong"
-        >
+        <button type="button" onClick={onNext} className="btn-primary self-start">
           {nextLabel}
         </button>
       ) : null}

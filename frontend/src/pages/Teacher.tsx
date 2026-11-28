@@ -5,7 +5,7 @@ import { useI18n } from '../i18n/useT';
 import { simulateClass } from '../teacher/simulateClass';
 import { conceptName } from './flow';
 
-const CARD = 'flex flex-col gap-1 rounded-xl border-2 border-line bg-surface-raised p-4';
+const CARD = 'flex flex-col gap-1 border-t-2 border-navy pt-4';
 
 /**
  * Teacher view (F7): a simulated class with sample data only. Everything is computed
@@ -36,23 +36,33 @@ export default function Teacher() {
   const heading = (
     <header className="flex flex-col gap-3">
       <div className="flex flex-wrap items-center gap-3">
-        <h1 id={`${ids}-title`} className="text-2xl font-bold text-ink sm:text-3xl">
+        <h1 id={`${ids}-title`} className="page-title">
           {t('teacher.title')}
         </h1>
-        <strong className="rounded-full border-2 border-warn bg-warn/10 px-3 py-1 text-sm font-bold text-warn uppercase">
+        <strong className="rounded-full bg-mist px-3 py-1 text-sm font-medium text-navy">
           {t('teacher.sampleBadge')}
         </strong>
       </div>
       {summary ? (
-        <p className="text-base text-ink" data-testid="sample-note">
+        <p className="text-base text-navy" data-testid="sample-note">
           {t('teacher.sampleNote', { count: summary.size })}
         </p>
       ) : null}
     </header>
   );
 
-  if (content.status === 'loading') return <p role="status">{t('content.loading')}</p>;
-  if (content.status === 'error') return <p role="alert">{t('content.error')}</p>;
+  if (content.status === 'loading')
+    return (
+      <div className="flow">
+        <p role="status">{t('content.loading')}</p>
+      </div>
+    );
+  if (content.status === 'error')
+    return (
+      <div className="flow">
+        <p role="alert">{t('content.error')}</p>
+      </div>
+    );
   if (!index || !summary) return <p role="status">{t('teacher.loading')}</p>;
 
   const total = summary.size;
@@ -61,47 +71,54 @@ export default function Teacher() {
   const first = summary.reteachOrder[0];
 
   return (
-    <section aria-labelledby={`${ids}-title`} className="flex flex-col gap-6">
+    <section
+      aria-labelledby={`${ids}-title`}
+      className="mx-auto flex w-full max-w-5xl flex-col gap-10 px-5 py-10 sm:py-14"
+    >
       {heading}
 
       <section aria-labelledby={`${ids}-glance`} className="flex flex-col gap-3">
-        <h2 id={`${ids}-glance`} className="text-lg font-semibold text-ink">
+        <h2 id={`${ids}-glance`} className="text-step-1 font-semibold text-navy">
           {t('teacher.summary.heading')}
         </h2>
-        <dl className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        <dl className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
           <div className={CARD} data-testid="reteach-first">
-            <dt className="text-sm font-semibold text-ink-muted">{t('teacher.reteach.label')}</dt>
+            <dt className="text-sm font-semibold text-slate">{t('teacher.reteach.label')}</dt>
             {first ? (
               <>
-                <dd className="text-xl font-bold text-ink">{name(first.conceptId)}</dd>
-                <dd className="text-sm text-ink">
+                <dd className="text-step-2 font-semibold text-navy">{name(first.conceptId)}</dd>
+                <dd className="text-sm text-navy">
                   {t('teacher.reteach.detail', { count: first.count, total })}
                 </dd>
               </>
             ) : (
-              <dd className="text-base text-ink">{t('teacher.reteach.none')}</dd>
+              <dd className="text-base text-navy">{t('teacher.reteach.none')}</dd>
             )}
           </div>
           <div className={CARD} data-testid="language-support">
-            <dt className="text-sm font-semibold text-ink-muted">{t('teacher.language.label')}</dt>
-            <dd className="text-xl font-bold text-ink">{percent(summary.languageBarrierShare)}</dd>
-            <dd className="text-sm text-ink">
+            <dt className="text-sm font-semibold text-slate">{t('teacher.language.label')}</dt>
+            <dd className="text-step-2 font-semibold text-navy">
+              {percent(summary.languageBarrierShare)}
+            </dd>
+            <dd className="text-sm text-navy">
               {t('teacher.language.detail', { count: summary.languageBarrierCount, total })}
             </dd>
           </div>
           <div className={CARD} data-testid="no-gap">
-            <dt className="text-sm font-semibold text-ink-muted">{t('teacher.noGap.label')}</dt>
-            <dd className="text-xl font-bold text-ink">{percent(summary.groups.none / total)}</dd>
-            <dd className="text-sm text-ink">
+            <dt className="text-sm font-semibold text-slate">{t('teacher.noGap.label')}</dt>
+            <dd className="text-step-2 font-semibold text-navy">
+              {percent(summary.groups.none / total)}
+            </dd>
+            <dd className="text-sm text-navy">
               {t('teacher.noGap.detail', { count: summary.groups.none, total })}
             </dd>
           </div>
           <div className={CARD} data-testid="unclear">
-            <dt className="text-sm font-semibold text-ink-muted">{t('teacher.unclear.label')}</dt>
-            <dd className="text-xl font-bold text-ink">
+            <dt className="text-sm font-semibold text-slate">{t('teacher.unclear.label')}</dt>
+            <dd className="text-step-2 font-semibold text-navy">
               {percent(summary.groups.unclear / total)}
             </dd>
-            <dd className="text-sm text-ink">
+            <dd className="text-sm text-navy">
               {t('teacher.unclear.detail', { count: summary.groups.unclear, total })}
             </dd>
           </div>
@@ -110,11 +127,11 @@ export default function Teacher() {
 
       {summary.reteachOrder.length > 0 ? (
         <section aria-labelledby={`${ids}-order`} className="flex flex-col gap-3">
-          <h2 id={`${ids}-order`} className="text-lg font-semibold text-ink">
+          <h2 id={`${ids}-order`} className="text-step-1 font-semibold text-navy">
             {t('teacher.order.heading')}
           </h2>
           <ol
-            className="list-decimal space-y-1 ps-6 text-base text-ink"
+            className="list-decimal space-y-1 ps-6 text-base text-navy"
             data-testid="reteach-order"
           >
             {summary.reteachOrder.map((c) => (
@@ -127,11 +144,11 @@ export default function Teacher() {
       ) : null}
 
       <section aria-labelledby={`${ids}-map`} className="flex flex-col gap-3">
-        <h2 id={`${ids}-map`} className="text-lg font-semibold text-ink">
+        <h2 id={`${ids}-map`} className="text-step-1 font-semibold text-navy">
           {t('teacher.map.heading')}
         </h2>
-        <p className="text-base text-ink">{t('teacher.map.intro')}</p>
-        <div className="rounded-xl border-2 border-line bg-surface-raised p-2 sm:p-4">
+        <p className="text-base text-navy">{t('teacher.map.intro')}</p>
+        <div className="rounded-3xl border-2 border-mist bg-white p-3 sm:p-5">
           <ClassHeatmap
             nodes={nodes}
             total={total}

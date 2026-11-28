@@ -44,11 +44,21 @@ export function Reflect() {
   const [choice, setChoice] = useState<string | null>(state.reflection);
   const [submitted, setSubmitted] = useState(false);
 
-  if (content.status === 'loading') return <p role="status">{t('content.loading')}</p>;
-  if (content.status === 'error') return <p role="alert">{t('content.error')}</p>;
+  if (content.status === 'loading')
+    return (
+      <div className="flow">
+        <p role="status">{t('content.loading')}</p>
+      </div>
+    );
+  if (content.status === 'error')
+    return (
+      <div className="flow">
+        <p role="alert">{t('content.error')}</p>
+      </div>
+    );
 
   const entry = state.entryId ? content.index.entries.get(state.entryId) : undefined;
-  if (!entry) return <Navigate to="/" replace />;
+  if (!entry) return <Navigate to="/start" replace />;
 
   const thinkLang = state.thinkLang ?? state.classLang;
   const concepts = reflectionOptions(content.index, entry.concept);
@@ -72,13 +82,13 @@ export function Reflect() {
   }
 
   return (
-    <section aria-labelledby={`${ids}-title`} className="flex flex-col gap-6">
-      <form onSubmit={onSubmit} noValidate className="flex flex-col gap-6">
+    <section aria-labelledby={`${ids}-title`} className="flow step-enter">
+      <form onSubmit={onSubmit} noValidate className="flow step-enter">
         <fieldset className="flex flex-col gap-3" aria-describedby={`${ids}-intro`}>
-          <legend id={`${ids}-title`} className="mb-2 text-2xl font-bold text-ink sm:text-3xl">
+          <legend id={`${ids}-title`} className="page-title mb-3">
             <h1>{t('reflect.title')}</h1>
           </legend>
-          <p id={`${ids}-intro`} className="text-base text-ink-muted">
+          <p id={`${ids}-intro`} className="lead mb-3">
             {t('reflect.intro')}
           </p>
           {options.map((opt) => {
@@ -88,8 +98,8 @@ export function Reflect() {
               <label
                 key={opt.value}
                 htmlFor={inputId}
-                className={`flex min-h-11 cursor-pointer items-center gap-3 rounded-xl border-2 bg-surface-raised px-4 py-3 has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-focus ${
-                  checked ? 'border-primary' : 'border-line hover:border-primary/60'
+                className={`flex min-h-14 cursor-pointer items-center gap-4 rounded-2xl border-2 bg-white px-5 py-3 transition-colors has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-offset-3 has-[:focus-visible]:outline-harbor ${
+                  checked ? 'border-navy' : 'border-mist hover:border-slate/60'
                 }`}
               >
                 <input
@@ -101,12 +111,12 @@ export function Reflect() {
                   onChange={() => {
                     setChoice(opt.value);
                   }}
-                  className="h-5 w-5 shrink-0 accent-primary"
+                  className="size-5 shrink-0 accent-navy"
                 />
                 <span
                   lang={opt.label.lang}
                   dir={textDirection(opt.label.lang)}
-                  className="text-base text-ink"
+                  className="text-lg text-navy"
                 >
                   {opt.label.text}
                 </span>
@@ -114,16 +124,13 @@ export function Reflect() {
             );
           })}
           {submitted && choice === null ? (
-            <p role="alert" className="text-base text-warn">
+            <p role="alert" className="text-base text-coral-ink">
               {t('reflect.missing')}
             </p>
           ) : null}
         </fieldset>
 
-        <button
-          type="submit"
-          className="min-h-11 self-start rounded-lg bg-primary px-6 py-2 text-base font-semibold text-surface-raised hover:bg-primary-strong"
-        >
+        <button type="submit" className="btn-primary self-start">
           {t('reflect.continue')}
         </button>
       </form>

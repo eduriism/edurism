@@ -18,19 +18,19 @@ export function TermCard({ term, translation, translationLanguageName }: TermCar
   return (
     <article
       aria-labelledby={`${id}-term`}
-      className="flex flex-col gap-2 rounded-xl border-2 border-line bg-surface-raised p-4"
+      className="flex h-full flex-col gap-3 rounded-2xl border-2 border-mist bg-white p-5"
     >
       <h2
         id={`${id}-term`}
         lang={term.lang}
         dir={textDirection(term.lang)}
-        className="text-xl font-bold text-ink"
+        className="self-start bg-lime-wash px-1.5 text-step-2 font-semibold text-navy"
       >
         {term.text}
       </h2>
       {translation ? (
-        <p className="flex flex-wrap items-baseline gap-x-2 text-lg text-ink">
-          <span className="text-sm font-medium text-ink-muted">
+        <p className="flex flex-wrap items-baseline gap-x-2 text-lg text-navy">
+          <span className="text-sm font-medium text-slate">
             {t('words.translationIn', { language: translationLanguageName })}
           </span>
           <span
@@ -42,7 +42,7 @@ export function TermCard({ term, translation, translationLanguageName }: TermCar
           </span>
         </p>
       ) : null}
-      <p className="text-base text-ink-muted">
+      <p className="text-base leading-relaxed text-slate">
         {translation
           ? t('words.hint', { term: term.text, translation: translation.text })
           : t('words.hintNoTranslation')}
