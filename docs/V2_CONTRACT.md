@@ -64,7 +64,7 @@ Each entry = one sourced problem at the target standard (with a numeric answer) 
   `{"source": {...KG attribution...}, "topics": [{"entry_id","target","title_en","aliases_en":[...]}], "concepts": [{"id","code","name_en","statement","layer","prereqs":[ids],"source":{...}}], "edges_used": [[from_id,to_id], ...]}` plus `content/sources/README.md` (how it was extracted, exact counts).
 - Questions agent → `content/sources/questions.json`:
   `{"questions": [{"id","concept","text_en","answer","answer_type","key_terms":[{"id","text_en"}],"mistakes":[...optional],"source":{...}}], "entries": [{"id","concept","persona","class_language","text_en","answer","answer_type","key_terms":[...],"source":{...}}]}`.
-  Question id = `<concept id>_<n>` (n = 1..), lowercase snake_case.
+  Question id = `<concept id>_<n>` (n = 1..), lowercase snake_case. n need not be contiguous: pruned items keep their ids (e.g. `ccss_7_ee_a_1_2`, `_3` without `_1`), because cached translations and the frontend key on them.
 - Backend/content agent assembles `content/content.json` from both (plus translations), validates, and owns everything that reads content.
 
 ## 7. Ownership (one branch + worktree per builder; never edit another agent's files)

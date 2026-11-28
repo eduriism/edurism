@@ -145,7 +145,7 @@ An optional `source` object on concepts, questions and entries. Its shape:
 - **At least 2 questions per concept (pruning rule, no invented edges, ever).** A concept with fewer than 2 sourced questions is dropped **together with every ancestor that no longer reaches the topic target through kept concepts**. Edges are never rewired or added.
 - **No orphan concepts:** every concept lies on the route to some entry's target.
 - **Entries require `answer` + `answer_type`** in v2 (the retry is graded against them), plus `key_terms` where the text has subject words, and `source`.
-- **Question id** = `<concept id>_<n>` (n = 1, 2, …).
+- **Question id** = `<concept id>_<n>` (n = 1, 2, …). n need not be contiguous: pruned items keep their ids, since cached translations and the frontend key on them (`ccss_7_ee_a_1` has `_2` and `_3` only).
 - **`text` / `name` / `title`:** `en` is the source language, with `translation_status.en = "human"` (written by the source's authors). Everything a learner reads is translated by the pipeline: questions, entries (text and key terms), concept names and statements, topic titles (AI, status `machine`, labelled "auto-translated").
 - **`key_terms`** (0–3 per item): subject words that literally occur in the source text; `id` = the English word in snake_case.
 - **`mistakes`:** only when the source itself names a typical wrong answer; otherwise omitted.
