@@ -21,6 +21,8 @@ import statistics
 import sys
 import time
 from collections import Counter
+from collections.abc import Iterator
+from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
@@ -74,19 +76,38 @@ def _summary(rows: list[dict[str, Any]]) -> dict[str, Any]:
     }
 
 
-def run_benchmark(
-    content: dict[str, Any], n: int = 500, seed: int = 1, think_lang: str | None = None
-) -> dict[str, Any]:
-    rng = mulberry32(seed)
-    closures = prereq_closures(content)
-    entries = content["entries"]
-    setups = []
-    for entry in entries:
+@dataclass(frozen=True)
+class LearnerCase:
+    """One simulated learner of the benchmark (the same draws for the engine and the LLM)."""
+
+    index: int
+    entry_id: str
+    think_lang: str
+    class_lang: str
+    root: str
+    lang_barrier: bool
+    seed: int
+
+
+EntrySetup = tuple[dict[str, Any], str, list[str]]
+
+
+def entry_setups(content: dict[str, Any], think_lang: str | None = None) -> list[EntrySetup]:
+    """``(entry, think language, roots = C + "none")`` per entry, in content order."""
+    setups: list[EntrySetup] = []
+    for entry in content["entries"]:
         think = think_lang or default_think_lang(entry)
         probe = Engine(content, entry["id"], think, entry["class_language"], 0)
         setups.append((entry, think, [*probe.concepts, NONE_ROOT]))
+    return setups
 
-    rows: list[dict[str, Any]] = []
+
+def sample_learners(
+    content: dict[str, Any], n: int, seed: int = 1, think_lang: str | None = None
+) -> Iterator[LearnerCase]:
+    """The benchmark's learners, in order (sampling rules in the module docstring)."""
+    rng = mulberry32(seed)
+    setups = entry_setups(content, think_lang)
     for k in range(n):
         entry, think, roots = setups[k % len(setups)]
         cls = entry["class_language"]
@@ -95,23 +116,43 @@ def run_benchmark(
         if think == cls:
             barrier = False
         eseed = math.floor(rng() * 2**31)
-        eng = Engine(content, entry["id"], think, cls, eseed)
-        learner = SimulatedLearner(content, root, barrier, eseed, closures=closures)
-        while (ask := eng.next()) is not None:
-            eng.answer(ask, learner.answer(ask))
-        res = eng.result()
-        got_root = res.root if res.root is not None else NONE_ROOT
-        rows.append(
-            {
-                "entry_id": entry["id"],
-                "root_ok": got_root == root,
-                "lang_ok": res.language_barrier == barrier,
-                "both_ok": got_root == root and res.language_barrier == barrier,
-                "questions_asked": res.questions_asked,
-                "outcome": res.outcome,
-                "confident": res.confidence >= STOP_CONFIDENCE,
-            }
-        )
+        yield LearnerCase(k, entry["id"], think, cls, root, barrier, eseed)
+
+
+def score_engine(
+    content: dict[str, Any],
+    case: LearnerCase,
+    closures: dict[str, frozenset[str]] | None = None,
+) -> dict[str, Any]:
+    """Run our engine on one learner and score it against the learner's true hypothesis."""
+    eng = Engine(content, case.entry_id, case.think_lang, case.class_lang, case.seed)
+    learner = SimulatedLearner(content, case.root, case.lang_barrier, case.seed, closures=closures)
+    while (ask := eng.next()) is not None:
+        eng.answer(ask, learner.answer(ask))
+    res = eng.result()
+    got_root = res.root if res.root is not None else NONE_ROOT
+    return {
+        "entry_id": case.entry_id,
+        "root_ok": got_root == case.root,
+        "lang_ok": res.language_barrier == case.lang_barrier,
+        "both_ok": got_root == case.root and res.language_barrier == case.lang_barrier,
+        "questions_asked": res.questions_asked,
+        "outcome": res.outcome,
+        "confident": res.confidence >= STOP_CONFIDENCE,
+        "root": got_root,
+        "language_barrier": res.language_barrier,
+    }
+
+
+def run_benchmark(
+    content: dict[str, Any], n: int = 500, seed: int = 1, think_lang: str | None = None
+) -> dict[str, Any]:
+    closures = prereq_closures(content)
+    setups = entry_setups(content, think_lang)
+    rows = [
+        score_engine(content, case, closures)
+        for case in sample_learners(content, n, seed, think_lang)
+    ]
 
     return {
         "params": {

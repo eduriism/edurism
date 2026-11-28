@@ -20,7 +20,6 @@ from __future__ import annotations
 
 import argparse
 import json
-import re
 import sys
 from collections import Counter
 from fractions import Fraction
@@ -29,10 +28,9 @@ from typing import Any
 
 from jsonschema import Draft202012Validator
 
+from app.text_checks import math_segments, numbers_in
 from pipeline.answer import normalize, parse_answer
 
-_NUMBER = re.compile(r"(?<![0-9])[0-9]+(?:[.,][0-9]+)?")
-_MATH = re.compile(r"\$([^$]*)\$")
 _KIND = {"concepts": "concept", "questions": "question", "entries": "entry", "repairs": "repair"}
 
 
@@ -78,18 +76,6 @@ def _describe_path(data: Any, path: list) -> str:
 
 
 # --------------------------------------------------------------------------- text helpers
-
-
-def math_segments(text: str) -> list[str] | None:
-    """Return the $...$ segments (whitespace-normalised), or None if the $ are unbalanced."""
-    stripped = text.replace("\\$", "")
-    if stripped.count("$") % 2:
-        return None
-    return [" ".join(m.split()) for m in _MATH.findall(stripped)]
-
-
-def numbers_in(text: str) -> Counter:
-    return Counter(Fraction(n.replace(",", ".")) for n in _NUMBER.findall(text))
 
 
 def _fmt(counter: Counter) -> str:

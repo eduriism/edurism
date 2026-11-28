@@ -35,16 +35,33 @@ export interface SessionState {
   reflection: string | null; // concept id or 'not_sure'
   repairStep: number;
   /**
-   * Question/entry ids with a cached machine translation in the think language (F8).
-   * Only updated before the first answer, so replaying the answers stays deterministic.
+   * Question/entry ids with a cached machine translation in the think language (F8). The engine
+   * may ask these in the think language. Before the first question is shown it grows as each
+   * translation arrives; after that it only grows together with an answer (see `answer`), so the
+   * question on screen never changes and the recorded answers always replay.
    */
   translatedIds?: string[];
+  /** True once the first diagnosis question was shown (`beginDiagnosis`). */
+  diagnosisStarted?: boolean;
+}
+
+/** Translation prefetch still running before the diagnosis: `done` of `total` ids settled. */
+export interface PrepareProgress {
+  done: number;
+  total: number;
 }
 
 export interface SessionApi {
   state: SessionState;
   /** engine.next(); null when the engine stopped (or content/entry isn't ready yet). */
   currentAsk: Ask | null;
+  /**
+   * Non-null while think-language translations are still on their way and no diagnosis question
+   * was shown yet. The diagnosis page may wait for them for a few seconds (never longer).
+   */
+  preparing: PrepareProgress | null;
+  /** Marks the first question as shown: from now on the question set only changes with answers. */
+  beginDiagnosis: () => void;
   setLanguages(think: string, cls: string): void;
   /** Resets the answers and creates the engine. */
   chooseEntry(entryId: string): void;
@@ -97,6 +114,7 @@ const stateSchema: z.ZodType<SessionState> = z.object({
   reflection: z.string().nullable(),
   repairStep: z.number().int().min(0),
   translatedIds: z.array(z.string()).optional(),
+  diagnosisStarted: z.boolean().optional(),
 });
 
 function loadState(): SessionState {
@@ -146,15 +164,35 @@ function buildEngine(content: Content | null, s: SessionState, answers = s.answe
 
 const sameAsk = (a: Ask, b: Ask) => a.questionId === b.questionId && a.lang === b.lang;
 
+/** Once true, `translatedIds` only changes together with an answer. */
+const questionShown = (s: SessionState) =>
+  s.diagnosisStarted === true || s.answers.length > 0 || s.diagnosis !== null;
+
+/** Ids to translate for this state that already have a translation in the cache (no network). */
+function cachedTranslatedIds(content: Content | null, s: SessionState): string[] {
+  if (content === null || !translator.enabled || s.thinkLang === null) return [];
+  const lang = s.thinkLang;
+  return idsToTranslate(content, s.entryId, lang, s.classLang).filter(
+    (id) => translator.cached(id, lang) !== null,
+  );
+}
+
+/** `prev` plus the ids of `more` that are not in it yet (never removes an id). */
+function union(prev: readonly string[], more: readonly string[]): string[] {
+  const seen = new Set(prev);
+  return [...prev, ...more.filter((id) => !seen.has(id))];
+}
+
 // --- reducer -----------------------------------------------------------------------
 
 type Action =
   | { type: 'setLanguages'; think: string; cls: string }
-  | { type: 'chooseEntry'; entryId: string; diagnosis: Diagnosis | null }
-  | { type: 'answer'; record: AnswerRecord; diagnosis: Diagnosis | null }
+  | { type: 'chooseEntry'; entryId: string; diagnosis: Diagnosis | null; translatedIds: string[] }
+  | { type: 'answer'; record: AnswerRecord; diagnosis: Diagnosis | null; translatedIds: string[] }
   | { type: 'setReflection'; value: string }
   | { type: 'advanceRepair' }
-  | { type: 'setTranslated'; ids: string[] }
+  | { type: 'addTranslated'; ids: string[] }
+  | { type: 'beginDiagnosis' }
   | { type: 'reset' };
 
 const freshRun = {
@@ -163,6 +201,7 @@ const freshRun = {
   reflection: null,
   repairStep: 0,
   translatedIds: [],
+  diagnosisStarted: false,
 } satisfies Partial<SessionState>;
 
 function reducer(s: SessionState, action: Action): SessionState {
@@ -173,20 +212,34 @@ function reducer(s: SessionState, action: Action): SessionState {
       return { ...s, ...freshRun, thinkLang: action.think, classLang: action.cls };
     }
     case 'chooseEntry':
-      return { ...s, ...freshRun, entryId: action.entryId, diagnosis: action.diagnosis };
+      return {
+        ...s,
+        ...freshRun,
+        entryId: action.entryId,
+        diagnosis: action.diagnosis,
+        translatedIds: action.translatedIds,
+      };
     case 'answer':
-      return { ...s, answers: [...s.answers, action.record], diagnosis: action.diagnosis };
+      return {
+        ...s,
+        answers: [...s.answers, action.record],
+        diagnosis: action.diagnosis,
+        translatedIds: action.translatedIds,
+      };
     case 'setReflection':
       return { ...s, reflection: action.value };
     case 'advanceRepair':
       return { ...s, repairStep: s.repairStep + 1 };
-    case 'setTranslated': {
-      // Frozen once the diagnosis started: the engine's actions must not change mid-run.
-      if (s.answers.length > 0 || s.diagnosis !== null) return s;
+    case 'addTranslated': {
+      // Once a question is on screen, a new action could change the engine's pick under the
+      // learner (and drop their submit as stale). Later arrivals join with the next answer.
+      if (questionShown(s)) return s;
       const prev = s.translatedIds ?? [];
-      const same = action.ids.length === prev.length && action.ids.every((id, i) => prev[i] === id);
-      return same ? s : { ...s, translatedIds: action.ids };
+      const next = union(prev, action.ids);
+      return next.length === prev.length ? s : { ...s, translatedIds: next };
     }
+    case 'beginDiagnosis':
+      return s.diagnosisStarted === true ? s : { ...s, diagnosisStarted: true };
     case 'reset':
       return initialState();
   }
@@ -212,22 +265,34 @@ export function SessionProvider({ children }: { children: ReactNode }) {
   }, [state]);
 
   // F8: after onboarding, fetch machine translations for an unprepared think language
-  // (POST /translate, cached). Never once the diagnosis started; errors are quiet.
-  const started = state.answers.length > 0 || state.diagnosis !== null;
-  const noTranslations = (state.translatedIds ?? []).length === 0;
+  // (POST /translate, cached). Each one is added as soon as it arrives, not after the slowest.
+  // Never started once a diagnosis question was shown; errors are quiet (class language).
+  const shown = questionShown(state);
   const { entryId, thinkLang, classLang } = state;
+  // Bumped whenever a prefetched id settles (also on failure), so `preparing` is recomputed.
+  const [settledCount, bumpSettled] = useReducer((n: number) => n + 1, 0);
   useEffect(() => {
-    if (content === null || started || !translator.enabled || thinkLang === null) return;
+    if (content === null || shown || !translator.enabled || thinkLang === null) return;
     const ids = idsToTranslate(content, entryId, thinkLang, classLang);
     if (ids.length === 0) return;
     let cancelled = false;
-    void translator.prefetch(ids, thinkLang).then((done) => {
-      if (!cancelled) dispatch({ type: 'setTranslated', ids: done });
+    void translator.prefetch(ids, thinkLang, (id, t) => {
+      if (cancelled) return;
+      if (t !== null) dispatch({ type: 'addTranslated', ids: [id] });
+      bumpSettled();
     });
     return () => {
       cancelled = true;
     };
-  }, [content, entryId, thinkLang, classLang, started, noTranslations]);
+  }, [content, entryId, thinkLang, classLang, shown]);
+
+  const preparing = useMemo<PrepareProgress | null>(() => {
+    if (settledCount < 0 || content === null || shown) return null; // settledCount: see above
+    if (!translator.enabled || thinkLang === null) return null;
+    const ids = idsToTranslate(content, entryId, thinkLang, classLang);
+    const done = ids.filter((id) => translator.settled(id, thinkLang)).length;
+    return done < ids.length ? { done, total: ids.length } : null;
+  }, [content, shown, entryId, thinkLang, classLang, settledCount]);
 
   const engine = useMemo(() => buildEngine(content, state), [content, state]);
   const currentAsk = engine?.next() ?? null;
@@ -249,8 +314,15 @@ export function SessionProvider({ children }: { children: ReactNode }) {
   const chooseEntry = useCallback(
     (entryId: string) => {
       const { state: s, content: c } = latest.current;
-      const fresh = buildEngine(c, { ...s, entryId }, []);
-      send({ type: 'chooseEntry', entryId, diagnosis: fresh?.done() ? fresh.result() : null });
+      // Translations already in the cache (e.g. the same entry again) count from the start.
+      const translatedIds = cachedTranslatedIds(c, { ...s, entryId });
+      const fresh = buildEngine(c, { ...s, ...freshRun, entryId, translatedIds });
+      send({
+        type: 'chooseEntry',
+        entryId,
+        diagnosis: fresh?.done() ? fresh.result() : null,
+        translatedIds,
+      });
     },
     [send],
   );
@@ -261,11 +333,23 @@ export function SessionProvider({ children }: { children: ReactNode }) {
       const e = buildEngine(c, s);
       const expected = e?.next() ?? null;
       if (e === null || expected === null || !sameAsk(expected, ask)) return; // stale or double submit
-      e.answer(ask, correct);
+      const record: AnswerRecord = { ask: { ...ask }, raw, correct };
+      // Translations that arrived while this question was on screen join now, between two
+      // questions: only ever added, and only if every recorded answer still replays with them
+      // (otherwise the run keeps its set). Cache lookups only, no network.
+      const prev = s.translatedIds ?? [];
+      const merged = union(prev, cachedTranslatedIds(c, s));
+      const grown =
+        merged.length > prev.length
+          ? buildEngine(c, { ...s, translatedIds: merged, answers: [...s.answers, record] })
+          : null;
+      if (grown === null) e.answer(ask, correct);
+      const after = grown ?? e;
       send({
         type: 'answer',
-        record: { ask: { ...ask }, raw, correct },
-        diagnosis: e.done() ? e.result() : null,
+        record,
+        diagnosis: after.done() ? after.result() : null,
+        translatedIds: grown === null ? prev : merged,
       });
     },
     [send],
@@ -283,11 +367,16 @@ export function SessionProvider({ children }: { children: ReactNode }) {
   const reset = useCallback(() => {
     send({ type: 'reset' });
   }, [send]);
+  const beginDiagnosis = useCallback(() => {
+    send({ type: 'beginDiagnosis' });
+  }, [send]);
 
   const api = useMemo<SessionApi>(
     () => ({
       state,
       currentAsk,
+      preparing,
+      beginDiagnosis,
       setLanguages,
       chooseEntry,
       answer,
@@ -295,7 +384,18 @@ export function SessionProvider({ children }: { children: ReactNode }) {
       advanceRepair,
       reset,
     }),
-    [state, currentAsk, setLanguages, chooseEntry, answer, setReflection, advanceRepair, reset],
+    [
+      state,
+      currentAsk,
+      preparing,
+      beginDiagnosis,
+      setLanguages,
+      chooseEntry,
+      answer,
+      setReflection,
+      advanceRepair,
+      reset,
+    ],
   );
 
   return <SessionContext.Provider value={api}>{children}</SessionContext.Provider>;

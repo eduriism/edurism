@@ -8,7 +8,8 @@
 # Env: PYTHON=<interpreter with pip> overrides the auto-detected Python (any 3.x works in the
 #      no-Docker mode; pip is told to fetch 3.11 wheels).
 #
-# Output: infra/.build/api/      the Lambda code dir (app/ + app/_content/content.json [+ wheels])
+# Output: infra/.build/api/      the Lambda code dir (app/ + app/_content/content.json
+#                                + pipeline/{bedrock,common,schemas}.py + translate prompts [+ wheels])
 #         infra/.build/git_sha   the commit the package was built from (deploy.sh passes it as GitSha)
 #         infra/.build/mode      "wheels" or "container" (tells deploy.sh which template to deploy)
 #         infra/.aws-sam/build/  `sam build` output (container mode only)
@@ -26,7 +27,7 @@ USE_CONTAINER=0
 for arg in "$@"; do
   case "$arg" in
     --use-container) USE_CONTAINER=1 ;;
-    -h|--help) sed -n '2,19p' "$0"; exit 0 ;;
+    -h|--help) sed -n '2,20p' "$0"; exit 0 ;;
     *) die "unknown argument '$arg' (try --help)" ;;
   esac
 done
@@ -70,6 +71,15 @@ rm -rf "$STAGE_DIR"
 mkdir -p "$STAGE_DIR"
 printf '%s\n' "$GIT_SHA" > "$BUILD_DIR/git_sha"
 cp -R "$BACKEND_DIR/app" "$STAGE_DIR/app"
+# The live /translate (app/live_translator.py) reuses a few pipeline modules and the translation
+# prompts. Only these: the rest of pipeline/ needs jsonschema/sympy, which the Lambda doesn't have.
+mkdir -p "$STAGE_DIR/pipeline/prompts"
+for f in __init__.py bedrock.py common.py schemas.py; do
+  cp "$BACKEND_DIR/pipeline/$f" "$STAGE_DIR/pipeline/$f"
+done
+for f in translate_system.txt translate_user.txt; do
+  cp "$BACKEND_DIR/pipeline/prompts/$f" "$STAGE_DIR/pipeline/prompts/$f"
+done
 # Never ship caches or local env files.
 find "$STAGE_DIR" -type d -name '__pycache__' -prune -exec rm -rf {} +
 find "$STAGE_DIR" -type f \( -name '*.pyc' -o -name '.env' -o -name '.env.*' \) -delete

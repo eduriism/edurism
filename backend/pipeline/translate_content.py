@@ -29,16 +29,19 @@ from __future__ import annotations
 import argparse
 import json
 import logging
-import re
 import sys
-from collections import Counter
 from dataclasses import dataclass, field
-from fractions import Fraction
 from pathlib import Path
 from typing import Any
 
 from jsonschema import Draft202012Validator
 
+from app.text_checks import (  # noqa: F401  (re-exported: tests and callers use these names)
+    DECIMAL_COMMA_LANGS,
+    decimal_separator,
+    numbers_in_text,
+    translation_problems,
+)
 from pipeline import bedrock
 from pipeline.common import (
     DEFAULT_CONTENT,
@@ -57,7 +60,6 @@ from pipeline.common import (
     render,
     setup_logging,
     source_hash,
-    term_in_text,
     write_json,
     write_run_log,
 )
@@ -67,62 +69,12 @@ from pipeline.schemas import (
     TRANSLATE_TOOL_SCHEMA,
     TRANSLATION_SCHEMA,
 )
-from pipeline.validate import math_segments
-from pipeline.validate import numbers_in as validator_numbers_in
 
 log = logging.getLogger("pipeline.translate")
 
 SOURCE_LANG = "en"
 DEFAULT_LANGS = "de,tr,es"
 TRANSLATE_MAX_TOKENS = 2000
-
-# Languages that write decimals with a comma in running text (base subtag).
-DECIMAL_COMMA_LANGS = frozenset({
-    "az", "be", "bg", "bs", "ca", "cs", "da", "de", "el", "es", "et", "eu", "fi", "fr", "gl",
-    "hr", "hu", "id", "is", "it", "ka", "kk", "ky", "lt", "lv", "mk", "mn", "nb", "nl", "nn",
-    "no", "pl", "pt", "ro", "ru", "sk", "sl", "sq", "sr", "sv", "tr", "uk", "uz", "vi",
-})  # fmt: skip
-
-_MINUS = str.maketrans({"−": "-", "–": "-"})
-
-
-def decimal_separator(lang: str) -> str:
-    return "," if lang.split("-")[0].lower() in DECIMAL_COMMA_LANGS else "."
-
-
-def _number_pattern(sep: str) -> re.Pattern[str]:
-    # optional unary minus (not after a digit, letter, ')' '}' or ']'), then ASCII digits with an
-    # optional decimal part. Non-ASCII digits are not numbers, so they never match the source.
-    return re.compile(
-        r"(?P<sign>(?<![0-9A-Za-z)}\]])-)?(?<![0-9])(?P<int>[0-9]+)(?:"
-        + re.escape(sep)
-        + r"(?P<frac>[0-9]+))?"
-    )
-
-
-def numbers_in_text(text: str, lang: str) -> Counter:
-    """Multiset of the numbers in a text, read the way a reader of `lang` reads them.
-
-    Prose uses the language's decimal separator; inside $...$ LaTeX a dot (or {,}) is decimal.
-    "0,5" (de) and "0.5" (en) are both 1/2; "−3" and "-3" are both -3; $\\frac{1}{2}$ is 1 and 2.
-    """
-    s = text.replace("\\$", "").translate(_MINUS)
-    parts = s.split("$")
-    out: Counter = Counter()
-    for i, part in enumerate(parts):
-        if i % 2:  # inside $...$
-            part, sep = part.replace("{,}", "."), "."
-        else:
-            sep = decimal_separator(lang)
-        for m in _number_pattern(sep).finditer(part):
-            value = Fraction(m["int"] + ("." + m["frac"] if m["frac"] else ""))
-            out[-value if m["sign"] else value] += 1
-    return out
-
-
-def _fmt(counter: Counter) -> str:
-    return "[" + ", ".join(str(x) for x in sorted(counter.elements())) + "]"
-
 
 # ----------------------------------------------------------------------------- checks
 
@@ -151,40 +103,20 @@ def apply_glossary(translation: dict, glossary: dict[str, str]) -> dict:
 
 
 def check_translation(job: Job, lang: str, tr: dict, raw_terms: list[dict]) -> list[str]:
-    """Reasons to reject one translation (empty = accepted). `tr` is after apply_glossary."""
-    problems: list[str] = []
-    text = tr["text"]
-    src_math, math = math_segments(job.text), math_segments(text)
-    if math is None:
-        problems.append("unbalanced $ (inline math must be $...$)")
-    elif src_math is not None and Counter(math) != Counter(src_math):
-        missing = list((Counter(src_math) - Counter(math)).elements())
-        extra = list((Counter(math) - Counter(src_math)).elements())
-        problems.append(f"LaTeX differs from the source (missing {missing}, extra {extra})")
+    """Reasons to reject one translation (empty = accepted). `tr` is after apply_glossary.
 
-    src_numbers, numbers = numbers_in_text(job.text, SOURCE_LANG), numbers_in_text(text, lang)
-    if numbers != src_numbers:
-        problems.append(f"numbers {_fmt(numbers)} differ from the source {_fmt(src_numbers)}")
-    elif validator_numbers_in(text) != validator_numbers_in(job.text):
-        problems.append(
-            "numbers differ from the source under the content validator's rule "
-            "(use the language's decimal separator, no thousands separators)"
-        )
-
-    ids = [t["id"] for t in raw_terms]
-    if len(ids) != len(set(ids)):
-        problems.append("a key term id is listed twice")
-    if set(ids) != set(job.key_terms):
-        problems.append(
-            f"key term ids {sorted(set(ids))} differ from the source {sorted(job.key_terms)}"
-        )
-    for tid, word in tr["key_terms"].items():
-        if tid in job.key_terms and not term_in_text(word, text):
-            problems.append(f"key term {tid!r} ({word!r}) does not occur in the text")
-
-    if text == job.text and re.search(r"[A-Za-z]{3}", re.sub(r"\$[^$]*\$", "", text)):
-        problems.append("text was not translated")
-    return problems
+    The answer is not passed: the pipeline never lets the model write it (the record stores the
+    source answer), and the shared number check already rejects any added number.
+    """
+    return translation_problems(
+        job.text,
+        job.key_terms,
+        lang,
+        tr["text"],
+        [t["id"] for t in raw_terms],
+        tr["key_terms"],
+        source_lang=SOURCE_LANG,
+    )
 
 
 # ----------------------------------------------------------------------------- jobs

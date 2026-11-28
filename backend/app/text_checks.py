@@ -1,0 +1,176 @@
+"""Checks for translated text. Standard library only, so they run inside the Lambda.
+
+This is the one copy of these checks: the offline pipeline (`pipeline.validate`,
+`pipeline.common`, `pipeline.translate_content`) imports them from here, and the live
+`/translate` (app/live_translator.py) uses `translation_problems` directly. The shared cases in
+tests/fixtures/translation_check_cases.json run against both callers.
+"""
+
+from __future__ import annotations
+
+import re
+from collections import Counter
+from collections.abc import Mapping, Sequence
+from fractions import Fraction
+
+# Languages that write decimals with a comma in running text (base subtag).
+DECIMAL_COMMA_LANGS = frozenset({
+    "az", "be", "bg", "bs", "ca", "cs", "da", "de", "el", "es", "et", "eu", "fi", "fr", "gl",
+    "hr", "hu", "id", "is", "it", "ka", "kk", "ky", "lt", "lv", "mk", "mn", "nb", "nl", "nn",
+    "no", "pl", "pt", "ro", "ru", "sk", "sl", "sq", "sr", "sv", "tr", "uk", "uz", "vi",
+})  # fmt: skip
+
+# A translation longer than this many times the source (plus slack) has added content.
+MAX_LENGTH_RATIO = 3
+LENGTH_SLACK = 40
+
+_VALIDATOR_NUMBER = re.compile(r"(?<![0-9])[0-9]+(?:[.,][0-9]+)?")
+_MATH = re.compile(r"\$([^$]*)\$")
+_MINUS = str.maketrans({"−": "-", "–": "-"})
+_WORD = re.compile(r"\w+")
+_DIGITS = str.maketrans(
+    {
+        **{chr(0x0660 + i): str(i) for i in range(10)},  # Arabic-Indic ٠-٩
+        **{chr(0x06F0 + i): str(i) for i in range(10)},  # Extended Arabic-Indic (Persian/Urdu) ۰-۹
+        "٫": ".",  # Arabic decimal separator
+    }
+)
+
+
+def decimal_separator(lang: str) -> str:
+    return "," if lang.split("-")[0].lower() in DECIMAL_COMMA_LANGS else "."
+
+
+def math_segments(text: str) -> list[str] | None:
+    """Return the $...$ segments (whitespace-normalised), or None if the $ are unbalanced."""
+    stripped = text.replace("\\$", "")
+    if stripped.count("$") % 2:
+        return None
+    return [" ".join(m.split()) for m in _MATH.findall(stripped)]
+
+
+def numbers_in(text: str) -> Counter:
+    """The content validator's number rule: digits with an optional `.` or `,` decimal part."""
+    return Counter(Fraction(n.replace(",", ".")) for n in _VALIDATOR_NUMBER.findall(text))
+
+
+def _number_pattern(sep: str) -> re.Pattern[str]:
+    # optional unary minus (not after a digit, letter, ')' '}' or ']'), then ASCII digits with an
+    # optional decimal part. Non-ASCII digits are not numbers, so they never match the source.
+    return re.compile(
+        r"(?P<sign>(?<![0-9A-Za-z)}\]])-)?(?<![0-9])(?P<int>[0-9]+)(?:"
+        + re.escape(sep)
+        + r"(?P<frac>[0-9]+))?"
+    )
+
+
+def numbers_in_text(text: str, lang: str) -> Counter:
+    """Multiset of the numbers in a text, read the way a reader of `lang` reads them.
+
+    Prose uses the language's decimal separator; inside $...$ LaTeX a dot (or {,}) is decimal.
+    "0,5" (de) and "0.5" (en) are both 1/2; "−3" and "-3" are both -3; $\\frac{1}{2}$ is 1 and 2.
+    """
+    s = text.replace("\\$", "").translate(_MINUS)
+    parts = s.split("$")
+    out: Counter = Counter()
+    for i, part in enumerate(parts):
+        if i % 2:  # inside $...$
+            part, sep = part.replace("{,}", "."), "."
+        else:
+            sep = decimal_separator(lang)
+        for m in _number_pattern(sep).finditer(part):
+            value = Fraction(m["int"] + ("." + m["frac"] if m["frac"] else ""))
+            out[-value if m["sign"] else value] += 1
+    return out
+
+
+def term_in_text(term: str, text: str) -> bool:
+    """Lenient presence check: the term's stem (allowing inflection endings) appears in the text."""
+    t, s = term.casefold().strip(), text.casefold()
+    if not t:
+        return False
+    if t in s:
+        return True
+    stem = t[: max(4, len(t) - 3)]
+    if len(stem) >= 4 and stem in s:
+        return True
+    # Short single words inflect at the end (ro "arie" -> "aria", ti "ርዝመት" -> "ርዝመቱ"): accept a
+    # word of the text that shares all but the term's last letter (at least 3 letters).
+    if len(t) >= 4 and not any(ch.isspace() for ch in t):
+        head = t[:-1]
+        return any(word.startswith(head) for word in _WORD.findall(s))
+    return False
+
+
+def normalize_digits(text: str) -> str:
+    """Arabic-Indic and Persian digits (and the Arabic decimal separator) to ASCII.
+
+    Models sometimes write ۳ or ٣ despite the "digits 0-9" rule; the number checks then compare
+    the same values, and the stored text uses the same digits as the math and the answer input.
+    """
+    return text.translate(_DIGITS)
+
+
+def _fmt(counter: Counter) -> str:
+    return "[" + ", ".join(str(x) for x in sorted(counter.elements())) + "]"
+
+
+def _squash(text: str) -> str:
+    return "".join(text.translate(_MINUS).split()).casefold()
+
+
+def translation_problems(
+    source_text: str,
+    source_terms: Mapping[str, str],
+    lang: str,
+    text: str,
+    term_ids: Sequence[str],
+    terms: Mapping[str, str],
+    *,
+    source_lang: str = "en",
+    answer: str | None = None,
+) -> list[str]:
+    """Reasons to reject a translation of `source_text` into `lang` (empty list = accepted).
+
+    `source_terms`: key-term id -> source word. `term_ids`: the ids exactly as the model returned
+    them (duplicates matter). `terms`: id -> translated word. `answer`: the item's answer; it must
+    not appear in the translation unless it is already in the source.
+    """
+    problems: list[str] = []
+    src_math, math = math_segments(source_text), math_segments(text)
+    if math is None:
+        problems.append("unbalanced $ (inline math must be $...$)")
+    elif src_math is not None and Counter(math) != Counter(src_math):
+        missing = list((Counter(src_math) - Counter(math)).elements())
+        extra = list((Counter(math) - Counter(src_math)).elements())
+        problems.append(f"LaTeX differs from the source (missing {missing}, extra {extra})")
+
+    src_numbers, numbers = numbers_in_text(source_text, source_lang), numbers_in_text(text, lang)
+    if numbers != src_numbers:
+        problems.append(f"numbers {_fmt(numbers)} differ from the source {_fmt(src_numbers)}")
+    elif numbers_in(text) != numbers_in(source_text):
+        problems.append(
+            "numbers differ from the source under the content validator's rule "
+            "(use the language's decimal separator, no thousands separators)"
+        )
+
+    if len(term_ids) != len(set(term_ids)):
+        problems.append("a key term id is listed twice")
+    if set(term_ids) != set(source_terms):
+        problems.append(
+            f"key term ids {sorted(set(term_ids))} differ from the source {sorted(source_terms)}"
+        )
+    for tid, word in terms.items():
+        if tid in source_terms and not term_in_text(word, text):
+            problems.append(f"key term {tid!r} ({word!r}) does not occur in the text")
+
+    if text == source_text and re.search(r"[A-Za-z]{3}", re.sub(r"\$[^$]*\$", "", text)):
+        problems.append("text was not translated")
+
+    if answer is not None:
+        leaked = _squash(answer)
+        if len(leaked) >= 2 and leaked in _squash(text) and leaked not in _squash(source_text):
+            problems.append("the translation contains the answer, the source doesn't")
+    if len(text) > MAX_LENGTH_RATIO * len(source_text) + LENGTH_SLACK:
+        problems.append("translation is much longer than the source (added content?)")
+    return problems

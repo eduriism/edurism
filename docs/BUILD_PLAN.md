@@ -293,6 +293,12 @@ Errors: `400` bad lang code (must match `^[a-z]{2,3}(-[A-Za-z0-9]{2,8})*$`), `40
 
 ## 4. AWS: everything Aditya needs
 
+> **Update 2026-11-28 (account facts changed):** the event AWS account allows only **`eu-west-1`**, names must
+> start with `team14-`, and CloudFormation/SAM and Amplify are denied. So the API and the frontend are deployed by
+> a boto3 script, `python infra/deploy.py all`, and the frontend is hosted on **S3 + CloudFront** (4.6 Plan B).
+> Bedrock model: `eu.anthropic.claude-haiku-5-5`. Current steps: `docs/DEPLOY.md`; freeze steps: `docs/FREEZE.md`.
+> The text below is the original plan, kept as written.
+
 All in **`eu-central-1`**. Infra as code in `infra/template.yaml` (AWS SAM) so it can be rebuilt in minutes.
 
 ### 4.1 Access (first 20 minutes)

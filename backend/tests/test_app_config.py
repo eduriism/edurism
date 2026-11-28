@@ -21,7 +21,7 @@ def test_defaults(monkeypatch: pytest.MonkeyPatch) -> None:
     ]:
         monkeypatch.delenv(var, raising=False)
     s = make()
-    assert s.aws_region == "eu-central-1"
+    assert s.aws_region == "eu-west-1"
     assert s.bedrock_model_id == ""
     assert s.translations_table == ""
     assert s.cors_origins == ["http://localhost:5173"]

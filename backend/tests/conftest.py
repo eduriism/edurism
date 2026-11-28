@@ -28,8 +28,16 @@ def app_content() -> dict[str, Any]:
 
 @pytest.fixture
 def test_settings() -> Settings:
-    # _env_file=None: a developer's backend/.env must not change test results.
-    return Settings(_env_file=None, allowed_origins=ALLOWED_ORIGINS, git_sha="test-sha")
+    # _env_file=None: a developer's backend/.env must not change test results. The AI settings
+    # are pinned empty too, so TRANSLATIONS_TABLE / BEDROCK_MODEL_ID exported in a shell can't
+    # switch the API tests onto the live (AWS) translator.
+    return Settings(
+        _env_file=None,
+        allowed_origins=ALLOWED_ORIGINS,
+        git_sha="test-sha",
+        translations_table="",
+        bedrock_model_id="",
+    )
 
 
 @pytest.fixture

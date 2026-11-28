@@ -43,6 +43,9 @@ class TextItem:
     text: LocalizedText
     key_terms: tuple[KeyTerm, ...]
     translation_status: Mapping[str, str]
+    # The item's correct answer when content has one (questions always; entries optionally).
+    # Used by the live translator to reject translations that give the answer away.
+    answer: str | None = None
 
 
 class ContentStore:
@@ -83,6 +86,7 @@ def _text_item(kind: Literal["question", "entry"], item: Mapping[str, Any]) -> T
         text=item["text"],
         key_terms=tuple(KeyTerm(id=t["id"], text=t["text"]) for t in item.get("key_terms", [])),
         translation_status=item.get("translation_status", {}),
+        answer=item.get("answer"),
     )
 
 

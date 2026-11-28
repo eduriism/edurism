@@ -19,6 +19,8 @@ export interface TranslatorOptions {
   maxConcurrent?: number;
   /** Defaults to window.localStorage when available. */
   storage?: Storage | null;
+  /** Source tags per id (see `setSourceTags`). */
+  sourceTags?: ReadonlyMap<string, string>;
 }
 
 export interface Translator {
@@ -26,15 +28,35 @@ export interface Translator {
   cached(questionId: string, lang: string): Translation | null;
   /** Cached or fetched translation; null on any error or when translation is off. */
   translate(questionId: string, lang: string): Promise<Translation | null>;
-  /** Translates all ids; resolves to the ids that have a translation (cached or new). */
-  prefetch(questionIds: readonly string[], lang: string): Promise<string[]>;
+  /**
+   * Translates all ids; resolves to the ids that have a translation (cached or new).
+   * `onEach` is called once per id as soon as that id settles (translation or null), so the
+   * caller can use translations progressively instead of waiting for the slowest id.
+   */
+  prefetch(
+    questionIds: readonly string[],
+    lang: string,
+    onEach?: (questionId: string, translation: Translation | null) => void,
+  ): Promise<string[]>;
+  /**
+   * True when `translate` would answer without the network: cached, failed earlier in this
+   * page load, or translation is off / the language code is invalid. Synchronous.
+   */
+  settled(questionId: string, lang: string): boolean;
+  /**
+   * Short hash of each id's source text (from the content). It is part of the cache key, so a
+   * translation stored for an older version of the text is never shown after the content changed.
+   */
+  setSourceTags(tags: ReadonlyMap<string, string>): void;
   /** True when a base URL is configured. */
   readonly enabled: boolean;
 }
 
 export const TIMEOUT_MS = 8000;
 export const MAX_CONCURRENT = 4;
-const CACHE_PREFIX = 'edurism.translation.v1:';
+// v2: the key ends in the source tag. Old v1 keys are simply never read again.
+const CACHE_PREFIX = 'edurism.translation.v2:';
+const NO_TAG = '-';
 const LANG_RE = /^[a-z]{2,3}(-[A-Za-z0-9]{2,8})*$/;
 
 const responseSchema = z.object({
@@ -67,6 +89,7 @@ export function createTranslator(options: TranslatorOptions): Translator {
   const timeoutMs = options.timeoutMs ?? TIMEOUT_MS;
   const maxConcurrent = Math.max(1, options.maxConcurrent ?? MAX_CONCURRENT);
   const storage = options.storage === undefined ? defaultStorage() : options.storage;
+  let sourceTags: ReadonlyMap<string, string> = options.sourceTags ?? new Map();
 
   const memory = new Map<string, Translation>();
   const pending = new Map<string, Promise<Translation | null>>();
@@ -75,7 +98,8 @@ export function createTranslator(options: TranslatorOptions): Translator {
   let running = 0;
   const queue: (() => void)[] = [];
 
-  const keyOf = (id: string, lang: string) => `${CACHE_PREFIX}${lang}:${id}`;
+  const keyOf = (id: string, lang: string) =>
+    `${CACHE_PREFIX}${lang}:${id}:${sourceTags.get(id) ?? NO_TAG}`;
 
   function cached(questionId: string, lang: string): Translation | null {
     const key = keyOf(questionId, lang);
@@ -169,13 +193,37 @@ export function createTranslator(options: TranslatorOptions): Translator {
     return p;
   }
 
-  async function prefetch(questionIds: readonly string[], lang: string): Promise<string[]> {
+  async function prefetch(
+    questionIds: readonly string[],
+    lang: string,
+    onEach?: (questionId: string, translation: Translation | null) => void,
+  ): Promise<string[]> {
     const unique = [...new Set(questionIds)];
-    const results = await Promise.all(unique.map((id) => translate(id, lang)));
+    const results = await Promise.all(
+      unique.map((id) =>
+        translate(id, lang).then((t) => {
+          try {
+            onEach?.(id, t);
+          } catch {
+            // A failing callback must not stop the other ids.
+          }
+          return t;
+        }),
+      ),
+    );
     return unique.filter((_, i) => results[i] !== null);
   }
 
-  return { cached, translate, prefetch, enabled: baseUrl !== '' };
+  function settled(questionId: string, lang: string): boolean {
+    if (baseUrl === '' || !LANG_RE.test(lang)) return true;
+    return cached(questionId, lang) !== null || failed.has(keyOf(questionId, lang));
+  }
+
+  function setSourceTags(tags: ReadonlyMap<string, string>): void {
+    sourceTags = tags;
+  }
+
+  return { cached, translate, prefetch, settled, setSourceTags, enabled: baseUrl !== '' };
 }
 
 /** App-wide translator. Off (no network at all) when VITE_API_BASE_URL is unset. */
