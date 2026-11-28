@@ -1,0 +1,227 @@
+{
+  "_comment": "Shared cases for app.text_checks.translation_problems and pipeline.translate_content.check_translation (tests/test_translation_check_cases.py). `expect`: one fragment per problem, matched by substring; [] = accepted. The pipeline never passes the answer, so it is expected to report the same problems minus 'contains the answer'.",
+  "cases": [
+    {
+      "name": "de_ok_decimal_comma",
+      "source_text": "What is the slope of the line $f(x) = 2.5x + 1$ after 3 steps of 0.5?",
+      "source_terms": { "slope": "slope" },
+      "lang": "de",
+      "text": "Wie groß ist die Steigung der Geraden $f(x) = 2.5x + 1$ nach 3 Schritten von 0,5?",
+      "term_ids": ["slope"],
+      "terms": { "slope": "Steigung" },
+      "expect": []
+    },
+    {
+      "name": "de_decimal_dot_in_prose",
+      "source_text": "What is the slope of the line $f(x) = 2.5x + 1$ after 3 steps of 0.5?",
+      "source_terms": { "slope": "slope" },
+      "lang": "de",
+      "text": "Wie groß ist die Steigung der Geraden $f(x) = 2.5x + 1$ nach 3 Schritten von 0.5?",
+      "term_ids": ["slope"],
+      "terms": { "slope": "Steigung" },
+      "expect": ["numbers"]
+    },
+    {
+      "name": "de_changed_number",
+      "source_text": "What is the slope of the line $f(x) = 2.5x + 1$ after 3 steps of 0.5?",
+      "source_terms": { "slope": "slope" },
+      "lang": "de",
+      "text": "Wie groß ist die Steigung der Geraden $f(x) = 2.5x + 1$ nach 4 Schritten von 0,5?",
+      "term_ids": ["slope"],
+      "terms": { "slope": "Steigung" },
+      "expect": ["numbers"]
+    },
+    {
+      "name": "uk_ok_decimal_comma",
+      "source_text": "What is the slope of the line $f(x) = 2.5x + 1$ after 3 steps of 0.5?",
+      "source_terms": { "slope": "slope" },
+      "lang": "uk",
+      "text": "Який нахил прямої $f(x) = 2.5x + 1$ після 3 кроків по 0,5?",
+      "term_ids": ["slope"],
+      "terms": { "slope": "нахил" },
+      "expect": []
+    },
+    {
+      "name": "es_ok_decimal_comma",
+      "source_text": "What is the slope of the line $f(x) = 2.5x + 1$ after 3 steps of 0.5?",
+      "source_terms": { "slope": "slope" },
+      "lang": "es",
+      "text": "¿Cuál es la pendiente de la recta $f(x) = 2.5x + 1$ después de 3 pasos de 0,5?",
+      "term_ids": ["slope"],
+      "terms": { "slope": "pendiente" },
+      "expect": []
+    },
+    {
+      "name": "pt_BR_regional_tag_uses_base_separator",
+      "source_text": "What is the slope of the line $f(x) = 2.5x + 1$ after 3 steps of 0.5?",
+      "source_terms": { "slope": "slope" },
+      "lang": "pt-BR",
+      "text": "Qual é a inclinação da reta $f(x) = 2.5x + 1$ depois de 3 passos de 0,5?",
+      "term_ids": ["slope"],
+      "terms": { "slope": "inclinação" },
+      "expect": []
+    },
+    {
+      "name": "zh_ok_decimal_dot",
+      "source_text": "What is the slope of the line $f(x) = 2.5x + 1$ after 3 steps of 0.5?",
+      "source_terms": { "slope": "slope" },
+      "lang": "zh",
+      "text": "直线 $f(x) = 2.5x + 1$ 走 3 步、每步 0.5 后的斜率是多少？",
+      "term_ids": ["slope"],
+      "terms": { "slope": "斜率" },
+      "expect": []
+    },
+    {
+      "name": "ar_non_ascii_digit_is_not_the_number",
+      "source_text": "What is the slope of the line $f(x) = 2.5x + 1$ after 3 steps of 0.5?",
+      "source_terms": { "slope": "slope" },
+      "lang": "ar",
+      "text": "ما ميل المستقيم $f(x) = 2.5x + 1$ بعد ٣ خطوات من 0.5؟",
+      "term_ids": ["slope"],
+      "terms": { "slope": "ميل" },
+      "expect": ["numbers"]
+    },
+    {
+      "name": "unicode_minus_is_the_same_number",
+      "source_text": "The temperature is -3 degrees. It rises by 5 degrees. What is the temperature now?",
+      "source_terms": {},
+      "lang": "de",
+      "text": "Die Temperatur ist −3 Grad. Sie steigt um 5 Grad. Wie warm ist es jetzt?",
+      "term_ids": [],
+      "terms": {},
+      "expect": []
+    },
+    {
+      "name": "dropped_minus_sign",
+      "source_text": "The temperature is -3 degrees. It rises by 5 degrees. What is the temperature now?",
+      "source_terms": {},
+      "lang": "de",
+      "text": "Die Temperatur ist 3 Grad. Sie steigt um 5 Grad. Wie warm ist es jetzt?",
+      "term_ids": [],
+      "terms": {},
+      "expect": ["numbers"]
+    },
+    {
+      "name": "latex_reformatted",
+      "source_text": "Calculate $\\frac{1}{3} + \\frac{1}{4}$ using the denominator 12.",
+      "source_terms": { "denominator": "denominator" },
+      "lang": "de",
+      "text": "Berechne $\\dfrac{1}{3} + \\dfrac{1}{4}$ mit dem Nenner 12.",
+      "term_ids": ["denominator"],
+      "terms": { "denominator": "Nenner" },
+      "expect": ["LaTeX differs"]
+    },
+    {
+      "name": "latex_whitespace_is_ignored",
+      "source_text": "Calculate $\\frac{1}{3} + \\frac{1}{4}$ using the denominator 12.",
+      "source_terms": { "denominator": "denominator" },
+      "lang": "de",
+      "text": "Berechne $\\frac{1}{3}  +  \\frac{1}{4}$ mit dem Nenner 12.",
+      "term_ids": ["denominator"],
+      "terms": { "denominator": "Nenner" },
+      "expect": []
+    },
+    {
+      "name": "unbalanced_dollar",
+      "source_text": "Calculate $\\frac{1}{3} + \\frac{1}{4}$ using the denominator 12.",
+      "source_terms": { "denominator": "denominator" },
+      "lang": "de",
+      "text": "Berechne $\\frac{1}{3} + \\frac{1}{4} mit dem Nenner 12.",
+      "term_ids": ["denominator"],
+      "terms": { "denominator": "Nenner" },
+      "expect": ["unbalanced"]
+    },
+    {
+      "name": "missing_key_term_id",
+      "source_text": "Calculate $\\frac{1}{3} + \\frac{1}{4}$ using the denominator 12.",
+      "source_terms": { "denominator": "denominator" },
+      "lang": "de",
+      "text": "Berechne $\\frac{1}{3} + \\frac{1}{4}$ mit dem Nenner 12.",
+      "term_ids": [],
+      "terms": {},
+      "expect": ["key term ids"]
+    },
+    {
+      "name": "extra_key_term_id",
+      "source_text": "Calculate $\\frac{1}{3} + \\frac{1}{4}$ using the denominator 12.",
+      "source_terms": { "denominator": "denominator" },
+      "lang": "de",
+      "text": "Berechne $\\frac{1}{3} + \\frac{1}{4}$ mit dem Nenner 12.",
+      "term_ids": ["denominator", "numerator"],
+      "terms": { "denominator": "Nenner", "numerator": "Zähler" },
+      "expect": ["key term ids"]
+    },
+    {
+      "name": "duplicate_key_term_id",
+      "source_text": "Calculate $\\frac{1}{3} + \\frac{1}{4}$ using the denominator 12.",
+      "source_terms": { "denominator": "denominator" },
+      "lang": "de",
+      "text": "Berechne $\\frac{1}{3} + \\frac{1}{4}$ mit dem Nenner 12.",
+      "term_ids": ["denominator", "denominator"],
+      "terms": { "denominator": "Nenner" },
+      "expect": ["listed twice"]
+    },
+    {
+      "name": "key_term_not_in_text",
+      "source_text": "Calculate $\\frac{1}{3} + \\frac{1}{4}$ using the denominator 12.",
+      "source_terms": { "denominator": "denominator" },
+      "lang": "de",
+      "text": "Berechne $\\frac{1}{3} + \\frac{1}{4}$ mit dem Nenner 12.",
+      "term_ids": ["denominator"],
+      "terms": { "denominator": "Bruchstrich" },
+      "expect": ["does not occur in the text"]
+    },
+    {
+      "name": "key_term_inflected_is_found",
+      "source_text": "Calculate $\\frac{1}{3} + \\frac{1}{4}$ using the denominator 12.",
+      "source_terms": { "denominator": "denominator" },
+      "lang": "de",
+      "text": "Berechne $\\frac{1}{3} + \\frac{1}{4}$ mit Nennern wie 12.",
+      "term_ids": ["denominator"],
+      "terms": { "denominator": "Nenner" },
+      "expect": []
+    },
+    {
+      "name": "untranslated_text",
+      "source_text": "Fill in: $\\frac{1}{2} = \\frac{?}{12}$.",
+      "source_terms": {},
+      "lang": "de",
+      "text": "Fill in: $\\frac{1}{2} = \\frac{?}{12}$.",
+      "term_ids": [],
+      "terms": {},
+      "expect": ["not translated"]
+    },
+    {
+      "name": "answer_leak",
+      "source_text": "Calculate $\\frac{1}{3} + \\frac{1}{4}$ using the denominator 12.",
+      "source_terms": { "denominator": "denominator" },
+      "lang": "de",
+      "answer": "7/12",
+      "text": "Berechne $\\frac{1}{3} + \\frac{1}{4}$ mit dem Nenner 12. Ergebnis: 7/12.",
+      "term_ids": ["denominator"],
+      "terms": { "denominator": "Nenner" },
+      "expect": ["numbers", "contains the answer"]
+    },
+    {
+      "name": "answer_already_in_source_is_not_a_leak",
+      "source_text": "Calculate $\\frac{1}{3} + \\frac{1}{4}$ using the denominator 12.",
+      "source_terms": { "denominator": "denominator" },
+      "lang": "de",
+      "answer": "12",
+      "text": "Berechne $\\frac{1}{3} + \\frac{1}{4}$ mit dem Nenner 12.",
+      "term_ids": ["denominator"],
+      "terms": { "denominator": "Nenner" },
+      "expect": []
+    },
+    {
+      "name": "too_long_added_content",
+      "source_text": "Fill in: $\\frac{1}{2} = \\frac{?}{12}$.",
+      "source_terms": {},
+      "lang": "de",
+      "text": "Ergänze: $\\frac{1}{2} = \\frac{?}{12}$. Tipp: Überlege dir zuerst, womit du den Nenner multiplizieren musst, damit er gleich wird, und multipliziere dann den Zähler mit derselben Zahl. So bleibt der Bruch gleich groß.",
+      "term_ids": [],
+      "terms": {},
+      "expect": ["much longer"]
+    }
+  ]
+}
