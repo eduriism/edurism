@@ -112,7 +112,8 @@ over the file. What `deploy.py` reads:
 1. **Package.** Runs `infra/build.sh` (Linux wheels for CPython 3.11, `content/content.json` and the pipeline
    modules it stages into `infra/.build/api/`), then zips that directory reproducibly (sorted entries, fixed
    timestamps) and refuses if the zip is >= 50 MB (Lambda direct upload limit) or the code >= 250 MB unzipped.
-   Currently about 20 MB zipped, 41 MB unzipped.
+   Currently about 20 MB zipped, 33 MB unzipped. pip's Windows `.exe` launcher hashes are dropped from
+   `*.dist-info/RECORD` while zipping (build.sh deletes `bin/` anyway), so the zip is byte-identical across builds.
 2. **DynamoDB** `team14-edurism-translations`: partition key `pk` (S), on-demand. The translation cache;
    rebuildable.
 3. **Log group** `/aws/lambda/team14-edurism-api`, retention 7 days. No API access logs (they would store client
