@@ -392,3 +392,68 @@ def test_assembly_is_deterministic():
     a, _ = b2.assemble(copy.deepcopy(graph), copy.deepcopy(staged))
     b, _ = b2.assemble(graph, staged)
     assert a == b
+
+
+BS = chr(92)
+TABLE = (
+    "The table shows snacks. $"
+    + BS
+    + "begin{array}{l|c} & "
+    + BS
+    + "text{apple} "
+    + BS
+    + BS
+    + " "
+    + BS
+    + "text{class A} & 4 "
+    + BS
+    + "end{array}$ Find the probability."
+)
+
+
+def test_worded_labels_and_label_fixer():
+    assert b2.worded_labels(TABLE) == ["apple", "class A"]
+    job = b2._job("q_1", "handwritten", TABLE, {})
+    label_job = b2._job("labels:q_1", "labels", "apple" + chr(10) + "class A", {})
+    cache = {"de": {"labels:q_1": {"source_hash": label_job.hash, "key_terms": {},
+                                   "text": "Apfel" + chr(10) + "Klasse A"}}}  # fmt: skip
+    fix = b2.label_fixer(cache)
+    model = TABLE.replace("The table shows snacks.", "Die Tabelle.")
+    fixed = fix(job, "de", model)
+    assert BS + "text{Apfel}" in fixed and BS + "text{Klasse A}" in fixed and "& 4" in fixed
+    assert fix(job, "tr", model) == model  # no label translation cached for tr
+    cache["de"]["labels:q_1"]["text"] = "Apfel"  # line count differs: leave the text alone
+    assert fix(job, "de", model) == model
+
+
+def test_build_translates_table_labels(tmp_path):
+    graph, staged = staging()
+    staged["questions"][3]["text_en"] = TABLE
+    staged["questions"][3]["answer"] = "1/2"
+    args = write_staging(tmp_path, graph, staged)
+
+    def responder(request):
+        prompt = request["messages"][0]["content"][0]["text"]
+        if prompt.startswith("Translate these labels"):
+            langs, text, _ = _prompt_parts(prompt.replace("Labels:", "Search words:"))
+            out = [{"lang": lang, "text": text.replace("apple", lang + "-apple"),
+                    "key_terms": []} for lang in langs]  # fmt: skip
+            return {"translations": out}
+        return fake_model()(request)
+
+    client = StubBedrockClient(responder)
+    assert b2.main(args, client=client) == 0
+    content = json.loads((tmp_path / "content.json").read_text(encoding="utf-8"))
+    q = next(q for q in content["questions"] if q["id"] == "ccss_c_1")
+    assert BS + "text{de-apple}" in q["text"]["de"]
+    assert BS + "text{apple}" in q["text"]["en"]
+
+
+def test_reply_without_key_terms_gets_the_glossary_words():
+    from pipeline import translate_content as tc
+
+    job = b2._job("q_1", "handwritten", "Solve the equation x = 1.", {"equation": "equation"})
+    raw = {"lang": "de", "text": "Löse die Gleichung x = 1."}
+    filled = tc._fill_missing_terms(raw, job, {"equation": "Gleichung"})
+    assert filled["key_terms"] == [{"id": "equation", "text": "Gleichung"}]
+    assert tc._fill_missing_terms(raw, job, {}) is raw  # no glossary word: stays rejected

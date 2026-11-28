@@ -30,6 +30,7 @@ import argparse
 import json
 import logging
 import sys
+from collections.abc import Callable
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
@@ -80,6 +81,7 @@ PROMPT_FOR_KIND = {
     "name": "translate_name_user.txt",
     "statement": "translate_statement_user.txt",
     "aliases": "translate_aliases_user.txt",
+    "labels": "translate_labels_user.txt",
 }
 TRANSLATE_MAX_TOKENS = 4000
 
@@ -255,6 +257,17 @@ class RunState:
     rejects: list[dict] = field(default_factory=list)
     failures: list[dict] = field(default_factory=list)
     accepted: list[str] = field(default_factory=list)
+    # Optional repair of a model text before the checks, e.g. putting in table labels that were
+    # translated on their own (v2 build). Must not touch numbers or anything else.
+    fix_text: Callable[[Job, str, str], str] | None = None
+
+
+def _fill_missing_terms(raw: dict, job: Job, glossary: dict[str, str]) -> dict:
+    """A reply without `key_terms` gets the glossary words when every term has one (they are
+    checked against the text like any other term)."""
+    if "key_terms" in raw or not job.key_terms or not all(t in glossary for t in job.key_terms):
+        return raw
+    return {**raw, "key_terms": [{"id": t, "text": glossary[t]} for t in job.key_terms]}
 
 
 def translate_job(state: RunState, job: Job) -> dict[str, dict]:
@@ -302,12 +315,16 @@ def translate_job(state: RunState, job: Job) -> dict[str, dict]:
         feedback = {}
         for lang in list(pending):
             raw = by_lang.get(lang)
+            if raw is not None:
+                raw = _fill_missing_terms(raw, job, state.glossary.get(lang, {}))
             if raw is None:
                 problems = ["no translation returned for this language"]
             elif errs := list(_TRANSLATION_VALIDATOR.iter_errors(raw)):
                 problems = [f"schema: {e.message}" for e in errs[:3]]
             else:
                 tr = apply_glossary(raw, state.glossary.setdefault(lang, {}))
+                if state.fix_text is not None:
+                    tr["text"] = state.fix_text(job, lang, tr["text"])
                 problems = check_translation(job, lang, tr, raw["key_terms"])
             if problems:
                 feedback[lang] = problems

@@ -1,0 +1,8 @@
+Translate these labels from a table in a school maths question from {{source_name}} ({{source_lang}}) into: {{targets}}.
+
+There is one label per line (row and column headings). Translate each line into the target language, one per line, in the same order and with the same number of lines. Keep every number. Plain text only: no numbering, no bullets, no LaTeX, no explanations.
+
+Labels:
+{{text}}
+{{feedback}}
+Submit the translations with the {{tool_name}} tool. The text of each translation is the translated lines. Return an empty key_terms list for each language.

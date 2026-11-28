@@ -307,6 +307,24 @@
       "expect": [
         "numbers"
       ]
+    },
+    {
+      "name": "de_bad_table_labels_left_in_english",
+      "source_text": "The table shows the snack choices. $\\begin{array}{l|cc} & \\text{apple} & \\text{peach} \\\\ \\hline \\text{class A} & 4 & 6 \\end{array}$ What is the probability of an apple?",
+      "source_terms": {
+        "probability": "probability"
+      },
+      "lang": "de",
+      "text": "Die Tabelle zeigt die Snacks. $\\begin{array}{l|cc} & \\text{apple} & \\text{peach} \\\\ \\hline \\text{class A} & 4 & 6 \\end{array}$ Wie groß ist die Wahrscheinlichkeit für einen Apfel?",
+      "term_ids": [
+        "probability"
+      ],
+      "terms": {
+        "probability": "Wahrscheinlichkeit"
+      },
+      "expect": [
+        "labels were not translated"
+      ]
     }
   ]
 }

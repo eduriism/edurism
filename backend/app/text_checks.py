@@ -27,6 +27,8 @@ LENGTH_SLACK = 40
 _VALIDATOR_NUMBER = re.compile(r"(?<![0-9])[0-9]+(?:[.,][0-9]+)?")
 _MATH = re.compile(r"\$([^$]*)\$")
 _TEXT_LABEL = re.compile(r"(\\text\s*)\{[^{}]*\}")
+_LABEL = re.compile(r"\\text\s*\{([^{}]*)\}")
+_LABEL_WORD = re.compile(r"[A-Za-z]{3}")
 _MINUS = str.maketrans({"−": "-", "–": "-"})
 _WORD = re.compile(r"\w+")
 _DIGITS = str.maketrans(
@@ -61,13 +63,21 @@ def math_segments(text: str, *, mask_labels: bool = True) -> list[str] | None:
     return [mask_text_labels(s) for s in segments] if mask_labels else segments
 
 
+def text_labels(text: str) -> list[str]:
+    r"""The contents of the \text{...} labels inside $...$, in order."""
+    stripped = text.replace("\\$", "")
+    return [m.group(1).strip() for seg in _MATH.findall(stripped) for m in _LABEL.finditer(seg)]
+
+
 def prompt_notes(source_text: str) -> str:
     """Extra prompt rules for what a text contains (sent in the prompt's feedback slot)."""
     notes = []
     if _TEXT_LABEL.search(source_text):
         notes.append(
-            "Inside $...$, translate the words inside each \\text{...} label (for example table "
-            "headings); keep everything else in $...$ exactly as it is, character for character."
+            "Exception to the $...$ rule: the words inside each \\text{...} label are part of "
+            "the question (for example table headings like \\text{warmed up}) and MUST be "
+            "translated, e.g. \\text{warmed up} -> \\text{aufgewärmt} in German. Keep everything "
+            "else in $...$ exactly as it is, character for character, including the numbers."
         )
     if "\\$" in source_text:
         notes.append(
@@ -173,6 +183,15 @@ def translation_problems(
         missing = list((Counter(src_math) - Counter(math)).elements())
         extra = list((Counter(math) - Counter(src_math)).elements())
         problems.append(f"LaTeX differs from the source (missing {missing}, extra {extra})")
+    elif lang.split("-")[0] != source_lang.split("-")[0]:
+        # labels with words (e.g. table headings) must be translated: reject when all of them
+        # were copied unchanged
+        worded = [w for w in text_labels(source_text) if _LABEL_WORD.search(w)]
+        if worded and all(w in text_labels(text) for w in worded):
+            problems.append(
+                "the words inside the \\text{...} labels were not translated (translate those "
+                "words; keep the rest of $...$ unchanged)"
+            )
 
     src_numbers, numbers = numbers_in_text(source_text, source_lang), numbers_in_text(text, lang)
     if numbers != src_numbers:

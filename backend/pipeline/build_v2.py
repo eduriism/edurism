@@ -38,12 +38,14 @@ from __future__ import annotations
 import argparse
 import copy
 import os
+import re
 import sys
 from collections.abc import Callable
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
 
+from app.text_checks import text_labels
 from pipeline import bedrock
 from pipeline import translate_content as tc
 from pipeline.common import (
@@ -74,6 +76,7 @@ DEFAULT_REGION = "eu-west-1"
 DEFAULT_PROFILE = "edurism"
 # Translation cache keys besides question/entry ids: <prefix><concept id or entry id>.
 NAME, STATEMENT, TITLE, ALIASES = "name:", "statement:", "topic:", "aliases:"
+LABELS = "labels:"  # the worded \text{...} labels of a question/entry (tables)
 
 
 class BuildError(ValueError):
@@ -337,6 +340,9 @@ def _job(item_id: str, kind: str, text: str, terms: dict[str, str], answer: str 
 def item_jobs(content: dict) -> list[tc.Job]:
     """Every translation job of the content (langs not filled in)."""
     jobs = []
+    for item in [*content["questions"], *content["entries"]]:
+        if labels := worded_labels(item["text"][SOURCE_LANG]):
+            jobs.append(_job(LABELS + item["id"], "labels", "\n".join(labels), {}))
     for kind, items in (("handwritten", content["questions"]), ("entry", content["entries"])):
         for item in items:
             terms = {t["id"]: t["text"][SOURCE_LANG] for t in item.get("key_terms", [])}
@@ -350,6 +356,39 @@ def item_jobs(content: dict) -> list[tc.Job]:
         if aliases:
             jobs.append(_job(ALIASES + t["entry_id"], "aliases", aliases, {}))
     return jobs
+
+
+def worded_labels(text: str) -> list[str]:
+    """Distinct table labels with words (e.g. "warmed up"), which a translation must translate."""
+    return list(dict.fromkeys(w for w in text_labels(text) if re.search("[A-Za-z]{3}", w)))
+
+
+def label_fixer(cache: dict[str, dict[str, dict]]) -> Callable[[tc.Job, str, str], str]:
+    """Puts separately translated table labels into a model text that kept them in English.
+
+    Models often copy $...$ verbatim, labels included. The labels are translated as their own
+    job first (one per line); here each still-English label is swapped for its translation.
+    Only the label words change: numbers and the rest of the LaTeX are untouched (and checked).
+    """
+
+    def fix(job: tc.Job, lang: str, text: str) -> str:
+        if job.kind not in ("handwritten", "entry"):
+            return text
+        labels = worded_labels(job.text)
+        rec = cache.get(lang, {}).get(LABELS + job.item_id)
+        label_job = _job(LABELS + job.item_id, "labels", "\n".join(labels), {})
+        if not labels or not usable(rec, label_job):
+            return text
+        lines = [x.strip().lstrip("-*• ").strip() for x in rec["text"].splitlines()]
+        lines = [x for x in lines if x]
+        if len(lines) != len(labels) or any(set(x) & set("{}$\\") for x in lines):
+            return text
+        for en, tr in zip(labels, lines, strict=True):
+            pattern = re.compile(r"\\text\s*\{\s*" + re.escape(en) + r"\s*\}")
+            text = pattern.sub(lambda m, tr=tr: "\\text{" + tr + "}", text)
+        return text
+
+    return fix
 
 
 def usable(record: dict | None, job: tc.Job) -> bool:
@@ -453,7 +492,12 @@ def translate(
             for tid, word in rec.get("key_terms", {}).items():
                 glossary[lang].setdefault(tid, word)
     state = tc.RunState(
-        glossary=glossary, translations=cache, client=client, model_id=model_id, region=region
+        glossary=glossary,
+        translations=cache,
+        client=client,
+        model_id=model_id,
+        region=region,
+        fix_text=label_fixer(cache),
     )
     for job in jobs:
         done = tc.translate_job(state, job)
