@@ -112,12 +112,12 @@ describe('screens part 2', () => {
     expect(screen.getByTestId('path')).toHaveTextContent('/retry');
 
     submitAnswer('1');
-    expect(screen.getByText(/Not yet, and that's okay/)).toBeInTheDocument();
+    expect(screen.getByText(/Not yet. Try once more/)).toBeInTheDocument();
     expect(screen.queryByText(/behind/)).toBeNull();
     submitAnswer('0,25');
     expect(screen.getByRole('heading', { name: 'You solved it!' })).toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: 'Start over' }));
-    expect(screen.getByTestId('path')).toHaveTextContent(/^\/$/);
+    expect(screen.getByTestId('path')).toHaveTextContent(/^\/start$/);
     expect(JSON.parse(window.sessionStorage.getItem('edurism.session.v1') ?? '{}')).toMatchObject({
       entryId: null,
       diagnosis: null,
@@ -129,7 +129,7 @@ describe('screens part 2', () => {
     renderAt('/result');
 
     expect(await screen.findByTestId('result-summary')).toHaveTextContent(
-      "It's not the math. It's the language.",
+      'The language got in the way.',
     );
     fireEvent.click(screen.getByRole('link', { name: 'See the words' }));
     expect(screen.getByTestId('path')).toHaveTextContent('/words');

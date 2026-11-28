@@ -402,7 +402,7 @@ export function LanguagePicker({
         }}
         onBlur={closeAndRestore}
         onKeyDown={onKeyDown}
-        className="mt-2 block min-h-11 w-full rounded-lg border-2 border-ink-muted bg-surface-raised px-3 py-2 text-base text-ink focus:border-primary"
+        className="field mt-2 text-base"
       />
       <div
         ref={listRef}
@@ -410,7 +410,7 @@ export function LanguagePicker({
         role="listbox"
         aria-label={label}
         hidden={!open}
-        className="absolute z-20 mt-1 max-h-72 w-full overflow-auto rounded-lg border-2 border-line bg-surface-raised py-1 shadow-lg"
+        className="absolute z-20 mt-2 max-h-72 w-full overflow-auto rounded-xl border-2 border-navy bg-white py-1 shadow-[0_12px_32px_-12px_rgba(16,44,64,0.35)]"
       >
         {filtered.map((opt, i) => (
           // The keyboard stays in the input (aria-activedescendant), so options only take
@@ -433,9 +433,7 @@ export function LanguagePicker({
               setActive(i);
             }}
             className={`flex min-h-11 cursor-pointer items-center justify-between gap-3 px-3 py-2 text-base text-ink ${
-              i === active
-                ? 'bg-primary/15 outline outline-2 -outline-offset-2 outline-primary'
-                : ''
+              i === active ? 'bg-lime-wash' : ''
             }`}
           >
             <span className="flex flex-wrap items-baseline gap-x-2">

@@ -23,16 +23,26 @@ export function Repair() {
   const navigate = useNavigate();
   const ids = useId();
 
-  if (content.status === 'loading') return <p role="status">{t('content.loading')}</p>;
-  if (content.status === 'error') return <p role="alert">{t('content.error')}</p>;
+  if (content.status === 'loading')
+    return (
+      <div className="flow">
+        <p role="status">{t('content.loading')}</p>
+      </div>
+    );
+  if (content.status === 'error')
+    return (
+      <div className="flow">
+        <p role="alert">{t('content.error')}</p>
+      </div>
+    );
 
   const { index } = content;
   const d = state.diagnosis;
   if (!d) {
     return (
-      <section className="flex flex-col gap-4">
+      <section className="flow">
         <p>{t('result.noDiagnosis')}</p>
-        <Link to="/" className={`${BTN_PRIMARY} self-start`}>
+        <Link to="/start" className={`${BTN_PRIMARY} self-start`}>
           {t('result.startLink')}
         </Link>
       </section>
@@ -48,11 +58,11 @@ export function Repair() {
 
   const header = (
     <header className="flex flex-col gap-3">
-      <h1 id={`${ids}-title`} className="text-2xl font-bold text-ink sm:text-3xl">
+      <h1 id={`${ids}-title`} className="page-title">
         {t('repair.title', { concept: rootName })}
       </h1>
       {showLanguageNote ? (
-        <p className="flex flex-wrap items-center gap-3 rounded-xl bg-primary/10 p-4 text-base text-ink">
+        <p className="flex flex-wrap items-center gap-4 rounded-2xl border-s-4 border-coral bg-white p-4 text-base text-navy">
           <span>{t('repair.languageNote', { language: languageName(lang, uiLang) })}</span>
           <Link to="/words" className={BTN_SECONDARY}>
             {t('repair.wordsLink')}
@@ -64,7 +74,7 @@ export function Repair() {
 
   if (!repair || repair.steps.length === 0) {
     return (
-      <section aria-labelledby={`${ids}-title`} className="flex flex-col gap-6">
+      <section aria-labelledby={`${ids}-title`} className="flow step-enter">
         {header}
         <p>{t('repair.noRepair', { concept: rootName })}</p>
         <Link to="/retry" className={`${BTN_PRIMARY} self-start`}>
@@ -79,7 +89,7 @@ export function Repair() {
   const step = repair.steps[stepIndex];
 
   return (
-    <section aria-labelledby={`${ids}-title`} className="flex flex-col gap-6">
+    <section aria-labelledby={`${ids}-title`} className="flow step-enter">
       {header}
       {step ? (
         <RepairStep
@@ -99,7 +109,7 @@ export function Repair() {
         />
       ) : (
         <div className="flex flex-col gap-4">
-          <p role="status" className="text-lg text-ink">
+          <p role="status" className="text-lg text-navy">
             {t('repair.done')}
           </p>
           <Link to="/retry" className={`${BTN_PRIMARY} self-start`}>

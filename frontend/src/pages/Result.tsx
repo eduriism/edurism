@@ -49,15 +49,25 @@ export function Result() {
     headingRef.current?.focus();
   }, []);
 
-  if (content.status === 'loading') return <p role="status">{t('content.loading')}</p>;
-  if (content.status === 'error') return <p role="alert">{t('content.error')}</p>;
+  if (content.status === 'loading')
+    return (
+      <div className="flow">
+        <p role="status">{t('content.loading')}</p>
+      </div>
+    );
+  if (content.status === 'error')
+    return (
+      <div className="flow">
+        <p role="alert">{t('content.error')}</p>
+      </div>
+    );
 
   const d = state.diagnosis;
   if (!d || !entry || !index) {
     return (
-      <section className="flex flex-col gap-4">
+      <section className="flow">
         <p>{t('result.noDiagnosis')}</p>
-        <Link to="/" className={`${BTN_PRIMARY} self-start`}>
+        <Link to="/start" className={`${BTN_PRIMARY} self-start`}>
           {t('result.startLink')}
         </Link>
       </section>
@@ -102,36 +112,43 @@ export function Result() {
   }
 
   return (
-    <section aria-labelledby={`${ids}-title`} className="flex flex-col gap-6">
+    <section aria-labelledby={`${ids}-title`} className="flow step-enter">
       <header className="flex flex-col gap-3">
-        <h1
-          id={`${ids}-title`}
-          ref={headingRef}
-          tabIndex={-1}
-          className="text-2xl font-bold text-ink sm:text-3xl"
-        >
+        <h1 id={`${ids}-title`} ref={headingRef} tabIndex={-1} className="page-title">
           {t('result.title')}
         </h1>
-        <div className="flex flex-col gap-2 rounded-xl border-2 border-line bg-surface-raised p-4 sm:p-6">
-          <p className="text-xl font-semibold text-ink" data-testid="result-summary">
-            {summary}
+        <div className="flex flex-col gap-4 rounded-3xl bg-navy p-6 text-cloud sm:p-8">
+          <p
+            className="flex items-start gap-4 text-step-2 leading-snug font-semibold sm:text-step-3"
+            data-testid="result-summary"
+          >
+            <span
+              aria-hidden="true"
+              className={`mt-1.5 inline-block size-7 shrink-0 rounded-full border-[7px] sm:mt-2.5 ${
+                d.outcome === 'language' ? 'border-coral' : 'border-lime'
+              }`}
+            />
+            <span>{summary}</span>
           </p>
-          <p className="text-base text-ink">{detail}</p>
+          <p className="text-lg leading-relaxed text-cloud">{detail}</p>
           {alsoLanguage ? (
-            <p className="text-base text-ink">
+            <p className="text-base leading-relaxed text-navy-tint">
               {t('result.summary.alsoLanguage', { language: thinkLangName })}
             </p>
           ) : null}
-          <p className="text-sm text-ink-muted">
+          <p className="text-sm text-navy-tint">
             {t('result.confidence', { percent: Math.round(d.confidence * 100) })}
           </p>
         </div>
         {reflection ? (
-          <aside aria-labelledby={`${ids}-guess`} className="rounded-xl bg-primary/10 p-4">
-            <h2 id={`${ids}-guess`} className="text-sm font-semibold text-ink-muted">
+          <aside
+            aria-labelledby={`${ids}-guess`}
+            className="flex flex-col gap-1 border-s-2 border-mist ps-4"
+          >
+            <h2 id={`${ids}-guess`} className="text-sm font-semibold text-slate">
               {t('result.reflection.title')}
             </h2>
-            <p className="text-base text-ink">{reflection}</p>
+            <p className="text-base text-navy">{reflection}</p>
           </aside>
         ) : null}
       </header>
@@ -148,10 +165,10 @@ export function Result() {
       </div>
 
       <section aria-labelledby={`${ids}-map`} className="flex flex-col gap-3">
-        <h2 id={`${ids}-map`} className="text-lg font-semibold text-ink">
+        <h2 id={`${ids}-map`} className="text-step-1 font-semibold text-navy">
           {t('result.map.heading')}
         </h2>
-        <div className="rounded-xl border-2 border-line bg-surface-raised p-2 sm:p-4">
+        <div className="rounded-3xl border-2 border-mist bg-white p-3 sm:p-5">
           <ConceptMap
             concepts={nodes}
             rootId={d.outcome === 'concept' ? d.root : null}

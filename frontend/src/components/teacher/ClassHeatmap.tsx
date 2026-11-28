@@ -29,8 +29,8 @@ export interface ClassHeatmapProps {
 const NODE_W = 150;
 const NODE_H = 64;
 /** Max fill opacity, low enough that dark text stays readable on the tint. */
-const MAX_OPACITY = 0.55;
-const MIN_OPACITY = 0.12;
+const MAX_OPACITY = 0.3;
+const MIN_OPACITY = 0.06;
 
 function perRowFor(width: number): number {
   if (width < 480) return 2;
@@ -112,7 +112,7 @@ export function ClassHeatmap({ nodes, total, labels, dir = 'ltr' }: ClassHeatmap
                 markerHeight="7"
                 orient="auto-start-reverse"
               >
-                <path d="M0,0 L10,5 L0,10 z" className="fill-ink/50" />
+                <path d="M0,0 L10,5 L0,10 z" className="fill-navy/50" />
               </marker>
             </defs>
             <g>
@@ -127,7 +127,7 @@ export function ClassHeatmap({ nodes, total, labels, dir = 'ltr' }: ClassHeatmap
                   <path
                     key={`${e.from}->${e.to}`}
                     d={`M${from.x},${y1} C${from.x},${my} ${to.x},${my} ${to.x},${y2}`}
-                    className="fill-none stroke-ink/40"
+                    className="fill-none stroke-navy/40"
                     strokeWidth={1.5}
                     markerEnd={`url(#${arrowId})`}
                   />
@@ -159,7 +159,7 @@ export function ClassHeatmap({ nodes, total, labels, dir = 'ltr' }: ClassHeatmap
                       width={NODE_W}
                       height={NODE_H}
                       rx={12}
-                      className="fill-warn"
+                      className="fill-navy"
                       fillOpacity={opacityFor(count, max)}
                     />
                     <rect
@@ -168,12 +168,16 @@ export function ClassHeatmap({ nodes, total, labels, dir = 'ltr' }: ClassHeatmap
                       width={NODE_W}
                       height={NODE_H}
                       rx={12}
-                      className={count > 0 ? 'fill-none stroke-warn' : 'fill-none stroke-ink/40'}
-                      strokeWidth={count === max && count > 0 ? 3 : 1.5}
+                      className={
+                        count === max && count > 0
+                          ? 'fill-none stroke-navy'
+                          : 'fill-none stroke-navy/25'
+                      }
+                      strokeWidth={count === max && count > 0 ? 2.5 : 1.5}
                     />
                     {count > 0 && (
                       <g transform={`translate(${x + NODE_W - 4}, ${y + 4})`}>
-                        <circle r={13} className="fill-warn" />
+                        <circle r={13} className="fill-navy" />
                         <text
                           textAnchor="middle"
                           dominantBaseline="central"
@@ -186,7 +190,7 @@ export function ClassHeatmap({ nodes, total, labels, dir = 'ltr' }: ClassHeatmap
                     <text
                       textAnchor="middle"
                       direction={dir}
-                      className="fill-ink text-[14px]"
+                      className="fill-navy text-[14px]"
                       fontWeight={count > 0 ? 700 : 500}
                     >
                       {lines.map((line, i) => (
@@ -202,18 +206,18 @@ export function ClassHeatmap({ nodes, total, labels, dir = 'ltr' }: ClassHeatmap
           </svg>
         </div>
         <figcaption
-          className="mt-3 flex flex-wrap items-center justify-center gap-x-3 gap-y-2 text-sm text-ink"
+          className="mt-3 flex flex-wrap items-center justify-center gap-x-3 gap-y-2 text-sm text-navy"
           dir={dir}
         >
           <span>{labels.legendNone}</span>
           <span
             aria-hidden="true"
-            className="inline-flex overflow-hidden rounded border border-warn"
+            className="inline-flex overflow-hidden rounded border border-navy"
           >
             {[0, 0.25, 0.5, 0.75, 1].map((r) => (
               <span
                 key={r}
-                className="inline-block h-4 w-6 bg-warn"
+                className="inline-block h-4 w-6 bg-navy"
                 style={{ opacity: r === 0 ? 0 : MIN_OPACITY + (MAX_OPACITY - MIN_OPACITY) * r }}
               />
             ))}
@@ -224,11 +228,11 @@ export function ClassHeatmap({ nodes, total, labels, dir = 'ltr' }: ClassHeatmap
 
       <div className="overflow-x-auto">
         <table className="w-full border-collapse text-start text-base" dir={dir}>
-          <caption className="mb-2 text-start text-base font-semibold text-ink">
+          <caption className="mb-2 text-start text-base font-semibold text-navy">
             {labels.tableCaption}
           </caption>
           <thead>
-            <tr className="border-b-2 border-line">
+            <tr className="border-b-2 border-mist">
               <th scope="col" className="py-2 pe-3 text-start font-semibold">
                 {labels.concept}
               </th>
@@ -245,7 +249,7 @@ export function ClassHeatmap({ nodes, total, labels, dir = 'ltr' }: ClassHeatmap
               const node = byId.get(n.id);
               const count = node?.count ?? 0;
               return (
-                <tr key={n.id} className="border-b border-line" data-concept={n.id}>
+                <tr key={n.id} className="border-b border-mist" data-concept={n.id}>
                   <th scope="row" className="py-2 pe-3 text-start font-normal">
                     {node?.name ?? n.id}
                   </th>

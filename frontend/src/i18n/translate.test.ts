@@ -27,11 +27,13 @@ describe('resolveUiLang', () => {
 
 describe('translate', () => {
   it('returns the message in the UI language', () => {
-    expect(translate('de', 'home.start')).toBe("Los geht's");
+    expect(translate('de', 'start.submit')).toBe('Meinen nächsten Schritt finden');
   });
 
   it('fills placeholders and leaves unknown ones', () => {
-    // No placeholder keys exist yet; check the mechanism on a known key.
-    expect(translate('en', 'home.start', { x: 1 })).toBe('Start');
+    expect(translate('en', 'diagnosis.sameInYours', { language: 'Turkish', x: 1 })).toBe(
+      'Same question, in Turkish',
+    );
+    expect(translate('en', 'diagnosis.sameInYours')).toBe('Same question, in {language}');
   });
 });

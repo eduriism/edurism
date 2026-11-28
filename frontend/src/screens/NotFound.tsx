@@ -4,12 +4,9 @@ import { useT } from '../i18n/useT';
 export function NotFound() {
   const t = useT();
   return (
-    <section className="space-y-4">
-      <h1 className="text-2xl font-bold">{t('notFound.title')}</h1>
-      <Link
-        to="/"
-        className="inline-flex min-h-11 items-center font-semibold text-primary underline"
-      >
+    <section className="flow">
+      <h1 className="page-title">{t('notFound.title')}</h1>
+      <Link to="/" className="btn-primary self-start">
         {t('notFound.back')}
       </Link>
     </section>

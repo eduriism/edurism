@@ -7,7 +7,7 @@ import { I18nProvider } from '../i18n/I18nProvider';
 import { SessionProvider } from '../state/session';
 import Diagnosis from './Diagnosis';
 import Exercise from './Exercise';
-import Onboarding from './Onboarding';
+import Start from './Start';
 import Reflect from './Reflect';
 
 // These flow tests script their answers for the mock engine; pin it (the real engine is the default).
@@ -19,12 +19,12 @@ function Where() {
 
 function renderApp() {
   return render(
-    <MemoryRouter initialEntries={['/']}>
+    <MemoryRouter initialEntries={['/start']}>
       <I18nProvider lang="en">
         <ContentProvider>
           <SessionProvider>
             <Routes>
-              <Route path="/" element={<Onboarding />} />
+              <Route path="/start" element={<Start />} />
               <Route path="/exercise" element={<Exercise />} />
               <Route path="/diagnosis" element={<Diagnosis />} />
               <Route path="/reflect" element={<Reflect />} />
@@ -47,14 +47,36 @@ afterEach(() => {
 });
 
 describe('screens part 1', () => {
-  it('asks for both languages and an exercise before continuing', async () => {
+  it('asks for the problem and the think language before continuing', async () => {
     renderApp();
     const [think, cls] = await screen.findAllByRole('combobox');
     expect(cls).toHaveValue('German (Deutsch)');
     expect(think).toHaveValue('');
-    fireEvent.click(screen.getByRole('button', { name: 'Continue' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Find my next step' }));
     expect(screen.getAllByRole('alert')).toHaveLength(2);
-    expect(screen.getByTestId('path')).toHaveTextContent(/^\/$/);
+    expect(screen.getByRole('textbox', { name: 'What are you stuck on?' })).toHaveAttribute(
+      'aria-invalid',
+      'true',
+    );
+    expect(screen.getByTestId('path')).toHaveTextContent(/^\/start$/);
+  });
+
+  it('falls back to the examples while the intake backend is not there', async () => {
+    renderApp();
+    const [think] = await screen.findAllByRole('combobox');
+    if (!think) throw new Error('no combobox');
+    fireEvent.change(think, { target: { value: 'engl' } });
+    fireEvent.keyDown(think, { key: 'Enter' });
+    fireEvent.change(screen.getByRole('textbox', { name: 'What are you stuck on?' }), {
+      target: { value: 'Differentiate x/(x+1). I got 2/13.' },
+    });
+    fireEvent.click(screen.getByRole('button', { name: 'Find my next step' }));
+    expect(await screen.findByText(/can't read typed exercises yet/)).toBeInTheDocument();
+    expect(screen.getByTestId('path')).toHaveTextContent(/^\/start$/);
+    // The learner's words are kept for the next screen.
+    expect(JSON.parse(window.sessionStorage.getItem('edurism.session.v1') ?? '{}')).toMatchObject({
+      problemText: 'Differentiate x/(x+1). I got 2/13.',
+    });
   });
 
   it('runs the rectangle flow from onboarding to the result', async () => {
@@ -66,12 +88,10 @@ describe('screens part 1', () => {
     // The UI follows the think language: it is Turkish from here on.
     expect(document.documentElement.lang).toBe('tr');
 
-    const radios = screen.getAllByRole('radio');
-    expect(radios).toHaveLength(2);
-    const rectangle = radios[1];
-    if (!rectangle) throw new Error('no rectangle radio');
+    // Start from the rectangle example (its text now shows in Turkish).
+    const rectangle = screen.getByText(/Bir çiçek tarhı/).closest('button');
+    if (!rectangle) throw new Error('no rectangle example');
     fireEvent.click(rectangle);
-    fireEvent.click(screen.getByRole('button'));
 
     // Entry exercise with the failed attempt.
     expect(screen.getByTestId('path')).toHaveTextContent('/exercise');

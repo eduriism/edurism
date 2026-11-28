@@ -7,15 +7,9 @@ import { textFor } from '../api/prefetch';
 import { useI18n } from '../i18n/useT';
 import { textDirection } from '../lib/dir';
 import { useSession } from '../state/session';
+import { languageName } from './flow';
 
-function languageName(code: string, uiLang: string): string {
-  try {
-    return new Intl.DisplayNames([uiLang], { type: 'language' }).of(code) ?? code;
-  } catch {
-    return code;
-  }
-}
-
+/** The exercise that went wrong, before the questions start. */
 export function Exercise() {
   const { t, lang: uiLang } = useI18n();
   const content = useContent();
@@ -23,44 +17,78 @@ export function Exercise() {
   const ids = useId();
   const [showThink, setShowThink] = useState(false);
 
-  if (content.status === 'loading') return <p role="status">{t('content.loading')}</p>;
-  if (content.status === 'error') return <p role="alert">{t('content.error')}</p>;
+  if (content.status === 'loading')
+    return (
+      <div className="flow">
+        <p role="status">{t('content.loading')}</p>
+      </div>
+    );
+  if (content.status === 'error')
+    return (
+      <div className="flow">
+        <p role="alert">{t('content.error')}</p>
+      </div>
+    );
 
   const entry = state.entryId ? content.index.entries.get(state.entryId) : undefined;
-  if (!entry) return <Navigate to="/" replace />;
+  if (!entry) return <Navigate to="/start" replace />;
 
   const thinkLang = state.thinkLang ?? state.classLang;
   const classText = localized(entry.text, state.classLang, entry.class_language, 'en');
-  // Prepared text, or a cached machine translation (fetched after onboarding).
+  // Prepared text, or a cached machine translation (fetched after the start screen).
   const thinkText =
     thinkLang !== state.classLang ? textFor(entry.text, entry.id, [thinkLang]) : null;
   const shown = showThink && thinkText ? thinkText : classText;
   const other = showThink ? classText : thinkText;
 
-  // The contract has no attempt field on entries: the failed attempt is the first known
-  // mistake on the entry concept's question (the same task as the entry exercise).
+  // The failed attempt is the first known mistake on the entry concept's question
+  // (the same task as the entry exercise).
   const attempt =
     content.index.questionsByConcept.get(entry.concept)?.[0]?.mistakes[0]?.answer ?? null;
+  const problem = state.problemText?.trim() ?? '';
 
   return (
-    <section aria-labelledby={`${ids}-title`} className="flex flex-col gap-6">
-      <h1 id={`${ids}-title`} className="text-2xl font-bold text-ink sm:text-3xl">
-        {t('exercise.title')}
-      </h1>
+    <div className="flow step-enter">
+      <header className="flex flex-col gap-3">
+        <h1 id={`${ids}-title`} className="page-title">
+          {t('exercise.title')}
+        </h1>
+        <p className="lead">{t('exercise.intro')}</p>
+      </header>
 
-      <article className="flex flex-col gap-4 rounded-xl border-2 border-line bg-surface-raised p-4 sm:p-6">
-        {shown ? (
-          <p
-            lang={shown.lang}
-            dir={textDirection(shown.lang)}
-            className="text-lg text-ink"
-            aria-live="polite"
+      {problem !== '' ? (
+        <figure className="flex flex-col gap-2">
+          <figcaption className="text-sm font-medium text-slate">
+            {t('exercise.yourWords')}
+          </figcaption>
+          <blockquote
+            dir="auto"
+            className="border-s-2 border-mist ps-4 text-base leading-relaxed whitespace-pre-line text-slate"
           >
-            <MathText text={shown.text} />
-          </p>
-        ) : null}
-        {showThink && thinkText?.auto ? (
-          <p className="-mt-2 text-sm text-ink-muted">{t('translation.auto')}</p>
+            {problem}
+          </blockquote>
+        </figure>
+      ) : null}
+
+      <article
+        aria-labelledby={`${ids}-title`}
+        className="flex flex-col gap-5 rounded-3xl border-2 border-navy bg-white p-5 sm:p-7"
+      >
+        {shown ? (
+          <div className="flex flex-col gap-2">
+            <p className="text-sm font-medium text-slate">
+              {languageName(shown.lang, uiLang)}
+              {showThink && thinkText?.auto ? ` (${t('translation.auto')})` : null}
+            </p>
+            <p
+              lang={shown.lang}
+              dir={textDirection(shown.lang)}
+              className="text-step-1 leading-relaxed text-navy"
+              aria-live="polite"
+            >
+              <MathText text={shown.text} />
+            </p>
+          </div>
         ) : null}
         {other && thinkText ? (
           <button
@@ -68,38 +96,32 @@ export function Exercise() {
             onClick={() => {
               setShowThink((v) => !v);
             }}
-            className="min-h-11 self-start rounded-lg border-2 border-primary px-4 py-2 text-base font-semibold text-primary hover:bg-primary/10"
+            className="btn-secondary self-start"
           >
             {t('exercise.showIn', { language: languageName(other.lang, uiLang) })}
           </button>
         ) : null}
 
         {attempt !== null ? (
-          <div className="flex flex-col gap-2 rounded-lg border-s-4 border-warn bg-surface p-3">
-            <p className="text-sm font-semibold text-ink-muted">{t('exercise.attempt')}</p>
-            <p dir="ltr" className="self-start font-mono text-xl text-ink">
+          <div className="flex flex-col gap-2 rounded-2xl bg-cloud p-4">
+            <p className="text-sm font-medium text-slate">{t('exercise.attempt')}</p>
+            <p dir="ltr" className="self-start text-step-2 text-navy">
               <MathText text={`$${attempt}$`} />
             </p>
-            <p className="text-base text-ink">{t('exercise.attemptNote')}</p>
+            <p className="text-base text-navy">{t('exercise.attemptNote')}</p>
           </div>
         ) : null}
       </article>
 
-      <div className="flex flex-wrap items-center gap-3">
-        <Link
-          to="/diagnosis"
-          className="inline-flex min-h-11 items-center rounded-lg bg-primary px-6 py-2 text-base font-semibold text-surface-raised hover:bg-primary-strong"
-        >
+      <div className="flex flex-wrap items-center gap-4">
+        <Link to="/diagnosis" className="btn-primary min-h-14 px-8 text-lg">
           {t('exercise.findNextStep')}
         </Link>
-        <Link
-          to="/"
-          className="inline-flex min-h-11 items-center rounded-lg px-4 py-2 text-base font-semibold text-primary underline-offset-4 hover:underline"
-        >
+        <Link to="/start" className="btn-quiet">
           {t('exercise.back')}
         </Link>
       </div>
-    </section>
+    </div>
   );
 }
 

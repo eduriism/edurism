@@ -4,7 +4,8 @@ import { useT } from './i18n/useT';
 import { NotFound } from './screens/NotFound';
 
 // Pages are lazy so each one is its own chunk and the build doesn't depend on all of them.
-const Onboarding = lazy(() => import('./pages/Onboarding'));
+const Landing = lazy(() => import('./pages/Landing'));
+const Start = lazy(() => import('./pages/Start'));
 const Exercise = lazy(() => import('./pages/Exercise'));
 const Diagnosis = lazy(() => import('./pages/Diagnosis'));
 const Reflect = lazy(() => import('./pages/Reflect'));
@@ -17,9 +18,11 @@ const Teacher = lazy(() => import('./pages/Teacher'));
 function Loading() {
   const t = useT();
   return (
-    <p role="status" className="text-ink-muted">
-      {t('common.loading')}
-    </p>
+    <div className="flow">
+      <p role="status" className="text-slate">
+        {t('common.loading')}
+      </p>
+    </div>
   );
 }
 
@@ -28,7 +31,8 @@ export function AppRoutes() {
   return (
     <Suspense fallback={<Loading />}>
       <Routes>
-        <Route path="/" element={<Onboarding />} />
+        <Route path="/" element={<Landing />} />
+        <Route path="/start" element={<Start />} />
         <Route path="/exercise" element={<Exercise />} />
         <Route path="/diagnosis" element={<Diagnosis />} />
         <Route path="/reflect" element={<Reflect />} />

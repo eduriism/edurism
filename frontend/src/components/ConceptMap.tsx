@@ -42,9 +42,14 @@ function perRowFor(width: number): number {
 }
 
 const NODE_CLASS: Record<ConceptStatus, string> = {
-  root: 'fill-warn/20 stroke-warn',
-  mastered: 'fill-success/15 stroke-success',
-  open: 'fill-surface stroke-ink/40',
+  root: 'fill-navy stroke-navy',
+  mastered: 'fill-mist stroke-mist',
+  open: 'fill-white stroke-slate/50',
+};
+const TEXT_CLASS: Record<ConceptStatus, string> = {
+  root: 'fill-cloud',
+  mastered: 'fill-navy',
+  open: 'fill-navy',
 };
 
 /** Custom SVG prerequisite map with a screen-reader list alternative. */
@@ -113,7 +118,7 @@ export function ConceptMap({ concepts, rootId, mastered, labels, dir = 'ltr' }: 
               markerHeight="7"
               orient="auto-start-reverse"
             >
-              <path d="M0,0 L10,5 L0,10 z" className="fill-ink/50" />
+              <path d="M0,0 L10,5 L0,10 z" className="fill-slate" />
             </marker>
           </defs>
           <g>
@@ -130,7 +135,7 @@ export function ConceptMap({ concepts, rootId, mastered, labels, dir = 'ltr' }: 
                 <path
                   key={`${e.from}->${e.to}`}
                   d={`M${x1},${y1} C${x1},${my} ${x2},${my} ${x2},${y2}`}
-                  className="fill-none stroke-ink/40"
+                  className="fill-none stroke-slate/60"
                   strokeWidth={1.5}
                   markerEnd={`url(#${arrowId})`}
                 />
@@ -163,24 +168,34 @@ export function ConceptMap({ concepts, rootId, mastered, labels, dir = 'ltr' }: 
                     rx={12}
                     className={NODE_CLASS[status]}
                     strokeWidth={status === 'root' ? 3 : 1.5}
+                    strokeDasharray={status === 'open' ? '5 4' : undefined}
                   />
                   {status !== 'open' && (
                     <g transform={`translate(${n.x + NODE_W / 2 - 4}, ${n.y - NODE_H / 2 + 4})`}>
-                      <circle r={11} className={status === 'root' ? 'fill-warn' : 'fill-success'} />
-                      <text
-                        textAnchor="middle"
-                        dominantBaseline="central"
-                        className="fill-surface-raised text-[13px] font-bold"
-                      >
-                        {status === 'root' ? '!' : '✓'}
-                      </text>
+                      {status === 'root' ? (
+                        <>
+                          <circle r={11} className="fill-navy stroke-white" strokeWidth={2} />
+                          <circle r={4.5} className="fill-lime" />
+                        </>
+                      ) : (
+                        <>
+                          <circle r={11} className="fill-white stroke-navy" strokeWidth={1.5} />
+                          <path
+                            d="M-4.5 0.5 L-1.2 3.6 L4.6 -3"
+                            className="fill-none stroke-navy"
+                            strokeWidth={2.2}
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                          />
+                        </>
+                      )}
                     </g>
                   )}
                   <text
                     textAnchor="middle"
                     direction={dir}
-                    className="fill-ink text-[14px]"
-                    fontWeight={status === 'root' ? 700 : 500}
+                    className={`${TEXT_CLASS[status]} text-[14px]`}
+                    fontWeight={status === 'root' ? 600 : 400}
                   >
                     {lines.map((line, i) => (
                       <tspan key={i} x={n.x} y={firstY + i * lineH} dominantBaseline="central">
@@ -196,30 +211,24 @@ export function ConceptMap({ concepts, rootId, mastered, labels, dir = 'ltr' }: 
       </div>
 
       <figcaption
-        className="mt-3 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm text-ink"
+        className="mt-4 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm text-navy"
         dir={dir}
       >
         <span id={titleId} className="sr-only">
           {labels.title}
         </span>
         <span className="inline-flex items-center gap-2">
-          <span
-            aria-hidden="true"
-            className="inline-block size-4 rounded border-2 border-warn bg-warn/20"
-          />
+          <span aria-hidden="true" className="found-node size-4" />
           {labels.root}
         </span>
         <span className="inline-flex items-center gap-2">
-          <span
-            aria-hidden="true"
-            className="inline-block size-4 rounded border border-success bg-success/15"
-          />
+          <span aria-hidden="true" className="inline-block size-4 rounded bg-mist" />
           {labels.mastered}
         </span>
         <span className="inline-flex items-center gap-2">
           <span
             aria-hidden="true"
-            className="inline-block size-4 rounded border border-ink/40 bg-surface"
+            className="inline-block size-4 rounded border border-dashed border-slate bg-white"
           />
           {labels.open}
         </span>

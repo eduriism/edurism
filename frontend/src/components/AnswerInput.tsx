@@ -61,15 +61,15 @@ export function AnswerInput({
 
   return (
     <form onSubmit={handleSubmit} noValidate className="w-full">
-      <label htmlFor={inputId} className="block text-lg font-semibold text-ink">
+      <label htmlFor={inputId} className="block text-base font-semibold text-navy">
         {label}
       </label>
       {hintText ? (
-        <p id={hintId} className="mt-1 text-sm text-ink-muted">
+        <p id={hintId} className="mt-1 text-sm text-slate">
           {hintText}
         </p>
       ) : null}
-      <div className="mt-2 flex gap-2">
+      <div className="mt-3 flex gap-2">
         <input
           id={inputId}
           type="text"
@@ -89,17 +89,13 @@ export function AnswerInput({
             setRaw(e.target.value);
             if (error !== null) setError(null);
           }}
-          className="block min-h-11 w-full min-w-0 rounded-lg border-2 border-ink-muted bg-surface-raised px-3 py-2 text-lg text-ink focus:border-primary focus:outline-none focus-visible:ring-4 focus-visible:ring-focus disabled:opacity-60 aria-invalid:border-warn"
+          className="field max-w-[16rem] text-xl tabular-nums disabled:opacity-60"
         />
-        <button
-          type="submit"
-          disabled={disabled}
-          className="min-h-11 min-w-11 shrink-0 rounded-lg bg-primary px-4 py-2 text-base font-semibold text-surface-raised hover:bg-primary-strong focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-focus disabled:opacity-60"
-        >
+        <button type="submit" disabled={disabled} className="btn-primary shrink-0">
           {submitLabel ?? t('answer.submit')}
         </button>
       </div>
-      <p id={errorId} aria-live="polite" className="mt-2 min-h-6 text-base text-warn">
+      <p id={errorId} aria-live="polite" className="mt-2 min-h-6 text-base text-coral-ink">
         {error ? t(ERROR_KEYS[error]) : null}
       </p>
     </form>

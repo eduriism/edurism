@@ -26,16 +26,26 @@ export function Retry() {
     if (status === 'solved') successRef.current?.focus();
   }, [status]);
 
-  if (content.status === 'loading') return <p role="status">{t('content.loading')}</p>;
-  if (content.status === 'error') return <p role="alert">{t('content.error')}</p>;
+  if (content.status === 'loading')
+    return (
+      <div className="flow">
+        <p role="status">{t('content.loading')}</p>
+      </div>
+    );
+  if (content.status === 'error')
+    return (
+      <div className="flow">
+        <p role="alert">{t('content.error')}</p>
+      </div>
+    );
 
   const { index } = content;
   const entry = state.entryId ? index.entries.get(state.entryId) : undefined;
   if (!entry) {
     return (
-      <section className="flex flex-col gap-4">
+      <section className="flow">
         <p>{t('result.noDiagnosis')}</p>
-        <Link to="/" className={`${BTN_PRIMARY} self-start`}>
+        <Link to="/start" className={`${BTN_PRIMARY} self-start`}>
           {t('result.startLink')}
         </Link>
       </section>
@@ -49,23 +59,27 @@ export function Retry() {
 
   function startOver() {
     session.reset();
-    void navigate('/');
+    void navigate('/start');
   }
 
   return (
-    <section aria-labelledby={`${ids}-title`} className="flex flex-col gap-6">
+    <section aria-labelledby={`${ids}-title`} className="flow step-enter">
       <header className="flex flex-col gap-2">
-        <h1 id={`${ids}-title`} className="text-2xl font-bold text-ink sm:text-3xl">
+        <h1 id={`${ids}-title`} className="page-title">
           {t('retry.title')}
         </h1>
-        <p className="text-base text-ink">
+        <p className="lead">
           {t('retry.intro', { language: languageName(text?.lang ?? classLang, uiLang) })}
         </p>
       </header>
 
-      <article className="flex flex-col gap-4 rounded-xl border-2 border-line bg-surface-raised p-4 sm:p-6">
+      <article className="flex flex-col gap-5 rounded-3xl border-2 border-navy bg-white p-5 sm:p-7">
         {text ? (
-          <p lang={text.lang} dir={textDirection(text.lang)} className="text-lg text-ink">
+          <p
+            lang={text.lang}
+            dir={textDirection(text.lang)}
+            className="text-step-1 leading-relaxed text-navy"
+          >
             <MathText text={text.text} />
           </p>
         ) : null}
@@ -73,12 +87,20 @@ export function Retry() {
         {!question ? (
           <p role="alert">{t('retry.noExercise')}</p>
         ) : status === 'solved' ? (
-          <div className="flex flex-col gap-3 rounded-lg border-s-4 border-success bg-success/10 p-4">
-            <h2 ref={successRef} tabIndex={-1} className="text-2xl font-bold text-success">
+          <div className="flex flex-col gap-3 rounded-2xl bg-navy p-5 text-cloud">
+            <h2
+              ref={successRef}
+              tabIndex={-1}
+              className="flex items-center gap-3 text-step-2 font-semibold text-cloud"
+            >
+              <span
+                aria-hidden="true"
+                className="inline-block size-6 rounded-full border-[6px] border-lime"
+              />
               {t('retry.success.title')}
             </h2>
-            <p className="text-base text-ink">{t('retry.success.body')}</p>
-            <button type="button" onClick={startOver} className={`${BTN_PRIMARY} self-start`}>
+            <p className="text-base text-cloud">{t('retry.success.body')}</p>
+            <button type="button" onClick={startOver} className="btn-lime mt-2 self-start">
               {t('retry.startOver')}
             </button>
           </div>
@@ -93,7 +115,7 @@ export function Retry() {
             <div aria-live="polite" className="flex flex-col gap-3">
               {status === 'notYet' ? (
                 <>
-                  <p className="text-base text-ink">{t('retry.notYet')}</p>
+                  <p className="text-base text-navy">{t('retry.notYet')}</p>
                   <div className="flex flex-wrap gap-3">
                     {outcome === 'concept' ? (
                       <Link to="/repair" className={BTN_SECONDARY}>

@@ -27,8 +27,16 @@ function renderAt(path: string, lang = 'en') {
 }
 
 describe('App shell', () => {
-  it('renders onboarding at / with translated text', async () => {
-    renderAt('/', 'de');
+  it('renders the landing page at / with one way in', async () => {
+    renderAt('/');
+    expect(
+      await screen.findByRole('heading', { level: 1, name: /Find where learning broke/ }),
+    ).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: 'Start' })).toHaveAttribute('href', '/start');
+  });
+
+  it('renders the start screen at /start with translated text', async () => {
+    renderAt('/start', 'de');
     expect(
       await screen.findByRole('heading', { level: 1, name: 'Finden wir deinen nächsten Schritt' }),
     ).toBeInTheDocument();
@@ -36,7 +44,7 @@ describe('App shell', () => {
   });
 
   it('falls back to English UI for unprepared languages', async () => {
-    renderAt('/', 'uk');
+    renderAt('/start', 'uk');
     expect(
       await screen.findByRole('heading', { level: 1, name: "Let's find your next step" }),
     ).toBeInTheDocument();
