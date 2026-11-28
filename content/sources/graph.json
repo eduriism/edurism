@@ -1,0 +1,887 @@
+{
+  "source": {
+    "name": "Learning Commons Knowledge Graph v1.17.0, Math Coherence Map",
+    "url": "https://docs.learningcommons.org/knowledge-graph/datasets/math-coherence-map",
+    "license": "CC BY 4.0",
+    "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Learning Commons received learning progressions under CC0 from Student Achievement Partners. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
+    "note": "Only buildsTowards edges are used. buildsTowards means proficiency in one standard supports success in another; it is not a strict prerequisite order."
+  },
+  "topics": [
+    {
+      "entry_id": "entry_cond_prob",
+      "target": "ccss_hss_cp_a_3",
+      "title_en": "Conditional probability",
+      "aliases_en": [
+        "conditional probability",
+        "P(A given B)",
+        "P(A|B)",
+        "probability given",
+        "two-way table",
+        "dependent events"
+      ],
+      "fallback_target": "ccss_hss_cp_b_6"
+    },
+    {
+      "entry_id": "entry_linear_eq",
+      "target": "ccss_8_ee_c_7_b",
+      "title_en": "Solving linear equations",
+      "aliases_en": [
+        "linear equation",
+        "solve for x",
+        "equation",
+        "unknown",
+        "rearrange",
+        "balance"
+      ]
+    },
+    {
+      "entry_id": "entry_area_rect",
+      "target": "ccss_3_md_c_7_b",
+      "title_en": "Area of rectangles (word problems)",
+      "aliases_en": [
+        "area",
+        "rectangle",
+        "length times width",
+        "square metres",
+        "garden",
+        "floor"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "ccss_1_md_a_2",
+      "code": "1.MD.A.2",
+      "name_en": "Express length as a whole number of units",
+      "statement": "Express the length of an object as a whole number of length units, by laying multiple copies of a shorter object (the length unit) end to end; understand that the length measurement of an object is the number of same-size length units that span it with no gaps or overlaps.",
+      "layer": 0,
+      "prereqs": [],
+      "source": {
+        "name": "Common Core State Standards for Mathematics, 1.MD.A.2 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
+        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9d205c-d7cc-11e8-824f-0242ac160002",
+        "license": "CC BY 4.0",
+        "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
+        "code": "1.MD.A.2",
+        "statement": "Express the length of an object as a whole number of length units, by laying multiple copies of a shorter object (the length unit) end to end; understand that the length measurement of an object is the number of same-size length units that span it with no gaps or overlaps.",
+        "adapted": false,
+        "note": "label shortened from the standard text"
+      }
+    },
+    {
+      "id": "ccss_2_g_a_2",
+      "code": "2.G.A.2",
+      "name_en": "Partition a rectangle into rows and columns",
+      "statement": "Partition a rectangle into rows and columns of same-size squares and count to find the total number of them.",
+      "layer": 0,
+      "prereqs": [],
+      "source": {
+        "name": "Common Core State Standards for Mathematics, 2.G.A.2 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
+        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9d290b-d7cc-11e8-824f-0242ac160002",
+        "license": "CC BY 4.0",
+        "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
+        "code": "2.G.A.2",
+        "statement": "Partition a rectangle into rows and columns of same-size squares and count to find the total number of them.",
+        "adapted": false,
+        "note": "label shortened from the standard text"
+      }
+    },
+    {
+      "id": "ccss_3_oa_b_5",
+      "code": "3.OA.B.5",
+      "name_en": "Apply properties of operations to multiply and divide",
+      "statement": "Apply properties of operations as strategies to multiply and divide.",
+      "layer": 0,
+      "prereqs": [],
+      "source": {
+        "name": "Common Core State Standards for Mathematics, 3.OA.B.5 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
+        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9f5d5a-d7cc-11e8-824f-0242ac160002",
+        "license": "CC BY 4.0",
+        "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
+        "code": "3.OA.B.5",
+        "statement": "Apply properties of operations as strategies to multiply and divide.",
+        "adapted": false,
+        "note": "label shortened from the standard text"
+      }
+    },
+    {
+      "id": "ccss_5_oa_a_2",
+      "code": "5.OA.A.2",
+      "name_en": "Write and interpret simple numerical expressions",
+      "statement": "Write simple expressions that record calculations with numbers, and interpret numerical expressions without evaluating them. *For example, express the calculation \"add 8 and 7, then multiply by 2\" as $2 \\times (8 + 7)$. Recognize that $3 \\times (18932 + 921)$ is three times as large as 18932 + 921, without having to calculate the indicated sum or product.*",
+      "layer": 0,
+      "prereqs": [],
+      "source": {
+        "name": "Common Core State Standards for Mathematics, 5.OA.A.2 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
+        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9d5f43-d7cc-11e8-824f-0242ac160002",
+        "license": "CC BY 4.0",
+        "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
+        "code": "5.OA.A.2",
+        "statement": "Write simple expressions that record calculations with numbers, and interpret numerical expressions without evaluating them. *For example, express the calculation \"add 8 and 7, then multiply by 2\" as $2 \\times (8 + 7)$. Recognize that $3 \\times (18932 + 921)$ is three times as large as 18932 + 921, without having to calculate the indicated sum or product.*",
+        "adapted": false,
+        "note": "label shortened from the standard text"
+      }
+    },
+    {
+      "id": "ccss_6_ee_b_7",
+      "code": "6.EE.B.7",
+      "name_en": "Solve equations of the form x + p = q and px = q",
+      "statement": "Solve real-world and mathematical problems by writing and solving equations of the form $x + p = q$ and $px = q$ for cases in which $p$, $q$ and $x$ are all nonnegative rational numbers.",
+      "layer": 0,
+      "prereqs": [],
+      "source": {
+        "name": "Common Core State Standards for Mathematics, 6.EE.B.7 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
+        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6ba05715-d7cc-11e8-824f-0242ac160002",
+        "license": "CC BY 4.0",
+        "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
+        "code": "6.EE.B.7",
+        "statement": "Solve real-world and mathematical problems by writing and solving equations of the form $x + p = q$ and $px = q$ for cases in which $p$, $q$ and $x$ are all nonnegative rational numbers.",
+        "adapted": false,
+        "note": "label shortened from the standard text"
+      }
+    },
+    {
+      "id": "ccss_6_rp_a_2",
+      "code": "6.RP.A.2",
+      "name_en": "Understand the concept of a unit rate",
+      "statement": "Understand the concept of a unit rate $\\frac{a}{b}$ associated with a ratio a:b with $b \\neq 0$, and use rate language in the context of a ratio relationship.",
+      "layer": 0,
+      "prereqs": [],
+      "source": {
+        "name": "Common Core State Standards for Mathematics, 6.RP.A.2 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
+        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9d6aa3-d7cc-11e8-824f-0242ac160002",
+        "license": "CC BY 4.0",
+        "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
+        "code": "6.RP.A.2",
+        "statement": "Understand the concept of a unit rate $\\frac{a}{b}$ associated with a ratio a:b with $b \\neq 0$, and use rate language in the context of a ratio relationship.",
+        "adapted": false,
+        "note": "label shortened from the standard text"
+      }
+    },
+    {
+      "id": "ccss_6_rp_a_3",
+      "code": "6.RP.A.3",
+      "name_en": "Use ratio and rate reasoning to solve problems",
+      "statement": "Use ratio and rate reasoning to solve real-world and mathematical problems, e.g., by reasoning about tables of equivalent ratios, tape diagrams, double number line diagrams, or equations.",
+      "layer": 0,
+      "prereqs": [],
+      "source": {
+        "name": "Common Core State Standards for Mathematics, 6.RP.A.3 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
+        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9e41ee-d7cc-11e8-824f-0242ac160002",
+        "license": "CC BY 4.0",
+        "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
+        "code": "6.RP.A.3",
+        "statement": "Use ratio and rate reasoning to solve real-world and mathematical problems, e.g., by reasoning about tables of equivalent ratios, tape diagrams, double number line diagrams, or equations.",
+        "adapted": false,
+        "note": "label shortened from the standard text"
+      }
+    },
+    {
+      "id": "ccss_7_ns_a_3",
+      "code": "7.NS.A.3",
+      "name_en": "Solve problems with operations on rational numbers",
+      "statement": "Solve real-world and mathematical problems involving the four operations with rational numbers.",
+      "layer": 0,
+      "prereqs": [],
+      "source": {
+        "name": "Common Core State Standards for Mathematics, 7.NS.A.3 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
+        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9e4aa8-d7cc-11e8-824f-0242ac160002",
+        "license": "CC BY 4.0",
+        "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
+        "code": "7.NS.A.3",
+        "statement": "Solve real-world and mathematical problems involving the four operations with rational numbers.",
+        "adapted": false,
+        "note": "label shortened from the standard text"
+      }
+    },
+    {
+      "id": "ccss_7_sp_c_5",
+      "code": "7.SP.C.5",
+      "name_en": "Probability is a number between 0 and 1",
+      "statement": "Understand that the probability of a chance event is a number between 0 and 1 that expresses the likelihood of the event occurring. Larger numbers indicate greater likelihood. A probability near 0 indicates an unlikely event, a probability around $\\frac{1}{2}$ indicates an event that is neither unlikely nor likely, and a probability near 1 indicates a likely event.",
+      "layer": 0,
+      "prereqs": [],
+      "source": {
+        "name": "Common Core State Standards for Mathematics, 7.SP.C.5 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
+        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9f803d-d7cc-11e8-824f-0242ac160002",
+        "license": "CC BY 4.0",
+        "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
+        "code": "7.SP.C.5",
+        "statement": "Understand that the probability of a chance event is a number between 0 and 1 that expresses the likelihood of the event occurring. Larger numbers indicate greater likelihood. A probability near 0 indicates an unlikely event, a probability around $\\frac{1}{2}$ indicates an event that is neither unlikely nor likely, and a probability near 1 indicates a likely event.",
+        "adapted": false,
+        "note": "label shortened from the standard text"
+      }
+    },
+    {
+      "id": "ccss_k_g_b_6",
+      "code": "K.G.B.6",
+      "name_en": "Compose simple shapes to form larger shapes",
+      "statement": "Compose simple shapes to form larger shapes. *For example, \"Can you join these two triangles with full sides touching to make a rectangle?\"*",
+      "layer": 0,
+      "prereqs": [],
+      "source": {
+        "name": "Common Core State Standards for Mathematics, K.G.B.6 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
+        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6ba030d6-d7cc-11e8-824f-0242ac160002",
+        "license": "CC BY 4.0",
+        "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
+        "code": "K.G.B.6",
+        "statement": "Compose simple shapes to form larger shapes. *For example, \"Can you join these two triangles with full sides touching to make a rectangle?\"*",
+        "adapted": false,
+        "note": "label shortened from the standard text"
+      }
+    },
+    {
+      "id": "ccss_1_g_a_2",
+      "code": "1.G.A.2",
+      "name_en": "Compose two-dimensional shapes",
+      "statement": "Compose two-dimensional shapes (rectangles, squares, trapezoids, triangles, half-circles, and quarter-circles) or three-dimensional shapes (cubes, right rectangular prisms, right circular cones, and right circular cylinders) to create a composite shape, and compose new shapes from the composite shape.",
+      "layer": 1,
+      "prereqs": [
+        "ccss_k_g_b_6"
+      ],
+      "source": {
+        "name": "Common Core State Standards for Mathematics, 1.G.A.2 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
+        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9d1dd5-d7cc-11e8-824f-0242ac160002",
+        "license": "CC BY 4.0",
+        "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
+        "code": "1.G.A.2",
+        "statement": "Compose two-dimensional shapes (rectangles, squares, trapezoids, triangles, half-circles, and quarter-circles) or three-dimensional shapes (cubes, right rectangular prisms, right circular cones, and right circular cylinders) to create a composite shape, and compose new shapes from the composite shape.",
+        "adapted": false,
+        "note": "label shortened from the standard text"
+      }
+    },
+    {
+      "id": "ccss_2_md_a_1",
+      "code": "2.MD.A.1",
+      "name_en": "Measure the length of an object",
+      "statement": "Measure the length of an object by selecting and using appropriate tools such as rulers, yardsticks, meter sticks, and measuring tapes.",
+      "layer": 1,
+      "prereqs": [
+        "ccss_1_md_a_2"
+      ],
+      "source": {
+        "name": "Common Core State Standards for Mathematics, 2.MD.A.1 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
+        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9be543-d7cc-11e8-824f-0242ac160002",
+        "license": "CC BY 4.0",
+        "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
+        "code": "2.MD.A.1",
+        "statement": "Measure the length of an object by selecting and using appropriate tools such as rulers, yardsticks, meter sticks, and measuring tapes.",
+        "adapted": false,
+        "note": "label shortened from the standard text"
+      }
+    },
+    {
+      "id": "ccss_6_ee_a_2",
+      "code": "6.EE.A.2",
+      "name_en": "Write, read and evaluate expressions with letters",
+      "statement": "Write, read, and evaluate expressions in which letters stand for numbers.",
+      "layer": 1,
+      "prereqs": [
+        "ccss_5_oa_a_2"
+      ],
+      "source": {
+        "name": "Common Core State Standards for Mathematics, 6.EE.A.2 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
+        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9d6298-d7cc-11e8-824f-0242ac160002",
+        "license": "CC BY 4.0",
+        "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
+        "code": "6.EE.A.2",
+        "statement": "Write, read, and evaluate expressions in which letters stand for numbers.",
+        "adapted": false,
+        "note": "label shortened from the standard text"
+      }
+    },
+    {
+      "id": "ccss_6_ns_b_4",
+      "code": "6.NS.B.4",
+      "name_en": "Find greatest common factor and least common multiple",
+      "statement": "Find the greatest common factor of two whole numbers less than or equal to 100 and the least common multiple of two whole numbers less than or equal to 12. Use the distributive property to express a sum of two whole numbers 1—100 with a common factor as a multiple of a sum of two whole numbers with no common factor. *For example, express $36 + 8$ as $4(9 + 2)$.*",
+      "layer": 1,
+      "prereqs": [
+        "ccss_5_oa_a_2"
+      ],
+      "source": {
+        "name": "Common Core State Standards for Mathematics, 6.NS.B.4 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
+        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9ee241-d7cc-11e8-824f-0242ac160002",
+        "license": "CC BY 4.0",
+        "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
+        "code": "6.NS.B.4",
+        "statement": "Find the greatest common factor of two whole numbers less than or equal to 100 and the least common multiple of two whole numbers less than or equal to 12. Use the distributive property to express a sum of two whole numbers 1—100 with a common factor as a multiple of a sum of two whole numbers with no common factor. *For example, express $36 + 8$ as $4(9 + 2)$.*",
+        "adapted": false,
+        "note": "label shortened from the standard text"
+      }
+    },
+    {
+      "id": "ccss_7_rp_a_1",
+      "code": "7.RP.A.1",
+      "name_en": "Compute unit rates with ratios of fractions",
+      "statement": "Compute unit rates associated with ratios of fractions, including ratios of lengths, areas and other quantities measured in like or different units. *For example, if a person walks $\\frac{1}{2}$ mile in each $\\frac{1}{4}$ hour, compute the unit rate as the complex fraction $\\frac{\\frac{1}{2}}{\\frac{1}{4}}$  miles per hour, equivalently 2 miles per hour.*",
+      "layer": 1,
+      "prereqs": [
+        "ccss_6_rp_a_2"
+      ],
+      "source": {
+        "name": "Common Core State Standards for Mathematics, 7.RP.A.1 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
+        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9c3a21-d7cc-11e8-824f-0242ac160002",
+        "license": "CC BY 4.0",
+        "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
+        "code": "7.RP.A.1",
+        "statement": "Compute unit rates associated with ratios of fractions, including ratios of lengths, areas and other quantities measured in like or different units. *For example, if a person walks $\\frac{1}{2}$ mile in each $\\frac{1}{4}$ hour, compute the unit rate as the complex fraction $\\frac{\\frac{1}{2}}{\\frac{1}{4}}$  miles per hour, equivalently 2 miles per hour.*",
+        "adapted": false,
+        "note": "label shortened from the standard text"
+      }
+    },
+    {
+      "id": "ccss_3_md_c_5",
+      "code": "3.MD.C.5",
+      "name_en": "Recognize area as an attribute of plane figures",
+      "statement": "Recognize area as an attribute of plane figures and understand concepts of area measurement.",
+      "layer": 2,
+      "prereqs": [
+        "ccss_1_g_a_2",
+        "ccss_2_md_a_1"
+      ],
+      "source": {
+        "name": "Common Core State Standards for Mathematics, 3.MD.C.5 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
+        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9f5a86-d7cc-11e8-824f-0242ac160002",
+        "license": "CC BY 4.0",
+        "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
+        "code": "3.MD.C.5",
+        "statement": "Recognize area as an attribute of plane figures and understand concepts of area measurement.",
+        "adapted": false,
+        "note": "label shortened from the standard text"
+      }
+    },
+    {
+      "id": "ccss_6_ee_a_3",
+      "code": "6.EE.A.3",
+      "name_en": "Apply properties of operations to generate equivalent expressions",
+      "statement": "Apply the properties of operations to generate equivalent expressions. *For example, apply the distributive property to the expression $3(2 + x)$ to produce the equivalent expression 6 + 3x; apply the distributive property to the expression 24x + 18y to produce the equivalent expression $6(4x + 3y)$; apply properties of operations to y + y + y to produce the equivalent expression 3y.*",
+      "layer": 2,
+      "prereqs": [
+        "ccss_3_oa_b_5",
+        "ccss_5_oa_a_2",
+        "ccss_6_ee_a_2",
+        "ccss_6_ns_b_4"
+      ],
+      "source": {
+        "name": "Common Core State Standards for Mathematics, 6.EE.A.3 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
+        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9e3b67-d7cc-11e8-824f-0242ac160002",
+        "license": "CC BY 4.0",
+        "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
+        "code": "6.EE.A.3",
+        "statement": "Apply the properties of operations to generate equivalent expressions. *For example, apply the distributive property to the expression $3(2 + x)$ to produce the equivalent expression 6 + 3x; apply the distributive property to the expression 24x + 18y to produce the equivalent expression $6(4x + 3y)$; apply properties of operations to y + y + y to produce the equivalent expression 3y.*",
+        "adapted": false,
+        "note": "label shortened from the standard text"
+      }
+    },
+    {
+      "id": "ccss_6_ee_a_4",
+      "code": "6.EE.A.4",
+      "name_en": "Identify when two expressions are equivalent",
+      "statement": "Identify when two expressions are equivalent (i.e., when the two expressions name the same number regardless of which value is substituted into them). *For example, the expressions y + y + y and 3y are equivalent because they name the same number regardless of which number y stands for.*",
+      "layer": 2,
+      "prereqs": [
+        "ccss_3_oa_b_5",
+        "ccss_5_oa_a_2",
+        "ccss_6_ee_a_2",
+        "ccss_6_ns_b_4"
+      ],
+      "source": {
+        "name": "Common Core State Standards for Mathematics, 6.EE.A.4 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
+        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9edd45-d7cc-11e8-824f-0242ac160002",
+        "license": "CC BY 4.0",
+        "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
+        "code": "6.EE.A.4",
+        "statement": "Identify when two expressions are equivalent (i.e., when the two expressions name the same number regardless of which value is substituted into them). *For example, the expressions y + y + y and 3y are equivalent because they name the same number regardless of which number y stands for.*",
+        "adapted": false,
+        "note": "label shortened from the standard text"
+      }
+    },
+    {
+      "id": "ccss_6_ee_b_6",
+      "code": "6.EE.B.6",
+      "name_en": "Use variables to represent numbers in expressions",
+      "statement": "Use variables to represent numbers and write expressions when solving a real-world or mathematical problem; understand that a variable can represent an unknown number, or, depending on the purpose at hand, any number in a specified set.",
+      "layer": 2,
+      "prereqs": [
+        "ccss_6_ee_a_2"
+      ],
+      "source": {
+        "name": "Common Core State Standards for Mathematics, 6.EE.B.6 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
+        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9ff310-d7cc-11e8-824f-0242ac160002",
+        "license": "CC BY 4.0",
+        "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
+        "code": "6.EE.B.6",
+        "statement": "Use variables to represent numbers and write expressions when solving a real-world or mathematical problem; understand that a variable can represent an unknown number, or, depending on the purpose at hand, any number in a specified set.",
+        "adapted": false,
+        "note": "label shortened from the standard text"
+      }
+    },
+    {
+      "id": "ccss_7_rp_a_2",
+      "code": "7.RP.A.2",
+      "name_en": "Recognize and represent proportional relationships",
+      "statement": "Recognize and represent proportional relationships between quantities.",
+      "layer": 2,
+      "prereqs": [
+        "ccss_6_rp_a_2",
+        "ccss_6_rp_a_3",
+        "ccss_7_rp_a_1"
+      ],
+      "source": {
+        "name": "Common Core State Standards for Mathematics, 7.RP.A.2 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
+        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9d7951-d7cc-11e8-824f-0242ac160002",
+        "license": "CC BY 4.0",
+        "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
+        "code": "7.RP.A.2",
+        "statement": "Recognize and represent proportional relationships between quantities.",
+        "adapted": false,
+        "note": "label shortened from the standard text"
+      }
+    },
+    {
+      "id": "ccss_3_md_c_6",
+      "code": "3.MD.C.6",
+      "name_en": "Measure areas by counting unit squares",
+      "statement": "Measure areas by counting unit squares (square cm, square m, square in, square ft, and improvised units).",
+      "layer": 3,
+      "prereqs": [
+        "ccss_2_g_a_2",
+        "ccss_3_md_c_5"
+      ],
+      "source": {
+        "name": "Common Core State Standards for Mathematics, 3.MD.C.6 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
+        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9fddc7-d7cc-11e8-824f-0242ac160002",
+        "license": "CC BY 4.0",
+        "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
+        "code": "3.MD.C.6",
+        "statement": "Measure areas by counting unit squares (square cm, square m, square in, square ft, and improvised units).",
+        "adapted": false,
+        "note": "label shortened from the standard text"
+      }
+    },
+    {
+      "id": "ccss_7_ee_a_1",
+      "code": "7.EE.A.1",
+      "name_en": "Add, subtract, factor and expand linear expressions",
+      "statement": "Apply properties of operations as strategies to add, subtract, factor, and expand linear expressions with rational coefficients.",
+      "layer": 3,
+      "prereqs": [
+        "ccss_6_ee_a_3",
+        "ccss_6_ee_a_4"
+      ],
+      "source": {
+        "name": "Common Core State Standards for Mathematics, 7.EE.A.1 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
+        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9c313b-d7cc-11e8-824f-0242ac160002",
+        "license": "CC BY 4.0",
+        "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
+        "code": "7.EE.A.1",
+        "statement": "Apply properties of operations as strategies to add, subtract, factor, and expand linear expressions with rational coefficients.",
+        "adapted": false,
+        "note": "label shortened from the standard text"
+      }
+    },
+    {
+      "id": "ccss_7_ee_b_4_a",
+      "code": "7.EE.B.4.a",
+      "name_en": "Solve word problems with px + q = r",
+      "statement": "Solve word problems leading to equations of the form px + q = r and p(x + q) = r, where p, q, and r are specific rational numbers. Solve equations of these forms fluently. Compare an algebraic solution to an arithmetic solution, identifying the sequence of the operations used in each approach. *For example, the perimeter of a rectangle is 54 cm. Its length is 6 cm. What is its width?*",
+      "layer": 3,
+      "prereqs": [
+        "ccss_6_ee_b_6",
+        "ccss_6_ee_b_7",
+        "ccss_7_ns_a_3"
+      ],
+      "source": {
+        "name": "Common Core State Standards for Mathematics, 7.EE.B.4.a (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
+        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6ba1361d-d7cc-11e8-824f-0242ac160002",
+        "license": "CC BY 4.0",
+        "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
+        "code": "7.EE.B.4.a",
+        "statement": "Solve word problems leading to equations of the form px + q = r and p(x + q) = r, where p, q, and r are specific rational numbers. Solve equations of these forms fluently. Compare an algebraic solution to an arithmetic solution, identifying the sequence of the operations used in each approach. *For example, the perimeter of a rectangle is 54 cm. Its length is 6 cm. What is its width?*",
+        "adapted": false,
+        "note": "label shortened from the standard text"
+      }
+    },
+    {
+      "id": "ccss_7_rp_a_3",
+      "code": "7.RP.A.3",
+      "name_en": "Solve multistep ratio and percent problems",
+      "statement": "Use proportional relationships to solve multistep ratio and percent problems.",
+      "layer": 3,
+      "prereqs": [
+        "ccss_6_rp_a_3",
+        "ccss_7_rp_a_2"
+      ],
+      "source": {
+        "name": "Common Core State Standards for Mathematics, 7.RP.A.3 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
+        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9e4d0c-d7cc-11e8-824f-0242ac160002",
+        "license": "CC BY 4.0",
+        "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
+        "code": "7.RP.A.3",
+        "statement": "Use proportional relationships to solve multistep ratio and percent problems.",
+        "adapted": false,
+        "note": "label shortened from the standard text"
+      }
+    },
+    {
+      "id": "ccss_3_md_c_7_a",
+      "code": "3.MD.C.7.a",
+      "name_en": "Find rectangle area by tiling",
+      "statement": "Find the area of a rectangle with whole-number side lengths by tiling it, and show that the area is the same as would be found by multiplying the side lengths.",
+      "layer": 4,
+      "prereqs": [
+        "ccss_3_md_c_6"
+      ],
+      "source": {
+        "name": "Common Core State Standards for Mathematics, 3.MD.C.7.a (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
+        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6ba108fe-d7cc-11e8-824f-0242ac160002",
+        "license": "CC BY 4.0",
+        "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
+        "code": "3.MD.C.7.a",
+        "statement": "Find the area of a rectangle with whole-number side lengths by tiling it, and show that the area is the same as would be found by multiplying the side lengths.",
+        "adapted": false,
+        "note": "label shortened from the standard text"
+      }
+    },
+    {
+      "id": "ccss_7_sp_c_6",
+      "code": "7.SP.C.6",
+      "name_en": "Approximate probability from relative frequency",
+      "statement": "Approximate the probability of a chance event by collecting data on the chance process that produces it and observing its long-run relative frequency, and predict the approximate relative frequency given the probability. *For example, when rolling a number cube 600 times, predict that a 3 or 6 would be rolled roughly 200 times, but probably not exactly 200 times.*",
+      "layer": 4,
+      "prereqs": [
+        "ccss_7_rp_a_3",
+        "ccss_7_sp_c_5"
+      ],
+      "source": {
+        "name": "Common Core State Standards for Mathematics, 7.SP.C.6 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
+        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9ffc59-d7cc-11e8-824f-0242ac160002",
+        "license": "CC BY 4.0",
+        "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
+        "code": "7.SP.C.6",
+        "statement": "Approximate the probability of a chance event by collecting data on the chance process that produces it and observing its long-run relative frequency, and predict the approximate relative frequency given the probability. *For example, when rolling a number cube 600 times, predict that a 3 or 6 would be rolled roughly 200 times, but probably not exactly 200 times.*",
+        "adapted": false,
+        "note": "label shortened from the standard text"
+      }
+    },
+    {
+      "id": "ccss_8_ee_c_7_b",
+      "code": "8.EE.C.7.b",
+      "name_en": "Solve linear equations with rational number coefficients",
+      "statement": "Solve linear equations with rational number coefficients, including equations whose solutions require expanding expressions using the distributive property and collecting like terms.",
+      "layer": 4,
+      "prereqs": [
+        "ccss_7_ee_a_1",
+        "ccss_7_ee_b_4_a"
+      ],
+      "source": {
+        "name": "Common Core State Standards for Mathematics, 8.EE.C.7.b (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
+        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6ba1c7ad-d7cc-11e8-824f-0242ac160002",
+        "license": "CC BY 4.0",
+        "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
+        "code": "8.EE.C.7.b",
+        "statement": "Solve linear equations with rational number coefficients, including equations whose solutions require expanding expressions using the distributive property and collecting like terms.",
+        "adapted": false,
+        "note": "label shortened from the standard text"
+      }
+    },
+    {
+      "id": "ccss_3_md_c_7_b",
+      "code": "3.MD.C.7.b",
+      "name_en": "Multiply side lengths to find areas of rectangles",
+      "statement": "Multiply side lengths to find areas of rectangles with whole-number side lengths in the context of solving real world and mathematical problems, and represent whole-number products as rectangular areas in mathematical reasoning.",
+      "layer": 5,
+      "prereqs": [
+        "ccss_3_md_c_7_a"
+      ],
+      "source": {
+        "name": "Common Core State Standards for Mathematics, 3.MD.C.7.b (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
+        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6ba1826d-d7cc-11e8-824f-0242ac160002",
+        "license": "CC BY 4.0",
+        "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
+        "code": "3.MD.C.7.b",
+        "statement": "Multiply side lengths to find areas of rectangles with whole-number side lengths in the context of solving real world and mathematical problems, and represent whole-number products as rectangular areas in mathematical reasoning.",
+        "adapted": false,
+        "note": "label shortened from the standard text"
+      }
+    },
+    {
+      "id": "ccss_7_sp_c_7",
+      "code": "7.SP.C.7",
+      "name_en": "Develop a probability model to find probabilities",
+      "statement": "Develop a probability model and use it to find probabilities of events. Compare probabilities from a model to observed frequencies; if the agreement is not good, explain possible sources of the discrepancy.",
+      "layer": 5,
+      "prereqs": [
+        "ccss_7_rp_a_3",
+        "ccss_7_sp_c_6"
+      ],
+      "source": {
+        "name": "Common Core State Standards for Mathematics, 7.SP.C.7 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
+        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6ba05d6e-d7cc-11e8-824f-0242ac160002",
+        "license": "CC BY 4.0",
+        "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
+        "code": "7.SP.C.7",
+        "statement": "Develop a probability model and use it to find probabilities of events. Compare probabilities from a model to observed frequencies; if the agreement is not good, explain possible sources of the discrepancy.",
+        "adapted": false,
+        "note": "label shortened from the standard text"
+      }
+    },
+    {
+      "id": "ccss_7_sp_c_8",
+      "code": "7.SP.C.8",
+      "name_en": "Find probabilities of compound events",
+      "statement": "Find probabilities of compound events using organized lists, tables, tree diagrams, and simulation.",
+      "layer": 6,
+      "prereqs": [
+        "ccss_7_rp_a_3",
+        "ccss_7_sp_c_7"
+      ],
+      "source": {
+        "name": "Common Core State Standards for Mathematics, 7.SP.C.8 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
+        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6ba0aeb7-d7cc-11e8-824f-0242ac160002",
+        "license": "CC BY 4.0",
+        "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
+        "code": "7.SP.C.8",
+        "statement": "Find probabilities of compound events using organized lists, tables, tree diagrams, and simulation.",
+        "adapted": false,
+        "note": "label shortened from the standard text"
+      }
+    },
+    {
+      "id": "ccss_hss_cp_a_1",
+      "code": "HSS-CP.A.1",
+      "name_en": "Describe events as subsets of a sample space",
+      "statement": "Describe events as subsets of a sample space (the set of outcomes) using characteristics (or categories) of the outcomes, or as unions, intersections, or complements of other events (\"or,\" \"and,\" \"not\").",
+      "layer": 7,
+      "prereqs": [
+        "ccss_7_sp_c_8"
+      ],
+      "source": {
+        "name": "Common Core State Standards for Mathematics, HSS-CP.A.1 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
+        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9c8a61-d7cc-11e8-824f-0242ac160002",
+        "license": "CC BY 4.0",
+        "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
+        "code": "HSS-CP.A.1",
+        "statement": "Describe events as subsets of a sample space (the set of outcomes) using characteristics (or categories) of the outcomes, or as unions, intersections, or complements of other events (\"or,\" \"and,\" \"not\").",
+        "adapted": false,
+        "note": "label shortened from the standard text"
+      }
+    },
+    {
+      "id": "ccss_hss_cp_a_3",
+      "code": "HSS-CP.A.3",
+      "name_en": "Understand conditional probability and independence",
+      "statement": "Understand the conditional probability of A given B as $\\frac{P(A and B)}{P(B)}$, and interpret independence of A and B as saying that the conditional probability of A given B is the same as the probability of A, and the conditional probability of B given A is the same as the probability of B.",
+      "layer": 8,
+      "prereqs": [
+        "ccss_hss_cp_a_1"
+      ],
+      "source": {
+        "name": "Common Core State Standards for Mathematics, HSS-CP.A.3 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
+        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6b9e8364-d7cc-11e8-824f-0242ac160002",
+        "license": "CC BY 4.0",
+        "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
+        "code": "HSS-CP.A.3",
+        "statement": "Understand the conditional probability of A given B as $\\frac{P(A and B)}{P(B)}$, and interpret independence of A and B as saying that the conditional probability of A given B is the same as the probability of A, and the conditional probability of B given A is the same as the probability of B.",
+        "adapted": false,
+        "note": "label shortened from the standard text"
+      }
+    },
+    {
+      "id": "ccss_hss_cp_b_6",
+      "code": "HSS-CP.B.6",
+      "name_en": "Find conditional probability as a fraction of outcomes",
+      "statement": "Find the conditional probability of A given B as the fraction of B's outcomes that also belong to A, and interpret the answer in terms of the model.",
+      "layer": 9,
+      "prereqs": [
+        "ccss_7_sp_c_8",
+        "ccss_hss_cp_a_1",
+        "ccss_hss_cp_a_3"
+      ],
+      "source": {
+        "name": "Common Core State Standards for Mathematics, HSS-CP.B.6 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
+        "url": "https://satchelcommons.com/ims/case/v1p0/CFItems/6ba0213a-d7cc-11e8-824f-0242ac160002",
+        "license": "CC BY 4.0",
+        "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
+        "code": "HSS-CP.B.6",
+        "statement": "Find the conditional probability of A given B as the fraction of B's outcomes that also belong to A, and interpret the answer in terms of the model.",
+        "adapted": false,
+        "note": "label shortened from the standard text"
+      }
+    }
+  ],
+  "edges_used": [
+    [
+      "ccss_1_g_a_2",
+      "ccss_3_md_c_5"
+    ],
+    [
+      "ccss_1_md_a_2",
+      "ccss_2_md_a_1"
+    ],
+    [
+      "ccss_2_g_a_2",
+      "ccss_3_md_c_6"
+    ],
+    [
+      "ccss_2_md_a_1",
+      "ccss_3_md_c_5"
+    ],
+    [
+      "ccss_3_md_c_5",
+      "ccss_3_md_c_6"
+    ],
+    [
+      "ccss_3_md_c_6",
+      "ccss_3_md_c_7_a"
+    ],
+    [
+      "ccss_3_md_c_7_a",
+      "ccss_3_md_c_7_b"
+    ],
+    [
+      "ccss_3_oa_b_5",
+      "ccss_6_ee_a_3"
+    ],
+    [
+      "ccss_3_oa_b_5",
+      "ccss_6_ee_a_4"
+    ],
+    [
+      "ccss_5_oa_a_2",
+      "ccss_6_ee_a_2"
+    ],
+    [
+      "ccss_5_oa_a_2",
+      "ccss_6_ee_a_3"
+    ],
+    [
+      "ccss_5_oa_a_2",
+      "ccss_6_ee_a_4"
+    ],
+    [
+      "ccss_5_oa_a_2",
+      "ccss_6_ns_b_4"
+    ],
+    [
+      "ccss_6_ee_a_2",
+      "ccss_6_ee_a_3"
+    ],
+    [
+      "ccss_6_ee_a_2",
+      "ccss_6_ee_a_4"
+    ],
+    [
+      "ccss_6_ee_a_2",
+      "ccss_6_ee_b_6"
+    ],
+    [
+      "ccss_6_ee_a_3",
+      "ccss_7_ee_a_1"
+    ],
+    [
+      "ccss_6_ee_a_4",
+      "ccss_7_ee_a_1"
+    ],
+    [
+      "ccss_6_ee_b_6",
+      "ccss_7_ee_b_4_a"
+    ],
+    [
+      "ccss_6_ee_b_7",
+      "ccss_7_ee_b_4_a"
+    ],
+    [
+      "ccss_6_ns_b_4",
+      "ccss_6_ee_a_3"
+    ],
+    [
+      "ccss_6_ns_b_4",
+      "ccss_6_ee_a_4"
+    ],
+    [
+      "ccss_6_rp_a_2",
+      "ccss_7_rp_a_1"
+    ],
+    [
+      "ccss_6_rp_a_2",
+      "ccss_7_rp_a_2"
+    ],
+    [
+      "ccss_6_rp_a_3",
+      "ccss_7_rp_a_2"
+    ],
+    [
+      "ccss_6_rp_a_3",
+      "ccss_7_rp_a_3"
+    ],
+    [
+      "ccss_7_ee_a_1",
+      "ccss_8_ee_c_7_b"
+    ],
+    [
+      "ccss_7_ee_b_4_a",
+      "ccss_8_ee_c_7_b"
+    ],
+    [
+      "ccss_7_ns_a_3",
+      "ccss_7_ee_b_4_a"
+    ],
+    [
+      "ccss_7_rp_a_1",
+      "ccss_7_rp_a_2"
+    ],
+    [
+      "ccss_7_rp_a_2",
+      "ccss_7_rp_a_3"
+    ],
+    [
+      "ccss_7_rp_a_3",
+      "ccss_7_sp_c_6"
+    ],
+    [
+      "ccss_7_rp_a_3",
+      "ccss_7_sp_c_7"
+    ],
+    [
+      "ccss_7_rp_a_3",
+      "ccss_7_sp_c_8"
+    ],
+    [
+      "ccss_7_sp_c_5",
+      "ccss_7_sp_c_6"
+    ],
+    [
+      "ccss_7_sp_c_6",
+      "ccss_7_sp_c_7"
+    ],
+    [
+      "ccss_7_sp_c_7",
+      "ccss_7_sp_c_8"
+    ],
+    [
+      "ccss_7_sp_c_8",
+      "ccss_hss_cp_a_1"
+    ],
+    [
+      "ccss_7_sp_c_8",
+      "ccss_hss_cp_b_6"
+    ],
+    [
+      "ccss_hss_cp_a_1",
+      "ccss_hss_cp_a_3"
+    ],
+    [
+      "ccss_hss_cp_a_1",
+      "ccss_hss_cp_b_6"
+    ],
+    [
+      "ccss_hss_cp_a_3",
+      "ccss_hss_cp_b_6"
+    ],
+    [
+      "ccss_k_g_b_6",
+      "ccss_1_g_a_2"
+    ]
+  ]
+}
