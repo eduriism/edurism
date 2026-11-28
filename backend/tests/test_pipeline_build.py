@@ -12,7 +12,9 @@ from pipeline.bedrock import StubBedrockClient
 from pipeline.common import dumps_stable, source_hash
 
 ROOT = Path(__file__).resolve().parents[2]
-CONTENT_PATH = ROOT / "content" / "content.json"
+# Hand-written content as it was before any real pipeline run (content/content.json minus
+# generated questions and machine translations), so these tests do not depend on what a run added.
+CONTENT_PATH = Path(__file__).parent / "fixtures" / "content_base.json"
 SCHEMA_PATH = ROOT / "content" / "schema.json"
 CONTENT = json.loads(CONTENT_PATH.read_text(encoding="utf-8"))
 FAKE = json.loads(

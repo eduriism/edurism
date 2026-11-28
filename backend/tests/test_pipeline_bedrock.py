@@ -181,3 +181,21 @@ def test_bedrock_module_stays_lambda_friendly():
     """A6 imports this from the Lambda: no sympy/jsonschema imports in bedrock.py."""
     source = Path(bedrock.__file__).read_text(encoding="utf-8")
     assert "import sympy" not in source and "jsonschema" not in source
+
+
+def test_temperature_is_left_out_for_claude_generation_5_and_later():
+    from pipeline.bedrock import build_request, supports_temperature
+
+    claude5 = (
+        "eu.anthropic.claude-haiku-5-5",
+        "eu.anthropic.claude-sonnet-5",
+        "eu.anthropic.claude-opus-5-5",
+    )
+    for model in claude5:
+        assert not supports_temperature(model)
+        req = build_request("x", SCHEMA, tool_name="t", model_id=model, temperature=0.7)
+        assert req["inferenceConfig"] == {"maxTokens": 2000}
+    for model in (MODEL, "eu.amazon.nova-pro-v1:0", "eu.anthropic.claude-sonnet-4-5-20250929-v1:0"):
+        assert supports_temperature(model)
+        req = build_request("x", SCHEMA, tool_name="t", model_id=model, temperature=0.7)
+        assert req["inferenceConfig"] == {"maxTokens": 2000, "temperature": 0.7}

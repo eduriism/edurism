@@ -18,6 +18,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import sys
 import time
 from typing import Any
@@ -47,7 +48,7 @@ class SmokeError(Exception):
 
 def build_request(model_id: str) -> dict[str, Any]:
     """Converse request that forces the model to call our single tool."""
-    return {
+    req: dict[str, Any] = {
         "modelId": model_id,
         "messages": [{"role": "user", "content": [{"text": PROMPT}]}],
         "toolConfig": {
@@ -62,8 +63,13 @@ def build_request(model_id: str) -> dict[str, Any]:
             ],
             "toolChoice": {"tool": {"name": TOOL_NAME}},
         },
-        "inferenceConfig": {"maxTokens": 64, "temperature": 0},
+        "inferenceConfig": {"maxTokens": 64},
     }
+    # Claude generation 5+ rejects `temperature`.
+    # Same rule as pipeline.bedrock.supports_temperature.
+    if not re.search(r"anthropic\.claude-(?:opus|sonnet|haiku)-(?:[5-9]|\d{2,})", model_id):
+        req["inferenceConfig"]["temperature"] = 0
+    return req
 
 
 def extract_tool_input(response: dict[str, Any]) -> dict[str, Any]:

@@ -1,0 +1,488 @@
+{
+  "lang": "tr",
+  "items": {
+    "alg_frac_1": {
+      "source_lang": "en",
+      "source_hash": "30fac9d7d994da46",
+      "answer": "2",
+      "text": "Kutunun içine hangi sayı gelir? $\\frac{1}{x} + \\frac{1}{x+1} = \\frac{\\square x + 1}{x(x+1)}$",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "alg_frac_2": {
+      "source_lang": "en",
+      "source_hash": "2865afd4b29c0083",
+      "answer": "5",
+      "text": "Kutunun içine hangi sayı gelir? $\\frac{x}{2} + \\frac{x}{3} = \\frac{\\square x}{6}$",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "alg_frac_3": {
+      "source_lang": "en",
+      "source_hash": "78fc8216f38ae532",
+      "answer": "5",
+      "text": "Kutunun içine hangi sayı gelir? $\\frac{3}{x} - \\frac{1}{2x} = \\frac{\\square}{2x}$",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "alg_frac_r1": {
+      "source_lang": "en",
+      "source_hash": "c44ec276c6f2187c",
+      "answer": "3",
+      "text": "Kutunun içine hangi sayı gelir? $\\frac{1}{x} + \\frac{1}{2x} = \\frac{\\square}{2x}$",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "alg_frac_r2": {
+      "source_lang": "en",
+      "source_hash": "2fcd52650c811881",
+      "answer": "3",
+      "text": "Kutuya hangi sayı gelmelidir? $\\frac{2}{x} + \\frac{1}{x-1} = \\frac{\\square x - 2}{x(x-1)}$",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "deriv_concept_1": {
+      "source_lang": "en",
+      "source_hash": "f4f8526fcedd9bae",
+      "answer": "3",
+      "text": "$f$ fonksiyonunun grafiğinin $x = 2$ noktasındaki teğeti $y = 3x - 1$ denklemine sahiptir. $f'(2)$ kaçtır?",
+      "key_terms": {
+        "tangent": "teğet"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "deriv_concept_2": {
+      "source_lang": "en",
+      "source_hash": "02bd6c4f9042d2d8",
+      "answer": "5",
+      "text": "$f(x) = 5x + 2$ fonksiyonunun her yerde aynı eğimi vardır. $f'(x)$ nedir?",
+      "key_terms": {
+        "slope": "eğim"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "deriv_concept_3": {
+      "source_lang": "en",
+      "source_hash": "3c26d9eb77edde5b",
+      "answer": "4",
+      "text": "$f(x) = 4x + 1$ fonksiyonunun $x = 1$ ile $x = 3$ arasındaki ortalama eğimini hesaplayın, yani $\\frac{f(3) - f(1)}{3 - 1}$.",
+      "key_terms": {
+        "slope": "eğim"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "deriv_power_1": {
+      "source_lang": "en",
+      "source_hash": "c1e66733a01b7844",
+      "answer": "12",
+      "text": "$f(x) = x^3$ olsun. $f'(2)$ değerini hesaplayın.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "deriv_power_2": {
+      "source_lang": "en",
+      "source_hash": "94c0ed64f13160f7",
+      "answer": "24",
+      "text": "$f(x) = 4x^2$ olsun. $f'(3)$ değerini hesaplayın.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "deriv_power_3": {
+      "source_lang": "en",
+      "source_hash": "8eb398dc11058c48",
+      "answer": "-1/4",
+      "text": "$f(x) = \\frac{1}{x}$ olsun. $f'(2)$ değerini hesaplayın.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "deriv_product_1": {
+      "source_lang": "en",
+      "source_hash": "ac6e409650fdc4d6",
+      "answer": "19",
+      "text": "$u(2) = 3$, $u'(2) = 1$, $v(2) = 4$ ve $v'(2) = 5$ olsun. $f(x) = u(x) \\cdot v(x)$ olsun. $f'(2)$ değerini hesaplayın.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "deriv_product_2": {
+      "source_lang": "en",
+      "source_hash": "58675aad37ea47ca",
+      "answer": "13",
+      "text": "$u(1) = 2$, $u'(1) = 3$, $v(1) = 5$ ve $v'(1) = -1$ olsun. $f(x) = u(x) \\cdot v(x)$ olsun. $f'(1)$ değerini hesaplayın.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "deriv_product_3": {
+      "source_lang": "en",
+      "source_hash": "dee34ae5a3014066",
+      "answer": "7",
+      "text": "$f(x) = x \\cdot (x + 1)$ olsun. Çarpım kuralını kullanarak $f'(3)$ değerini hesaplayın.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "deriv_quotient_1": {
+      "source_lang": "en",
+      "source_hash": "56bb61fc81c710ba",
+      "answer": "-5",
+      "text": "$u(1) = 2$, $u'(1) = 3$, $v(1) = 1$ ve $v'(1) = 4$ olsun. $f(x) = \\frac{u(x)}{v(x)}$ fonksiyonu veriliyor. $f'(1)$ değerini hesaplayın.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "deriv_quotient_2": {
+      "source_lang": "en",
+      "source_hash": "1979350c44378716",
+      "answer": "1/4",
+      "text": "$f(x) = \\frac{x}{x+1}$ olsun. $f'(1)$ değerini hesaplayın.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "deriv_quotient_3": {
+      "source_lang": "en",
+      "source_hash": "204c6bbd9c4f48e2",
+      "answer": "-1/2",
+      "text": "$f(x) = \\frac{x+2}{x}$ olsun. $f'(2)$ değerini hesaplayın.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "deriv_quotient_r1": {
+      "source_lang": "en",
+      "source_hash": "72b8615778c42fcc",
+      "answer": "-5/4",
+      "text": "$f(x) = \\frac{1}{x} + \\frac{1}{x+1}$ olsun. $f'(1)$ değerini hesaplayın.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "deriv_quotient_r2": {
+      "source_lang": "en",
+      "source_hash": "c53b4819a022d2f2",
+      "answer": "17/36",
+      "text": "$f(x) = \\frac{x}{x+1} + \\frac{x}{x+2}$ olsun. $f'(1)$ değerini hesaplayın.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "deriv_sum_1": {
+      "source_lang": "en",
+      "source_hash": "2c2be8e5249fa49c",
+      "answer": "8",
+      "text": "$g'(2) = 3$ ve $h'(2) = 5$ olsun. $f(x) = g(x) + h(x)$ olsun. $f'(2)$ değerini hesaplayın.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "deriv_sum_2": {
+      "source_lang": "en",
+      "source_hash": "76712006a1da494a",
+      "answer": "5",
+      "text": "$g'(1) = 4$ ve $h'(1) = -1$ olsun. $f(x) = g(x) - h(x)$ olsun. $f'(1)$ değerini hesaplayın.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "deriv_sum_3": {
+      "source_lang": "en",
+      "source_hash": "0d33cf4fbb2f5ed1",
+      "answer": "9",
+      "text": "$g'(0) = 2$ olduğunu varsayalım. $f(x) = g(x) + 7x$ olsun. $f'(0)$ değerini hesaplayın.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "frac_add_1": {
+      "source_lang": "en",
+      "source_hash": "a8806cd027413f00",
+      "answer": "7/12",
+      "text": "Hesaplayın: $\\frac{1}{3} + \\frac{1}{4}$",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "frac_add_2": {
+      "source_lang": "en",
+      "source_hash": "7a2bb56944ae0d6d",
+      "answer": "1/2",
+      "text": "Hesaplayın: $\\frac{2}{5} + \\frac{1}{10}$",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "frac_add_3": {
+      "source_lang": "en",
+      "source_hash": "22419b66008293db",
+      "answer": "2/3",
+      "text": "$\\frac{1}{2} + \\frac{1}{6}$ işlemini hesaplayın.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "frac_add_r1": {
+      "source_lang": "en",
+      "source_hash": "92e9bc29cfb1974a",
+      "answer": "7/10",
+      "text": "Hesaplayın: $\\frac{1}{2} + \\frac{1}{5}$",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "frac_add_r2": {
+      "source_lang": "en",
+      "source_hash": "f629da82bce7e5dc",
+      "answer": "5/6",
+      "text": "Hesaplayın: $\\frac{2}{3} + \\frac{1}{6}$",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "frac_concept_1": {
+      "source_lang": "en",
+      "source_hash": "acc9d10d1de7dadf",
+      "answer": "3/8",
+      "text": "Bir pizza 8 eşit dilime kesiliyor. Sen 3 dilim yiyorsun. Pizzanın hangi kesri yenmiştir?",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "frac_concept_2": {
+      "source_lang": "en",
+      "source_hash": "21dcdf590c439d03",
+      "answer": "3",
+      "text": "$\\frac{1}{4}$ sayısının $12$ ile çarpımı kaçtır?",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "frac_concept_3": {
+      "source_lang": "en",
+      "source_hash": "90a013c31fdbecdd",
+      "answer": "8",
+      "text": "Kaç sekizde bir bütünü oluşturur?",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "frac_div_g1": {
+      "source_lang": "en",
+      "source_hash": "72d509ddb0cc3b5e",
+      "answer": "4",
+      "text": "$\\frac{2}{3} \\div \\frac{1}{6}$ işlemini hesaplayın.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "frac_div_g2": {
+      "source_lang": "en",
+      "source_hash": "d3165d7438997c4e",
+      "answer": "6",
+      "text": "Bir bahçe yatağı $\\frac{3}{4}$ metre uzunluğundadır. Her bitki $\\frac{1}{8}$ metre yer ister. Yatağın boyunca kaç bitki sığar? $\\frac{3}{4} \\div \\frac{1}{8}$ işlemini hesapla.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "frac_div_g3": {
+      "source_lang": "en",
+      "source_hash": "29bef29e19ffb524",
+      "answer": "15/4",
+      "text": "$\\frac{5}{6} \\div \\frac{2}{9}$ işlemini hesapla.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "frac_equiv_1": {
+      "source_lang": "en",
+      "source_hash": "2e4cc34d11d09f26",
+      "answer": "8",
+      "text": "Kutunun içine hangi sayı gelir? $\\frac{2}{3} = \\frac{\\square}{12}$",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "frac_equiv_2": {
+      "source_lang": "en",
+      "source_hash": "7ebd96821b227648",
+      "answer": "4",
+      "text": "Kutunun içine hangi sayı gelir? $\\frac{18}{24} = \\frac{3}{\\square}$",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "frac_equiv_3": {
+      "source_lang": "en",
+      "source_hash": "d020aed3a69d8fa5",
+      "answer": "15",
+      "text": "$\\frac{3}{4}$ kesrini paydası $20$ olacak şekilde yeniden yazın. Yeni pay kaçtır?",
+      "key_terms": {
+        "numerator": "pay",
+        "denominator": "payda"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "frac_mul_1": {
+      "source_lang": "en",
+      "source_hash": "760d44a2fe6bd1cb",
+      "answer": "1/2",
+      "text": "Hesaplayın: $\\frac{2}{3} \\cdot \\frac{3}{4}$",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "frac_mul_2": {
+      "source_lang": "en",
+      "source_hash": "d8ab8d67b1b6880e",
+      "answer": "6",
+      "text": "Hesaplayın: $\\frac{3}{5} \\cdot 10$",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "frac_mul_3": {
+      "source_lang": "en",
+      "source_hash": "31317b9ced07ab30",
+      "answer": "2/7",
+      "text": "Hesaplayın: $\\frac{1}{2} \\cdot \\frac{4}{7}$",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "func_concept_1": {
+      "source_lang": "en",
+      "source_hash": "c37ba7f1d3bf1b1c",
+      "answer": "11",
+      "text": "$f(x) = 2x + 3$ olsun. $f(4)$ değerini hesaplayın.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "func_concept_2": {
+      "source_lang": "en",
+      "source_hash": "9503d89fd15b730a",
+      "answer": "7",
+      "text": "$f(x) = 5 - x$ olsun. $f(-2)$ değerini hesaplayın.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "func_concept_3": {
+      "source_lang": "en",
+      "source_hash": "beae1ec318b3e7f6",
+      "answer": "-4",
+      "text": "$f(x) = 3x - 4$ olsun. $f(0)$ değerini hesaplayın.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "func_linear_g1": {
+      "source_lang": "en",
+      "source_hash": "30aab806595bb677",
+      "answer": "14",
+      "text": "$f(x) = 3x + 2$ fonksiyonu doğrusaldır. $f(4)$ kaçtır?",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "func_linear_g2": {
+      "source_lang": "en",
+      "source_hash": "0957c505a3d65e79",
+      "answer": "2",
+      "text": "Bir doğru $(0, 5)$ ve $(2, 9)$ noktalarından geçiyor. Bu doğrunun eğimi nedir?",
+      "key_terms": {
+        "slope": "eğim"
+      },
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "func_linear_g3": {
+      "source_lang": "en",
+      "source_hash": "5f40ac38a8e10aef",
+      "answer": "19",
+      "text": "Doğrusal bir fonksiyonda $f(1) = 7$ ve $f(3) = 13$ dir. $f(5)$ değerini hesapla.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "lin_eq_g1": {
+      "source_lang": "en",
+      "source_hash": "29d52b21e7b7e613",
+      "answer": "5",
+      "text": "$x$ için çöz: $3x + 5 = 20$.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "lin_eq_g2": {
+      "source_lang": "en",
+      "source_hash": "5e42eaac43a96396",
+      "answer": "32",
+      "text": "$y$ için çözün: $\\frac{y}{4} - 3 = 5$.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "neg_numbers_1": {
+      "source_lang": "en",
+      "source_hash": "19704b2a34179a62",
+      "answer": "5",
+      "text": "Hesaplayın: $-3 + 8$",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "neg_numbers_2": {
+      "source_lang": "en",
+      "source_hash": "f9cab5dfdfcfb3f5",
+      "answer": "-5",
+      "text": "Hesaplayın: $4 - 9$",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "neg_numbers_3": {
+      "source_lang": "en",
+      "source_hash": "1299d1a0aec409ec",
+      "answer": "24",
+      "text": "$(-6) \\cdot (-4)$ işlemini hesaplayın.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "order_ops_1": {
+      "source_lang": "en",
+      "source_hash": "acb9be119d9aa86f",
+      "answer": "23",
+      "text": "Hesapla: $3 + 4 \\cdot 5$",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "order_ops_2": {
+      "source_lang": "en",
+      "source_hash": "55cc0c727ae0cc8d",
+      "answer": "19",
+      "text": "Hesaplayın: $(2 + 3) \\cdot 4 - 1$",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "order_ops_3": {
+      "source_lang": "en",
+      "source_hash": "4f776540245d13d4",
+      "answer": "5",
+      "text": "Hesapla: $10 - 2 \\cdot 3 + 1$.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "powers_1": {
+      "source_lang": "en",
+      "source_hash": "3945ef7b2861f54e",
+      "answer": "32",
+      "text": "$2^5$ işlemini hesaplayın.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "powers_2": {
+      "source_lang": "en",
+      "source_hash": "cf3bc02dc7f81dcd",
+      "answer": "7",
+      "text": "Kutunun içine hangi sayı gelir? $x^3 \\cdot x^4 = x^{\\square}$",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "powers_3": {
+      "source_lang": "en",
+      "source_hash": "cbd7d9c2ca77a6e0",
+      "answer": "64",
+      "text": "$4^3$ işlemini hesaplayın.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "var_expr_1": {
+      "source_lang": "en",
+      "source_hash": "9457771c0b604a51",
+      "answer": "17",
+      "text": "$x = 5$ için $3x + 2$ değerini hesaplayın.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "var_expr_2": {
+      "source_lang": "en",
+      "source_hash": "f82247e6f53e2f12",
+      "answer": "14",
+      "text": "$x = 4$ için $2(x + 3)$ değerini hesaplayın.",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    },
+    "var_expr_3": {
+      "source_lang": "en",
+      "source_hash": "01a94c9d4886e05f",
+      "answer": "6",
+      "text": "Kutunun içine hangi sayı gelir? $4a + 3a - a = \\square \\cdot a$",
+      "key_terms": {},
+      "model_id": "eu.anthropic.claude-haiku-5-5"
+    }
+  }
+}
