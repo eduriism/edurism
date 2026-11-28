@@ -47,9 +47,21 @@ export function conceptName(
   index: ContentIndex,
   id: string,
   ...langs: (string | null | undefined)[]
-): { text: string; lang: string } {
+): { text: string; lang: string; auto: boolean } {
   const concept = index.concepts.get(id);
-  return (concept ? pickText(concept.name, ...langs) : null) ?? { text: id, lang: 'en' };
+  const hit = concept ? pickText(concept.name, ...langs) : null;
+  if (!hit) return { text: id, lang: 'en', auto: false };
+  // `auto`: a shipped machine translation, labelled "auto-translated" (7c.2).
+  return { ...hit, auto: concept?.translation_status?.[hit.lang] === 'machine' };
+}
+
+/** True when any of the concept names shown in `langs` is a machine translation. */
+export function anyNameAuto(
+  index: ContentIndex,
+  ids: readonly string[],
+  ...langs: (string | null | undefined)[]
+): boolean {
+  return ids.some((id) => conceptName(index, id, ...langs).auto);
 }
 
 /**

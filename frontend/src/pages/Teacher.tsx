@@ -3,7 +3,7 @@ import { ClassHeatmap, type HeatmapNode } from '../components/teacher/ClassHeatm
 import { useContent } from '../content/ContentProvider';
 import { useI18n } from '../i18n/useT';
 import { simulateClass } from '../teacher/simulateClass';
-import { conceptName } from './flow';
+import { anyNameAuto, conceptName } from './flow';
 
 const CARD = 'flex flex-col gap-1 border-t-2 border-navy pt-4';
 
@@ -46,6 +46,11 @@ export default function Teacher() {
       {summary ? (
         <p className="text-base text-navy" data-testid="sample-note">
           {t('teacher.sampleNote', { count: summary.size })}
+        </p>
+      ) : null}
+      {index && summary && anyNameAuto(index, summary.mapConceptIds, uiLang) ? (
+        <p className="text-sm text-slate" data-testid="names-auto">
+          {t('result.map.namesAuto')}
         </p>
       ) : null}
     </header>
@@ -148,6 +153,7 @@ export default function Teacher() {
           {t('teacher.map.heading')}
         </h2>
         <p className="text-base text-navy">{t('teacher.map.intro')}</p>
+
         <div className="rounded-3xl border-2 border-mist bg-white p-3 sm:p-5">
           <ClassHeatmap
             nodes={nodes}

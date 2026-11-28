@@ -16,6 +16,7 @@ import { useSession } from '../state/session';
 import {
   BTN_PRIMARY,
   BTN_SECONDARY,
+  anyNameAuto,
   conceptName,
   languageBarrierLikely,
   languageName,
@@ -99,7 +100,14 @@ export function Result() {
     );
   }
 
-  const rootName = d.root ? conceptName(index, d.root, ...nameLangs).text : null;
+  const root = d.root ? conceptName(index, d.root, ...nameLangs) : null;
+  const rootName = root?.text ?? null;
+  // Machine-translated concept names on the map: said once, in the legend.
+  const namesAuto = anyNameAuto(
+    index,
+    nodes.map((n) => n.id),
+    ...nameLangs,
+  );
   const classLangName = languageName(state.classLang, uiLang);
   const thinkLangName = languageName(thinkLang, uiLang);
   const next = nextAfterResult(d.outcome);
@@ -162,6 +170,9 @@ export function Result() {
             />
             <span>{summary}</span>
           </p>
+          {d.outcome === 'concept' && root?.auto ? (
+            <p className="-mt-2 text-sm text-navy-tint">{t('result.nameAuto')}</p>
+          ) : null}
           <p className="text-lg leading-relaxed text-cloud">{detail}</p>
           {alsoLanguage ? (
             <p className="text-base leading-relaxed text-navy-tint">
@@ -224,6 +235,7 @@ export function Result() {
                   untested: t('result.map.untested'),
                   root: t('result.map.root'),
                   language: t('result.map.language'),
+                  ...(namesAuto ? { namesAuto: t('result.map.namesAuto') } : {}),
                   needs: (names) => t('result.map.needs', { names }),
                 }}
               />

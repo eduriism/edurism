@@ -7,7 +7,7 @@
   "result.summary.none": "No encontramos ningún hueco en el mapa.",
   "result.summary.noneDetail": "Quizá fue solo un despiste. Tu siguiente paso: intenta el ejercicio otra vez.",
   "result.summary.unknown": "Todavía no pudimos comprobarlo.",
-  "result.summary.unknownDetail": "No había preguntas que pudiéramos mostrar en tus idiomas. Prueba con otro idioma u otro ejercicio.",
+  "result.summary.unknownDetail": "No había preguntas que pudiéramos mostrar en tus idiomas. Prueba con otro idioma u otro tema.",
   "result.summary.alsoLanguage": "Puede que el idioma también te frene, así que tus pasos están en {language}.",
   "result.confidence": "Seguridad de Edurism: {percent} %",
   "result.reflection.title": "Tu suposición",
@@ -19,8 +19,6 @@
   "result.map.heading": "El mapa",
   "result.map.title": "Mapa de temas: cada tema y en qué se apoya",
   "result.map.root": "Tu siguiente paso",
-  "result.map.mastered": "Esto lo sabes",
-  "result.map.open": "Se apoya en tu siguiente paso",
   "result.map.needs": "Se apoya en: {names}",
   "result.next.repair": "Ir a tu siguiente paso",
   "result.next.words": "Ver las palabras",
@@ -188,5 +186,8 @@
   "landing.map.top": "Ecuaciones lineales",
   "landing.map.second": "px + q = r",
   "landing.map.third": "Variables",
-  "landing.map.gap": "Expresiones"
+  "landing.map.gap": "Expresiones",
+  "result.nameAuto": "Este nombre está traducido automáticamente.",
+  "result.map.namesAuto": "Nombres de los conceptos: traducidos automáticamente",
+  "block.mathTable": "Tabla (se desplaza de lado)"
 }

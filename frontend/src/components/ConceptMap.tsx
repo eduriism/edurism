@@ -26,6 +26,8 @@ export interface ConceptMapLabels {
   root: string;
   /** Language badge: wrong in the class language, right in the think language. */
   language: string;
+  /** Shown in the legend when the concept names are machine translations. */
+  namesAuto?: string;
   /** "needs: {list}" style prefix for the text alternative; gets the names joined. */
   needs: (names: string) => string;
 }
@@ -318,6 +320,11 @@ export function ConceptMap({
           </span>
           {labels.language}
         </span>
+        {labels.namesAuto ? (
+          <span className="inline-flex items-center text-slate" data-legend="auto">
+            {labels.namesAuto}
+          </span>
+        ) : null}
       </figcaption>
 
       <ul className="sr-only" aria-labelledby={titleId} dir={dir}>

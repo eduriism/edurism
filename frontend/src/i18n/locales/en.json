@@ -7,7 +7,7 @@
   "result.summary.none": "We didn't find a gap on the map.",
   "result.summary.noneDetail": "Maybe it was just a slip. Your next step: try the exercise again.",
   "result.summary.unknown": "We couldn't check this yet.",
-  "result.summary.unknownDetail": "There were no questions we could show in your languages. Try another language or another exercise.",
+  "result.summary.unknownDetail": "There were no questions we could show in your languages. Try another language or another topic.",
   "result.summary.alsoLanguage": "The language may also be getting in the way, so your steps are shown in {language}.",
   "result.confidence": "How sure Edurism is: {percent}%",
   "result.reflection.title": "Your guess",
@@ -19,8 +19,6 @@
   "result.map.heading": "The map",
   "result.map.title": "Concept map: each concept and what it builds on",
   "result.map.root": "Your next step",
-  "result.map.mastered": "You know this",
-  "result.map.open": "Builds on your next step",
   "result.map.needs": "Builds on: {names}",
   "result.next.repair": "Go to your next step",
   "result.next.words": "See the words",
@@ -188,5 +186,8 @@
   "landing.map.top": "Linear equations",
   "landing.map.second": "px + q = r",
   "landing.map.third": "Variables",
-  "landing.map.gap": "Expressions"
+  "landing.map.gap": "Expressions",
+  "result.nameAuto": "This name is auto-translated.",
+  "result.map.namesAuto": "Concept names: auto-translated",
+  "block.mathTable": "Table (scrolls sideways)"
 }

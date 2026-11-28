@@ -121,8 +121,10 @@ export function Start() {
         >
           {title?.text ?? entry.id}
         </span>
-        {!compact && title?.auto ? (
-          <span className="text-sm text-slate">{t('translation.auto')}</span>
+        {title?.auto ? (
+          <span className={compact ? 'text-sm font-normal' : 'text-sm text-slate'}>
+            {compact ? `(${t('translation.auto')})` : t('translation.auto')}
+          </span>
         ) : null}
       </button>
     );
@@ -228,6 +230,9 @@ export function Start() {
           >
             {t('start.suggest.title', { topic: bestTitle?.text ?? bestEntry.id })}
           </h2>
+          {bestTitle?.auto ? (
+            <p className="-mt-2 text-sm text-slate">{t('translation.auto')}</p>
+          ) : null}
           <p className="text-base text-navy">{t('start.suggest.question')}</p>
           <button
             type="button"

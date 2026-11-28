@@ -7,7 +7,7 @@
   "result.summary.none": "Wir haben keine Lücke auf der Karte gefunden.",
   "result.summary.noneDetail": "Vielleicht war es nur ein Flüchtigkeitsfehler. Dein nächster Schritt: Versuch die Aufgabe noch einmal.",
   "result.summary.unknown": "Das konnten wir noch nicht prüfen.",
-  "result.summary.unknownDetail": "Es gab keine Fragen, die wir in deinen Sprachen zeigen konnten. Versuch eine andere Sprache oder eine andere Aufgabe.",
+  "result.summary.unknownDetail": "Es gab keine Fragen, die wir in deinen Sprachen zeigen konnten. Versuch eine andere Sprache oder ein anderes Thema.",
   "result.summary.alsoLanguage": "Vielleicht ist auch die Sprache im Weg. Deshalb zeigen wir deine Schritte auf {language}.",
   "result.confidence": "So sicher ist Edurism: {percent} %",
   "result.reflection.title": "Deine Vermutung",
@@ -19,8 +19,6 @@
   "result.map.heading": "Die Karte",
   "result.map.title": "Themenkarte: jedes Thema und worauf es aufbaut",
   "result.map.root": "Dein nächster Schritt",
-  "result.map.mastered": "Das kannst du",
-  "result.map.open": "Baut auf deinem nächsten Schritt auf",
   "result.map.needs": "Baut auf: {names}",
   "result.next.repair": "Zu deinem nächsten Schritt",
   "result.next.words": "Wörter ansehen",
@@ -188,5 +186,8 @@
   "landing.map.top": "Lineare Gleichungen",
   "landing.map.second": "px + q = r",
   "landing.map.third": "Variablen",
-  "landing.map.gap": "Terme"
+  "landing.map.gap": "Terme",
+  "result.nameAuto": "Dieser Name ist automatisch übersetzt.",
+  "result.map.namesAuto": "Namen der Konzepte: automatisch übersetzt",
+  "block.mathTable": "Tabelle (seitlich scrollbar)"
 }

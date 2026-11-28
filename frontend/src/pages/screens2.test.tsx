@@ -48,10 +48,10 @@ function seedSession(
   window.sessionStorage.setItem('edurism.session.v2', JSON.stringify(state));
 }
 
-function renderAt(path: string) {
+function renderAt(path: string, lang = 'en') {
   return render(
     <MemoryRouter initialEntries={[path]}>
-      <I18nProvider lang="en">
+      <I18nProvider lang={lang}>
         <ContentProvider>
           <SessionProvider>
             <Routes>
@@ -146,6 +146,16 @@ describe('screens part 2 (real v2 content)', () => {
       entryId: null,
       diagnosis: null,
     });
+  });
+
+  it('labels machine-translated concept names on the result (German UI)', async () => {
+    seedSession('entry_linear_eq', 'de', () => false);
+    renderAt('/result', 'de');
+    await screen.findByTestId('result-summary');
+    expect(screen.getByText('Dieser Name ist automatisch übersetzt.')).toBeInTheDocument();
+    expect(document.querySelector('[data-legend="auto"]')).toHaveTextContent(
+      'Namen der Konzepte: automatisch übersetzt',
+    );
   });
 
   it.each([

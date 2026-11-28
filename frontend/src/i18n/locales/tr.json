@@ -7,7 +7,7 @@
   "result.summary.none": "Haritada bir boşluk bulamadık.",
   "result.summary.noneDetail": "Belki sadece bir dikkatsizlikti. Bir sonraki adımın: soruyu tekrar dene.",
   "result.summary.unknown": "Bunu henüz kontrol edemedik.",
-  "result.summary.unknownDetail": "Dillerinde gösterebileceğimiz bir soru yoktu. Başka bir dil ya da başka bir alıştırma dene.",
+  "result.summary.unknownDetail": "Dillerinde gösterebileceğimiz bir soru yoktu. Başka bir dil ya da başka bir konu dene.",
   "result.summary.alsoLanguage": "Dil de engel olabilir, bu yüzden adımlarını {language} gösteriyoruz.",
   "result.confidence": "Edurism ne kadar emin: %{percent}",
   "result.reflection.title": "Tahminin",
@@ -19,8 +19,6 @@
   "result.map.heading": "Harita",
   "result.map.title": "Konu haritası: her konu ve neyin üzerine kurulduğu",
   "result.map.root": "Bir sonraki adımın",
-  "result.map.mastered": "Bunu biliyorsun",
-  "result.map.open": "Bir sonraki adımının üzerine kurulur",
   "result.map.needs": "Üzerine kurulduğu: {names}",
   "result.next.repair": "Sıradaki adımına geç",
   "result.next.words": "Kelimeleri gör",
@@ -188,5 +186,8 @@
   "landing.map.top": "Doğrusal denklemler",
   "landing.map.second": "px + q = r",
   "landing.map.third": "Değişkenler",
-  "landing.map.gap": "İfadeler"
+  "landing.map.gap": "İfadeler",
+  "result.nameAuto": "Bu ad otomatik çevrildi.",
+  "result.map.namesAuto": "Kavram adları: otomatik çevrildi",
+  "block.mathTable": "Tablo (yana kaydırılabilir)"
 }

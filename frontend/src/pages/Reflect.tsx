@@ -2,7 +2,7 @@ import { useId, useState, type SubmitEvent } from 'react';
 import { Navigate, useNavigate } from 'react-router';
 import { useContent } from '../content/ContentProvider';
 import type { ContentIndex } from '../content/load';
-import { localized } from '../content/load';
+import { shown } from '../content/machine';
 import type { Concept } from '../content/types';
 import { useI18n } from '../i18n/useT';
 import { textDirection } from '../lib/dir';
@@ -65,12 +65,13 @@ export function Reflect() {
   const options = [
     ...concepts.map((c) => ({
       value: c.id,
-      label: localized(c.name, thinkLang, uiLang, state.classLang, 'en') ?? {
-        text: c.id,
-        lang: 'en',
-      },
+      label: shown(content.index.content, c.name, c.translation_status, [
+        thinkLang,
+        uiLang,
+        state.classLang,
+      ]) ?? { text: c.id, lang: 'en', auto: false },
     })),
-    { value: NOT_SURE, label: { text: t('reflect.notSure'), lang: uiLang } },
+    { value: NOT_SURE, label: { text: t('reflect.notSure'), lang: uiLang, auto: false } },
   ];
 
   function onSubmit(e: SubmitEvent<HTMLFormElement>) {
@@ -119,6 +120,11 @@ export function Reflect() {
                   className="text-lg text-navy"
                 >
                   {opt.label.text}
+                  {opt.label.auto ? (
+                    <span lang={uiLang} className="ms-2 text-sm text-slate">
+                      ({t('translation.auto')})
+                    </span>
+                  ) : null}
                 </span>
               </label>
             );

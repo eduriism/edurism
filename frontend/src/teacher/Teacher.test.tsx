@@ -48,6 +48,11 @@ describe('Teacher page', () => {
     expect(counts.reduce((a, b) => a + b, 0)).toBeLessThanOrEqual(24);
   });
 
+  it('says when concept names are machine translations (German UI)', async () => {
+    renderTeacher('de');
+    expect(await screen.findByTestId('names-auto')).toHaveTextContent('automatisch übersetzt');
+  });
+
   it('only fetches the static content file (no other network calls)', async () => {
     renderTeacher();
     await screen.findByRole('table');

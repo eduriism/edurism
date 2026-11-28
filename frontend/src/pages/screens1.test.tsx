@@ -161,6 +161,10 @@ describe('screens part 1', () => {
     // Reflection.
     expect(await screen.findByRole('group')).toBeInTheDocument();
     expect(screen.getByTestId('path')).toHaveTextContent('/reflect');
+    // Concept names in Turkish are machine translations: labelled.
+    expect(
+      within(screen.getByRole('group')).getAllByText('(otomatik çevrildi)').length,
+    ).toBeGreaterThan(0);
     const options = within(screen.getByRole('group')).getAllByRole('radio');
     const notSure = options[options.length - 1];
     if (!notSure) throw new Error('no option');
