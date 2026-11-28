@@ -2,7 +2,8 @@
 //
 // Usage (from frontend/):
 //   npx tsx scripts/export-traces.ts <parity_cases.json> <outdir> [content.json]
-// content.json defaults to ../content/content.json, then public/content/content.json, then
+// content.json defaults to the cases file's "content" field (relative to the repo root), then
+// ../content/content.json, then public/content/content.json, then
 // src/content/fixture/content.json (first one that exists).
 //
 // INPUT: parity_cases.json is either an array of cases or { "cases": [...] }. One case:
@@ -110,20 +111,27 @@ function main(argv: string[]): void {
     fail('usage: npx tsx scripts/export-traces.ts <parity_cases.json> <outdir> [content.json]');
   }
   const here = dirname(fileURLToPath(import.meta.url));
+  const raw = readJson(casesPath);
+  // A cases file of the form { "content": "<path relative to the repo root>", "cases": [...] }
+  // names its own content (same rule as backend/engine/trace.py).
+  const docContent = Array.isArray(raw)
+    ? undefined
+    : (raw as { content?: unknown } | null)?.content;
   const contentPath =
     contentArg ??
-    [
-      resolve(here, '../../content/content.json'),
-      resolve(here, '../public/content/content.json'),
-      resolve(here, '../src/content/fixture/content.json'),
-    ].find((p) => existsSync(p));
+    (typeof docContent === 'string'
+      ? resolve(here, '../..', docContent)
+      : [
+          resolve(here, '../../content/content.json'),
+          resolve(here, '../public/content/content.json'),
+          resolve(here, '../src/content/fixture/content.json'),
+        ].find((p) => existsSync(p)));
   if (contentPath === undefined) fail('no content.json found; pass one as the third argument');
 
   const parsed = contentSchema.safeParse(readJson(contentPath));
   if (!parsed.success) fail(`invalid content ${contentPath}: ${parsed.error.message}`);
   const content = parsed.data;
 
-  const raw = readJson(casesPath);
   const list: unknown = Array.isArray(raw) ? raw : (raw as { cases?: unknown } | null)?.cases;
   if (!Array.isArray(list)) fail('parity cases must be an array or { "cases": [...] }');
 
