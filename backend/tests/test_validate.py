@@ -288,7 +288,8 @@ def v2_doc():
                 "prereqs": ["ccss_3_md_c_7_a"],
                 "name": {"en": "Area by multiplying"},
                 "statement": {"en": "Multiply side lengths."},
-                "source": _src(code="3.MD.C.7.b"),
+                "translation_status": {"en": "human"},
+                "source": _src(code="3.MD.C.7.b", statement="Multiply side lengths."),
             },
         ],
         "questions": [
@@ -530,14 +531,95 @@ def test_v2_translator_notes_are_rejected():
 
 
 def test_v2_numeric_table_labels_must_stay_in_place():
-    def table(a, b):
-        return ("Pick. $" + BS + "begin{array}{l|cc} & " + BS + "text{" + a + "} & " + BS
+    def table(a, b, word="Pick."):
+        return (word + " $" + BS + "begin{array}{l|cc} & " + BS + "text{" + a + "} & " + BS
                 + "text{" + b + "} " + BS + "end{array}$")  # fmt: skip
 
     def mutate(d, de):
         q = d["questions"][0]
         q["text"] = {"en": table("2016", "2017") + " 12", "de": de + " 12"}
 
-    assert broken(lambda d: mutate(d, table("2016", "2017")), v2_doc()) == []
-    errs = broken(lambda d: mutate(d, table("2017", "2016")), v2_doc())
+    assert broken(lambda d: mutate(d, table("2016", "2017", "Wähle.")), v2_doc()) == []
+    errs = broken(lambda d: mutate(d, table("2017", "2016", "Wähle.")), v2_doc())
     assert_one_error_containing(errs, "question ccss_3_md_c_7_a_1", "text.de", "math differs")
+
+
+# ------------------------------------------------------------------ v2: shared translation checks
+
+
+def test_v2_translation_checks_catch_a_sign_flip_in_prose():
+    def mutate(d):
+        q = d["questions"][0]
+        q["text"] = {"en": "The temperature is -5 degrees.", "de": "Die Temperatur ist 5 Grad."}
+
+    errs = broken(mutate, v2_doc())
+    assert_one_error_containing(errs, "question ccss_3_md_c_7_a_1", "text.de", "numbers")
+
+
+def test_v2_translation_checks_catch_a_missing_key_term():
+    def mutate(d):
+        q = d["questions"][0]
+        q["text"] = {
+            "en": "Find the area of 12 squares.",
+            "de": "Finde die Größe von 12 Quadraten.",
+        }
+        q["key_terms"] = [{"id": "area", "text": {"en": "area", "de": "Flächeninhalt"}}]
+
+    errs = broken(mutate, v2_doc())
+    assert_one_error_containing(errs, "question ccss_3_md_c_7_a_1", "text.de", "key term 'area'")
+
+
+def test_v2_translation_checks_catch_an_answer_leak():
+    def mutate(d):
+        q = d["questions"][0]
+        q["answer"] = "7/12"
+        q["answer_type"] = "fraction"
+        q["text"] = {"en": "Add 1/3 and 1/4.", "de": "Addiere 1/3 und 1/4 (das ist 7/12)."}
+
+    errs = broken(mutate, v2_doc())
+    assert_one_error_containing(
+        errs, "question ccss_3_md_c_7_a_1", "text.de", "contains the answer"
+    )
+
+
+def test_v2_translation_checks_run_on_concept_names_and_topic_titles():
+    errs = broken(lambda d: d["concepts"][0]["name"].update(de="Area by tiling"), v2_doc())
+    assert_one_error_containing(errs, "concept ccss_3_md_c_7_a", "name.de", "not translated")
+    errs = broken(lambda d: d["topics"][0]["title"].update(de="Area of rectangles"), v2_doc())
+    assert_one_error_containing(errs, "topic entry_area_rect", "title.de", "not translated")
+
+
+# ------------------------------------------------------------------ v2-only rules (contract 7b/7d)
+
+
+@pytest.mark.parametrize(
+    "mutate,fragment",
+    [
+        (lambda d: d["concepts"][0].pop("translation_status"), "no translation_status"),
+        (lambda d: d["concepts"][0]["translation_status"].update(en="machine"), "en is 'machine'"),
+        (lambda d: d["topics"][0].pop("translation_status"), "no translation_status"),
+        (lambda d: d["topics"][0]["translation_status"].update(en="machine"), "en is 'machine'"),
+        (lambda d: d["concepts"][0]["source"].pop("statement"), "source has no statement"),
+        (lambda d: d["concepts"][0]["source"].pop("code"), "no standard code"),
+        (lambda d: d["concepts"][0]["source"].update(adapted=True, note="x"), "adapted must be"),
+        (lambda d: d["entries"][0]["source"].pop("note"), "adapted but has no note"),
+        (lambda d: d["questions"][0]["source"].update(adapted=True, note=" "), "has no note"),
+    ],
+    ids=[
+        "concept_status_missing",
+        "concept_status_en_machine",
+        "topic_status_missing",
+        "topic_status_en_machine",
+        "concept_source_statement_missing",
+        "concept_source_code_missing",
+        "concept_source_adapted",
+        "entry_adapted_without_note",
+        "question_adapted_blank_note",
+    ],
+)
+def test_v2_only_rules(mutate, fragment):
+    assert_one_error_containing(broken(mutate, v2_doc()), fragment)
+
+
+def test_v2_rules_do_not_apply_to_v1():
+    assert errors_for(V1) == []
