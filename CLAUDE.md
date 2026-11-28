@@ -9,6 +9,7 @@ Read these first: `docs/DECISIONS.md` (final decisions + the data contract), `do
 - `main` must always run. Work on your own branch and open small PRs.
 - **Never commit secrets** (`.env`, AWS keys, OpenRouter keys). Use `backend/.env` locally.
 - **No AI calls during a diagnosis** in the frontend. The only learner-triggered AI call is `POST /translate` for unprepared languages, and its result is cached.
+- **No AI-generated questions, answers or explanations.** Content must be sourced and licensed (see `content/SOURCES.md`): every concept, question and entry carries a `source` object (`docs/DECISIONS.md`, "Data contract"). AI is used only to translate curated text.
 - Every AI output must be validated in code (JSON schema, plus sympy for answers) before it lands in `content/`.
 - **UI text:** plain language, never "you're X years behind", only "your next step". All learner-facing strings are translatable.
 - **Accessibility:** semantic HTML, keyboard-usable, `dir="rtl"` for RTL languages (math stays LTR).
