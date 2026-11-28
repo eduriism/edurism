@@ -1,7 +1,8 @@
 import { act, render, renderHook, screen } from '@testing-library/react';
 import type { ReactNode } from 'react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import fixture from '../content/fixture/content.json';
+// The real v2 content pack.
+import fixture from '../../../content/content.json';
 import type { ContentState } from '../content/ContentProvider';
 import { parseContent } from '../content/load';
 import { I18nProvider } from '../i18n/I18nProvider';
@@ -114,23 +115,24 @@ describe('SessionProvider with ?demo=1', () => {
     expect(result.current.state.seed).toBe(2026);
   });
 
-  it('runs the Leo flow to frac_add', () => {
+  it('runs the linear-equations flow to its gap (x + p = q)', () => {
     setUrl('?demo=1');
     const { result } = setup();
     act(() => {
-      result.current.chooseEntry('entry_derivative');
+      result.current.chooseEntry('entry_linear_eq');
     });
-    const gap = new Set(['frac_add', 'alg_frac', 'deriv_quotient']);
+    // The gap and everything that builds on it is wrong; the rest is right.
+    const gap = new Set(['ccss_6_ee_b_7', 'ccss_7_ee_b_4_a', 'ccss_8_ee_c_7_b']);
     play(result, (ask) => !gap.has(conceptOf.get(ask.questionId) ?? ''));
     expect(result.current.state.diagnosis?.outcome).toBe('concept');
-    expect(result.current.state.diagnosis?.root).toBe('frac_add');
+    expect(result.current.state.diagnosis?.root).toBe('ccss_6_ee_b_7');
   });
 
-  it('runs the rectangle flow to a language barrier', () => {
+  it('runs the area flow to a language barrier', () => {
     setUrl('?demo=1');
     const { result } = setup();
     act(() => {
-      result.current.chooseEntry('entry_rectangle');
+      result.current.chooseEntry('entry_area_rect');
     });
     play(result, (ask) => ask.lang === 'think');
     expect(result.current.state.diagnosis?.outcome).toBe('language');

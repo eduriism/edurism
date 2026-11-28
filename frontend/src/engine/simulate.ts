@@ -24,7 +24,7 @@ export interface SimStep {
   i: number;
   ask: Ask;
   correct: boolean;
-  /** Top hypothesis id after this answer, e.g. "frac_add|0". */
+  /** Top hypothesis id after this answer, e.g. "ccss_7_sp_c_5|0". */
   top: string;
   /** Its posterior probability. */
   topP: number;

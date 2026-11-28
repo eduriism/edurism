@@ -1,8 +1,9 @@
 // Demo mode for the pitch and the backup video (BUILD_PLAN F9).
 //
-// Open the app with `?demo=1`: the run uses seed 2026, the think/class languages are
-// pre-filled and onboarding pre-selects the first topic, so a demo clicks through fast and
-// the same way every time, with any content. The flag is kept in
+// Open the app with `?demo=1`: the run uses seed 2026 and the think/class languages are
+// pre-filled (English / German) on /start, so a demo with any of the covered topics
+// (v2: entry_cond_prob, entry_linear_eq, entry_area_rect) clicks through fast and the same
+// way every time. The flag is kept in
 // sessionStorage, so it survives route changes and reloads in this tab (it holds only
 // "1", no personal data). `?demo=0` switches it off again.
 

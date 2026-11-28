@@ -8,16 +8,16 @@
 //
 // INPUT: parity_cases.json is either an array of cases or { "cases": [...] }. One case:
 //   { "id"?: "leo_2026",            // optional; used for the file name
-//     "seed": 2026, "entry_id": "entry_derivative", "think_lang": "en", "class_lang": "de",
-//     "learner": { "root": "frac_add", "lang_barrier": false } }   // root "none" = no math gap
+//     "seed": 2026, "entry_id": "entry_linear_eq", "think_lang": "en", "class_lang": "de",
+//     "learner": { "root": "ccss_7_ee_b_4_a", "lang_barrier": false } }   // root "none" = no math gap
 //
 // OUTPUT: one file per case, <outdir>/<id>.json, or <outdir>/case_<NN>.json (NN = zero-padded
 // index in the cases file) when the case has no id. Trace format (BUILD_PLAN 1.3):
-//   { "seed": 2026, "entry_id": "entry_derivative", "think_lang": "en", "class_lang": "de",
-//     "learner": { "root": "frac_add", "lang_barrier": false },
-//     "steps": [ { "i": 0, "question_id": "alg_frac_1", "lang": "think", "correct": false,
-//                  "top": "frac_add|0", "top_p": 0.143 } ],          // top after this answer
-//     "result": { "outcome": "concept", "root": "frac_add", "language_barrier": false,
+//   { "seed": 2026, "entry_id": "entry_linear_eq", "think_lang": "en", "class_lang": "de",
+//     "learner": { "root": "ccss_7_ee_b_4_a", "lang_barrier": false },
+//     "steps": [ { "i": 0, "question_id": "ccss_7_ee_b_4_a_1", "lang": "think", "correct": false,
+//                  "top": "ccss_7_ee_b_4_a|0", "top_p": 0.143 } ],          // top after this answer
+//     "result": { "outcome": "concept", "root": "ccss_7_ee_b_4_a", "language_barrier": false,
 //                 "confidence": 0.93, "p_language_barrier": 0.12, "questions_asked": 7,
 //                 "mastered": ["int_mul", ...], "blocking_term_ids": [] },
 //     "posterior": { "int_mul|0": 0.001, ... } }      // final posterior, engine order
