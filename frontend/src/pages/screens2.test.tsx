@@ -44,7 +44,7 @@ function seedSession(
     reflection: 'not_sure',
     repairStep: 0,
   };
-  window.sessionStorage.setItem('edurism.session.v1', JSON.stringify(state));
+  window.sessionStorage.setItem('edurism.session.v2', JSON.stringify(state));
 }
 
 function renderAt(path: string) {
@@ -118,7 +118,7 @@ describe('screens part 2', () => {
     expect(screen.getByRole('heading', { name: 'You solved it!' })).toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: 'Start over' }));
     expect(screen.getByTestId('path')).toHaveTextContent(/^\/$/);
-    expect(JSON.parse(window.sessionStorage.getItem('edurism.session.v1') ?? '{}')).toMatchObject({
+    expect(JSON.parse(window.sessionStorage.getItem('edurism.session.v2') ?? '{}')).toMatchObject({
       entryId: null,
       diagnosis: null,
     });

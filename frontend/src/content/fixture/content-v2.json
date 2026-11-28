@@ -1,0 +1,785 @@
+{
+  "version": "2.0",
+  "concepts": [
+    {
+      "id": "ccss_3_md_c_6",
+      "layer": 0,
+      "prereqs": [],
+      "name": {
+        "en": "Measure areas by counting unit squares",
+        "de": "Flächen durch Zählen von Einheitsquadraten messen"
+      },
+      "statement": {
+        "en": "Measure areas by counting unit squares (square cm, square m, square in, square ft, and improvised units)."
+      },
+      "translation_status": {
+        "en": "human",
+        "de": "machine"
+      },
+      "source": {
+        "name": "Common Core State Standards for Mathematics, 3.MD.C.6 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
+        "url": "https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl",
+        "license": "CC BY 4.0",
+        "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
+        "code": "3.MD.C.6",
+        "statement": "Measure areas by counting unit squares (square cm, square m, square in, square ft, and improvised units).",
+        "adapted": false,
+        "note": "label shortened from the standard text"
+      }
+    },
+    {
+      "id": "ccss_3_md_c_7_a",
+      "layer": 1,
+      "prereqs": ["ccss_3_md_c_6"],
+      "name": {
+        "en": "Find rectangle area by tiling",
+        "de": "Rechtecksfläche durch Auslegen finden"
+      },
+      "statement": {
+        "en": "Find the area of a rectangle with whole-number side lengths by tiling it, and show that the area is the same as would be found by multiplying the side lengths."
+      },
+      "translation_status": {
+        "en": "human",
+        "de": "machine"
+      },
+      "source": {
+        "name": "Common Core State Standards for Mathematics, 3.MD.C.7.a (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
+        "url": "https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl",
+        "license": "CC BY 4.0",
+        "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
+        "code": "3.MD.C.7.a",
+        "statement": "Find the area of a rectangle with whole-number side lengths by tiling it, and show that the area is the same as would be found by multiplying the side lengths.",
+        "adapted": false,
+        "note": "label shortened from the standard text"
+      }
+    },
+    {
+      "id": "ccss_3_md_c_7_b",
+      "layer": 2,
+      "prereqs": ["ccss_3_md_c_7_a"],
+      "name": {
+        "en": "Multiply side lengths to find areas of rectangles",
+        "de": "Seitenlängen multiplizieren, um Rechtecksflächen zu finden"
+      },
+      "statement": {
+        "en": "Multiply side lengths to find areas of rectangles with whole-number side lengths in the context of solving real world and mathematical problems, and represent whole-number products as rectangular areas in mathematical reasoning."
+      },
+      "translation_status": {
+        "en": "human",
+        "de": "machine"
+      },
+      "source": {
+        "name": "Common Core State Standards for Mathematics, 3.MD.C.7.b (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
+        "url": "https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl",
+        "license": "CC BY 4.0",
+        "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
+        "code": "3.MD.C.7.b",
+        "statement": "Multiply side lengths to find areas of rectangles with whole-number side lengths in the context of solving real world and mathematical problems, and represent whole-number products as rectangular areas in mathematical reasoning.",
+        "adapted": false,
+        "note": "label shortened from the standard text"
+      }
+    },
+    {
+      "id": "ccss_6_ee_b_7",
+      "layer": 0,
+      "prereqs": [],
+      "name": {
+        "en": "Solve equations of the form x + p = q and px = q",
+        "de": "Gleichungen der Form x + p = q und px = q lösen"
+      },
+      "statement": {
+        "en": "Solve real-world and mathematical problems by writing and solving equations of the form $x + p = q$ and $px = q$ for cases in which $p$, $q$ and $x$ are all nonnegative rational numbers."
+      },
+      "translation_status": {
+        "en": "human",
+        "de": "machine"
+      },
+      "source": {
+        "name": "Common Core State Standards for Mathematics, 6.EE.B.7 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
+        "url": "https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl",
+        "license": "CC BY 4.0",
+        "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
+        "code": "6.EE.B.7",
+        "statement": "Solve real-world and mathematical problems by writing and solving equations of the form $x + p = q$ and $px = q$ for cases in which $p$, $q$ and $x$ are all nonnegative rational numbers.",
+        "adapted": false,
+        "note": "label shortened from the standard text"
+      }
+    },
+    {
+      "id": "ccss_7_ee_b_4_a",
+      "layer": 1,
+      "prereqs": ["ccss_6_ee_b_7"],
+      "name": {
+        "en": "Solve word problems with px + q = r",
+        "de": "Textaufgaben mit px + q = r lösen"
+      },
+      "statement": {
+        "en": "Solve word problems leading to equations of the form px + q = r and p(x + q) = r, where p, q, and r are specific rational numbers. Solve equations of these forms fluently. Compare an algebraic solution to an arithmetic solution, identifying the sequence of the operations used in each approach. *For example, the perimeter of a rectangle is 54 cm. Its length is 6 cm. What is its width?*"
+      },
+      "translation_status": {
+        "en": "human",
+        "de": "machine"
+      },
+      "source": {
+        "name": "Common Core State Standards for Mathematics, 7.EE.B.4.a (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
+        "url": "https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl",
+        "license": "CC BY 4.0",
+        "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
+        "code": "7.EE.B.4.a",
+        "statement": "Solve word problems leading to equations of the form px + q = r and p(x + q) = r, where p, q, and r are specific rational numbers. Solve equations of these forms fluently. Compare an algebraic solution to an arithmetic solution, identifying the sequence of the operations used in each approach. *For example, the perimeter of a rectangle is 54 cm. Its length is 6 cm. What is its width?*",
+        "adapted": false,
+        "note": "label shortened from the standard text"
+      }
+    },
+    {
+      "id": "ccss_8_ee_c_7_b",
+      "layer": 2,
+      "prereqs": ["ccss_7_ee_b_4_a"],
+      "name": {
+        "en": "Solve linear equations with rational number coefficients",
+        "de": "Lineare Gleichungen mit rationalen Koeffizienten lösen"
+      },
+      "statement": {
+        "en": "Solve linear equations with rational number coefficients, including equations whose solutions require expanding expressions using the distributive property and collecting like terms."
+      },
+      "translation_status": {
+        "en": "human",
+        "de": "machine"
+      },
+      "source": {
+        "name": "Common Core State Standards for Mathematics, 8.EE.C.7.b (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
+        "url": "https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl",
+        "license": "CC BY 4.0",
+        "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
+        "code": "8.EE.C.7.b",
+        "statement": "Solve linear equations with rational number coefficients, including equations whose solutions require expanding expressions using the distributive property and collecting like terms.",
+        "adapted": false,
+        "note": "label shortened from the standard text"
+      }
+    },
+    {
+      "id": "ccss_7_sp_c_5",
+      "layer": 0,
+      "prereqs": [],
+      "name": {
+        "en": "Probability is a number between 0 and 1",
+        "de": "Eine Wahrscheinlichkeit ist eine Zahl zwischen 0 und 1"
+      },
+      "statement": {
+        "en": "Understand that the probability of a chance event is a number between 0 and 1 that expresses the likelihood of the event occurring. Larger numbers indicate greater likelihood. A probability near 0 indicates an unlikely event, a probability around $\\frac{1}{2}$ indicates an event that is neither unlikely nor likely, and a probability near 1 indicates a likely event."
+      },
+      "translation_status": {
+        "en": "human",
+        "de": "machine"
+      },
+      "source": {
+        "name": "Common Core State Standards for Mathematics, 7.SP.C.5 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
+        "url": "https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl",
+        "license": "CC BY 4.0",
+        "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
+        "code": "7.SP.C.5",
+        "statement": "Understand that the probability of a chance event is a number between 0 and 1 that expresses the likelihood of the event occurring. Larger numbers indicate greater likelihood. A probability near 0 indicates an unlikely event, a probability around $\\frac{1}{2}$ indicates an event that is neither unlikely nor likely, and a probability near 1 indicates a likely event.",
+        "adapted": false,
+        "note": "label shortened from the standard text"
+      }
+    },
+    {
+      "id": "ccss_hss_cp_a_3",
+      "layer": 1,
+      "prereqs": ["ccss_7_sp_c_5"],
+      "name": {
+        "en": "Understand conditional probability and independence",
+        "de": "Bedingte Wahrscheinlichkeit und Unabhängigkeit verstehen"
+      },
+      "statement": {
+        "en": "Understand the conditional probability of A given B as $\\frac{P(A and B)}{P(B)}$, and interpret independence of A and B as saying that the conditional probability of A given B is the same as the probability of A, and the conditional probability of B given A is the same as the probability of B.",
+        "de": "Die bedingte Wahrscheinlichkeit von A unter B als $\\frac{P(A and B)}{P(B)}$ verstehen (Testübersetzung)."
+      },
+      "translation_status": {
+        "en": "human",
+        "de": "machine"
+      },
+      "source": {
+        "name": "Common Core State Standards for Mathematics, HSS-CP.A.3 (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
+        "url": "https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl",
+        "license": "CC BY 4.0",
+        "attribution": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Common Core Mathematics standards provided by Common Good Learning Tools available at https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf.",
+        "code": "HSS-CP.A.3",
+        "statement": "Understand the conditional probability of A given B as $\\frac{P(A and B)}{P(B)}$, and interpret independence of A and B as saying that the conditional probability of A given B is the same as the probability of A, and the conditional probability of B given A is the same as the probability of B.",
+        "adapted": false,
+        "note": "label shortened from the standard text"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "ccss_3_md_c_6_1",
+      "concept": "ccss_3_md_c_6",
+      "answer": "12",
+      "answer_type": "integer",
+      "text": {
+        "en": "A shape is covered by 3 rows of 4 unit squares. How many unit squares is that?",
+        "de": "Eine Figur ist mit 3 Reihen zu je 4 Einheitsquadraten bedeckt. Wie viele Einheitsquadrate sind das?",
+        "tr": "Bir şekil 4 birim karelik 3 sıra ile kaplıdır. Bu kaç birim karedir?"
+      },
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine"
+      },
+      "source": {
+        "url": "https://example.org/edurism-test-fixture",
+        "license": "CC0",
+        "adapted": false,
+        "name": "Edurism test fixture (made-up item, not real content) #ccss_3_md_c_6_1"
+      }
+    },
+    {
+      "id": "ccss_3_md_c_6_2",
+      "concept": "ccss_3_md_c_6",
+      "answer": "10",
+      "answer_type": "integer",
+      "text": {
+        "en": "A shape is covered by 2 rows of 5 unit squares. How many unit squares is that?",
+        "de": "Eine Figur ist mit 2 Reihen zu je 5 Einheitsquadraten bedeckt. Wie viele Einheitsquadrate sind das?",
+        "tr": "Bir şekil 5 birim karelik 2 sıra ile kaplıdır. Bu kaç birim karedir?"
+      },
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine"
+      },
+      "source": {
+        "url": "https://example.org/edurism-test-fixture",
+        "license": "CC0",
+        "adapted": false,
+        "name": "Edurism test fixture (made-up item, not real content) #ccss_3_md_c_6_2"
+      }
+    },
+    {
+      "id": "ccss_3_md_c_7_a_1",
+      "concept": "ccss_3_md_c_7_a",
+      "answer": "18",
+      "answer_type": "integer",
+      "text": {
+        "en": "A rectangle is tiled with 6 rows of 3 squares. What is its area in square units?",
+        "de": "Ein Rechteck ist mit 6 Reihen zu je 3 Quadraten ausgelegt. Wie groß ist sein Flächeninhalt in Quadrateinheiten?",
+        "tr": "Bir dikdörtgen 3 karelik 6 sıra ile döşenmiştir. Alanı kaç birim karedir?"
+      },
+      "key_terms": [
+        {
+          "id": "area",
+          "text": {
+            "en": "area",
+            "de": "Flächeninhalt",
+            "tr": "alan"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine"
+      },
+      "source": {
+        "url": "https://example.org/edurism-test-fixture",
+        "license": "CC0",
+        "adapted": false,
+        "name": "Edurism test fixture (made-up item, not real content) #ccss_3_md_c_7_a_1"
+      }
+    },
+    {
+      "id": "ccss_3_md_c_7_a_2",
+      "concept": "ccss_3_md_c_7_a",
+      "answer": "16",
+      "answer_type": "integer",
+      "text": {
+        "en": "A rectangle is tiled with 4 rows of 4 squares. What is its area in square units?",
+        "de": "Ein Rechteck ist mit 4 Reihen zu je 4 Quadraten ausgelegt. Wie groß ist sein Flächeninhalt in Quadrateinheiten?",
+        "tr": "Bir dikdörtgen 4 karelik 4 sıra ile döşenmiştir. Alanı kaç birim karedir?"
+      },
+      "key_terms": [
+        {
+          "id": "area",
+          "text": {
+            "en": "area",
+            "de": "Flächeninhalt",
+            "tr": "alan"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine"
+      },
+      "source": {
+        "url": "https://example.org/edurism-test-fixture",
+        "license": "CC0",
+        "adapted": false,
+        "name": "Edurism test fixture (made-up item, not real content) #ccss_3_md_c_7_a_2"
+      }
+    },
+    {
+      "id": "ccss_3_md_c_7_b_1",
+      "concept": "ccss_3_md_c_7_b",
+      "answer": "21",
+      "answer_type": "integer",
+      "text": {
+        "en": "A rectangle is 7 m long and 3 m wide. What is its area in square metres?",
+        "de": "Ein Rechteck ist 7 m lang und 3 m breit. Wie groß ist sein Flächeninhalt in Quadratmetern?",
+        "tr": "Bir dikdörtgenin uzunluğu 7 m, genişliği 3 m. Alanı kaç metrekaredir?"
+      },
+      "key_terms": [
+        {
+          "id": "area",
+          "text": {
+            "en": "area",
+            "de": "Flächeninhalt",
+            "tr": "alan"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine"
+      },
+      "source": {
+        "url": "https://example.org/edurism-test-fixture",
+        "license": "CC0",
+        "adapted": false,
+        "name": "Edurism test fixture (made-up item, not real content) #ccss_3_md_c_7_b_1"
+      },
+      "mistakes": [
+        {
+          "answer": "20",
+          "misconception": "perimeter_for_area"
+        }
+      ]
+    },
+    {
+      "id": "ccss_3_md_c_7_b_2",
+      "concept": "ccss_3_md_c_7_b",
+      "answer": "10",
+      "answer_type": "integer",
+      "text": {
+        "en": "A rug is 5 m long and 2 m wide. What is its area in square metres?",
+        "de": "Ein Teppich ist 5 m lang und 2 m breit. Wie groß ist sein Flächeninhalt in Quadratmetern?",
+        "tr": "Bir halının uzunluğu 5 m, genişliği 2 m. Alanı kaç metrekaredir?"
+      },
+      "key_terms": [
+        {
+          "id": "area",
+          "text": {
+            "en": "area",
+            "de": "Flächeninhalt",
+            "tr": "alan"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine"
+      },
+      "source": {
+        "url": "https://example.org/edurism-test-fixture",
+        "license": "CC0",
+        "adapted": false,
+        "name": "Edurism test fixture (made-up item, not real content) #ccss_3_md_c_7_b_2"
+      }
+    },
+    {
+      "id": "ccss_6_ee_b_7_1",
+      "concept": "ccss_6_ee_b_7",
+      "answer": "7",
+      "answer_type": "integer",
+      "text": {
+        "en": "Solve $x + 5 = 12$. What is $x$?",
+        "de": "Löse $x + 5 = 12$. Was ist $x$?"
+      },
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine"
+      },
+      "source": {
+        "url": "https://example.org/edurism-test-fixture",
+        "license": "CC0",
+        "adapted": false,
+        "name": "Edurism test fixture (made-up item, not real content) #ccss_6_ee_b_7_1"
+      }
+    },
+    {
+      "id": "ccss_6_ee_b_7_2",
+      "concept": "ccss_6_ee_b_7",
+      "answer": "6",
+      "answer_type": "integer",
+      "text": {
+        "en": "Solve $3x = 18$. What is $x$?",
+        "de": "Löse $3x = 18$. Was ist $x$?"
+      },
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine"
+      },
+      "source": {
+        "url": "https://example.org/edurism-test-fixture",
+        "license": "CC0",
+        "adapted": false,
+        "name": "Edurism test fixture (made-up item, not real content) #ccss_6_ee_b_7_2"
+      }
+    },
+    {
+      "id": "ccss_7_ee_b_4_a_1",
+      "concept": "ccss_7_ee_b_4_a",
+      "answer": "4",
+      "answer_type": "integer",
+      "text": {
+        "en": "Solve $2x + 3 = 11$. What is $x$?",
+        "de": "Löse $2x + 3 = 11$. Was ist $x$?"
+      },
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine"
+      },
+      "source": {
+        "url": "https://example.org/edurism-test-fixture",
+        "license": "CC0",
+        "adapted": false,
+        "name": "Edurism test fixture (made-up item, not real content) #ccss_7_ee_b_4_a_1"
+      }
+    },
+    {
+      "id": "ccss_7_ee_b_4_a_2",
+      "concept": "ccss_7_ee_b_4_a",
+      "answer": "5",
+      "answer_type": "integer",
+      "text": {
+        "en": "Solve $5x - 4 = 21$. What is $x$?",
+        "de": "Löse $5x - 4 = 21$. Was ist $x$?"
+      },
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine"
+      },
+      "source": {
+        "url": "https://example.org/edurism-test-fixture",
+        "license": "CC0",
+        "adapted": false,
+        "name": "Edurism test fixture (made-up item, not real content) #ccss_7_ee_b_4_a_2"
+      }
+    },
+    {
+      "id": "ccss_8_ee_c_7_b_1",
+      "concept": "ccss_8_ee_c_7_b",
+      "answer": "4",
+      "answer_type": "integer",
+      "text": {
+        "en": "Solve $\\frac{1}{2}x + 3 = 5$. What is $x$?",
+        "de": "Löse $\\frac{1}{2}x + 3 = 5$. Was ist $x$?"
+      },
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine"
+      },
+      "source": {
+        "url": "https://example.org/edurism-test-fixture",
+        "license": "CC0",
+        "adapted": false,
+        "name": "Edurism test fixture (made-up item, not real content) #ccss_8_ee_c_7_b_1"
+      }
+    },
+    {
+      "id": "ccss_8_ee_c_7_b_2",
+      "concept": "ccss_8_ee_c_7_b",
+      "answer": "7",
+      "answer_type": "integer",
+      "text": {
+        "en": "Solve $3(x - 1) = 2x + 4$. What is $x$?",
+        "de": "Löse $3(x - 1) = 2x + 4$. Was ist $x$?"
+      },
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine"
+      },
+      "source": {
+        "url": "https://example.org/edurism-test-fixture",
+        "license": "CC0",
+        "adapted": false,
+        "name": "Edurism test fixture (made-up item, not real content) #ccss_8_ee_c_7_b_2"
+      }
+    },
+    {
+      "id": "ccss_7_sp_c_5_1",
+      "concept": "ccss_7_sp_c_5",
+      "answer": "1/4",
+      "answer_type": "fraction",
+      "text": {
+        "en": "A bag holds 3 red marbles and 1 blue marble. What is the probability of picking the blue one?",
+        "de": "In einem Beutel sind 3 rote Murmeln und 1 blaue Murmel. Wie groß ist die Wahrscheinlichkeit, die blaue zu ziehen?"
+      },
+      "key_terms": [
+        {
+          "id": "probability",
+          "text": {
+            "en": "probability",
+            "de": "Wahrscheinlichkeit"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine"
+      },
+      "source": {
+        "url": "https://example.org/edurism-test-fixture",
+        "license": "CC0",
+        "adapted": false,
+        "name": "Edurism test fixture (made-up item, not real content) #ccss_7_sp_c_5_1"
+      }
+    },
+    {
+      "id": "ccss_7_sp_c_5_2",
+      "concept": "ccss_7_sp_c_5",
+      "answer": "1/2",
+      "answer_type": "fraction",
+      "text": {
+        "en": "A fair coin is tossed once. What is the probability of heads?",
+        "de": "Eine faire Münze wird einmal geworfen. Wie groß ist die Wahrscheinlichkeit für Kopf?"
+      },
+      "key_terms": [
+        {
+          "id": "probability",
+          "text": {
+            "en": "probability",
+            "de": "Wahrscheinlichkeit"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine"
+      },
+      "source": {
+        "url": "https://example.org/edurism-test-fixture",
+        "license": "CC0",
+        "adapted": false,
+        "name": "Edurism test fixture (made-up item, not real content) #ccss_7_sp_c_5_2"
+      }
+    },
+    {
+      "id": "ccss_hss_cp_a_3_1",
+      "concept": "ccss_hss_cp_a_3",
+      "answer": "0.4",
+      "answer_type": "decimal",
+      "text": {
+        "en": "$P(A \\text{ and } B) = 0.2$ and $P(B) = 0.5$. What is $P(A \\mid B)$?",
+        "de": "$P(A \\text{ und } B) = 0{,}2$ und $P(B) = 0{,}5$. Was ist $P(A \\mid B)$?"
+      },
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine"
+      },
+      "source": {
+        "url": "https://example.org/edurism-test-fixture",
+        "license": "CC0",
+        "adapted": false,
+        "name": "Edurism test fixture (made-up item, not real content) #ccss_hss_cp_a_3_1"
+      }
+    },
+    {
+      "id": "ccss_hss_cp_a_3_2",
+      "concept": "ccss_hss_cp_a_3",
+      "answer": "1/3",
+      "answer_type": "fraction",
+      "text": {
+        "en": "$P(A \\text{ and } B) = \\frac{1}{6}$ and $P(B) = \\frac{1}{2}$. What is $P(A \\mid B)$?",
+        "de": "$P(A \\text{ und } B) = \\frac{1}{6}$ und $P(B) = \\frac{1}{2}$. Was ist $P(A \\mid B)$?"
+      },
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine"
+      },
+      "source": {
+        "url": "https://example.org/edurism-test-fixture",
+        "license": "CC0",
+        "adapted": false,
+        "name": "Edurism test fixture (made-up item, not real content) #ccss_hss_cp_a_3_2"
+      }
+    },
+    {
+      "id": "ccss_hss_cp_a_3_3",
+      "concept": "ccss_hss_cp_a_3",
+      "answer": "1/2",
+      "answer_type": "fraction",
+      "text": {
+        "en": "$P(A \\text{ and } B) = 0.3$ and $P(B) = 0.6$. What is $P(A \\mid B)$?",
+        "de": "$P(A \\text{ und } B) = 0{,}3$ und $P(B) = 0{,}6$. Was ist $P(A \\mid B)$?"
+      },
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine"
+      },
+      "source": {
+        "url": "https://example.org/edurism-test-fixture",
+        "license": "CC0",
+        "adapted": false,
+        "name": "Edurism test fixture (made-up item, not real content) #ccss_hss_cp_a_3_3"
+      }
+    }
+  ],
+  "entries": [
+    {
+      "id": "entry_cond_prob",
+      "persona": "learner",
+      "concept": "ccss_hss_cp_a_3",
+      "class_language": "de",
+      "text": {
+        "en": "In a class, 12 students play football and 6 of them also play chess. A football player is picked at random. What is the probability that they play chess?",
+        "de": "In einer Klasse spielen 12 Kinder Fußball, 6 davon spielen auch Schach. Ein Fußballkind wird zufällig ausgewählt. Wie groß ist die Wahrscheinlichkeit, dass es Schach spielt?"
+      },
+      "answer": "1/2",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "probability",
+          "text": {
+            "en": "probability",
+            "de": "Wahrscheinlichkeit"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine"
+      },
+      "source": {
+        "url": "https://example.org/edurism-test-fixture",
+        "license": "CC0",
+        "adapted": false,
+        "name": "Edurism test fixture (made-up item, not real content) #entry_cond_prob"
+      }
+    },
+    {
+      "id": "entry_linear_eq",
+      "persona": "learner",
+      "concept": "ccss_8_ee_c_7_b",
+      "class_language": "de",
+      "text": {
+        "en": "Solve $2(x + 3) = \\frac{1}{2}x + 9$. What is $x$?",
+        "de": "Löse $2(x + 3) = \\frac{1}{2}x + 9$. Was ist $x$?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine"
+      },
+      "source": {
+        "url": "https://example.org/edurism-test-fixture",
+        "license": "CC0",
+        "adapted": false,
+        "name": "Edurism test fixture (made-up item, not real content) #entry_linear_eq"
+      }
+    },
+    {
+      "id": "entry_area_rect",
+      "persona": "learner",
+      "concept": "ccss_3_md_c_7_b",
+      "class_language": "de",
+      "text": {
+        "en": "A garden is 8 m long and 6 m wide. What is its area in square metres?",
+        "de": "Ein Garten ist 8 m lang und 6 m breit. Wie groß ist sein Flächeninhalt in Quadratmetern?",
+        "tr": "Bir bahçenin uzunluğu 8 m, genişliği 6 m. Alanı kaç metrekaredir?"
+      },
+      "answer": "48",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "area",
+          "text": {
+            "en": "area",
+            "de": "Flächeninhalt",
+            "tr": "alan"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine"
+      },
+      "source": {
+        "url": "https://example.org/edurism-test-fixture",
+        "license": "CC0",
+        "adapted": false,
+        "name": "Edurism test fixture (made-up item, not real content) #entry_area_rect"
+      }
+    }
+  ],
+  "repairs": [],
+  "topics": [
+    {
+      "entry_id": "entry_cond_prob",
+      "title": {
+        "en": "Conditional probability",
+        "de": "Bedingte Wahrscheinlichkeit"
+      },
+      "aliases": {
+        "en": [
+          "conditional probability",
+          "P(A given B)",
+          "P(A|B)",
+          "probability given",
+          "two-way table",
+          "dependent events"
+        ]
+      },
+      "translation_status": {
+        "en": "human",
+        "de": "machine"
+      }
+    },
+    {
+      "entry_id": "entry_linear_eq",
+      "title": {
+        "en": "Solving linear equations",
+        "de": "Lineare Gleichungen lösen"
+      },
+      "aliases": {
+        "en": ["linear equation", "solve for x", "equation", "unknown", "rearrange", "balance"]
+      },
+      "translation_status": {
+        "en": "human",
+        "de": "machine"
+      }
+    },
+    {
+      "entry_id": "entry_area_rect",
+      "title": {
+        "en": "Area of rectangles (word problems)",
+        "de": "Flächeninhalt von Rechtecken (Textaufgaben)"
+      },
+      "aliases": {
+        "en": ["area", "rectangle", "length times width", "square metres", "garden", "floor"]
+      },
+      "translation_status": {
+        "en": "human",
+        "de": "machine"
+      }
+    }
+  ]
+}

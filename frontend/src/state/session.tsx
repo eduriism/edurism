@@ -74,7 +74,7 @@ export interface SessionApi {
 
 export const DEFAULT_CLASS_LANG = 'de';
 export const DEFAULT_SEED = 2026;
-const STORAGE_KEY = 'edurism.session.v1';
+const STORAGE_KEY = 'edurism.session.v2';
 
 function initialState(): SessionState {
   // `?demo=1` pre-fills the languages and pins the seed (src/demo/demo.ts).

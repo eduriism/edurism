@@ -16,7 +16,9 @@ mkdirSync(target, { recursive: true });
 if (existsSync(join(source, 'content.json'))) {
   cpSync(source, target, {
     recursive: true,
-    filter: (path) => !path.endsWith('.md'),
+    // Only what the app reads: no docs, and not the staging files in content/sources/.
+    filter: (path) =>
+      !path.endsWith('.md') && !/[\\/]sources([\\/]|$)/.test(path.slice(source.length)),
   });
   console.log('sync-content: copied ../content → public/content');
 } else {

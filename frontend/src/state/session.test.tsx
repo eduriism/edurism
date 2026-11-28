@@ -64,7 +64,8 @@ describe('SessionProvider', () => {
     expect(result.current.currentAsk).not.toBeNull();
     answerAll(result, false);
     expect(result.current.currentAsk).toBeNull();
-    expect(result.current.state.answers).toHaveLength(3);
+    // Three concepts, each asked in the class language and then in the think language.
+    expect(result.current.state.answers).toHaveLength(6);
     expect(result.current.state.diagnosis?.outcome).toBe('concept');
     expect(result.current.state.diagnosis?.root).toBe('frac_add');
   });
@@ -75,7 +76,13 @@ describe('SessionProvider', () => {
       result.current.setLanguages('tr', 'de');
       result.current.chooseEntry('entry_rectangle');
     });
-    answerAll(result, true);
+    // Wrong in the class language, right in the think language.
+    for (let i = 0; i < 20 && result.current.currentAsk !== null; i++) {
+      const ask = result.current.currentAsk;
+      act(() => {
+        result.current.answer(ask, 'x', ask.lang === 'think');
+      });
+    }
     expect(result.current.state.diagnosis?.outcome).toBe('language');
   });
 
@@ -146,7 +153,7 @@ describe('SessionProvider', () => {
   });
 
   it('falls back to the defaults on corrupt storage', () => {
-    window.sessionStorage.setItem('edurism.session.v1', '{"thinkLang": 5');
+    window.sessionStorage.setItem('edurism.session.v2', '{"thinkLang": 5');
     const { result } = setup();
     expect(result.current.state.seed).toBe(2026);
   });

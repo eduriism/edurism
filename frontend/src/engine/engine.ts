@@ -37,10 +37,10 @@
 //     bit; outcome = "concept" if root !== null, else "language" if languageBarrier, else
 //     "none". confidence = top posterior. pLanguageBarrier = Σ posterior of "|1" hypotheses.
 //     mastered = concepts of C (content order) mastered under the top root.
-// 13. Blocking words: for each question in content order that was answered wrong in the class
-//     language and right in the think language, its key_terms ids in order, deduplicated.
-//     Entries have no key_terms in the current data contract, so nothing is added for the entry.
-//     Blocking words are computed for every outcome (usually empty for "concept"/"none").
+// 13. Blocking words (same as `_blocking_terms` in backend/engine/engine.py): empty unless the
+//     top hypothesis has a language barrier. Otherwise: for each question in content order that
+//     was answered wrong in the class language and right in the think language, its key_terms
+//     ids in order; then the entry's key_terms ids. Deduplicated, first position kept.
 import type { Content, Question } from '../content/types';
 import { mulberry32 } from './rng';
 import type { Ask, AskLang, Diagnosis, Engine, EngineOptions } from './types';
@@ -263,9 +263,12 @@ export function createEngine(content: Content, opts: EngineOptions): Engine {
           (h) => h.ask.questionId === questionId && h.ask.lang === lang && h.correct === correct,
         );
       const blocking: string[] = [];
-      for (const q of content.questions) {
-        if (!answered(q.id, 'class', false) || !answered(q.id, 'think', true)) continue;
-        for (const kt of q.key_terms) if (!blocking.includes(kt.id)) blocking.push(kt.id);
+      if (top.langBarrier) {
+        for (const q of content.questions) {
+          if (!answered(q.id, 'class', false) || !answered(q.id, 'think', true)) continue;
+          for (const kt of q.key_terms) if (!blocking.includes(kt.id)) blocking.push(kt.id);
+        }
+        for (const kt of entry.key_terms ?? []) if (!blocking.includes(kt.id)) blocking.push(kt.id);
       }
 
       return {
