@@ -15,7 +15,7 @@ When a learner fails an exercise, Edurism asks a few short questions and finds t
 - **Where their knowledge broke:** the earlier concept that everything else depends on.
 - **Whether the problem is the math or the language** of the exercise.
 
-Then it shows the next step. That's either the words that blocked them, translated, before they try again in the class language, or the earlier concept on the map where their knowledge broke.
+Then it shows the next step. That's either the words that blocked them, translated, before they try again in the class language, or the earlier concept on the map where their knowledge broke: what the official standard says it means, one practice question, and then the original exercise again.
 
 The learner solves every question. Edurism never hands out answers. It only decides what to ask next.
 
@@ -29,7 +29,7 @@ For teachers and tutors, it shows where a group tends to break, and which learne
 
 ## Where AI fits
 
-AI only translates. Every question comes from a cited, openly licensed source, word for word, and the map comes from an expert graph: no AI writes questions, answers or explanations. AI translates the curated questions into other languages, and code checks every translation: same numbers, same maths, same key terms, and the answer never comes from the model.
+AI only translates. Every question comes from a cited, openly licensed curriculum (any change is marked), and the map comes from an expert graph: no AI writes questions, answers or explanations. AI translates what learners read into other languages, always labelled "auto-translated", and code checks every translation: same numbers, same maths, same key terms, and the answer never comes from the model.
 
 During a diagnosis there are no AI calls. The search runs in the browser, so it's instant, works offline, costs almost nothing per learner and gives the same result every time. It can also explain why it reached that result.
 
