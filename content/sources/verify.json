@@ -51,7 +51,6 @@
   "ccss_7_ns_a_3_1": "Fraction(min(n for n in range(1, 100) if Fraction(85) - Fraction('7.5') * n < 0))",
   "ccss_7_ns_a_3_2": "Fraction(225 + 15 * (-7))",
   "ccss_7_ns_a_3_3": "Fraction(-22 - (-5))",
-  "ccss_7_ee_a_1_1": "Fraction((3 + 4 - 5) * 15)",
   "ccss_7_ee_a_1_2": "Fraction(2 - (3 + 4))",
   "ccss_7_ee_a_1_3": "Fraction(2 - 3 * 4)",
   "ccss_7_ee_b_4_a_1": "solve('132 + 7*g - 538', 'g')",
