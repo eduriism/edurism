@@ -6,8 +6,8 @@ What the Reply pitch needs from the app. Most of it is already in `docs/BUILD_PL
 
 | # | Need | Done when |
 |---|---|---|
-| 1 | **Video 1, the language case.** The derivative exercise with **English as class language** and **Spanish** as think language: wrong in English → the same question in Spanish, right → verdict “language”, with confidence, number of questions and the words to work on (English → Spanish) → retry in English. | Same sequence 3 times out of 3 with the demo seed; readable from 5 m |
-| 2 | **Video 2, the maths case.** Same exercise and languages: wrong in English, wrong in Spanish → language ruled out → root “adding fractions” → 3-step path → original exercise solved. | Same sequence 3 times out of 3 |
+| 1 | **Video 1, the language case.** A covered topic (e.g. conditional probability) with **English as class language** and **Spanish** as think language: wrong in English → the same question in Spanish, right → verdict “language”, with confidence, number of questions and the words to work on (English → Spanish) → retry in English. | Same sequence 3 times out of 3 with the demo seed; readable from 5 m |
+| 2 | **Video 2, the maths case.** Same exercise and languages: wrong in English, wrong in Spanish → language ruled out → root “adding fractions” → 3-step path → original exercise solved. *(v2: the root is the earlier concept the app finds; then the official standard statement and one practice question, then the retry.)* | Same sequence 3 times out of 3 |
 | 3 | **English works as class language** for the derivative entry (`DECISIONS.md` L4 says it's selectable; the default demo was German). Spanish texts on that route reviewed by the Spanish speakers. | Both runs show no untranslated text |
 | 4 | **A public URL** that works on a phone, for the QR on slide 7, and the app open on the laptop. | QR scanned and run on two phones |
 | 5 | **Works offline once loaded**, or a list of what needs the network (the jury may ask “the night before an exam?”). | Tested with the Wi-Fi off |
@@ -29,8 +29,8 @@ What the Reply pitch needs from the app. Most of it is already in `docs/BUILD_PL
 - Which words does the verdict screen show for video 1?
 - Is the parity test between the TypeScript and Python engines green? (backup B3 says so)
 - What does the app store, where, and do the logs contain answers? (backup B6)
-- What is deployed: Lambda, Bedrock in eu-central-1, DynamoDB cache, Amplify? Remove from B6 what isn't true.
-- Which content was really drafted by a language model (map, questions, translations)? Backup B5's “Done by” column must match.
+- What is deployed: Lambda, Bedrock in eu-central-1, DynamoDB cache, Amplify? Remove from B6 what isn't true. *(Answer: `eu-west-1`, frontend on S3 + CloudFront, no Amplify.)*
+- Which content was really drafted by a language model (map, questions, translations)? Backup B5's “Done by” column must match. *(Answer, v2: translations only. The map is the Math Coherence Map; the questions come from openly licensed sources.)*
 - When will the A7 numbers be ready, and with which model?
 
 ## Reminder

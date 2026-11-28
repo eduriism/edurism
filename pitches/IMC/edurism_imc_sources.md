@@ -90,7 +90,7 @@ Checked on 28 Nov 2026. Every claim we make about these two charities in the IMC
 **Main case: The Bridge**
 > "IMC sponsors The Bridge: maths tutoring for Amsterdam's most vulnerable pupils [I1]. Dutch maths is wordy — The Bridge says so itself [B2], and runs a word-problem day [B3]. In their own trial, pupils gained far more on maths without words than on word problems: 0.72 versus 0.44 standard deviations [B4, B5]. So when a Bridge pupil gets a word problem wrong, the tutor has to ask: is it the maths, or the Dutch? Edurism answers that in about ten questions, and tells the tutor where to start."
 
-"About ten questions" comes from our own benchmark (10.6 questions on average).
+"About ten questions" comes from our own benchmark (10.6 questions on average), run before the v2 content. Until it is re-run on v2, the safe wording is "at most 12 questions".
 
 Optional extra sentence, if there is time: "Their trial even included recently arrived pupils who might speak very little Dutch" [B4].
 
@@ -116,3 +116,24 @@ Optional extra sentence, if there is time: "Their trial even included recently a
 **Open questions (ask if you get the chance)**
 - The Bridge: how do tutors decide today where to start with each pupil?
 - Bon Timoun: which language are the maths tests in? Do pupils or teachers have phones or tablets at school?
+
+---
+
+## 7. Language and maths, and how Edurism is built (added for v2, 28 Nov 2026)
+
+The sources were opened and checked during curation on 28 Nov 2026, with the URL recorded (no ✓ here: this pass did not re-check them word for word). The same list, with what we must not claim, is in `docs/DECISIONS.md` ("Claims we can defend").
+
+| ID | Claim | Source | Notes |
+|---|---|---|---|
+| R1 | In North Rhine-Westphalia's grade-10 central maths exam (ZP10, n = 1,495), German language skill predicted results more strongly than migration background, social status or home language. Weak German averaged 37.3 points (about grade 5), strong German 50.3 (about grade 3). | Gürsoy, Benholz, Renk, Prediger & Büchter (2013), *Deutsch als Zweitsprache* 1, 14–24: https://wwwold.mathematik.tu-dortmund.de/~prediger/veroeff/13-MuM-ZP-DaZ_Guersoy-etal-Webversion.pdf | Germany, not the Netherlands. Shows that maths tests also measure language. |
+| R2 | An integrated language-and-maths fractions intervention had high effect sizes on conceptual understanding. | Prediger & Wessel (2013), *Mathematics Education Research Journal* 25(3), 435–456 | Supports teaching language and maths together, as The Bridge does. |
+| R3 | PISA 2022, Germany: students with a migration background score 53 points lower in maths (501 vs 448), with home language part of the explanation. | Lewalter et al. (2023), Waxmann, doi:10.31244/9783830998488: https://www.pisa.tum.de/fileadmin/w00bgi/www/Berichtsbaende_und_Zusammenfassungungen/PISA-2022-zusammenfassung.pdf | Don't say the whole gap is language. |
+| R4 | Simplifying only the language of maths items helped English learners (about 0.16 SD: a small effect, grades 7–8) without changing the construct. | Sato, Rabinowitz, Gallagher & Huang (2010), IES NCEE 2009-4079 (public domain) | |
+| R5 | Dual-language test booklets did not raise scores, though students liked them. | Abedi et al. (2006), CRESST Technical Report 702 | **Never say translation alone raises scores.** Edurism uses the home language to diagnose, then the pupil retries in the class language. |
+| R6 | Translating tests: keep numbers and terms fixed, and verify every version. | ITC Guidelines for Translating and Adapting Tests, 2nd ed. (2017): https://www.intestcom.org/files/guideline_test_adaptation_2ed.pdf | What our translation checks do. |
+| R7 | The closest academic work: machine-translated diagnostic maths tests for newcomers. | *Mathe sicher können – multilingual* (Universität Duisburg-Essen, IfSM, and TU Dortmund) | Cite as validation of the idea, not as a competitor. |
+| R8 | The adaptive diagnosis builds on Knowledge Space Theory, the basis of ALEKS. | Doignon & Falmagne (1985) | |
+| R9 | Edurism's map of concepts comes from the Math Coherence Map. | Student Achievement Partners, via the Learning Commons Knowledge Graph v1.17.0 (progressions CC0, export CC BY 4.0): https://docs.learningcommons.org/knowledge-graph/datasets/math-coherence-map | Not built by us, and not by AI. Its links mean "builds towards". |
+| R10 | Every question in Edurism v2 comes from a cited, openly licensed source; AI only translates. | `content/SOURCES.md`, `content/sources/QUESTIONS.md` in the repo | Three topics today: conditional probability, linear equations, area of rectangles. |
+
+**Don't say (v2):** that Edurism's questions are AI-generated or that it has 68 questions (all removed); that it covers fractions or derivatives as a topic; that it has worked examples or multi-step repair paths (planned; v2 shows the official standard and one practice question); that its questions are "expert-validated" (they come from openly licensed sources: Illustrative Mathematics curricula and the GSM8K dataset; the graph from Student Achievement Partners); that translations are human-reviewed (they're machine translations, checked in code).

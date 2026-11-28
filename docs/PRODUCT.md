@@ -1,9 +1,11 @@
 # Edurism: product idea
 
 ## In one sentence
-When a learner fails an exercise, Edurism finds in about 6–10 questions **where their knowledge actually broke** (usually a concept from years earlier) and **whether the real problem is the math or the language** the exercise was written in.
+When a learner fails a maths exercise, Edurism finds out in a few short questions **whether the real problem is the math or the language** the exercise was written in, and if it's the math, **where their knowledge actually broke** (an earlier concept on the map, sometimes from years before).
 
-There's no chatbot. The learner solves every question. Edurism only decides which question to ask next, and shows where to start repairing.
+There's no chatbot. The learner solves every question. Edurism only decides which question to ask next, and shows where to start.
+
+> **v2 (28 Nov 2026):** all maths content is curated, not generated. The map comes from an expert graph, every question from a cited, openly licensed source, and AI only translates. Edurism covers three topics today: conditional probability, solving linear equations, and area of rectangles. See "What's built (v2)" below.
 
 ---
 
@@ -13,6 +15,8 @@ There's no chatbot. The learner solves every question. Edurism only decides whic
 
 **For children.** A child who arrived recently fails math word problems and gets labelled "weak at math". Or the opposite happens: they only get language support, because everyone assumes the problem is the language. Finding where a child's knowledge broke is what a private tutor does in the first few sessions. Families who can't pay for one never get that diagnosis.
 
+**The evidence that language hides the math.** In North Rhine-Westphalia's grade-10 central maths exam (ZP10, n = 1,495), German language skill predicted results more strongly than migration background, social status or home language: weak German averaged 37.3 points (about grade 5), strong German 50.3 (about grade 3) (Gürsoy, Benholz, Renk, Prediger & Büchter 2013). In PISA 2022, students in Germany with a migration background scored 53 points lower in maths (448 vs 501), with home language part of the explanation (Lewalter et al. 2023). Simplifying only the language of maths items helped English learners (about 0.16 SD) without changing the construct (Sato et al. 2010). But translating a test doesn't raise scores on its own (Abedi et al. 2006, CRESST TR 702), so Edurism uses the home language to **diagnose**, and the learner then retries **in the class language**. Full citations: `docs/DECISIONS.md`, "Claims we can defend".
+
 **Why not just use an AI tutor?** In a field experiment with about 1,000 high-school students (Bastani et al., PNAS 2025), students who practised with an unguarded GPT-4 assistant scored 17% lower than the control group once the assistant was taken away. TUM's own randomised trial of AI tutors (Bassner et al. 2026) found much higher exercise scores but no measurable difference in learning. AI that hands out explanations doesn't find the cause, and it can make learning worse.
 
 ---
@@ -21,7 +25,7 @@ There's no chatbot. The learner solves every question. Edurism only decides whic
 
 | User | Situation | What they get |
 |---|---|---|
-| **University student** (e.g. first semester, often international) | Failed an exercise and doesn't know why | The concept where it broke, whether it's the language, and a short repair path |
+| **University student** (e.g. first semester, often international; *v2 topics are school level, so university topics such as derivatives are not covered yet*) | Failed an exercise and doesn't know why | Whether it's the language, the concept where it broke, what that concept means (the official standard), one practice question, and a retry of the exercise |
 | **Tutor or teacher** (university tutorials, schools, tutoring charities) | Many learners, no time for 1:1 diagnosis | An overview of where the group breaks, and who needs language support rather than more math |
 | **Child in tutoring or school**, including newcomers | Fails math taught in a language they're still learning | A fair diagnosis that doesn't confuse language with math ability |
 
@@ -32,11 +36,12 @@ There's no chatbot. The learner solves every question. Edurism only decides whic
 ## How it works
 
 ### 1. The map (prepared once, before any learner uses it)
-- A **prerequisite map** of concepts. For the demo it's about 20 concepts, from fractions up to derivatives.
-- AI drafts the map from a syllabus or lecture material, and **a human reviews it** (our team's tutor).
-- Each concept has 3–4 short questions with **numeric or short answers**, so they can't be passed by guessing.
-- Each question exists in **several language versions**: the class language, plain language, and the learner's own language. The learner can choose **any language in the world**.
-- AI generates the questions and translations in a fixed, structured format, and **code checks them**: every version of a question must have the same correct answer (verified with sympy).
+- A **map of concepts** and which ones **build towards** which. It comes from an expert graph, the **Math Coherence Map** (Student Achievement Partners, via the Learning Commons Knowledge Graph, CC0 / CC BY 4.0). We only use links that are in that data.
+- Today it covers **three topics**, each with the earlier concepts below it: **conditional probability**, **solving linear equations**, **area of rectangles** (word problems). Any other topic gets an honest "We don't cover this topic yet" screen that lists what is covered.
+- Each concept has **at least 2 short questions** with a **single numeric answer** (integer, decimal or fraction), so a lucky guess rarely passes.
+- **Every question comes from a cited, openly licensed source** (Illustrative Mathematics curricula, CC BY 4.0, and the GSM8K dataset, MIT), with its wording kept (any change is marked as adapted), and its answer from the source's answer key or computed and verified in code (all Illustrative Mathematics answers are computed, because their answer keys need a teacher login). Items are aligned to standards during curation; a few alignments are ours and are listed in `content/sources/QUESTIONS.md`. No question, answer or explanation is written by AI. Each concept shows a short label we shortened from the official standard text; the full official statement is shown with its source. Credits: `content/SOURCES.md`.
+- Everything a learner reads exists in **several language versions**: English (the source), plus German, Turkish and Spanish machine-translated in advance. The learner can choose **any language in the world**; other languages are translated on demand. Every machine translation is labelled "auto-translated".
+- **AI only translates**, in a fixed, structured format, and **code checks every translation**: same numbers, same maths, same key terms, and the answer never comes from the model.
 
 ### 2. The search (live, with no AI calls)
 - The engine keeps a probability for every hypothesis of the form **"the break is at concept X" × "there is or isn't a language barrier"**.
@@ -50,22 +55,36 @@ There's no chatbot. The learner solves every question. Edurism only decides whic
 
 ### 3. The result and the repair
 - **Reflection:** before seeing the result, the learner guesses where they think the problem is.
-- **The map lights up:** the root concept is highlighted, and mastered concepts are marked.
-- **If the root is a concept:** a 3–5 step repair path from the root up to the failed exercise, with a worked example and two exercises per step. At the end, the learner **retries the original exercise**.
-- **If the root is the language:** the exact words that blocked them, with translations, then the original exercise again in the class language.
-- **Teacher view:** the overall picture of the group, e.g. "most failures in derivatives start at fractions; three learners need language support".
+- **The map:** each concept is marked from the learner's own answers: green ✓ = answered right, red ✗ = answered wrong, grey = not asked. The next step (the diagnosed gap) is marked separately, and a language badge shows where a question was wrong in the class language but right in the learner's language. Colour is never the only signal.
+- **If the root is the language:** the exact words that blocked them, with translations, then the original exercise again **in the class language**.
+- **If the root is a concept:** the official standard statement for that concept (in the learner's language where translated, credited "Official standard (Common Core)", English original one click away), then **one new practice question** from that concept, then the learner **retries the original exercise**, graded against its answer. *Planned:* worked examples with labelled sub-steps (cf. Margulieux, Catrambone & Guzdial 2013), from curated, licensed material; v2 has none, because the v1 repair paths were AI-written and were removed.
+- **Teacher view:** the overall picture of the group, e.g. "most failures in linear equations start at an earlier concept; three learners need language support" (sample data in v2).
 
 ---
 
+## What's built (v2)
+
+- **Onboarding:** "Which language do you think in?" and "Which language is your class in?" come first.
+- **Topic choice:** the three covered topics are always listed. Search (keyword and synonym matching, no AI) suggests the closest covered topic and asks to confirm; it never starts by itself. Anything else: "We don't cover this topic yet", with the list of covered topics.
+- **Entry problem:** one sourced problem per topic.
+- **Diagnosis:** the Bayesian engine in the browser, with the "same question in your language" check. No AI calls.
+- **Result:** the map (✓ right, ✗ wrong, grey not asked, the next step marked, language badges), then either the language verdict with the blocking words, or the gap step (official standard statement, one practice question); then the retry of the original problem in the class language.
+- **Teacher view:** a simulated class, labelled as sample data.
+- **Content:** curated and sourced (`content/SOURCES.md`, `content/sources/QUESTIONS.md`); translations by AI, checked in code, marked `machine`, none human-reviewed yet.
+- **Not built yet:** worked examples, more topics, human-reviewed translations, a study with real learners.
+
 ## The demo
 
-1. **The language moment:** a juror gets an exercise in **Turkish** and fails it. Edurism gives the same exercise in their own language and they solve it. The result says: *"It's not the math. It's the language"*, and shows the words that blocked them. The juror has just felt what a newcomer child feels.
-2. **Leo, first semester** (a simulated learner), fails a derivative. Six questions later the map shows the root: **adding fractions** (Leo writes 1/3 + 1/4 = 2/7). He gets a 3-step repair path and retries the exercise.
-3. **The numbers:** a benchmark on 1,000 simulated learners.
+1. **The language moment:** a juror gets an entry problem in a class language they can't read (Turkish) and fails it. Edurism asks the same maths in their own language and they solve it. The result says: *"It's not the math. It's the language"*, and shows the words that blocked them; then the juror retries in the class language. The juror has just felt what a newcomer child feels.
+2. **When it is the maths:** a learner gets a covered problem wrong in both languages. A few questions later the map shows the earlier concept where it broke; the learner reads the official standard for it, solves one practice question, then retries the original problem. *(Which concept and how many questions: say what the app shows.)*
+3. **Honest coverage:** search for a topic we don't cover (e.g. "derivatives"). Edurism says so and lists the three topics it covers, instead of showing unrelated sums.
+4. **The numbers:** the benchmarks below, with their caveats.
 
 ---
 
 ## Does it work? (benchmark from the Python reference engine)
+
+> **Caveat:** both benchmarks below were run before v2, on earlier content (the pitch benchmark on a derivative map, the LLM comparison on the v1 pack of 21 concepts and 68 AI-written questions). They test the search strategy, not the content, and must be re-run on the v2 pack before they are quoted as v2 results.
 
 1,000 simulated learners who failed a derivative exercise, each with a known gap. Their answers are noisy: slips 5–15% and guesses 3–12%, deliberately different from the engine's own assumptions. 30% have a language barrier.
 
@@ -79,24 +98,29 @@ There's no chatbot. The learner solves every question. Edurism only decides whic
 - As accurate as asking everything, with about a third of the questions.
 - Without the language check, every learner whose only problem was the language got a math diagnosis instead.
 - **Honest limit:** simulated learners test the *search*, not the teaching. Next step: compare Edurism's diagnosis with a human tutor's on real learners.
+- **Against an LLM doing the diagnosis** (20 simulated learners, v1 content pack): root and language both correct 75% (engine) vs 40% (Claude Haiku on Bedrock), with 0 vs about 11 model calls per diagnosis. Small sample, wide intervals: `backend/benchmark/results/comparison.md`.
 
 ---
 
 ## What already exists, and what's different
 
 - **Already on the market:** adaptive gap diagnosis, e.g. ALEKS, Squirrel AI, IXL, and Eedi (diagnostic questions where each wrong answer maps to a misconception). This proves the approach works.
-- **What we haven't found in any product:** separating *"doesn't know the concept"* from *"doesn't understand the language"*. It's an active research topic. (Verify the references before citing them, e.g. the EDM 2026 demo paper and Universität Duisburg-Essen's "Mathe sicher können – multilingual".)
+- **What we haven't found in any product:** separating *"doesn't know the concept"* from *"doesn't understand the language"*. It's an active research topic: an EDM 2026 paper (Pureco-Razo & Ceron-Ponce) says no existing educational AI system separates them for each answer (checked in `pitches/Reply/edurism_reply_sources.md`, N1–N2). The closest academic work, **"Mathe sicher können – multilingual"** (Universität Duisburg-Essen and TU Dortmund), uses machine-translated diagnostic tests for newcomers: we cite it as validation of the idea, not as a competitor.
+- **Method:** the adaptive diagnosis builds on Knowledge Space Theory (Doignon & Falmagne 1985), the basis of ALEKS. Translating test items while keeping numbers and terms fixed, and checking every version, follows the ITC Guidelines for Translating and Adapting Tests (2nd ed., 2017).
 - **What's different about Edurism:**
-  1. it separates language from concept;
-  2. the map can be generated from any course;
+  1. it separates language from concept, by asking the same maths in two languages;
+  2. its content is curated: an expert graph and openly licensed questions, with AI only translating;
   3. it makes no AI calls during a session, so it's cheap, works offline and can explain its result.
-- **"Isn't this ALEKS?"** *"ALEKS proves this works with millions of students. What it doesn't do, and nothing else we found does, is tell you whether you're failing because of the math or because of the language."*
+- **"Isn't this ALEKS?"** *"ALEKS shows adaptive diagnosis works, and we build on the same theory. What we found no product doing is telling you whether you're failing because of the math or because of the language."*
 
 ---
 
 ## Risks and limits
 
-- **The map is the weakest link.** If it's wrong, the diagnosis is wrong. Mitigation: a human-reviewed map, with confidence shown.
+- **The map is the weakest link.** If it's wrong, the diagnosis is wrong. Mitigation: the map comes from an expert graph (the Math Coherence Map), we only use its own links, and the confidence is shown. Its links mean "builds towards", not a strict prerequisite.
+- **Coverage is small.** Three topics today. Everything else gets an honest "not covered yet" screen. **v2 topics are school level (grades 3–8 and high-school probability); university topics such as derivatives are not covered yet**, although the university student is one of our target users.
+- **The map is a slice of the expert graph** (at most 12 standards per topic); a gap deeper than that shows up as the lowest concept on the map.
+- **Translations are machine-made.** They are checked in code, but no person has reviewed them yet. A bad translation would push the diagnosis towards "language", which is why human review of the prepared languages is the next step.
 - **One root at a time.** A second gap shows up after the first is repaired, so the learner runs the diagnosis again.
 - **Noise parameters are assumptions.** The benchmark varies them on purpose to test robustness.
 - **Children and data:** no "you're X years behind" labels, only "your next step". No personal data is stored.

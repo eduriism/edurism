@@ -3,7 +3,7 @@
 A 3:00 speech over two silent demo videos, about 400 words. The times are targets: rehearse until it runs 2:50–3:00.
 
 **Cues:** `[SLIDE n]` = show slide n · `[VIDEO n]` = a demo video plays on that slide while you talk · text in square brackets is an action, not words.
-**Numbers in brackets** (`[Four]`, `[94%]`, `[Six]`, `[93%]`) come from the prototype: say what the app shows.
+**Numbers in brackets** (`[Four]`, `[94%]`, `[Six]`, `[93%]`) and the bracketed answers and concepts (`[wrong answer]`, `[right answer]`, `[covered topic]`, `[root concept]`) come from the prototype: say what the app shows. *(v2: the old demo numbers, 7 cm / 5 cm and adding fractions 1/3 + 1/4 = 2/7, came from AI-written content that was removed.)*
 **Sources** for every fact: `edurism_imc_sources.md` (IDs in the margin notes below).
 
 ---
@@ -20,11 +20,11 @@ A 3:00 speech over two silent demo videos, about 400 words. The times are target
 
 “Anyone? Hard — but not because of the maths.”
 
-`[Video: the pupil answers 7 cm. Wrong.]`
+`[Video: the pupil answers [wrong answer]. Wrong.]`
 
-“A pupil answers 7 centimetres. Wrong. Instead of just marking it, Edurism asks the same maths in the pupil’s own language. Now it’s easy: 5.”
+“A pupil answers [wrong answer]. Wrong. Instead of just marking it, Edurism asks the same maths in the pupil’s own language. Now it’s easy: [right answer].”
 
-`[Video: the English version, 5 cm, the next questions, the verdict.]`
+`[Video: the English version, [right answer], the next questions, the verdict.]`
 
 “[Four] questions later, [94%] sure: it’s not the maths — it’s the language. And here are the exact words to work on.”
 
@@ -44,13 +44,13 @@ A 3:00 speech over two silent demo videos, about 400 words. The times are target
 
 `[Start video 2.]`
 
-“But sometimes it is the maths. This pupil is stuck on fraction word problems.”
+“But sometimes it is the maths. This pupil is stuck on [covered topic].”
 
 `[Video: the result screen and the map of concepts.]`
 
-“[Six] questions later, [93%] sure: the gap is adding fractions — one third plus one quarter, two sevenths. That’s maths, not language. And the tutor knows where to start.”
+“[Six] questions later, [93%] sure: the gap is [root concept], an earlier step on the map. That’s maths, not language. And the tutor knows where to start.”
 
-`[Video: the path back.]`
+`[Video: the map, the official standard for that step and one practice question, then back to the original problem.]`
 
 `[SLIDE 5]`
 
@@ -64,7 +64,7 @@ A 3:00 speech over two silent demo videos, about 400 words. The times are target
 
 “We tested it on a thousand simulated learners, with answer noise we deliberately got wrong. It’s as accurate as asking all 32 questions, with a third of them. And a gap-finder that ignores language labelled every pupil whose only problem was language as bad at maths. Edurism: none.”
 
-*Our benchmark: 82.2% vs 81.6% full diagnosis correct, 10.6 vs 32 questions; language-only learners labelled “bad at maths”: 100% vs 0%.*
+*Our benchmark: 82.2% vs 81.6% full diagnosis correct, 10.6 vs 32 questions; language-only learners labelled “bad at maths”: 100% vs 0%. Measured on the benchmark’s own map (`evidence/benchmark/`), before the v2 content: it tests the search, not the content.*
 
 `[SLIDE 7]`
 
@@ -101,9 +101,9 @@ A 3:00 speech over two silent demo videos, about 400 words. The times are target
 ## Cue cards (keywords only)
 
 1. **Cover:** quick maths test · ten seconds
-2. **Pupil 1:** anyone? · 7 cm, wrong · same maths, own language · 5 · [Four] questions, [94%] · the words · flip it: Turkey → Dutch classroom
+2. **Pupil 1:** anyone? · [wrong answer], wrong · same maths, own language · [right answer] · [Four] questions, [94%] · the words · flip it: Turkey → Dutch classroom
 3. **The Bridge:** IMC sponsors · wordy maths · word-problem day · newcomers · 0.72 vs 0.44
-4. **Pupil 2:** sometimes it is the maths · fractions · [Six] questions, [93%] · ⅓ + ¼ = 2/7 · where to start
+4. **Pupil 2:** sometimes it is the maths · [covered topic] · [Six] questions, [93%] · [root concept] · where to start
 5. **How:** a pair · update the odds · most informative question · 90% · browser, no AI calls
 6. **Tested:** 1,000 simulated · noise wrong on purpose · as accurate as 32, a third · 100% → 0%
 7. **Impact:** 48 hours · 300 → 1,500 by 2029 · week one: where, language?, start · Haiti: 95% Creole, French exams

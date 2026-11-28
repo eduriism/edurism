@@ -1,5 +1,9 @@
 # Reply submission — drafts
 
+> **v2 changes (28 Nov 2026, late).** The app's content was rebuilt: **no AI-generated maths**. All 68 previous questions were AI-written and are gone, together with the derivative exercise, the “adding fractions” route and the AI-written repair paths. For a maths root, v2 shows the official standard for the gap concept and one practice question, then the retry. The map now comes from an expert graph (the **Math Coherence Map**, Student Achievement Partners, via the Learning Commons Knowledge Graph), every question from a cited, openly licensed source (`content/SOURCES.md`), and **AI only translates**, checked in code. The app covers three topics: **conditional probability, solving linear equations, area of rectangles**; anything else gets an honest “We don't cover this topic yet” screen.
+> - **Updated here:** `ABOUT.md` (learning interaction, role of the AI, who's in and out), `ARCHITECTURE.md` (diagram, region `eu-west-1`, hosting, structured outputs, prompts), `DEMO_GUIDE.md` (how to try it, what's functional), `LEAN_AI.md` (who does what; the A7 numbers filled in, measured on the v1 content).
+> - **Still to do:** re-record the videos on the v2 build; fix the deck (see `../slides.md`: slide 5 band, backups B1, B5, B6).
+
 Drafts of the written deliverables Reply asks for. They describe the app as designed in `docs/DECISIONS.md` and `docs/BUILD_PLAN.md`: **check every sentence against the code** and fill every `[…]` before submitting. Put them where Reply's submission form asks (often the repo's `docs/` and the root `README.md`).
 
 ## Reply's checklist and where each item is

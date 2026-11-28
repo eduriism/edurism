@@ -3,7 +3,7 @@
 A speech of about 370 words over two silent demo videos. The times are targets: rehearse until it runs 2:45–2:55. The clock turns orange at 2:30: be on slide 7 by then.
 
 **Cues:** `[SLIDE n]` = show slide n · `[VIDEO n]` = a demo video plays on that slide while you talk · text in square brackets is an action or a placeholder, not words.
-**Placeholders:** `[Name]`, `[course]`, `[your example]` come from the presenter; `[Four]`, `[94%]` come from the video: say what it shows.
+**Placeholders:** `[Name]`, `[course]`, `[your example]` come from the presenter; `[Four]`, `[94%]`, `[root concept]` come from the video: say what it shows. *(v2: the old “adding fractions” root came from AI-written content that was removed.)*
 **Sources** for every fact: `edurism_reply_sources.md` (IDs in the notes below). The same text is in the slides' speaker notes.
 
 ---
@@ -44,13 +44,13 @@ A speech of about 370 words over two silent demo videos. The times are targets: 
 
 `[Start video 2.]`
 
-“Sometimes it is the maths. Wrong in English — and wrong in Spanish. So it's not the language. The gap is adding fractions — and here's the way back.”
+“Sometimes it is the maths. Wrong in English — and wrong in Spanish. So it's not the language. The gap is [root concept], an earlier step on the map — and then back to the exercise.”
 
 `[SLIDE 5]`
 
 ## 1:37–2:00 · How it decides · `[SLIDE 5]`
 
-“How does it decide? It never gives answers; it asks. Each answer updates the odds of where the knowledge broke and whether language is in the way, and the next question is the one that rules out the most. AI writes and translates the questions beforehand, checked in code. The diagnosis itself makes no calls to a language model.”
+“How does it decide? It never gives answers; it asks. Each answer updates the odds of where the knowledge broke and whether language is in the way, and the next question is the one that rules out the most. The questions come from openly licensed sources; AI only translates them beforehand, checked in code. The diagnosis itself makes no calls to a language model.”
 
 `[SLIDE 6]`
 
@@ -78,7 +78,7 @@ A speech of about 370 words over two silent demo videos. The times are targets: 
 - “A student like me”, never “this is me”: the video answers are scripted.
 
 **If you run long, cut in this order:**
-1. “— and here's the way back” (the screen shows it).
+1. “— and then back to the exercise” (the screen shows it).
 2. “before trying again in English”.
 3. The SeSaBa sentence on slide 2.
 4. “not yet for students weak in both languages” (keep it for Q&A).
@@ -88,7 +88,7 @@ A speech of about 370 words over two silent demo videos. The times are targets: 
 1. **Story:** Erasmus, Spain, [course] · harder in English · [example] · maths or English? · a thousand students
 2. **Problem:** here for a year · 45% · same test, two languages, 10–15% · 4,500 students: language, first semesters
 3. **Student 1:** like me · wrong in English · same maths in Spanish · right · [Four], [94%] · the words
-4. **Student 2:** sometimes it is the maths · wrong in both · adding fractions · way back
-5. **How:** never answers, asks · odds · rules out the most · AI before · no model calls
+4. **Student 2:** sometimes it is the maths · wrong in both · [root concept] · back to the exercise
+5. **How:** never answers, asks · odds · rules out the most · licensed questions, AI only translates · no model calls
 6. **Test:** fixed test, 32 · one in seven · none · a third
 7. **Close:** any language, phone, no account · not yet: both weak · deployment · pilot · the line · thank you
