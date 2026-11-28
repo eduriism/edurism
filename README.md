@@ -25,11 +25,11 @@ Three topics. A learner picks one (or searches for it; the search matches keywor
 
 | Topic | Entry problem | Target standard (Common Core) |
 |---|---|---|
-| **Conditional probability** | `entry_cond_prob` | HSS-CP.A.3 (or HSS-CP.B.6; the one used is in `content/sources/README.md`) |
+| **Conditional probability** | `entry_cond_prob` | HSS-CP.A.3 (HSS-CP.B.6 is also on the map) |
 | **Solving linear equations** | `entry_linear_eq` | 8.EE.C.7.b |
 | **Area of rectangles** (word problems) | `entry_area_rect` | 3.MD.C.7.b |
 
-Below each topic, the map holds the earlier concepts that **build towards** it in the expert graph (for example, compound probability below conditional probability). Every concept on the map has at least 2 sourced questions. Exact counts of concepts, questions and links: [`content/sources/README.md`](content/sources/README.md) and [`content/sources/QUESTIONS.md`](content/sources/QUESTIONS.md).
+Below each topic, the map holds the earlier concepts that **build towards** it in the expert graph (for example, compound probability below conditional probability). The graph extract has 33 concepts and 43 "builds towards" links across the three topics (at most 12 standards per topic). A concept stays in the app only if it has at least 2 sourced questions, so the shipped map can be smaller. Exact counts: [`content/sources/README.md`](content/sources/README.md) (graph) and [`content/sources/QUESTIONS.md`](content/sources/QUESTIONS.md) (questions).
 
 ## Not covered yet
 

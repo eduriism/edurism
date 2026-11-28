@@ -71,8 +71,8 @@ This section is the contract for `content/content.json`. Change it only with tea
   "concepts": [
     { "id": "ccss_3_md_c_7_b", "layer": 2, "prereqs": ["ccss_3_md_c_7_a"],
       "name": { "en": "…", "de": "…" },
-      "source": { "name": "Math Coherence Map, Learning Commons Knowledge Graph v1.17.0",
-                  "url": "https://docs.learningcommons.org/knowledge-graph/datasets/math-coherence-map",
+      "source": { "name": "Common Core State Standards for Mathematics, 3.MD.C.7.b (Learning Commons Knowledge Graph v1.17.0, Math Coherence Map)",
+                  "url": "https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl",
                   "license": "CC BY 4.0", "code": "3.MD.C.7.b",
                   "statement": "Multiply side lengths to find areas of rectangles with whole-number side lengths in the context of solving real world and mathematical problems, and represent whole-number products as rectangular areas in mathematical reasoning.",
                   "adapted": true, "note": "label shortened from the standard text" } }
@@ -120,8 +120,9 @@ An optional `source` object on concepts, questions and entries. Its shape:
   "note": "…"
 }
 ```
-- **Required:** `name` (the exact item or standard), `url` (a page someone on the team actually opened), `license` (exact, e.g. `CC BY 4.0`), `adapted` (`true` if anything was changed).
-- **Optional:** `attribution`; `code` (the standard code; **required on concepts**); `statement` (the official standard text, on concepts); `note` (what was changed, or how the answer was obtained).
+- **Required:** `name` (the exact item or standard), `url` (a page someone on the team actually opened), `license` (exact, e.g. `CC BY 4.0`).
+- **Optional:** `attribution`; `code` (the standard code; **required on concepts**); `statement` (the official standard text, on concepts); `adapted` (`true` if anything was changed; set it whenever wording or answer differ from the source); `note` (what was changed, or how the answer was obtained).
+- `content/schema.json` holds the exact shape; `backend/pipeline/validate.py` also checks the licence.
 - **Allowed licences:** CC0, CC BY 4.0 and 3.0, CC BY-SA 4.0 (marked; share-alike applies to those items), MIT, US public domain. Nothing NC or ND. The full list, and the sources we can't use, are in `content/SOURCES.md`.
 
 ### Rules for v2.0 content
