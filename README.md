@@ -4,7 +4,7 @@
 
 When a learner fails an exercise, Edurism finds in about 6–10 questions **which earlier concept their knowledge broke at**, and **whether the real problem is the math or the language** of the exercise. It never gives answers: the learner solves every step. Edurism decides which question to ask next and shows where to start repairing.
 
-For **university students**, for **tutors and teachers**, and for **any number of education charities**: no accounts, works offline, no personal data.
+For **university students**, for **tutors and teachers**, and for **any number of education charities**: no accounts, works offline once loaded, no personal data.
 
 > Status: hackathon prototype. Code freeze Sun 29 Nov 03:00, submission 06:00.
 

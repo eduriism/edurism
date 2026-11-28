@@ -70,7 +70,7 @@ def test_load_config_reads_file_and_env(tmp_path: Path) -> None:
 def test_config_defaults() -> None:
     cfg = deploy.Config.from_values(BASE)
     assert (cfg.profile, cfg.region, cfg.prefix) == ("edurism", "eu-west-1", "team14-edurism")
-    assert cfg.reserved_concurrency == 5
+    assert cfg.reserved_concurrency == 10
     assert cfg.allowed_origins == ("http://localhost:5173",)
 
 

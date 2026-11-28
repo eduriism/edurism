@@ -6,6 +6,8 @@ Usage (from the repo root, with a Python that has boto3, e.g. backend/.venv):
     python infra/deploy.py web      # frontend build + S3 + CloudFront, CORS wiring, then smoke
     python infra/deploy.py all      # api, then web
     python infra/deploy.py outputs  # print infra/.build/outputs.json (looked up again from AWS)
+    python infra/deploy.py kill     # KILL SWITCH: reserved concurrency 0, the API stops answering
+                                    # (the frontend keeps working); `deploy.py api` undoes it
 
 Options:  --no-wait   don't wait for CloudFront to finish deploying (web/all)
           --skip-smoke  skip the HTTP smoke checks
@@ -62,8 +64,8 @@ CONTENT_PATH = "app/_content/content.json"
 CORS_METHODS = ["GET", "OPTIONS", "POST"]
 CORS_HEADERS = ["content-type"]
 CORS_MAX_AGE = 600
-THROTTLE_RATE = 10.0
-THROTTLE_BURST = 20
+THROTTLE_RATE = 50.0  # stage-wide; the cache bounds Bedrock cost, not this limit
+THROTTLE_BURST = 100
 ASSET_CACHE_CONTROL = "public, max-age=31536000, immutable"
 NO_CACHE = "no-cache"
 CACHE_POLICY_NAME = "CachingOptimized"  # listed as "Managed-CachingOptimized"
@@ -192,7 +194,7 @@ class Config:
         prefix = values.get("NAME_PREFIX", "").strip() or "team14-edurism"
         if not re.match(r"^[a-z0-9][a-z0-9-]{2,40}$", prefix):
             raise DeployError(f"NAME_PREFIX {prefix!r}: lowercase letters, digits and '-' only")
-        raw_rc = values.get("RESERVED_CONCURRENCY", "").strip() or "5"
+        raw_rc = values.get("RESERVED_CONCURRENCY", "").strip() or "10"
         try:
             reserved = int(raw_rc)
         except ValueError as exc:
@@ -1364,7 +1366,7 @@ def main(argv: list[str] | None = None) -> int:
         if hasattr(stream, "reconfigure"):
             stream.reconfigure(encoding="utf-8", errors="replace")
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    parser.add_argument("command", choices=["api", "web", "all", "outputs"])
+    parser.add_argument("command", choices=["api", "web", "all", "outputs", "kill"])
     parser.add_argument("--no-wait", action="store_true", help="don't wait for CloudFront")
     parser.add_argument("--skip-smoke", action="store_true", help="skip the HTTP smoke checks")
     parser.add_argument(
@@ -1379,6 +1381,15 @@ def main(argv: list[str] | None = None) -> int:
             f"account {aws.account_id}, region {cfg.region}, profile {cfg.profile}, "
             f"prefix {cfg.prefix}"
         )
+        if args.command == "kill":
+            aws.client("lambda").put_function_concurrency(
+                FunctionName=cfg.function_name, ReservedConcurrentExecutions=0
+            )
+            log(
+                f"KILL SWITCH ON: {cfg.function_name} reserved concurrency 0. The API no longer "
+                "answers; the frontend falls back to the class language. Undo: deploy.py api"
+            )
+            return 0
         ok = True
         if args.command in ("api", "all"):
             api = deploy_api(aws, git_sha)

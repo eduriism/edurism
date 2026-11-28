@@ -128,13 +128,15 @@ over the file. What `deploy.py` reads:
      `bedrock:InferenceProfileArn` is that profile (the Converse API is authorised by `InvokeModel`; streaming
      isn't used or granted).
 5. **Lambda** `team14-edurism-api`: Python 3.11, x86_64, handler `app.main.handler`, 1024 MB, timeout 29 s,
-   reserved concurrency 5. Environment: `BEDROCK_MODEL_ID`, `TRANSLATIONS_TABLE`, `ALLOWED_ORIGINS`,
+   reserved concurrency 10. Environment: `BEDROCK_MODEL_ID`, `TRANSLATIONS_TABLE`, `ALLOWED_ORIGINS`,
    `CONTENT_PATH=app/_content/content.json`, `GIT_SHA` = the full commit SHA (`git rev-parse HEAD`).
    Code is re-uploaded only when its SHA-256 changed; configuration only when it differs.
 6. **HTTP API** `team14-edurism-api` (API Gateway v2): Lambda proxy integration (payload 2.0), `$default` route,
-   `$default` stage with auto-deploy and throttling **10 req/s, burst 20**. CORS in API Gateway:
+   `$default` stage with auto-deploy and throttling **50 req/s, burst 100**. CORS in API Gateway:
    origins = `ALLOWED_ORIGINS` + the CloudFront origin, methods GET/POST/OPTIONS, header `content-type`,
-   max-age 600. API Gateway answers preflights itself. The Lambda permission for API Gateway is scoped to
+   max-age 600. The `$default` route also sends preflights (OPTIONS) to the Lambda, where FastAPI's
+   CORSMiddleware answers them; API Gateway then applies its own CORS headers. Both origin lists are kept in
+   sync by `deploy.py`, and browsers cache a preflight for 600 s. The Lambda permission for API Gateway is scoped to
    `arn:aws:execute-api:eu-west-1:310318660222:<api-id>/*`.
 7. **Smoke:** `GET /health` → 200; `POST /translate {"question_id":"frac_add_1","lang":"de"}` → 200 (prepared
    language, no Bedrock); `POST /translate` with `lang: "uk"` is printed for information (it needs Bedrock: 200
@@ -202,20 +204,25 @@ MSYS_NO_PATHCONV=1 aws logs tail /aws/lambda/team14-edurism-api --follow --profi
 
 ## 6. Kill switch and cost caps
 
-Caps that are always on: reserved concurrency 5, API throttling 10 req/s (burst 20), 7-day log retention,
-on-demand DynamoDB, PriceClass_100, the translation cache (each question/language pair is paid for once).
-AWS Budgets is denied in this account, so there is no budget alarm (`infra/budget.yaml` can't be deployed here).
+Caps that are always on: reserved concurrency 10, API throttling 50 req/s (burst 100), 7-day log retention,
+on-demand DynamoDB, PriceClass_100, `maxTokens` 600 per call, and the translation cache: one entry per
+(question, base language), so regional tags (`uk-UA`, `uk-ZZ`, ...) can't mint new Bedrock calls and total
+spend is bounded by 70 ids × 141 languages (about $2 at the A7 prices). AWS Budgets is denied in this account,
+so there is no budget alarm (`infra/budget.yaml` can't be deployed here).
 
-**Kill switch** (stops every Lambda invocation at once, so no Bedrock spend; API answers 503, the frontend keeps
-working with prepared languages):
+**Kill switch** (stops every Lambda invocation at once, so no Bedrock spend; the browser's requests fail and the
+frontend quietly keeps the class language and the prepared languages):
 
 ```bash
-aws lambda put-function-concurrency --function-name team14-edurism-api \
-  --reserved-concurrent-executions 0 --profile edurism --region eu-west-1
+backend/.venv/Scripts/python infra/deploy.py kill      # Windows (Git Bash or PowerShell)
+backend/.venv/bin/python infra/deploy.py kill          # macOS/Linux
 ```
 
-Undo: `aws lambda put-function-concurrency --function-name team14-edurism-api --reserved-concurrent-executions 5 --profile edurism --region eu-west-1`,
-or rerun `deploy.py api` (it always restores `RESERVED_CONCURRENCY`).
+Undo: `deploy.py api` (it restores `RESERVED_CONCURRENCY`, so rerunning a deploy also turns the kill switch off).
+
+> **Trap:** `RESERVED_CONCURRENCY=0` in `deploy.env` means **no cap at all**, not "off". Use `deploy.py kill`.
+> The `aws` CLI is not on PATH on the Windows dev machine; if you need it, call
+> `"/c/Program Files/Amazon/AWSCLIV2/aws.exe"` (Git Bash) or `& "C:\Program Files\Amazon\AWSCLIV2\aws.exe"` (PowerShell).
 
 ## 7. Cleanup after the event
 

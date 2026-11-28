@@ -52,7 +52,9 @@ out (the frontend falls back to the class language; the benchmark section of the
 
 ## 2. Full test runs on `main` (02:00–02:15)
 
-Frontend first, so `node_modules/.bin/tsx` exists and the backend's TS parity test runs instead of skipping.
+Frontend first. The backend's TS parity test needs `tsx` in `frontend/node_modules/.bin`, but `tsx` is not a
+frontend devDependency yet (Furkan: `npm i -D tsx`). Until it is, the 2 parity tests skip; that is known and
+not a freeze blocker.
 
 **Furkan, frontend** (Node >= 22.12):
 
@@ -70,13 +72,13 @@ cd backend
 .venv/Scripts/activate                                # macOS/Linux: source .venv/bin/activate
 pip install -r requirements-dev.txt
 ruff check . ../infra/smoke.py ../infra/deploy.py
-pytest                                                # expect 0 failed; parity must NOT be skipped
+pytest                                                # expect 0 failed (2 parity skips until tsx is added)
 python -m pipeline.validate ../content/content.json   # content still valid
 cd ..
 ```
 
 - [ ] frontend lint, typecheck, test, build green
-- [ ] backend ruff clean, pytest green, parity test ran (not skipped)
+- [ ] backend ruff clean, pytest green (parity ran, or skipped only because `tsx` isn't installed)
 - [ ] `git status` clean on `main` (nothing uncommitted gets deployed)
 
 ## 3. Fill in the live URL, then deploy (02:15–02:30, Aditya)
@@ -119,7 +121,7 @@ off (section 7). The demo still runs: prepared languages, the diagnosis and both
 python infra/smoke.py --expect-sha "$(git rev-parse HEAD)"
 ```
 
-Expect every line `[PASS]` and `smoke: OK`: `/health` reports `git_sha == FREEZE_SHA`, a prepared translation,
+Expect every line `[PASS]` and `smoke: OK`: `/health` reports `version == FREEZE_SHA`, a prepared translation,
 the CORS preflight from the CloudFront origin, `400` for a bad language code, `404` for an unknown id, and the
 web root, a deep path (`/teacher`, SPA fallback) and `/content/content.json`.
 
@@ -136,7 +138,7 @@ Write the number of `422`s down for the README status column; it is not a blocke
 
 - [ ] smoke: OK with `--expect-sha`
 - [ ] warm pass 2: every ok row cached
-- [ ] `/health` `git_sha` == `FREEZE_SHA` (the smoke line says "matches --expect-sha")
+- [ ] `/health` `version` == `FREEZE_SHA` (the smoke line says "matches --expect-sha")
 
 ## 5. Both demo flows on the real URL (02:30–02:50, Furkan, in parallel with 4)
 
@@ -171,11 +173,12 @@ every `/translate` error falls back quietly to the class language, and translati
 browser.
 
 ```bash
-aws lambda put-function-concurrency --function-name <api function name from outputs.json / DEPLOY.md> \
-  --reserved-concurrent-executions 0
-# undo (back to the normal cap of 5):
-aws lambda put-function-concurrency --function-name <api function name> --reserved-concurrent-executions 5
+backend/.venv/Scripts/python infra/deploy.py kill   # reserved concurrency 0 on team14-edurism-api
+# undo (back to the normal cap of 10):
+backend/.venv/Scripts/python infra/deploy.py api
 ```
+
+Never use `RESERVED_CONCURRENCY=0` in `deploy.env` for this: 0 there means *no cap*.
 
 **Bad web deploy:** check out the last good commit (or the tag) and redeploy the frontend:
 
