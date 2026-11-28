@@ -3,7 +3,8 @@
 The route depends on the `Translator` protocol, not on an implementation:
 - `CachedBedrockTranslator` (app/live_translator.py, BUILD_PLAN A6: DynamoDB cache + Bedrock
   structured output + validation) when TRANSLATIONS_TABLE and BEDROCK_MODEL_ID are both set;
-- `UnavailableTranslator` (always 503) otherwise, e.g. locally without AWS.
+- `UnavailableTranslator` (always 503) otherwise, e.g. locally without AWS, or when
+  TRANSLATE_ENABLED=false (the cost switch in docs/DEPLOY.md).
 """
 
 from __future__ import annotations
@@ -116,6 +117,8 @@ def get_translator(settings: Annotated[Settings, Depends(get_settings)]) -> Tran
     No AWS client is created here: they are made lazily on the first cache lookup / model call,
     so requests for prepared languages never pay for them.
     """
+    if not settings.translate_enabled:
+        return UnavailableTranslator()
     if settings.translations_table and settings.bedrock_model_id:
         return _live_translator(
             settings.translations_table, settings.bedrock_model_id, settings.aws_region

@@ -79,14 +79,27 @@ def _log_fields(scope: Scope, status: int, start: float) -> dict[str, Any]:
 async def _bad_request(request: Request, exc: RequestValidationError) -> JSONResponse:
     # BUILD_PLAN 1.5 reserves 422 for "translation failed validation", so a malformed
     # request (including a bad lang code) is a plain 400.
-    return JSONResponse(status_code=400, content={"detail": jsonable_encoder(exc.errors())})
+    # Without `input` and `ctx`: they echo the request body, so a large body would come back
+    # in full (and they can carry learner input).
+    errors = [
+        {k: v for k, v in err.items() if k not in ("input", "ctx", "url")} for err in exc.errors()
+    ]
+    return JSONResponse(status_code=400, content={"detail": jsonable_encoder(errors)})
 
 
 def create_app(settings: Settings | None = None) -> FastAPI:
     """Build the app. Pass `settings` to override the environment (tests do)."""
     _configure_log()
     active = settings or get_settings()
-    app = FastAPI(title="Edurism API", version=active.git_sha)
+    # Interactive docs and the OpenAPI schema only in local development (GIT_SHA unset).
+    dev = active.git_sha == "dev"
+    app = FastAPI(
+        title="Edurism API",
+        version=active.git_sha,
+        docs_url="/docs" if dev else None,
+        redoc_url="/redoc" if dev else None,
+        openapi_url="/openapi.json" if dev else None,
+    )
     if settings is not None:
         app.dependency_overrides[get_settings] = lambda: active
 

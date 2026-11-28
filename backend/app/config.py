@@ -32,6 +32,9 @@ class Settings(BaseSettings):
     content_path: str = ""
     # Reported by GET /health; the deploy sets it to the commit SHA.
     git_sha: str = "dev"
+    # "false" switches on-demand (Bedrock) translation off: unprepared languages answer 503,
+    # prepared languages and /health keep working (docs/DEPLOY.md, "Translation off").
+    translate_enabled: bool = True
 
     @property
     def cors_origins(self) -> list[str]:

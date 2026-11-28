@@ -69,3 +69,29 @@ def test_lambda_handler_serves_an_http_api_event() -> None:
     response = handler(event, object())
     assert response["statusCode"] == 200
     assert json.loads(response["body"])["status"] == "ok"
+
+
+def test_docs_are_off_outside_development(client: TestClient) -> None:
+    # test settings carry a real-looking GIT_SHA, like a deployed Lambda
+    for path in ("/docs", "/redoc", "/openapi.json"):
+        assert client.get(path).status_code == 404
+
+
+def test_docs_are_on_in_development() -> None:
+    from app.config import Settings
+    from app.main import create_app
+
+    app = create_app(Settings(_env_file=None, git_sha="dev"))
+    with TestClient(app) as dev:
+        assert dev.get("/openapi.json").status_code == 200
+        assert dev.get("/docs").status_code == 200
+
+
+def test_validation_error_does_not_echo_the_body(client: TestClient) -> None:
+    big = "x" * 100_000
+    resp = client.post("/translate", json={"question_id": "frac_add_1", "lang": "de", "pad": big})
+    assert resp.status_code == 400
+    assert len(resp.content) < 1000
+    assert "xxxx" not in resp.text
+    detail = resp.json()["detail"]
+    assert detail and all("input" not in e and "ctx" not in e for e in detail)

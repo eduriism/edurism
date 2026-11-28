@@ -670,6 +670,30 @@ def test_get_translator_needs_table_and_model() -> None:
         _live_translator.cache_clear()
 
 
+def test_translate_enabled_false_switches_live_translation_off(app_content: dict) -> None:
+    from app.content_store import get_content_store
+    from app.main import create_app
+
+    _live_translator.cache_clear()
+    settings = Settings(
+        _env_file=None, translations_table=TABLE, bedrock_model_id=MODEL, translate_enabled=False
+    )
+    assert isinstance(get_translator(settings), UnavailableTranslator)
+    app = create_app(settings)
+    store = ContentStore(app_content)
+    app.dependency_overrides[get_content_store] = lambda: store
+    with TestClient(app) as client:
+        assert post(client, "frac_add_1", "uk").status_code == 503
+        assert post(client, "frac_add_1", "de").status_code == 200  # prepared: still served
+        assert client.get("/health").status_code == 200
+    assert Settings(_env_file=None).translate_enabled is True
+
+
+def test_translate_enabled_reads_the_environment(monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setenv("TRANSLATE_ENABLED", "false")
+    assert Settings(_env_file=None).translate_enabled is False
+
+
 @pytest.fixture
 def live_app(app: FastAPI, dynamo: FakeDynamo) -> tuple[FastAPI, StubBedrockClient]:
     translator, bedrock = make(dynamo, lambda req: tool_input())
