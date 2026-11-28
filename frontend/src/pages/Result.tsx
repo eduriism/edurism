@@ -1,8 +1,10 @@
-import { useEffect, useId, useMemo, useRef } from 'react';
+import { useEffect, useId, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router';
-import { ConceptMap, type ConceptMapNode } from '../components/ConceptMap';
+import { ConceptCells, type CellNode, type CellTopic } from '../components/ConceptCells';
+import { ConceptMap } from '../components/ConceptMap';
 import { subgraphIds } from '../components/conceptMapLayout';
 import { useContent } from '../content/ContentProvider';
+import { TOPICS, topicOf } from '../content/topics';
 import { useI18n } from '../i18n/useT';
 import { useSession } from '../state/session';
 import {
@@ -27,13 +29,14 @@ export function Result() {
   const { state } = useSession();
   const ids = useId();
   const headingRef = useRef<HTMLHeadingElement>(null);
+  const [mapView, setMapView] = useState<'cells' | 'layers'>('cells');
 
   const index = content.status === 'ready' ? content.index : null;
   const entry = index && state.entryId ? index.entries.get(state.entryId) : undefined;
   const thinkLang = state.thinkLang ?? state.classLang;
   const nameLangs = [uiLang, thinkLang, state.classLang];
 
-  const nodes = useMemo<ConceptMapNode[]>(() => {
+  const nodes = useMemo<CellNode[]>(() => {
     if (!index || !entry) return [];
     const inMap = new Set(subgraphIds(index.content.concepts, entry.concept));
     return index.content.concepts
@@ -41,9 +44,20 @@ export function Result() {
       .map((c) => ({
         id: c.id,
         prereqs: c.prereqs,
+        topic: topicOf(c.id),
         name: conceptName(index, c.id, uiLang, thinkLang, state.classLang).text,
       }));
   }, [index, entry, uiLang, thinkLang, state.classLang]);
+
+  // One bubble per topic on the map; a topic keeps its colour everywhere.
+  const topics = useMemo<CellTopic[]>(() => {
+    const present = new Set(nodes.map((n) => n.topic));
+    return TOPICS.filter((topic) => present.has(topic)).map((topic) => ({
+      id: topic,
+      name: t(`topic.${topic}`),
+      color: TOPICS.indexOf(topic) + 1,
+    }));
+  }, [nodes, t]);
 
   useEffect(() => {
     headingRef.current?.focus();
@@ -70,6 +84,15 @@ export function Result() {
   const next = nextAfterResult(d.outcome);
   const alsoLanguage =
     d.outcome === 'concept' && languageBarrierLikely(d) && thinkLang !== state.classLang;
+
+  const rootId = d.outcome === 'concept' ? d.root : null;
+  const mapLabels = {
+    title: t('result.map.title'),
+    root: t('result.map.root'),
+    mastered: t('result.map.mastered'),
+    open: t('result.map.open'),
+    needs: (names: string) => t('result.map.needs', { names }),
+  };
 
   let summary: string;
   let detail: string;
@@ -151,20 +174,51 @@ export function Result() {
         <h2 id={`${ids}-map`} className="text-lg font-semibold text-ink">
           {t('result.map.heading')}
         </h2>
+        <div
+          role="group"
+          aria-label={t('result.map.view.label')}
+          className="inline-flex self-start rounded-lg border-2 border-line bg-surface-raised p-1"
+        >
+          {(['cells', 'layers'] as const).map((view) => (
+            <button
+              key={view}
+              type="button"
+              aria-pressed={mapView === view}
+              onClick={() => {
+                setMapView(view);
+              }}
+              className={`rounded-md px-3 py-1 text-sm font-medium ${
+                mapView === view ? 'bg-primary text-surface-raised' : 'text-ink hover:bg-surface'
+              }`}
+            >
+              {t(`result.map.view.${view}`)}
+            </button>
+          ))}
+        </div>
         <div className="rounded-xl border-2 border-line bg-surface-raised p-2 sm:p-4">
-          <ConceptMap
-            concepts={nodes}
-            rootId={d.outcome === 'concept' ? d.root : null}
-            mastered={d.mastered}
-            dir={uiDir}
-            labels={{
-              title: t('result.map.title'),
-              root: t('result.map.root'),
-              mastered: t('result.map.mastered'),
-              open: t('result.map.open'),
-              needs: (names) => t('result.map.needs', { names }),
-            }}
-          />
+          {mapView === 'cells' ? (
+            <ConceptCells
+              concepts={nodes}
+              topics={topics}
+              rootId={rootId}
+              mastered={d.mastered}
+              dir={uiDir}
+              labels={{
+                ...mapLabels,
+                pause: t('result.map.pause'),
+                play: t('result.map.play'),
+                drag: t('result.map.drag'),
+              }}
+            />
+          ) : (
+            <ConceptMap
+              concepts={nodes}
+              rootId={rootId}
+              mastered={d.mastered}
+              dir={uiDir}
+              labels={mapLabels}
+            />
+          )}
         </div>
       </section>
     </section>

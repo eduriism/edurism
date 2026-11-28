@@ -13,6 +13,15 @@
   --color-warn: #9a5800;
   --color-focus: #7c3aed;
 
+  /* Topic bubbles in the floating concept view. Dark enough for text on surface (≥ 4.5:1). */
+  --color-topic-1: #2b59c3;
+  --color-topic-2: #a8326a;
+  --color-topic-3: #0b6e78;
+  --color-topic-4: #6d44a8;
+  --color-topic-5: #2f6b22;
+  --color-topic-6: #9b2c2c;
+  --color-topic-7: #4a5568;
+
   --font-sans: 'Noto Sans', 'Noto Sans Arabic', 'Noto Sans Hebrew', system-ui, sans-serif;
 }
 
