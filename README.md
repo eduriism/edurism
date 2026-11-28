@@ -16,6 +16,7 @@ For **university students**, for **tutors and teachers**, and for **any number o
 | [`docs/DECISIONS.md`](docs/DECISIONS.md) | **Final decisions** (product, languages, engine, AI, tech) and the **data contract** for `content/` |
 | [`docs/ROADMAP.md`](docs/ROADMAP.md) | Hackathon plan to Sun 06:00, then the pilot and scale roadmap |
 | [`CLAUDE.md`](CLAUDE.md) | Rules for every Claude Code session on this repo |
+| [`docs/KICKOFF_PROMPT.md`](docs/KICKOFF_PROMPT.md) | Paste-ready kickoff prompt for Claude Code (main prompt + one block per role) |
 
 ## Repository structure
 
