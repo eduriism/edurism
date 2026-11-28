@@ -1,0 +1,38 @@
+// Engine API: docs/BUILD_PLAN.md section 1.3. The Python engine mirrors this in snake_case.
+import type { Content } from '../content/types';
+
+export type AskLang = 'class' | 'think';
+export interface Ask {
+  questionId: string;
+  lang: AskLang;
+}
+
+export interface Diagnosis {
+  outcome: 'concept' | 'language' | 'none';
+  root: string | null; // concept id, null when no math gap
+  languageBarrier: boolean;
+  confidence: number; // posterior of the top hypothesis
+  pLanguageBarrier: number; // marginal probability
+  mastered: string[]; // concept ids mastered under the top hypothesis
+  blockingTermIds: string[]; // key_term ids
+  questionsAsked: number;
+}
+
+export interface Engine {
+  next(): Ask | null; // null once stopped
+  answer(ask: Ask, correct: boolean): void;
+  posterior(): ReadonlyMap<string, number>;
+  history(): ReadonlyArray<{ ask: Ask; correct: boolean }>;
+  done(): boolean;
+  result(): Diagnosis;
+}
+
+export interface EngineOptions {
+  entryId: string;
+  thinkLang: string; // BCP-47
+  classLang: string; // BCP-47
+  seed: number; // demo seed: 2026
+  hasText?: (questionId: string, lang: string) => boolean; // includes cached translations
+}
+
+export type CreateEngine = (content: Content, opts: EngineOptions) => Engine;

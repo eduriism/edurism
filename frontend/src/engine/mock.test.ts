@@ -1,0 +1,122 @@
+import { describe, expect, it } from 'vitest';
+import fixture from '../content/fixture/content.json';
+import { parseContent } from '../content/load';
+import type { Content } from '../content/types';
+import { createEngine } from './mock';
+import type { Ask, Engine, EngineOptions } from './types';
+
+const content: Content = parseContent(fixture).content;
+const conceptOf = (questionId: string) =>
+  content.questions.find((q) => q.id === questionId)?.concept;
+
+const leo: EngineOptions = {
+  entryId: 'entry_derivative',
+  thinkLang: 'en',
+  classLang: 'de',
+  seed: 2026,
+};
+const rect: EngineOptions = {
+  entryId: 'entry_rectangle',
+  thinkLang: 'tr',
+  classLang: 'de',
+  seed: 2026,
+};
+
+/** Answers until the engine stops; returns the asks in order. */
+function run(engine: Engine, correct: (ask: Ask) => boolean): Ask[] {
+  const asks: Ask[] = [];
+  for (let ask = engine.next(); ask !== null; ask = engine.next()) {
+    asks.push(ask);
+    engine.answer(ask, correct(ask));
+  }
+  return asks;
+}
+
+describe('mock engine', () => {
+  it('walks Leo down the map to frac_add', () => {
+    const engine = createEngine(content, leo);
+    const asks = run(engine, () => false);
+    expect(asks.map((a) => conceptOf(a.questionId))).toEqual([
+      'deriv_quotient',
+      'alg_frac',
+      'frac_add',
+    ]);
+    expect(asks.every((a) => a.lang === 'class')).toBe(true);
+    expect(engine.done()).toBe(true);
+
+    const result = engine.result();
+    expect(result.outcome).toBe('concept');
+    expect(result.root).toBe('frac_add');
+    expect(result.languageBarrier).toBe(false);
+    expect(result.questionsAsked).toBe(3);
+    expect(result.confidence).toBeGreaterThanOrEqual(0.9);
+    expect(result.mastered).toContain('frac_equiv');
+    expect(result.mastered).toContain('var_expr');
+    expect(result.mastered).not.toContain('frac_add');
+    expect(result.mastered).not.toContain('alg_frac');
+    expect(result.mastered).not.toContain('deriv_quotient');
+  });
+
+  it('asks the rectangle in class, then think language, and ends with language', () => {
+    const engine = createEngine(content, rect);
+    const asks = run(engine, (a) => a.lang === 'think');
+    expect(asks).toHaveLength(2);
+    expect(asks[0]?.lang).toBe('class');
+    expect(asks[1]).toEqual({ questionId: asks[0]?.questionId, lang: 'think' });
+
+    const result = engine.result();
+    expect(result.outcome).toBe('language');
+    expect(result.root).toBeNull();
+    expect(result.languageBarrier).toBe(true);
+    expect(result.pLanguageBarrier).toBeGreaterThan(0.5);
+    expect(result.blockingTermIds.length).toBeGreaterThan(0);
+    expect(result.mastered).toEqual(expect.arrayContaining(['area_rect_word', 'area_rect']));
+  });
+
+  it('gives the rectangle outcome none without a separate think language', () => {
+    const engine = createEngine(content, { ...rect, thinkLang: 'de' });
+    const asks = run(engine, () => true);
+    expect(asks.every((a) => a.lang === 'class')).toBe(true);
+    expect(engine.result().outcome).toBe('none');
+    expect([...engine.posterior().keys()].every((h) => h.endsWith('|0'))).toBe(true);
+  });
+
+  it('respects hasText for the think language', () => {
+    const engine = createEngine(content, { ...rect, hasText: (_id, lang) => lang === 'de' });
+    const asks = run(engine, () => true);
+    expect(asks.every((a) => a.lang === 'class')).toBe(true);
+  });
+
+  it('is deterministic and keeps a history', () => {
+    const a = createEngine(content, leo);
+    const b = createEngine(content, { ...leo, seed: 7 });
+    expect(run(a, () => false)).toEqual(run(b, () => true));
+    expect(a.history().map((h) => h.correct)).toEqual([false, false, false]);
+  });
+
+  it('has a posterior that sums to 1 with the top hypothesis on frac_add', () => {
+    const engine = createEngine(content, leo);
+    run(engine, () => false);
+    const post = engine.posterior();
+    const total = [...post.values()].reduce((s, p) => s + p, 0);
+    expect(total).toBeCloseTo(1, 9);
+    const top = [...post.entries()].sort((x, y) => y[1] - x[1])[0];
+    expect(top?.[0]).toBe('frac_add|0');
+  });
+
+  it('rejects answers to the wrong ask and after stopping', () => {
+    const engine = createEngine(content, leo);
+    expect(() => {
+      engine.answer({ questionId: 'nope', lang: 'class' }, true);
+    }).toThrow();
+    run(engine, () => true);
+    expect(engine.next()).toBeNull();
+    expect(() => {
+      engine.answer({ questionId: 'frac_add_1', lang: 'class' }, true);
+    }).toThrow();
+  });
+
+  it('throws for an unknown entry', () => {
+    expect(() => createEngine(content, { ...leo, entryId: 'entry_missing' })).toThrow();
+  });
+});

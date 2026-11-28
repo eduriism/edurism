@@ -12,5 +12,8 @@
   "content.error": "Alıştırmalar yüklenemedi. Lütfen sayfayı yenile.",
   "notFound.title": "Sayfa bulunamadı",
   "notFound.back": "Başa dön",
-  "nav.skipToContent": "İçeriğe geç"
+  "nav.skipToContent": "İçeriğe geç",
+  "common.loading": "Yükleniyor…",
+  "teacher.title": "Sınıf görünümü",
+  "teacher.comingSoon": "Örnek verilerle sınıf görünümü yakında geliyor."
 }

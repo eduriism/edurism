@@ -12,5 +12,8 @@
   "content.error": "The exercises could not be loaded. Please reload the page.",
   "notFound.title": "Page not found",
   "notFound.back": "Back to the start",
-  "nav.skipToContent": "Skip to content"
+  "nav.skipToContent": "Skip to content",
+  "common.loading": "Loading…",
+  "teacher.title": "Class overview",
+  "teacher.comingSoon": "The class overview with sample data is coming soon."
 }
