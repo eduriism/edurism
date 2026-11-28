@@ -84,7 +84,9 @@ There's no chatbot. The learner solves every question. Edurism only decides whic
 
 ## Does it work? (benchmark from the Python reference engine)
 
-> **Caveat:** both benchmarks below were run before v2, on earlier content (the pitch benchmark on a derivative map, the LLM comparison on the v1 pack of 21 concepts and 68 AI-written questions). They test the search strategy, not the content, and must be re-run on the v2 pack before they are quoted as v2 results.
+> **Which content:** the engine benchmark (n=500) and the LLM comparison (n=20) were run on the **v2 content** pack. The 1,000-learner robustness benchmark in the table below was run before v2, on an earlier derivative map; it tests the search strategy, not the content.
+>
+> **v2 content, 500 simulated learners** (engine's own noise model, `backend/benchmark/results/engine.json`): root and language both correct 85.4% (root 93.4%, language 89.6%), 9.2 questions on average.
 
 1,000 simulated learners who failed a derivative exercise, each with a known gap. Their answers are noisy: slips 5–15% and guesses 3–12%, deliberately different from the engine's own assumptions. 30% have a language barrier.
 
@@ -98,7 +100,7 @@ There's no chatbot. The learner solves every question. Edurism only decides whic
 - As accurate as asking everything, with about a third of the questions.
 - Without the language check, every learner whose only problem was the language got a math diagnosis instead.
 - **Honest limit:** simulated learners test the *search*, not the teaching. Next step: compare Edurism's diagnosis with a human tutor's on real learners.
-- **Against an LLM doing the diagnosis** (20 simulated learners, v1 content pack): root and language both correct 75% (engine) vs 40% (Claude Haiku on Bedrock), with 0 vs about 11 model calls per diagnosis. Small sample, wide intervals: `backend/benchmark/results/comparison.md`.
+- **Against an LLM doing the diagnosis** (20 simulated learners, v2 content pack): root and language both correct 90% (engine) vs 35% (Claude Haiku on Bedrock), with 0 vs about 12 model calls per diagnosis. Small sample, wide intervals: `backend/benchmark/results/comparison.md`.
 
 ---
 

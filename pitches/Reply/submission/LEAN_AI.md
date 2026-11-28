@@ -22,16 +22,16 @@ Baseline: a language model doing the whole diagnosis on the same question bank (
 
 | Measure | Edurism engine | Language-model diagnoser |
 |---|---|---|
-| Full diagnosis correct | 75.0% | 40.0% |
-| Root concept correct | 95.0% | 70.0% |
-| Language part correct | 80.0% | 70.0% |
-| Questions asked (mean) | 9.95 | 9.0 |
-| Model calls per diagnosis | 0 | 10.8 |
-| Tokens per diagnosis (in / out) | 0 | 4,010 / 1,510 (plus 34,814 cache-read) |
-| Time per model call (p50 / p95) | no model call (about 12 ms compute per diagnosis, Python) | 0.86 / 1.12 s |
-| Estimated cost per diagnosis | USD 0 at run time | USD 0.0017 |
+| Full diagnosis correct | 90.0% | 35.0% |
+| Root concept correct | 95.0% | 55.0% |
+| Language part correct | 95.0% | 70.0% |
+| Questions asked (mean) | 8.85 | 9.75 |
+| Model calls per diagnosis | 0 | 12.35 |
+| Tokens per diagnosis (in / out) | 0 | 5,856 / 1,907 (plus 49,816 cache-read) |
+| Time per model call (p50 / p95) | no model call (about 35 ms compute per diagnosis, Python) | 0.86 / 1.27 s |
+| Estimated cost per diagnosis | USD 0 at run time | USD 0.0023 |
 
-**Test conditions:** 20 simulated students (seed 1), answering with the engine's own noise model (slip 0.10, guess 0.08); model `eu.anthropic.claude-haiku-5-5` on Amazon Bedrock; prices checked on 28 Nov 2026. The baseline prompt was not tuned to lose. **Measured on the v1 content pack** (the AI-written questions since removed); n = 20, so the intervals are wide. Full results and method: `backend/benchmark/results/comparison.md`.
+**Test conditions:** 20 simulated students (seed 1), answering with the engine's own noise model (slip 0.10, guess 0.08); model `eu.anthropic.claude-haiku-5-5` on Amazon Bedrock; prices checked on 28 Nov 2026. The baseline prompt was not tuned to lose. **Measured on the v2 content pack** (24 concepts, 68 sourced questions, 3 entries); n = 20, so the intervals are wide (full diagnosis: engine 69.9-97.2%, model 18.1-56.7%). On 500 simulated students (v2 content) the engine gets the full diagnosis right 85.4% of the time with 9.2 questions on average. Full results and method: `backend/benchmark/results/comparison.md`.
 
 One-off content cost, for completeness: [tokens and € to translate the question bank, per language].
 

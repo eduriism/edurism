@@ -176,7 +176,7 @@ Only these, with these sources. The pitch teams keep their own checked lists in 
 - **TUM's own AI-tutor trial** (Bassner et al. 2026): exercise scores went up, with no measurable difference in learning.
 
 **Our own numbers**
-- **Benchmark:** say *"simulated learners test the search, not the teaching."* The published numbers were measured on the v1 content pack (`backend/benchmark/results/`), until they are re-run on v2.
+- **Benchmark:** say *"simulated learners test the search, not the teaching."* The published numbers were measured on the v2 content pack (`backend/benchmark/results/`); the v1 results are kept for history in `backend/benchmark/results/v1/`.
 - **Don't use:** Eedi (no redistribution; not a source we can use).
 
 ## Changelog

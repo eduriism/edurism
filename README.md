@@ -83,7 +83,7 @@ As of v2. "In the browser" means no server and no AI call is involved.
 | App interface text | English, German, Turkish, Spanish. Other thinking languages see the interface in English (the exercises themselves are translated on demand when the API is live). | `frontend/src/i18n/` |
 | **Teacher view** | **Simulated.** A made-up class, generated in the browser from a fixed seed with the real engine, labelled "Sample data". No real learner data exists anywhere. | `frontend/src/teacher/simulateClass.ts` |
 | Demo mode | `?demo=1`: fixed seed and pre-filled languages, so the pitch runs the same way every time. Shows a "Demo mode" label. | `frontend/src/demo/` |
-| Benchmark | **Simulated learners**: they test the search, not the teaching. Last measured on the v1 content pack (see below). | `backend/benchmark/` |
+| Benchmark | **Simulated learners**: they test the search, not the teaching. Measured on the v2 content pack (see below). | `backend/benchmark/` |
 | Concept map from a syllabus | **Not built** (cut; in v2 the map comes from the expert graph, never from AI). | |
 | Accounts, stored learner data | **None.** The session lives in the browser tab; the server only caches translations (item id, language, text). | |
 
@@ -117,14 +117,15 @@ Step by step: [`docs/DEPLOY.md`](docs/DEPLOY.md). Code freeze steps: [`docs/FREE
 Our engine against an LLM that does the diagnosis itself (Claude Haiku on Bedrock), on the same 20 simulated learners and questions: accuracy, questions asked, LLM calls, tokens, latency and cost. Results and method:
 [`backend/benchmark/results/comparison.md`](backend/benchmark/results/comparison.md).
 
-| v1 content, 20 simulated learners | Edurism engine | LLM diagnoser |
+| v2 content, 20 simulated learners | Edurism engine | LLM diagnoser |
 |---|---|---|
-| Root concept and language barrier both correct | 75% | 40% |
-| LLM calls per diagnosis | 0 | 10.8 |
-| Time per diagnosis (p50) | about 12 ms of compute | 13.7 s |
-| Cost per diagnosis | USD 0 | about USD 0.0017 |
+| Root concept and language barrier both correct | 90% | 35% |
+| Root concept correct | 95% | 55% |
+| LLM calls per diagnosis | 0 | 12.35 |
+| Time per diagnosis (p50) | about 35 ms of compute | 13.8 s |
+| Cost per diagnosis | USD 0 | about USD 0.0023 |
 
-**These numbers were measured on the previous (v1) content pack**: 21 concepts and 68 AI-written questions, all removed in v2. They test the search strategy rather than the content, but they must be re-run on the v2 pack before they are quoted as v2 results. With n = 20 the intervals are wide (see the results file). Simulated learners test the search, not the teaching.
+**Measured on the v2 content pack** (24 concepts, 68 sourced questions, 3 entries). With n = 20 the intervals are wide (both correct: engine 69.9-97.2%, LLM 18.1-56.7%; see the results file). On 500 simulated learners (v2 content, `backend/benchmark/results/engine.json`) the engine gets both right 85.4% of the time with 9.2 questions on average. Simulated learners test the search, not the teaching. The v1 results are kept for history in `backend/benchmark/results/v1/`.
 
 ## Docs
 

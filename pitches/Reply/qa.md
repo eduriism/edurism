@@ -54,8 +54,8 @@ Each answer is 15–20 seconds: answer, one fact, stop. Source IDs refer to `edu
 Backup B1–B3: hypotheses × Bayes; the answer model; expected information gain, from which both the halving of the map and the language check follow.
 
 ### 13. Where's the AI? Isn't it just Bayes?
-“Choosing the question is probabilistic AI: it plans under uncertainty and can explain every step. We use a language model only where it's needed — translating questions, checked in code; the questions themselves come from openly licensed sources — and we measured a language model doing the whole diagnosis: on 20 simulated students it got 40% fully right against our engine's 75%, with about 11 model calls per diagnosis against none.”
-*A7: `backend/benchmark/results/comparison.md`. Measured on the earlier (v1) content; n = 20, so the intervals are wide.*
+“Choosing the question is probabilistic AI: it plans under uncertainty and can explain every step. We use a language model only where it's needed — translating questions, checked in code; the questions themselves come from openly licensed sources — and we measured a language model doing the whole diagnosis: on 20 simulated students it got 35% fully right against our engine's 90%, with about 12 model calls per diagnosis against none.”
+*A7: `backend/benchmark/results/comparison.md`. Measured on the v2 content; n = 20, so the intervals are wide. On 500 simulated students (v2 content) the engine gets 85% fully right.*
 *Backup B5.*
 
 ### 14. What if a translation is wrong?
