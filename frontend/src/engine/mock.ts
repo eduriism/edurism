@@ -1,32 +1,25 @@
 // Scripted mock engine (Plan B). Same signature as the real engine in BUILD_PLAN 1.3,
-// so `index.ts` can swap between them with a one-line change.
+// so `index.ts` can swap between them with a one-line change. It works with any content:
 //
-// - `entry_derivative` (Leo): walks down the map deriv_quotient -> alg_frac -> frac_add,
-//   all in the class language, and ends with outcome `concept`, root `frac_add`.
-// - `entry_rectangle`: asks the word problem in the class language, then in the think
-//   language, and ends with outcome `language`. If there is no separate think language
-//   it asks the plain area question instead and ends with outcome `none`.
-// - Any other entry: walks the first-prerequisite chain (max 3 concepts) in the class
-//   language; the deepest wrongly answered concept is the root.
+// - It walks down the map from the entry concept, at most MAX_STEPS concepts that have a
+//   question. The next concept is the first prerequisite with a question (or, failing that,
+//   the first prerequisite with a question somewhere below it).
+// - Each concept: its first question in the class language. If that is wrong and the question
+//   has think-language text, the same question in the think language.
+// - Right in the class language: stop. Wrong in class, right in think: stop with outcome
+//   `language`. Otherwise go one concept further down.
+// - Result: the deepest concept answered wrong (in every language asked) is the root; if no
+//   answer was wrong, outcome `none`.
 //
 // It is fully deterministic: the seed is accepted but not used.
 import type { Content } from '../content/types';
 import type { Ask, AskLang, Diagnosis, Engine, EngineOptions } from './types';
 
 type Outcome = Diagnosis['outcome'];
-interface Step {
-  concept: string;
-  lang: AskLang;
-}
-interface Script {
-  steps: Step[];
-  /** Fixed result, or `null` to derive the root from the answers. */
-  fixed: { outcome: Outcome; root: string | null; languageBarrier: boolean } | null;
-}
 
 const FINAL_CONFIDENCE = 0.92;
 const START_CONFIDENCE = 0.5;
-const MAX_GENERIC_STEPS = 3;
+const MAX_STEPS = 3;
 
 function sameAsk(a: Ask, b: Ask): boolean {
   return a.questionId === b.questionId && a.lang === b.lang;
@@ -54,47 +47,18 @@ function dependsOn(content: Content, concept: string, ancestor: string): boolean
   return concept !== ancestor && conceptClosure(content, concept).includes(ancestor);
 }
 
-function buildScript(
-  content: Content,
-  entryId: string,
-  entryConcept: string,
-  thinkAvailable: boolean,
-): Script {
-  if (entryId === 'entry_derivative') {
-    return {
-      steps: [
-        { concept: 'deriv_quotient', lang: 'class' },
-        { concept: 'alg_frac', lang: 'class' },
-        { concept: 'frac_add', lang: 'class' },
-      ],
-      fixed: { outcome: 'concept', root: 'frac_add', languageBarrier: false },
-    };
-  }
-  if (entryId === 'entry_rectangle') {
-    return thinkAvailable
-      ? {
-          steps: [
-            { concept: 'area_rect_word', lang: 'class' },
-            { concept: 'area_rect_word', lang: 'think' },
-          ],
-          fixed: { outcome: 'language', root: null, languageBarrier: true },
-        }
-      : {
-          steps: [
-            { concept: 'area_rect_word', lang: 'class' },
-            { concept: 'area_rect', lang: 'class' },
-          ],
-          fixed: { outcome: 'none', root: null, languageBarrier: false },
-        };
-  }
+/** Concepts to walk: entry concept, then down the prerequisites, only concepts with a question. */
+function walk(content: Content, entryConcept: string, hasQuestion: (c: string) => boolean) {
   const byId = new Map(content.concepts.map((c) => [c.id, c]));
-  const steps: Step[] = [];
+  const below = (c: string) => conceptClosure(content, c).some(hasQuestion);
+  const chain: string[] = [];
   let current: string | undefined = entryConcept;
-  while (current !== undefined && steps.length < MAX_GENERIC_STEPS) {
-    steps.push({ concept: current, lang: 'class' });
-    current = byId.get(current)?.prereqs[0];
+  while (current !== undefined && chain.length < MAX_STEPS) {
+    if (hasQuestion(current)) chain.push(current);
+    const prereqs: readonly string[] = byId.get(current)?.prereqs ?? [];
+    current = prereqs.find(hasQuestion) ?? prereqs.find(below);
   }
-  return { steps, fixed: null };
+  return chain;
 }
 
 export function createEngine(content: Content, opts: EngineOptions): Engine {
@@ -106,52 +70,85 @@ export function createEngine(content: Content, opts: EngineOptions): Engine {
     opts.hasText ??
     ((questionId: string, lang: string) => questionsById.get(questionId)?.text[lang] !== undefined);
   const langCode = (lang: AskLang) => (lang === 'class' ? opts.classLang : opts.thinkLang);
+  const twoLangs = opts.thinkLang !== opts.classLang;
 
-  const thinkAvailable =
-    opts.thinkLang !== opts.classLang &&
-    content.questions.some((q) => q.concept === entry.concept && hasText(q.id, opts.thinkLang));
-
-  const closure = conceptClosure(content, entry.concept);
-  const script = buildScript(content, entry.id, entry.concept, thinkAvailable);
-
-  // Resolve the script to concrete asks: first question of that concept (content order)
-  // not used yet in that language and with text available. Steps without a question are skipped.
-  const asks: Ask[] = [];
-  for (const step of script.steps) {
-    const q = content.questions.find(
-      (cand) =>
-        cand.concept === step.concept &&
-        hasText(cand.id, langCode(step.lang)) &&
-        !asks.some((a) => sameAsk(a, { questionId: cand.id, lang: step.lang })),
-    );
-    if (q) asks.push({ questionId: q.id, lang: step.lang });
+  // First question of each concept (content order) with class-language text.
+  const firstQuestion = new Map<string, string>();
+  for (const q of content.questions) {
+    if (!firstQuestion.has(q.concept) && hasText(q.id, langCode('class'))) {
+      firstQuestion.set(q.concept, q.id);
+    }
   }
+  const closure = conceptClosure(content, entry.concept);
+  const chain = walk(content, entry.concept, (c) => firstQuestion.has(c));
 
   const log: { ask: Ask; correct: boolean }[] = [];
 
   const hypotheses: string[] = [];
   for (const root of [...closure, 'none']) {
     hypotheses.push(`${root}|0`);
-    if (opts.thinkLang !== opts.classLang) hypotheses.push(`${root}|1`);
+    if (twoLangs) hypotheses.push(`${root}|1`);
   }
 
-  function top(): { root: string | null; languageBarrier: boolean; outcome: Outcome } {
-    if (script.fixed) return script.fixed;
-    // Generic: deepest (last asked) wrongly answered concept is the root.
+  /** Where the walk stands: the next ask, or the result once it stopped. */
+  function state(): {
+    next: Ask | null;
+    root: string | null;
+    languageBarrier: boolean;
+    outcome: Outcome;
+  } {
+    let i = 0;
     let root: string | null = null;
-    for (const h of log)
-      if (!h.correct) root = questionsById.get(h.ask.questionId)?.concept ?? root;
-    return { root, languageBarrier: false, outcome: root === null ? 'none' : 'concept' };
+    for (const concept of chain) {
+      const questionId = firstQuestion.get(concept) ?? '';
+      const classAnswer = log[i];
+      if (!classAnswer)
+        return {
+          next: { questionId, lang: 'class' },
+          root,
+          languageBarrier: false,
+          outcome: 'none',
+        };
+      i++;
+      if (classAnswer.correct) break;
+      if (twoLangs && hasText(questionId, langCode('think'))) {
+        const thinkAnswer = log[i];
+        if (!thinkAnswer)
+          return {
+            next: { questionId, lang: 'think' },
+            root,
+            languageBarrier: false,
+            outcome: 'none',
+          };
+        i++;
+        if (thinkAnswer.correct) {
+          return { next: null, root: null, languageBarrier: true, outcome: 'language' };
+        }
+      }
+      root = concept;
+    }
+    return {
+      next: null,
+      root,
+      languageBarrier: false,
+      outcome: root === null ? 'none' : 'concept',
+    };
   }
 
   function confidence(): number {
-    if (asks.length === 0) return FINAL_CONFIDENCE;
-    return START_CONFIDENCE + ((FINAL_CONFIDENCE - START_CONFIDENCE) * log.length) / asks.length;
+    const total = Math.max(1, chain.length);
+    return Math.min(
+      FINAL_CONFIDENCE,
+      state().next === null
+        ? FINAL_CONFIDENCE
+        : START_CONFIDENCE + ((FINAL_CONFIDENCE - START_CONFIDENCE) * log.length) / (total * 2),
+    );
   }
 
   const engine: Engine = {
     next() {
-      return asks[log.length] ?? null;
+      const n = state().next;
+      return n ? { ...n } : null;
     },
     answer(ask, correct) {
       const expected = engine.next();
@@ -164,7 +161,7 @@ export function createEngine(content: Content, opts: EngineOptions): Engine {
       log.push({ ask: { ...ask }, correct });
     },
     posterior() {
-      const t = top();
+      const t = state();
       const topId = `${t.root ?? 'none'}|${t.languageBarrier ? 1 : 0}`;
       const c = confidence();
       const rest = hypotheses.length > 1 ? (1 - c) / (hypotheses.length - 1) : 0;
@@ -180,7 +177,7 @@ export function createEngine(content: Content, opts: EngineOptions): Engine {
       return engine.next() === null;
     },
     result() {
-      const t = top();
+      const t = state();
       let pLanguageBarrier = 0;
       for (const [h, p] of engine.posterior()) if (h.endsWith('|1')) pLanguageBarrier += p;
 
@@ -202,8 +199,10 @@ export function createEngine(content: Content, opts: EngineOptions): Engine {
         if (h.ask.lang === 'think' && h.correct && wrongInClass.has(h.ask.questionId))
           add(h.ask.questionId);
       }
-      // The scripted language outcome always shows words, even if the learner's answers didn't fit.
-      if (t.languageBarrier && blocking.length === 0) for (const h of log) add(h.ask.questionId);
+      // Entry key terms count as blocking words too (same as the real engine).
+      if (t.languageBarrier) {
+        for (const kt of entry.key_terms ?? []) if (!blocking.includes(kt.id)) blocking.push(kt.id);
+      }
 
       return {
         outcome: t.outcome,

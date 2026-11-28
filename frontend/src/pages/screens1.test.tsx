@@ -74,7 +74,7 @@ describe('screens part 1', () => {
     expect(await screen.findByText(/can't read typed exercises yet/)).toBeInTheDocument();
     expect(screen.getByTestId('path')).toHaveTextContent(/^\/start$/);
     // The learner's words are kept for the next screen.
-    expect(JSON.parse(window.sessionStorage.getItem('edurism.session.v1') ?? '{}')).toMatchObject({
+    expect(JSON.parse(window.sessionStorage.getItem('edurism.session.v2') ?? '{}')).toMatchObject({
       problemText: 'Differentiate x/(x+1). I got 2/13.',
     });
   });
@@ -127,7 +127,7 @@ describe('screens part 1', () => {
     fireEvent.click(notSure);
     fireEvent.click(screen.getByRole('button'));
     expect(screen.getByTestId('path')).toHaveTextContent('/result');
-    expect(JSON.parse(window.sessionStorage.getItem('edurism.session.v1') ?? '{}')).toMatchObject({
+    expect(JSON.parse(window.sessionStorage.getItem('edurism.session.v2') ?? '{}')).toMatchObject({
       reflection: 'not_sure',
       thinkLang: 'tr',
       classLang: 'de',

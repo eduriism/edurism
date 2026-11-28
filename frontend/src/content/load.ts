@@ -58,6 +58,10 @@ export function parseContent(raw: unknown): ContentIndex {
   for (const c of content.concepts) for (const p of c.prereqs) needConcept(p, `Concept "${c.id}"`);
   for (const q of content.questions) needConcept(q.concept, `Question "${q.id}"`);
   for (const e of content.entries) needConcept(e.concept, `Entry "${e.id}"`);
+  for (const t of content.topics ?? []) {
+    if (!entries.has(t.entry_id))
+      throw new ContentError(`Topic refers to unknown entry "${t.entry_id}"`);
+  }
 
   const repairs = new Map<string, Repair>();
   for (const r of content.repairs) {

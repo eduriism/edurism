@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import fixture from '../content/fixture/content.json';
+import fixtureV2 from '../content/fixture/content-v2.json';
 import { parseContent } from '../content/load';
 import type { Content } from '../content/types';
 import { createEngine } from './mock';
@@ -33,28 +34,60 @@ function run(engine: Engine, correct: (ask: Ask) => boolean): Ask[] {
 }
 
 describe('mock engine', () => {
-  it('walks Leo down the map to frac_add', () => {
+  it('walks down the map to the deepest wrong concept, asking each in both languages', () => {
     const engine = createEngine(content, leo);
     const asks = run(engine, () => false);
-    expect(asks.map((a) => conceptOf(a.questionId))).toEqual([
+    expect(asks.filter((a) => a.lang === 'class').map((a) => conceptOf(a.questionId))).toEqual([
       'deriv_quotient',
       'alg_frac',
       'frac_add',
     ]);
-    expect(asks.every((a) => a.lang === 'class')).toBe(true);
+    // Each wrong class-language answer is followed by the same question in the think language.
+    expect(asks.map((a) => a.lang)).toEqual(['class', 'think', 'class', 'think', 'class', 'think']);
     expect(engine.done()).toBe(true);
 
     const result = engine.result();
     expect(result.outcome).toBe('concept');
     expect(result.root).toBe('frac_add');
     expect(result.languageBarrier).toBe(false);
-    expect(result.questionsAsked).toBe(3);
+    expect(result.questionsAsked).toBe(6);
     expect(result.confidence).toBeGreaterThanOrEqual(0.9);
     expect(result.mastered).toContain('frac_equiv');
     expect(result.mastered).toContain('var_expr');
     expect(result.mastered).not.toContain('frac_add');
     expect(result.mastered).not.toContain('alg_frac');
     expect(result.mastered).not.toContain('deriv_quotient');
+  });
+
+  it('asks only the class language when think and class language are the same', () => {
+    const engine = createEngine(content, { ...leo, thinkLang: 'de' });
+    const asks = run(engine, () => false);
+    expect(asks.map((a) => a.lang)).toEqual(['class', 'class', 'class']);
+    expect(engine.result().root).toBe('frac_add');
+  });
+
+  it('stops at the first concept answered right', () => {
+    const engine = createEngine(content, { ...leo, thinkLang: 'de' });
+    const asks = run(engine, (a) => conceptOf(a.questionId) !== 'deriv_quotient');
+    expect(asks).toHaveLength(2);
+    expect(engine.result().root).toBe('deriv_quotient');
+  });
+
+  it('works with any content (v2 fixture)', () => {
+    const v2 = parseContent(fixtureV2).content;
+    const engine = createEngine(v2, {
+      entryId: 'entry_area_rect',
+      thinkLang: 'de',
+      classLang: 'de',
+      seed: 1,
+    });
+    const asks = run(engine, () => false);
+    expect(asks.map((a) => v2.questions.find((q) => q.id === a.questionId)?.concept)).toEqual([
+      'ccss_3_md_c_7_b',
+      'ccss_3_md_c_7_a',
+      'ccss_3_md_c_6',
+    ]);
+    expect(engine.result().root).toBe('ccss_3_md_c_6');
   });
 
   it('asks the rectangle in class, then think language, and ends with language', () => {
@@ -90,8 +123,8 @@ describe('mock engine', () => {
   it('is deterministic and keeps a history', () => {
     const a = createEngine(content, leo);
     const b = createEngine(content, { ...leo, seed: 7 });
-    expect(run(a, () => false)).toEqual(run(b, () => true));
-    expect(a.history().map((h) => h.correct)).toEqual([false, false, false]);
+    expect(run(a, () => false)).toEqual(run(b, () => false));
+    expect(a.history().map((h) => h.correct)).toEqual([false, false, false, false, false, false]);
   });
 
   it('has a posterior that sums to 1 with the top hypothesis on frac_add', () => {

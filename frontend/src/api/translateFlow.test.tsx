@@ -236,7 +236,7 @@ describe('RTL with ar', () => {
       repairStep: 0,
       translatedIds,
     };
-    window.sessionStorage.setItem('edurism.session.v1', JSON.stringify(state));
+    window.sessionStorage.setItem('edurism.session.v2', JSON.stringify(state));
 
     render(
       <MemoryRouter>
@@ -270,7 +270,7 @@ describe('preparing the think language before the first question', () => {
       repairStep: 0,
       translatedIds: [],
     };
-    window.sessionStorage.setItem('edurism.session.v1', JSON.stringify(state));
+    window.sessionStorage.setItem('edurism.session.v2', JSON.stringify(state));
     render(
       <MemoryRouter>
         <I18nProvider lang="en">
@@ -282,7 +282,7 @@ describe('preparing the think language before the first question', () => {
     );
   }
   const stored = () =>
-    JSON.parse(window.sessionStorage.getItem('edurism.session.v1') ?? '{}') as SessionState;
+    JSON.parse(window.sessionStorage.getItem('edurism.session.v2') ?? '{}') as SessionState;
 
   it('waits at most the cap, then starts with what arrived', async () => {
     vi.useFakeTimers();

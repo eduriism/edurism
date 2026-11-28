@@ -5,6 +5,18 @@ import type { Content } from './types';
 const id = z.string().min(1);
 const localizedText = z.record(z.string(), z.string());
 const translationStatus = z.enum(['human', 'reviewed', 'machine']);
+const answerType = z.enum(['integer', 'decimal', 'fraction']);
+const keyTerm = z.object({ id, text: localizedText });
+const source = z.object({
+  name: z.string().min(1),
+  url: z.string().optional(),
+  license: z.string().min(1),
+  attribution: z.string().optional(),
+  code: z.string().optional(),
+  statement: z.string().optional(),
+  adapted: z.boolean().optional(),
+  note: z.string().optional(),
+});
 
 export const contentSchema: z.ZodType<Content> = z.object({
   version: z.string().min(1),
@@ -14,6 +26,9 @@ export const contentSchema: z.ZodType<Content> = z.object({
       layer: z.number().int().min(0),
       prereqs: z.array(id),
       name: localizedText,
+      statement: localizedText.optional(),
+      translation_status: z.record(z.string(), translationStatus).optional(),
+      source: source.optional(),
     }),
   ),
   questions: z.array(
@@ -21,11 +36,12 @@ export const contentSchema: z.ZodType<Content> = z.object({
       id,
       concept: id,
       answer: z.string().min(1),
-      answer_type: z.enum(['integer', 'decimal', 'fraction']),
+      answer_type: answerType,
       text: localizedText,
-      key_terms: z.array(z.object({ id, text: localizedText })).default([]),
+      key_terms: z.array(keyTerm).default([]),
       mistakes: z.array(z.object({ answer: z.string().min(1), misconception: id })).default([]),
       translation_status: z.record(z.string(), translationStatus),
+      source: source.optional(),
     }),
   ),
   entries: z.array(
@@ -35,10 +51,24 @@ export const contentSchema: z.ZodType<Content> = z.object({
       concept: id,
       class_language: z.string().min(2),
       text: localizedText,
-      // Optional in the data contract; v2 entries carry them and they count as blocking words.
-      key_terms: z.array(z.object({ id, text: localizedText })).optional(),
+      answer: z.string().min(1).optional(),
+      answer_type: answerType.optional(),
+      attempt: z.string().min(1).optional(),
+      key_terms: z.array(keyTerm).optional(),
+      translation_status: z.record(z.string(), translationStatus).optional(),
+      source: source.optional(),
     }),
   ),
+  topics: z
+    .array(
+      z.object({
+        entry_id: id,
+        title: localizedText,
+        aliases: z.record(z.string(), z.array(z.string())),
+        translation_status: z.record(z.string(), translationStatus).optional(),
+      }),
+    )
+    .optional(),
   repairs: z.array(
     z.object({
       concept: id,

@@ -55,7 +55,7 @@ function topOf(posterior: ReadonlyMap<string, number>): [string, number] {
  *   (slip 0.10, guess 0.08, P_LANG 0.30). Concepts outside the entry's map count as mastered.
  * - Deterministic: the same content, options and truth always give the same result.
  *
- * @example simulateLearner(content, { entryId: 'entry_derivative', thinkLang: 'en', classLang: 'de', seed: 2026 }, { root: 'frac_add', langBarrier: false })
+ * @example simulateLearner(content, { entryId: 'entry_linear_eq', thinkLang: 'en', classLang: 'de', seed: 2026 }, { root: 'ccss_7_ee_b_4_a', langBarrier: false })
  */
 export function simulateLearner(
   content: Content,
