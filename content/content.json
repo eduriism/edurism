@@ -1109,22 +1109,11 @@
       "answer": "52",
       "answer_type": "integer",
       "text": {
-        "de": "Andre hat \\$13 für 3 Bücher bezahlt. Diego hat 12 Bücher zu demselben Tempo gekauft. Wie viel hat Diego für die 12 Bücher bezahlt?",
+        "de": "Andre hat \\$13 für 3 Bücher bezahlt. Diego kaufte 12 Bücher zum gleichen Preis pro Buch. Wie viel hat Diego für die 12 Bücher bezahlt?",
         "en": "Andre paid \\$13 for 3 books. Diego bought 12 books priced at the same rate. How much did Diego pay for the 12 books?",
-        "tr": "Andre 3 kitap için \\$13 ödedi. Diego, aynı hız üzerinden 12 kitap aldı. Diego 12 kitap için ne kadar ödedi?",
-        "es": "Andrés pagó \\$13 por 3 libros. Diego compró 12 libros a el mismo ritmo de precio. ¿Cuánto pagó Diego por los 12 libros?"
+        "tr": "Andre 3 kitap için \\$13 ödedi. Diego, aynı birim fiyattan 12 kitap aldı. Diego 12 kitap için ne kadar ödedi?",
+        "es": "Andrés pagó \\$13 por 3 libros. Diego compró 12 libros al mismo precio por libro. ¿Cuánto pagó Diego por los 12 libros?"
       },
-      "key_terms": [
-        {
-          "id": "rate",
-          "text": {
-            "de": "Tempo",
-            "en": "rate",
-            "tr": "hız",
-            "es": "ritmo"
-          }
-        }
-      ],
       "translation_status": {
         "de": "machine",
         "en": "human",
@@ -2568,7 +2557,7 @@
       "answer": "1.4",
       "answer_type": "decimal",
       "text": {
-        "de": "Letzte Woche kostete das Kilo Orangen auf dem Bauernmarkt \\$1,75 pro Pfund. Diese Woche ist der Preis um 20 % gesunken. Wie hoch ist der Preis für Orangen diese Woche?",
+        "de": "Letzte Woche kostete der Preis für Orangen auf dem Bauernmarkt \\$1,75 pro Pound. Diese Woche ist der Preis um 20 % gesunken. Was kosten die Orangen diese Woche?",
         "en": "Last week, the price of oranges at the farmer's market was \\$1.75 per pound. This week, the price has decreased by 20%. What is the price of oranges this week?",
         "tr": "Geçen hafta çiftçi pazarında portakalın fiyatı pound başına \\$1,75 idi. Bu hafta fiyat %20 düştü. Bu hafta portakalın fiyatı nedir?",
         "es": "La semana pasada, el precio de las naranjas en el mercado de agricultores era de \\$1,75 por libra. Esta semana, el precio ha bajado un 20 %. ¿Cuál es el precio de las naranjas esta semana?"
@@ -3332,10 +3321,10 @@
       "answer": "3/4",
       "answer_type": "fraction",
       "text": {
-        "de": "Die Häufigkeitstabelle zeigt die Anzahl der Landkreise im Nordwesten von Iowa, in denen der durchschnittliche Maisertrag für die Jahre 2016 und 2017 mehr als 200 Bushel pro Acre betrug. $\\begin{array}{l|cc}  & \\text{Jahr 2016} & \\text{Jahr 2017} \\\\ \\hline \\text{mehr als 200} & 9 & 6 \\\\ \\text{200 oder weniger} & 3 & 6 \\end{array}$ Wie groß ist die Wahrscheinlichkeit, dass ein zufällig ausgewählter Landkreis im Nordwesten von Iowa einen durchschnittlichen Maisertrag von mehr als 200 Bushel pro Acre hatte, unter der Bedingung, dass er aus dem Jahr 2016 stammt?",
+        "de": "Die Häufigkeitstabelle zeigt die Anzahl der Landkreise im Nordwesten von Iowa, in denen der durchschnittliche Maisertrag für die Jahre 2016 und 2017 mehr als 200 Bushel pro Acre betrug. $\\begin{array}{l|cc}  & \\text{2016} & \\text{2017} \\\\ \\hline \\text{mehr als 200} & 9 & 6 \\\\ \\text{200 oder weniger} & 3 & 6 \\end{array}$ Wie groß ist die Wahrscheinlichkeit, dass ein zufällig ausgewählter Landkreis im Nordwesten von Iowa einen durchschnittlichen Maisertrag von mehr als 200 Bushel pro Acre hatte, unter der Bedingung, dass es sich um 2016 handelt?",
         "en": "The two-way table shows the number of counties in northwestern Iowa where the average corn yield was more than 200 bushels per acre for the years 2016 and 2017. $\\begin{array}{l|cc}  & \\text{2016} & \\text{2017} \\\\ \\hline \\text{more than 200} & 9 & 6 \\\\ \\text{200 or less} & 3 & 6 \\end{array}$ What is the probability that a county in northwestern Iowa selected at random had an average corn yield of more than 200 bushels per acre under the condition that it is 2016?",
-        "tr": "Aşağıdaki çift yönlü tablo, 2016 ve 2017 yıllarında ortalama mısır verimi dekar başına 200 bushel'in üzerinde olan kuzeybatı Iowa ilçelerinin sayısını göstermektedir. $\\begin{array}{l|cc}  & \\text{2016} & \\text{2017} \\\\ \\hline \\text{200'den fazla} & 9 & 6 \\\\ \\text{200 veya daha az} & 3 & 6 \\end{array}$ Kuzeybatı Iowa'da rastgele seçilen bir ilçenin, 2016 yılında olduğu koşulu altında ortalama mısır veriminin acre başına 200 bushel'in üzerinde olma olasılığı nedir?",
-        "es": "La tabla de doble entrada muestra el número de condados en el noroeste de Iowa donde el rendimiento medio de maíz fue de más de 200 bushels por acre en los años 2016 y 2017. $\\begin{array}{l|cc}  & \\text{2016} & \\text{2017} \\\\ \\hline \\text{más de 200} & 9 & 6 \\\\ \\text{200 o menos} & 3 & 6 \\end{array}$ ¿Cuál es la probabilidad de que un condado del noroeste de Iowa elegido al azar tuviera un rendimiento medio de maíz de más de 200 bushels por acre, con la condición de que sea de 2016?"
+        "tr": "Çift yönlü tablo, 2016 ve 2017 yıllarında kuzeybatı Iowa'da ortalama mısır verimi acre başına 200 bushel'dan fazla olan ilçelerin sayısını göstermektedir. $\\begin{array}{l|cc}  & \\text{2016} & \\text{2017} \\\\ \\hline \\text{200'den fazla} & 9 & 6 \\\\ \\text{200 veya daha az} & 3 & 6 \\end{array}$ Kuzeybatı Iowa'da rastgele seçilen bir ilçenin, 2016 yılında olduğu koşulu altında, acre başına ortalama mısır veriminin 200 bushel'dan fazla olması olasılığı nedir?",
+        "es": "La tabla de doble entrada muestra el número de condados del noroeste de Iowa donde el rendimiento medio de maíz fue superior a 200 bushels por acre en los años 2016 y 2017. $\\begin{array}{l|cc}  & \\text{2016} & \\text{2017} \\\\ \\hline \\text{más de 200} & 9 & 6 \\\\ \\text{200 o menos} & 3 & 6 \\end{array}$ ¿Cuál es la probabilidad de que un condado del noroeste de Iowa, elegido al azar, tuviera un rendimiento medio de maíz superior a 200 bushels por acre, con la condición de que sea de 2016?"
       },
       "key_terms": [
         {
@@ -3391,7 +3380,7 @@
       "text": {
         "de": "Die Häufigkeitstabelle zeigt die Anzahl der Spiele, die ein Team gespielt hat, eingeteilt nach Kategorien: ob sich das Team aufgewärmt hat oder nicht und ob es während des Spiels mehr Würfe getroffen als verfehlt hat. $\\begin{array}{l|cc}  & \\text{mehr Treffer} & \\text{mehr Fehlwürfe} \\\\ \\hline \\text{aufgewärmt} & 14 & 6 \\\\ \\text{nicht aufgewärmt} & 17 & 15 \\end{array}$ Eines dieser Spiele wird zufällig ausgewählt. Ereignis A ist „Spiel, bei dem sich aufgewärmt wurde“ und Ereignis B ist „mehr Treffer als Fehlwürfe“. Verwende die Daten, um $P(\\text{A | B})$ zu schätzen.",
         "en": "The two-way table shows the number of games played by a team divided into categories based on whether the team warmed up or not as well as whether they made more shots than they missed during the game. $\\begin{array}{l|cc}  & \\text{more shots made} & \\text{more shots missed} \\\\ \\hline \\text{warmed up} & 14 & 6 \\\\ \\text{didn't warm up} & 17 & 15 \\end{array}$ One of these games is selected at random. Event A is “game played when warmed up” and Event B is “more shots made than missed.” Use the data to estimate $P(\\text{A | B})$.",
-        "tr": "Çift yönlü tablo, bir takımın oynadığı maçların, takım ısınma yapıp yapmadığına ve maç sırasında kaçırdığı atışlardan daha fazla isabetli atış yapıp yapmadığına göre kategorilere ayrılmış sayısını göstermektedir. $\\begin{array}{l|cc}  & \\text{daha fazla isabetli atış} & \\text{daha fazla kaçırılan atış} \\\\ \\hline \\text{ısındı} & 14 & 6 \\\\ \\text{ısınmadı} & 17 & 15 \\end{array}$ Bu maçlardan biri rastgele seçiliyor. A olayı \"ısınma yapılan maç\", B olayı ise \"kaçırılandan daha fazla isabetli atış yapılan maç\" olsun. Verileri kullanarak $P(\\text{A | B})$ değerini tahmin edin.\n\nNot: \\text{...} içindeki etiketler Türkçeye çevrilmiştir: \\text{daha fazla isabetli atış} -> \\text{daha fazla isabetli atış}, \\text{daha fazla kaçırılan atış} -> \\text{daha fazla kaçırılan atış}, \\text{ısındı} -> \\text{ısınma yapılan}, \\text{ısınmadı} -> \\text{ısınma yapılmayan}.",
+        "tr": "Aşağıdaki çift yönlü tablo, bir takımın oynadığı maçların sayısını, takımın ısınıp ısınmadığına ve maç sırasında kaçırdığından fazla şut atıp atmadığına göre kategorilere ayırarak göstermektedir. $\\begin{array}{l|cc}  & \\text{daha fazla isabetli atış} & \\text{daha fazla kaçırılan atış} \\\\ \\hline \\text{ısındı} & 14 & 6 \\\\ \\text{ısınmadı} & 17 & 15 \\end{array}$ Bu maçlardan biri rastgele seçiliyor. A olayı \"ısınarak oynanan maç\", B olayı ise \"kaçırdığından fazla şut atılan maç\" olsun. Verileri kullanarak $P(\\text{A | B})$ değerini tahmin edin.",
         "es": "La tabla de doble entrada muestra el número de partidos jugados por un equipo, divididos en categorías según si el equipo calentó o no, y según si hizo más tiros de los que falló durante el partido. $\\begin{array}{l|cc}  & \\text{más tiros anotados} & \\text{más tiros fallados} \\\\ \\hline \\text{calentó} & 14 & 6 \\\\ \\text{no calentó} & 17 & 15 \\end{array}$ Uno de estos partidos se selecciona al azar. El suceso A es “partido jugado habiendo calentado” y el suceso B es “más tiros anotados que fallados”. Usa los datos para estimar $P(\\text{A | B})$."
       },
       "answer": "14/31",

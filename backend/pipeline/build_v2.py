@@ -45,7 +45,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
 
-from app.text_checks import text_labels
+from app.text_checks import is_worded_label, text_labels
 from pipeline import bedrock
 from pipeline import translate_content as tc
 from pipeline.common import (
@@ -360,7 +360,7 @@ def item_jobs(content: dict) -> list[tc.Job]:
 
 def worded_labels(text: str) -> list[str]:
     """Distinct table labels with words (e.g. "warmed up"), which a translation must translate."""
-    return list(dict.fromkeys(w for w in text_labels(text) if re.search("[A-Za-z]{3}", w)))
+    return list(dict.fromkeys(w for w in text_labels(text) if is_worded_label(w)))
 
 
 def label_fixer(cache: dict[str, dict[str, dict]]) -> Callable[[tc.Job, str, str], str]:

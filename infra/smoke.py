@@ -16,6 +16,8 @@ Checks (docs/BUILD_PLAN.md 1.5):
     POST /translate bad lang          400
     POST /translate unknown id        404
     GET  <web_url>, a deep path, /content/content.json   200 (SPA fallback for the deep path)
+    web content vs API                WARN if the web's content.json has another version than
+                                      --content, or the API doesn't know the web's entry ids
 
 Warm-up (`--warm`): POST /translate for every (id, lang) with at most 2 requests in flight,
 retrying 429 with backoff. A 422 (translation failed validation) is reported as a warning:
@@ -159,9 +161,12 @@ class Check:
     name: str
     ok: bool | None  # None = skipped
     detail: str
+    warn: bool = False  # shown as WARN; doesn't fail the run
 
     @property
     def label(self) -> str:
+        if self.warn:
+            return "WARN"
         return {True: "PASS", False: "FAIL", None: "SKIP"}[self.ok]
 
 
@@ -254,6 +259,48 @@ def check_web(web: str, timeout: float) -> list[Check]:
     return checks
 
 
+def check_web_content(api: str, web: str, local_version: str | None, timeout: float) -> list[Check]:
+    """Does the web app's content match the API's? A web app on other content than the API
+    gets 404 from /translate for its ids (e.g. a v1 web app against a v2 API)."""
+    name = "web content vs API content"
+    res = http("GET", f"{web}/content/content.json", timeout=timeout)
+    doc = res.json() if res.status == 200 else None
+    if not isinstance(doc, dict):
+        return [Check(name, None, f"can't read the web's content.json (status {res.status})")]
+    web_version = str(doc.get("version", "?"))
+    checks = []
+    if local_version and web_version != local_version:
+        checks.append(
+            Check(
+                "web content version",
+                None,
+                f"web serves content {web_version}, this checkout (deployed to the API) has "
+                f"{local_version}",
+                warn=True,
+            )
+        )
+    probe = probe_of(doc)
+    if probe == FALLBACK_PROBE and not doc.get("entries"):
+        return [*checks, Check(name, None, f"web content {web_version} has no entries to probe")]
+    qid, lang = probe
+    status = http(
+        "POST", f"{api}/translate", payload={"question_id": qid, "lang": lang}, timeout=timeout
+    ).status
+    if status == 404:
+        checks.append(
+            Check(
+                name,
+                None,
+                f"the API doesn't know the web's entry {qid!r} (web content {web_version}): "
+                "web and API serve different content",
+                warn=True,
+            )
+        )
+    else:
+        checks.append(Check(name, status == 200, f"web entry {qid} {lang}: status {status}"))
+    return checks
+
+
 def run_checks(
     api: str,
     *,
@@ -262,6 +309,7 @@ def run_checks(
     probe: tuple[str, str] = FALLBACK_PROBE,
     expect_sha: str = "",
     timeout: float = DEFAULT_TIMEOUT,
+    content_version: str | None = None,
 ) -> list[Check]:
     checks = [check_health(api, timeout, expect_sha)]
     if checks[0].ok is False:
@@ -289,6 +337,7 @@ def run_checks(
     )
     if web:
         checks.extend(check_web(web, timeout))
+        checks.extend(check_web_content(api, web, content_version, timeout))
     else:
         checks.append(Check("GET web", None, "no --web-url and none in outputs.json"))
     return checks
@@ -547,6 +596,7 @@ def main(argv: Sequence[str] | None = None, *, sleep: Callable[[float], None] = 
             probe=probe_of(content),
             expect_sha=args.expect_sha,
             timeout=args.timeout,
+            content_version=str(content["version"]) if content.get("version") else None,
         )
         for c in checks:
             print(f"[{c.label}] {c.name}: {c.detail}")

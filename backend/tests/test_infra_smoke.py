@@ -47,6 +47,12 @@ class Stub:
     reject: set[str] = field(default_factory=set)  # ids that answer 422 for any new language
     fail_500: set[str] = field(default_factory=set)
     spa_fallback: bool = True
+    web_content: dict = field(
+        default_factory=lambda: {
+            "version": "2.0",
+            "entries": [{"id": "entry_area_rect", "class_language": "de", "text": {"de": "…"}}],
+        }
+    )
     cache: set[tuple[str, str]] = field(default_factory=set)
     throttled: dict[tuple[str, str], int] = field(default_factory=dict)
     requests: list[tuple[str, str, str]] = field(default_factory=list)  # method, path, body
@@ -93,7 +99,7 @@ def make_handler(stub: Stub) -> type[BaseHTTPRequestHandler]:
                 else:
                     self._send(403, b"<Error>AccessDenied</Error>", "application/xml")
             elif self.path == "/web/content/content.json":
-                self._send(200, {"version": "1.0"})
+                self._send(200, stub.web_content)
             else:
                 self._send(404, {"detail": "Not Found"})
 
@@ -177,6 +183,7 @@ def server() -> Iterator[tuple[str, Stub]]:
 @pytest.fixture
 def content_file(tmp_path: Path) -> Path:
     content = {
+        "version": "2.0",
         "questions": [{"id": "q1"}, {"id": "q2"}, {"id": "q3"}],
         "entries": [
             {"id": "entry_area_rect", "class_language": "de", "text": {"de": "…", "en": "…"}},
@@ -475,3 +482,24 @@ def test_probe_falls_back_without_content() -> None:
 def test_origin_of() -> None:
     assert smoke.origin_of("https://d111.cloudfront.net/some/path") == "https://d111.cloudfront.net"
     assert smoke.origin_of("") == ""
+
+
+def test_web_content_of_another_version_warns(server, content_file, tmp_path, capsys) -> None:
+    base, stub = server
+    stub.web_content = {
+        "version": "1.0",
+        "entries": [{"id": "entry_rectangle", "class_language": "de", "text": {"de": "…"}}],
+    }
+    assert run(base, content_file, tmp_path) == smoke.EXIT_OK  # a warning, not a failure
+    out = capsys.readouterr().out
+    assert "[WARN] web content version: web serves content 1.0" in out
+    assert "has 2.0" in out
+    assert "[WARN] web content vs API content: the API doesn't know the web's entry" in out
+
+
+def test_web_content_matching_the_api_passes(server, content_file, tmp_path, capsys) -> None:
+    base, _ = server
+    assert run(base, content_file, tmp_path) == smoke.EXIT_OK
+    out = capsys.readouterr().out
+    assert "[PASS] web content vs API content: web entry entry_area_rect de: status 200" in out
+    assert "[WARN]" not in out
