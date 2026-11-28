@@ -32,14 +32,14 @@ Challenge → action → feedback → reflection → progress:
 2. **Action:** the student answers short questions (numbers or fractions), one at a time. Some come again in their own language.
 3. **Reflection:** before the result, the student guesses where they think it broke.
 4. **Feedback:** the map of concepts lights up: the root gap, or “it's the language”, with the words that blocked them and their translation.
-5. **Progress:** a 3–5 step repair path from the root (worked example, two exercises per step), or the blocking words; then the original exercise again.
+5. **Progress:** the blocking words with their translation, or the root concept on the map; then the original exercise again, in the class language. *(Repair paths from curated material are planned; v2 has none.)*
 
-Two different learner paths, same exercise: wrong in English but right in Spanish → “it's the English”; wrong in both → a maths gap (adding fractions) and the way back.
+Two different learner paths, same exercise: wrong in English but right in Spanish → “it's the English”; wrong in both → a maths gap (an earlier concept on the map) and back to the exercise.
 
 ## Role of the AI
 
 - **During a diagnosis, a probabilistic engine** keeps every explanation — where it broke × language yes/no — and updates them after each answer with Bayes' rule, allowing for slips and lucky guesses. It picks the question expected to rule out the most (expected information gain), which is where “the same question in your language” comes from, and stops at 90% confidence or 12 questions. It never gives answers: the student does all the thinking.
-- **Before any session, a language model** drafts the concept map and the questions, and translates them into any language, as structured output. Code checks every version (same numbers, same answer, schema), people review the prepared languages, and results are cached.
+- **Before any session, a language model only translates.** The concept map comes from an expert graph (the Math Coherence Map) and every question from a cited, openly licensed source; no AI writes questions, answers or explanations. The model translates the questions into any language as structured output, code checks every version (same numbers, same maths, same key terms, answer unchanged), and results are cached. No person has reviewed the translations yet.
 - **What AI changes:** a fixed test needs all its questions and still labels about one in seven language-only students “bad at maths” in our simulation; a rule-based walk back down the map gets the diagnosis right 39% of the time. Edurism: 82% in about 10.6 questions, and no language-only student labelled “bad at maths”.
 
 ## Support, not substitution
@@ -48,8 +48,8 @@ Edurism never answers a question for the student. It asks. The student solves ev
 
 ## Who's in, who's out
 
-- **In:** any language (prepared languages reviewed by people; others auto-translated and labelled), on a phone, no account, no personal data stored, works offline once loaded [confirm].
-- **Not yet:** students weak in both languages (the check can't separate them); two gaps at once (one per run); topics outside the map; dyscalculia, anxiety and visual impairment are not modelled.
+- **In:** three topics (conditional probability, solving linear equations, area of rectangles); any language (German, Turkish and Spanish prepared in advance, others translated on demand, all machine translations, labelled); on a phone, no account, no personal data stored, works offline once loaded [confirm].
+- **Not yet:** students weak in both languages (the check can't separate them); two gaps at once (one per run); any other topic (the app says “We don't cover this topic yet”); repair paths (planned); dyscalculia, anxiety and visual impairment are not modelled.
 
 ## How we'll know it works
 

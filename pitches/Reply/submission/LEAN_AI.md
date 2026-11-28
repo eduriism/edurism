@@ -8,13 +8,13 @@ Diagnose, for one failed maths exercise, where the student's knowledge broke and
 
 | Task | Done by | Why |
 |---|---|---|
-| Draft the map of concepts | A language model; a person reviews it | Slow by hand; a wrong map means a wrong diagnosis |
-| Write the questions | A language model, as structured output; code checks every answer | Many short questions; answers must be exact |
+| The map of concepts | An expert graph (the Math Coherence Map), no language model | A wrong map means a wrong diagnosis |
+| The questions | Openly licensed sources, cited per item; no language model | Answers must be exact and trustworthy |
 | Translate a question | A language model, once per question and language; checked, then cached | Any language, paid for once |
 | Choose the next question | The probability engine, no language model | Exact, explainable, instant, offline |
 | Check an answer | Code: exact number match | No model needed |
 
-[Confirm with the devs which rows a model really did in this build.]
+In v2 a model does one row only: translation.
 
 ## Comparison with a baseline
 
@@ -22,18 +22,18 @@ Baseline: a language model doing the whole diagnosis on the same question bank (
 
 | Measure | Edurism engine | Language-model diagnoser |
 |---|---|---|
-| Full diagnosis correct | [x]% | [x]% |
-| Root concept correct | [x]% | [x]% |
-| Language part correct | [x]% | [x]% |
-| Questions asked (mean) | [x] | [x] |
-| Model calls per diagnosis | 0 | [x] |
-| Tokens per diagnosis (in / out) | 0 | [x] / [x] |
-| Time per question (p50 / p95) | [x] ms (browser) | [x] / [x] s |
-| Estimated cost per diagnosis | €0 at run time | €[x] |
+| Full diagnosis correct | 75.0% | 40.0% |
+| Root concept correct | 95.0% | 70.0% |
+| Language part correct | 80.0% | 70.0% |
+| Questions asked (mean) | 9.95 | 9.0 |
+| Model calls per diagnosis | 0 | 10.8 |
+| Tokens per diagnosis (in / out) | 0 | 4,010 / 1,510 (plus 34,814 cache-read) |
+| Time per model call (p50 / p95) | no model call (about 12 ms compute per diagnosis, Python) | 0.86 / 1.12 s |
+| Estimated cost per diagnosis | USD 0 at run time | USD 0.0017 |
 
-**Test conditions:** [N] simulated students, seeds [..], the same answer-noise ranges as the main benchmark; model [id] on [Bedrock / OpenRouter]; prices checked on [date]. The baseline prompt was not tuned to lose.
+**Test conditions:** 20 simulated students (seed 1), answering with the engine's own noise model (slip 0.10, guess 0.08); model `eu.anthropic.claude-haiku-5-5` on Amazon Bedrock; prices checked on 28 Nov 2026. The baseline prompt was not tuned to lose. **Measured on the v1 content pack** (the AI-written questions since removed); n = 20, so the intervals are wide. Full results and method: `backend/benchmark/results/comparison.md`.
 
-One-off content cost, for completeness: [tokens and € to generate and translate the question bank, per language].
+One-off content cost, for completeness: [tokens and € to translate the question bank, per language].
 
 ## Sustainability
 
@@ -43,7 +43,7 @@ One-off content cost, for completeness: [tokens and € to generate and translat
 
 ## Trade-offs
 
-- **Quality:** the engine is only as good as the map and the answer model; a language model is more flexible with unexpected answers. We keep the language model where flexibility matters (writing, translating) and the engine where exactness matters (choosing, deciding).
+- **Quality:** the engine is only as good as the map and the answer model; a language model is more flexible with unexpected answers. We keep the language model where flexibility matters (translating) and the engine where exactness matters (choosing, deciding); the maths itself comes from curated, licensed sources.
 - **Explainability:** every diagnosis can be traced to the answers and the probabilities; the same answers always give the same diagnosis.
 - **Privacy and reliability:** no student answer leaves the browser; the diagnosis works offline and if the backend is down.
 - **Cost:** grows with the question bank, not with the number of students.
