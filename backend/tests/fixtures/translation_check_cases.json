@@ -420,6 +420,166 @@
       "term_ids": [],
       "terms": {},
       "expect": []
+    },
+    {
+      "name": "ru_ok_multiword_term_inflected",
+      "source_text": "The two-way table shows the pets of 20 students. $\\begin{array}{l|cc} & \\text{cat} & \\text{dog} \\\\ \\hline \\text{boys} & 4 & 6 \\\\ \\text{girls} & 7 & 3 \\end{array}$ What fraction of the students have a dog?",
+      "source_terms": { "two_way_table": "two-way table" },
+      "lang": "ru",
+      "text": "В двусторонней таблице показаны домашние животные 20 учеников. $\\begin{array}{l|cc} & \\text{кошка} & \\text{собака} \\\\ \\hline \\text{мальчики} & 4 & 6 \\\\ \\text{девочки} & 7 & 3 \\end{array}$ Какая часть учеников имеет собаку?",
+      "term_ids": ["two_way_table"],
+      "terms": { "two_way_table": "двусторонняя таблица" },
+      "expect": []
+    },
+    {
+      "name": "ar_ok_multiword_term_with_article",
+      "source_text": "The two-way table shows the pets of 20 students. $\\begin{array}{l|cc} & \\text{cat} & \\text{dog} \\\\ \\hline \\text{boys} & 4 & 6 \\\\ \\text{girls} & 7 & 3 \\end{array}$ What fraction of the students have a dog?",
+      "source_terms": { "two_way_table": "two-way table" },
+      "lang": "ar",
+      "text": "يبين الجدول المزدوج الحيوانات الأليفة لدى 20 طالبًا. $\\begin{array}{l|cc} & \\text{قطة} & \\text{كلب} \\\\ \\hline \\text{أولاد} & 4 & 6 \\\\ \\text{بنات} & 7 & 3 \\end{array}$ ما الكسر الذي يمثل الطلاب الذين لديهم كلب؟",
+      "term_ids": ["two_way_table"],
+      "terms": { "two_way_table": "جدول مزدوج" },
+      "expect": []
+    },
+    {
+      "name": "ro_ok_multiword_term_inflected",
+      "source_text": "The two-way table shows the pets of 20 students. $\\begin{array}{l|cc} & \\text{cat} & \\text{dog} \\\\ \\hline \\text{boys} & 4 & 6 \\\\ \\text{girls} & 7 & 3 \\end{array}$ What fraction of the students have a dog?",
+      "source_terms": { "two_way_table": "two-way table" },
+      "lang": "ro",
+      "text": "Tabelul cu două intrări arată animalele de companie ale celor 20 de elevi. $\\begin{array}{l|cc} & \\text{pisică} & \\text{câine} \\\\ \\hline \\text{băieți} & 4 & 6 \\\\ \\text{fete} & 7 & 3 \\end{array}$ Ce fracție dintre elevi au un câine?",
+      "term_ids": ["two_way_table"],
+      "terms": { "two_way_table": "tabel cu două intrări" },
+      "expect": []
+    },
+    {
+      "name": "sq_ok_multiword_term_inflected",
+      "source_text": "List the sample space for tossing 2 coins. How many outcomes are in the sample space?",
+      "source_terms": { "sample_space": "sample space" },
+      "lang": "sq",
+      "text": "Shkruaj hapësirën e mostrës për hedhjen e 2 monedhave. Sa rezultate ka në hapësirën e mostrës?",
+      "term_ids": ["sample_space"],
+      "terms": { "sample_space": "hapësira e mostrës" },
+      "expect": []
+    },
+    {
+      "name": "ru_bad_multiword_term_word_missing",
+      "source_text": "The two-way table shows the pets of 20 students. $\\begin{array}{l|cc} & \\text{cat} & \\text{dog} \\\\ \\hline \\text{boys} & 4 & 6 \\\\ \\text{girls} & 7 & 3 \\end{array}$ What fraction of the students have a dog?",
+      "source_terms": { "two_way_table": "two-way table" },
+      "lang": "ru",
+      "text": "В таблице показаны домашние животные 20 учеников. $\\begin{array}{l|cc} & \\text{кошка} & \\text{собака} \\\\ \\hline \\text{мальчики} & 4 & 6 \\\\ \\text{девочки} & 7 & 3 \\end{array}$ Какая часть учеников имеет собаку?",
+      "term_ids": ["two_way_table"],
+      "terms": { "two_way_table": "двусторонняя таблица" },
+      "expect": ["does not occur in the text"]
+    },
+    {
+      "name": "de_bad_much_shorter_dropped_content",
+      "source_text": "A farmer has 12 cows and 8 sheep on the farm. How many animals does the farmer have on the farm in total?",
+      "source_terms": {},
+      "lang": "de",
+      "text": "Wie viele Tiere: 12 und 8?",
+      "term_ids": [],
+      "terms": {},
+      "expect": ["much shorter"]
+    },
+    {
+      "name": "zh_ok_short_dense_script",
+      "source_text": "A farmer has 12 cows and 8 sheep on the farm. How many animals does the farmer have on the farm in total?",
+      "source_terms": {},
+      "lang": "zh",
+      "text": "农场主的农场里有 12 头牛和 8 只羊。农场主一共有多少只动物？",
+      "term_ids": [],
+      "terms": {},
+      "expect": []
+    },
+    {
+      "name": "de_bad_numbers_swapped_between_labels",
+      "source_text": "The table shows 2 groups. $\\begin{array}{c|c} \\text{under 5 years} & \\text{over 10 years} \\\\ \\hline 12 & 8 \\end{array}$ How many children are there in all?",
+      "source_terms": {},
+      "lang": "de",
+      "text": "Die Tabelle zeigt 2 Gruppen. $\\begin{array}{c|c} \\text{unter 10 Jahren} & \\text{über 5 Jahre} \\\\ \\hline 12 & 8 \\end{array}$ Wie viele Kinder sind es insgesamt?",
+      "term_ids": [],
+      "terms": {},
+      "expect": ["numbers inside a $...$ segment"]
+    },
+    {
+      "name": "de_ok_numbers_in_labels_kept_in_order",
+      "source_text": "The table shows 2 groups. $\\begin{array}{c|c} \\text{under 5 years} & \\text{over 10 years} \\\\ \\hline 12 & 8 \\end{array}$ How many children are there in all?",
+      "source_terms": {},
+      "lang": "de",
+      "text": "Die Tabelle zeigt 2 Gruppen. $\\begin{array}{c|c} \\text{unter 5 Jahren} & \\text{über 10 Jahre} \\\\ \\hline 12 & 8 \\end{array}$ Wie viele Kinder sind es insgesamt?",
+      "term_ids": [],
+      "terms": {},
+      "expect": []
+    },
+    {
+      "name": "de_bad_unit_changed",
+      "source_text": "The rope is 8 m long. How long are 3 such ropes?",
+      "source_terms": {},
+      "lang": "de",
+      "text": "Das Seil ist 8 cm lang. Wie lang sind 3 solche Seile?",
+      "term_ids": [],
+      "terms": {},
+      "expect": ["units"]
+    },
+    {
+      "name": "de_ok_unit_word_abbreviated",
+      "source_text": "The rope is 8 meters long. How long are 3 such ropes?",
+      "source_terms": {},
+      "lang": "de",
+      "text": "Das Seil ist 8 m lang. Wie lang sind 3 solche Seile?",
+      "term_ids": [],
+      "terms": {},
+      "expect": []
+    },
+    {
+      "name": "de_ok_unit_letters_inside_words_after_numbers",
+      "source_text": "Lea has 5 marbles and 3 green balls.",
+      "source_terms": {},
+      "lang": "de",
+      "text": "Lea hat 5 Murmeln und 3 grüne Kugeln.",
+      "term_ids": [],
+      "terms": {},
+      "expect": []
+    },
+    {
+      "name": "de_bad_mostly_left_in_english",
+      "source_text": "Each student in the class chose a favorite fruit from the list.",
+      "source_terms": {},
+      "lang": "de",
+      "text": "Each student in der Klasse chose a favorite fruit from the list.",
+      "term_ids": [],
+      "terms": {},
+      "expect": ["not translated"]
+    },
+    {
+      "name": "de_ok_names_and_shared_words_kept",
+      "source_text": "Each student in the class chose a favorite fruit from the list.",
+      "source_terms": {},
+      "lang": "de",
+      "text": "Jedes Kind in der Klasse wählte eine Lieblingsfrucht aus der Liste.",
+      "term_ids": [],
+      "terms": {},
+      "expect": []
+    },
+    {
+      "name": "uk_bad_latin_transliteration",
+      "source_text": "What is the slope of the line $f(x) = 2.5x + 1$ after 3 steps of 0.5?",
+      "source_terms": { "slope": "slope" },
+      "lang": "uk",
+      "text": "Yakyi nakhyl priamoi $f(x) = 2.5x + 1$ pislia 3 krokiv po 0,5?",
+      "term_ids": ["slope"],
+      "terms": { "slope": "nakhyl" },
+      "expect": ["usual script"]
+    },
+    {
+      "name": "de_bad_two_labels_merged",
+      "source_text": "The table shows the snack choices. $\\begin{array}{l|cc} & \\text{apple} & \\text{peach} \\\\ \\hline \\text{class A} & 4 & 6 \\end{array}$ What is the probability of an apple?",
+      "source_terms": { "probability": "probability" },
+      "lang": "de",
+      "text": "Die Tabelle zeigt die Snacks. $\\begin{array}{l|cc} & \\text{Obst} & \\text{Obst} \\\\ \\hline \\text{Klasse A} & 4 & 6 \\end{array}$ Wie groß ist die Wahrscheinlichkeit für einen Apfel?",
+      "term_ids": ["probability"],
+      "terms": { "probability": "Wahrscheinlichkeit" },
+      "expect": ["same translation"]
     }
   ]
 }
