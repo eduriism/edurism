@@ -15,7 +15,7 @@ When a learner fails an exercise, Edurism asks a few short questions and finds t
 - **Where their knowledge broke:** the earlier concept that everything else depends on.
 - **Whether the problem is the math or the language** of the exercise.
 
-Then it shows the next step. That's either a short path from the missing concept back up to the exercise they failed, or the words that blocked them, translated.
+Then it shows the next step. That's either the words that blocked them, translated, before they try again in the class language, or the earlier concept on the map where their knowledge broke.
 
 The learner solves every question. Edurism never hands out answers. It only decides what to ask next.
 
@@ -23,13 +23,13 @@ For teachers and tutors, it shows where a group tends to break, and which learne
 
 ## How it works
 
-- **A map of concepts:** which ideas build on which, from fractions up to derivatives.
+- **A map of concepts from an expert graph:** which ideas build towards which, taken from the Math Coherence Map (Student Achievement Partners, via the Learning Commons Knowledge Graph). Today it covers three topics: conditional probability, solving linear equations and area of rectangles. For anything else, Edurism says honestly that it doesn't cover that topic yet.
 - **Halving the suspects:** each answer rules out part of the map, and Edurism picks the question that tells it the most. A diagnosis usually takes around ten questions.
 - **The same question in your language:** if a learner fails in the class language, Edurism asks the same question in their own language. If they solve it, the problem is the language, not the math.
 
 ## Where AI fits
 
-AI prepares the content ahead of time. It drafts the concept map, writes the questions and translates them into any language. A person reviews the map, and code checks every question: each language version must have the same correct answer.
+AI only translates. Every question comes from a cited, openly licensed source, word for word, and the map comes from an expert graph: no AI writes questions, answers or explanations. AI translates the curated questions into other languages, and code checks every translation: same numbers, same maths, same key terms, and the answer never comes from the model.
 
 During a diagnosis there are no AI calls. The search runs in the browser, so it's instant, works offline, costs almost nothing per learner and gives the same result every time. It can also explain why it reached that result.
 
@@ -43,19 +43,20 @@ There are no accounts and no personal data. It runs in any browser.
 
 ## How we built it
 
-The frontend is React and TypeScript, and the diagnosis engine runs in the browser. A Python twin of the engine runs the benchmark, and a parity test keeps the two identical. The content pipeline uses AWS Bedrock to generate questions and sympy to check the answers.
+The frontend is React and TypeScript, and the diagnosis engine runs in the browser. A Python twin of the engine runs the benchmark, and a parity test keeps the two identical. The content is curated from openly licensed sources (credits in `content/SOURCES.md`). Amazon Bedrock translates it, and code checks every translation before it is used.
 
 ## Challenges
 
 - **Noisy answers:** learners make careless mistakes and lucky guesses, so the engine has to tell the math from the language without trusting any single answer.
-- **Trusting AI-generated content:** a wrong question gives a wrong diagnosis, so nothing goes in without being checked.
+- **Trustworthy content:** a wrong question gives a wrong diagnosis. Our first version used AI-written questions; we removed all of them and rebuilt the content from cited, openly licensed sources, with AI used only to translate.
 
 ## Accomplishments
 
-We tested the engine on simulated learners with known gaps. It was as accurate as asking every question on the map, with about a third of the questions. Without the language check, every learner whose only problem was the language got a math diagnosis instead.
+We tested the engine on simulated learners with known gaps (on our earlier content, before the curated rebuild). It was as accurate as asking every question on the map, with about a third of the questions. Without the language check, every learner whose only problem was the language got a math diagnosis instead.
 
 ## What's next
 
 - Compare Edurism's diagnosis with a human tutor's on real learners.
 - Pilot it in a university tutorial and in a tutoring programme.
-- Build maps for more courses and subjects.
+- Add repair paths and more topics, from curated, licensed material.
+- Have people review the translations of the prepared languages.
