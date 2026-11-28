@@ -1,4 +1,4 @@
-import { render, screen } from '@testing-library/react';
+import { fireEvent, render, screen } from '@testing-library/react';
 import { MemoryRouter } from 'react-router';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { App } from './App';
@@ -27,6 +27,22 @@ function renderAt(path: string, lang = 'en') {
 }
 
 describe('App shell', () => {
+  it('moves focus into the new page on every route change', async () => {
+    renderAt('/');
+    const start = await screen.findByRole('link', { name: 'Start' });
+    start.focus();
+    fireEvent.click(start);
+    await screen.findByRole('heading', { level: 1, name: "Let's find your next step" });
+    const main = document.getElementById('main');
+    expect(main?.contains(document.activeElement)).toBe(true);
+    // Again from a link outside <main> (the logo in the header).
+    const logo = screen.getByRole('link', { name: 'Edurism' });
+    logo.focus();
+    fireEvent.click(logo);
+    await screen.findByRole('heading', { level: 1, name: /Find where learning broke/ });
+    expect(document.activeElement).toBe(main);
+  });
+
   it('renders the landing page at / with one way in', async () => {
     renderAt('/');
     expect(

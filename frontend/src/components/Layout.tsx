@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+import { useEffect, useRef, type ReactNode } from 'react';
 import { Link, useLocation } from 'react-router';
 import { DemoBadge } from '../demo/DemoBadge';
 import { useT } from '../i18n/useT';
@@ -58,6 +58,20 @@ export function Layout({ children }: { children: ReactNode }) {
   const t = useT();
   const { pathname } = useLocation();
   const landing = pathname === '/';
+  const mainRef = useRef<HTMLElement>(null);
+  const firstPath = useRef(pathname);
+
+  // On every route change, move focus to the new page so keyboard and screen-reader users start
+  // at its top. A page that already focused something inside <main> (e.g. its heading) keeps it.
+  useEffect(() => {
+    if (firstPath.current === pathname) return;
+    firstPath.current = '';
+    const main = mainRef.current;
+    if (!main) return;
+    const active = document.activeElement;
+    if (active && active !== document.body && main.contains(active)) return;
+    main.focus();
+  }, [pathname]);
 
   return (
     <div className={`flex min-h-dvh flex-col ${landing ? 'bg-navy' : ''}`}>
@@ -81,6 +95,7 @@ export function Layout({ children }: { children: ReactNode }) {
       </header>
       <main
         id="main"
+        ref={mainRef}
         tabIndex={-1}
         className={`flex w-full flex-1 flex-col focus:outline-none ${landing ? 'on-navy' : ''}`}
       >
