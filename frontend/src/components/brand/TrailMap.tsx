@@ -46,6 +46,11 @@ const len = (a: NodeKey, b: NodeKey) => {
 
 export function TrailMap({ labels, className }: { labels: TrailMapLabels; className?: string }) {
   const [fx, fy] = NODES.fra;
+  // The pill grows with its label (about 10.6 units per glyph at 18 px) but stays inside the viewBox.
+  const pillW = Math.min(
+    460 - (fx + 38) - 4,
+    Math.max(170, Math.round(labels.found.length * 10.6 + 40)),
+  );
   const label = (key: NodeKey, text: string, opts: { delay: number; big?: boolean }) => {
     const [x, y] = NODES[key];
     return (
@@ -159,9 +164,9 @@ export function TrailMap({ labels, className }: { labels: TrailMapLabels; classN
         </g>
         {label('fra', labels.gap, { delay: 1800, big: true })}
         <g className="trail-fade" style={{ animationDelay: '2100ms' }}>
-          <rect x={fx + 38} y={fy + 26} width={170} height={38} rx={19} className="fill-lime" />
+          <rect x={fx + 38} y={fy + 26} width={pillW} height={38} rx={19} className="fill-lime" />
           <text
-            x={fx + 123}
+            x={fx + 38 + pillW / 2}
             y={fy + 51}
             textAnchor="middle"
             fontSize={18}

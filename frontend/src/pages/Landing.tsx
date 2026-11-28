@@ -2,15 +2,22 @@ import { useId } from 'react';
 import { Link } from 'react-router';
 import { TrailMap } from '../components/brand/TrailMap';
 import { AnswerPicture, DescribePicture, LearnPicture } from '../components/landing/StepPictures';
-import { useI18n } from '../i18n/useT';
+import { translate, type MessageKey } from '../i18n/translate';
+
+/**
+ * The landing page is always in English, whatever the browser language: learners pick their
+ * languages on /start, and every screen after that follows their choice.
+ */
+function t(key: MessageKey, params?: Record<string, string | number>): string {
+  return translate('en', key, params);
+}
 
 /** The landing page: what Edurism does, in a few lines, and one way in. */
 export function Landing() {
-  const { t } = useI18n();
   const ids = useId();
 
   return (
-    <>
+    <div lang="en" dir="ltr">
       <section
         aria-labelledby={`${ids}-title`}
         // Fills the first screen below the header, whatever its height.
@@ -62,7 +69,7 @@ export function Landing() {
           </Link>
         </div>
       </footer>
-    </>
+    </div>
   );
 }
 
@@ -74,7 +81,6 @@ const STEPS = [
 
 /** The three steps of a session. */
 function HowItWorks() {
-  const { t } = useI18n();
   const ids = useId();
 
   return (
