@@ -6,7 +6,8 @@ the questions agent (B2) on 28 Nov 2026. It has not been reviewed by a human yet
 - **No question, entry or answer was written by AI.** Every text comes from a page or file
   listed below. Changes are kept small, and each item's `source.note` lists them.
 - 72 questions for 27 concepts, plus 3 entries (`entry_cond_prob`, `entry_linear_eq`,
-  `entry_area_rect`).
+  `entry_area_rect`). After pruning (concepts with fewer than 2 questions, and concepts that then
+  no longer reach a topic), 24 concepts and 68 questions ship in `content/content.json`.
 - Every answer is checked in code. `content/sources/verify.json` holds one exact expression per
   item. It stays out of `content.json`. `content/sources/check_answers.py` recomputes each
   answer with `fractions.Fraction`, and uses sympy for equations. The same script checks the
