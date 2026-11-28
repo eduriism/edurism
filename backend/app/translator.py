@@ -65,7 +65,8 @@ def prepared_translation(item: TextItem, lang: str) -> Translation | None:
     """The translation already in content, or None if `lang` isn't prepared for this item.
 
     - Exact language match first; a regional tag (`de-AT`) falls back to its base language
-      (`de`). `Translation.lang` is the language actually served.
+      (`de`) for the lookup. `Translation.lang` echoes the requested tag (the frontend checks
+      that the response is for the language it asked for), as the live translator does.
     - A key term without text in that language is left out rather than shown in another
       language (`pipeline.validate` rejects such content, so this only guards bad files).
     - A missing `translation_status` counts as `machine`: never claim a review that isn't recorded.
@@ -75,7 +76,7 @@ def prepared_translation(item: TextItem, lang: str) -> Translation | None:
         return None
     status = item.translation_status.get(served, "machine")
     return Translation(
-        lang=served,
+        lang=lang,
         text=item.text[served],
         key_terms=tuple(
             TranslatedTerm(id=term.id, text=term.text[served])

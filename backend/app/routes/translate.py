@@ -22,7 +22,10 @@ from app.translator import (
     prepared_translation,
 )
 
-LANG_PATTERN = r"^[a-z]{2,3}(-[A-Za-z0-9]{2,8})*$"
+# language, optional script, optional region: de, pt-BR, sr-Latn, zh-Hant-TW, es-419. Nothing else:
+# every accepted tag is cached and translated by its base language anyway (app.live_translator).
+# Mirrored in frontend/src/api/translate.ts (LANG_RE).
+LANG_PATTERN = r"^[a-z]{2,3}(-[A-Z][a-z]{3})?(-(?:[A-Z]{2}|[0-9]{3}))?$"
 
 router = APIRouter()
 

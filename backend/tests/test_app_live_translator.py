@@ -591,4 +591,25 @@ def test_route_echoes_regional_tag(live_app) -> None:
     app.dependency_overrides[get_translator] = lambda: translator
     with TestClient(app) as client:
         body = post(client, "frac_add_1", "pt-BR").json()
+        prepared = post(client, "frac_add_1", "de-AT").json()
     assert body["lang"] == "pt-BR"
+    # prepared languages echo the regional tag too (looked up by the base language)
+    assert prepared["lang"] == "de-AT" and prepared["cached"] is True
+
+
+def test_regional_tag_never_reaches_the_prompt(item: TextItem, dynamo: FakeDynamo) -> None:
+    translator, bedrock = make(dynamo, lambda req: tool_input())
+    result = translator.translate(item, "uk-UA")
+    assert result.lang == "uk-UA"
+    prompt = bedrock.calls[0]["messages"][0]["content"][0]["text"]
+    assert "Ukrainian (uk)" in prompt
+    assert "UA" not in prompt
+    assert list(dynamo.items) == ["frac_add_1#uk"]
+    assert dynamo.items["frac_add_1#uk"]["lang"] == {"S": "uk"}
+
+
+def test_crafted_tag_text_never_reaches_bedrock(item: TextItem, dynamo: FakeDynamo) -> None:
+    # The route refuses such tags (LANG_PATTERN); the translator must not trust them either.
+    translator, bedrock = make(dynamo, lambda req: tool_input())
+    translator.translate(item, "uk-pirate")
+    assert "pirate" not in json.dumps(bedrock.calls, ensure_ascii=False)

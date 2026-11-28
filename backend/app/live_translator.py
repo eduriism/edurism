@@ -160,15 +160,18 @@ class CachedBedrockTranslator:
         if not is_supported(lang):
             raise UnsupportedLanguage(f"Language {lang!r} is not supported.")
         source = _source(item)
-        # Keyed by the base language: regional tags (uk-UA, uk-ZZ, uk-x1, ...) share one entry,
-        # so the cache bounds Bedrock calls at (#ids x #languages) whatever tags clients send.
-        pk = f"{item.id}#{base_language(lang)}"
+        # Keyed by, and translated into, the base language: regional tags (uk-UA, uk-ZZ, ...)
+        # share one entry, so the cache bounds Bedrock calls at (#ids x #languages) whatever tags
+        # clients send. Only the base language reaches the prompt: a crafted tag can't steer the
+        # model ("uk-pirate") and then poison the entry every other learner of `uk` is served.
+        base = base_language(lang)
+        pk = f"{item.id}#{base}"
 
         stored = self._cache_get(pk, source.hash, consistent=False)
         if stored is not None:
             return _with_lang(stored, lang, cached=True)
 
-        text, terms = self._from_model(source, lang, run)
+        text, terms = self._from_model(source, base, run)
         fresh = Translation(
             lang=lang,
             text=text,
@@ -176,7 +179,7 @@ class CachedBedrockTranslator:
             translation_status="machine",
             cached=False,
         )
-        winner = self._cache_put(pk, lang, source.hash, fresh, run)
+        winner = self._cache_put(pk, base, source.hash, fresh, run)
         return _with_lang(winner, lang, cached=True) if winner is not None else fresh
 
     def _from_model(self, source: _Source, lang: str, run: _Run) -> tuple[str, dict[str, str]]:
@@ -404,18 +407,19 @@ def _user_prompt(source: _Source, lang: str, feedback: list[str]) -> str:
 def _parse(
     data: Mapping[str, Any], lang: str
 ) -> tuple[tuple[str, list[str], dict[str, str]] | None, list[str]]:
-    """Hand-check the tool input (it is not guaranteed to match the schema).
+    """Hand-check the tool input (it is not guaranteed to match the schema). `lang` is a base
+    language.
 
     Returns ((text, term ids as returned, id -> word), []) or (None, problems).
     """
     entries = data.get("translations")
     if not isinstance(entries, list):
         return None, ["the tool input has no 'translations' list"]
-    wanted, base = lang.lower(), base_language(lang)
+    wanted = base_language(lang)  # the prompt asks for the base language only
     candidates = [e for e in entries if isinstance(e, dict) and isinstance(e.get("lang"), str)]
     entry = next((e for e in candidates if e["lang"].lower() == wanted), None)
-    if entry is None:
-        entry = next((e for e in candidates if e["lang"].lower() == base), None)
+    if entry is None:  # the model may still answer with a regional tag (pt-BR for pt)
+        entry = next((e for e in candidates if base_language(e["lang"]) == wanted), None)
     if entry is None:
         return None, [f"no translation with lang {lang!r} was returned"]
 

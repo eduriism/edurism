@@ -92,7 +92,8 @@ def test_question_without_key_terms(client: TestClient) -> None:
 
 def test_regional_tag_falls_back_to_base_language(client: TestClient) -> None:
     body = post(client, "frac_add_1", "de-AT").json()
-    assert body["lang"] == "de"
+    assert body["lang"] == "de-AT"  # echoed; served from the prepared base language
+    assert body["text"] == post(client, "frac_add_1", "de").json()["text"]
     assert body["key_terms"] == [{"id": "denominator", "text": "Nenner"}]
 
 
@@ -119,9 +120,20 @@ def test_unknown_id_is_404(client: TestClient) -> None:
     assert post(client, "nope_1", "de").status_code == 404
 
 
-@pytest.mark.parametrize("lang", ["", "DE", "german", "d", "de_DE", "de-", "de-A", "1e", "de x"])
+@pytest.mark.parametrize(
+    "lang",
+    [
+        "", "DE", "german", "d", "de_DE", "de-", "de-A", "1e", "de x", "de-at", "uk-x1",
+        "uk-pirate", "de-Latn-AT-x", "uk-" + "a" * 30, "en-" + "-".join(["abcdefgh"] * 3),
+    ],
+)  # fmt: skip
 def test_bad_lang_is_400(client: TestClient, lang: str) -> None:
     assert post(client, "frac_add_1", lang).status_code == 400
+
+
+@pytest.mark.parametrize("lang", ["de", "de-AT", "sr-Latn", "zh-Hant-TW", "es-419", "ckb"])
+def test_well_formed_lang_tags_are_accepted(client: TestClient, lang: str) -> None:
+    assert post(client, "frac_add_1", lang).status_code != 400
 
 
 @pytest.mark.parametrize(

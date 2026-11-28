@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { createTranslator } from './translate';
+import { createTranslator, TIMEOUT_MS } from './translate';
 
 function okBody(questionId: string, lang: string, text = `t:${questionId}`) {
   return {
@@ -91,7 +91,7 @@ describe('createTranslator', () => {
     expect(fetchImpl).toHaveBeenCalledTimes(1);
   });
 
-  it('times out after 8 s and falls back quietly', async () => {
+  it('times out after TIMEOUT_MS (25 s) and falls back quietly', async () => {
     vi.useFakeTimers();
     const fetchImpl = vi.fn(
       (_url: FetchArgs[0], init?: FetchArgs[1]) =>
@@ -103,7 +103,8 @@ describe('createTranslator', () => {
     );
     const tr = createTranslator({ baseUrl: 'https://api.test', fetchImpl, storage: null });
     const p = tr.translate('q1', 'uk');
-    await vi.advanceTimersByTimeAsync(7999);
+    expect(TIMEOUT_MS).toBe(25000);
+    await vi.advanceTimersByTimeAsync(TIMEOUT_MS - 1);
     expect(fetchImpl.mock.calls[0]?.[1]?.signal?.aborted).toBe(false);
     await vi.advanceTimersByTimeAsync(1);
     expect(await p).toBeNull();
@@ -273,8 +274,18 @@ describe('createTranslator', () => {
   it('skips invalid language codes without a request', async () => {
     const fetchImpl = vi.fn(() => json(okBody('q1', 'AR')));
     const tr = createTranslator({ baseUrl: 'https://api.test', fetchImpl, storage: null });
-    expect(await tr.translate('q1', 'AR')).toBeNull();
+    for (const bad of ['AR', 'de-at', 'uk-x1', 'uk-pirate', `uk-${'a'.repeat(30)}`]) {
+      expect(await tr.translate('q1', bad)).toBeNull();
+    }
     expect(fetchImpl).not.toHaveBeenCalled();
+  });
+
+  it('accepts the same language tags as the backend', () => {
+    const fetchImpl = vi.fn<typeof fetch>();
+    const tr = createTranslator({ baseUrl: 'https://api.test', fetchImpl, storage: null });
+    for (const ok of ['de', 'de-AT', 'sr-Latn', 'zh-Hant-TW', 'es-419', 'ckb']) {
+      expect(tr.settled('q1', ok)).toBe(false);
+    }
   });
 
   it('survives a throwing storage', async () => {

@@ -9,7 +9,7 @@ must validate `data` in code (CLAUDE.md). Forced tool choice needs a model that 
 
 Config (env, with explicit overrides as keyword arguments):
   BEDROCK_MODEL_ID  required, e.g. the EU inference profile id from the console (starts with "eu.")
-  AWS_REGION        default eu-central-1
+  AWS_REGION        default eu-west-1
   AWS_PROFILE       optional named profile; otherwise the default boto3 credential chain
 
 boto3/botocore only, so the /translate Lambda (A6) can import it.
@@ -36,7 +36,7 @@ from botocore.exceptions import (
 
 log = logging.getLogger("pipeline.bedrock")
 
-DEFAULT_REGION = "eu-central-1"
+DEFAULT_REGION = "eu-west-1"
 RETRYABLE_CODES = frozenset(
     {
         "ThrottlingException",
@@ -141,7 +141,7 @@ def resolve_model_id(model_id: str | None = None) -> str:
     if not value:
         raise BedrockConfigError(
             "BEDROCK_MODEL_ID is not set. Copy the EU inference profile id of an enabled Claude "
-            "model from the Bedrock console (eu-central-1) and set BEDROCK_MODEL_ID, or pass "
+            "model from the Bedrock console (eu-west-1) and set BEDROCK_MODEL_ID, or pass "
             "--model-id."
         )
     return value
