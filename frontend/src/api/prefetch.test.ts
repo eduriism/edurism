@@ -89,4 +89,17 @@ describe('sourceTags', () => {
     expect(tagOf(changedAnswer)).not.toBe(tags.get(first.id));
     expect(tagOf(otherLang)).toBe(tags.get(first.id));
   });
+
+  it('changes an entry tag when its key terms or answer change (like the backend hash)', () => {
+    const [entry, ...others] = content.entries;
+    if (!entry) throw new Error('fixture has no entries');
+    const tagOf = (e: typeof entry) =>
+      sourceTags({ ...content, entries: [e, ...others] }).get(e.id);
+    const base = tagOf({ ...entry, key_terms: [], answer: '3' });
+    expect(tagOf({ ...entry, key_terms: [], answer: '4' })).not.toBe(base);
+    expect(
+      tagOf({ ...entry, key_terms: [{ id: 'area', text: { en: 'area' } }], answer: '3' }),
+    ).not.toBe(base);
+    expect(tagOf({ ...entry, key_terms: [], answer: '3' })).toBe(base);
+  });
 });

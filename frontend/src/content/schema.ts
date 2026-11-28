@@ -37,6 +37,8 @@ export const contentSchema: z.ZodType<Content> = z.object({
       text: localizedText,
       // Optional in the data contract; v2 entries carry them and they count as blocking words.
       key_terms: z.array(z.object({ id, text: localizedText })).optional(),
+      // Optional in the data contract (v2 entries have one). Part of the translation cache tag.
+      answer: z.string().min(1).optional(),
     }),
   ),
   repairs: z.array(

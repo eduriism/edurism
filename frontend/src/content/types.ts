@@ -43,6 +43,8 @@ export interface Entry {
   text: LocalizedText;
   /** Optional; entry key terms count as blocking words when there is a language barrier. */
   key_terms?: KeyTerm[];
+  /** Optional in the data contract; v2 entries have one. */
+  answer?: string;
 }
 
 export interface RepairStep {
