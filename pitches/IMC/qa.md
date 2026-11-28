@@ -40,8 +40,8 @@ Each answer is 15–20 seconds. Answer, give one fact, stop. Source IDs refer to
 “An LLM can grade one answer, but it doesn’t plan which question to ask next to separate maths from language — our engine computes that, with a probability you can check. It also means no AI calls during a session: cheaper, private, and the same answers always give the same diagnosis. We only use AI ahead of time, to translate questions, and we cache the translations.”
 
 ### 8. Where does the map of concepts come from?
-“It’s a prerequisite graph: each concept, what it builds on, and a few short questions per concept in the class language and the pupil’s language. For the demo we built it ourselves. For The Bridge we’d align it with the Dutch 1F level they already teach to.”
-*[confirm the size of the graph and the question bank in the app]*
+“From an expert graph: the Math Coherence Map by Student Achievement Partners, openly licensed. Each concept, what it builds towards, and at least two short questions per concept, all taken from openly licensed sources — AI only translates them. Today it covers three topics: conditional probability, linear equations and area of rectangles. For The Bridge we’d align it with the Dutch 1F level they already teach to.”
+*Counts: `content/sources/README.md` and `content/sources/QUESTIONS.md`; credits: `content/SOURCES.md`.*
 
 ### 9. What data do you keep about minors?
 “The diagnosis runs in the browser and needs no account and no name. A pilot would run under a data agreement with The Bridge and the consent they already ask from parents.”
@@ -58,5 +58,7 @@ Each answer is 15–20 seconds. Answer, give one fact, stop. Source IDs refer to
 - How long does one diagnosis take? *[time it in the app]*
 - What happens after the diagnosis: who teaches the repair path?
 - What if the pupil can’t read well in their home language either? *(audio is a possible next step)*
-- How do you make questions in many languages, and who checks them?
+- How do you make questions in many languages, and who checks them? *(The questions come from openly licensed sources in English; AI translates them; code checks every translation: same numbers, same key terms, answer unchanged. No person has reviewed the translations yet.)*
+- Doesn’t translating the test just make it easier? *(No: dual-language test booklets did not raise scores (Abedi et al. 2006, CRESST TR 702). We use the pupil’s language to diagnose, then they retry in the class language. Source: section 7 of `edurism_imc_sources.md`.)*
+- What if the pupil’s topic isn’t covered? *(The app says “We don’t cover this topic yet” and lists the three it covers. It never shows unrelated sums.)*
 - Why would The Bridge pay for this, or who would? *(it’s free to run; the question is who maintains the content)*

@@ -6,8 +6,8 @@ The demo is two **silent, pre-recorded videos** played inside the slides while t
 
 | Video | Slide | Content | Target length |
 |---|---|---|---|
-| `IMC-demo-1-language.mp4` | 2 | Pupil 1: the question in Turkish (hold about 3 s), answer 7 cm (marked wrong), the same question in English, answer 5 cm, the next questions, the verdict “it’s the language” with the confidence and the words to work on (hold about 3 s) | about 28 s |
-| `IMC-demo-2-maths.mp4` | 4 | Pupil 2: the result screen with the root gap (adding fractions), the confidence and the number of questions, then the map of concepts and the path back (hold about 3 s) | about 20 s |
+| `IMC-demo-1-language.mp4` | 2 | Pupil 1: the question in Turkish (hold about 3 s), a wrong answer (marked wrong), the same question in English, the right answer, the next questions, the verdict “it’s the language” with the confidence and the words to work on (hold about 3 s) | about 28 s |
+| `IMC-demo-2-maths.mp4` | 4 | Pupil 2: the result screen with the root gap (the earlier concept the app finds), the confidence and the number of questions, then the map of concepts and the way back to the original problem (hold about 3 s) | about 20 s |
 
 The lines the presenter says over each video are in `script.md` and in the slides’ speaker notes. Record at that pace.
 

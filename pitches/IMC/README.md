@@ -1,5 +1,10 @@
 # IMC pitch — Edurism
 
+> **v2 changes (28 Nov 2026, late).** The app's content was rebuilt: **no AI-generated maths**. All 68 previous questions were AI-written and are gone, with the old demo routes (the 7 cm / 5 cm question, adding fractions 1/3 + 1/4 = 2/7, the repair paths). The map now comes from an expert graph (the Math Coherence Map), every question from a cited, openly licensed source, and **AI only translates**. The app covers three topics: **conditional probability, solving linear equations, area of rectangles**; anything else gets an honest "We don't cover this topic yet" screen.
+> - **Text updated:** `script.md` and `demo-videos.md` (the demo answers and the Pupil 2 root are now placeholders: say what the v2 app shows), `qa.md` (Q8 and new prep questions), `dev-requirements.md` (Pupil 2), `edurism_imc_sources.md` (new section 7: language-and-maths research and how Edurism is built).
+> - **Not updated:** the deck files (`slides/*.pptx`, `*.pdf`, `png/`, `slides/source/`) and the demo videos. Re-record both videos on the v2 build. On the slides, check slide 6 (benchmark footer: measured before v2) and slide 7 ("the shortest path back": v2 shows the map and a retry, no repair path).
+> - The Bridge / Bon Timoun facts (sections 1–6 of the sources) are unchanged.
+
 Everything for the **IMC Charity Challenge** pitch: 3 minutes with a demo, then 2 minutes of Q&A. The demo is two pre-recorded videos the presenter talks over (a live demo doesn’t fit in 3 minutes). The jury scores three criteria from 1 to 10: technical solution, impact (reach + depth) and presentation.
 
 **Status:** v1, 28 Nov 2026. The team approved the structure; we iterate from here.
