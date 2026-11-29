@@ -4,7 +4,7 @@ import { MathText } from '../components/MathText';
 import { SourceCredit } from '../components/SourceCredit';
 import { useContent } from '../content/ContentProvider';
 import { localized } from '../content/load';
-import { isMachineText, withStatus } from '../content/machine';
+import { isMachineText, shown as shownText, withStatus } from '../content/machine';
 import { textFor } from '../api/prefetch';
 import { useI18n } from '../i18n/useT';
 import { textDirection } from '../lib/dir';
@@ -56,6 +56,15 @@ export function Exercise() {
   // borrowed from another item.
   const attempt = entry.attempt ?? null;
   const problem = state.problemText?.trim() ?? '';
+  // Why this exercise: a sample on the concept the learner's problem was placed on.
+  const concept = content.index.concepts.get(entry.concept);
+  const conceptName = concept
+    ? shownText(content.index.content, concept.name, concept.translation_status, [
+        uiLang,
+        thinkLang,
+        state.classLang,
+      ])
+    : null;
 
   return (
     <div className="flow step-enter">
@@ -63,7 +72,9 @@ export function Exercise() {
         <h1 id={`${ids}-title`} className="page-title">
           {t('exercise.title')}
         </h1>
-        <p className="lead">{t('exercise.intro')}</p>
+        <p className="lead">
+          {conceptName ? t('exercise.sample', { concept: conceptName.text }) : t('exercise.intro')}
+        </p>
       </header>
 
       {problem !== '' ? (

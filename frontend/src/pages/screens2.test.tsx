@@ -104,7 +104,7 @@ describe('screens part 2 (real v2 content)', () => {
     expect(svg.querySelectorAll('[data-status="untested"]').length).toBeGreaterThan(0);
     expect(svg.querySelectorAll('[data-root="true"]')).toHaveLength(1);
     const srList = screen.getByRole('list', { name: /Concept map/ });
-    expect(srList).toHaveTextContent('Asked: at least one answer not right yet');
+    expect(srList).toHaveTextContent('Practise this: some answers not right yet');
     expect(srList).toHaveTextContent('Your next step');
     // Full names and the official description are one click away.
     expect(

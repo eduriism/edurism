@@ -4,7 +4,7 @@ import { AnswerInput } from '../components/AnswerInput';
 import { MathText } from '../components/MathText';
 import { ProgressDots } from '../components/ProgressDots';
 import { SourceCredit } from '../components/SourceCredit';
-import { withStatus } from '../content/machine';
+import { shown, withStatus } from '../content/machine';
 import { useContent } from '../content/ContentProvider';
 import { textFor } from '../api/prefetch';
 import { useI18n } from '../i18n/useT';
@@ -122,6 +122,16 @@ export function Diagnosis() {
     thinkLang !== state.classLang &&
     state.answers.some((a) => a.ask.questionId === currentAsk.questionId && a.ask.lang === 'class');
 
+  // Why this question: a short sample on one concept of the learner's map.
+  const concept = content.index.concepts.get(question.concept);
+  const conceptName = concept
+    ? shown(content.index.content, concept.name, concept.translation_status, [
+        uiLang,
+        thinkLang,
+        state.classLang,
+      ])
+    : null;
+
   function submit(raw: string) {
     session.answer(ask, raw, isCorrect(raw, question?.answer ?? '') === true);
   }
@@ -155,6 +165,11 @@ export function Diagnosis() {
               )}
               {text.auto ? <span className="text-slate">{t('translation.auto')}</span> : null}
             </p>
+            {conceptName ? (
+              <p className="text-sm text-slate">
+                {t('diagnosis.sample', { concept: conceptName.text })}
+              </p>
+            ) : null}
             <h2
               id={`${ids}-q`}
               lang={text.lang}
