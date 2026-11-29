@@ -1,7 +1,10 @@
-import { useEffect, useId, useRef, useState } from 'react';
+import { useEffect, useId, useRef, useState, type ReactNode } from 'react';
 import { Link, useNavigate } from 'react-router';
 import { textFor } from '../api/prefetch';
 import { AnswerInput } from '../components/AnswerInput';
+import { Arrow } from '../components/Arrow';
+import { FlowPage } from '../components/FlowPage';
+import { FlowError, FlowLoading } from '../components/FlowStates';
 import { MathText } from '../components/MathText';
 import { OfficialStatement } from '../components/OfficialStatement';
 import { RepairStep } from '../components/RepairStep';
@@ -10,7 +13,7 @@ import { useContent } from '../content/ContentProvider';
 import type { ContentIndex } from '../content/load';
 import { shown, statementText, withStatus } from '../content/machine';
 import type { Concept, Question } from '../content/types';
-import { useI18n } from '../i18n/useT';
+import { useI18n, useT } from '../i18n/useT';
 import { isCorrect } from '../lib/answer';
 import { textDirection } from '../lib/dir';
 import { useSession } from '../state/session';
@@ -61,12 +64,9 @@ function GapStep({
     : null;
 
   return (
-    <div className="flex flex-col gap-8">
+    <div className="flex flex-col gap-6">
       {concept ? (
-        <section
-          aria-labelledby={`${ids}-meaning`}
-          className="flex flex-col gap-3 rounded-3xl border-2 border-mist bg-white p-5 sm:p-7"
-        >
+        <section aria-labelledby={`${ids}-meaning`} className="card flex flex-col gap-3">
           <h2 id={`${ids}-meaning`} className="text-step-1 font-semibold text-navy">
             {t('repair.meaning')}
           </h2>
@@ -77,7 +77,7 @@ function GapStep({
       {question ? (
         <section
           aria-labelledby={`${ids}-practice`}
-          className="flex flex-col gap-4 rounded-3xl border-2 border-navy bg-white p-5 sm:p-7"
+          className={`card flex flex-col gap-4 transition-shadow ${state === 'solved' ? 'ring-2 ring-navy' : ''}`}
           data-testid="repair-practice"
           data-question={question.id}
         >
@@ -107,7 +107,7 @@ function GapStep({
               role="status"
               className="inline-flex items-center gap-2 text-base font-semibold text-navy"
             >
-              <span aria-hidden="true" className="found-node size-5" />
+              <span aria-hidden="true" className="found-node node-pop size-5" />
               {t('repair.correct')}
             </p>
           ) : (
@@ -131,13 +131,14 @@ function GapStep({
           )}
         </section>
       ) : (
-        <p className="text-base text-navy">{t('repair.noPractice')}</p>
+        <p className="card text-base text-navy">{t('repair.noPractice')}</p>
       )}
 
       <div className="flex flex-wrap gap-3">
         {!question || state === 'solved' ? (
-          <Link to="/retry" className={BTN_PRIMARY}>
+          <Link to="/retry" className={`${BTN_PRIMARY} step-enter min-h-14 px-8 text-lg`}>
             {t('repair.toRetry')}
+            <Arrow />
           </Link>
         ) : (
           <Link to="/retry" className="btn-quiet">
@@ -158,18 +159,8 @@ export function Repair() {
   const navigate = useNavigate();
   const ids = useId();
 
-  if (content.status === 'loading')
-    return (
-      <div className="flow">
-        <p role="status">{t('content.loading')}</p>
-      </div>
-    );
-  if (content.status === 'error')
-    return (
-      <div className="flow">
-        <p role="alert">{t('content.error')}</p>
-      </div>
-    );
+  if (content.status === 'loading') return <FlowLoading stage={3} text={t('content.loading')} />;
+  if (content.status === 'error') return <FlowError stage={3} message={t('content.error')} />;
 
   const { index } = content;
   const d = state.diagnosis;
@@ -200,52 +191,62 @@ export function Repair() {
       : undefined) ?? lang;
   const showLanguageNote = languageBarrierLikely(d) && thinkLang !== state.classLang;
 
-  const header = (
-    <header className="flex flex-col gap-3">
-      <h1 id={`${ids}-title`} className="page-title">
-        {t('repair.title', { concept: rootName })}
-      </h1>
-      {rootShown?.auto ? <p className="-mt-2 text-sm text-slate">{t('translation.auto')}</p> : null}
-      {showLanguageNote ? (
-        <p className="flex flex-wrap items-center gap-4 rounded-2xl border-s-4 border-coral bg-white p-4 text-base text-navy">
-          <span>
-            {practiceLang === shownLang
-              ? t('repair.languageNote', { language: languageName(shownLang, uiLang) })
-              : t('repair.languageNoteSplit', {
-                  statement: languageName(shownLang, uiLang),
-                  question: languageName(practiceLang, uiLang),
-                })}
-          </span>
-          <Link to="/words" className={BTN_SECONDARY}>
-            {t('repair.wordsLink')}
-          </Link>
-        </p>
-      ) : null}
-    </header>
+  const languageNote = showLanguageNote ? (
+    <p className="card flex flex-wrap items-center gap-4 border-s-4 border-coral text-base text-navy">
+      <span>
+        {practiceLang === shownLang
+          ? t('repair.languageNote', { language: languageName(shownLang, uiLang) })
+          : t('repair.languageNoteSplit', {
+              statement: languageName(shownLang, uiLang),
+              question: languageName(practiceLang, uiLang),
+            })}
+      </span>
+      <Link to="/words" className={BTN_SECONDARY}>
+        {t('repair.wordsLink')}
+      </Link>
+    </p>
+  ) : null;
+
+  const page = (body: ReactNode, meter?: { current: number; total: number }) => (
+    <FlowPage
+      stage={3}
+      titleId={`${ids}-title`}
+      title={t('repair.title', { concept: rootName })}
+      band={
+        rootShown?.auto || meter ? (
+          <>
+            {rootShown?.auto ? (
+              <p className="-mt-2 text-sm text-navy-tint">{t('translation.auto')}</p>
+            ) : null}
+            {meter ? <StepMeter current={meter.current} total={meter.total} /> : null}
+          </>
+        ) : undefined
+      }
+    >
+      {languageNote}
+      {body}
+    </FlowPage>
   );
 
   if (!repair || repair.steps.length === 0) {
     if (!d.root) {
-      return (
-        <section aria-labelledby={`${ids}-title`} className="flow step-enter">
-          {header}
-          <Link to="/retry" className={`${BTN_PRIMARY} self-start`}>
+      return page(
+        <div className="card">
+          <Link to="/retry" className={`${BTN_PRIMARY} min-h-14 px-8 text-lg`}>
             {t('repair.toRetry')}
+            <Arrow />
           </Link>
-        </section>
+        </div>,
       );
     }
-    return (
-      <section aria-labelledby={`${ids}-title`} className="flow step-enter">
-        {header}
-        <GapStep
-          index={index}
-          concept={index.concepts.get(d.root)}
-          question={practice?.question}
-          textLangs={practice?.inClass ? [state.classLang, ...langs] : langs}
-          statementLangs={statementLangs}
-        />
-      </section>
+    return page(
+      <GapStep
+        index={index}
+        concept={index.concepts.get(d.root)}
+        question={practice?.question}
+        textLangs={practice?.inClass ? [state.classLang, ...langs] : langs}
+        statementLangs={statementLangs}
+      />,
     );
   }
 
@@ -253,9 +254,8 @@ export function Repair() {
   const stepIndex = Math.min(state.repairStep, total);
   const step = repair.steps[stepIndex];
 
-  return (
-    <section aria-labelledby={`${ids}-title`} className="flow step-enter">
-      {header}
+  return page(
+    <>
       {step ? (
         <RepairStep
           key={stepIndex}
@@ -273,16 +273,38 @@ export function Repair() {
           }}
         />
       ) : (
-        <div className="flex flex-col gap-4">
+        <div className="card flex flex-col gap-4">
           <p role="status" className="text-lg text-navy">
             {t('repair.done')}
           </p>
-          <Link to="/retry" className={`${BTN_PRIMARY} self-start`}>
+          <Link to="/retry" className={`${BTN_PRIMARY} min-h-14 self-start px-8 text-lg`}>
             {t('repair.toRetry')}
+            <Arrow />
           </Link>
         </div>
       )}
-    </section>
+    </>,
+    { current: Math.min(stepIndex + 1, total), total },
+  );
+}
+
+/** Segmented step meter on the navy band: done, current (lime) and to-do steps. */
+function StepMeter({ current, total }: { current: number; total: number }) {
+  const t = useT();
+  return (
+    <div className="flex flex-col gap-2">
+      <div aria-hidden="true" className="flex max-w-sm gap-1.5">
+        {Array.from({ length: total }, (_, i) => (
+          <span
+            key={i}
+            className={`h-1.5 flex-1 rounded-full transition-colors duration-200 ${
+              i + 1 < current ? 'bg-cloud' : i + 1 === current ? 'bg-lime' : 'bg-harbor'
+            }`}
+          />
+        ))}
+      </div>
+      <p className="text-sm text-navy-tint">{t('repair.progress', { current, total })}</p>
+    </div>
   );
 }
 
