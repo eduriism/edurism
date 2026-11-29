@@ -71,6 +71,7 @@ They liked the idea. Their advice, and what we did with it:
 | `slides.md` | Every slide’s on-screen text and design notes |
 | `qa.md` | Likely questions, short answers and owners |
 | `demo-videos.md` | What to record in the two videos and how to put them in the slides |
+| `../VIDEO_RECORDING.md` | **For whoever records:** all four videos (IMC and Reply), settings, lengths, second-by-second timing |
 | `demo-runsheet.md` | How the demo runs during the pitch, and plan B |
 | `rehearsal-checklist.md` | Rehearsal plan, definition of done, day-of checklist |
 | `dev-requirements.md` | What the app must do for this pitch |

@@ -58,6 +58,7 @@ IMC’s judges are engineers and traders at a quantitative firm. The probabilist
 | `demo-runsheet.md` | How the demo videos run during the pitch, and plan B |
 | `qa.md` | The 13 likely questions, with short answers and owners |
 | `demo-videos.md` | What to record in the two demo videos, and how to put them in the slides |
+| `../VIDEO_RECORDING.md` | **For whoever records:** all four videos (IMC and Reply), settings, lengths, second-by-second timing |
 | `rehearsal-checklist.md` | Rehearsal plan, definition of done and day-of checklist |
 | `dev-requirements.md` | What the app must do for this pitch |
 | `edurism_imc_sources.md` | Every fact we say, with its source (IDs like B5, C3) |

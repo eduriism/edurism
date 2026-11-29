@@ -102,6 +102,8 @@ python3 -B pitches/IMC/evidence/benchmark_app/benchmark_app.py
 
 ## 8. Record the four videos (Pitch + whoever drives the laptop)
 
+**Follow `pitches/VIDEO_RECORDING.md`**: one page with the settings, the length and second-by-second timing of each video, and what to do if something differs.
+
 Only after step 5 is green, on the deployed URL with `?demo=1`, in a private window.
 
 - [ ] IMC 1 and IMC 2 (`IMC/demo-videos.md`). The Turkish cake problem checked by a native speaker first.

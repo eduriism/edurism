@@ -1,0 +1,3 @@
+# Demo videos are large: keep them in the shared drive, not in git
+*.mp4
+*.mov
