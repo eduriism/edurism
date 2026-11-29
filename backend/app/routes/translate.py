@@ -1,7 +1,7 @@
 """POST /translate: a question or entry exercise in another language (BUILD_PLAN 1.5).
 
 Prepared languages are answered from content.json. Anything else goes to the `Translator`
-service (today: 503; BUILD_PLAN A6 plugs in the cached Bedrock translator).
+service (the cached Bedrock translator when configured, otherwise 503).
 Errors: 400 bad request / lang code, 404 unknown id, 422 / 429 / 503 from the translator.
 """
 

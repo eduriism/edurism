@@ -1,4 +1,4 @@
-// Demo mode for the pitch and the backup video (BUILD_PLAN F9).
+// Demo mode for the pitch and the backup video.
 //
 // Open the app with `?demo=1`: the run uses seed 2026 and the think/class languages are
 // pre-filled (English / German) on /start, so a demo with any of the covered topics

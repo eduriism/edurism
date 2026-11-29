@@ -1,4 +1,4 @@
-"""Live on-demand translation for POST /translate (BUILD_PLAN A6).
+"""Live on-demand translation for POST /translate.
 
     cache hit (DynamoDB, same source hash) -> return it (cached=True)
     miss -> Bedrock forced-tool call -> validate in code -> one retry with the reasons

@@ -1,6 +1,6 @@
 # CLAUDE.md: conventions for every Claude Code session on Edurism
 
-Read these first: `docs/DECISIONS.md` (final decisions + the data contract), `docs/PRODUCT.md` (what we're building) and `docs/ROADMAP.md` (plan and deadlines).
+Read these first: `docs/DECISIONS.md` (final decisions + the data contract), `docs/PRODUCT.md` (what we're building) and `docs/ROADMAP.md` (roadmap).
 
 ## Rules
 - The product name is **Edurism**. Don't introduce other product names in code, UI or docs.

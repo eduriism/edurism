@@ -1,4 +1,4 @@
-// Exports TypeScript engine traces for the TS ↔ Python parity test (BUILD_PLAN 1.3, F6).
+// Exports TypeScript engine traces for the TS ↔ Python parity test (BUILD_PLAN 1.3).
 //
 // Usage (from frontend/):
 //   npx tsx scripts/export-traces.ts <parity_cases.json> <outdir> [content.json]

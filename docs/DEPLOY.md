@@ -322,6 +322,6 @@ infra/deploy.sh           # sam deploy, all parameters passed explicitly; prints
 ```
 
 Teardown: `cd infra && sam delete --stack-name <STACK_NAME> --profile <profile> --region <region>`.
-The frontend can then be hosted by Amplify (`amplify.yml`, `customHttp.yml` at the repo root; SPA rewrite to
-`/index.html`, `VITE_API_BASE_URL` set to the `ApiUrl`) or by `deploy.py web`. `infra/budget.yaml` adds a $20/month
+The frontend can then be hosted with `deploy.py web` (S3 + CloudFront), or by any static host with an SPA rewrite to
+`/index.html` and `VITE_API_BASE_URL` set to the `ApiUrl`. `infra/budget.yaml` adds a $20/month
 budget alarm where Budgets is allowed.

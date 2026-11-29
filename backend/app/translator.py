@@ -1,7 +1,7 @@
 """On-demand translation service used by POST /translate for languages that aren't prepared.
 
 The route depends on the `Translator` protocol, not on an implementation:
-- `CachedBedrockTranslator` (app/live_translator.py, BUILD_PLAN A6: DynamoDB cache + Bedrock
+- `CachedBedrockTranslator` (app/live_translator.py: DynamoDB cache + Bedrock
   structured output + validation) when TRANSLATIONS_TABLE and BEDROCK_MODEL_ID are both set;
 - `UnavailableTranslator` (always 503) otherwise, e.g. locally without AWS, or when
   TRANSLATE_ENABLED=false (the cost switch in docs/DEPLOY.md).

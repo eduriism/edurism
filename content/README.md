@@ -24,8 +24,13 @@ Every step is incremental (cached work is skipped). To add a topic area or level
 `pipeline/v3/common.py`, then run the steps again. To regenerate one concept's questions:
 `python -m pipeline.v3.generate_bank --force --ids <concept id>`.
 
----
+## Files
 
-# Content
+| Path | What |
+|---|---|
+| `graph.json`, `bank/` | v3: what the app reads |
+| `content.json`, `schema.json` | the v2 pack and its JSON Schema: engine benchmark and parity tests |
+| `sources/` | pipeline inputs: the expert graph extract, curated questions, translations, audit log (see `sources/README.md`) |
+| `SOURCES.md` | credits for the expert graph and every question source, with licences |
 
-The shared data contract (map, questions, entries, repairs as JSON). The format is defined in docs/DECISIONS.md under "Data contract". Do not change it without team agreement.
+Do not change the format without team agreement; update `docs/DECISIONS.md` in the same PR.

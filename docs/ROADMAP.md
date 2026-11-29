@@ -1,22 +1,6 @@
-# Edurism: product roadmap
+# Edurism: roadmap
 
-## Now: hackathon MVP (deadline Sun 29 Nov, 06:00)
-
-| When | Milestone | Done when |
-|---|---|---|
-| **Now → 12:30** | Setup | Repo cloned by everyone; `content/` format agreed; AWS + OpenRouter keys working locally; `frontend` starts and `backend` `/health` answers |
-| **Sat 15:00** | **End-to-end with dummy data** | Onboarding → entry → questions → reflection → result → repair → retry all click through |
-| **Sat 18:00** | **Core done** | Real map (~20 concepts); ~60 questions in DE/EN/TR/ES; TS engine matches Python on the parity test; both outcomes work |
-| **Sat 20:00** | **User testing** | 5–8 people tested (international students plus a tutor); quotes in `docs/TESTING.md` |
-| **Sat 23:00** | **All Reply levels + cloud** | `/translate` live with cache; LLM baseline numbers in; teacher view; deployed on AWS |
-| **Sun 01:00** | **Extras** (only if everything above is done) | Live map generation from syllabus text; RTL polish |
-| **Sun 03:00** | **Code freeze** | `main` deployed and tagged `v0.1-hackatum` |
-| **Sun 03:30** | **Backup video** | Both outcomes recorded |
-| **Sun 04:00–05:15** | **Pitch rehearsal** | Both 3-minute pitches, 3 runs each with a timer |
-| **Sun 05:30** | **Submit** | Submitted before 06:00, with a buffer |
-
-**If behind, cut in this order:** live map generation → on-demand translation (keep the prepared languages) → teacher view polish → RTL.
-**Never cut:** both outcomes, the retry, user testing, rehearsal.
+**Where we are:** a working prototype, built at hackaTUM 2026. It has the diagnosis engine (in the browser, no AI call during a diagnosis), an open-ended start with intake, a merged concept graph with a checked question bank, on-demand translation, a simulated teacher view and a benchmark against an LLM diagnoser. What is built and what is not: the root [`README.md`](../README.md).
 
 ---
 

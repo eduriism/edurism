@@ -1,9 +1,9 @@
-"""LLM baseline (BUILD_PLAN A7): an LLM acting as the diagnoser, on the engine's simulated learners.
+"""LLM baseline: an LLM acting as the diagnoser, on the engine's simulated learners.
 
     python -m benchmark.llm_baseline --n 20 --seed 1 --model-id eu.anthropic.claude-haiku-5-5 \\
         --region eu-west-1 --profile edurism --concurrency 2
 
-Fairness rules (docs/BUILD_PLAN.md A7: report the numbers as they come out, never tune the
+Fairness rules (report the numbers as they come out, never tune the
 prompt to lose):
 
 * Same learners: ``benchmark.benchmark.sample_learners`` (identical draws to the engine
