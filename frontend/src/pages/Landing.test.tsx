@@ -13,8 +13,8 @@ describe('Landing', () => {
         </MemoryRouter>
       </I18nProvider>,
     );
-    expect(screen.getByText('Find where learning broke.')).toBeInTheDocument();
-    expect(screen.queryByText('Finde, wo das Lernen hakt.')).not.toBeInTheDocument();
+    expect(screen.getByText('Wrong answer.')).toBeInTheDocument();
+    expect(screen.queryByText('Falsche Antwort.')).not.toBeInTheDocument();
     expect(screen.getAllByText('Your next step').length).toBeGreaterThan(0);
     expect(container.querySelector('[lang="en"][dir="ltr"]')).not.toBeNull();
   });

@@ -83,7 +83,7 @@ def page() -> str:
 <body>
   <div class="copy">
     <div class="lockup"><svg viewBox="0 0 64 64" aria-hidden="true">{mark}</svg><span class="name">Edurism</span></div>
-    <p class="tagline">Find where learning broke.<br><em>Grow from there.</em></p>
+    <p class="tagline">Wrong answer.<br><em>Right questions.</em></p>
     <p class="sub">A few questions find the gap, and whether the problem is the topic or the language. The learner solves every step.</p>
   </div>
   <svg class="map" viewBox="0 0 600 810" aria-hidden="true">{concept_map(fg, text, muted, accent, bg, chip)}</svg>

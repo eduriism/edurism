@@ -39,14 +39,14 @@ describe('App shell', () => {
     const logo = screen.getByRole('link', { name: 'Edurism' });
     logo.focus();
     fireEvent.click(logo);
-    await screen.findByRole('heading', { level: 1, name: /Find where learning broke/ });
+    await screen.findByRole('heading', { level: 1, name: /Wrong answer\./ });
     expect(document.activeElement).toBe(main);
   });
 
   it('renders the landing page at / with one way in', async () => {
     renderAt('/');
     expect(
-      await screen.findByRole('heading', { level: 1, name: /Find where learning broke/ }),
+      await screen.findByRole('heading', { level: 1, name: /Wrong answer\./ }),
     ).toBeInTheDocument();
     expect(screen.getByRole('link', { name: 'Start' })).toHaveAttribute('href', '/start');
   });

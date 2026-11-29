@@ -3,7 +3,7 @@
 **Logo:** the Sprout. A seedling growing from the found node: find where learning broke, grow from there.
 The primary logo is `logos/sprout-reversed.svg` (navy tile). `sprout-light.svg` and `sprout-mono.svg` are for light grounds and one-colour use.
 
-**Tagline:** Find where learning broke. Grow from there.
+**Tagline:** Wrong answer. Right questions.
 
 **Wordmark:** Lexend 600, "Edurism".
 
