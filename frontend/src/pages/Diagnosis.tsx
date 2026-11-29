@@ -1,9 +1,12 @@
-import { useEffect, useId, useLayoutEffect, useState, type ReactNode } from 'react';
+import { useEffect, useId, useLayoutEffect, useState } from 'react';
 import { Navigate, useNavigate } from 'react-router';
 import { AnswerInput } from '../components/AnswerInput';
+import { FlowPage } from '../components/FlowPage';
+import { FlowError, FlowLoading } from '../components/FlowStates';
 import { MathText } from '../components/MathText';
 import { ProgressDots } from '../components/ProgressDots';
 import { SourceCredit } from '../components/SourceCredit';
+import { TrailLoader } from '../components/TrailLoader';
 import { shown, withStatus } from '../content/machine';
 import { useContent } from '../content/ContentProvider';
 import { textFor } from '../api/prefetch';
@@ -65,45 +68,41 @@ export function Diagnosis() {
       });
   }, [finished, navigate, state.diagnosis?.outcome]);
 
-  const wrap = (node: ReactNode) => <div className="flow">{node}</div>;
-  if (content.status === 'loading') return wrap(<p role="status">{t('content.loading')}</p>);
-  if (content.status === 'error') return wrap(<p role="alert">{t('content.error')}</p>);
+  if (content.status === 'loading') return <FlowLoading stage={2} text={t('content.loading')} />;
+  if (content.status === 'error') return <FlowError stage={2} message={t('content.error')} />;
   if (state.entryId === null) return <Navigate to="/start" replace />;
   if (finished || currentAsk === null)
-    return wrap(
-      <p role="status" className="lead">
-        {t('diagnosis.finishing')}
-      </p>,
-    );
+    return <FlowLoading stage={2} text={t('diagnosis.finishing')} />;
   if (waiting) {
     return (
-      <section aria-labelledby={`${ids}-wait`} className="flow">
-        <h1 id={`${ids}-wait`} className="page-title">
-          {t('diagnosis.title')}
-        </h1>
-        <div className="flex flex-col gap-2">
-          <p role="status" className="lead text-navy">
-            {t('diagnosis.preparing')}
-          </p>
-          <p className="text-base text-slate">
-            {t('diagnosis.preparingCount', { done: preparing.done, total: preparing.total })}
-          </p>
-        </div>
-        <button
-          type="button"
-          onClick={() => {
-            setSkipped(true);
-          }}
-          className="btn-secondary self-start"
-        >
-          {t('diagnosis.startNow')}
-        </button>
-      </section>
+      <FlowPage
+        stage={2}
+        compact
+        titleId={`${ids}-wait`}
+        title={t('diagnosis.title')}
+        band={
+          <>
+            <TrailLoader tone="navy" text={t('diagnosis.preparing')} />
+            <p className="text-base text-navy-tint">
+              {t('diagnosis.preparingCount', { done: preparing.done, total: preparing.total })}
+            </p>
+            <button
+              type="button"
+              onClick={() => {
+                setSkipped(true);
+              }}
+              className="btn-on-navy self-start"
+            >
+              {t('diagnosis.startNow')}
+            </button>
+          </>
+        }
+      />
     );
   }
 
   const question = content.index.questions.get(currentAsk.questionId);
-  if (!question) return wrap(<p role="alert">{t('content.error')}</p>);
+  if (!question) return <FlowError stage={2} message={t('content.error')} />;
 
   const thinkLang = state.thinkLang ?? state.classLang;
   const askLang = currentAsk.lang === 'think' ? thinkLang : state.classLang;
@@ -137,29 +136,37 @@ export function Diagnosis() {
   }
 
   return (
-    <section aria-labelledby={`${ids}-q`} className="flow">
-      <header className="flex flex-col gap-5">
-        <div className="flex flex-col gap-1">
-          <h1 className="text-step-1 font-semibold text-navy">{t('diagnosis.title')}</h1>
-          <p className="text-base text-slate">{t('diagnosis.intro')}</p>
-        </div>
+    <FlowPage
+      stage={2}
+      compact
+      labelledBy={`${ids}-q`}
+      title={t('diagnosis.title')}
+      lead={t('diagnosis.intro')}
+      band={
         <ProgressDots
+          tone="navy"
           answered={state.answers.length}
           max={MAX_QUESTIONS}
           label={t('diagnosis.progress', { n })}
         />
-      </header>
-
-      <article key={askKey} className="step-enter flex flex-col gap-6">
+      }
+    >
+      <article
+        key={askKey}
+        className="card step-enter relative flex flex-col gap-6 overflow-hidden"
+      >
+        {languageCheck ? (
+          <span aria-hidden="true" className="absolute inset-x-0 top-0 h-1 rounded-full bg-coral" />
+        ) : null}
         {text ? (
           <div className="flex flex-col gap-3">
             <p className="flex flex-wrap items-center gap-2 text-sm font-medium">
               {languageCheck ? (
-                <span className="rounded-full bg-coral/15 px-3 py-1 text-coral-ink">
+                <span className="chip bg-coral/15 text-coral-ink">
                   {t('diagnosis.sameInYours', { language: languageName(text.lang, uiLang) })}
                 </span>
               ) : (
-                <span className="rounded-full bg-mist px-3 py-1 text-navy">
+                <span className="chip bg-mist text-navy">
                   {t('diagnosis.inLanguage', { language: languageName(text.lang, uiLang) })}
                 </span>
               )}
@@ -192,17 +199,19 @@ export function Diagnosis() {
             submit(raw);
           }}
         />
-        <button
-          type="button"
-          onClick={() => {
-            session.answer(ask, '', false);
-          }}
-          className="btn-quiet -mt-4 self-start"
-        >
-          {t('diagnosis.dontKnow')}
-        </button>
+        <div className="-mt-2 border-t border-mist pt-4">
+          <button
+            type="button"
+            onClick={() => {
+              session.answer(ask, '', false);
+            }}
+            className="btn-secondary min-h-11"
+          >
+            {t('diagnosis.dontKnow')}
+          </button>
+        </div>
       </article>
-    </section>
+    </FlowPage>
   );
 }
 
