@@ -16,6 +16,12 @@ const STATIC_SOURCES: SourceRecord[] = [
 ];
 
 /**
+ * Our own registry record (`edurism`: questions written for Edurism) is not an external source,
+ * so the credits list only the external works we build on and their licences.
+ */
+const OWN_SOURCE_IDS: ReadonlySet<string> = new Set(['edurism']);
+
+/**
  * Sources and licences: every attribution notice, in one place (linked from the footer and
  * from each question's "Source" note), so the learning screens stay free of licence text.
  * Notices are legal text and stay in English.
@@ -24,7 +30,9 @@ export default function Credits() {
   const { t } = useI18n();
   const graph = useGraph();
   const ids = useId();
-  const sources = graph.status === 'ready' ? graph.index.graph.sources : STATIC_SOURCES;
+  const sources = (graph.status === 'ready' ? graph.index.graph.sources : STATIC_SOURCES).filter(
+    (s) => !OWN_SOURCE_IDS.has(s.id),
+  );
   return (
     <div className="flow step-enter">
       <header className="flex flex-col gap-3">
