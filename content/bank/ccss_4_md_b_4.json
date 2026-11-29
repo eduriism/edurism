@@ -183,35 +183,6 @@
       "source_id": "edurism",
       "origin": "generated",
       "review": "auto"
-    },
-    {
-      "id": "ccss_4_md_b_4__g7",
-      "concept": "ccss_4_md_b_4",
-      "text": {
-        "en": "A jar holds 1 litres of juice. Sam pours out 1/8 litres and then 1/4 litres. How many litres are left in the jar?",
-        "tr": "Bir sürahide 1 litre meyve suyu var. Sam 1/8 litre döküyor, sonra 1/4 litre daha döküyor. Sürahide kaç litre kalır?",
-        "es": "Un tarro contiene 1 litros de zumo. Sam vierte 1/8 litros y después 1/4 litros. ¿Cuántos litros quedan en el tarro?"
-      },
-      "answer": "0.625",
-      "answer_type": "decimal",
-      "key_terms": [
-        {
-          "id": "litres",
-          "text": {
-            "en": "litres",
-            "tr": "litre",
-            "es": "litros"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
     }
   ]
 }

@@ -198,38 +198,6 @@
       "source_id": "edurism",
       "origin": "generated",
       "review": "auto"
-    },
-    {
-      "id": "uni_probability_statistics__discrete_random_variables__g7",
-      "concept": "uni_probability_statistics__discrete_random_variables",
-      "text": {
-        "en": "A discrete random variable X takes values 0, 1, 2 with P(X = 0) = 0.25, P(X = 1) = 0.5. What is P(X = 2)?",
-        "tr": "Kesikli bir X rastgele değişkeni 0, 1, 2 değerlerini alıyor; P(X = 0) = 0,25 ve P(X = 1) = 0,5. P(X = 2) kaçtır?",
-        "es": "Una variable aleatoria discreta X toma los valores 0, 1, 2 con P(X = 0) = 0,25 y P(X = 1) = 0,5. ¿Cuál es P(X = 2)?",
-        "de": "Eine diskrete Zufallsvariable X nimmt die Werte 0, 1, 2 an mit P(X = 0) = 0,25 und P(X = 1) = 0,5. Was ist P(X = 2)?"
-      },
-      "answer": "0.25",
-      "answer_type": "decimal",
-      "key_terms": [
-        {
-          "id": "discrete",
-          "text": {
-            "en": "discrete",
-            "tr": "Kesikli",
-            "es": "discreta",
-            "de": "diskrete"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "tr": "machine",
-        "es": "machine",
-        "de": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
     }
   ]
 }

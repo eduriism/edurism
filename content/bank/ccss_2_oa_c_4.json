@@ -145,47 +145,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_2_oa_c_4__g5",
-      "concept": "ccss_2_oa_c_4",
-      "text": {
-        "en": "A garden has 3 columns of flower pots with 4 pots in each column. How many flower pots are there in total?",
-        "de": "Ein Garten hat 3 Spalten mit Blumentöpfen, mit je 4 Töpfen in jeder Spalte. Wie viele Blumentöpfe gibt es insgesamt?",
-        "tr": "Bir bahçede 3 sütun çiçek saksısı var ve her sütunda 4 saksı var. Toplamda kaç çiçek saksısı vardır?",
-        "es": "Un jardín tiene 3 columnas de macetas con 4 macetas en cada columna. ¿Cuántas macetas hay en total?"
-      },
-      "answer": "12",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "column",
-          "text": {
-            "en": "columns",
-            "de": "Spalten",
-            "tr": "sütunlar",
-            "es": "columnas"
-          }
-        },
-        {
-          "id": "pot",
-          "text": {
-            "en": "pots",
-            "de": "Töpfe",
-            "tr": "saksı",
-            "es": "macetas"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_2_oa_c_4__g6",
       "concept": "ccss_2_oa_c_4",
       "text": {
@@ -236,38 +195,6 @@
             "de": "Regalen",
             "tr": "raflar",
             "es": "estantes"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_2_oa_c_4__g8",
-      "concept": "ccss_2_oa_c_4",
-      "text": {
-        "en": "There are 3 rows of apples. Each row has 4 apples. How many apples are there in total?",
-        "de": "Es gibt 3 Reihen mit Äpfeln. Jede Reihe hat 4 Äpfel. Wie viele Äpfel gibt es insgesamt?",
-        "tr": "3 sıra elma var. Her sırada 4 elma var. Toplamda kaç elma vardır?",
-        "es": "Hay 3 filas de manzanas. Cada fila tiene 4 manzanas. ¿Cuántas manzanas hay en total?"
-      },
-      "answer": "12",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "row",
-          "text": {
-            "en": "rows",
-            "de": "Reihen",
-            "tr": "sıra",
-            "es": "filas"
           }
         }
       ],

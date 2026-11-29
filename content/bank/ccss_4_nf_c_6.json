@@ -168,38 +168,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_4_nf_c_6__g6",
-      "concept": "ccss_4_nf_c_6",
-      "text": {
-        "en": "Write $\\frac{3}{10}$ as a decimal.",
-        "de": "Schreibe $\\frac{3}{10}$ als Dezimalzahl.",
-        "tr": "$\\frac{3}{10}$ ifadesini ondalık sayı olarak yazın.",
-        "es": "Escribe $\\frac{3}{10}$ como un decimal."
-      },
-      "answer": "0.3",
-      "answer_type": "decimal",
-      "key_terms": [
-        {
-          "id": "decimal",
-          "text": {
-            "en": "decimal",
-            "de": "Dezimalzahl",
-            "tr": "ondalık sayı",
-            "es": "decimal"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_4_nf_c_6__g7",
       "concept": "ccss_4_nf_c_6",
       "text": {
@@ -209,38 +177,6 @@
         "es": "Escribe la fracción $\\frac{7}{100}$ como un decimal."
       },
       "answer": "0.07",
-      "answer_type": "decimal",
-      "key_terms": [
-        {
-          "id": "decimal",
-          "text": {
-            "en": "decimal",
-            "de": "Dezimalzahl",
-            "tr": "ondalık sayı",
-            "es": "decimal"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_4_nf_c_6__g8",
-      "concept": "ccss_4_nf_c_6",
-      "text": {
-        "en": "Write the fraction $\\frac{62}{100}$ as a decimal.",
-        "de": "Schreibe den Bruch $\\frac{62}{100}$ als Dezimalzahl.",
-        "tr": "$\\frac{62}{100}$ kesrini ondalık sayı olarak yazın.",
-        "es": "Escribe la fracción $\\frac{62}{100}$ como un decimal."
-      },
-      "answer": "0.62",
       "answer_type": "decimal",
       "key_terms": [
         {

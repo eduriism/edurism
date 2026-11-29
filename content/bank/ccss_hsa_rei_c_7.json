@@ -172,47 +172,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_hsa_rei_c_7__g5",
-      "concept": "ccss_hsa_rei_c_7",
-      "text": {
-        "en": "The line $y = x + 6$ meets the parabola $y = x^{2}$. Find the product of the two $x$-values where they meet.",
-        "de": "Die Gerade $y = x + 6$ trifft die Parabel $y = x^{2}$. Finde das Produkt der beiden $x$-Werte, an denen sie sich treffen.",
-        "tr": "$y = x + 6$ doğrusu $y = x^{2}$ parabolünü keser. Kesiştikleri noktaların iki $x$ değerinin çarpımını bulun.",
-        "es": "La recta $y = x + 6$ corta a la parábola $y = x^{2}$. Calcula el producto de los dos valores de $x$ en los que se encuentran."
-      },
-      "answer": "-6",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "parabola",
-          "text": {
-            "en": "parabola",
-            "de": "Parabel",
-            "tr": "parabolünü",
-            "es": "parábola"
-          }
-        },
-        {
-          "id": "product",
-          "text": {
-            "en": "product",
-            "de": "Produkt",
-            "tr": "çarpımını",
-            "es": "producto"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_hsa_rei_c_7__g6",
       "concept": "ccss_hsa_rei_c_7",
       "text": {
@@ -240,47 +199,6 @@
             "de": "positiven",
             "tr": "pozitif",
             "es": "positivo"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_hsa_rei_c_7__g7",
-      "concept": "ccss_hsa_rei_c_7",
-      "text": {
-        "en": "A straight line $x + y = 4$ meets the circle $x^{2} + y^{2} = 10$. Find the sum of the two $y$-values where they meet.",
-        "de": "Eine Gerade $x + y = 4$ trifft den Kreis $x^{2} + y^{2} = 10$. Finde die Summe der beiden $y$-Werte, an denen sie sich treffen.",
-        "tr": "Düz bir $x + y = 4$ doğrusu $x^{2} + y^{2} = 10$ çemberini keser. Kesiştikleri noktaların iki $y$ değerinin toplamını bulun.",
-        "es": "Una recta $x + y = 4$ corta a la circunferencia $x^{2} + y^{2} = 10$. Calcula la suma de los dos valores de $y$ en los que se encuentran."
-      },
-      "answer": "4",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "sum",
-          "text": {
-            "en": "sum",
-            "de": "Summe",
-            "tr": "toplamını",
-            "es": "suma"
-          }
-        },
-        {
-          "id": "circle",
-          "text": {
-            "en": "circle",
-            "de": "Kreis",
-            "tr": "çemberini",
-            "es": "circunferencia"
           }
         }
       ],

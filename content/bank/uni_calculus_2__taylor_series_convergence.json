@@ -81,38 +81,6 @@
       "review": "auto"
     },
     {
-      "id": "uni_calculus_2__taylor_series_convergence__g3",
-      "concept": "uni_calculus_2__taylor_series_convergence",
-      "text": {
-        "en": "Using the ratio test, find $\\lim_{n \\to \\infty} \\left|\\frac{a_{n+1}}{a_n}\\right|$ for $a_n = \\frac{2^n}{n!}$. Give your answer as a number.",
-        "de": "Berechne mit dem Quotientenkriterium $\\lim_{n \\to \\infty} \\left|\\frac{a_{n+1}}{a_n}\\right|$ für $a_n = \\frac{2^n}{n!}$. Gib deine Antwort als Zahl an.",
-        "tr": "Oran testini kullanarak, $a_n = \\frac{2^n}{n!}$ için $\\lim_{n \\to \\infty} \\left|\\frac{a_{n+1}}{a_n}\\right|$ değerini bulun. Cevabınızı bir sayı olarak verin.",
-        "es": "Usando el criterio del cociente, halla $\\lim_{n \\to \\infty} \\left|\\frac{a_{n+1}}{a_n}\\right|$ para $a_n = \\frac{2^n}{n!}$. Da tu respuesta como un número."
-      },
-      "answer": "0",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "ratio_test",
-          "text": {
-            "en": "ratio test",
-            "de": "Quotientenkriterium",
-            "tr": "Oran testini",
-            "es": "criterio del cociente"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "uni_calculus_2__taylor_series_convergence__g4",
       "concept": "uni_calculus_2__taylor_series_convergence",
       "text": {
@@ -154,33 +122,33 @@
       "review": "auto"
     },
     {
-      "id": "uni_calculus_2__taylor_series_convergence__g5",
+      "id": "uni_calculus_2__taylor_polynomials__g1",
       "concept": "uni_calculus_2__taylor_series_convergence",
       "text": {
-        "en": "Let $f(x) = \\frac{1}{1 - 2x}$. Find the coefficient of $x^3$ in the Taylor series of $f$ centred at 0.",
-        "de": "Sei $f(x) = \\frac{1}{1 - 2x}$. Bestimme den Koeffizienten von $x^3$ in der Taylorreihe von $f$ um 0.",
-        "tr": "$f(x) = \\frac{1}{1 - 2x}$ olsun. $f$ fonksiyonunun 0 merkezli Taylor serisinde $x^3$ teriminin katsayısını bulun.",
-        "es": "Sea $f(x) = \\frac{1}{1 - 2x}$. Halla el coeficiente de $x^3$ en la serie de Taylor de $f$ centrada en 0."
+        "en": "Let $f(x) = \\ln(1 + x)$. Using the Taylor polynomial of $f$ about $0$ of degree 2, approximate $f(1/5)$.",
+        "de": "Sei $f(x) = \\ln(1 + x)$. Bestimme mit dem Taylorpolynom von $f$ um $0$ vom Grad 2 einen Näherungswert für $f(1/5)$.",
+        "tr": "$f(x) = \\ln(1 + x)$ olsun. $0$ noktasında $f$ fonksiyonunun 2. dereceden Taylor polinomunu kullanarak $f(1/5)$ değerini yaklaşık olarak hesaplayın.",
+        "es": "Sea $f(x) = \\ln(1 + x)$. Usando el polinomio de Taylor de $f$ alrededor de $0$ de grado 2, aproxima $f(1/5)$."
       },
-      "answer": "8",
-      "answer_type": "integer",
+      "answer": "0.18",
+      "answer_type": "decimal",
       "key_terms": [
         {
-          "id": "coefficient",
+          "id": "approximate",
           "text": {
-            "en": "coefficient",
-            "de": "Koeffizienten",
-            "tr": "katsayısını",
-            "es": "coeficiente"
+            "en": "approximate",
+            "de": "Näherungswert",
+            "tr": "yaklaşık olarak hesaplayın",
+            "es": "aproxima"
           }
         },
         {
-          "id": "taylor_series",
+          "id": "degree",
           "text": {
-            "en": "Taylor series",
-            "de": "Taylorreihe",
-            "tr": "Taylor serisinde",
-            "es": "serie de Taylor"
+            "en": "degree",
+            "de": "Grad",
+            "tr": "dereceden",
+            "es": "grado"
           }
         }
       ],
@@ -195,33 +163,24 @@
       "review": "auto"
     },
     {
-      "id": "uni_calculus_2__taylor_series_convergence__g6",
+      "id": "uni_calculus_2__taylor_polynomials__g2",
       "concept": "uni_calculus_2__taylor_series_convergence",
       "text": {
-        "en": "Find the radius of convergence of the power series $\\sum_{n=0}^{\\infty} \\frac{x^n}{5^n}$. Give your answer as a number.",
-        "de": "Bestimme den Konvergenzradius der Potenzreihe $\\sum_{n=0}^{\\infty} \\frac{x^n}{5^n}$. Gib deine Antwort als Zahl an.",
-        "tr": "$\\sum_{n=0}^{\\infty} \\frac{x^n}{5^n}$ kuvvet serisinin yakınsama yarıçapını bulun. Cevabınızı bir sayı olarak verin.",
-        "es": "Halla el radio de convergencia de la serie de potencias $\\sum_{n=0}^{\\infty} \\frac{x^n}{5^n}$. Da tu respuesta como un número."
+        "en": "Let $f(x) = \\sin(x)$. The Taylor polynomial of $f$ about $0$ of degree 3 is $P(x)$. What is $P(1)$? Give the answer as a fraction.",
+        "de": "Sei $f(x) = \\sin(x)$. Das Taylor-Polynom von $f$ um $0$ vom Grad 3 ist $P(x)$. Was ist $P(1)$? Gib die Antwort als Bruch an.",
+        "tr": "$f(x) = \\sin(x)$ olsun. $f$ fonksiyonunun $0$ noktasındaki 3. dereceden Taylor polinomu $P(x)$ ise, $P(1)$ nedir? Cevabı kesir olarak verin.",
+        "es": "Sea $f(x) = \\sin(x)$. El polinomio de Taylor de $f$ alrededor de $0$ de grado 3 es $P(x)$. ¿Cuánto vale $P(1)$? Da la respuesta como fracción."
       },
-      "answer": "5",
-      "answer_type": "integer",
+      "answer": "5/6",
+      "answer_type": "fraction",
       "key_terms": [
         {
-          "id": "radius_of_convergence",
+          "id": "polynomial",
           "text": {
-            "en": "radius",
-            "de": "Konvergenzradius",
-            "tr": "yarıçap",
-            "es": "radio"
-          }
-        },
-        {
-          "id": "power_series",
-          "text": {
-            "en": "power series",
-            "de": "Potenzreihe",
-            "tr": "kuvvet serisi",
-            "es": "serie de potencias"
+            "en": "polynomial",
+            "de": "Polynom",
+            "tr": "polinomu",
+            "es": "polinomio"
           }
         }
       ],
@@ -236,74 +195,33 @@
       "review": "auto"
     },
     {
-      "id": "uni_calculus_2__taylor_series_convergence__g7",
+      "id": "uni_calculus_2__taylor_polynomials__g3",
       "concept": "uni_calculus_2__taylor_series_convergence",
       "text": {
-        "en": "Let $f(x) = \\frac{1}{1 - 3x}$. Find the coefficient of $x^3$ in the Taylor series of $f$ centred at 0.",
-        "de": "Sei $f(x) = \\frac{1}{1 - 3x}$. Bestimme den Koeffizienten von $x^3$ in der Taylorreihe von $f$ um 0.",
-        "tr": "$f(x) = \\frac{1}{1 - 3x}$ olsun. $f$ fonksiyonunun 0 merkezli Taylor serisinde $x^3$ teriminin katsayısını bulun.",
-        "es": "Sea $f(x) = \\frac{1}{1 - 3x}$. Halla el coeficiente de $x^3$ en la serie de Taylor de $f$ centrada en 0."
+        "en": "Let $f(x) = x^{3}$. Find the Taylor polynomial of $f$ about $x = 2$ of degree 3, and evaluate it at $x = 3$. Give the value.",
+        "de": "Sei $f(x) = x^{3}$. Bestimme das Taylorpolynom von $f$ um $x = 2$ vom Grad 3 und werte es an der Stelle $x = 3$ aus. Gib den Wert an.",
+        "tr": "$f(x) = x^{3}$ olsun. $f$ fonksiyonunun $x = 2$ noktasındaki 3. dereceden Taylor polinomunu bulun ve $x = 3$ için değerini hesaplayın. Değeri verin.",
+        "es": "Sea $f(x) = x^{3}$. Halla el polinomio de Taylor de $f$ alrededor de $x = 2$ de grado 3, y evalúalo en $x = 3$. Da el valor."
       },
       "answer": "27",
       "answer_type": "integer",
       "key_terms": [
         {
-          "id": "coefficient",
+          "id": "polynomial",
           "text": {
-            "en": "coefficient",
-            "de": "Koeffizienten",
-            "tr": "katsayısını",
-            "es": "coeficiente"
+            "en": "polynomial",
+            "de": "Taylorpolynom",
+            "tr": "polinomunu",
+            "es": "polinomio"
           }
         },
         {
-          "id": "taylor_series",
+          "id": "evaluate",
           "text": {
-            "en": "Taylor series",
-            "de": "Taylorreihe",
-            "tr": "Taylor serisinde",
-            "es": "serie de Taylor"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "uni_calculus_2__taylor_series_convergence__g8",
-      "concept": "uni_calculus_2__taylor_series_convergence",
-      "text": {
-        "en": "Find the radius of convergence of the power series $\\sum_{n=0}^{\\infty} \\frac{x^n}{2^n}$. Give your answer as a number.",
-        "de": "Bestimme den Konvergenzradius der Potenzreihe $\\sum_{n=0}^{\\infty} \\frac{x^n}{2^n}$. Gib deine Antwort als Zahl an.",
-        "tr": "$\\sum_{n=0}^{\\infty} \\frac{x^n}{2^n}$ kuvvet serisinin yakınsama yarıçapını bulun. Cevabınızı bir sayı olarak verin.",
-        "es": "Halla el radio de convergencia de la serie de potencias $\\sum_{n=0}^{\\infty} \\frac{x^n}{2^n}$. Da tu respuesta como un número."
-      },
-      "answer": "2",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "radius_of_convergence",
-          "text": {
-            "en": "radius",
-            "de": "Konvergenzradius",
-            "tr": "yakınsama yarıçapını",
-            "es": "radio"
-          }
-        },
-        {
-          "id": "power_series",
-          "text": {
-            "en": "power series",
-            "de": "Potenzreihe",
-            "tr": "kuvvet serisinin",
-            "es": "serie de potencias"
+            "en": "evaluate",
+            "de": "werte",
+            "tr": "değerini hesaplayın",
+            "es": "evalúalo"
           }
         }
       ],

@@ -128,28 +128,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_1_nbt_c_6__g6",
-      "concept": "ccss_1_nbt_c_6",
-      "text": {
-        "en": "What is 60 minus 20?",
-        "de": "Was ist 60 minus 20?",
-        "tr": "60 eksi 20 kaçtır?",
-        "es": "¿Cuánto es 60 menos 20?"
-      },
-      "answer": "40",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_1_nbt_c_6__g7",
       "concept": "ccss_1_nbt_c_6",
       "text": {
@@ -159,28 +137,6 @@
         "es": "Sam tiene 80 pegatinas. Él le da 60 pegatinas a un amigo. ¿Cuántas pegatinas tiene Sam ahora?"
       },
       "answer": "20",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_1_nbt_c_6__g8",
-      "concept": "ccss_1_nbt_c_6",
-      "text": {
-        "en": "Sam has 40 stickers. He gives 10 stickers to a friend. How many stickers does Sam have now?",
-        "de": "Sam hat 40 Sticker. Er gibt einem Freund 10 Sticker. Wie viele Sticker hat Sam jetzt?",
-        "tr": "Sam'in 40 çıkartması var. Arkadaşına 10 çıkartma veriyor. Sam'in şimdi kaç çıkartması var?",
-        "es": "Sam tiene 40 pegatinas. Él le da 10 pegatinas a un amigo. ¿Cuántas pegatinas tiene Sam ahora?"
-      },
-      "answer": "30",
       "answer_type": "integer",
       "key_terms": [],
       "translation_status": {

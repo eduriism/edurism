@@ -5,6 +5,8 @@ import { useContent } from '../content/ContentProvider';
 import { localized } from '../content/load';
 import { useI18n } from '../i18n/useT';
 import { useSession } from '../state/session';
+import { FlowPage } from '../components/FlowPage';
+import { FlowError, FlowLoading } from '../components/FlowStates';
 import { NoNextStep } from '../components/NoNextStep';
 import {
   BTN_PRIMARY,
@@ -23,18 +25,8 @@ export function Words() {
   const { state } = useSession();
   const ids = useId();
 
-  if (content.status === 'loading')
-    return (
-      <div className="flow">
-        <p role="status">{t('content.loading')}</p>
-      </div>
-    );
-  if (content.status === 'error')
-    return (
-      <div className="flow">
-        <p role="alert">{t('content.error')}</p>
-      </div>
-    );
+  if (content.status === 'loading') return <FlowLoading stage={3} text={t('content.loading')} />;
+  if (content.status === 'error') return <FlowError stage={3} message={t('content.error')} />;
 
   const d = state.diagnosis;
   if (d === null || d.outcome === 'unknown') return <NoNextStep diagnosis={d} />;
@@ -52,16 +44,12 @@ export function Words() {
   );
 
   return (
-    <section aria-labelledby={`${ids}-title`} className="flow step-enter">
-      <header className="flex flex-col gap-2">
-        <h1 id={`${ids}-title`} className="page-title">
-          {t('words.title')}
-        </h1>
-        {terms.length > 0 ? (
-          <p className="lead">{t('words.intro', { language: classLangName })}</p>
-        ) : null}
-      </header>
-
+    <FlowPage
+      stage={3}
+      titleId={`${ids}-title`}
+      title={t('words.title')}
+      lead={terms.length > 0 ? t('words.intro', { language: classLangName }) : undefined}
+    >
       {terms.length > 0 ? (
         <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
           {terms.map((kt) => {
@@ -94,7 +82,7 @@ export function Words() {
           })}
         </ul>
       ) : (
-        <p className="text-base text-navy">{t('words.none')}</p>
+        <p className="card text-base text-navy">{t('words.none')}</p>
       )}
 
       <div className="flex flex-wrap items-center gap-4">
@@ -105,7 +93,7 @@ export function Words() {
         ) : null}
         {retryLink}
       </div>
-    </section>
+    </FlowPage>
   );
 }
 

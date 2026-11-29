@@ -177,47 +177,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_hsg_srt_a_2__g6",
-      "concept": "ccss_hsg_srt_a_2",
-      "text": {
-        "en": "A triangle has sides 3 cm, 4 cm and 5 cm. A similar triangle is made by dilating it with scale factor 2. What is the length in centimetres of the new side that corresponds to the 3 cm side?",
-        "de": "Ein Dreieck hat die Seiten 3 cm, 4 cm und 5 cm. Ein ähnliches Dreieck entsteht, indem man es mit dem Streckungsfaktor 2 streckt. Wie lang in Zentimetern ist die neue Seite, die der 3-cm-Seite entspricht?",
-        "tr": "Bir üçgenin kenarları 3 cm, 4 cm ve 5 cm'dir. Bu üçgen, ölçek faktörü 2 olan bir genişletme ile çizilerek benzer bir üçgen oluşturuluyor. 3 cm'lik kenara karşılık gelen yeni kenarın uzunluğu kaç santimetredir?",
-        "es": "Un triángulo tiene lados de 3 cm, 4 cm y 5 cm. Se forma un triángulo semejante dilatándolo con factor de escala 2. ¿Cuál es la longitud en centímetros del nuevo lado que corresponde al lado de 3 cm?"
-      },
-      "answer": "6",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "scale_factor",
-          "text": {
-            "en": "scale factor",
-            "de": "Streckungsfaktor",
-            "tr": "ölçek faktörü",
-            "es": "factor de escala"
-          }
-        },
-        {
-          "id": "similar",
-          "text": {
-            "en": "similar",
-            "de": "ähnliches",
-            "tr": "benzer",
-            "es": "semejante"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_hsg_srt_a_2__g7",
       "concept": "ccss_hsg_srt_a_2",
       "text": {
@@ -227,38 +186,6 @@
         "es": "El triángulo P tiene lados de 5 cm y 6 cm. El triángulo Q es semejante a P con cada lado multiplicado por 5. ¿Cuál es la longitud en centímetros del lado de Q que se corresponde con el lado de 6 cm de P?"
       },
       "answer": "30",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "corresponding",
-          "text": {
-            "en": "matches",
-            "de": "entspricht",
-            "tr": "karşılık gelen",
-            "es": "corresponde"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_hsg_srt_a_2__g8",
-      "concept": "ccss_hsg_srt_a_2",
-      "text": {
-        "en": "Triangle P has sides 4 cm and 9 cm. Triangle Q is similar to P with each side multiplied by 2. What is the length in centimetres of the side of Q that matches the 9 cm side of P?",
-        "de": "Dreieck P hat die Seiten 4 cm und 9 cm. Dreieck Q ist ähnlich zu P, wobei jede Seite mit 2 multipliziert wird. Wie lang in Zentimetern ist die Seite von Q, die der 9-cm-Seite von P entspricht?",
-        "tr": "P üçgeninin kenarları 4 cm ve 9 cm'dir. Q üçgeni, P'ye benzer olup her kenarı 2 ile çarpılarak elde edilmiştir. Q üçgeninin, P'nin 9 cm'lik kenarına karşılık gelen kenarının uzunluğu kaç santimetredir?",
-        "es": "El triángulo P tiene lados de 4 cm y 9 cm. El triángulo Q es semejante a P con cada lado multiplicado por 2. ¿Cuál es la longitud en centímetros del lado de Q que se corresponde con el lado de 9 cm de P?"
-      },
-      "answer": "18",
       "answer_type": "integer",
       "key_terms": [
         {

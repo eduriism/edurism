@@ -131,47 +131,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_6_g_a_4__g4",
-      "concept": "ccss_6_g_a_4",
-      "text": {
-        "en": "A net of a cube has squares with side 5 cm. What is the total surface area of the cube in square centimetres?",
-        "de": "Ein Netz eines Würfels hat Quadrate mit der Seitenlänge 5 cm. Wie groß ist die gesamte Oberfläche des Würfels in Quadratzentimetern?",
-        "tr": "Bir küpün açınımında kenarları 5 cm olan kareler vardır. Küpün toplam yüzey alanı kaç santimetrekaredir?",
-        "es": "Una red de un cubo tiene cuadrados de lado 5 cm. ¿Cuál es el área total de la superficie del cubo en centímetros cuadrados?"
-      },
-      "answer": "150",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "surface_area",
-          "text": {
-            "en": "surface area",
-            "de": "Oberfläche",
-            "tr": "yüzey alanı",
-            "es": "superficie"
-          }
-        },
-        {
-          "id": "net",
-          "text": {
-            "en": "net",
-            "de": "Netz",
-            "tr": "açınım",
-            "es": "red"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_6_g_a_4__g5",
       "concept": "ccss_6_g_a_4",
       "text": {

@@ -1,10 +1,13 @@
 import { useId, useState } from 'react';
 import { Link, Navigate } from 'react-router';
+import { Arrow } from '../components/Arrow';
+import { FlowPage } from '../components/FlowPage';
+import { FlowError, FlowLoading } from '../components/FlowStates';
 import { MathText } from '../components/MathText';
 import { SourceCredit } from '../components/SourceCredit';
 import { useContent } from '../content/ContentProvider';
 import { localized } from '../content/load';
-import { isMachineText, withStatus } from '../content/machine';
+import { isMachineText, shown as shownText, withStatus } from '../content/machine';
 import { textFor } from '../api/prefetch';
 import { useI18n } from '../i18n/useT';
 import { textDirection } from '../lib/dir';
@@ -19,18 +22,8 @@ export function Exercise() {
   const ids = useId();
   const [showThink, setShowThink] = useState(false);
 
-  if (content.status === 'loading')
-    return (
-      <div className="flow">
-        <p role="status">{t('content.loading')}</p>
-      </div>
-    );
-  if (content.status === 'error')
-    return (
-      <div className="flow">
-        <p role="alert">{t('content.error')}</p>
-      </div>
-    );
+  if (content.status === 'loading') return <FlowLoading stage={1} text={t('content.loading')} />;
+  if (content.status === 'error') return <FlowError stage={1} message={t('content.error')} />;
 
   const entry = state.entryId ? content.index.entries.get(state.entryId) : undefined;
   if (!entry) return <Navigate to="/start" replace />;
@@ -56,44 +49,57 @@ export function Exercise() {
   // borrowed from another item.
   const attempt = entry.attempt ?? null;
   const problem = state.problemText?.trim() ?? '';
+  // Why this exercise: a sample on the concept the learner's problem was placed on.
+  const concept = content.index.concepts.get(entry.concept);
+  const conceptName = concept
+    ? shownText(content.index.content, concept.name, concept.translation_status, [
+        uiLang,
+        thinkLang,
+        state.classLang,
+      ])
+    : null;
+
+  const toggle =
+    thinkText && classText
+      ? [
+          { think: false, lang: classText.lang },
+          { think: true, lang: thinkText.lang },
+        ]
+      : null;
 
   return (
-    <div className="flow step-enter">
-      <header className="flex flex-col gap-3">
-        <h1 id={`${ids}-title`} className="page-title">
-          {t('exercise.title')}
-        </h1>
-        <p className="lead">{t('exercise.intro')}</p>
-      </header>
-
-      {problem !== '' ? (
-        <figure className="flex flex-col gap-2">
-          <figcaption className="text-sm font-medium text-slate">
-            {t('exercise.yourWords')}
-          </figcaption>
-          <blockquote
-            dir="auto"
-            className="border-s-2 border-mist ps-4 text-base leading-relaxed whitespace-pre-line text-slate"
-          >
-            {problem}
-          </blockquote>
-        </figure>
-      ) : null}
-
-      <article
-        aria-labelledby={`${ids}-title`}
-        className="flex flex-col gap-5 rounded-3xl border-2 border-navy bg-white p-5 sm:p-7"
-      >
+    <FlowPage
+      stage={1}
+      titleId={`${ids}-title`}
+      title={t('exercise.title')}
+      lead={conceptName ? t('exercise.sample', { concept: conceptName.text }) : t('exercise.intro')}
+      band={
+        problem !== '' ? (
+          <figure className="flex flex-col gap-2">
+            <figcaption className="text-sm font-medium text-navy-tint">
+              {t('exercise.yourWords')}
+            </figcaption>
+            <blockquote
+              dir="auto"
+              className="border-s-2 border-harbor ps-4 text-base leading-relaxed whitespace-pre-line text-navy-tint"
+            >
+              {problem}
+            </blockquote>
+          </figure>
+        ) : null
+      }
+    >
+      <article aria-labelledby={`${ids}-title`} className="card flex flex-col gap-5">
         {shown ? (
-          <div className="flex flex-col gap-2">
-            <p className="text-sm font-medium text-slate">
-              {languageName(shown.lang, uiLang)}
-              {shownAuto ? ` (${t('translation.auto')})` : null}
+          <div className="flex flex-col gap-3">
+            <p className="flex flex-wrap items-center gap-2 text-sm text-slate">
+              <span className="chip bg-mist text-navy">{languageName(shown.lang, uiLang)}</span>
+              {shownAuto ? t('translation.auto') : null}
             </p>
             <p
               lang={shown.lang}
               dir={textDirection(shown.lang)}
-              className="text-step-1 leading-relaxed text-navy"
+              className="text-step-1 leading-relaxed text-navy sm:text-step-2"
               aria-live="polite"
             >
               <MathText text={shown.text} />
@@ -101,20 +107,33 @@ export function Exercise() {
             <SourceCredit source={entry.source} auto={shownAuto} />
           </div>
         ) : null}
-        {other && thinkText ? (
-          <button
-            type="button"
-            onClick={() => {
-              setShowThink((v) => !v);
-            }}
-            className="btn-secondary self-start"
-          >
-            {t('exercise.showIn', { language: languageName(other.lang, uiLang) })}
-          </button>
+        {other && toggle ? (
+          <div className="inline-flex flex-wrap gap-1 self-start rounded-3xl bg-cloud p-1 sm:rounded-full">
+            {toggle.map((opt) => {
+              const name = languageName(opt.lang, uiLang);
+              const pressed = showThink === opt.think;
+              return (
+                <button
+                  key={String(opt.think)}
+                  type="button"
+                  aria-pressed={pressed}
+                  aria-label={t('exercise.showIn', { language: name })}
+                  onClick={() => {
+                    setShowThink(opt.think);
+                  }}
+                  className={`min-h-11 rounded-full px-4 text-base font-medium transition-colors ${
+                    pressed ? 'bg-navy text-cloud' : 'text-navy hover:bg-mist'
+                  }`}
+                >
+                  {name}
+                </button>
+              );
+            })}
+          </div>
         ) : null}
 
         {attempt !== null ? (
-          <div className="flex flex-col gap-2 rounded-2xl bg-cloud p-4">
+          <div className="card-inset flex flex-col gap-2">
             <p className="text-sm font-medium text-slate">{t('exercise.attempt')}</p>
             <p dir="ltr" className="self-start text-step-2 text-navy">
               <MathText text={`$${attempt}$`} />
@@ -127,12 +146,13 @@ export function Exercise() {
       <div className="flex flex-wrap items-center gap-4">
         <Link to="/diagnosis" className="btn-primary min-h-14 px-8 text-lg">
           {t('exercise.findNextStep')}
+          <Arrow />
         </Link>
         <Link to="/start" className="btn-quiet">
           {t('exercise.back')}
         </Link>
       </div>
-    </div>
+    </FlowPage>
   );
 }
 

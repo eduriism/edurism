@@ -113,28 +113,6 @@
       "review": "auto"
     },
     {
-      "id": "uni_calculus_2__fundamental_theorem_of_calculus__g5",
-      "concept": "uni_calculus_2__fundamental_theorem_of_calculus",
-      "text": {
-        "en": "Let $G(x) = \\int_{1}^{x} 2t \\, dt$. Find $G'(3)$.",
-        "de": "Sei $G(x) = \\int_{1}^{x} 2t \\, dt$. Bestimme $G'(3)$.",
-        "tr": "$G(x) = \\int_{1}^{x} 2t \\, dt$ olsun. $G'(3)$ değerini bulun.",
-        "es": "Sea $G(x) = \\int_{1}^{x} 2t \\, dt$. Halla $G'(3)$."
-      },
-      "answer": "6",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "uni_calculus_2__fundamental_theorem_of_calculus__g6",
       "concept": "uni_calculus_2__fundamental_theorem_of_calculus",
       "text": {
@@ -151,38 +129,6 @@
         "de": "machine",
         "tr": "machine",
         "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "uni_calculus_2__fundamental_theorem_of_calculus__g7",
-      "concept": "uni_calculus_2__fundamental_theorem_of_calculus",
-      "text": {
-        "en": "Let $F(x) = \\int_{0}^{x} t^{2} \\, dt$. What is $F'(2)$?",
-        "es": "Sea $F(x) = \\int_{0}^{x} t^{2} \\, dt$. ¿Cuál es $F'(2)$?",
-        "de": "Sei $F(x) = \\int_{0}^{x} t^{2} \\, dt$. Was ist $F'(2)$?",
-        "tr": "$F(x) = \\int_{0}^{x} t^{2} \\, dt$ olsun. $F'(2)$ kaçtır?"
-      },
-      "answer": "4",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "derivative",
-          "text": {
-            "en": "F",
-            "es": "F",
-            "de": "F",
-            "tr": "F'"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "es": "machine",
-        "de": "machine",
-        "tr": "machine"
       },
       "source_id": "edurism",
       "origin": "generated",

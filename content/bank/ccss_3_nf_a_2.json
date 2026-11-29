@@ -40,35 +40,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_3_nf_a_2__g2",
-      "concept": "ccss_3_nf_a_2",
-      "text": {
-        "en": "On a number line, the point 0 is at the start and the point 1 is one whole unit away. Find the number at the point that is 3 times the distance from 0 to the point 1 over 6.",
-        "tr": "Bir sayı doğrusunda 0 noktası başlangıçtadır ve 1 noktası bir tam birim uzaklıktadır. 0 ile 1 bölü 6 noktası arasındaki uzaklığın 3 katı olan noktadaki sayıyı bulun.",
-        "es": "En una recta numérica, el punto 0 está al inicio y el punto 1 está a una unidad entera de distancia. Halla el número en el punto que está a 3 veces la distancia de 0 al punto 1 entre 6."
-      },
-      "answer": "0.5",
-      "answer_type": "decimal",
-      "key_terms": [
-        {
-          "id": "distance",
-          "text": {
-            "en": "distance",
-            "tr": "uzaklığın",
-            "es": "distancia"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_3_nf_a_2__g3",
       "concept": "ccss_3_nf_a_2",
       "text": {
@@ -125,35 +96,6 @@
       "translation_status": {
         "en": "human",
         "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_3_nf_a_2__g5",
-      "concept": "ccss_3_nf_a_2",
-      "text": {
-        "en": "On a number line, the point 0 is at the start and the point 1 is one whole unit away. Find the number at the point that is 2 times the distance from 0 to the point 1 over 4.",
-        "tr": "Bir sayı doğrusunda 0 noktası başlangıçtadır ve 1 noktası bir tam birim uzaklıktadır. 0 ile 1 bölü 4 noktası arasındaki uzaklığın 2 katı olan noktadaki sayıyı bulun.",
-        "es": "En una recta numérica, el punto 0 está al inicio y el punto 1 está a una unidad entera de distancia. Halla el número en el punto que está a 2 veces la distancia de 0 al punto 1 entre 4."
-      },
-      "answer": "0.5",
-      "answer_type": "decimal",
-      "key_terms": [
-        {
-          "id": "distance",
-          "text": {
-            "en": "distance",
-            "tr": "uzaklığın",
-            "es": "distancia"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
         "tr": "machine",
         "es": "machine"
       },

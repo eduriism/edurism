@@ -163,133 +163,13 @@
       "id": "ccss_6_ee_b_7__g3",
       "concept": "ccss_6_ee_b_7",
       "text": {
-        "en": "Solve for $x$: $x + \\frac{1}{{4}} = \\frac{3}{{4}}$.",
-        "de": "Löse nach $x$ auf: $x + \\frac{1}{{4}} = \\frac{3}{{4}}$.",
-        "tr": "$x$ için çözün: $x + \\frac{1}{{4}} = \\frac{3}{{4}}$.",
-        "es": "Resuelve para $x$: $x + \\frac{1}{{4}} = \\frac{3}{{4}}$."
+        "en": "Solve for $x$: $x + \\frac{1}{4} = \\frac{3}{4}$.",
+        "de": "Löse nach $x$ auf: $x + \\frac{1}{4} = \\frac{3}{4}$.",
+        "tr": "$x$ için çözün: $x + \\frac{1}{4} = \\frac{3}{4}$.",
+        "es": "Resuelve para $x$: $x + \\frac{1}{4} = \\frac{3}{4}$."
       },
       "answer": "0.5",
       "answer_type": "decimal",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_6_ee_b_7__g4",
-      "concept": "ccss_6_ee_b_7",
-      "text": {
-        "en": "Solve for $x$: $x + \\frac{2}{{4}} = \\frac{7}{{4}}$.",
-        "de": "Löse nach $x$ auf: $x + \\frac{2}{{4}} = \\frac{7}{{4}}$.",
-        "tr": "$x$ için çözün: $x + \\frac{2}{{4}} = \\frac{7}{{4}}$.",
-        "es": "Resuelve para $x$: $x + \\frac{2}{{4}} = \\frac{7}{{4}}$."
-      },
-      "answer": "1.25",
-      "answer_type": "decimal",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_6_ee_b_7__g5",
-      "concept": "ccss_6_ee_b_7",
-      "text": {
-        "en": "A tank has 25 litres of water. After some water is added, it holds 40 litres. Find how much water was added, in litres.",
-        "de": "Ein Tank hat 25 Liter Wasser. Nachdem etwas Wasser hinzugefügt wurde, enthält er 40 Liter. Finde heraus, wie viel Wasser in Litern hinzugefügt wurde.",
-        "tr": "Bir tankta 25 litre su var. Biraz su eklendikten sonra tankta 40 litre su oluyor. Eklenen su miktarını litre cinsinden bulun.",
-        "es": "Un tanque tiene 25 litros de agua. Después de añadir algo de agua, tiene 40 litros. Halla cuánta agua se añadió, en litros."
-      },
-      "answer": "15",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_6_ee_b_7__g6",
-      "concept": "ccss_6_ee_b_7",
-      "text": {
-        "en": "Solve for $x$: $\\frac{2}{{5}} \\cdot x = 3$. What is $x$?",
-        "de": "Löse nach $x$ auf: $\\frac{2}{{5}} \\cdot x = 3$. Was ist $x$?",
-        "tr": "$x$ için çözün: $\\frac{2}{{5}} \\cdot x = 3$. $x$ kaçtır?",
-        "es": "Resuelve para $x$: $\\frac{2}{{5}} \\cdot x = 3$. ¿Cuánto vale $x$?"
-      },
-      "answer": "7.5",
-      "answer_type": "decimal",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_6_ee_b_7__g7",
-      "concept": "ccss_6_ee_b_7",
-      "text": {
-        "en": "Sam had 12 euros. After buying a book, he had 5 euros left. Write and solve an equation to find how many euros the book cost.",
-        "de": "Sam hatte 12 Euro. Nachdem er ein Buch gekauft hatte, hatte er noch 5 Euro übrig. Stelle eine Gleichung auf und löse sie, um herauszufinden, wie viel Euro das Buch gekostet hat.",
-        "tr": "Sam'in 12 eurosu vardı. Bir kitap aldıktan sonra 5 eurosu kaldı. Kitabın kaç euro olduğunu bulmak için bir denklem yazın ve çözün.",
-        "es": "Sam tenía 12 euros. Después de comprar un libro, le quedaron 5 euros. Escribe y resuelve una ecuación para encontrar cuántos euros costó el libro."
-      },
-      "answer": "7",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "equation",
-          "text": {
-            "en": "equation",
-            "de": "Gleichung",
-            "tr": "denklem",
-            "es": "ecuación"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_6_ee_b_7__g8",
-      "concept": "ccss_6_ee_b_7",
-      "text": {
-        "en": "Solve for $x$: $\\frac{3}{{5}} \\cdot x = 4$. What is $x$? Give the answer as a fraction.",
-        "de": "Löse nach $x$ auf: $\\frac{3}{{5}} \\cdot x = 4$. Was ist $x$? Gib die Antwort als Bruch an.",
-        "tr": "$x$ için çözün: $\\frac{3}{{5}} \\cdot x = 4$. $x$ kaçtır? Cevabı kesir olarak verin.",
-        "es": "Resuelve para $x$: $\\frac{3}{{5}} \\cdot x = 4$. ¿Cuánto vale $x$? Da la respuesta como una fracción."
-      },
-      "answer": "20/3",
-      "answer_type": "fraction",
       "key_terms": [],
       "translation_status": {
         "en": "human",

@@ -178,38 +178,6 @@
       "source_id": "edurism",
       "origin": "generated",
       "review": "auto"
-    },
-    {
-      "id": "ccss_k_md_b_3__g7",
-      "concept": "ccss_k_md_b_3",
-      "text": {
-        "en": "A bag holds 4 red balls and 3 blue balls. How many balls are there in total?",
-        "de": "In einer Tasche liegen 4 rote Bälle und 3 blaue Bälle. Wie viele Bälle sind insgesamt darin?",
-        "tr": "Bir torbada 4 kırmızı top ve 3 mavi top var. Toplam kaç top var?",
-        "es": "Una bolsa tiene 4 pelotas rojas y 3 pelotas azules. ¿Cuántas pelotas hay en total?"
-      },
-      "answer": "7",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "total",
-          "text": {
-            "en": "total",
-            "de": "insgesamt",
-            "tr": "Toplam",
-            "es": "total"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
     }
   ]
 }

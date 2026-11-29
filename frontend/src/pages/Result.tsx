@@ -1,5 +1,6 @@
 import { useEffect, useId, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router';
+import { Arrow } from '../components/Arrow';
 import { ConceptMap, type ConceptMapNode } from '../components/ConceptMap';
 import {
   evidenceFromAnswers,
@@ -7,6 +8,8 @@ import {
   subgraphIds,
   type ConceptEvidence,
 } from '../components/conceptMapLayout';
+import { FlowPage } from '../components/FlowPage';
+import { FlowError, FlowLoading } from '../components/FlowStates';
 import { OfficialStatement } from '../components/OfficialStatement';
 import { useContent } from '../content/ContentProvider';
 import { shown } from '../content/machine';
@@ -14,8 +17,6 @@ import { textDirection } from '../lib/dir';
 import { useI18n } from '../i18n/useT';
 import { useSession } from '../state/session';
 import {
-  BTN_PRIMARY,
-  BTN_SECONDARY,
   anyNameAuto,
   conceptName,
   languageBarrierLikely,
@@ -75,28 +76,24 @@ export function Result() {
     if (el && typeof el.scrollIntoView === 'function') el.scrollIntoView({ block: 'nearest' });
   }, [selected, ids]);
 
-  if (content.status === 'loading')
-    return (
-      <div className="flow">
-        <p role="status">{t('content.loading')}</p>
-      </div>
-    );
-  if (content.status === 'error')
-    return (
-      <div className="flow">
-        <p role="alert">{t('content.error')}</p>
-      </div>
-    );
+  if (content.status === 'loading') return <FlowLoading stage={3} text={t('content.loading')} />;
+  if (content.status === 'error') return <FlowError stage={3} message={t('content.error')} />;
 
   const d = state.diagnosis;
   if (!d || !entry || !index) {
     return (
-      <section className="flow">
-        <p>{t('result.noDiagnosis')}</p>
-        <Link to="/start" className={`${BTN_PRIMARY} self-start`}>
-          {t('result.startLink')}
-        </Link>
-      </section>
+      <FlowPage
+        stage={3}
+        titleId={`${ids}-title`}
+        headingRef={headingRef}
+        title={t('result.title')}
+        lead={t('result.noDiagnosis')}
+        band={
+          <Link to="/start" className="btn-lime min-h-14 self-start px-8 text-lg">
+            {t('result.startLink')}
+          </Link>
+        }
+      />
     );
   }
 
@@ -152,14 +149,16 @@ export function Result() {
   }
 
   return (
-    <section aria-labelledby={`${ids}-title`} className="flow step-enter">
-      <header className="flex flex-col gap-3">
-        <h1 id={`${ids}-title`} ref={headingRef} tabIndex={-1} className="page-title">
-          {t('result.title')}
-        </h1>
-        <div className="flex flex-col gap-4 rounded-3xl bg-navy p-6 text-cloud sm:p-8">
+    <FlowPage
+      stage={3}
+      width="wide"
+      titleId={`${ids}-title`}
+      headingRef={headingRef}
+      title={t('result.title')}
+      band={
+        <>
           <p
-            className="flex items-start gap-4 text-step-2 leading-snug font-semibold sm:text-step-3"
+            className="flex items-start gap-4 text-step-2 leading-snug font-semibold text-cloud sm:text-step-3"
             data-testid="result-summary"
           >
             <span
@@ -188,44 +187,42 @@ export function Result() {
               {t('result.confidence', { percent: Math.round(d.confidence * 100) })}
             </p>
           )}
-        </div>
-        {reflection ? (
-          <aside
-            aria-labelledby={`${ids}-guess`}
-            className="flex flex-col gap-1 border-s-2 border-mist ps-4"
-          >
-            <h2 id={`${ids}-guess`} className="text-sm font-semibold text-slate">
-              {t('result.reflection.title')}
-            </h2>
-            <p className="text-base text-navy">{reflection}</p>
-          </aside>
-        ) : null}
-      </header>
-
-      <div className="flex flex-wrap items-center gap-3">
-        {next === null ? (
-          <Link to="/start" className={BTN_PRIMARY}>
-            {t('result.startLink')}
-          </Link>
-        ) : (
-          <Link to={next} className={BTN_PRIMARY}>
-            {t(NEXT_KEY[next])}
-          </Link>
-        )}
-        {alsoLanguage ? (
-          <Link to="/words" className={BTN_SECONDARY}>
-            {t('result.wordsLink')}
-          </Link>
-        ) : null}
-      </div>
+          <div className="mt-2 flex flex-wrap items-center gap-3">
+            {next === null ? (
+              <Link to="/start" className="btn-lime min-h-14 px-8 text-lg">
+                {t('result.startLink')}
+              </Link>
+            ) : (
+              <Link to={next} className="btn-lime min-h-14 px-8 text-lg">
+                {t(NEXT_KEY[next])}
+                <Arrow />
+              </Link>
+            )}
+            {alsoLanguage ? (
+              <Link to="/words" className="btn-on-navy">
+                {t('result.wordsLink')}
+              </Link>
+            ) : null}
+          </div>
+        </>
+      }
+    >
+      {reflection ? (
+        <aside aria-labelledby={`${ids}-guess`} className="card-inset flex flex-col gap-1">
+          <h2 id={`${ids}-guess`} className="text-sm font-semibold text-slate">
+            {t('result.reflection.title')}
+          </h2>
+          <p className="text-base text-navy">{reflection}</p>
+        </aside>
+      ) : null}
 
       {unknown ? null : (
         <>
-          <section aria-labelledby={`${ids}-map`} className="flex flex-col gap-3">
+          <section aria-labelledby={`${ids}-map`} className="card flex flex-col gap-3">
             <h2 id={`${ids}-map`} className="text-step-1 font-semibold text-navy">
               {t('result.map.heading')}
             </h2>
-            <div className="rounded-3xl border-2 border-mist bg-white p-3 sm:p-5">
+            <div>
               <ConceptMap
                 concepts={nodes}
                 rootId={d.outcome === 'concept' ? d.root : null}
@@ -251,7 +248,10 @@ export function Result() {
               {t('result.details.heading')}
             </h2>
             <p className="text-base text-slate">{t('result.details.intro')}</p>
-            <ul className="flex flex-col gap-2" data-testid="concept-details">
+            <ul
+              className="relative ms-3 flex flex-col gap-3 border-s-2 border-mist ps-6"
+              data-testid="concept-details"
+            >
               {[...nodes].reverse().map((node) => {
                 const concept = index.concepts.get(node.id);
                 if (!concept) return null;
@@ -270,10 +270,24 @@ export function Result() {
                 ].join(' · ');
                 return (
                   <li key={node.id}>
+                    <span
+                      aria-hidden="true"
+                      className={`absolute -start-[9px] mt-4 flex size-4 items-center justify-center rounded-full text-[0.625rem] leading-none font-bold text-white ${
+                        isRoot
+                          ? 'found-node'
+                          : st === 'correct'
+                            ? 'bg-right'
+                            : st === 'wrong'
+                              ? 'bg-wrong'
+                              : 'border-2 border-dashed border-slate bg-cloud'
+                      }`}
+                    >
+                      {isRoot ? null : st === 'correct' ? '✓' : st === 'wrong' ? '✗' : null}
+                    </span>
                     <details
                       id={`${ids}-detail-${node.id}`}
                       open={selected === node.id || undefined}
-                      className={`rounded-2xl border-2 bg-white px-4 py-2 ${isRoot ? 'border-navy' : 'border-mist'}`}
+                      className={`rounded-2xl px-4 py-2 ${isRoot ? 'bg-lime-wash/50 ring-1 ring-navy' : 'bg-white ring-1 ring-navy/8'}`}
                       data-concept={node.id}
                     >
                       <summary className="flex min-h-11 cursor-pointer flex-col justify-center py-2">
@@ -314,7 +328,7 @@ export function Result() {
           </section>
         </>
       )}
-    </section>
+    </FlowPage>
   );
 }
 

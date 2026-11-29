@@ -168,38 +168,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_5_md_a_1__g6",
-      "concept": "ccss_5_md_a_1",
-      "text": {
-        "en": "A box weighs 0.4 kilograms. How many grams does it weigh?",
-        "de": "Eine Schachtel wiegt 0,4 kg. Wie viele Gramm wiegt sie?",
-        "tr": "Bir kutu 0,4 kilogram ağırlığındadır. Kaç gram ağırlığındadır?",
-        "es": "Una caja pesa 0,4 kilogramos. ¿Cuántos gramos pesa?"
-      },
-      "answer": "400",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "gram",
-          "text": {
-            "en": "grams",
-            "de": "Gramm",
-            "tr": "gram",
-            "es": "gramos"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_5_md_a_1__g7",
       "concept": "ccss_5_md_a_1",
       "text": {
@@ -209,38 +177,6 @@
         "es": "Una jarra contiene 1,5 litros de agua. ¿Cuántos mililitros de agua contiene?"
       },
       "answer": "1500",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "millilitre",
-          "text": {
-            "en": "millilitres",
-            "de": "Milliliter",
-            "tr": "mililitre",
-            "es": "mililitros"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_5_md_a_1__g8",
-      "concept": "ccss_5_md_a_1",
-      "text": {
-        "en": "A jug holds 2 litres of water. How many millilitres of water does it hold?",
-        "de": "Ein Krug fasst 2 Liter Wasser. Wie viele Milliliter Wasser fasst er?",
-        "tr": "Bir sürahi 2 litre su alır. Kaç mililitre su alır?",
-        "es": "Una jarra contiene 2 litros de agua. ¿Cuántos mililitros de agua contiene?"
-      },
-      "answer": "2000",
       "answer_type": "integer",
       "key_terms": [
         {

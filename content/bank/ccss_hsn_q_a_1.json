@@ -248,47 +248,6 @@
       "source_id": "edurism",
       "origin": "generated",
       "review": "auto"
-    },
-    {
-      "id": "ccss_hsn_q_a_1__g8",
-      "concept": "ccss_hsn_q_a_1",
-      "text": {
-        "en": "A tank fills at 4 litres per minute. How many litres fill it in 15 seconds?",
-        "de": "Ein Tank wird mit 4 Litern pro Minute gefüllt. Wie viele Liter füllen ihn in 15 Sekunden?",
-        "tr": "Bir depo dakikada 4 litre doluyor. 15 saniyede kaç litre ile dolar?",
-        "es": "Un tanque se llena a razón de 4 litros por minuto. ¿Cuántos litros lo llenan en 15 segundos?"
-      },
-      "answer": "1",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "litres",
-          "text": {
-            "en": "litres",
-            "de": "Liter",
-            "tr": "litre",
-            "es": "litros"
-          }
-        },
-        {
-          "id": "minute",
-          "text": {
-            "en": "minute",
-            "de": "Minute",
-            "tr": "dakika",
-            "es": "minuto"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
     }
   ]
 }

@@ -168,60 +168,6 @@
       "source_id": "edurism",
       "origin": "generated",
       "review": "auto"
-    },
-    {
-      "id": "ccss_3_nbt_a_3__g7",
-      "concept": "ccss_3_nbt_a_3",
-      "text": {
-        "en": "A shop sells apples in bags of 10 apples. Maria buys 9 bags. How many apples does she get in total?",
-        "de": "Ein Laden verkauft Äpfel in Tüten mit 10 Äpfeln. Maria kauft 9 Tüten. Wie viele Äpfel bekommt sie insgesamt?",
-        "tr": "Bir dükkan elmaları 10 elmalık torbalarda satar. Maria 9 torba alır. Toplam kaç elma almış olur?",
-        "es": "Una tienda vende manzanas en bolsas de 10 manzanas. María compra 9 bolsas. ¿Cuántas manzanas recibe en total?"
-      },
-      "answer": "90",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_3_nbt_a_3__g8",
-      "concept": "ccss_3_nbt_a_3",
-      "text": {
-        "en": "Find the product of 2 and 70.",
-        "de": "Finde das Produkt von 2 und 70.",
-        "tr": "2 ile 70'in çarpımını bulun.",
-        "es": "Halla el producto de 2 y 70."
-      },
-      "answer": "140",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "product",
-          "text": {
-            "en": "product",
-            "de": "Produkt",
-            "tr": "çarpımını",
-            "es": "producto"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
     }
   ]
 }

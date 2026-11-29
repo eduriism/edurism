@@ -210,60 +210,6 @@
       "source_id": "edurism",
       "origin": "generated",
       "review": "auto"
-    },
-    {
-      "id": "ccss_hss_cp_a_1__g6",
-      "concept": "ccss_hss_cp_a_1",
-      "text": {
-        "en": "A class of 40 students has 18 students who play football and 15 students who play chess, with 6 students doing both. How many students play football or chess?",
-        "de": "Eine Klasse hat 40 Schülerinnen und Schüler. 18 Schülerinnen und Schüler spielen Fußball und 15 Schülerinnen und Schüler spielen Schach. 6 Schülerinnen und Schüler machen beides. Wie viele Schülerinnen und Schüler spielen Fußball oder Schach?",
-        "tr": "40 öğrencisi olan bir sınıfta 18 öğrenci futbol oynuyor, 15 öğrenci satranç oynuyor ve 6 öğrenci ikisini de yapıyor. Futbol veya satranç oynayan kaç öğrenci vardır?",
-        "es": "Una clase de 40 estudiantes tiene 18 estudiantes que juegan al fútbol y 15 estudiantes que juegan al ajedrez, y 6 estudiantes hacen ambas cosas. ¿Cuántos estudiantes juegan al fútbol o al ajedrez?"
-      },
-      "answer": "27",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_hss_cp_a_1__g7",
-      "concept": "ccss_hss_cp_a_1",
-      "text": {
-        "en": "A bag has 3 red balls and 5 blue balls. How many outcomes are in the event that the ball is not red?",
-        "de": "Eine Tasche enthält 3 rote Bälle und 5 blaue Bälle. Wie viele Ergebnisse gibt es im Ereignis, dass der Ball nicht rot ist?",
-        "tr": "Bir torbada 3 kırmızı top ve 5 mavi top var. Topun kırmızı olmadığı olayda kaç sonuç vardır?",
-        "es": "Una bolsa tiene 3 bolas rojas y 5 bolas azules. ¿Cuántos resultados hay en el suceso de que la bola no sea roja?"
-      },
-      "answer": "5",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "outcome",
-          "text": {
-            "en": "outcomes",
-            "de": "Ergebnisse",
-            "tr": "sonuç",
-            "es": "resultados"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
     }
   ]
 }

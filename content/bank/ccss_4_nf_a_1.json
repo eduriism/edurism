@@ -11,10 +11,10 @@
       "id": "ccss_4_nf_a_1__g1",
       "concept": "ccss_4_nf_a_1",
       "text": {
-        "en": "Find the number that makes $\\frac{2}{3} = \\frac{?}{{12}}$ true.",
-        "de": "Finde die Zahl, die $\\frac{2}{3} = \\frac{?}{{12}}$ wahr macht.",
-        "tr": "$\\frac{2}{3} = \\frac{?}{{12}}$ eşitliğini doğru yapan sayıyı bulun.",
-        "es": "Encuentra el número que hace que $\\frac{2}{3} = \\frac{?}{{12}}$ sea verdadero."
+        "en": "Find the number that makes $\\frac{2}{3} = \\frac{?}{12}$ true.",
+        "de": "Finde die Zahl, die $\\frac{2}{3} = \\frac{?}{12}$ wahr macht.",
+        "tr": "$\\frac{2}{3} = \\frac{?}{12}$ eşitliğini doğru yapan sayıyı bulun.",
+        "es": "Encuentra el número que hace que $\\frac{2}{3} = \\frac{?}{12}$ sea verdadero."
       },
       "answer": "8",
       "answer_type": "integer",
@@ -107,10 +107,10 @@
       "id": "ccss_4_nf_a_1__g4",
       "concept": "ccss_4_nf_a_1",
       "text": {
-        "en": "Find the number that makes $\\frac{5}{4} = \\frac{?}{{20}}$ true.",
-        "de": "Finde die Zahl, die $\\frac{5}{4} = \\frac{?}{{20}}$ wahr macht.",
-        "tr": "$\\frac{5}{4} = \\frac{?}{{20}}$ eşitliğini doğru yapan sayıyı bulun.",
-        "es": "Encuentra el número que hace que $\\frac{5}{4} = \\frac{?}{{20}}$ sea verdadero."
+        "en": "Find the number that makes $\\frac{5}{4} = \\frac{?}{20}$ true.",
+        "de": "Finde die Zahl, die $\\frac{5}{4} = \\frac{?}{20}$ wahr macht.",
+        "tr": "$\\frac{5}{4} = \\frac{?}{20}$ eşitliğini doğru yapan sayıyı bulun.",
+        "es": "Encuentra el número que hace que $\\frac{5}{4} = \\frac{?}{20}$ sea verdadero."
       },
       "answer": "25",
       "answer_type": "integer",
@@ -186,38 +186,6 @@
             "de": "Zähler",
             "tr": "pay",
             "es": "numerador"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_4_nf_a_1__g8",
-      "concept": "ccss_4_nf_a_1",
-      "text": {
-        "en": "Multiply the top and bottom of $\\frac{4}{7}$ by 3. What is the new denominator?",
-        "de": "Multipliziere den Zähler und den Nenner von $\\frac{4}{7}$ mit 3. Wie lautet der neue Nenner?",
-        "tr": "$\\frac{4}{7}$ kesrinin pay ve paydasını 3 ile çarpın. Yeni payda kaçtır?",
-        "es": "Multiplica el numerador y el denominador de $\\frac{4}{7}$ por 3. ¿Cuál es el nuevo denominador?"
-      },
-      "answer": "21",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "denominator",
-          "text": {
-            "en": "bottom",
-            "de": "Nenner",
-            "tr": "payda",
-            "es": "denominador"
           }
         }
       ],

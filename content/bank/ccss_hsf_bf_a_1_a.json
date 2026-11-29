@@ -148,38 +148,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_hsf_bf_a_1_a__g6",
-      "concept": "ccss_hsf_bf_a_1_a",
-      "text": {
-        "en": "A plant is 8 cm tall. It grows 2 cm each week. What is its height in centimetres after 9 weeks?",
-        "de": "Eine Pflanze ist 8 cm hoch. Sie wächst jede Woche 2 cm. Wie hoch ist sie in Zentimetern nach 9 Wochen?",
-        "tr": "Bir bitki 8 cm boyundadır. Her hafta 2 cm büyür. 9 hafta sonra boyu santimetre cinsinden ne kadar olur?",
-        "es": "Una planta mide 8 cm de altura. Crece 2 cm cada semana. ¿Cuál es su altura en centímetros después de 9 semanas?"
-      },
-      "answer": "26",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "height",
-          "text": {
-            "en": "height",
-            "de": "hoch",
-            "tr": "boy",
-            "es": "altura"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_hsf_bf_a_1_a__g7",
       "concept": "ccss_hsf_bf_a_1_a",
       "text": {
@@ -189,38 +157,6 @@
         "es": "Un depósito contiene 150 litros de agua. Pierde 4 litros cada minuto. ¿Cuántos litros quedan después de 10 minutos?"
       },
       "answer": "110",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "litre",
-          "text": {
-            "en": "litres",
-            "de": "Liter",
-            "tr": "litre",
-            "es": "litros"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_hsf_bf_a_1_a__g8",
-      "concept": "ccss_hsf_bf_a_1_a",
-      "text": {
-        "en": "A tank holds 200 litres of water. It loses 5 litres every minute. How many litres are left after 12 minutes?",
-        "de": "Ein Tank enthält 200 Liter Wasser. Er verliert jede Minute 5 Liter. Wie viele Liter sind nach 12 Minuten noch übrig?",
-        "tr": "Bir tankta 200 litre su vardır. Her dakika 5 litre kaybeder. 12 dakika sonra kaç litre kalır?",
-        "es": "Un depósito contiene 200 litros de agua. Pierde 5 litros cada minuto. ¿Cuántos litros quedan después de 12 minutos?"
-      },
-      "answer": "140",
       "answer_type": "integer",
       "key_terms": [
         {

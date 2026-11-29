@@ -1,6 +1,6 @@
 import { lazy, Suspense } from 'react';
 import { Route, Routes } from 'react-router';
-import { useT } from './i18n/useT';
+import { FlowLoading } from './components/FlowStates';
 import { NotFound } from './screens/NotFound';
 
 // Pages are lazy so each one is its own chunk and the build doesn't depend on all of them.
@@ -17,14 +17,7 @@ const Teacher = lazy(() => import('./pages/Teacher'));
 const Credits = lazy(() => import('./pages/Credits'));
 
 function Loading() {
-  const t = useT();
-  return (
-    <div className="flow">
-      <p role="status" className="text-slate">
-        {t('common.loading')}
-      </p>
-    </div>
-  );
+  return <FlowLoading />;
 }
 
 /** All app routes. Rendered inside the app shell (`Layout`, which provides `<main>`). */

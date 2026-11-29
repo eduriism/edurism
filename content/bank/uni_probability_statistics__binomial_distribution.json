@@ -148,47 +148,6 @@
       "review": "auto"
     },
     {
-      "id": "uni_probability_statistics__binomial_distribution__g5",
-      "concept": "uni_probability_statistics__binomial_distribution",
-      "text": {
-        "en": "A fair coin is tossed 6 times. What is the probability of getting exactly 3 heads?",
-        "de": "Eine faire Münze wird 6-mal geworfen. Wie groß ist die Wahrscheinlichkeit, genau 3-mal Kopf zu erhalten?",
-        "tr": "Adil bir madeni para 6 kez atılıyor. Tam olarak 3 kez yazı gelme olasılığı nedir?",
-        "es": "Se lanza una moneda justa 6 veces. ¿Cuál es la probabilidad de obtener exactamente 3 caras?"
-      },
-      "answer": "0.3125",
-      "answer_type": "decimal",
-      "key_terms": [
-        {
-          "id": "fair_coin",
-          "text": {
-            "en": "fair coin",
-            "de": "faire Münze",
-            "tr": "adil madeni para",
-            "es": "moneda justa"
-          }
-        },
-        {
-          "id": "exactly",
-          "text": {
-            "en": "exactly",
-            "de": "genau",
-            "tr": "tam olarak",
-            "es": "exactamente"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "uni_probability_statistics__binomial_distribution__g6",
       "concept": "uni_probability_statistics__binomial_distribution",
       "text": {
@@ -261,47 +220,6 @@
         "de": "machine",
         "tr": "machine",
         "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "uni_probability_statistics__binomial_distribution__g8",
-      "concept": "uni_probability_statistics__binomial_distribution",
-      "text": {
-        "en": "A basket contains 20 independent trials, each with success probability 0.3. What is the expected number of successes?",
-        "tr": "Bir sepette, her biri başarı olasılığı 0,3 olan 20 bağımsız deneme vardır. Beklenen başarı sayısı nedir?",
-        "es": "Una cesta contiene 20 ensayos independientes, cada uno con probabilidad de éxito 0,3. ¿Cuál es el número esperado de éxitos?",
-        "de": "Ein Korb enthält 20 unabhängige Versuche, jeder mit der Erfolgswahrscheinlichkeit 0,3. Wie groß ist die erwartete Anzahl der Erfolge?"
-      },
-      "answer": "6",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "independent",
-          "text": {
-            "en": "independent",
-            "tr": "bağımsız",
-            "es": "independientes",
-            "de": "unabhängige"
-          }
-        },
-        {
-          "id": "expected",
-          "text": {
-            "en": "expected",
-            "tr": "beklenen",
-            "es": "esperado",
-            "de": "erwartete"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "tr": "machine",
-        "es": "machine",
-        "de": "machine"
       },
       "source_id": "edurism",
       "origin": "generated",

@@ -104,24 +104,24 @@
       "review": "auto"
     },
     {
-      "id": "ccss_8_sp_a_4__g4",
+      "id": "ccss_hss_id_b_5__g1",
       "concept": "ccss_8_sp_a_4",
       "text": {
-        "en": "A survey of 60 students finds 24 students have chores at home. Give the fraction of all students who have chores as a fraction of the total.",
-        "de": "Eine Umfrage unter 60 Schülerinnen und Schülern ergibt, dass 24 Schülerinnen und Schüler Hausarbeiten zu Hause haben. Gib den Anteil aller Schülerinnen und Schüler mit Hausarbeiten als Bruch vom Gesamten an.",
-        "tr": "60 öğrencilik bir anket, 24 öğrencinin evde ev işleri (chores) olduğunu gösteriyor. Ev işi olan öğrencilerin tüm öğrencilere oranını kesir olarak verin.",
-        "es": "Una encuesta a 60 estudiantes revela que 24 estudiantes tienen tareas domésticas en casa. Indica la fracción de todos los estudiantes que tienen tareas domésticas como fracción del total."
+        "en": "A club has 64 members. 16 of them are girls, and 6 of the girls play chess. What fraction of the girls play chess?",
+        "de": "Ein Verein hat 64 Mitglieder. 16 davon sind Mädchen, und 6 der Mädchen spielen Schach. Welcher Bruchteil der Mädchen spielt Schach?",
+        "tr": "Bir kulübün 64 üyesi var. Bunların 16'sı kız, kızlardan 6'sı satranç oynuyor. Kızların kaçta kaçı satranç oynuyor?",
+        "es": "Un club tiene 64 miembros. 16 de ellos son chicas, y 6 de las chicas juegan al ajedrez. ¿Qué fracción de las chicas juega al ajedrez?"
       },
-      "answer": "0.4",
+      "answer": "0.375",
       "answer_type": "decimal",
       "key_terms": [
         {
-          "id": "chores",
+          "id": "fraction",
           "text": {
-            "en": "chores",
-            "de": "Hausarbeiten",
-            "tr": "ev işleri",
-            "es": "tareas domésticas"
+            "en": "fraction",
+            "de": "Bruchteil",
+            "tr": "kaçta kaçı",
+            "es": "fracción"
           }
         }
       ],
@@ -136,13 +136,13 @@
       "review": "auto"
     },
     {
-      "id": "ccss_8_sp_a_4__g5",
+      "id": "ccss_hss_id_b_5__g2",
       "concept": "ccss_8_sp_a_4",
       "text": {
-        "en": "Of 20 students with a curfew, 5 have chores at home. What is the relative frequency of chores among students with a curfew?",
-        "de": "Von 20 Schülerinnen und Schülern mit Ausgangssperre haben 5 Hausarbeiten zu Hause. Wie groß ist die relative Häufigkeit von Hausarbeiten bei Schülerinnen und Schülern mit Ausgangssperre?",
-        "tr": "Sokağa çıkma saati (curfew) olan 20 öğrenciden 5'inin evde ev işleri var. Sokağa çıkma saati olan öğrenciler arasında ev işlerinin bağıl frekansı nedir?",
-        "es": "De 20 estudiantes con toque de queda, 5 tienen tareas domésticas en casa. ¿Cuál es la frecuencia relativa de las tareas domésticas entre los estudiantes con toque de queda?"
+        "en": "A survey of 200 people asked whether they own a bike and whether they own a car. 50 people own both. What is the relative frequency of people who own both, as a decimal?",
+        "de": "Bei einer Umfrage mit 200 Personen wurde gefragt, ob sie ein Fahrrad und ob sie ein Auto besitzen. 50 Personen besitzen beides. Wie groß ist die relative Häufigkeit der Personen, die beides besitzen, als Dezimalzahl?",
+        "tr": "200 kişiye bisiklet ve araba sahip olup olmadıkları soruluyor. 50 kişinin hem bisikleti hem arabası var. Hem bisikleti hem arabası olanların bağıl sıklığı nedir? Ondalık sayı olarak yazın.",
+        "es": "Una encuesta a 200 personas preguntó si tienen bicicleta y si tienen coche. 50 personas tienen ambas cosas. ¿Cuál es la frecuencia relativa de las personas que tienen ambas cosas, como decimal?"
       },
       "answer": "0.25",
       "answer_type": "decimal",
@@ -152,7 +152,7 @@
           "text": {
             "en": "relative frequency",
             "de": "relative Häufigkeit",
-            "tr": "bağıl frekans",
+            "tr": "bağıl sıklık",
             "es": "frecuencia relativa"
           }
         }
@@ -168,88 +168,24 @@
       "review": "auto"
     },
     {
-      "id": "ccss_8_sp_a_4__g6",
+      "id": "ccss_hss_id_b_5__g3",
       "concept": "ccss_8_sp_a_4",
       "text": {
-        "en": "A survey of 50 students finds 15 students have chores at home. Give the fraction of all students who have chores as a fraction of the total.",
-        "de": "Eine Umfrage unter 50 Schülerinnen und Schülern ergibt, dass 15 Schülerinnen und Schüler Hausarbeiten zu Hause haben. Gib den Anteil aller Schülerinnen und Schüler mit Hausarbeiten als Bruch vom Gesamten an.",
-        "tr": "50 öğrencilik bir anket, 15 öğrencinin evde ev işleri (chores) olduğunu gösteriyor. Ev işi olan öğrencilerin tüm öğrencilere oranını kesir olarak verin.",
-        "es": "Una encuesta a 50 estudiantes revela que 15 estudiantes tienen tareas domésticas en casa. Indica la fracción de todos los estudiantes que tienen tareas domésticas como fracción del total."
+        "en": "In a group of 100 shoppers, 60 paid by card. Of the shoppers who paid by card, 45 bought a drink. What is the relative frequency of card payers who bought a drink?",
+        "de": "In einer Gruppe von 100 Käufern haben 60 mit Karte bezahlt. Von den Käufern, die mit Karte bezahlt haben, haben 45 ein Getränk gekauft. Wie groß ist die relative Häufigkeit der Kartenzahler, die ein Getränk gekauft haben?",
+        "tr": "100 alışverişçilik yapan kişilik bir grupta 60 kişi kartla ödeme yaptı. Kartla ödeme yapanlardan 45 kişi içecek aldı. Kartla ödeme yapanlardan içecek alanların bağıl sıklığı nedir?",
+        "es": "En un grupo de 100 compradores, 60 pagaron con tarjeta. De los compradores que pagaron con tarjeta, 45 compraron una bebida. ¿Cuál es la frecuencia relativa de los que pagaron con tarjeta y compraron una bebida?"
       },
-      "answer": "0.3",
+      "answer": "0.75",
       "answer_type": "decimal",
       "key_terms": [
         {
-          "id": "chores",
+          "id": "relative_frequency",
           "text": {
-            "en": "chores",
-            "de": "Hausarbeiten",
-            "tr": "ev işleri",
-            "es": "tareas domésticas"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_8_sp_a_4__g7",
-      "concept": "ccss_8_sp_a_4",
-      "text": {
-        "en": "In a class of 40 students, 20 students have a curfew. Of those with a curfew, 15 also have chores. How many students with a curfew do not have chores?",
-        "de": "In einer Klasse mit 40 Schülerinnen und Schülern haben 20 Schülerinnen und Schüler eine Ausgangssperre. Von denen mit Ausgangssperre haben 15 außerdem Hausarbeiten. Wie viele Schülerinnen und Schüler mit Ausgangssperre haben keine Hausarbeiten?",
-        "tr": "40 öğrencilik bir sınıfta 20 öğrencinin sokağa çıkma saati (curfew) var. Sokağa çıkma saati olanlardan 15'inin ayrıca ev işi var. Sokağa çıkma saati olup ev işi olmayan kaç öğrenci vardır?",
-        "es": "En una clase de 40 estudiantes, 20 estudiantes tienen toque de queda. De los que tienen toque de queda, 15 también tienen tareas domésticas. ¿Cuántos estudiantes con toque de queda no tienen tareas domésticas?"
-      },
-      "answer": "5",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "curfew",
-          "text": {
-            "en": "curfew",
-            "de": "Ausgangssperre",
-            "tr": "sokağa çıkma saati",
-            "es": "toque de queda"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_8_sp_a_4__g8",
-      "concept": "ccss_8_sp_a_4",
-      "text": {
-        "en": "In a class of 50 students, 25 students have a curfew. Of those with a curfew, 10 also have chores. How many students with a curfew do not have chores?",
-        "de": "In einer Klasse mit 50 Schülerinnen und Schülern haben 25 Schülerinnen und Schüler eine Ausgangssperre. Von denen mit Ausgangssperre haben 10 außerdem Hausarbeiten. Wie viele Schülerinnen und Schüler mit Ausgangssperre haben keine Hausarbeiten?",
-        "tr": "50 öğrencilik bir sınıfta 25 öğrencinin sokağa çıkma saati (curfew) var. Sokağa çıkma saati olanlardan 10'unun ayrıca ev işi var. Sokağa çıkma saati olup ev işi olmayan kaç öğrenci vardır?",
-        "es": "En una clase de 50 estudiantes, 25 estudiantes tienen toque de queda. De los que tienen toque de queda, 10 también tienen tareas domésticas. ¿Cuántos estudiantes con toque de queda no tienen tareas domésticas?"
-      },
-      "answer": "15",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "curfew",
-          "text": {
-            "en": "curfew",
-            "de": "Ausgangssperre",
-            "tr": "sokağa çıkma saati",
-            "es": "toque de queda"
+            "en": "relative frequency",
+            "de": "relative Häufigkeit",
+            "tr": "bağıl sıklık",
+            "es": "frecuencia relativa"
           }
         }
       ],

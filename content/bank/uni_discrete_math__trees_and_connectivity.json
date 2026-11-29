@@ -240,56 +240,6 @@
       "review": "auto"
     },
     {
-      "id": "uni_discrete_math__trees_and_connectivity__g6",
-      "concept": "uni_discrete_math__trees_and_connectivity",
-      "text": {
-        "en": "A tree has 7 vertices. How many edges does it have?",
-        "de": "Ein Baum hat 7 Knoten. Wie viele Kanten hat er?",
-        "tr": "Bir ağacın 7 köşesi vardır. Kaç kenarı vardır?",
-        "es": "Un árbol tiene 7 vértices. ¿Cuántas aristas tiene?"
-      },
-      "answer": "6",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "tree",
-          "text": {
-            "en": "tree",
-            "de": "Baum",
-            "tr": "ağacın",
-            "es": "árbol"
-          }
-        },
-        {
-          "id": "vertices",
-          "text": {
-            "en": "vertices",
-            "de": "Knoten",
-            "tr": "köşesi",
-            "es": "vértices"
-          }
-        },
-        {
-          "id": "edges",
-          "text": {
-            "en": "edges",
-            "de": "Kanten",
-            "tr": "kenarı",
-            "es": "aristas"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "uni_discrete_math__trees_and_connectivity__g7",
       "concept": "uni_discrete_math__trees_and_connectivity",
       "text": {
@@ -297,56 +247,6 @@
         "de": "Ein Wald hat 10 Knoten und 3 zusammenhängende Teile, wobei jeder Teil ein Baum ist. Wie viele Kanten hat der Wald?",
         "tr": "Bir orman 10 köşeye ve her biri bir ağaç olan 3 bağlantılı parçaya sahiptir. Ormanın kaç kenarı vardır?",
         "es": "Un bosque tiene 10 vértices y 3 partes conexas, cada parte es un árbol. ¿Cuántas aristas tiene el bosque?"
-      },
-      "answer": "7",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "forest",
-          "text": {
-            "en": "forest",
-            "de": "Wald",
-            "tr": "orman",
-            "es": "bosque"
-          }
-        },
-        {
-          "id": "vertices",
-          "text": {
-            "en": "vertices",
-            "de": "Knoten",
-            "tr": "köşeye",
-            "es": "vértices"
-          }
-        },
-        {
-          "id": "edges",
-          "text": {
-            "en": "edges",
-            "de": "Kanten",
-            "tr": "kenarı",
-            "es": "aristas"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "uni_discrete_math__trees_and_connectivity__g8",
-      "concept": "uni_discrete_math__trees_and_connectivity",
-      "text": {
-        "en": "A forest has 9 vertices and 2 connected pieces, each piece a tree. How many edges does the forest have?",
-        "de": "Ein Wald hat 9 Knoten und 2 zusammenhängende Teile, wobei jeder Teil ein Baum ist. Wie viele Kanten hat der Wald?",
-        "tr": "Bir orman 9 köşeye ve her biri bir ağaç olan 2 bağlantılı parçaya sahiptir. Ormanın kaç kenarı vardır?",
-        "es": "Un bosque tiene 9 vértices y 2 partes conexas, cada parte es un árbol. ¿Cuántas aristas tiene el bosque?"
       },
       "answer": "7",
       "answer_type": "integer",

@@ -178,60 +178,6 @@
       "source_id": "edurism",
       "origin": "generated",
       "review": "auto"
-    },
-    {
-      "id": "ccss_3_oa_d_8__g7",
-      "concept": "ccss_3_oa_d_8",
-      "text": {
-        "en": "Sam buys 4 pencils at 25 cents each and pays 30 cents more for a ruler. How many cents does Sam pay in total?",
-        "de": "Sam kauft 4 Bleistifte zu je 25 Cent und zahlt für ein Lineal 30 Cent mehr. Wie viele Cent zahlt Sam insgesamt?",
-        "tr": "Sam 4 kalemi her biri 25 sent olmak üzere alıyor ve bir cetvel için 30 sent daha fazla ödüyor. Sam toplamda kaç sent öder?",
-        "es": "Sam compra 4 lápices a 25 céntimos cada uno y paga 30 céntimos más por una regla. ¿Cuántos céntimos paga Sam en total?"
-      },
-      "answer": "130",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "cents",
-          "text": {
-            "en": "cents",
-            "de": "Cent",
-            "tr": "sent",
-            "es": "céntimos"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_3_oa_d_8__g8",
-      "concept": "ccss_3_oa_d_8",
-      "text": {
-        "en": "A box holds 8 apples. Lena has 3 boxes and gives away 7 apples. How many apples does she have left?",
-        "de": "Eine Kiste enthält 8 Äpfel. Lena hat 3 Kisten und verschenkt 7 Äpfel. Wie viele Äpfel hat sie noch übrig?",
-        "tr": "Bir kutuda 8 elma var. Lena'nın 3 kutusu var ve 7 elma veriyor. Kaç elması kaldı?",
-        "es": "Una caja tiene 8 manzanas. Lena tiene 3 cajas y regala 7 manzanas. ¿Cuántas manzanas le quedan?"
-      },
-      "answer": "17",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
     }
   ]
 }

@@ -252,47 +252,6 @@
       "source_id": "edurism",
       "origin": "generated",
       "review": "auto"
-    },
-    {
-      "id": "ccss_hsn_cn_c_9__g7",
-      "concept": "ccss_hsn_cn_c_9",
-      "text": {
-        "en": "The polynomial $x^2 + 4x + 13$ has roots $r_1$ and $r_2$ over the complex numbers. What is $r_1 r_2$?",
-        "de": "Das Polynom $x^2 + 4x + 13$ hat über den komplexen Zahlen die Nullstellen $r_1$ und $r_2$. Was ist $r_1 r_2$?",
-        "tr": "$x^2 + 4x + 13$ polinomunun karmaşık sayılar kümesinde $r_1$ ve $r_2$ kökleri vardır. $r_1 r_2$ kaçtır?",
-        "es": "El polinomio $x^2 + 4x + 13$ tiene raíces $r_1$ y $r_2$ en los números complejos. ¿Cuál es $r_1 r_2$?"
-      },
-      "answer": "13",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "roots",
-          "text": {
-            "en": "roots",
-            "de": "Nullstellen",
-            "tr": "kökleri",
-            "es": "raíces"
-          }
-        },
-        {
-          "id": "complex_numbers",
-          "text": {
-            "en": "complex numbers",
-            "de": "komplexen Zahlen",
-            "tr": "karmaşık sayılar",
-            "es": "números complejos"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
     }
   ]
 }

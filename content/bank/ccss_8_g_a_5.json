@@ -234,47 +234,6 @@
       "source_id": "edurism",
       "origin": "generated",
       "review": "auto"
-    },
-    {
-      "id": "ccss_8_g_a_5__g7",
-      "concept": "ccss_8_g_a_5",
-      "text": {
-        "en": "A triangle has angles of 40 degrees and 65 degrees. What is the exterior angle at the third vertex, in degrees?",
-        "de": "Ein Dreieck hat die Winkel 40 Grad und 65 Grad. Wie groß ist der Außenwinkel an der dritten Ecke in Grad?",
-        "tr": "Bir üçgenin açıları 40 derece ve 65 derecedir. Üçüncü köşedeki dış açı kaç derecedir?",
-        "es": "Un triángulo tiene ángulos de 40 grados y 65 grados. ¿Cuánto mide el ángulo exterior en el tercer vértice, en grados?"
-      },
-      "answer": "105",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "exterior_angle",
-          "text": {
-            "en": "exterior angle",
-            "de": "Außenwinkel",
-            "tr": "dış açı",
-            "es": "ángulo exterior"
-          }
-        },
-        {
-          "id": "vertex",
-          "text": {
-            "en": "vertex",
-            "de": "Ecke",
-            "tr": "köşedeki",
-            "es": "vértice"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
     }
   ]
 }

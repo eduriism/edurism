@@ -96,28 +96,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_2_nbt_b_5__g5",
-      "concept": "ccss_2_nbt_b_5",
-      "text": {
-        "en": "What is 56 + 29?",
-        "de": "Was ist 56 + 29?",
-        "tr": "56 + 29 kaça eşittir?",
-        "es": "¿Cuánto es 56 + 29?"
-      },
-      "answer": "85",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_2_nbt_b_5__g6",
       "concept": "ccss_2_nbt_b_5",
       "text": {
@@ -127,28 +105,6 @@
         "es": "Una tienda tenía 74 manzanas. Vendió 36 manzanas. ¿Cuántas manzanas quedan?"
       },
       "answer": "38",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_2_nbt_b_5__g7",
-      "concept": "ccss_2_nbt_b_5",
-      "text": {
-        "en": "A shop had 92 apples. It sold 48 apples. How many apples are left?",
-        "de": "Ein Laden hatte 92 Äpfel. Er verkaufte 48 Äpfel. Wie viele Äpfel sind übrig?",
-        "tr": "Bir dükkânda 92 elma vardı. 48 elma sattı. Geriye kaç elma kaldı?",
-        "es": "Una tienda tenía 92 manzanas. Vendió 48 manzanas. ¿Cuántas manzanas quedan?"
-      },
-      "answer": "44",
       "answer_type": "integer",
       "key_terms": [],
       "translation_status": {

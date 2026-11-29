@@ -66,64 +66,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_4_nf_b_4__g3",
-      "concept": "ccss_4_nf_b_4",
-      "text": {
-        "en": "A jug holds 3/8 of a litre of juice. What is the total juice in 4 such jugs, in litres?",
-        "tr": "Bir sürahi 3/8 litre meyve suyu alır. 4 böyle sürahide toplam kaç litre meyve suyu vardır?",
-        "es": "Una jarra contiene 3/8 de un litro de jugo. ¿Cuánto jugo hay en total en 4 jarras, en litros?"
-      },
-      "answer": "1.5",
-      "answer_type": "decimal",
-      "key_terms": [
-        {
-          "id": "litre",
-          "text": {
-            "en": "litre",
-            "tr": "litre",
-            "es": "litro"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_4_nf_b_4__g4",
-      "concept": "ccss_4_nf_b_4",
-      "text": {
-        "en": "A recipe needs 3/4 of a cup of flour per batch. How much flour is needed for 8 batches?",
-        "tr": "Bir tarif, her parti için 3/4 bardak un gerektirir. 8 parti için ne kadar un gerekir?",
-        "es": "Una receta necesita 3/4 de una taza de harina por tanda. ¿Cuánta harina se necesita para 8 tandas?"
-      },
-      "answer": "6",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "batch",
-          "text": {
-            "en": "batch",
-            "tr": "parti",
-            "es": "tanda"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_4_nf_b_4__g5",
       "concept": "ccss_4_nf_b_4",
       "text": {
@@ -147,38 +89,6 @@
         "en": "human",
         "tr": "machine",
         "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_4_nf_b_4__g6",
-      "concept": "ccss_4_nf_b_4",
-      "text": {
-        "en": "Ali walks 1/6 of a kilometre each day for 9 days. How many kilometres does Ali walk in total?",
-        "tr": "Ali her gün 1/6 kilometre yürür ve bunu 9 gün yapar. Ali toplam kaç kilometre yürür?",
-        "es": "Ali camina 1/6 de un kilómetro cada día durante 9 días. ¿Cuántos kilómetros camina Ali en total?",
-        "de": "Ali geht jeden Tag 1/6 Kilometer weit, und zwar 9 Tage lang. Wie viele Kilometer geht Ali insgesamt?"
-      },
-      "answer": "1.5",
-      "answer_type": "decimal",
-      "key_terms": [
-        {
-          "id": "kilometre",
-          "text": {
-            "en": "kilometre",
-            "tr": "kilometre",
-            "es": "kilómetro",
-            "de": "Kilometer"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "tr": "machine",
-        "es": "machine",
-        "de": "machine"
       },
       "source_id": "edurism",
       "origin": "generated",
@@ -228,6 +138,38 @@
       "answer": "3",
       "answer_type": "integer",
       "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_b_4_b__g1",
+      "concept": "ccss_4_nf_b_4",
+      "text": {
+        "en": "Each step of a walk is $\\frac{4}{9}$ metre long. What is the total length of 2 steps in metres? Give the answer as a fraction.",
+        "de": "Jeder Schritt eines Spaziergangs ist $\\frac{4}{9}$ Meter lang. Wie groß ist die Gesamtlänge von 2 Schritten in Metern? Gib die Antwort als Bruch an.",
+        "tr": "Bir yürüyüşteki her adım $\\frac{4}{9}$ metre uzunluğundadır. 2 adımın toplam uzunluğu metre cinsinden nedir? Cevabı kesir olarak verin.",
+        "es": "Cada paso de una caminata mide $\\frac{4}{9}$ metro de largo. ¿Cuál es la longitud total de 2 pasos en metros? Da la respuesta como fracción."
+      },
+      "answer": "8/9",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "metre",
+          "text": {
+            "en": "metre",
+            "de": "Meter",
+            "tr": "metre",
+            "es": "metro"
+          }
+        }
+      ],
       "translation_status": {
         "en": "human",
         "de": "machine",

@@ -116,28 +116,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_2_nbt_b_7__g5",
-      "concept": "ccss_2_nbt_b_7",
-      "text": {
-        "en": "What is 376 plus 189?",
-        "de": "Was ist 376 plus 189?",
-        "tr": "376 artı 189 kaçtır?",
-        "es": "¿Cuánto es 376 más 189?"
-      },
-      "answer": "565",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_2_nbt_b_7__g6",
       "concept": "ccss_2_nbt_b_7",
       "text": {
@@ -170,59 +148,17 @@
       "review": "auto"
     },
     {
-      "id": "ccss_2_nbt_b_7__g7",
+      "id": "ccss_3_nbt_a_2__g1",
       "concept": "ccss_2_nbt_b_7",
       "text": {
-        "en": "A shop sold 245 apples on Monday and 138 apples on Tuesday. How many apples did it sell in total?",
-        "de": "Ein Laden hat am Montag 245 Äpfel und am Dienstag 138 Äpfel verkauft. Wie viele Äpfel hat er insgesamt verkauft?",
-        "tr": "Bir dükkân Pazartesi 245 elma, Salı 138 elma sattı. Toplam kaç elma sattı?",
-        "es": "Una tienda vendió 245 manzanas el lunes y 138 manzanas el martes. ¿Cuántas manzanas vendió en total?"
+        "en": "What is 587 + 246?",
+        "de": "Was ist 587 + 246?",
+        "tr": "587 + 246 kaç eder?",
+        "es": "¿Cuánto es 587 + 246?"
       },
-      "answer": "383",
+      "answer": "833",
       "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "total",
-          "text": {
-            "en": "total",
-            "de": "insgesamt",
-            "tr": "Toplam",
-            "es": "total"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_2_nbt_b_7__g8",
-      "concept": "ccss_2_nbt_b_7",
-      "text": {
-        "en": "A jar holds 600 marbles. Then 375 marbles are taken out. How many marbles are left in the jar?",
-        "de": "Ein Glas enthält 600 Murmeln. Dann werden 375 Murmeln herausgenommen. Wie viele Murmeln sind im Glas übrig?",
-        "tr": "Bir kavanozda 600 bilye var. Sonra 375 bilye çıkarılıyor. Kavanozda kaç bilye kaldı?",
-        "es": "Un frasco tiene 600 canicas. Luego se sacan 375 canicas. ¿Cuántas canicas quedan en el frasco?"
-      },
-      "answer": "225",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "left",
-          "text": {
-            "en": "left",
-            "de": "übrig",
-            "tr": "kaldı",
-            "es": "quedan"
-          }
-        }
-      ],
+      "key_terms": [],
       "translation_status": {
         "en": "human",
         "de": "machine",

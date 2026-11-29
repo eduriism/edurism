@@ -213,47 +213,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_6_ee_c_9__g6",
-      "concept": "ccss_6_ee_c_9",
-      "text": {
-        "en": "A car moves at a constant speed of 65 km per hour. The distance it travels is $d = 65t$ km, where $t$ is the time in hours. What is the distance after 3 hours, in kilometres?",
-        "de": "Ein Auto fährt mit einer konstanten Geschwindigkeit von 65 km pro Stunde. Die Strecke, die es zurücklegt, ist $d = 65t$ km, wobei $t$ die Zeit in Stunden ist. Wie groß ist die Strecke nach 3 Stunden, in Kilometern?",
-        "tr": "Bir araba saatte sabit 65 km hızla hareket ediyor. Aldığı yol $d = 65t$ km'dir; burada $t$ saat cinsinden zamandır. 3 saat sonra alınan yol kaç kilometredir?",
-        "es": "Un coche se mueve a una velocidad constante de 65 km por hora. La distancia que recorre es $d = 65t$ km, donde $t$ es el tiempo en horas. ¿Cuál es la distancia después de 3 horas, en kilómetros?"
-      },
-      "answer": "195",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "constant_speed",
-          "text": {
-            "en": "constant speed",
-            "de": "konstanten Geschwindigkeit",
-            "tr": "sabit",
-            "es": "velocidad constante"
-          }
-        },
-        {
-          "id": "distance",
-          "text": {
-            "en": "distance",
-            "de": "Strecke",
-            "tr": "yol",
-            "es": "distancia"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_6_ee_c_9__g7",
       "concept": "ccss_6_ee_c_9",
       "text": {
@@ -281,47 +240,6 @@
             "de": "Bleistifte",
             "tr": "kalem",
             "es": "lápices"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_6_ee_c_9__g8",
-      "concept": "ccss_6_ee_c_9",
-      "text": {
-        "en": "A taxi charges 3 euros to start, then 4 euros for each kilometre. The total cost is $C = 3 + 4k$, where $k$ is the number of kilometres. What is the cost for 5 kilometres, in euros?",
-        "de": "Ein Taxi kostet 3 Euro Grundgebühr, dann 4 Euro für jeden Kilometer. Die Gesamtkosten sind $C = 3 + 4k$, wobei $k$ die Anzahl der Kilometer ist. Wie hoch sind die Kosten für 5 Kilometer, in Euro?",
-        "tr": "Bir taksi başlangıç ücreti olarak 3 euro, sonra her kilometre için 4 euro alır. Toplam ücret $C = 3 + 4k$ şeklindedir; burada $k$ kilometre sayısıdır. 5 kilometrelik yolculuğun ücreti kaç eurodur?",
-        "es": "Un taxi cobra 3 euros por el inicio del servicio, y después 4 euros por cada kilómetro. El coste total es $C = 3 + 4k$, donde $k$ es el número de kilómetros. ¿Cuál es el coste por 5 kilómetros, en euros?"
-      },
-      "answer": "23",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "kilometre",
-          "text": {
-            "en": "kilometres",
-            "de": "Kilometer",
-            "tr": "kilometre",
-            "es": "kilómetros"
-          }
-        },
-        {
-          "id": "total_cost",
-          "text": {
-            "en": "cost",
-            "de": "Kosten",
-            "tr": "ücret",
-            "es": "coste"
           }
         }
       ],

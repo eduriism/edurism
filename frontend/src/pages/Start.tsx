@@ -3,6 +3,10 @@ import { useNavigate } from 'react-router';
 import { LanguagePicker } from '../components/LanguagePicker';
 import { MapPicker } from '../components/MapPicker';
 import { MathText } from '../components/MathText';
+import { Arrow } from '../components/Arrow';
+import { FlowPage } from '../components/FlowPage';
+import { FlowError, FlowLoading } from '../components/FlowStates';
+import { TrailLoader } from '../components/TrailLoader';
 import { useContent, useGraph } from '../content/ContentProvider';
 import { localized } from '../content/load';
 import { covered, type GraphIndex, type Level } from '../content/graph';
@@ -57,17 +61,9 @@ export function Start() {
   }, [phase]);
 
   if (graph.status === 'loading' || (graph.status === 'none' && content.status === 'loading'))
-    return (
-      <div className="flow">
-        <p role="status">{t('content.loading')}</p>
-      </div>
-    );
+    return <FlowLoading stage={1} text={t('content.loading')} />;
   if (graph.status === 'error' || (graph.status === 'none' && content.status === 'error'))
-    return (
-      <div className="flow">
-        <p role="alert">{t('content.error')}</p>
-      </div>
-    );
+    return <FlowError stage={1} message={t('content.error')} />;
 
   const g = graph.status === 'ready' ? graph.index : null;
   const pack = content.status === 'ready' ? content.index : null;
@@ -132,64 +128,68 @@ export function Start() {
   };
 
   return (
-    <div className="flow step-enter">
-      <header className="flex flex-col gap-3">
-        <h1 id={`${ids}-title`} className="page-title">
-          {t('start.title')}
-        </h1>
-        <p className="lead">{t(g ? 'start.intro.open' : 'start.intro')}</p>
-      </header>
-
+    <FlowPage
+      stage={1}
+      titleId={`${ids}-title`}
+      title={t('start.title')}
+      lead={t(g ? 'start.intro.open' : 'start.intro')}
+    >
       <form
         onSubmit={(e) => {
           void onSubmit(e);
         }}
         noValidate
         aria-labelledby={`${ids}-title`}
-        className="flex flex-col gap-8"
+        className="flex flex-col gap-6"
       >
-        <div className="flex flex-col gap-1">
-          <LanguagePicker
-            label={t('onboarding.thinkLang.label')}
-            hint={t('onboarding.thinkLang.hint')}
-            placeholder={t('onboarding.lang.placeholder')}
-            noResultsText={t('onboarding.lang.noResults')}
-            uiLang={uiLang}
-            value={think}
-            pinned={PINNED}
-            onChange={(code) => {
-              setThink(code);
-              setLang(code);
-            }}
-          />
-          {submitted && think === null ? (
-            <p role="alert" className="text-base text-coral-ink">
-              {t('onboarding.thinkLang.missing')}
-            </p>
-          ) : null}
-        </div>
+        <div className="card flex flex-col gap-5">
+          <SectionHeading n={1} text={t('start.section.languages')} />
+          <div className="grid gap-5 sm:grid-cols-2">
+            <div className="flex flex-col gap-1">
+              <LanguagePicker
+                label={t('onboarding.thinkLang.label')}
+                hint={t('onboarding.thinkLang.hint')}
+                placeholder={t('onboarding.lang.placeholder')}
+                noResultsText={t('onboarding.lang.noResults')}
+                uiLang={uiLang}
+                value={think}
+                pinned={PINNED}
+                onChange={(code) => {
+                  setThink(code);
+                  setLang(code);
+                }}
+              />
+              {submitted && think === null ? (
+                <p role="alert" className="text-base text-coral-ink">
+                  {t('onboarding.thinkLang.missing')}
+                </p>
+              ) : null}
+            </div>
 
-        <div className="flex flex-col gap-1">
-          <LanguagePicker
-            label={t('onboarding.classLang.label')}
-            hint={t('onboarding.classLang.hint')}
-            placeholder={t('onboarding.lang.placeholder')}
-            noResultsText={t('onboarding.lang.noResults')}
-            uiLang={uiLang}
-            value={clsValue}
-            pinned={PINNED}
-            codes={classCodes}
-            onChange={setCls}
-          />
-          {submitted && clsValue === null ? (
-            <p role="alert" className="text-base text-coral-ink">
-              {t('onboarding.classLang.missing')}
-            </p>
-          ) : null}
+            <div className="flex flex-col gap-1">
+              <LanguagePicker
+                label={t('onboarding.classLang.label')}
+                hint={t('onboarding.classLang.hint')}
+                placeholder={t('onboarding.lang.placeholder')}
+                noResultsText={t('onboarding.lang.noResults')}
+                uiLang={uiLang}
+                value={clsValue}
+                pinned={PINNED}
+                codes={classCodes}
+                onChange={setCls}
+              />
+              {submitted && clsValue === null ? (
+                <p role="alert" className="text-base text-coral-ink">
+                  {t('onboarding.classLang.missing')}
+                </p>
+              ) : null}
+            </div>
+          </div>
         </div>
 
         {g ? (
-          <>
+          <div className="card flex flex-col gap-6">
+            <SectionHeading n={2} text={t('start.section.exercise')} />
             <div className="flex flex-col gap-2">
               <label htmlFor={`${ids}-problem`} className="text-lg font-semibold text-navy">
                 {t('start.open.label')}
@@ -210,7 +210,7 @@ export function Start() {
                   setProblemText(e.target.value);
                   if (phase.kind !== 'reading') setPhase({ kind: 'idle' });
                 }}
-                className="field mt-1 min-h-28 resize-y leading-relaxed"
+                className="field mt-1 min-h-32 resize-y bg-cloud text-lg leading-relaxed focus:bg-white"
               />
               {problemMissing ? (
                 <p id={`${ids}-problem-error`} role="alert" className="text-base text-coral-ink">
@@ -228,67 +228,66 @@ export function Start() {
               />
             </div>
 
-            <div className="flex flex-col gap-2">
-              <label htmlFor={`${ids}-answer`} className="text-base font-semibold text-navy">
-                {t('start.open.answer')}
-              </label>
-              <input
-                id={`${ids}-answer`}
-                type="text"
-                dir="auto"
-                maxLength={200}
-                value={answer}
-                onChange={(e) => {
-                  setAnswer(e.target.value);
-                }}
-                className="field max-w-md"
-              />
+            <div className="grid gap-5 sm:grid-cols-[1fr_auto] sm:items-start">
+              <div className="flex flex-col gap-2">
+                <label htmlFor={`${ids}-answer`} className="text-base font-semibold text-navy">
+                  {t('start.open.answer')}
+                </label>
+                <input
+                  id={`${ids}-answer`}
+                  type="text"
+                  dir="auto"
+                  maxLength={200}
+                  value={answer}
+                  onChange={(e) => {
+                    setAnswer(e.target.value);
+                  }}
+                  className="field"
+                />
+              </div>
+
+              <fieldset className="min-w-0">
+                <legend className="mb-2 text-base font-semibold text-navy">
+                  {t('start.level.label')}
+                </legend>
+                <div className="flex flex-wrap gap-1 rounded-3xl bg-cloud p-1 sm:rounded-full">
+                  {LEVELS.map((lv) => (
+                    <label
+                      key={lv}
+                      className="flex min-h-11 cursor-pointer items-center rounded-full px-4 text-base text-navy transition-colors hover:bg-mist has-checked:bg-navy has-checked:text-cloud has-focus-visible:outline-3 has-focus-visible:outline-offset-2 has-focus-visible:outline-harbor has-focus-visible:outline-solid"
+                    >
+                      <input
+                        type="radio"
+                        name={`${ids}-level`}
+                        value={lv}
+                        checked={level === lv}
+                        onChange={() => {
+                          setLevel(lv);
+                        }}
+                        className="sr-only"
+                      />
+                      <span>{t(`start.level.${lv}`)}</span>
+                    </label>
+                  ))}
+                </div>
+              </fieldset>
             </div>
 
-            <fieldset className="flex flex-col gap-2">
-              <legend className="text-base font-semibold text-navy">
-                {t('start.level.label')}
-              </legend>
-              <div className="flex flex-wrap gap-2">
-                {LEVELS.map((lv) => (
-                  <label
-                    key={lv}
-                    className="flex cursor-pointer items-center gap-2 rounded-full border-2 border-mist px-4 py-2 has-[:checked]:border-navy"
-                  >
-                    <input
-                      type="radio"
-                      name={`${ids}-level`}
-                      value={lv}
-                      checked={level === lv}
-                      onChange={() => {
-                        setLevel(lv);
-                      }}
-                    />
-                    <span>{t(`start.level.${lv}`)}</span>
-                  </label>
-                ))}
-              </div>
-            </fieldset>
-
-            <div className="flex flex-col items-start gap-3">
+            <div className="flex flex-col items-stretch gap-3 sm:items-start">
               <button
                 type="submit"
-                className="btn-primary min-h-14 px-8 text-lg"
+                className="btn-primary min-h-14 w-full px-8 text-lg sm:w-auto"
                 disabled={phase.kind === 'reading'}
               >
                 {phase.kind === 'reading' ? t('start.open.reading') : t('start.open.submit')}
+                <Arrow />
               </button>
               <p className="text-sm text-slate">{t('start.open.privacy')}</p>
             </div>
-          </>
+            {phase.kind === 'reading' ? <TrailLoader text={t('start.open.reading')} /> : null}
+          </div>
         ) : null}
       </form>
-
-      {phase.kind === 'reading' ? (
-        <p role="status" className="text-slate">
-          {t('start.open.reading')}
-        </p>
-      ) : null}
 
       {g && phase.kind === 'placed' ? (
         <PlacementCard
@@ -307,7 +306,7 @@ export function Start() {
       {phase.kind === 'unavailable' || phase.kind === 'busy' ? (
         <section
           aria-labelledby={`${ids}-result`}
-          className="flex flex-col gap-2 rounded-3xl border-s-4 border-coral bg-white p-5 sm:p-7"
+          className="card step-enter flex flex-col gap-2 border-s-4 border-coral"
         >
           <h2
             id={`${ids}-result`}
@@ -346,7 +345,19 @@ export function Start() {
           }}
         />
       ) : null}
-    </div>
+    </FlowPage>
+  );
+}
+
+/** Numbered section heading of a Start card. The number is decoration. */
+function SectionHeading({ n, text }: { n: number; text: string }) {
+  return (
+    <h2 className="flex items-baseline gap-2 text-step-1 font-semibold text-navy">
+      <span aria-hidden="true" className="text-slate tabular-nums">
+        {n} ·
+      </span>
+      {text}
+    </h2>
   );
 }
 
@@ -376,7 +387,7 @@ function Examples({
               <button
                 type="button"
                 data-example={ex.id}
-                className="rounded-full border-2 border-mist bg-white px-4 py-2 text-start text-sm text-navy hover:border-navy"
+                className="min-h-11 rounded-full bg-cloud px-4 py-2 text-start text-sm text-navy ring-1 ring-mist transition-shadow hover:ring-navy"
                 onClick={() => {
                   onPick(shownText.text);
                 }}
@@ -435,8 +446,10 @@ function PlacementCard({
   return (
     <section
       aria-labelledby={`${ids}-result`}
-      className={`flex flex-col gap-4 rounded-3xl bg-white p-5 sm:p-7 ${
-        ok ? 'border-2 border-navy' : 'border-s-4 border-coral'
+      className={`step-enter flex flex-col gap-4 ${
+        ok
+          ? 'on-navy rounded-3xl bg-navy p-6 text-cloud sm:p-8'
+          : 'card border-s-4 border-coral text-navy'
       }`}
       data-testid="placement"
     >
@@ -444,12 +457,15 @@ function PlacementCard({
         id={`${ids}-result`}
         ref={headingRef}
         tabIndex={-1}
-        className="text-step-1 font-semibold text-navy"
+        className={`flex items-start gap-3 text-step-1 font-semibold ${ok ? 'text-cloud' : 'text-navy'}`}
       >
-        {title}
+        {ok ? (
+          <span aria-hidden="true" className="found-node node-pop mt-1 size-6 ring-2 ring-lime" />
+        ) : null}
+        <span>{title}</span>
       </h2>
       {concept && areaTitle ? (
-        <p className="-mt-2 text-sm text-slate">
+        <p className={`-mt-2 text-sm ${ok ? 'text-navy-tint' : 'text-slate'}`}>
           {t(`start.level.${concept.level}`)} · {areaTitle.text}
           {name?.auto ? ` · ${t('translation.auto')}` : ''}
         </p>
@@ -462,10 +478,10 @@ function PlacementCard({
       ) : null}
       {okConcept ? (
         <>
-          <p className="text-base text-navy">{t('start.placed.question')}</p>
+          <p className="text-base text-cloud">{t('start.placed.question')}</p>
           <button
             type="button"
-            className="btn-primary self-start"
+            className="btn-lime min-h-14 self-start px-8 text-lg"
             disabled={starting !== null}
             onClick={() => {
               onStart(okConcept.id, suspects);
@@ -477,7 +493,9 @@ function PlacementCard({
       ) : null}
       {alternatives.length > 0 ? (
         <div className="flex flex-col gap-2">
-          <p className="text-sm font-medium text-slate">{t('start.placed.also')}</p>
+          <p className={`text-sm font-medium ${ok ? 'text-navy-tint' : 'text-slate'}`}>
+            {t('start.placed.also')}
+          </p>
           <ul className="flex flex-wrap gap-2">
             {alternatives.map((a) => {
               const alt = label(a);
@@ -485,7 +503,7 @@ function PlacementCard({
                 <li key={a}>
                   <button
                     type="button"
-                    className="btn-secondary"
+                    className={ok ? 'btn-on-navy' : 'btn-secondary'}
                     disabled={starting !== null}
                     onClick={() => {
                       onStart(a, []);
@@ -501,7 +519,7 @@ function PlacementCard({
           </ul>
         </div>
       ) : null}
-      <p className="text-sm text-slate">{t('start.placed.orMap')}</p>
+      <p className={`text-sm ${ok ? 'text-navy-tint' : 'text-slate'}`}>{t('start.placed.orMap')}</p>
     </section>
   );
 }
@@ -526,10 +544,7 @@ function EntryList({
     return concept ? shown(index.content, concept.name, concept.translation_status, langs) : null;
   };
   return (
-    <section
-      aria-labelledby={`${ids}-topics`}
-      className="flex flex-col gap-4 border-t border-mist pt-8"
-    >
+    <section aria-labelledby={`${ids}-topics`} className="card flex flex-col gap-4">
       <h2 id={`${ids}-topics`} className="text-step-1 font-semibold text-navy">
         {t('start.topics.title')}
       </h2>
@@ -541,17 +556,20 @@ function EntryList({
               <button
                 type="button"
                 data-topic={entry.id}
-                className="flex w-full flex-col items-start gap-1 rounded-2xl border-2 border-mist bg-white px-5 py-4 text-start hover:border-navy"
+                className="flex w-full items-center justify-between gap-3 rounded-2xl bg-cloud px-5 py-4 text-start transition-colors hover:bg-lime-wash/60"
                 onClick={() => {
                   onPick(entry.id);
                 }}
               >
-                <span lang={tt?.lang} className="font-semibold text-navy">
-                  {tt?.text ?? localized(entry.text, 'en')?.text ?? entry.id}
+                <span className="flex flex-col items-start gap-1">
+                  <span lang={tt?.lang} className="font-semibold text-navy">
+                    {tt?.text ?? localized(entry.text, 'en')?.text ?? entry.id}
+                  </span>
+                  {tt?.auto ? (
+                    <span className="text-sm text-slate">{t('translation.auto')}</span>
+                  ) : null}
                 </span>
-                {tt?.auto ? (
-                  <span className="text-sm text-slate">{t('translation.auto')}</span>
-                ) : null}
+                <Arrow className="text-navy" />
               </button>
             </li>
           );

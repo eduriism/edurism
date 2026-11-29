@@ -30,6 +30,9 @@ export function Layout({ children }: { children: ReactNode }) {
   const t = useT();
   const { pathname } = useLocation();
   const landing = pathname === '/';
+  // Every learner screen opens on a navy band, so the header stays navy and joins it.
+  // Only the teacher view keeps the light header.
+  const navyHeader = pathname !== '/teacher';
   const mainRef = useRef<HTMLElement>(null);
   const firstPath = useRef(pathname);
 
@@ -46,23 +49,23 @@ export function Layout({ children }: { children: ReactNode }) {
   }, [pathname]);
 
   return (
-    <div className={`flex min-h-dvh flex-col ${landing ? 'bg-navy' : ''}`}>
+    <div className={`flex min-h-dvh flex-col ${landing ? 'bg-navy' : 'bg-cloud bg-map'}`}>
       <a
         href="#main"
         className="sr-only focus:not-sr-only focus:absolute focus:start-3 focus:top-3 focus:z-50 focus:rounded-full focus:bg-lime focus:px-4 focus:py-2 focus:text-navy"
       >
         {t('nav.skipToContent')}
       </a>
-      <header className={landing ? 'on-navy' : 'border-b border-mist bg-cloud/90'}>
+      <header className={navyHeader ? 'on-navy bg-navy' : 'border-b border-mist bg-cloud/90'}>
         <div className="mx-auto flex h-(--header-h) max-w-6xl items-center gap-4 px-5">
           <Link
             to="/"
             aria-label={t('app.name')}
             className="inline-flex min-h-11 items-center rounded-lg"
           >
-            <Wordmark tone={landing ? 'dark' : 'light'} />
+            <Wordmark tone={navyHeader ? 'dark' : 'light'} />
           </Link>
-          <DemoBadge onNavy={landing} />
+          <DemoBadge onNavy={navyHeader} />
         </div>
       </header>
       <main

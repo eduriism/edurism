@@ -154,47 +154,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_hsf_le_a_1__g5",
-      "concept": "ccss_hsf_le_a_1",
-      "text": {
-        "en": "A bacteria count is 100. Each hour the count doubles. What is the count after 4 hours?",
-        "de": "Eine Bakterienanzahl beträgt 100. Jede Stunde verdoppelt sich die Anzahl. Wie groß ist die Anzahl nach 4 Stunden?",
-        "tr": "Bir bakteri sayısı 100'dür. Her saat sayı iki katına çıkar. 4 saat sonra sayı kaç olur?",
-        "es": "El recuento de bacterias es 100. Cada hora el recuento se duplica. ¿Cuál es el recuento después de 4 horas?"
-      },
-      "answer": "1600",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "count",
-          "text": {
-            "en": "count",
-            "de": "Anzahl",
-            "tr": "sayı",
-            "es": "recuento"
-          }
-        },
-        {
-          "id": "double",
-          "text": {
-            "en": "doubles",
-            "de": "verdoppelt",
-            "tr": "iki katına çıkar",
-            "es": "duplica"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_hsf_le_a_1__g6",
       "concept": "ccss_hsf_le_a_1",
       "text": {
@@ -222,47 +181,6 @@
             "de": "Population",
             "tr": "popülasyon",
             "es": "población"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_hsf_le_a_1__g7",
-      "concept": "ccss_hsf_le_a_1",
-      "text": {
-        "en": "A savings account starts with 1000 euros. Each year the amount grows by 10 percent of the amount at the start of that year. How many euros are in the account after 2 years?",
-        "de": "Ein Sparkonto startet mit 1000 Euro. Jedes Jahr wächst der Betrag um 10 Prozent des Betrags am Anfang des Jahres. Wie viele Euro sind nach 2 Jahren auf dem Konto?",
-        "tr": "Bir tasarruf hesabı 1000 euro ile başlar. Her yıl miktar, o yılın başındaki miktarın %10'u kadar artar. 2 yıl sonra hesapta kaç euro olur?",
-        "es": "Una cuenta de ahorros empieza con 1000 euros. Cada año la cantidad aumenta un 10 por ciento de la cantidad al inicio de ese año. ¿Cuántos euros hay en la cuenta después de 2 años?"
-      },
-      "answer": "1210",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "percent",
-          "text": {
-            "en": "percent",
-            "de": "Prozent",
-            "tr": "%",
-            "es": "por ciento"
-          }
-        },
-        {
-          "id": "start",
-          "text": {
-            "en": "start",
-            "de": "Anfang",
-            "tr": "başındaki",
-            "es": "inicio"
           }
         }
       ],

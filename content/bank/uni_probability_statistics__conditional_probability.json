@@ -108,56 +108,6 @@
       "review": "auto"
     },
     {
-      "id": "uni_probability_statistics__conditional_probability__g5",
-      "concept": "uni_probability_statistics__conditional_probability",
-      "text": {
-        "en": "In a class, $P(A) = \\frac{6}{10}$ and $P(B \\mid A) = \\frac{1}{5}$. Find $P(A \\text{ and } B)$.",
-        "de": "In einer Klasse ist $P(A) = \\frac{6}{10}$ und $P(B \\mid A) = \\frac{1}{5}$. Berechne $P(A \\text{ und } B)$."
-      },
-      "answer": "0.12",
-      "answer_type": "decimal",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "uni_probability_statistics__conditional_probability__g6",
-      "concept": "uni_probability_statistics__conditional_probability",
-      "text": {
-        "en": "A survey of 60 people found 24 own a car and 6 of these car owners also own a bike. Find the probability that a randomly chosen person owns a bike, given they own a car.",
-        "de": "Eine Umfrage unter 60 Personen ergab, dass 24 ein Auto besitzen und 6 dieser Autobesitzer auch ein Fahrrad besitzen. Berechne die Wahrscheinlichkeit, dass eine zufällig gewählte Person ein Fahrrad besitzt, unter der Bedingung, dass sie ein Auto besitzt.",
-        "tr": "60 kişilik bir ankette 24 kişinin arabası olduğu ve bu araba sahiplerinden 6 kişinin ayrıca bisikletinin de olduğu bulundu. Arabası olduğu verildiğinde, rastgele seçilen bir kişinin bisikletinin olma olasılığını bulun.",
-        "es": "Una encuesta a 60 personas encontró que 24 tienen coche y 6 de estas personas con coche también tienen bicicleta. Calcula la probabilidad de que una persona elegida al azar tenga bicicleta, dado que tiene coche."
-      },
-      "answer": "0.25",
-      "answer_type": "decimal",
-      "key_terms": [
-        {
-          "id": "given",
-          "text": {
-            "en": "given",
-            "de": "unter der Bedingung",
-            "tr": "verildiğinde",
-            "es": "dado"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "uni_probability_statistics__conditional_probability__g7",
       "concept": "uni_probability_statistics__conditional_probability",
       "text": {

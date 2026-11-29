@@ -93,47 +93,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_5_nf_b_3__g4",
-      "concept": "ccss_5_nf_b_3",
-      "text": {
-        "en": "A sack holds 20 kg of rice. It is shared equally among 6 people. How many kilograms does each person get? Give the answer as a fraction.",
-        "de": "Ein Sack enthält 20 kg Reis. Er wird gleichmäßig auf 6 Personen verteilt. Wie viele Kilogramm bekommt jede Person? Gib die Antwort als Bruch an.",
-        "tr": "Bir çuvalda 20 kg pirinç var. Bu pirinç 6 kişiye eşit olarak paylaştırılıyor. Her kişi kaç kilogram alır? Cevabı kesir olarak verin.",
-        "es": "Un saco contiene 20 kg de arroz. Se reparte en partes iguales entre 6 personas. ¿Cuántos kilogramos recibe cada persona? Dé la respuesta como fracción."
-      },
-      "answer": "10/3",
-      "answer_type": "fraction",
-      "key_terms": [
-        {
-          "id": "sack",
-          "text": {
-            "en": "sack",
-            "de": "Sack",
-            "tr": "çuval",
-            "es": "saco"
-          }
-        },
-        {
-          "id": "equally",
-          "text": {
-            "en": "equally",
-            "de": "gleichmäßig",
-            "tr": "eşit olarak",
-            "es": "iguales"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_5_nf_b_3__g5",
       "concept": "ccss_5_nf_b_3",
       "text": {
@@ -234,38 +193,6 @@
             "de": "Stücke",
             "tr": "parça",
             "es": "trozos"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_5_nf_b_3__g8",
-      "concept": "ccss_5_nf_b_3",
-      "text": {
-        "en": "What fraction is equal to 8 divided by 3? The fraction must have 8 on top. Give the answer as a fraction.",
-        "de": "Welcher Bruch ist gleich 8 geteilt durch 3? Der Bruch muss im Zähler eine 8 haben. Gib die Antwort als Bruch an.",
-        "tr": "8 bölü 3 hangi kesre eşittir? Kesrin payı 8 olmalıdır. Cevabı kesir olarak verin.",
-        "es": "¿Qué fracción es igual a 8 dividido entre 3? La fracción debe tener 8 en el numerador. Dé la respuesta como fracción."
-      },
-      "answer": "8/3",
-      "answer_type": "fraction",
-      "key_terms": [
-        {
-          "id": "fraction",
-          "text": {
-            "en": "fraction",
-            "de": "Bruch",
-            "tr": "kesir",
-            "es": "fracción"
           }
         }
       ],

@@ -8,38 +8,6 @@
   },
   "questions": [
     {
-      "id": "ccss_1_nbt_c_5__g1",
-      "concept": "ccss_1_nbt_c_5",
-      "text": {
-        "en": "Ali has 62 stickers and gives away 10 of them. How many stickers does Ali have now? Explain how you worked it out.",
-        "de": "Ali hat 62 Sticker und gibt 10 davon weg. Wie viele Sticker hat Ali jetzt? Erkläre, wie du es herausgefunden hast.",
-        "tr": "Ali'nin 62 çıkartması var ve bunların 10 tanesini veriyor. Ali'nin şimdi kaç çıkartması var? Bunu nasıl çözdüğünü açıkla.",
-        "es": "Ali tiene 62 stickers y regala 10 de ellos. ¿Cuántos stickers tiene Ali ahora? Explica cómo lo calculaste."
-      },
-      "answer": "52",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "stickers",
-          "text": {
-            "en": "stickers",
-            "de": "Sticker",
-            "tr": "çıkartması",
-            "es": "stickers"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_1_nbt_c_5__g3",
       "concept": "ccss_1_nbt_c_5",
       "text": {
@@ -72,38 +40,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_1_nbt_c_5__g4",
-      "concept": "ccss_1_nbt_c_5",
-      "text": {
-        "en": "A jar has 34 sweets. Find the number of sweets after 10 more are added. Explain how you worked it out.",
-        "de": "Ein Glas hat 34 Bonbons. Finde die Anzahl der Bonbons, nachdem 10 weitere hinzugefügt wurden. Erkläre, wie du es herausgefunden hast.",
-        "tr": "Bir kavanozda 34 şeker var. 10 şeker daha eklendikten sonra şeker sayısını bul. Bunu nasıl çözdüğünü açıkla.",
-        "es": "Un frasco tiene 34 caramelos. Calcula el número de caramelos después de añadir 10 más. Explica cómo lo calculaste."
-      },
-      "answer": "44",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "sweets",
-          "text": {
-            "en": "sweets",
-            "de": "Bonbons",
-            "tr": "şeker",
-            "es": "caramelos"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_1_nbt_c_5__g5",
       "concept": "ccss_1_nbt_c_5",
       "text": {
@@ -122,102 +58,6 @@
             "de": "Fahrgäste",
             "tr": "yolcu",
             "es": "pasajeros"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_1_nbt_c_5__g6",
-      "concept": "ccss_1_nbt_c_5",
-      "text": {
-        "en": "A jar has 58 sweets. Find the number of sweets after 10 more are added. Explain how you worked it out.",
-        "de": "Ein Glas hat 58 Bonbons. Finde die Anzahl der Bonbons, nachdem 10 weitere hinzugefügt wurden. Erkläre, wie du es herausgefunden hast.",
-        "tr": "Bir kavanozda 58 şeker var. 10 şeker daha eklendikten sonra şeker sayısını bul. Bunu nasıl çözdüğünü açıkla.",
-        "es": "Un frasco tiene 58 caramelos. Calcula el número de caramelos después de añadir 10 más. Explica cómo lo calculaste."
-      },
-      "answer": "68",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "sweets",
-          "text": {
-            "en": "sweets",
-            "de": "Bonbons",
-            "tr": "şeker",
-            "es": "caramelos"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_1_nbt_c_5__g7",
-      "concept": "ccss_1_nbt_c_5",
-      "text": {
-        "en": "A box holds 38 pencils. Mia puts 10 more pencils into the box. How many pencils are in the box now? Explain your method in words.",
-        "de": "Eine Schachtel enthält 38 Bleistifte. Mia legt 10 weitere Bleistifte in die Schachtel. Wie viele Bleistifte sind jetzt in der Schachtel? Erkläre deine Methode mit Worten.",
-        "tr": "Bir kutuya 38 kurşun kalem sığıyor. Mia kutuya 10 kurşun kalem daha koyuyor. Şimdi kutuda kaç kurşun kalem var? Yönteminizi sözlerle açıklayın.",
-        "es": "Una caja contiene 38 lápices. Mia pone 10 lápices más en la caja. ¿Cuántos lápices hay en la caja ahora? Explica tu método con palabras."
-      },
-      "answer": "48",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "pencils",
-          "text": {
-            "en": "pencils",
-            "de": "Bleistifte",
-            "tr": "kurşun kalem",
-            "es": "lápices"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_1_nbt_c_5__g8",
-      "concept": "ccss_1_nbt_c_5",
-      "text": {
-        "en": "Ali has 45 stickers and gives away 10 of them. How many stickers does Ali have now? Explain how you worked it out.",
-        "de": "Ali hat 45 Sticker und gibt 10 davon weg. Wie viele Sticker hat Ali jetzt? Erkläre, wie du es herausgefunden hast.",
-        "tr": "Ali'nin 45 çıkartması var ve bunların 10 tanesini veriyor. Ali'nin şimdi kaç çıkartması var? Bunu nasıl çözdüğünü açıkla.",
-        "es": "Ali tiene 45 stickers y regala 10 de ellos. ¿Cuántos stickers tiene Ali ahora? Explica cómo lo calculaste."
-      },
-      "answer": "35",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "stickers",
-          "text": {
-            "en": "stickers",
-            "de": "Sticker",
-            "tr": "çıkartması",
-            "es": "stickers"
           }
         }
       ],

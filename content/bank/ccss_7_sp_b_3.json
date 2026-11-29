@@ -213,38 +213,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_7_sp_b_3__g6",
-      "concept": "ccss_7_sp_b_3",
-      "text": {
-        "en": "Shop A sells cups with a mean price of 4 euros. Shop B has a mean price of 7 euros. Both shops have a mean absolute deviation of 1 euros. What multiple of the mean absolute deviation is the difference between the means?",
-        "de": "Laden A verkauft Becher mit einem mittleren Preis von 4 Euro. Laden B hat einen mittleren Preis von 7 Euro. Beide Läden haben eine mittlere absolute Abweichung von 1 Euro. Das Vielfache der mittleren absoluten Abweichung ergibt die Differenz der Mittelwerte: Welches Vielfache ist die Differenz der Mittelwerte?",
-        "tr": "A mağazası ortalama fiyatı 4 avro olan bardaklar satmaktadır. B mağazasının ortalama fiyatı 7 avrodur. İki mağazanın da ortalama mutlak sapması 1 avrodur. İki ortalama arasındaki fark, ortalama mutlak sapmanın hangi katıdır?",
-        "es": "La tienda A vende tazas con un precio medio de 4 euros. La tienda B tiene un precio medio de 7 euros. Ambas tiendas tienen una desviación media absoluta de 1 euros. ¿Qué múltiplo de la desviación media absoluta es la diferencia entre las medias?"
-      },
-      "answer": "3",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "multiple",
-          "text": {
-            "en": "multiple",
-            "de": "Vielfache",
-            "tr": "katıdır",
-            "es": "múltiplo"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_7_sp_b_3__g7",
       "concept": "ccss_7_sp_b_3",
       "text": {
@@ -272,47 +240,6 @@
             "de": "Lücke",
             "tr": "aralık",
             "es": "separación"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_7_sp_b_3__g8",
-      "concept": "ccss_7_sp_b_3",
-      "text": {
-        "en": "The mean time for Group X to finish a puzzle is 24 minutes. For Group Y it is 9 minutes. Each group's mean absolute deviation is 5 minutes. Find the difference of the means divided by the mean absolute deviation.",
-        "de": "Die mittlere Zeit, die Gruppe X für das Lösen eines Puzzles braucht, beträgt 24 Minuten. Für Gruppe Y beträgt sie 9 Minuten. Die mittlere absolute Abweichung jeder Gruppe beträgt 5 Minuten. Berechne die Differenz der Mittelwerte geteilt durch die mittlere absolute Abweichung.",
-        "tr": "X grubunun bir bulmacayı bitirmesi için geçen ortalama süre 24 dakikadır. Y grubu için bu süre 9 dakikadır. Her grubun ortalama mutlak sapması 5 dakikadır. İki ortalamanın farkını ortalama mutlak sapmaya bölün.",
-        "es": "El tiempo medio que el Grupo X tarda en terminar un rompecabezas es de 24 minutos. Para el Grupo Y es de 9 minutos. La desviación media absoluta de cada grupo es de 5 minutos. Calcula la diferencia de las medias dividida entre la desviación media absoluta."
-      },
-      "answer": "3",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "puzzle",
-          "text": {
-            "en": "puzzle",
-            "de": "Puzzles",
-            "tr": "bulmacayı",
-            "es": "rompecabezas"
-          }
-        },
-        {
-          "id": "difference",
-          "text": {
-            "en": "difference",
-            "de": "Differenz",
-            "tr": "farkını",
-            "es": "diferencia"
           }
         }
       ],

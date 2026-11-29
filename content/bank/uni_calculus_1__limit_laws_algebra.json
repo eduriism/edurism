@@ -96,28 +96,6 @@
       "review": "auto"
     },
     {
-      "id": "uni_calculus_1__limit_laws_algebra__g5",
-      "concept": "uni_calculus_1__limit_laws_algebra",
-      "text": {
-        "en": "Find $\\lim_{x \\to 5} \\frac{\\sqrt{x + 4} - \\sqrt{5 + 4}}{x - 5}$. Give the answer as a fraction.",
-        "de": "Berechne $\\lim_{x \\to 5} \\frac{\\sqrt{x + 4} - \\sqrt{5 + 4}}{x - 5}$. Gib das Ergebnis als Bruch an.",
-        "tr": "$\\lim_{x \\to 5} \\frac{\\sqrt{x + 4} - \\sqrt{5 + 4}}{x - 5}$ limitini bulunuz. Cevabı kesir olarak veriniz.",
-        "es": "Calcula $\\lim_{x \\to 5} \\frac{\\sqrt{x + 4} - \\sqrt{5 + 4}}{x - 5}$. Da la respuesta como una fracción."
-      },
-      "answer": "1/6",
-      "answer_type": "fraction",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "uni_calculus_1__limit_laws_algebra__g6",
       "concept": "uni_calculus_1__limit_laws_algebra",
       "text": {

@@ -23,10 +23,7 @@ export function TermCard({
   const t = useT();
   const id = useId();
   return (
-    <article
-      aria-labelledby={`${id}-term`}
-      className="flex h-full flex-col gap-3 rounded-2xl border-2 border-mist bg-white p-5"
-    >
+    <article aria-labelledby={`${id}-term`} className="card flex h-full flex-col gap-3 p-5 sm:p-6">
       <h2
         id={`${id}-term`}
         lang={term.lang}
@@ -37,8 +34,8 @@ export function TermCard({
       </h2>
       {termAuto ? <p className="-mt-2 text-sm text-slate">{t('translation.auto')}</p> : null}
       {translation ? (
-        <p className="flex flex-wrap items-baseline gap-x-2 text-lg text-navy">
-          <span className="text-sm font-medium text-slate">
+        <p className="flex flex-wrap items-center gap-x-2 gap-y-1 text-lg text-navy">
+          <span className="chip bg-mist text-navy">
             {t('words.translationIn', { language: translationLanguageName })}
           </span>
           <span

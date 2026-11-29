@@ -182,38 +182,6 @@
       "review": "auto"
     },
     {
-      "id": "uni_probability_statistics__poisson_distribution__g6",
-      "concept": "uni_probability_statistics__poisson_distribution",
-      "text": {
-        "en": "The number of typing errors per page follows a Poisson distribution. The variance of the number of errors per page is 9. What is the mean number of errors per page?",
-        "de": "Die Anzahl der Tippfehler pro Seite folgt einer Poisson-Verteilung. Die Varianz der Anzahl der Fehler pro Seite beträgt 9. Wie groß ist der Mittelwert der Anzahl der Fehler pro Seite?",
-        "tr": "Sayfa başına yazım hatası sayısı bir Poisson dağılımını izler. Sayfa başına hata sayısının varyansı 9'dur. Sayfa başına hata sayısının ortalaması nedir?",
-        "es": "El número de errores de escritura por página sigue una distribución de Poisson. La varianza del número de errores por página es 9. ¿Cuál es la media del número de errores por página?"
-      },
-      "answer": "9",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "variance",
-          "text": {
-            "en": "variance",
-            "de": "Varianz",
-            "tr": "varyansı",
-            "es": "varianza"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "uni_probability_statistics__poisson_distribution__g7",
       "concept": "uni_probability_statistics__poisson_distribution",
       "text": {
@@ -224,38 +192,6 @@
       },
       "answer": "1.5",
       "answer_type": "decimal",
-      "key_terms": [
-        {
-          "id": "variance",
-          "text": {
-            "en": "variance",
-            "de": "Varianz",
-            "tr": "varyansı",
-            "es": "varianza"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "uni_probability_statistics__poisson_distribution__g8",
-      "concept": "uni_probability_statistics__poisson_distribution",
-      "text": {
-        "en": "The number of typos per page in a book follows a Poisson distribution with mean 4. Find the variance of the number of typos per page.",
-        "de": "Die Anzahl der Tippfehler pro Seite in einem Buch folgt einer Poisson-Verteilung mit Mittelwert 4. Bestimme die Varianz der Anzahl der Tippfehler pro Seite.",
-        "tr": "Bir kitapta sayfa başına yazım hatası sayısı, ortalaması 4 olan bir Poisson dağılımını izler. Sayfa başına yazım hatası sayısının varyansını bulun.",
-        "es": "El número de erratas por página en un libro sigue una distribución de Poisson con media 4. Calcula la varianza del número de erratas por página."
-      },
-      "answer": "4",
-      "answer_type": "integer",
       "key_terms": [
         {
           "id": "variance",

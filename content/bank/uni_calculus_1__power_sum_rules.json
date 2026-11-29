@@ -11,10 +11,10 @@
       "id": "uni_calculus_1__power_sum_rules__g1",
       "concept": "uni_calculus_1__power_sum_rules",
       "text": {
-        "en": "Let $h(x) = \\frac{{6}}{{x^{{2}}}}$. Find $h'(1)$.",
-        "de": "Sei $h(x) = \\frac{{6}}{{x^{{2}}}}$. Bestimme $h'(1)$.",
-        "tr": "$h(x) = \\frac{{6}}{{x^{{2}}}}$ olsun. $h'(1)$ değerini bulun.",
-        "es": "Sea $h(x) = \\frac{{6}}{{x^{{2}}}}$. Halla $h'(1)$."
+        "en": "Let $h(x) = \\frac{6}{{x^{2}}}$. Find $h'(1)$.",
+        "de": "Sei $h(x) = \\frac{6}{{x^{2}}}$. Bestimme $h'(1)$.",
+        "tr": "$h(x) = \\frac{6}{{x^{2}}}$ olsun. $h'(1)$ değerini bulun.",
+        "es": "Sea $h(x) = \\frac{6}{{x^{2}}}$. Halla $h'(1)$."
       },
       "answer": "-12",
       "answer_type": "integer",
@@ -33,10 +33,10 @@
       "id": "uni_calculus_1__power_sum_rules__g2",
       "concept": "uni_calculus_1__power_sum_rules",
       "text": {
-        "en": "Let $h(x) = \\frac{{4}}{{x^{{3}}}}$. Find $h'(1)$.",
-        "de": "Sei $h(x) = \\frac{{4}}{{x^{{3}}}}$. Bestimme $h'(1)$.",
-        "tr": "$h(x) = \\frac{{4}}{{x^{{3}}}}$ olsun. $h'(1)$ değerini bulun.",
-        "es": "Sea $h(x) = \\frac{{4}}{{x^{{3}}}}$. Halla $h'(1)$."
+        "en": "Let $h(x) = \\frac{4}{{x^{3}}}$. Find $h'(1)$.",
+        "de": "Sei $h(x) = \\frac{4}{{x^{3}}}$. Bestimme $h'(1)$.",
+        "tr": "$h(x) = \\frac{4}{{x^{3}}}$ olsun. $h'(1)$ değerini bulun.",
+        "es": "Sea $h(x) = \\frac{4}{{x^{3}}}$. Halla $h'(1)$."
       },
       "answer": "-12",
       "answer_type": "integer",
@@ -55,34 +55,12 @@
       "id": "uni_calculus_1__power_sum_rules__g3",
       "concept": "uni_calculus_1__power_sum_rules",
       "text": {
-        "en": "Let $g(x) = 5x^{{3}}$. Find $g'(2)$.",
-        "de": "Sei $g(x) = 5x^{{3}}$. Bestimme $g'(2)$.",
-        "tr": "$g(x) = 5x^{{3}}$ olsun. $g'(2)$ değerini bulun.",
-        "es": "Sea $g(x) = 5x^{{3}}$. Halla $g'(2)$."
+        "en": "Let $g(x) = 5x^{3}$. Find $g'(2)$.",
+        "de": "Sei $g(x) = 5x^{3}$. Bestimme $g'(2)$.",
+        "tr": "$g(x) = 5x^{3}$ olsun. $g'(2)$ değerini bulun.",
+        "es": "Sea $g(x) = 5x^{3}$. Halla $g'(2)$."
       },
       "answer": "60",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "uni_calculus_1__power_sum_rules__g4",
-      "concept": "uni_calculus_1__power_sum_rules",
-      "text": {
-        "en": "Let $g(x) = 3x^{{4}}$. Find $g'(2)$.",
-        "de": "Sei $g(x) = 3x^{{4}}$. Bestimme $g'(2)$.",
-        "tr": "$g(x) = 3x^{{4}}$ olsun. $g'(2)$ değerini bulun.",
-        "es": "Sea $g(x) = 3x^{{4}}$. Halla $g'(2)$."
-      },
-      "answer": "96",
       "answer_type": "integer",
       "key_terms": [],
       "translation_status": {
@@ -163,44 +141,12 @@
       "id": "uni_calculus_1__power_sum_rules__g7",
       "concept": "uni_calculus_1__power_sum_rules",
       "text": {
-        "en": "Let $k(x) = 2\\sqrt{x} + \\frac{{12}}{{x}}$. Find $k'(4)$.",
-        "de": "Gegeben sei $k(x) = 2\\sqrt{x} + \\frac{{12}}{{x}}$. Bestimme $k'(4)$.",
-        "tr": "$k(x) = 2\\sqrt{x} + \\frac{{12}}{{x}}$ olsun. $k'(4)$ değerini bulun.",
-        "es": "Sea $k(x) = 2\\sqrt{x} + \\frac{{12}}{{x}}$. Halla $k'(4)$."
+        "en": "Let $k(x) = 2\\sqrt{x} + \\frac{12}{x}$. Find $k'(4)$.",
+        "de": "Gegeben sei $k(x) = 2\\sqrt{x} + \\frac{12}{x}$. Bestimme $k'(4)$.",
+        "tr": "$k(x) = 2\\sqrt{x} + \\frac{12}{x}$ olsun. $k'(4)$ değerini bulun.",
+        "es": "Sea $k(x) = 2\\sqrt{x} + \\frac{12}{x}$. Halla $k'(4)$."
       },
       "answer": "-0.25",
-      "answer_type": "decimal",
-      "key_terms": [
-        {
-          "id": "square_root",
-          "text": {
-            "en": "\\sqrt{x}",
-            "de": "\\sqrt{x}",
-            "tr": "\\sqrt{x}",
-            "es": "\\sqrt{x}"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "uni_calculus_1__power_sum_rules__g8",
-      "concept": "uni_calculus_1__power_sum_rules",
-      "text": {
-        "en": "Let $k(x) = 6\\sqrt{x} + \\frac{{3}}{{x}}$. Find $k'(4)$.",
-        "de": "Gegeben ist $k(x) = 6\\sqrt{x} + \\frac{{3}}{{x}}$. Bestimme $k'(4)$.",
-        "tr": "$k(x) = 6\\sqrt{x} + \\frac{{3}}{{x}}$ fonksiyonu veriliyor. $k'(4)$ değerini bulun.",
-        "es": "Sea $k(x) = 6\\sqrt{x} + \\frac{{3}}{{x}}$. Halla $k'(4)$."
-      },
-      "answer": "1.3125",
       "answer_type": "decimal",
       "key_terms": [
         {

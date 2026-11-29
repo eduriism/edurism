@@ -177,38 +177,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_3_oa_a_3__g6",
-      "concept": "ccss_3_oa_a_3",
-      "text": {
-        "en": "A box holds 7 pencils. There are 5 boxes. How many pencils are there in total?",
-        "de": "Eine Kiste enthält 7 Stifte. Es gibt 5 Kisten. Wie viele Stifte sind insgesamt da?",
-        "tr": "Bir kutuda 7 kalem vardır. 5 kutu vardır. Toplamda kaç kalem vardır?",
-        "es": "Una caja tiene 7 lápices. Hay 5 cajas. ¿Cuántos lápices hay en total?"
-      },
-      "answer": "35",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "box",
-          "text": {
-            "en": "box",
-            "de": "Kiste",
-            "tr": "kutu",
-            "es": "caja"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_3_oa_a_3__g7",
       "concept": "ccss_3_oa_a_3",
       "text": {
@@ -227,47 +195,6 @@
             "de": "Kuchen",
             "tr": "kek",
             "es": "pasteles"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_3_oa_a_3__g8",
-      "concept": "ccss_3_oa_a_3",
-      "text": {
-        "en": "There are 24 sweets shared equally between 4 children. How many sweets does each child get?",
-        "de": "24 Süßigkeiten werden gleichmäßig auf 4 Kinder verteilt. Wie viele Süßigkeiten bekommt jedes Kind?",
-        "tr": "24 şeker, 4 çocuk arasında eşit olarak paylaştırılıyor. Her çocuk kaç şeker alır?",
-        "es": "Hay 24 caramelos repartidos por igual entre 4 niños. ¿Cuántos caramelos recibe cada niño?"
-      },
-      "answer": "6",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "sweets",
-          "text": {
-            "en": "sweets",
-            "de": "Süßigkeiten",
-            "tr": "şeker",
-            "es": "caramelos"
-          }
-        },
-        {
-          "id": "equally",
-          "text": {
-            "en": "equally",
-            "de": "gleichmäßig",
-            "tr": "eşit olarak",
-            "es": "por igual"
           }
         }
       ],

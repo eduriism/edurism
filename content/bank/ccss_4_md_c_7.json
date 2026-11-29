@@ -158,38 +158,6 @@
       "source_id": "edurism",
       "origin": "generated",
       "review": "auto"
-    },
-    {
-      "id": "ccss_4_md_c_7__g8",
-      "concept": "ccss_4_md_c_7",
-      "text": {
-        "en": "Two angles together make a straight line. One angle is 70 degrees. What is the size of the other angle in degrees?",
-        "de": "Zwei Winkel ergeben zusammen eine gerade Linie. Ein Winkel ist 70 Grad. Wie groß ist der andere Winkel in Grad?",
-        "tr": "İki açı birlikte düz bir çizgi oluşturur. Açılardan biri 70 derecedir. Diğer açının ölçüsü kaç derecedir?",
-        "es": "Dos ángulos juntos forman una línea recta. Un ángulo mide 70 grados. ¿Cuánto mide el otro ángulo en grados?"
-      },
-      "answer": "110",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "straight_line",
-          "text": {
-            "en": "straight line",
-            "de": "gerade Linie",
-            "tr": "düz çizgi",
-            "es": "línea recta"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
     }
   ]
 }

@@ -198,38 +198,6 @@
       "source_id": "edurism",
       "origin": "generated",
       "review": "auto"
-    },
-    {
-      "id": "ccss_4_nbt_b_6__g8",
-      "concept": "ccss_4_nbt_b_6",
-      "text": {
-        "en": "Find the remainder when 3097 is divided by 5.",
-        "de": "Berechne den Rest, wenn 3097 durch 5 geteilt wird.",
-        "tr": "3097 sayısını 5'e böldüğünüzde kalanı bulun.",
-        "es": "Halla el resto cuando 3097 se divide entre 5."
-      },
-      "answer": "2",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "remainder",
-          "text": {
-            "en": "remainder",
-            "de": "Rest",
-            "tr": "kalan",
-            "es": "resto"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
     }
   ]
 }

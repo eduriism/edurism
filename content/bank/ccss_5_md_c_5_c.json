@@ -225,38 +225,6 @@
       "source_id": "edurism",
       "origin": "generated",
       "review": "auto"
-    },
-    {
-      "id": "ccss_5_md_c_5_c__g7",
-      "concept": "ccss_5_md_c_5_c",
-      "text": {
-        "en": "A tank has a base part that is 6 m long, 2 m wide and 3 m high. On top of it sits a second part that is 3 m long, 2 m wide and 2 m high. What is the total volume in cubic metres?",
-        "de": "Ein Tank hat einen unteren Teil, der 6 m lang, 2 m breit und 3 m hoch ist. Darauf sitzt ein zweiter Teil, der 3 m lang, 2 m breit und 2 m hoch ist. Wie groß ist das Gesamtvolumen in Kubikmetern?",
-        "tr": "Bir tankın alt kısmının uzunluğu 6 m, genişliği 2 m ve yüksekliği 3 m'dir. Bunun üzerinde uzunluğu 3 m, genişliği 2 m ve yüksekliği 2 m olan ikinci bir kısım bulunur. Toplam hacim metreküp olarak kaçtır?",
-        "es": "Un tanque tiene una parte inferior que mide 6 m de largo, 2 m de ancho y 3 m de alto. Encima de ella hay una segunda parte que mide 3 m de largo, 2 m de ancho y 2 m de alto. ¿Cuál es el volumen total en metros cúbicos?"
-      },
-      "answer": "48",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "base",
-          "text": {
-            "en": "base",
-            "de": "unteren",
-            "tr": "alt",
-            "es": "inferior"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
     }
   ]
 }

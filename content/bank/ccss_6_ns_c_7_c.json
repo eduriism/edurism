@@ -94,38 +94,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_6_ns_c_7_c__g4",
-      "concept": "ccss_6_ns_c_7_c",
-      "text": {
-        "en": "An account balance is -45 euros. What is the size of this amount in euros, ignoring the sign?",
-        "de": "Ein Kontostand beträgt -45 Euro. Wie groß ist dieser Betrag in Euro, wenn man das Vorzeichen weglässt?",
-        "tr": "Bir hesabın bakiyesi -45 eurodur. İşaretini dikkate almadan, bu miktarın büyüklüğü kaç eurodur?",
-        "es": "El saldo de una cuenta es de -45 euros. ¿Cuál es el valor de esta cantidad en euros, sin tener en cuenta el signo?"
-      },
-      "answer": "45",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "balance",
-          "text": {
-            "en": "balance",
-            "de": "Kontostand",
-            "tr": "bakiye",
-            "es": "saldo"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_6_ns_c_7_c__g5",
       "concept": "ccss_6_ns_c_7_c",
       "text": {
@@ -201,28 +169,6 @@
           }
         }
       ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_6_ns_c_7_c__g8",
-      "concept": "ccss_6_ns_c_7_c",
-      "text": {
-        "en": "Find $|-15|$.",
-        "de": "Berechne $|-15|$.",
-        "tr": "$|-15|$ değerini bulun.",
-        "es": "Halla $|-15|$."
-      },
-      "answer": "15",
-      "answer_type": "integer",
-      "key_terms": [],
       "translation_status": {
         "en": "human",
         "de": "machine",

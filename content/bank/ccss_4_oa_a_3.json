@@ -104,38 +104,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_4_oa_a_3__g4",
-      "concept": "ccss_4_oa_a_3",
-      "text": {
-        "en": "A school buys 4 boxes of pencils with 25 pencils in each box. It gives away 37 pencils. How many pencils are left?",
-        "de": "Eine Schule kauft 4 Schachteln Bleistifte mit je 25 Bleistiften in jeder Schachtel. Sie verschenkt 37 Bleistifte. Wie viele Bleistifte bleiben übrig?",
-        "tr": "Bir okul her biri 25 kalemli 4 kutu kalem alıyor. 37 kalemi dağıtıyor. Kaç kalem kalır?",
-        "es": "Una escuela compra 4 cajas de lápices con 25 lápices en cada caja. Regala 37 lápices. ¿Cuántos lápices quedan?"
-      },
-      "answer": "63",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "boxes",
-          "text": {
-            "en": "boxes",
-            "de": "Schachteln",
-            "tr": "kutu",
-            "es": "cajas"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_4_oa_a_3__g5",
       "concept": "ccss_4_oa_a_3",
       "text": {
@@ -209,38 +177,6 @@
         "es": "Un viaje en taxi cuesta 3 euros más 4 euros por cada kilómetro. El viaje tiene 10 kilómetros de largo. ¿Cuál es el costo total en euros?"
       },
       "answer": "43",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "kilometre",
-          "text": {
-            "en": "kilometre",
-            "de": "Kilometer",
-            "tr": "kilometre",
-            "es": "kilómetro"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_4_oa_a_3__g8",
-      "concept": "ccss_4_oa_a_3",
-      "text": {
-        "en": "A taxi ride costs 5 euros plus 2 euros for each kilometre. The ride is 7 kilometres long. What is the total cost in euros?",
-        "de": "Eine Taxifahrt kostet 5 Euro plus 2 Euro für jeden Kilometer. Die Fahrt ist 7 Kilometer lang. Wie hoch sind die Gesamtkosten in Euro?",
-        "tr": "Bir taksi yolculuğu, her kilometre için 2 avro artı 5 avro tutuyor. Yolculuk 7 kilometre. Toplam ücret kaç avro?",
-        "es": "Un viaje en taxi cuesta 5 euros más 2 euros por cada kilómetro. El viaje tiene 7 kilómetros de largo. ¿Cuál es el costo total en euros?"
-      },
-      "answer": "19",
       "answer_type": "integer",
       "key_terms": [
         {

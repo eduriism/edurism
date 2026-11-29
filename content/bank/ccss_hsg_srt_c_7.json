@@ -148,28 +148,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_hsg_srt_c_7__g6",
-      "concept": "ccss_hsg_srt_c_7",
-      "text": {
-        "en": "Angle $x$ is 20 degrees. What is $\\sin(90^\\circ - x)$ divided by $\\cos x$?",
-        "de": "Winkel $x$ ist 20 Grad. Was ist $\\sin(90^\\circ - x)$ geteilt durch $\\cos x$?",
-        "tr": "Açı $x$ 20 derecedir. $\\sin(90^\\circ - x)$ ifadesinin $\\cos x$ ifadesine bölümü nedir?",
-        "es": "El ángulo $x$ mide 20 grados. ¿Cuánto es $\\sin(90^\\circ - x)$ dividido entre $\\cos x$?"
-      },
-      "answer": "1",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_hsg_srt_c_7__g7",
       "concept": "ccss_hsg_srt_c_7",
       "text": {
@@ -188,38 +166,6 @@
             "de": "spitzer",
             "tr": "dar",
             "es": "agudo"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_hsg_srt_c_7__g8",
-      "concept": "ccss_hsg_srt_c_7",
-      "text": {
-        "en": "Angles $A$ and $B$ are complementary. If $\\sin A = \\frac{5}{13}$, what is $\\cos B$? Give the answer as a fraction.",
-        "de": "Die Winkel $A$ und $B$ sind komplementär. Wenn $\\sin A = \\frac{5}{13}$ ist, was ist $\\cos B$? Gib die Antwort als Bruch an.",
-        "tr": "$A$ ve $B$ açıları tümler açılardır. $\\sin A = \\frac{5}{13}$ ise, $\\cos B$ kaçtır? Cevabı kesir olarak veriniz.",
-        "es": "Los ángulos $A$ y $B$ son complementarios. Si $\\sin A = \\frac{5}{13}$, ¿cuánto es $\\cos B$? Da la respuesta como fracción."
-      },
-      "answer": "5/13",
-      "answer_type": "fraction",
-      "key_terms": [
-        {
-          "id": "complementary",
-          "text": {
-            "en": "complementary",
-            "de": "komplementär",
-            "tr": "tümler",
-            "es": "complementarios"
           }
         }
       ],

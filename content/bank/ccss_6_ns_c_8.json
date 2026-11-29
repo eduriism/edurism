@@ -195,38 +195,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_6_ns_c_8__g6",
-      "concept": "ccss_6_ns_c_8",
-      "text": {
-        "en": "Find the distance between the points (-2, 5) and (-2, -3) on the coordinate plane.",
-        "de": "Bestimme den Abstand zwischen den Punkten (-2, 5) und (-2, -3) im Koordinatensystem.",
-        "tr": "Koordinat düzlemindeki (-2, 5) ve (-2, -3) noktaları arasındaki mesafeyi bulun.",
-        "es": "Halla la distancia entre los puntos (-2, 5) y (-2, -3) en el plano de coordenadas."
-      },
-      "answer": "8",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "distance",
-          "text": {
-            "en": "distance",
-            "de": "Abstand",
-            "tr": "mesafe",
-            "es": "distancia"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_6_ns_c_8__g7",
       "concept": "ccss_6_ns_c_8",
       "text": {
@@ -236,38 +204,6 @@
         "es": "Un punto está en (-2, 5). Se refleja respecto al eje x para obtener un nuevo punto. ¿Cuál es la distancia entre el punto original y el nuevo punto?"
       },
       "answer": "10",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "reflect",
-          "text": {
-            "en": "reflected",
-            "de": "spiegeln",
-            "tr": "yansıtılarak",
-            "es": "reflejar"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_6_ns_c_8__g8",
-      "concept": "ccss_6_ns_c_8",
-      "text": {
-        "en": "A point is at (3, 4). It is reflected across the x-axis to give a new point. What is the distance between the original point and the new point?",
-        "de": "Ein Punkt liegt bei (3, 4). Er wird an der x-Achse gespiegelt und ergibt einen neuen Punkt. Wie groß ist der Abstand zwischen dem ursprünglichen Punkt und dem neuen Punkt?",
-        "tr": "Bir nokta (3, 4) konumundadır. Bu nokta x eksenine göre yansıtılarak yeni bir nokta elde ediliyor. Özgün nokta ile yeni nokta arasındaki uzaklık nedir?",
-        "es": "Un punto está en (3, 4). Se refleja respecto al eje x para obtener un nuevo punto. ¿Cuál es la distancia entre el punto original y el nuevo punto?"
-      },
-      "answer": "8",
       "answer_type": "integer",
       "key_terms": [
         {

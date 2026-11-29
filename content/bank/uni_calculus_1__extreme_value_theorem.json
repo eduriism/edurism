@@ -49,38 +49,6 @@
       "review": "auto"
     },
     {
-      "id": "uni_calculus_1__extreme_value_theorem__g2",
-      "concept": "uni_calculus_1__extreme_value_theorem",
-      "text": {
-        "en": "A company's profit in thousands of euros is $P(t) = -t^2 + 6t + 0$, where $t$ is the number of months from 0 to 5. Find the greatest profit over this interval, in thousands of euros.",
-        "de": "Der Gewinn eines Unternehmens in Tausend Euro ist $P(t) = -t^2 + 6t + 0$, wobei $t$ die Anzahl der Monate von 0 bis 5 ist. Bestimme den größten Gewinn in diesem Intervall, in Tausend Euro.",
-        "tr": "Bir şirketin bin avro cinsinden kârı $P(t) = -t^2 + 6t + 0$ ile veriliyor; burada $t$, 0 ile 5 arasındaki ay sayısıdır. Bu aralıkta elde edilen en büyük kârı bin avro cinsinden bulun.",
-        "es": "El beneficio de una empresa, en miles de euros, es $P(t) = -t^2 + 6t + 0$, donde $t$ es el número de meses desde 0 hasta 5. Halla el beneficio mayor en este intervalo, en miles de euros."
-      },
-      "answer": "9",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "profit",
-          "text": {
-            "en": "profit",
-            "de": "Gewinn",
-            "tr": "kârı",
-            "es": "beneficio"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "uni_calculus_1__extreme_value_theorem__g3",
       "concept": "uni_calculus_1__extreme_value_theorem",
       "text": {
@@ -213,47 +181,6 @@
             "de": "absoluten Maximalwert",
             "tr": "mutlak maksimum",
             "es": "máximo absoluto"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "uni_calculus_1__extreme_value_theorem__g7",
-      "concept": "uni_calculus_1__extreme_value_theorem",
-      "text": {
-        "en": "Let $f(x) = x^2 - 6x + 2$. Find the absolute minimum value of $f$ on the closed interval $[0, 6]$.",
-        "de": "Sei $f(x) = x^2 - 6x + 2$. Bestimme den absoluten Minimalwert von $f$ auf dem abgeschlossenen Intervall $[0, 6]$.",
-        "tr": "$f(x) = x^2 - 6x + 2$ olsun. $[0, 6]$ kapalı aralığında $f$ fonksiyonunun mutlak minimum değerini bulun.",
-        "es": "Sea $f(x) = x^2 - 6x + 2$. Halla el valor mínimo absoluto de $f$ en el intervalo cerrado $[0, 6]$."
-      },
-      "answer": "-7",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "absolute_minimum",
-          "text": {
-            "en": "absolute minimum",
-            "de": "absoluten Minimalwert",
-            "tr": "mutlak minimum",
-            "es": "mínimo absoluto"
-          }
-        },
-        {
-          "id": "closed_interval",
-          "text": {
-            "en": "closed interval",
-            "de": "abgeschlossenen Intervall",
-            "tr": "kapalı aralığında",
-            "es": "intervalo cerrado"
           }
         }
       ],

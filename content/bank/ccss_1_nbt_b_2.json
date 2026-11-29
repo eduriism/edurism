@@ -172,47 +172,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_1_nbt_b_2__g5",
-      "concept": "ccss_1_nbt_b_2",
-      "text": {
-        "en": "A number has 6 tens and 0 ones. What is the number?",
-        "de": "Eine Zahl hat 6 Zehner und 0 Einer. Wie lautet die Zahl?",
-        "tr": "Bir sayının 6 onluğu ve 0 birimi var. Sayı kaçtır?",
-        "es": "Un número tiene 6 decenas y 0 unidades. ¿Cuál es el número?"
-      },
-      "answer": "60",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "tens",
-          "text": {
-            "en": "tens",
-            "de": "Zehner",
-            "tr": "onluğu",
-            "es": "decenas"
-          }
-        },
-        {
-          "id": "ones",
-          "text": {
-            "en": "ones",
-            "de": "Einer",
-            "tr": "birimi",
-            "es": "unidades"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_1_nbt_b_2__g7",
       "concept": "ccss_1_nbt_b_2",
       "text": {

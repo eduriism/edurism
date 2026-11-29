@@ -161,43 +161,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_4_nf_b_3_a__g6",
-      "concept": "ccss_4_nf_b_3_a",
-      "text": {
-        "en": "A jug holds 5/6 litres of juice. Sam pours out 1/6 litres. How many litres of juice are left in the jug? Give the answer as a fraction.",
-        "tr": "Bir sürahi 5/6 litre meyve suyu alabilir. Sam 1/6 litre döküyor. Sürahide geriye kaç litre meyve suyu kalır? Cevabı kesir olarak verin.",
-        "es": "Una jarra contiene 5/6 litros de zumo. Sam vierte 1/6 litros. ¿Cuántos litros de zumo quedan en la jarra? Da la respuesta como fracción."
-      },
-      "answer": "2/3",
-      "answer_type": "fraction",
-      "key_terms": [
-        {
-          "id": "jug",
-          "text": {
-            "en": "jug",
-            "tr": "sürahi",
-            "es": "jarra"
-          }
-        },
-        {
-          "id": "litres",
-          "text": {
-            "en": "litres",
-            "tr": "litre",
-            "es": "litros"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_4_nf_b_3_a__g7",
       "concept": "ccss_4_nf_b_3_a",
       "text": {
@@ -214,35 +177,6 @@
             "en": "pizza",
             "tr": "pizza",
             "es": "pizza"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_4_nf_b_3_a__g8",
-      "concept": "ccss_4_nf_b_3_a",
-      "text": {
-        "en": "A ribbon is 2 metres long. A piece of 3/4 metres is cut off. What length of ribbon is left?",
-        "tr": "Bir şerit 2 metre uzunluğundadır. 3/4 metrelik bir parça kesilip alınıyor. Geriye şeritten ne kadar uzunluk kalır?",
-        "es": "Una cinta mide 2 metros de largo. Se corta un trozo de 3/4 metros. ¿Qué longitud de cinta queda?"
-      },
-      "answer": "1.25",
-      "answer_type": "decimal",
-      "key_terms": [
-        {
-          "id": "ribbon",
-          "text": {
-            "en": "ribbon",
-            "tr": "şerit",
-            "es": "cinta"
           }
         }
       ],

@@ -225,47 +225,6 @@
       "source_id": "edurism",
       "origin": "generated",
       "review": "auto"
-    },
-    {
-      "id": "ccss_8_g_b_7__g8",
-      "concept": "ccss_8_g_b_7",
-      "text": {
-        "en": "A right triangle has a hypotenuse of 10 cm and one leg of 6 cm. What is the length of the other leg in centimetres?",
-        "de": "Ein rechtwinkliges Dreieck hat eine Hypotenuse von 10 cm und eine Kathete von 6 cm. Wie lang ist die andere Kathete in Zentimetern?",
-        "tr": "Bir dik üçgenin hipotenüsü 10 cm ve bir dik kenarı 6 cm'dir. Diğer dik kenarın uzunluğu santimetre cinsinden kaçtır?",
-        "es": "Un triángulo rectángulo tiene una hipotenusa de 10 cm y un cateto de 6 cm. ¿Cuál es la longitud del otro cateto en centímetros?"
-      },
-      "answer": "8",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "hypotenuse",
-          "text": {
-            "en": "hypotenuse",
-            "de": "Hypotenuse",
-            "tr": "hipotenüsü",
-            "es": "hipotenusa"
-          }
-        },
-        {
-          "id": "leg",
-          "text": {
-            "en": "leg",
-            "de": "Kathete",
-            "tr": "dik kenarı",
-            "es": "cateto"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
     }
   ]
 }

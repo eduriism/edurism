@@ -104,38 +104,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_hsf_if_c_7_a__g4",
-      "concept": "ccss_hsf_if_c_7_a",
-      "text": {
-        "en": "A quadratic function is $f(x) = x^2 - 4x + 1$. Find the x-coordinate of its vertex.",
-        "de": "Eine quadratische Funktion ist $f(x) = x^2 - 4x + 1$. Bestimme die x-Koordinate ihres Scheitelpunkts.",
-        "tr": "Bir ikinci dereceden fonksiyon $f(x) = x^2 - 4x + 1$ şeklindedir. Tepe noktasının x koordinatını bulun.",
-        "es": "Una función cuadrática es $f(x) = x^2 - 4x + 1$. Halla la coordenada x de su vértice."
-      },
-      "answer": "2",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "vertex",
-          "text": {
-            "en": "vertex",
-            "de": "Scheitelpunkts",
-            "tr": "tepe noktası",
-            "es": "vértice"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_hsf_if_c_7_a__g5",
       "concept": "ccss_hsf_if_c_7_a",
       "text": {
@@ -146,38 +114,6 @@
       },
       "answer": "2.5",
       "answer_type": "decimal",
-      "key_terms": [
-        {
-          "id": "x_intercept",
-          "text": {
-            "en": "x-intercept",
-            "de": "x-Achsenabschnitt",
-            "tr": "x eksenini kestiği nokta",
-            "es": "abscisa en el origen"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_hsf_if_c_7_a__g6",
-      "concept": "ccss_hsf_if_c_7_a",
-      "text": {
-        "en": "Find the x-intercept of the line $y = 2x - 6$.",
-        "de": "Bestimme den x-Achsenabschnitt der Geraden $y = 2x - 6$.",
-        "tr": "$y = 2x - 6$ doğrusunun x eksenini kestiği noktayı bulun.",
-        "es": "Halla la abscisa en el origen de la recta $y = 2x - 6$."
-      },
-      "answer": "3",
-      "answer_type": "integer",
       "key_terms": [
         {
           "id": "x_intercept",

@@ -99,34 +99,12 @@
       "id": "ccss_8_ee_a_1__g5",
       "concept": "ccss_8_ee_a_1",
       "text": {
-        "en": "A student writes $\\left(\\frac{{2}}{{3}}\\right)^{-1}$. Find its value.",
-        "de": "Ein Schüler schreibt $\\left(\\frac{{2}}{{3}}\\right)^{-1}$. Berechne den Wert.",
-        "tr": "Bir öğrenci $\\left(\\frac{{2}}{{3}}\\right)^{-1}$ yazıyor. Değerini bulun.",
-        "es": "Un estudiante escribe $\\left(\\frac{{2}}{{3}}\\right)^{-1}$. Calcula su valor."
+        "en": "A student writes $\\left(\\frac{2}{3}\\right)^{-1}$. Find its value.",
+        "de": "Ein Schüler schreibt $\\left(\\frac{2}{3}\\right)^{-1}$. Berechne den Wert.",
+        "tr": "Bir öğrenci $\\left(\\frac{2}{3}\\right)^{-1}$ yazıyor. Değerini bulun.",
+        "es": "Un estudiante escribe $\\left(\\frac{2}{3}\\right)^{-1}$. Calcula su valor."
       },
       "answer": "1.5",
-      "answer_type": "decimal",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_8_ee_a_1__g6",
-      "concept": "ccss_8_ee_a_1",
-      "text": {
-        "en": "A student writes $\\left(\\frac{{2}}{{3}}\\right)^{-2}$. Find its value.",
-        "de": "Ein Schüler schreibt $\\left(\\frac{{2}}{{3}}\\right)^{-2}$. Berechne den Wert.",
-        "tr": "Bir öğrenci $\\left(\\frac{{2}}{{3}}\\right)^{-2}$ yazıyor. Değerini bulun.",
-        "es": "Un estudiante escribe $\\left(\\frac{{2}}{{3}}\\right)^{-2}$. Calcula su valor."
-      },
-      "answer": "2.25",
       "answer_type": "decimal",
       "key_terms": [],
       "translation_status": {
@@ -149,28 +127,6 @@
         "es": "Calcula el valor de $\\frac{5^{-1}}{5^{2}}$."
       },
       "answer": "0.008",
-      "answer_type": "decimal",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_8_ee_a_1__g8",
-      "concept": "ccss_8_ee_a_1",
-      "text": {
-        "en": "Find the value of $\\frac{5^{2}}{5^{4}}$.",
-        "de": "Berechne den Wert von $\\frac{5^{2}}{5^{4}}$.",
-        "tr": "$\\frac{5^{2}}{5^{4}}$ değerini bulun.",
-        "es": "Calcula el valor de $\\frac{5^{2}}{5^{4}}$."
-      },
-      "answer": "0.04",
       "answer_type": "decimal",
       "key_terms": [],
       "translation_status": {

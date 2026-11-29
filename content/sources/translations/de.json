@@ -279,14 +279,6 @@
     "hash": "df49af2c99bc0a09",
     "text": "Eigenschaften von Rechenoperationen als Strategien zum Addieren und Subtrahieren anwenden."
   },
-  "concept:ccss_1_oa_b_4:name": {
-    "hash": "c4c63c97a63e311f",
-    "text": "Unbekannten Summanden finden, um Subtraktion zu lösen"
-  },
-  "concept:ccss_1_oa_b_4:statement": {
-    "hash": "00878e7564419b33",
-    "text": "Subtraktion als Aufgabe mit unbekanntem Summanden verstehen. *Zum Beispiel: Berechne 10 - 8, indem du die Zahl findest, die zu 8 addiert 10 ergibt.*"
-  },
   "concept:ccss_1_oa_c_5:name": {
     "hash": "6e7638140479a56c",
     "text": "Zählen mit Addition und Subtraktion verbinden"
@@ -487,14 +479,6 @@
     "hash": "7ff6baf8a86788b5",
     "text": "Addition und Subtraktion innerhalb von 100 nutzen, um ein- und zweischrittige Textaufgaben zu lösen, in denen hinzufügen, wegnehmen, zusammenlegen, aufteilen und vergleichen vorkommen, wobei die Unbekannte an allen Stellen stehen kann; z. B. mit Zeichnungen und Gleichungen mit einem Symbol für die unbekannte Zahl, die die Aufgabe darstellen."
   },
-  "concept:ccss_2_oa_b_2:name": {
-    "hash": "7aabe377ecca1c1b",
-    "text": "Addieren und Subtrahieren innerhalb von 20 im Kopf"
-  },
-  "concept:ccss_2_oa_b_2:statement": {
-    "hash": "eb0d1e2ee5cb3402",
-    "text": "Innerhalb von 20 mit Kopfrechenstrategien sicher addieren und subtrahieren. Am Ende der Klasse 2 alle Summen aus zwei einstelligen Zahlen auswendig kennen."
-  },
   "concept:ccss_2_oa_c_3:name": {
     "hash": "2f30c1e5e4dd28c6",
     "text": "Entscheiden, ob eine Menge gerade oder ungerade ist"
@@ -543,14 +527,6 @@
     "hash": "9a89b0ae81fb14d4",
     "text": "Messdaten erzeugen, indem Längen mit Linealen gemessen werden, die in halbe und viertel Zoll unterteilt sind. Die Daten in einem Liniendiagramm darstellen, dessen waagerechte Skala in passenden Einheiten beschriftet ist – ganze Zahlen, halbe oder viertel Einheiten."
   },
-  "concept:ccss_3_md_c_5:name": {
-    "hash": "326eba0d179e585e",
-    "text": "Fläche als Eigenschaft von Formen erkennen"
-  },
-  "concept:ccss_3_md_c_5:statement": {
-    "hash": "9ede55d9e1465bca",
-    "text": "Fläche als Eigenschaft ebener Figuren erkennen und Vorstellungen vom Flächenmessen verstehen."
-  },
   "concept:ccss_3_md_c_6:name": {
     "hash": "58bd4e15d64f4795",
     "text": "Fläche durch Zählen von Einheitsquadraten messen"
@@ -558,14 +534,6 @@
   "concept:ccss_3_md_c_6:statement": {
     "hash": "03ae475ac2a86833",
     "text": "Flächen durch Zählen von Einheitsquadraten messen (Quadratzentimeter, Quadratmeter, Quadratzoll, Quadratfuß und selbst gewählte Einheiten)."
-  },
-  "concept:ccss_3_md_c_7_a:name": {
-    "hash": "e05cb2553b5321f3",
-    "text": "Rechteckfläche durch Auslegen bestimmen"
-  },
-  "concept:ccss_3_md_c_7_a:statement": {
-    "hash": "1f98edff5f00bd37",
-    "text": "Die Fläche eines Rechtecks mit ganzzahligen Seitenlängen durch Auslegen mit Einheitsquadraten bestimmen und zeigen, dass die Fläche dieselbe ist wie beim Multiplizieren der Seitenlängen."
   },
   "concept:ccss_3_md_c_7_b:name": {
     "hash": "6ed95d4090fbbf10",
@@ -606,14 +574,6 @@
   "concept:ccss_3_nbt_a_1:statement": {
     "hash": "ca8ff3d663020c37",
     "text": "Stellenwertverständnis nutzen, um ganze Zahlen auf die nächste 10 oder 100 zu runden."
-  },
-  "concept:ccss_3_nbt_a_2:name": {
-    "hash": "644bdefe45559be2",
-    "text": "Addieren und Subtrahieren im Zahlenraum bis 1000 sicher beherrschen"
-  },
-  "concept:ccss_3_nbt_a_2:statement": {
-    "hash": "5fbaedb27661f9fd",
-    "text": "Im Zahlenraum bis 1000 sicher addieren und subtrahieren, mit Strategien und Verfahren, die auf dem Stellenwertsystem, den Rechengesetzen und/oder dem Zusammenhang zwischen Addition und Subtraktion beruhen."
   },
   "concept:ccss_3_nbt_a_3:name": {
     "hash": "b0ff7f4be2275bbe",
@@ -686,14 +646,6 @@
   "concept:ccss_3_oa_b_5:statement": {
     "hash": "d15db9c102472f7b",
     "text": "Rechengesetze als Strategien zum Multiplizieren und Dividieren anwenden."
-  },
-  "concept:ccss_3_oa_b_6:name": {
-    "hash": "ff23e9c829242cda",
-    "text": "Division mit einem fehlenden Faktor"
-  },
-  "concept:ccss_3_oa_b_6:statement": {
-    "hash": "a4421dbf34219b5e",
-    "text": "Division als Aufgabe mit einem unbekannten Faktor verstehen. *Zum Beispiel $32 \\div 8$ finden, indem man die Zahl sucht, die mit 8 multipliziert 32 ergibt.*"
   },
   "concept:ccss_3_oa_c_7:name": {
     "hash": "f8571a6a7062a5e4",
@@ -887,14 +839,6 @@
     "hash": "4c74b000a031b76a",
     "text": "Addiere und subtrahiere gemischte Zahlen mit gleichen Nennern, zum Beispiel indem du jede gemischte Zahl durch einen gleichwertigen Bruch ersetzt und/oder indem du die Rechengesetze und den Zusammenhang zwischen Addition und Subtraktion nutzt."
   },
-  "concept:ccss_4_nf_b_3_d:name": {
-    "hash": "1a8e8cad6ff30343",
-    "text": "Sachaufgaben zum Addieren und Subtrahieren von Brüchen lösen"
-  },
-  "concept:ccss_4_nf_b_3_d:statement": {
-    "hash": "b1acf46e3dc7284c",
-    "text": "Löse Sachaufgaben zur Addition und Subtraktion von Brüchen, die sich auf dasselbe Ganze beziehen und gleiche Nenner haben, zum Beispiel mit anschaulichen Bruchmodellen und Gleichungen, die die Aufgabe darstellen."
-  },
   "concept:ccss_4_nf_b_4:name": {
     "hash": "0bd1118fe905ace8",
     "text": "Einen Bruch mit einer natürlichen Zahl multiplizieren"
@@ -910,22 +854,6 @@
   "concept:ccss_4_nf_b_4_a:statement": {
     "hash": "78401296b339138b",
     "text": "Verstehe einen Bruch $\\frac{a}{b}$ als Vielfaches von $\\frac{1}{b}$. *Zum Beispiel: Stelle mit einem anschaulichen Bruchmodell $\\frac{5}{4}$ als Produkt $5 \\times (\\frac{1}{4})$ dar und halte das Ergebnis in der Gleichung $\\frac{5}{4} = 5 \\times (\\frac{1}{4})$ fest.*"
-  },
-  "concept:ccss_4_nf_b_4_b:name": {
-    "hash": "06a1cd9e81b9819a",
-    "text": "Vielfache von Stammbrüchen mit natürlichen Zahlen multiplizieren"
-  },
-  "concept:ccss_4_nf_b_4_b:statement": {
-    "hash": "1914a5a5786365ae",
-    "text": "Verstehe ein Vielfaches von $\\frac{a}{b}$ als Vielfaches von $\\frac{1}{b}$ und nutze dieses Verständnis, um einen Bruch mit einer natürlichen Zahl zu multiplizieren. *Zum Beispiel: Stelle mit einem anschaulichen Bruchmodell $3 \\times (\\frac{2}{5})$ als $6 \\times (\\frac{1}{5})$ dar und erkenne, dass dieses Produkt $\\frac{6}{5}$ ist. (Allgemein gilt $n \\times (\\frac{a}{b}) = \\frac{(n \\times a)}{b}$.)*"
-  },
-  "concept:ccss_4_nf_b_4_c:name": {
-    "hash": "bc7ac7f42ec2cec8",
-    "text": "Sachaufgaben zur Multiplikation von Brüchen mit natürlichen Zahlen lösen"
-  },
-  "concept:ccss_4_nf_b_4_c:statement": {
-    "hash": "f387cd2e6f5ad51f",
-    "text": "Textaufgaben lösen, die die Multiplikation eines Bruchs mit einer ganzen Zahl enthalten, z. B. mithilfe visueller Bruchmodelle und Gleichungen zur Darstellung der Aufgabe. *Zum Beispiel: Wenn jede Person auf einer Party 3/8 Pfund Rinderbraten isst und 5 Personen auf der Party sind, wie viele Pfund Rinderbraten werden benötigt? Zwischen welchen zwei ganzen Zahlen liegt deine Antwort?*"
   },
   "concept:ccss_4_nf_c_5:name": {
     "hash": "eb2d7c3c98d41ef2",
@@ -950,14 +878,6 @@
   "concept:ccss_4_nf_c_7:statement": {
     "hash": "c41f80638e276a0c",
     "text": "Vergleiche zwei Dezimalzahlen bis zu Hundertsteln, indem du über ihre Größe nachdenkst. Erkenne, dass Vergleiche nur gültig sind, wenn sich die beiden Dezimalzahlen auf dasselbe Ganze beziehen. Halte das Ergebnis der Vergleiche mit den Zeichen >, = oder < fest und begründe die Aussagen, zum Beispiel mit einem anschaulichen Modell."
-  },
-  "concept:ccss_4_oa_a_1:name": {
-    "hash": "9c0ddedd338e5928",
-    "text": "Malgleichungen als multiplikative Vergleiche lesen"
-  },
-  "concept:ccss_4_oa_a_1:statement": {
-    "hash": "f8ed786c3b79d89f",
-    "text": "Deute eine Malgleichung als Vergleich, zum Beispiel deute $35 = 5 \\times 7$ als Aussage, dass 35 das 5-Fache von 7 und das 7-Fache von 5 ist. Stelle sprachliche Aussagen über multiplikative Vergleiche als Malgleichungen dar."
   },
   "concept:ccss_4_oa_a_2:name": {
     "hash": "3f0159fa0e9e4c32",
@@ -999,14 +919,6 @@
     "hash": "595f80e6d87229c0",
     "text": "Verwende ein Paar senkrecht zueinander stehender Zahlenstrahlen, die Achsen genannt werden, um ein Koordinatensystem festzulegen. Der Schnittpunkt der beiden Geraden (der Ursprung) liegt so, dass er auf jeder Geraden mit der 0 übereinstimmt. Ein gegebener Punkt in der Ebene wird mit einem geordneten Zahlenpaar beschrieben, das Koordinaten genannt wird. Verstehe, dass die erste Zahl angibt, wie weit man vom Ursprung in die Richtung der einen Achse gehen muss, und die zweite Zahl, wie weit man in die Richtung der zweiten Achse gehen muss. Dabei gilt die Vereinbarung, dass die Namen der beiden Achsen und die Koordinaten zusammenpassen (z. B. x-Achse und x-Koordinate, y-Achse und y-Koordinate)."
   },
-  "concept:ccss_5_g_a_2:name": {
-    "hash": "dc1d43ddc526f09c",
-    "text": "Punkte im ersten Quadranten darstellen und interpretieren"
-  },
-  "concept:ccss_5_g_a_2:statement": {
-    "hash": "2cd5e979447e42a3",
-    "text": "Stelle reale und mathematische Probleme dar, indem du Punkte im ersten Quadranten des Koordinatensystems zeichnest, und deute die Koordinatenwerte der Punkte im Kontext der Situation."
-  },
   "concept:ccss_5_g_b_3:name": {
     "hash": "c681399aa77ee367",
     "text": "Gemeinsame Eigenschaften über Unterkategorien von Figuren anwenden"
@@ -1039,14 +951,6 @@
     "hash": "8f98c635b657222a",
     "text": "Erstelle ein Liniendiagramm, um einen Datensatz von Messungen in Bruchteilen einer Einheit darzustellen ($\\frac{1}{2}$, $\\frac{1}{4}$, $\\frac{1}{8}$). Verwende Rechenoperationen mit Brüchen, wie es in dieser Klassenstufe üblich ist, um Probleme mit Informationen aus Liniendiagrammen zu lösen. *Zum Beispiel: Gegeben sind verschiedene Messungen von Flüssigkeit in gleichen Bechergläsern. Finde heraus, wie viel Flüssigkeit jedes Becherglas enthalten würde, wenn die gesamte Menge in allen Bechergläsern gleichmäßig verteilt wäre.*"
   },
-  "concept:ccss_5_md_c_3:name": {
-    "hash": "67069ba2dc062885",
-    "text": "Volumen als Eigenschaft eines Körpers verstehen"
-  },
-  "concept:ccss_5_md_c_3:statement": {
-    "hash": "6e410a888d9b3739",
-    "text": "Volumen als Eigenschaft von festen Körpern erkennen und Vorstellungen von der Volumenmessung verstehen."
-  },
   "concept:ccss_5_md_c_4:name": {
     "hash": "089272c8fa2e413c",
     "text": ""
@@ -1054,14 +958,6 @@
   "concept:ccss_5_md_c_4:statement": {
     "hash": "ef9b6a21f97c4d0d",
     "text": "Miss Volumina durch Zählen von Einheitswürfeln. Verwende Kubikzentimeter, Kubikzoll, Kubikfuß und selbst gewählte Einheiten."
-  },
-  "concept:ccss_5_md_c_5_a:name": {
-    "hash": "46edbb11fcdd889c",
-    "text": ""
-  },
-  "concept:ccss_5_md_c_5_a:statement": {
-    "hash": "967feec14bd90e11",
-    "text": "Bestimme das Volumen eines geraden Quaders mit ganzzahligen Seitenlängen, indem du ihn mit Einheitswürfeln füllst, und zeige, dass das Volumen dasselbe ist wie beim Multiplizieren der Kantenlängen, also gleichbedeutend damit, die Höhe mit dem Flächeninhalt der Grundfläche zu multiplizieren. Stelle dreifache Produkte ganzer Zahlen als Volumina dar, zum Beispiel um das Assoziativgesetz der Multiplikation zu zeigen."
   },
   "concept:ccss_5_md_c_5_b:name": {
     "hash": "984818af4d827070",
@@ -1078,14 +974,6 @@
   "concept:ccss_5_md_c_5_c:statement": {
     "hash": "36f15f68e9a5f23f",
     "text": "Erkenne, dass Volumen additiv ist. Bestimme das Volumen von zusammengesetzten Körpern, die aus zwei nicht überlappenden senkrechten Quadern bestehen, indem du die Volumen der nicht überlappenden Teile addierst. Wende dieses Verfahren an, um Probleme aus dem Alltag zu lösen."
-  },
-  "concept:ccss_5_nbt_a_1:name": {
-    "hash": "87959b7581a0a9a1",
-    "text": "Stellenwerte benachbarter Stellen miteinander in Beziehung setzen"
-  },
-  "concept:ccss_5_nbt_a_1:statement": {
-    "hash": "0db03f705cd5df2f",
-    "text": "Erkenne, dass eine Ziffer in einer mehrstelligen Zahl den 10-fachen Wert von dem hat, was sie an der Stelle rechts davon darstellt, und $\\frac{1}{10}$ von dem Wert, den sie an der Stelle links davon darstellt."
   },
   "concept:ccss_5_nbt_a_2:name": {
     "hash": "3fbea89741bfaa87",
@@ -1106,14 +994,6 @@
   "concept:ccss_5_nbt_a_4:statement": {
     "hash": "66e282180d281cb7",
     "text": "Nutze das Verständnis des Stellenwerts, um Dezimalzahlen auf jede beliebige Stelle zu runden."
-  },
-  "concept:ccss_5_nbt_b_5:name": {
-    "hash": "5ee40bbc97f08c89",
-    "text": "Mehrstellige ganze Zahlen flüssig multiplizieren"
-  },
-  "concept:ccss_5_nbt_b_5:statement": {
-    "hash": "89731d7eff4c91f7",
-    "text": "Mehrstellige ganze Zahlen flüssig mit dem Standardverfahren multiplizieren."
   },
   "concept:ccss_5_nbt_b_6:name": {
     "hash": "076b6e5d4534f098",
@@ -1139,14 +1019,6 @@
     "hash": "ff44c04a960192a8",
     "text": "Brüche mit ungleichen Nennern (einschließlich gemischter Zahlen) addieren und subtrahieren, indem man die gegebenen Brüche durch gleichwertige Brüche so ersetzt, dass eine gleichwertige Summe oder Differenz von Brüchen mit gleichen Nennern entsteht. *Zum Beispiel: $\\frac{2}{3} + \\frac{5}{4} = \\frac{8}{12} + \\frac{15}{12} = \\frac{23}{12}$. (Allgemein gilt: $\\frac{a}{b} + \\frac{c}{d} = \\frac{(ad + bc)}{bd}$.)*"
   },
-  "concept:ccss_5_nf_a_2:name": {
-    "hash": "a997128ab1922f9d",
-    "text": "Aufgaben zur Addition und Subtraktion von Brüchen lösen"
-  },
-  "concept:ccss_5_nf_a_2:statement": {
-    "hash": "cc8990745d3ac7ee",
-    "text": "Sachaufgaben zur Addition und Subtraktion von Brüchen mit demselben Ganzen lösen, auch bei ungleichen Nennern, zum Beispiel mit anschaulichen Bruchmodellen oder Gleichungen, die die Aufgabe darstellen. Benchmark-Brüche und Zahlvorstellung für Brüche nutzen, um im Kopf zu schätzen und die Plausibilität der Ergebnisse zu prüfen. *Zum Beispiel: ein falsches Ergebnis $\\frac{2}{5} + \\frac{1}{2} = \\frac{3}{7}$ erkennen, weil $\\frac{3}{7} < \\frac{1}{2}$ gilt.*"
-  },
   "concept:ccss_5_nf_b_3:name": {
     "hash": "70a17a23b7492851",
     "text": "Brüche als Divisionsaufgaben deuten"
@@ -1171,14 +1043,6 @@
     "hash": "1bd9fa59e2f9ac88",
     "text": "Multiplikation als Skalierung (Größenänderung) deuten, indem man:"
   },
-  "concept:ccss_5_nf_b_6:name": {
-    "hash": "0606854d77672067",
-    "text": "Reale Aufgaben zur Multiplikation von Brüchen lösen"
-  },
-  "concept:ccss_5_nf_b_6:statement": {
-    "hash": "9675dfad977e3225",
-    "text": "Sachaufgaben aus der realen Welt lösen, die die Multiplikation von Brüchen und gemischten Zahlen betreffen, zum Beispiel mit anschaulichen Bruchmodellen oder Gleichungen, die die Aufgabe darstellen."
-  },
   "concept:ccss_5_nf_b_7:name": {
     "hash": "b3ae23fde3330b66",
     "text": "Stammbrüche durch ganze Zahlen dividieren"
@@ -1194,14 +1058,6 @@
   "concept:ccss_5_oa_a_1:statement": {
     "hash": "b01b22aee183990c",
     "text": "Runde Klammern, eckige Klammern oder geschweifte Klammern in Zahlenausdrücken verwenden und Ausdrücke mit diesen Zeichen auswerten."
-  },
-  "concept:ccss_5_oa_a_2:name": {
-    "hash": "ec08bcfc8eb5faf3",
-    "text": "Zahlenausdrücke aufschreiben und deuten"
-  },
-  "concept:ccss_5_oa_a_2:statement": {
-    "hash": "238cbfa0f139ac30",
-    "text": "Einfache Ausdrücke schreiben, die Rechnungen mit Zahlen festhalten, und Zahlenausdrücke deuten, ohne sie auszurechnen. *Zum Beispiel kann man die Rechnung „addiere 8 und 7, dann multipliziere mit 2“ als $2 \\times (8 + 7)$ schreiben. Erkennen, dass $3 \\times (18932 + 921)$ dreimal so groß ist wie 18932 + 921, ohne die angegebene Summe oder das Produkt zu berechnen.*"
   },
   "concept:ccss_5_oa_b_3:name": {
     "hash": "a4a034f912c158eb",
@@ -1234,22 +1090,6 @@
   "concept:ccss_6_ee_a_3:statement": {
     "hash": "8c500e250a27780e",
     "text": "Wende die Rechengesetze an, um äquivalente Ausdrücke zu erzeugen. *Zum Beispiel wende das Distributivgesetz auf den Ausdruck $3(2 + x)$ an, um den äquivalenten Ausdruck 6 + 3x zu erhalten; wende das Distributivgesetz auf den Ausdruck 24x + 18y an, um den äquivalenten Ausdruck $6(4x + 3y)$ zu erhalten; wende die Rechengesetze auf y + y + y an, um den äquivalenten Ausdruck 3y zu erhalten.*"
-  },
-  "concept:ccss_6_ee_a_4:name": {
-    "hash": "622763a136af6e2f",
-    "text": "Äquivalente algebraische Ausdrücke erkennen"
-  },
-  "concept:ccss_6_ee_a_4:statement": {
-    "hash": "ca07af9f4eff193c",
-    "text": "Erkenne, wann zwei Ausdrücke äquivalent sind (d. h. wann die beiden Ausdrücke unabhängig davon, welcher Wert eingesetzt wird, dieselbe Zahl ergeben). *Zum Beispiel sind die Ausdrücke y + y + y und 3y äquivalent, weil sie unabhängig davon, für welche Zahl y steht, dieselbe Zahl ergeben.*"
-  },
-  "concept:ccss_6_ee_b_5:name": {
-    "hash": "aedcab701346809e",
-    "text": "Prüfen, ob Werte eine Gleichung wahr machen"
-  },
-  "concept:ccss_6_ee_b_5:statement": {
-    "hash": "6989fc8539144d8a",
-    "text": "Verstehe das Lösen einer Gleichung oder Ungleichung als Beantworten einer Frage: Welche Werte aus einer gegebenen Menge machen die Gleichung oder Ungleichung wahr, falls überhaupt welche? Nutze das Einsetzen, um zu prüfen, ob eine gegebene Zahl aus einer gegebenen Menge die Gleichung oder Ungleichung wahr macht."
   },
   "concept:ccss_6_ee_b_6:name": {
     "hash": "d4775a3d3ea11eab",
@@ -1355,14 +1195,6 @@
     "hash": "5cca7f61dbac1746",
     "text": "Verstehen, dass positive und negative Zahlen zusammen verwendet werden, um Größen mit entgegengesetzten Richtungen oder Werten zu beschreiben (z. B. Temperatur über/unter null, Höhe über/unter dem Meeresspiegel, Guthaben/Schulden, positive/negative elektrische Ladung); positive und negative Zahlen verwenden, um Größen in realen Situationen darzustellen und die Bedeutung der 0 in jeder Situation erklären."
   },
-  "concept:ccss_6_ns_c_6_a:name": {
-    "hash": "28d1a0c4eac2a65c",
-    "text": ""
-  },
-  "concept:ccss_6_ns_c_6_a:statement": {
-    "hash": "fb40c5e818d1ed90",
-    "text": "Erkennen, dass entgegengesetzte Vorzeichen von Zahlen auf gegenüberliegende Seiten der 0 auf dem Zahlenstrahl hinweisen; erkennen, dass die Gegenzahl der Gegenzahl einer Zahl die Zahl selbst ist, z. B. -(-3) = 3, und dass 0 ihre eigene Gegenzahl ist."
-  },
   "concept:ccss_6_ns_c_6_b:name": {
     "hash": "8861c30f881eacc3",
     "text": ""
@@ -1379,14 +1211,6 @@
     "hash": "7a8b56be7190b589",
     "text": "Finde ganze Zahlen und andere rationale Zahlen auf einer waagerechten oder senkrechten Zahlengeraden und trage sie dort ein; finde Paare aus ganzen Zahlen und anderen rationalen Zahlen auf einer Koordinatenebene und trage sie dort ein."
   },
-  "concept:ccss_6_ns_c_7_a:name": {
-    "hash": "5869b519a3511b77",
-    "text": "Ungleichungen als Positionen auf dem Zahlenstrahl lesen"
-  },
-  "concept:ccss_6_ns_c_7_a:statement": {
-    "hash": "ed45779dddd7516e",
-    "text": "Ungleichungen als Aussagen über die relative Lage zweier Zahlen auf einem Zahlenstrahl deuten. *Zum Beispiel: -3 > -7 als Aussage deuten, dass -3 auf einem von links nach rechts orientierten Zahlenstrahl rechts von -7 liegt.*"
-  },
   "concept:ccss_6_ns_c_7_b:name": {
     "hash": "cc1ebc443d407a6d",
     "text": "Die Reihenfolge rationaler Zahlen im Kontext erklären"
@@ -1402,14 +1226,6 @@
   "concept:ccss_6_ns_c_7_c:statement": {
     "hash": "bece0776ced23907",
     "text": "Verstehe den Betrag einer rationalen Zahl als ihren Abstand von 0 auf dem Zahlenstrahl; deute den Betrag als Größe bei einer positiven oder negativen Größe in einer Situation aus dem Alltag. *Zum Beispiel: Bei einem Kontostand von -30 Dollar schreibe |-30| = 30, um die Höhe der Schulden in Dollar zu beschreiben.*"
-  },
-  "concept:ccss_6_ns_c_7_d:name": {
-    "hash": "7155a7f8bda6aaad",
-    "text": ""
-  },
-  "concept:ccss_6_ns_c_7_d:statement": {
-    "hash": "0a51ff0ffdb21d8a",
-    "text": "Vergleiche von Beträgen von Aussagen über die Reihenfolge unterscheiden. *Zum Beispiel: erkennen, dass ein Kontostand, der kleiner als -30 Dollar ist, eine Schuld darstellt, die größer als 30 Dollar ist.*"
   },
   "concept:ccss_6_ns_c_8:name": {
     "hash": "936f0223d5688a02",
@@ -1442,22 +1258,6 @@
   "concept:ccss_6_rp_a_3:statement": {
     "hash": "8a7a09a8b4a6bb1a",
     "text": "Verwende Verhältnis- und Raten-Überlegungen, um reale und mathematische Probleme zu lösen, zum Beispiel indem du über Tabellen mit gleichwertigen Verhältnissen, Streifendiagramme, doppelte Zahlenstrahl-Diagramme oder Gleichungen nachdenkst."
-  },
-  "concept:ccss_6_rp_a_3_a:name": {
-    "hash": "d9e1333a2d6ee007",
-    "text": ""
-  },
-  "concept:ccss_6_rp_a_3_a:statement": {
-    "hash": "9b517bee88e11c19",
-    "text": "Erstelle Tabellen mit gleichwertigen Verhältnissen, die Größen mit ganzzahligen Messwerten miteinander in Beziehung setzen, finde fehlende Werte in den Tabellen und trage die Wertepaare in das Koordinatensystem ein. Verwende Tabellen, um Verhältnisse miteinander zu vergleichen."
-  },
-  "concept:ccss_6_rp_a_3_b:name": {
-    "hash": "ef10a9ca6cb5a7b0",
-    "text": ""
-  },
-  "concept:ccss_6_rp_a_3_b:statement": {
-    "hash": "5e23ff212c178270",
-    "text": "Löse Aufgaben zu Einheitsraten, auch solche mit Stückpreisen und gleichmäßiger Geschwindigkeit. *Zum Beispiel: Wenn man 7 Stunden braucht, um 4 Rasenflächen zu mähen, wie viele Rasenflächen kann man dann in 35 Stunden mähen, wenn man immer gleich schnell arbeitet? Mit welcher Rate wurden die Rasenflächen gemäht?*"
   },
   "concept:ccss_6_rp_a_3_c:name": {
     "hash": "ca31532e10c80a51",
@@ -1523,25 +1323,9 @@
     "hash": "c72e26c43b42209e",
     "text": "Rechenregeln als Strategien anwenden, um lineare Terme mit rationalen Koeffizienten zu addieren, zu subtrahieren, zu faktorisieren und auszumultiplizieren."
   },
-  "concept:ccss_7_ee_a_2:name": {
-    "hash": "f241a21ddc044a9c",
-    "text": "Terme umformen, um Zusammenhänge im Problem zu zeigen"
-  },
-  "concept:ccss_7_ee_a_2:statement": {
-    "hash": "6031dda81d0c7e58",
-    "text": "Verstehen, dass das Umformen eines Terms in verschiedene Formen in einem Sachzusammenhang Licht auf das Problem werfen und zeigen kann, wie die Größen darin zusammenhängen. *Zum Beispiel bedeutet $a + 0.05a = 1.05a$, dass \"um 5 % erhöhen\" dasselbe ist wie \"mit 1,05 multiplizieren\".*"
-  },
   "concept:ccss_7_ee_b_3:name": {
     "hash": "2728648ab31a376b",
     "text": "Mehrschrittige Aufgaben mit rationalen Zahlen lösen"
-  },
-  "concept:ccss_7_ee_b_4:name": {
-    "hash": "be8f61647b9e2c11",
-    "text": "Gleichungen und Ungleichungen aus Größen aufstellen"
-  },
-  "concept:ccss_7_ee_b_4:statement": {
-    "hash": "87911a1e75802b67",
-    "text": "Variablen verwenden, um Größen in einer Sachaufgabe oder einer mathematischen Aufgabe darzustellen, und einfache Gleichungen und Ungleichungen aufstellen, um Probleme durch Nachdenken über die Größen zu lösen."
   },
   "concept:ccss_7_ee_b_4_a:name": {
     "hash": "dab4cca130f19c47",
@@ -1607,14 +1391,6 @@
     "hash": "f38242ae3f70d1a1",
     "text": "Löse realitätsnahe und mathematische Aufgaben zu Flächeninhalt, Volumen und Oberfläche von zwei- und dreidimensionalen Körpern, die aus Dreiecken, Vierecken, Vielecken, Würfeln und geraden Prismen zusammengesetzt sind."
   },
-  "concept:ccss_7_ns_a_1_a:name": {
-    "hash": "4f049bd7db9b26f7",
-    "text": ""
-  },
-  "concept:ccss_7_ns_a_1_a:statement": {
-    "hash": "958ce3a64e295d5c",
-    "text": "Beschreibe Situationen, in denen sich entgegengesetzte Größen zu 0 ergänzen. *Zum Beispiel hat ein Wasserstoffatom die Ladung 0, weil seine beiden Bestandteile entgegengesetzt geladen sind.*"
-  },
   "concept:ccss_7_ns_a_1_b:name": {
     "hash": "d36530848dcf5d00",
     "text": ""
@@ -1631,14 +1407,6 @@
     "hash": "b448e69576872ef4",
     "text": "Verstehe die Subtraktion rationaler Zahlen als Addition der Gegenzahl, p - q = p + (-q). Zeige, dass der Abstand zweier rationaler Zahlen auf dem Zahlenstrahl der Betrag ihrer Differenz ist, und wende dieses Prinzip in Sachzusammenhängen an."
   },
-  "concept:ccss_7_ns_a_1_d:name": {
-    "hash": "e0a7c0e2d177d168",
-    "text": "Rationale Zahlen flexibel addieren und subtrahieren"
-  },
-  "concept:ccss_7_ns_a_1_d:statement": {
-    "hash": "0fb4c0975158ef76",
-    "text": "Wende Eigenschaften von Rechenoperationen als Strategien an, um rationale Zahlen zu addieren und zu subtrahieren."
-  },
   "concept:ccss_7_ns_a_2:name": {
     "hash": "321ea2147f1f2027",
     "text": ""
@@ -1647,33 +1415,9 @@
     "hash": "715fb4b16fd19951",
     "text": "Wende frühere Kenntnisse über Multiplikation und Division sowie über Brüche an, und erweitere sie, um rationale Zahlen zu multiplizieren und zu dividieren."
   },
-  "concept:ccss_7_ns_a_2_a:name": {
-    "hash": "1c511ad3eac89b84",
-    "text": ""
-  },
-  "concept:ccss_7_ns_a_2_a:statement": {
-    "hash": "1529add85302aa47",
-    "text": "Verstehen, dass die Multiplikation von Brüchen auf rationale Zahlen erweitert wird, indem verlangt wird, dass die Rechenregeln weiterhin die Eigenschaften der Rechenoperationen erfüllen, besonders das Distributivgesetz, was zu Produkten wie (-1)(-1) = 1 und zu den Regeln für das Multiplizieren von Zahlen mit Vorzeichen führt. Produkte rationaler Zahlen interpretieren, indem reale Situationen beschrieben werden."
-  },
-  "concept:ccss_7_ns_a_2_c:name": {
-    "hash": "4cb575c1681de5e9",
-    "text": "Rationale Zahlen mit Eigenschaften multiplizieren und dividieren"
-  },
-  "concept:ccss_7_ns_a_2_c:statement": {
-    "hash": "2af55a87f1c40852",
-    "text": "Wende Eigenschaften von Rechenoperationen als Strategien an, um rationale Zahlen zu multiplizieren und zu dividieren."
-  },
   "concept:ccss_7_ns_a_2_d:name": {
     "hash": "a34f1fed6696d298",
     "text": "Brüche in abbrechende oder periodische Dezimalzahlen umwandeln"
-  },
-  "concept:ccss_7_ns_a_3:name": {
-    "hash": "8bcb61fdac6d3150",
-    "text": ""
-  },
-  "concept:ccss_7_ns_a_3:statement": {
-    "hash": "b7a34e1da9582e18",
-    "text": "Löse Sachprobleme und mathematische Probleme, bei denen die vier Grundrechenarten mit rationalen Zahlen vorkommen."
   },
   "concept:ccss_7_rp_a_1:name": {
     "hash": "10e9a8a15e0cf359",
@@ -1803,14 +1547,6 @@
     "hash": "2959a5f791d14c3b",
     "text": "Mit ähnlichen Dreiecken erklären, warum die Steigung m zwischen zwei beliebigen verschiedenen Punkten auf einer nicht senkrechten Geraden im Koordinatensystem gleich ist; die Gleichung y = mx für eine Gerade durch den Ursprung und die Gleichung y = mx + b für eine Gerade herleiten, die die vertikale Achse bei b schneidet."
   },
-  "concept:ccss_8_ee_c_7:name": {
-    "hash": "30610ae015ed5cc5",
-    "text": "Lineare Gleichungen mit einer Variablen lösen"
-  },
-  "concept:ccss_8_ee_c_7:statement": {
-    "hash": "be7b53aa2d745658",
-    "text": "Lineare Gleichungen mit einer Variablen lösen."
-  },
   "concept:ccss_8_ee_c_7_b:name": {
     "hash": "afb8b59de42c232e",
     "text": "Lineare Gleichungen mit dem Distributivgesetz lösen"
@@ -1902,14 +1638,6 @@
   "concept:ccss_8_g_a_5:statement": {
     "hash": "9638e09749666332",
     "text": "Verwende informelle Argumente, um Tatsachen zu begründen: über die Winkelsumme und den Außenwinkel von Dreiecken, über die Winkel, die entstehen, wenn Parallelen von einer Transversalen geschnitten werden, und über das Winkel-Winkel-Kriterium für die Ähnlichkeit von Dreiecken. *Zum Beispiel: Lege drei Kopien desselben Dreiecks so aneinander, dass die Summe der drei Winkel wie eine gerade Linie aussieht, und begründe mithilfe von Transversalen, warum das so ist.*"
-  },
-  "concept:ccss_8_g_b_6:name": {
-    "hash": "478a316b030e1b68",
-    "text": "Den Satz des Pythagoras und seine Umkehrung erklären"
-  },
-  "concept:ccss_8_g_b_6:statement": {
-    "hash": "fcf1ceac1998113b",
-    "text": "Erkläre einen Beweis des Satzes des Pythagoras und seiner Umkehrung."
   },
   "concept:ccss_8_g_b_7:name": {
     "hash": "d8801b9c2666669b",
@@ -2023,14 +1751,6 @@
     "hash": "b8399fd043c82840",
     "text": "Einfache rationale Ausdrücke in verschiedenen Formen umschreiben; $\\frac{a(x)}{b(x)}$ in die Form $q(x) + \\frac{r(x)}{b(x)}$ schreiben, wobei $a(x)$, $b(x)$, $q(x)$ und $r(x)$ Polynome sind und der Grad von $r(x)$ kleiner als der Grad von $b(x)$ ist, durch Hinsehen, Polynomdivision oder – bei schwierigeren Beispielen – mithilfe eines Computer-Algebra-Systems."
   },
-  "concept:ccss_hsa_apr_d_7:name": {
-    "hash": "6a94115cb2a709b4",
-    "text": ""
-  },
-  "concept:ccss_hsa_apr_d_7:statement": {
-    "hash": "43422b18f04c01f2",
-    "text": "(+) Verstehe, dass rationale Terme ein System bilden, das den rationalen Zahlen analog ist, und abgeschlossen ist bezüglich Addition, Subtraktion, Multiplikation und Division durch einen von null verschiedenen rationalen Term; addiere, subtrahiere, multipliziere und dividiere rationale Terme."
-  },
   "concept:ccss_hsa_ced_a_1:name": {
     "hash": "db186baba50f2c07",
     "text": "Gleichungen und Ungleichungen aufstellen und lösen"
@@ -2046,14 +1766,6 @@
   "concept:ccss_hsa_ced_a_2:statement": {
     "hash": "65d7af7d3f587466",
     "text": "Gleichungen mit zwei oder mehr Variablen aufstellen, um Zusammenhänge zwischen Größen darzustellen; Gleichungen in einem Koordinatensystem mit Achsenbeschriftungen und Skalierungen zeichnen."
-  },
-  "concept:ccss_hsa_ced_a_3:name": {
-    "hash": "eb4fa977a0d0a416",
-    "text": "Nebenbedingungen mit Ungleichungen und Systemen darstellen"
-  },
-  "concept:ccss_hsa_ced_a_3:statement": {
-    "hash": "46b7edfc8ffa6944",
-    "text": "Nebenbedingungen durch Gleichungen oder Ungleichungen sowie durch Systeme von Gleichungen und/oder Ungleichungen darstellen und Lösungen in einem Modellierungskontext als zulässige oder unzulässige Möglichkeiten deuten. *Zum Beispiel: Stelle Ungleichungen dar, die Nährwert- und Kostenbedingungen für Kombinationen verschiedener Lebensmittel beschreiben.*"
   },
   "concept:ccss_hsa_ced_a_4:name": {
     "hash": "b9772193be626623",
@@ -2086,14 +1798,6 @@
   "concept:ccss_hsa_rei_b_3:statement": {
     "hash": "ccf4f5d97dcae7c9",
     "text": "Lineare Gleichungen und Ungleichungen mit einer Variablen lösen, auch Gleichungen, deren Koeffizienten durch Buchstaben dargestellt werden."
-  },
-  "concept:ccss_hsa_rei_b_4_a:name": {
-    "hash": "00a6b3ce1bc6da70",
-    "text": "Quadratische Ergänzung zur Herleitung der Mitternachtsformel"
-  },
-  "concept:ccss_hsa_rei_b_4_a:statement": {
-    "hash": "7e4e27c011189e00",
-    "text": "Die Methode der quadratischen Ergänzung verwenden, um jede quadratische Gleichung in x in eine Gleichung der Form $(x - p)^{2} = q$ umzuformen, die dieselben Lösungen hat. Aus dieser Form die Mitternachtsformel (Lösungsformel für quadratische Gleichungen) herleiten."
   },
   "concept:ccss_hsa_rei_b_4_b:name": {
     "hash": "514e2e1ea6a035dd",
@@ -2150,14 +1854,6 @@
   "concept:ccss_hsa_rei_d_12:statement": {
     "hash": "4f5ee6e624651f4a",
     "text": "Die Lösungen einer linearen Ungleichung mit zwei Variablen als Halbebene darstellen (bei strikter Ungleichung ohne die Randlinie), und die Lösungsmenge eines Systems linearer Ungleichungen mit zwei Variablen als Schnittmenge der entsprechenden Halbebenen darstellen."
-  },
-  "concept:ccss_hsa_sse_a_1:name": {
-    "hash": "e56c5d15bfb895e5",
-    "text": "Teile von Termen im Kontext deuten"
-  },
-  "concept:ccss_hsa_sse_a_1:statement": {
-    "hash": "18ece0955341c07e",
-    "text": "Terme deuten, die eine Größe im Sinne ihres Kontextes darstellen."
   },
   "concept:ccss_hsa_sse_a_2:name": {
     "hash": "89cfcc990d1f83a5",
@@ -2247,14 +1943,6 @@
     "hash": "c508d5da56d47a0a",
     "text": "(+) Verstehe die umgekehrte Beziehung zwischen Exponenten und Logarithmen und nutze diese Beziehung, um Probleme mit Logarithmen und Exponenten zu lösen."
   },
-  "concept:ccss_hsf_if_a_1:name": {
-    "hash": "6e4dbdd1224fb999",
-    "text": "Funktionen als Zuordnungen von Definitionsmenge zu Wertemenge verstehen"
-  },
-  "concept:ccss_hsf_if_a_1:statement": {
-    "hash": "7a232488b52326b4",
-    "text": "Verstehe, dass eine Funktion von einer Menge (Definitionsmenge genannt) in eine andere Menge (Wertemenge genannt) jedem Element der Definitionsmenge genau ein Element der Wertemenge zuordnet. Ist f eine Funktion und x ein Element ihrer Definitionsmenge, dann bezeichnet f(x) den Ausgabewert von f zur Eingabe x. Der Graph von f ist der Graph der Gleichung y = f(x)."
-  },
   "concept:ccss_hsf_if_a_2:name": {
     "hash": "dbcd66f9a7295e6d",
     "text": "Funktionen auswerten und Funktionsschreibweise deuten"
@@ -2334,30 +2022,6 @@
   "concept:ccss_hsf_if_c_7_e:statement": {
     "hash": "29cf91d13956e83e",
     "text": "Exponential- und Logarithmusfunktionen zeichnen, dabei Achsenschnittpunkte und Endverhalten zeigen, sowie trigonometrische Funktionen zeichnen, dabei Periode, Mittellinie und Amplitude zeigen."
-  },
-  "concept:ccss_hsf_if_c_8_a:name": {
-    "hash": "64ae33526bd6f312",
-    "text": "Faktorisieren und quadratische Ergänzung bei quadratischen Funktionen anwenden"
-  },
-  "concept:ccss_hsf_if_c_8_a:statement": {
-    "hash": "705e26f0ee6d70b7",
-    "text": "Das Faktorisieren und die quadratische Ergänzung bei einer quadratischen Funktion anwenden, um Nullstellen, Extremwerte und Symmetrie des Graphen zu zeigen, und diese im Sachzusammenhang deuten."
-  },
-  "concept:ccss_hsf_if_c_8_b:name": {
-    "hash": "b93367bafc8439e8",
-    "text": "Wachstum und Zerfall in Exponentialtermen erkennen"
-  },
-  "concept:ccss_hsf_if_c_8_b:statement": {
-    "hash": "7fd0550e89cc03a7",
-    "text": "Die Potenzgesetze verwenden, um Terme von Exponentialfunktionen zu deuten. *Zum Beispiel die prozentuale Änderungsrate in Funktionen wie $y = (1.02)^{t}$, $y = (0.97)^{t}$, $y = (1.01)^{12t}$, $y = (1.2)^{\\frac{t}{10}}$ erkennen und einordnen, ob sie exponentielles Wachstum oder exponentiellen Zerfall darstellen.*"
-  },
-  "concept:ccss_hsf_if_c_9:name": {
-    "hash": "42114c82ad6417f0",
-    "text": "Zwei unterschiedlich dargestellte Funktionen vergleichen"
-  },
-  "concept:ccss_hsf_if_c_9:statement": {
-    "hash": "639b0b3fb4e32b5f",
-    "text": "Eigenschaften zweier Funktionen vergleichen, die jeweils auf unterschiedliche Weise dargestellt sind (algebraisch, grafisch, numerisch in Tabellen oder durch verbale Beschreibungen). *Zum Beispiel: Gegeben ist der Graph einer quadratischen Funktion und ein algebraischer Term für eine andere; sag, welche das größere Maximum hat.*"
   },
   "concept:ccss_hsf_le_a_1:name": {
     "hash": "3b6cec40f5055504",
@@ -2543,14 +2207,6 @@
     "hash": "d6d5f36fe770690a",
     "text": "Entwickle Definitionen von Drehungen, Spiegelungen und Verschiebungen mithilfe von Winkeln, Kreisen, senkrechten Geraden, parallelen Geraden und Strecken."
   },
-  "concept:ccss_hsg_co_a_5:name": {
-    "hash": "873a434f34a4a36a",
-    "text": "Abbildungen zeichnen und Folgen von Abbildungen angeben"
-  },
-  "concept:ccss_hsg_co_a_5:statement": {
-    "hash": "85d6810aabd55555",
-    "text": "Zeichne bei einer gegebenen geometrischen Figur und einer Drehung, Spiegelung oder Verschiebung die abgebildete Figur, z. B. auf Karopapier, mit Transparentpapier oder mit Geometriesoftware. Gib eine Folge von Abbildungen an, die eine gegebene Figur auf eine andere abbildet."
-  },
   "concept:ccss_hsg_co_b_6:name": {
     "hash": "e047e030293ac45c",
     "text": "Mit Bewegungen Kongruenz entscheiden"
@@ -2558,22 +2214,6 @@
   "concept:ccss_hsg_co_b_6:statement": {
     "hash": "82df6f65f968cc50",
     "text": "Verwende geometrische Beschreibungen von Bewegungen, um Figuren abzubilden und die Wirkung einer gegebenen Bewegung auf eine gegebene Figur vorherzusagen. Entscheide bei zwei Figuren mithilfe der Definition der Kongruenz durch Bewegungen, ob sie kongruent sind."
-  },
-  "concept:ccss_hsg_co_b_7:name": {
-    "hash": "17a43615ef0b92d8",
-    "text": "Dreieckskongruenz über entsprechende Teile zeigen"
-  },
-  "concept:ccss_hsg_co_b_7:statement": {
-    "hash": "3a4fa66d02ac612a",
-    "text": "Zeige mithilfe der Definition der Kongruenz durch Bewegungen, dass zwei Dreiecke genau dann kongruent sind, wenn entsprechende Seitenpaare und entsprechende Winkelpaare jeweils kongruent sind."
-  },
-  "concept:ccss_hsg_co_b_8:name": {
-    "hash": "7615aad641db66aa",
-    "text": "Dreieckskongruenzsätze mit Bewegungen erklären"
-  },
-  "concept:ccss_hsg_co_b_8:statement": {
-    "hash": "a9db98b5ec69ea06",
-    "text": "Erkläre, wie sich die Kongruenzsätze für Dreiecke (WSW, SWS und SSS) aus der Definition der Kongruenz durch Bewegungen ergeben."
   },
   "concept:ccss_hsg_co_c_10:name": {
     "hash": "3b06a18de53c7bae",
@@ -2606,14 +2246,6 @@
   "concept:ccss_hsg_co_d_12:statement": {
     "hash": "7ecb3172aed359c5",
     "text": "Führe formale geometrische Konstruktionen mit verschiedenen Werkzeugen und Methoden durch (Zirkel und Lineal, Schnur, Spiegelgeräte, Papierfalten, dynamische Geometriesoftware usw.). Strecke kopieren; Winkel kopieren; Strecke halbieren; Winkel halbieren; senkrechte Geraden konstruieren, einschließlich der Mittelsenkrechten einer Strecke; und eine Parallele zu einer gegebenen Geraden durch einen Punkt konstruieren, der nicht auf der Geraden liegt."
-  },
-  "concept:ccss_hsg_co_d_13:name": {
-    "hash": "4b65d64adc82b32d",
-    "text": "Gleichseitige Dreiecke, Quadrate und Sechsecke in Kreisen konstruieren"
-  },
-  "concept:ccss_hsg_co_d_13:statement": {
-    "hash": "956ed784267373d2",
-    "text": "Konstruiere ein gleichseitiges Dreieck, ein Quadrat und ein regelmäßiges Sechseck, die in einen Kreis eingeschrieben sind."
   },
   "concept:ccss_hsg_gmd_a_1:name": {
     "hash": "d7f4545ddce717d0",
@@ -2751,14 +2383,6 @@
     "hash": "f5626b40d70037d9",
     "text": "Mit den Eigenschaften von Ähnlichkeitsabbildungen das AA-Kriterium beweisen, nach dem zwei Dreiecke ähnlich sind."
   },
-  "concept:ccss_hsg_srt_b_4:name": {
-    "hash": "3b06a18de53c7bae",
-    "text": "Sätze über Dreiecke beweisen"
-  },
-  "concept:ccss_hsg_srt_b_4:statement": {
-    "hash": "3a25f28a02482403",
-    "text": "Sätze über Dreiecke beweisen."
-  },
   "concept:ccss_hsg_srt_b_5:name": {
     "hash": "a050783cb364e2a2",
     "text": "Dreieckskongruenz- und Dreiecksähnlichkeitskriterien anwenden"
@@ -2790,14 +2414,6 @@
   "concept:ccss_hsg_srt_c_8:statement": {
     "hash": "bae91a29b6031e7e",
     "text": "Trigonometrische Verhältnisse und den Satz des Pythagoras verwenden, um rechtwinklige Dreiecke in Anwendungsaufgaben zu lösen."
-  },
-  "concept:ccss_hsg_srt_d_10:name": {
-    "hash": "97478c29adf66235",
-    "text": "Sinussatz und Kosinussatz beweisen und anwenden"
-  },
-  "concept:ccss_hsg_srt_d_10:statement": {
-    "hash": "749ef603ee96e86b",
-    "text": "(+) Den Sinussatz und den Kosinussatz beweisen und sie zum Lösen von Aufgaben verwenden."
   },
   "concept:ccss_hsg_srt_d_11:name": {
     "hash": "bc2f00cf661f5aa9",
@@ -2895,14 +2511,6 @@
     "hash": "e7e52807b0e473f0",
     "text": "Verwende Einheiten, um Probleme zu verstehen und die Lösung mehrschrittiger Probleme zu leiten; wähle Einheiten in Formeln einheitlich aus und interpretiere sie; wähle die Skala und den Ursprung in Graphen und Datendarstellungen aus und interpretiere sie."
   },
-  "concept:ccss_hsn_rn_a_1:name": {
-    "hash": "b0b1221dd276f3be",
-    "text": ""
-  },
-  "concept:ccss_hsn_rn_a_1:statement": {
-    "hash": "31dd216f7657eef2",
-    "text": "Erkläre, wie die Definition der Bedeutung rationaler Exponenten folgt, wenn man die Eigenschaften ganzzahliger Exponenten auf diese Werte erweitert, sodass eine Schreibweise für Wurzeln mithilfe rationaler Exponenten möglich wird. *Zum Beispiel definieren wir $5^{\\frac{1}{3}}$ als die dritte Wurzel aus $5$, weil wir wollen, dass $\\left(5^{\\frac{1}{3}}\\right)^{3} = 5^{\\left(\\frac{1}{3}\\right)3}$ gilt, daher muss $\\left(5^{\\frac{1}{3}}\\right)^{3}$ gleich $5$ sein."
-  },
   "concept:ccss_hsn_rn_a_2:name": {
     "hash": "8b1366369f28e215",
     "text": "Radikale mithilfe rationaler Exponenten umschreiben"
@@ -2950,14 +2558,6 @@
   "concept:ccss_hss_cp_a_4:statement": {
     "hash": "79f3d1343ac7ffa6",
     "text": "Zweiseitige Häufigkeitstabellen von Daten erstellen und interpretieren, wenn zwei Merkmale mit jedem Objekt der Klassifizierung verbunden sind. Die zweiseitige Tabelle als Ergebnisraum verwenden, um zu entscheiden, ob Ereignisse unabhängig sind, und um bedingte Wahrscheinlichkeiten näherungsweise zu bestimmen. *Zum Beispiel: Sammle Daten von einer Zufallsstichprobe von Schülerinnen und Schülern deiner Schule zu ihrem Lieblingsfach unter Mathematik, Naturwissenschaften und Englisch. Schätze die Wahrscheinlichkeit, dass ein zufällig ausgewählter Schüler deiner Schule Naturwissenschaften bevorzugt, unter der Bedingung, dass der Schüler in der zehnten Klasse ist. Mache dasselbe für die anderen Fächer und vergleiche die Ergebnisse.*"
-  },
-  "concept:ccss_hss_cp_b_6:name": {
-    "hash": "98d737988969f4a7",
-    "text": "Bedingte Wahrscheinlichkeit aus Ergebnissen bestimmen"
-  },
-  "concept:ccss_hss_cp_b_6:statement": {
-    "hash": "b9e8c8d7861f7bf5",
-    "text": "Bestimme die bedingte Wahrscheinlichkeit von A unter der Bedingung B als den Anteil der Ergebnisse von B, die auch zu A gehören, und deute das Ergebnis im Hinblick auf das Modell."
   },
   "concept:ccss_hss_cp_b_7:name": {
     "hash": "da1e8af1ccbcf2aa",
@@ -3031,14 +2631,6 @@
     "hash": "d97e072b2c8a36aa",
     "text": ""
   },
-  "concept:ccss_hss_id_a_1:name": {
-    "hash": "7ad475de9f87dc82",
-    "text": ""
-  },
-  "concept:ccss_hss_id_a_1:statement": {
-    "hash": "d5b5b57851e095d8",
-    "text": "Daten mit Diagrammen auf dem Zahlenstrahl darstellen (Punktdiagramme, Histogramme und Boxplots)."
-  },
   "concept:ccss_hss_id_a_2:name": {
     "hash": "ec79de0c78e4806a",
     "text": ""
@@ -3046,14 +2638,6 @@
   "concept:ccss_hss_id_a_2:statement": {
     "hash": "591472ea870ad608",
     "text": "Verwende Statistiken, die zur Form der Verteilung der Daten passen, um Lage (Median, Mittelwert) und Streuung (Interquartilsabstand, Standardabweichung) von zwei oder mehr verschiedenen Datensätzen zu vergleichen."
-  },
-  "concept:ccss_hss_id_a_3:name": {
-    "hash": "ebdc82fc6d6f0425",
-    "text": "Unterschiede in Form und Streuung von Daten interpretieren"
-  },
-  "concept:ccss_hss_id_a_3:statement": {
-    "hash": "3067a0d71ef7dfcd",
-    "text": "Interpretiere Unterschiede in Form, Mitte und Streuung im Kontext der Datensätze und berücksichtige mögliche Auswirkungen von extremen Datenpunkten (Ausreißern)."
   },
   "concept:ccss_hss_id_a_4:name": {
     "hash": "8b121135792114fd",
@@ -3063,14 +2647,6 @@
     "hash": "472ef829ba521449",
     "text": "Verwende den Mittelwert und die Standardabweichung einer Datenmenge, um sie an eine Normalverteilung anzupassen und Prozentangaben für eine Population zu schätzen. Erkenne, dass es Datenmengen gibt, für die ein solches Verfahren nicht geeignet ist. Verwende Taschenrechner, Tabellenkalkulationen und Tabellen, um Flächen unter der Normalverteilungskurve zu schätzen."
   },
-  "concept:ccss_hss_id_b_5:name": {
-    "hash": "59ab846cb8949cb7",
-    "text": "Zweiwegige Häufigkeitstabellen und relative Häufigkeiten zusammenfassen"
-  },
-  "concept:ccss_hss_id_b_5:statement": {
-    "hash": "65b39b18b6c98575",
-    "text": "Fasse kategoriale Daten für zwei Kategorien in zweidimensionalen Häufigkeitstabellen zusammen. Interpretiere relative Häufigkeiten im Kontext der Daten (einschließlich gemeinsamer, randständiger und bedingter relativer Häufigkeiten). Erkenne mögliche Zusammenhänge und Trends in den Daten."
-  },
   "concept:ccss_hss_id_b_6_a:name": {
     "hash": "a111cb4e4883d7ff",
     "text": ""
@@ -3078,30 +2654,6 @@
   "concept:ccss_hss_id_b_6_a:statement": {
     "hash": "2cf6e9127c83142a",
     "text": "Passe eine Funktion an die Daten an und verwende die an die Daten angepassten Funktionen, um Probleme im Kontext der Daten zu lösen."
-  },
-  "concept:ccss_hss_id_b_6_b:name": {
-    "hash": "39278a0f2b9d3e95",
-    "text": ""
-  },
-  "concept:ccss_hss_id_b_6_b:statement": {
-    "hash": "86c7912a20329fba",
-    "text": "Beurteile die Passung einer Funktion informell, indem du die Residuen zeichnest und analysierst."
-  },
-  "concept:ccss_hss_id_b_6_c:name": {
-    "hash": "7afbd625bd8a717b",
-    "text": ""
-  },
-  "concept:ccss_hss_id_b_6_c:statement": {
-    "hash": "38e2c9302014c0eb",
-    "text": "Passe eine lineare Funktion an ein Streudiagramm an, das einen linearen Zusammenhang nahelegt."
-  },
-  "concept:ccss_hss_id_c_7:name": {
-    "hash": "acb9c2bc8ddda0cd",
-    "text": "Steigung und Achsenabschnitt linearer Modelle interpretieren"
-  },
-  "concept:ccss_hss_id_c_7:statement": {
-    "hash": "ff1efb079446786a",
-    "text": "Interpretiere die Steigung (Änderungsrate) und den Achsenabschnitt (konstanter Term) eines linearen Modells im Kontext der Daten."
   },
   "concept:ccss_hss_id_c_8:name": {
     "hash": "8e50be2c461f089c",
@@ -3126,22 +2678,6 @@
   "concept:ccss_k_cc_a_1:statement": {
     "hash": "4b235139588be438",
     "text": "Zähle bis 100 in Einern und in Zehnern."
-  },
-  "concept:ccss_k_cc_b_4_a:name": {
-    "hash": "dce27dc86726240a",
-    "text": ""
-  },
-  "concept:ccss_k_cc_b_4_a:statement": {
-    "hash": "ca39f022c1a5f7b6",
-    "text": "Wenn man Objekte zählt, sagt man die Zahlwörter in der üblichen Reihenfolge und ordnet dabei jedem Objekt genau ein Zahlwort zu und jedem Zahlwort genau ein Objekt."
-  },
-  "concept:ccss_k_cc_b_4_b:name": {
-    "hash": "43092d8fba5dc180",
-    "text": "Verstehen, dass die zuletzt gezählte Zahl die Gesamtanzahl angibt"
-  },
-  "concept:ccss_k_cc_b_4_b:statement": {
-    "hash": "2102871024502a0f",
-    "text": "Verstehe, dass die zuletzt gesagte Zahlwort die Anzahl der gezählten Objekte angibt. Die Anzahl der Objekte bleibt gleich, unabhängig von ihrer Anordnung oder der Reihenfolge, in der sie gezählt wurden."
   },
   "concept:ccss_k_cc_b_4_c:name": {
     "hash": "cb90802248c0c863",
@@ -3279,14 +2815,6 @@
     "hash": "b7af7212d53b4f3e",
     "text": "Zahlen kleiner oder gleich 10 auf mehr als eine Weise in Paare zerlegen, z. B. mit Gegenständen oder Zeichnungen, und jede Zerlegung durch eine Zeichnung oder Gleichung festhalten (z. B. 5 = 2 + 3 und 5 = 4 + 1)."
   },
-  "concept:ccss_k_oa_a_4:name": {
-    "hash": "7bddb5b540db8176",
-    "text": "Partner finden, die zehn ergeben"
-  },
-  "concept:ccss_k_oa_a_4:statement": {
-    "hash": "86e80f735745d183",
-    "text": "Für jede Zahl von 1 bis 9 die Zahl finden, die zusammen mit der gegebenen Zahl 10 ergibt, z. B. mit Gegenständen oder Zeichnungen, und die Antwort mit einer Zeichnung oder Gleichung festhalten."
-  },
   "concept:ccss_k_oa_a_5:name": {
     "hash": "cbb4ca11c38056d4",
     "text": "Addieren und Subtrahieren im Zahlenraum bis fünf sicher beherrschen"
@@ -3358,14 +2886,6 @@
   "concept:uni_calculus_1__extreme_value_theorem:statement": {
     "hash": "4d8819590f6457d4",
     "text": "Ein Studierender kann die absoluten Maximal- und Minimalwerte einer stetigen Funktion auf einem abgeschlossenen Intervall bestimmen, indem er die kritischen Punkte und die Randpunkte überprüft."
-  },
-  "concept:uni_calculus_1__function_limit_intuition:name": {
-    "hash": "62d1d8757f9ca2c4",
-    "text": "Grenzwerte aus Tabellen und Graphen"
-  },
-  "concept:uni_calculus_1__function_limit_intuition:statement": {
-    "hash": "813b99394209da25",
-    "text": "Anhand des Graphen oder der Wertetabelle einer Funktion kann eine Schülerin bzw. ein Schüler den Grenzwert angeben, dem sich die Funktion an einer Stelle nähert, einschließlich einseitiger Grenzwerte, und erkennen, wenn kein Grenzwert existiert."
   },
   "concept:uni_calculus_1__implicit_differentiation:name": {
     "hash": "ec66b481018ca55d",
@@ -3503,14 +3023,6 @@
     "hash": "b9d02eb31682ce93",
     "text": "Ein Student kann eine echt gebrochen-rationale Funktion in Partialbrüche mit verschiedenen, mehrfachen oder irreduziblen quadratischen Nennern zerlegen und das Ergebnis integrieren."
   },
-  "concept:uni_calculus_2__riemann_sums:name": {
-    "hash": "163e805b3ee82b14",
-    "text": ""
-  },
-  "concept:uni_calculus_2__riemann_sums:statement": {
-    "hash": "7a1963431e37a0b1",
-    "text": "Ein Schüler kann die Fläche unter einer Kurve auf einem Intervall mit Linken, Rechten oder Mittelpunkt-Riemann-Summen mit n Teilintervallen annähern. Dabei werden die Teilintervalle jeweils links, rechts oder in der Mitte ausgewertet, um die Fläche zu schätzen."
-  },
   "concept:uni_calculus_2__sequences_and_limits:name": {
     "hash": "899171ea9e247c57",
     "text": "Folgen und ihre Grenzwerte"
@@ -3534,14 +3046,6 @@
   "concept:uni_calculus_2__substitution_rule:statement": {
     "hash": "9e6ef38bd614e7fb",
     "text": "Eine Studentin oder ein Student kann Integrale zusammengesetzter Funktionen auswerten, indem sie oder er eine geeignete Substitution wählt, die Grenzen anpasst oder zurück in die ursprüngliche Variable umrechnet und das Ergebnis überprüft."
-  },
-  "concept:uni_calculus_2__taylor_polynomials:name": {
-    "hash": "26083cfb29b5879a",
-    "text": "Taylorpolynome und Approximation"
-  },
-  "concept:uni_calculus_2__taylor_polynomials:statement": {
-    "hash": "f000da00bf101832",
-    "text": "Ein Student kann das Taylorpolynom einer glatten Funktion um einen Punkt aus deren Ableitungen bilden und damit Funktionswerte näherungsweise berechnen."
   },
   "concept:uni_calculus_2__taylor_series_convergence:name": {
     "hash": "55fd18a3689c2eb7",
@@ -3607,14 +3111,6 @@
     "hash": "027d666ada165677",
     "text": "Ein Schüler kann einen vollständigen Induktionsbeweis mit Induktionsanfang und Induktionsschritt für eine Aussage über alle natürlichen Zahlen schreiben, einschließlich Summen und Teilbarkeit."
   },
-  "concept:uni_discrete_math__logical_equivalence:name": {
-    "hash": "aaf935b8ae9b4b5a",
-    "text": ""
-  },
-  "concept:uni_discrete_math__logical_equivalence:statement": {
-    "hash": "df68c78efbffbd01",
-    "text": "Ein Lernender kann entscheiden, ob zwei zusammengesetzte Aussagen logisch äquivalent sind, und kann die De-Morgan-Gesetze sowie die Kontraposition verwenden, um Aussagen umzuformen."
-  },
   "concept:uni_discrete_math__modular_arithmetic:name": {
     "hash": "75660bc87a36e993",
     "text": "Modulare Arithmetik und Kongruenzen"
@@ -3622,14 +3118,6 @@
   "concept:uni_discrete_math__modular_arithmetic:statement": {
     "hash": "f5f84aa43cad5810",
     "text": "Ein Schüler kann mit Kongruenzen modulo n arbeiten, Addition und Multiplikation in Z_n durchführen und Inverse modulo n finden, wenn sie existieren."
-  },
-  "concept:uni_discrete_math__propositions_and_connectives:name": {
-    "hash": "2e4d9ac20351328d",
-    "text": ""
-  },
-  "concept:uni_discrete_math__propositions_and_connectives:statement": {
-    "hash": "03f978951382a1b0",
-    "text": "Ein Lernender kann Aussagen erkennen und sie mit nicht, und, oder und impliziert verbinden, wobei er zusammengesetzte Aussagen in symbolischer Form aufschreibt."
   },
   "concept:uni_discrete_math__quantifiers:name": {
     "hash": "bccd667ce7d01a08",
@@ -3646,14 +3134,6 @@
   "concept:uni_discrete_math__recurrence_relations:statement": {
     "hash": "6a57e48b81e33462",
     "text": "Ein Schüler kann eine Folge durch eine Rekursion definieren, Glieder berechnen und lineare Rekursionen mit konstanten Koeffizienten lösen, indem er eine geschlossene Form findet und diese durch Induktion überprüft."
-  },
-  "concept:uni_discrete_math__set_proofs_and_venn:name": {
-    "hash": "ee7a53fe6655a97f",
-    "text": ""
-  },
-  "concept:uni_discrete_math__set_proofs_and_venn:statement": {
-    "hash": "0611aa1a7691bb40",
-    "text": "Eine Studentin oder ein Student kann eine Mengengleichheit beweisen, indem sie oder er zeigt, dass sich die Elemente gegenseitig in den jeweils anderen Mengen befinden (wechselseitige Teilmengenbeziehung). Außerdem kann man Aussagen mit Venn-Diagrammen oder an kleinen Beispielen überprüfen."
   },
   "concept:uni_discrete_math__sets_and_set_operations:name": {
     "hash": "9225f9f7a2cec17a",
@@ -3754,14 +3234,6 @@
   "concept:uni_linear_algebra__matrix_operations:statement": {
     "hash": "a36e5e681a298989",
     "text": "Ein Student kann Matrizen korrekt addieren, skalieren und multiplizieren, dabei die Verträglichkeit der Dimensionen prüfen und ein Matrixprodukt als Hintereinanderausführung linearer Abbildungen deuten."
-  },
-  "concept:uni_linear_algebra__orthogonal_diagonalisation:name": {
-    "hash": "25d5d21a8fcc8488",
-    "text": "Orthogonale Diagonalisierung symmetrischer Matrizen"
-  },
-  "concept:uni_linear_algebra__orthogonal_diagonalisation:statement": {
-    "hash": "f0dc0c98e9aed6f5",
-    "text": "Ein Studierender kann eine symmetrische Matrix orthogonal diagonalisieren, indem er orthonormale Eigenvektoren wählt, und erklären, warum Eigenvektoren zu verschiedenen Eigenwerten orthogonal sind."
   },
   "concept:uni_linear_algebra__orthogonality_projection:name": {
     "hash": "eac1b4ae4d1b9976",

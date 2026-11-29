@@ -104,38 +104,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_2_g_a_3__g4",
-      "concept": "ccss_2_g_a_3",
-      "text": {
-        "en": "Find a third of 15 apples.",
-        "de": "Finde ein Drittel von 15 Äpfeln.",
-        "tr": "15 elmanın üçte birini bulun.",
-        "es": "Halla un tercio de 15 manzanas."
-      },
-      "answer": "5",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "third",
-          "text": {
-            "en": "third",
-            "de": "Drittel",
-            "tr": "üçte bir",
-            "es": "tercio"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_2_g_a_3__g5",
       "concept": "ccss_2_g_a_3",
       "text": {
@@ -209,38 +177,6 @@
         "es": "Una cuerda mide 12 metros de largo. La cortas en 3 partes iguales. ¿Cuántos metros mide una parte?"
       },
       "answer": "4",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "equal_parts",
-          "text": {
-            "en": "equal parts",
-            "de": "gleich lange Teile",
-            "tr": "eşit parçaya",
-            "es": "partes iguales"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_2_g_a_3__g8",
-      "concept": "ccss_2_g_a_3",
-      "text": {
-        "en": "A rope is 20 metres long. You cut it into 4 equal parts. How many metres long is one part?",
-        "de": "Ein Seil ist 20 Meter lang. Du schneidest es in 4 gleich lange Teile. Wie viele Meter lang ist ein Teil?",
-        "tr": "Bir ip 20 metre uzunluğunda. Onu 4 eşit parçaya kesiyorsunuz. Bir parça kaç metre uzunluğundadır?",
-        "es": "Una cuerda mide 20 metros de largo. La cortas en 4 partes iguales. ¿Cuántos metros mide una parte?"
-      },
-      "answer": "5",
       "answer_type": "integer",
       "key_terms": [
         {

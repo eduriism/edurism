@@ -234,38 +234,6 @@
       "source_id": "edurism",
       "origin": "generated",
       "review": "auto"
-    },
-    {
-      "id": "ccss_8_g_c_9__g8",
-      "concept": "ccss_8_g_c_9",
-      "text": {
-        "en": "A ball has radius 3 cm. Find its volume in cubic centimetres, as a multiple of $\\pi$.",
-        "de": "Ein Ball hat den Radius 3 cm. Berechne sein Volumen in Kubikzentimetern als Vielfaches von $\\pi$.",
-        "tr": "Bir topun yarıçapı 3 cm'dir. Hacmini santimetreküp cinsinden, $\\pi$ cinsinden bir çarpan olarak bulun.",
-        "es": "Una pelota tiene un radio de 3 cm. Calcula su volumen en centímetros cúbicos, como múltiplo de $\\pi$."
-      },
-      "answer": "36",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "radius",
-          "text": {
-            "en": "radius",
-            "de": "Radius",
-            "tr": "yarıçapı",
-            "es": "radio"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
     }
   ]
 }

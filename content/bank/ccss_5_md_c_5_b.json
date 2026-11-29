@@ -197,69 +197,6 @@
       "source_id": "edurism",
       "origin": "generated",
       "review": "auto"
-    },
-    {
-      "id": "ccss_5_md_c_5_b__g7",
-      "concept": "ccss_5_md_c_5_b",
-      "text": {
-        "en": "A rectangular prism has a base area of 20 square cm and a height of 3 cm. What is its volume in cubic centimetres?",
-        "de": "Ein Quader hat eine Grundfläche von 20 Quadratzentimetern und eine Höhe von 3 cm. Wie groß ist sein Volumen in Kubikzentimetern?",
-        "tr": "Bir dikdörtgen prizmanın taban alanı 20 santimetrekare ve yüksekliği 3 cm'dir. Hacmi kaç santimetre küptür?",
-        "es": "Un prisma rectangular tiene un área de la base de 20 cm² y una altura de 3 cm. ¿Cuál es su volumen en centímetros cúbicos?"
-      },
-      "answer": "60",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "base_area",
-          "text": {
-            "en": "base area",
-            "de": "Grundfläche",
-            "tr": "taban alanı",
-            "es": "área de la base"
-          }
-        },
-        {
-          "id": "prism",
-          "text": {
-            "en": "prism",
-            "de": "Quader",
-            "tr": "prizmanın",
-            "es": "prisma"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_5_md_c_5_b__g8",
-      "concept": "ccss_5_md_c_5_b",
-      "text": {
-        "en": "A small cupboard is 3 m wide, 2 m deep and 2 m tall. How many cubic metres of air does it hold?",
-        "de": "Ein kleiner Schrank ist 3 m breit, 2 m tief und 2 m hoch. Wie viele Kubikmeter Luft passen hinein?",
-        "tr": "Küçük bir dolap 3 m genişliğinde, 2 m derinliğinde ve 2 m yüksekliğindedir. İçinde kaç metreküp hava tutar?",
-        "es": "Un armario pequeño mide 3 m de ancho, 2 m de profundidad y 2 m de alto. ¿Cuántos metros cúbicos de aire contiene?"
-      },
-      "answer": "12",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
     }
   ]
 }

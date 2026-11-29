@@ -45,7 +45,7 @@ SOURCES: list[dict[str, Any]] = [
         "license": "CC BY 4.0",
         "attribution": "Written for Edurism with AI assistance; answers computed and checked "
         "in code.",
-        "note": "University concept map and generated questions.",
+        "note": "Practice questions written for Edurism.",
     },
     {
         "id": SRC_IM_68,
@@ -116,10 +116,11 @@ def university_part() -> tuple[list[dict], list[dict]]:
 
 
 def all_concepts() -> list[dict[str, Any]]:
-    """School and university concepts (English), in graph order."""
+    """School and university concepts (English), in graph order, near-duplicates merged."""
     from pipeline.v3.graph_school import school_concepts
+    from pipeline.v3.prune import apply_merges
 
-    return [*school_concepts(), *university_part()[1]]
+    return apply_merges([*school_concepts(), *university_part()[1]])
 
 
 def all_areas() -> list[dict[str, Any]]:

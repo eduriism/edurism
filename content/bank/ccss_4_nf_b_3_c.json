@@ -168,38 +168,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_4_nf_b_3_c__g6",
-      "concept": "ccss_4_nf_b_3_c",
-      "text": {
-        "en": "Lee has a bag with 2 and 2/3 kilograms of sand. He adds 3 and 1/3 kilograms more. What is the new total mass in kilograms?",
-        "de": "Lee hat einen Beutel mit 2 2/3 Kilogramm Sand. Er schüttet 3 1/3 Kilogramm dazu. Wie groß ist die neue Gesamtmasse in Kilogramm?",
-        "tr": "Lee'nin 2 ve 2/3 kilogram kum dolu bir torbası var. Ona 3 ve 1/3 kilogram daha ekliyor. Yeni toplam kütle kaç kilogramdır?",
-        "es": "Lee tiene una bolsa con 2 y 2/3 kilogramos de arena. Añade 3 y 1/3 kilogramos más. ¿Cuál es la nueva masa total en kilogramos?"
-      },
-      "answer": "6",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "kilograms",
-          "text": {
-            "en": "kilograms",
-            "de": "Kilogramm",
-            "tr": "kilogram",
-            "es": "kilogramos"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_4_nf_b_3_c__g7",
       "concept": "ccss_4_nf_b_3_c",
       "text": {
@@ -207,38 +175,6 @@
         "de": "Maya ist 2 1/4 Kilometer gelaufen. Dann ist sie noch 1 3/4 Kilometer gelaufen. Wie viele Kilometer ist sie insgesamt gelaufen?",
         "tr": "Maya 2 ve 1/4 kilometre yürüdü. Sonra 1 ve 3/4 kilometre daha yürüdü. Toplam kaç kilometre yürüdü?",
         "es": "Maya caminó 2 y 1/4 kilómetros. Luego caminó 1 y 3/4 kilómetros más. ¿Cuántos kilómetros caminó en total?"
-      },
-      "answer": "4",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "kilometres",
-          "text": {
-            "en": "kilometres",
-            "de": "Kilometer",
-            "tr": "kilometre",
-            "es": "kilómetros"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_4_nf_b_3_c__g8",
-      "concept": "ccss_4_nf_b_3_c",
-      "text": {
-        "en": "Maya walked 1 and 5/6 kilometres. Then she walked 2 and 1/6 kilometres more. How many kilometres did she walk in total?",
-        "de": "Maya ist 1 5/6 Kilometer gelaufen. Dann ist sie noch 2 1/6 Kilometer gelaufen. Wie viele Kilometer ist sie insgesamt gelaufen?",
-        "tr": "Maya 1 ve 5/6 kilometre yürüdü. Sonra 2 ve 1/6 kilometre daha yürüdü. Toplam kaç kilometre yürüdü?",
-        "es": "Maya caminó 1 y 5/6 kilómetros. Luego caminó 2 y 1/6 kilómetros más. ¿Cuántos kilómetros caminó en total?"
       },
       "answer": "4",
       "answer_type": "integer",

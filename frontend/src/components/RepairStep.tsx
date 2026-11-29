@@ -5,6 +5,7 @@ import { isCorrect } from '../lib/answer';
 import { textDirection } from '../lib/dir';
 import { pickText } from '../pages/flow';
 import { AnswerInput } from './AnswerInput';
+import { Arrow } from './Arrow';
 import { MathText } from './MathText';
 
 export interface RepairStepProps {
@@ -48,11 +49,9 @@ export function RepairStep({
   const allSolved = states.every((s) => s === 'solved');
 
   return (
-    <section aria-labelledby={`${id}-title`} className="flex flex-col gap-5">
+    <section aria-labelledby={`${id}-title`} className="card flex flex-col gap-6">
       <header className="flex flex-col gap-1">
-        <p className="text-sm font-medium text-slate">
-          {t('repair.progress', { current: stepNumber, total })}
-        </p>
+        <p className="sr-only">{t('repair.progress', { current: stepNumber, total })}</p>
         <h2
           id={`${id}-title`}
           ref={headingRef}
@@ -67,7 +66,7 @@ export function RepairStep({
 
       {example ? (
         <div className="flex flex-col gap-3 rounded-3xl bg-navy p-5 text-cloud sm:p-7">
-          <h3 className="text-sm font-medium text-navy-tint">{t('repair.example')}</h3>
+          <h3 className="chip self-start bg-harbor text-cloud">{t('repair.example')}</h3>
           <p
             lang={example.lang}
             dir={textDirection(example.lang)}
@@ -88,11 +87,19 @@ export function RepairStep({
               <li
                 key={q.id}
                 aria-labelledby={`${id}-ex-${i}`}
-                className={`flex flex-col gap-3 rounded-2xl border-2 bg-white p-5 ${state === 'solved' ? 'border-navy' : 'border-mist'}`}
+                className={`flex flex-col gap-3 rounded-2xl p-4 transition-shadow sm:p-5 ${state === 'solved' ? 'bg-white ring-2 ring-navy' : 'bg-cloud'}`}
                 data-state={state}
               >
-                <p id={`${id}-ex-${i}`} className="text-sm font-medium text-slate">
-                  {t('repair.exercise', { n: i + 1 })}
+                <p className="flex items-center gap-3">
+                  <span
+                    aria-hidden="true"
+                    className="flex size-8 shrink-0 items-center justify-center rounded-full bg-white text-sm font-semibold text-navy ring-1 ring-mist tabular-nums"
+                  >
+                    {i + 1}
+                  </span>
+                  <span id={`${id}-ex-${i}`} className="text-sm font-medium text-slate">
+                    {t('repair.exercise', { n: i + 1 })}
+                  </span>
                 </p>
                 {text ? (
                   <p lang={text.lang} dir={textDirection(text.lang)} className="text-lg text-navy">
@@ -104,7 +111,7 @@ export function RepairStep({
                     role="status"
                     className="inline-flex items-center gap-2 text-base font-semibold text-navy"
                   >
-                    <span aria-hidden="true" className="found-node size-5" />
+                    <span aria-hidden="true" className="found-node node-pop size-5" />
                     {t('repair.correct')}
                   </p>
                 ) : (
@@ -130,8 +137,13 @@ export function RepairStep({
       </div>
 
       {allSolved ? (
-        <button type="button" onClick={onNext} className="btn-primary self-start">
+        <button
+          type="button"
+          onClick={onNext}
+          className="btn-primary step-enter min-h-14 self-start px-8 text-lg"
+        >
           {nextLabel}
+          <Arrow />
         </button>
       ) : null}
     </section>

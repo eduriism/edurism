@@ -1,6 +1,9 @@
 import { useEffect, useId, useRef, useState } from 'react';
 import { Link, useNavigate } from 'react-router';
 import { AnswerInput } from '../components/AnswerInput';
+import { Sprout } from '../components/brand/Sprout';
+import { FlowPage } from '../components/FlowPage';
+import { FlowError, FlowLoading } from '../components/FlowStates';
 import { MathText } from '../components/MathText';
 import { useContent } from '../content/ContentProvider';
 import { useI18n } from '../i18n/useT';
@@ -31,18 +34,8 @@ export function Retry() {
     if (status === 'solved') successRef.current?.focus();
   }, [status]);
 
-  if (content.status === 'loading')
-    return (
-      <div className="flow">
-        <p role="status">{t('content.loading')}</p>
-      </div>
-    );
-  if (content.status === 'error')
-    return (
-      <div className="flow">
-        <p role="alert">{t('content.error')}</p>
-      </div>
-    );
+  if (content.status === 'loading') return <FlowLoading stage={3} text={t('content.loading')} />;
+  if (content.status === 'error') return <FlowError stage={3} message={t('content.error')} />;
 
   const { index } = content;
   const entry = state.entryId ? index.entries.get(state.entryId) : undefined;
@@ -62,22 +55,18 @@ export function Retry() {
   }
 
   return (
-    <section aria-labelledby={`${ids}-title`} className="flow step-enter">
-      <header className="flex flex-col gap-2">
-        <h1 id={`${ids}-title`} className="page-title">
-          {t('retry.title')}
-        </h1>
-        <p className="lead">
-          {t('retry.intro', { language: languageName(text?.lang ?? classLang, uiLang) })}
-        </p>
-      </header>
-
-      <article className="flex flex-col gap-5 rounded-3xl border-2 border-navy bg-white p-5 sm:p-7">
+    <FlowPage
+      stage={3}
+      titleId={`${ids}-title`}
+      title={t('retry.title')}
+      lead={t('retry.intro', { language: languageName(text?.lang ?? classLang, uiLang) })}
+    >
+      <article className="card flex flex-col gap-5">
         {text ? (
           <p
             lang={text.lang}
             dir={textDirection(text.lang)}
-            className="text-step-1 leading-relaxed text-navy"
+            className="text-step-1 leading-relaxed text-navy sm:text-step-2"
           >
             <MathText text={text.text} />
           </p>
@@ -92,20 +81,21 @@ export function Retry() {
         {answer === undefined ? (
           <p role="alert">{t('retry.noExercise')}</p>
         ) : status === 'solved' ? (
-          <div className="flex flex-col gap-3 rounded-2xl bg-navy p-5 text-cloud">
+          <div className="on-navy step-enter flex flex-col items-start gap-3 rounded-3xl bg-navy p-6 text-cloud sm:p-8">
+            <Sprout grow className="size-20" />
             <h2
               ref={successRef}
               tabIndex={-1}
-              className="flex items-center gap-3 text-step-2 font-semibold text-cloud"
+              className="text-step-2 font-semibold text-cloud focus:outline-none"
             >
-              <span
-                aria-hidden="true"
-                className="inline-block size-6 rounded-full border-[6px] border-lime"
-              />
               {t('retry.success.title')}
             </h2>
             <p className="text-base text-cloud">{t('retry.success.body')}</p>
-            <button type="button" onClick={startOver} className="btn-lime mt-2 self-start">
+            <button
+              type="button"
+              onClick={startOver}
+              className="btn-lime mt-2 min-h-14 self-start px-8 text-lg"
+            >
               {t('retry.startOver')}
             </button>
           </div>
@@ -143,7 +133,7 @@ export function Retry() {
           </>
         )}
       </article>
-    </section>
+    </FlowPage>
   );
 }
 

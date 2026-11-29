@@ -243,38 +243,6 @@
       "source_id": "edurism",
       "origin": "generated",
       "review": "auto"
-    },
-    {
-      "id": "ccss_hsf_if_b_4__g8",
-      "concept": "ccss_hsf_if_b_4",
-      "text": {
-        "en": "A balloon's height in metres is $h(t) = 20 + 8t - 2t^2$, where $t$ is time in seconds. At what time in seconds does its height stop increasing and it reaches its highest point, i.e. the peak? Give the time as a number.",
-        "de": "Die Höhe eines Ballons in Metern ist $h(t) = 20 + 8t - 2t^2$, wobei $t$ die Zeit in Sekunden ist. Zu welcher Zeit in Sekunden hört die Höhe auf zu steigen und der Ballon erreicht seinen höchsten Punkt, also den Gipfel (Scheitelpunkt)? Gib die Zeit als Zahl an.",
-        "tr": "Bir balonun metre cinsinden yüksekliği $h(t) = 20 + 8t - 2t^2$ dir; burada $t$ saniye cinsinden zamandır. Yüksekliği artmayı bırakıp en yüksek noktaya, yani zirveye ulaştığı an kaç saniyedir? Zamanı bir sayı olarak verin.",
-        "es": "La altura de un globo en metros es $h(t) = 20 + 8t - 2t^2$, donde $t$ es el tiempo en segundos. ¿En qué instante, en segundos, deja de subir el globo y alcanza su altura máxima, es decir, el pico? Indica el tiempo como un número."
-      },
-      "answer": "2",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "peak",
-          "text": {
-            "en": "peak",
-            "de": "Gipfel",
-            "tr": "zirveye",
-            "es": "pico"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
     }
   ]
 }

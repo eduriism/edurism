@@ -62,28 +62,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_hsn_rn_a_2__g3",
-      "concept": "ccss_hsn_rn_a_2",
-      "text": {
-        "en": "Find the value of $\\left(\\sqrt[3]{8}\\right)^{2}$. Use the rule $a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$.",
-        "de": "Berechne den Wert von $\\left(\\sqrt[3]{8}\\right)^{2}$. Verwende die Regel $a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$.",
-        "tr": "$\\left(\\sqrt[3]{8}\\right)^{2}$ değerini bulun. Kuralı kullanın: $a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$.",
-        "es": "Calcula el valor de $\\left(\\sqrt[3]{8}\\right)^{2}$. Usa la regla $a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$."
-      },
-      "answer": "4",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_hsn_rn_a_2__g4",
       "concept": "ccss_hsn_rn_a_2",
       "text": {
@@ -102,38 +80,6 @@
             "de": "Exponent",
             "tr": "üs",
             "es": "exponente"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_hsn_rn_a_2__g6",
-      "concept": "ccss_hsn_rn_a_2",
-      "text": {
-        "en": "Find the value of $\\frac{\\sqrt[3]{a^{5}}}{\\sqrt[3]{a^{2}}}$ when $a = 5$, after writing it with a rational exponent. Give the answer as a whole number.",
-        "de": "Berechne den Wert von $\\frac{\\sqrt[3]{a^{5}}}{\\sqrt[3]{a^{2}}}$ für $a = 5$, nachdem du es mit einem rationalen Exponenten geschrieben hast. Gib die Antwort als ganze Zahl an.",
-        "tr": "$a = 5$ iken $\\frac{\\sqrt[3]{a^{5}}}{\\sqrt[3]{a^{2}}}$ ifadesinin değerini bulun. Önce ifadeyi rasyonel üslü olarak yazın. Cevabı tam sayı olarak verin.",
-        "es": "Calcula el valor de $\\frac{\\sqrt[3]{a^{5}}}{\\sqrt[3]{a^{2}}}$ cuando $a = 5$, después de escribirlo con un exponente racional. Da la respuesta como un número entero."
-      },
-      "answer": "5",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "rational_exponent",
-          "text": {
-            "en": "rational exponent",
-            "de": "rationalen Exponenten",
-            "tr": "rasyonel üslü",
-            "es": "exponente racional"
           }
         }
       ],
@@ -180,27 +126,39 @@
       "review": "auto"
     },
     {
-      "id": "ccss_hsn_rn_a_2__g8",
+      "id": "ccss_hsn_rn_a_1__g1",
       "concept": "ccss_hsn_rn_a_2",
       "text": {
-        "en": "Write $\\sqrt[4]{x^3}$ as a power of $x$. What is the exponent?",
-        "de": "Schreibe $\\sqrt[4]{x^3}$ als Potenz von $x$. Wie lautet der Exponent?",
-        "tr": "$\\sqrt[4]{x^3}$ ifadesini $x$'in bir kuvveti olarak yazın. Üs nedir?",
-        "es": "Escribe $\\sqrt[4]{x^3}$ como una potencia de $x$. ¿Cuál es el exponente?"
+        "en": "What is $\\left(\\frac{1}{25}\\right)^{\\frac{1}{2}}$?",
+        "de": "Was ist $\\left(\\frac{1}{25}\\right)^{\\frac{1}{2}}$?",
+        "tr": "$\\left(\\frac{1}{25}\\right)^{\\frac{1}{2}}$ kaçtır?",
+        "es": "¿Cuánto es $\\left(\\frac{1}{25}\\right)^{\\frac{1}{2}}$?"
       },
-      "answer": "0.75",
+      "answer": "0.2",
       "answer_type": "decimal",
-      "key_terms": [
-        {
-          "id": "exponent",
-          "text": {
-            "en": "exponent",
-            "de": "Exponent",
-            "tr": "üs",
-            "es": "exponente"
-          }
-        }
-      ],
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_rn_a_1__g2",
+      "concept": "ccss_hsn_rn_a_2",
+      "text": {
+        "en": "What is $\\sqrt[3]{64}$?",
+        "de": "Was ist $\\sqrt[3]{64}$?",
+        "tr": "$\\sqrt[3]{64}$ kaçtır?",
+        "es": "¿Cuánto es $\\sqrt[3]{64}$?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [],
       "translation_status": {
         "en": "human",
         "de": "machine",

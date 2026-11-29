@@ -30,28 +30,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_k_oa_a_3__g2",
-      "concept": "ccss_k_oa_a_3",
-      "text": {
-        "en": "9 = 2 + ? . What number goes in the box?",
-        "de": "9 = 2 + ? . Welche Zahl kommt in das Kästchen?",
-        "tr": "9 = 2 + ? . Kutuya hangi sayı gelmeli?",
-        "es": "9 = 2 + ? . ¿Qué número va en la casilla?"
-      },
-      "answer": "7",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_k_oa_a_3__g3",
       "concept": "ccss_k_oa_a_3",
       "text": {
@@ -106,15 +84,37 @@
       "review": "auto"
     },
     {
-      "id": "ccss_k_oa_a_3__g5",
+      "id": "ccss_k_oa_a_4__g1",
       "concept": "ccss_k_oa_a_3",
       "text": {
-        "en": "A bag has 10 apples. Some are red and the rest are green. If 4 are red, how many are green?",
-        "de": "In einer Tüte sind 10 Äpfel. Einige sind rot und die restlichen sind grün. Wenn 4 rot sind, wie viele sind grün?",
-        "tr": "Bir torbada 10 elma var. Bazıları kırmızı, geri kalanı yeşil. 4 tanesi kırmızıysa, kaç tanesi yeşil?",
-        "es": "Una bolsa tiene 10 manzanas. Algunas son rojas y las demás son verdes. Si 4 son rojas, ¿cuántas son verdes?"
+        "en": "Find the missing number: 1 + ? = 10.",
+        "de": "Finde die fehlende Zahl: 1 + ? = 10.",
+        "es": "Encuentra el número que falta: 1 + ? = 10.",
+        "tr": "Eksik sayıyı bul: 1 + ? = 10."
       },
-      "answer": "6",
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "es": "machine",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_oa_a_4__g2",
+      "concept": "ccss_k_oa_a_3",
+      "text": {
+        "en": "You have 8 apples in a bowl. How many more apples do you need to have 10 apples?",
+        "de": "Du hast 8 Äpfel in einer Schüssel. Wie viele Äpfel musst du noch dazulegen, damit du 10 Äpfel hast?",
+        "tr": "Bir kasede 8 elma var. 10 elmaya sahip olmak için kaç elma daha lazım?",
+        "es": "Tienes 8 manzanas en un cuenco. ¿Cuántas manzanas más necesitas para tener 10 manzanas?"
+      },
+      "answer": "2",
       "answer_type": "integer",
       "key_terms": [],
       "translation_status": {
@@ -128,71 +128,27 @@
       "review": "auto"
     },
     {
-      "id": "ccss_k_oa_a_3__g6",
+      "id": "ccss_k_oa_a_4__g3",
       "concept": "ccss_k_oa_a_3",
       "text": {
-        "en": "A jar holds 10 marbles in two colours. 6 are blue. How many are not blue?",
-        "de": "In einem Glas liegen 10 Murmeln in zwei Farben. 6 sind blau. Wie viele sind nicht blau?",
-        "tr": "Bir kavanozda iki renkte toplam 10 bilye var. 6 tanesi mavi. Kaç tanesi mavi değil?",
-        "es": "Un frasco tiene 10 canicas de dos colores. 6 son azules. ¿Cuántas no son azules?"
+        "en": "What number do you add to 7 to make 10?",
+        "de": "Welche Zahl musst du zu 7 addieren, damit 10 herauskommt?",
+        "tr": "7 sayısına hangi sayıyı eklersek 10 olur?",
+        "es": "¿Qué número debes sumar a 7 para obtener 10?"
       },
-      "answer": "4",
+      "answer": "3",
       "answer_type": "integer",
       "key_terms": [
         {
-          "id": "marble",
+          "id": "add",
           "text": {
-            "en": "marbles",
-            "de": "Murmeln",
-            "tr": "bilye",
-            "es": "canicas"
+            "en": "add",
+            "de": "addieren",
+            "tr": "ekleriz",
+            "es": "sumar"
           }
         }
       ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_k_oa_a_3__g7",
-      "concept": "ccss_k_oa_a_3",
-      "text": {
-        "en": "What is the missing number? 3 + ? = 8",
-        "de": "Welche Zahl fehlt? 3 + ? = 8",
-        "tr": "Eksik sayı hangisi? 3 + ? = 8",
-        "es": "¿Cuál es el número que falta? 3 + ? = 8"
-      },
-      "answer": "5",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_k_oa_a_3__g8",
-      "concept": "ccss_k_oa_a_3",
-      "text": {
-        "en": "7 = 2 + ? . What number goes in the box?",
-        "de": "7 = 2 + ? . Welche Zahl kommt in das Kästchen?",
-        "tr": "7 = 2 + ? . Kutuya hangi sayı gelmeli?",
-        "es": "7 = 2 + ? . ¿Qué número va en la casilla?"
-      },
-      "answer": "5",
-      "answer_type": "integer",
-      "key_terms": [],
       "translation_status": {
         "en": "human",
         "de": "machine",

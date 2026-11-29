@@ -136,38 +136,6 @@
       "review": "auto"
     },
     {
-      "id": "uni_calculus_2__improper_integrals__g5",
-      "concept": "uni_calculus_2__improper_integrals",
-      "text": {
-        "en": "Evaluate $\\int_{0}^{\\infty} 2\\,e^{-4x}\\,dx$.",
-        "de": "Berechne $\\int_{0}^{\\infty} 2\\,e^{-4x}\\,dx$.",
-        "tr": "$\\int_{0}^{\\infty} 2\\,e^{-4x}\\,dx$ integralini hesaplayın.",
-        "es": "Calcula $\\int_{0}^{\\infty} 2\\,e^{-4x}\\,dx$."
-      },
-      "answer": "0.5",
-      "answer_type": "decimal",
-      "key_terms": [
-        {
-          "id": "exponential",
-          "text": {
-            "en": "e",
-            "de": "e",
-            "tr": "e",
-            "es": "e"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "uni_calculus_2__improper_integrals__g6",
       "concept": "uni_calculus_2__improper_integrals",
       "text": {

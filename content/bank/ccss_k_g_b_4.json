@@ -113,47 +113,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_k_g_b_4__g5",
-      "concept": "ccss_k_g_b_4",
-      "text": {
-        "en": "A prism has two identical ends and 4 rectangular sides. How many faces does the prism have in total?",
-        "de": "Ein Prisma hat zwei gleiche Enden und 4 rechteckige Seiten. Wie viele Flächen hat das Prisma insgesamt?",
-        "tr": "Bir prizmanın birbirinin aynısı iki ucu ve 4 dikdörtgen yan yüzü vardır. Prizmanın toplam kaç yüzü vardır?",
-        "es": "Un prisma tiene dos extremos idénticos y 4 lados rectangulares. ¿Cuántas caras tiene el prisma en total?"
-      },
-      "answer": "6",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "prism",
-          "text": {
-            "en": "prism",
-            "de": "Prisma",
-            "tr": "prizmanın",
-            "es": "prisma"
-          }
-        },
-        {
-          "id": "identical",
-          "text": {
-            "en": "identical",
-            "de": "gleiche",
-            "tr": "aynısı",
-            "es": "idénticos"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_k_g_b_4__g6",
       "concept": "ccss_k_g_b_4",
       "text": {

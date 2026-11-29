@@ -234,56 +234,6 @@
       "source_id": "edurism",
       "origin": "generated",
       "review": "auto"
-    },
-    {
-      "id": "ccss_2_nbt_a_3__g7",
-      "concept": "ccss_2_nbt_a_3",
-      "text": {
-        "en": "Write the number that has 3 hundreds, 4 tens and 5 ones.",
-        "de": "Schreibe die Zahl auf, die 3 Hunderter, 4 Zehner und 5 Einer hat.",
-        "tr": "3 yüzlük, 4 onluk ve 5 birlikten oluşan sayıyı yazın.",
-        "es": "Escribe el número que tiene 3 centenas, 4 decenas y 5 unidades."
-      },
-      "answer": "345",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "hundreds",
-          "text": {
-            "en": "hundreds",
-            "de": "Hunderter",
-            "tr": "yüzlük",
-            "es": "centenas"
-          }
-        },
-        {
-          "id": "tens",
-          "text": {
-            "en": "tens",
-            "de": "Zehner",
-            "tr": "onluk",
-            "es": "decenas"
-          }
-        },
-        {
-          "id": "ones",
-          "text": {
-            "en": "ones",
-            "de": "Einer",
-            "tr": "birlik",
-            "es": "unidades"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
     }
   ]
 }

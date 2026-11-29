@@ -187,60 +187,6 @@
       "source_id": "edurism",
       "origin": "generated",
       "review": "auto"
-    },
-    {
-      "id": "ccss_8_ee_c_8__g7",
-      "concept": "ccss_8_ee_c_8",
-      "text": {
-        "en": "Solve $x + y = 10$ and $x - y = 4$. What is the value of $x$?",
-        "de": "Löse $x + y = 10$ und $x - y = 4$. Was ist der Wert von $x$?",
-        "tr": "$x + y = 10$ ve $x - y = 4$ denklemlerini çözün. $x$ değeri nedir?",
-        "es": "Resuelve $x + y = 10$ y $x - y = 4$. ¿Cuál es el valor de $x$?"
-      },
-      "answer": "7",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "value",
-          "text": {
-            "en": "value",
-            "de": "Wert",
-            "tr": "değeri",
-            "es": "valor"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_8_ee_c_8__g8",
-      "concept": "ccss_8_ee_c_8",
-      "text": {
-        "en": "Solve $3x + 2y = 19$ and $x - y = 3$. What is the value of $x$?",
-        "de": "Löse $3x + 2y = 19$ und $x - y = 3$. Was ist der Wert von $x$?",
-        "tr": "$3x + 2y = 19$ ve $x - y = 3$ denklemlerini çözün. $x$ değeri nedir?",
-        "es": "Resuelve $3x + 2y = 19$ y $x - y = 3$. ¿Cuál es el valor de $x$?"
-      },
-      "answer": "5",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
     }
   ]
 }

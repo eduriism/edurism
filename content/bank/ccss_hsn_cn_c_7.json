@@ -138,38 +138,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_hsn_cn_c_7__g6",
-      "concept": "ccss_hsn_cn_c_7",
-      "text": {
-        "en": "Solve $x^2 + 0x + 9 = 0$. Give the imaginary part of the solution with positive imaginary part.",
-        "de": "Löse $x^2 + 0x + 9 = 0$. Gib den Imaginärteil der Lösung mit positivem Imaginärteil an.",
-        "tr": "$x^2 + 0x + 9 = 0$ denklemini çözün. Sanal kısmı pozitif olan çözümün sanal kısmını verin.",
-        "es": "Resuelve $x^2 + 0x + 9 = 0$. Indica la parte imaginaria de la solución con parte imaginaria positiva."
-      },
-      "answer": "3",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "imaginary_part",
-          "text": {
-            "en": "imaginary part",
-            "de": "Imaginärteil",
-            "tr": "sanal kısmı",
-            "es": "parte imaginaria"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_hsn_cn_c_7__g7",
       "concept": "ccss_hsn_cn_c_7",
       "text": {
@@ -181,38 +149,6 @@
       "answer": "13",
       "answer_type": "integer",
       "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_hsn_cn_c_7__g8",
-      "concept": "ccss_hsn_cn_c_7",
-      "text": {
-        "en": "Find the real part of the solutions of $x^2 + 4x + 13 = 0$. The solutions are complex numbers.",
-        "de": "Finde den Realteil der Lösungen von $x^2 + 4x + 13 = 0$. Die Lösungen sind komplexe Zahlen.",
-        "tr": "$x^2 + 4x + 13 = 0$ denkleminin çözümlerinin reel kısmını bulun. Çözümler karmaşık sayılardır.",
-        "es": "Halla la parte real de las soluciones de $x^2 + 4x + 13 = 0$. Las soluciones son números complejos."
-      },
-      "answer": "-2",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "real_part",
-          "text": {
-            "en": "real part",
-            "de": "Realteil",
-            "tr": "reel kısmı",
-            "es": "parte real"
-          }
-        }
-      ],
       "translation_status": {
         "en": "human",
         "de": "machine",

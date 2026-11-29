@@ -279,14 +279,6 @@
     "hash": "df49af2c99bc0a09",
     "text": "Aplicar las propiedades de las operaciones como estrategias para sumar y restar."
   },
-  "concept:ccss_1_oa_b_4:name": {
-    "hash": "c4c63c97a63e311f",
-    "text": "Encontrar el sumando desconocido para resolver una resta"
-  },
-  "concept:ccss_1_oa_b_4:statement": {
-    "hash": "00878e7564419b33",
-    "text": "Entender la resta como un problema de sumando desconocido. *Por ejemplo, resta 10 - 8 encontrando el número que, al sumarlo a 8, da 10.*"
-  },
   "concept:ccss_1_oa_c_5:name": {
     "hash": "6e7638140479a56c",
     "text": "Relacionar contar con sumar y restar"
@@ -483,14 +475,6 @@
     "hash": "7ff6baf8a86788b5",
     "text": "Usar la suma y la resta hasta 100 para resolver problemas escritos de uno y dos pasos que impliquen situaciones de agregar, quitar, juntar, separar y comparar, con incógnitas en todas las posiciones; por ejemplo, usando dibujos y ecuaciones con un símbolo para el número desconocido que representen el problema."
   },
-  "concept:ccss_2_oa_b_2:name": {
-    "hash": "7aabe377ecca1c1b",
-    "text": "Sumar y restar hasta 20 mentalmente"
-  },
-  "concept:ccss_2_oa_b_2:statement": {
-    "hash": "eb0d1e2ee5cb3402",
-    "text": "Sumar y restar con fluidez dentro de 20 usando estrategias mentales. Al final de 2.º grado, saber de memoria todas las sumas de dos números de una cifra."
-  },
   "concept:ccss_2_oa_c_3:name": {
     "hash": "2f30c1e5e4dd28c6",
     "text": "Decidir si un grupo es impar o par"
@@ -535,14 +519,6 @@
     "hash": "9a89b0ae81fb14d4",
     "text": "Genera datos de medición midiendo longitudes con reglas marcadas en medios y cuartos de pulgada. Muestra los datos haciendo un diagrama de puntos, donde la escala horizontal está marcada en unidades apropiadas: números enteros, medios o cuartos."
   },
-  "concept:ccss_3_md_c_5:name": {
-    "hash": "326eba0d179e585e",
-    "text": ""
-  },
-  "concept:ccss_3_md_c_5:statement": {
-    "hash": "9ede55d9e1465bca",
-    "text": "Reconocer el área como un atributo de las figuras planas y comprender los conceptos de medición de áreas."
-  },
   "concept:ccss_3_md_c_6:name": {
     "hash": "58bd4e15d64f4795",
     "text": ""
@@ -550,14 +526,6 @@
   "concept:ccss_3_md_c_6:statement": {
     "hash": "03ae475ac2a86833",
     "text": "Medir áreas contando cuadrados unitarios (cm cuadrados, m cuadrados, pulgadas cuadradas, pies cuadrados y unidades improvisadas)."
-  },
-  "concept:ccss_3_md_c_7_a:name": {
-    "hash": "e05cb2553b5321f3",
-    "text": ""
-  },
-  "concept:ccss_3_md_c_7_a:statement": {
-    "hash": "1f98edff5f00bd37",
-    "text": "Halla el área de un rectángulo con longitudes de lados en números enteros cubriéndolo con baldosas (teselándolo), y muestra que el área es la misma que se obtiene al multiplicar las longitudes de los lados."
   },
   "concept:ccss_3_md_c_7_b:name": {
     "hash": "6ed95d4090fbbf10",
@@ -590,14 +558,6 @@
   "concept:ccss_3_md_d_8:statement": {
     "hash": "02897f4349051802",
     "text": "Resuelve problemas del mundo real y problemas matemáticos que impliquen perímetros de polígonos, incluyendo hallar el perímetro dadas las longitudes de los lados, hallar una longitud de lado desconocida, y mostrar rectángulos con el mismo perímetro y áreas diferentes, o con la misma área y perímetros diferentes."
-  },
-  "concept:ccss_3_nbt_a_2:name": {
-    "hash": "644bdefe45559be2",
-    "text": "Sumar y restar dentro de 1000 con fluidez"
-  },
-  "concept:ccss_3_nbt_a_2:statement": {
-    "hash": "5fbaedb27661f9fd",
-    "text": "Sumar y restar con fluidez dentro de 1000 usando estrategias y algoritmos basados en el valor posicional, las propiedades de las operaciones y/o la relación entre la suma y la resta."
   },
   "concept:ccss_3_nbt_a_3:name": {
     "hash": "b0ff7f4be2275bbe",
@@ -670,14 +630,6 @@
   "concept:ccss_3_oa_b_5:statement": {
     "hash": "d15db9c102472f7b",
     "text": "Aplicar las propiedades de las operaciones como estrategias para multiplicar y dividir."
-  },
-  "concept:ccss_3_oa_b_6:name": {
-    "hash": "ff23e9c829242cda",
-    "text": ""
-  },
-  "concept:ccss_3_oa_b_6:statement": {
-    "hash": "a4421dbf34219b5e",
-    "text": "Entender la división como un problema de factor desconocido. *Por ejemplo, calcula $32 \\div 8$ encontrando el número que, al multiplicarlo por 8, da 32.*"
   },
   "concept:ccss_3_oa_c_7:name": {
     "hash": "f8571a6a7062a5e4",
@@ -867,14 +819,6 @@
     "hash": "4c74b000a031b76a",
     "text": "Sumar y restar números mixtos con el mismo denominador, por ejemplo, reemplazando cada número mixto por una fracción equivalente y/o usando las propiedades de las operaciones y la relación entre la suma y la resta."
   },
-  "concept:ccss_4_nf_b_3_d:name": {
-    "hash": "1a8e8cad6ff30343",
-    "text": "Resolver problemas verbales de suma y resta de fracciones"
-  },
-  "concept:ccss_4_nf_b_3_d:statement": {
-    "hash": "b1acf46e3dc7284c",
-    "text": "Resolver problemas verbales que impliquen suma y resta de fracciones que se refieren al mismo entero y tienen el mismo denominador, por ejemplo, usando modelos visuales de fracciones y ecuaciones para representar el problema."
-  },
   "concept:ccss_4_nf_b_4:name": {
     "hash": "0bd1118fe905ace8",
     "text": "Multiplicar una fracción por un número entero"
@@ -890,22 +834,6 @@
   "concept:ccss_4_nf_b_4_a:statement": {
     "hash": "78401296b339138b",
     "text": "Entender una fracción $\\frac{a}{b}$ como un múltiplo de $\\frac{1}{b}$. *Por ejemplo, usar un modelo visual de fracciones para representar $\\frac{5}{4}$ como el producto $5 \\times (\\frac{1}{4})$, registrando la conclusión mediante la ecuación $\\frac{5}{4} = 5 \\times (\\frac{1}{4})$.*"
-  },
-  "concept:ccss_4_nf_b_4_b:name": {
-    "hash": "06a1cd9e81b9819a",
-    "text": "Multiplicar múltiplos de fracciones unitarias por números enteros"
-  },
-  "concept:ccss_4_nf_b_4_b:statement": {
-    "hash": "1914a5a5786365ae",
-    "text": "Entender un múltiplo de $\\frac{a}{b}$ como un múltiplo de $\\frac{1}{b}$, y usar esta comprensión para multiplicar una fracción por un número entero. *Por ejemplo, usar un modelo visual de fracciones para expresar $3 \\times (\\frac{2}{5})$ como $6 \\times (\\frac{1}{5})$, reconociendo que este producto es $\\frac{6}{5}$. (En general, $n \\times (\\frac{a}{b}) = \\frac{(n \\times a)}{b}$.)*"
-  },
-  "concept:ccss_4_nf_b_4_c:name": {
-    "hash": "bc7ac7f42ec2cec8",
-    "text": "Resolver problemas verbales de multiplicación de fracciones por números enteros"
-  },
-  "concept:ccss_4_nf_b_4_c:statement": {
-    "hash": "f387cd2e6f5ad51f",
-    "text": "Resolver problemas verbales que impliquen multiplicar una fracción por un número entero, por ejemplo, usando modelos visuales de fracciones y ecuaciones para representar el problema. *Por ejemplo, si cada persona en una fiesta va a comer 3/8 de una libra de carne asada y habrá 5 personas en la fiesta, ¿cuántas libras de carne asada se necesitarán? ¿Entre qué dos números enteros se encuentra tu respuesta?*"
   },
   "concept:ccss_4_nf_c_5:name": {
     "hash": "eb2d7c3c98d41ef2",
@@ -930,14 +858,6 @@
   "concept:ccss_4_nf_c_7:statement": {
     "hash": "c41f80638e276a0c",
     "text": "Comparar dos decimales hasta centésimos razonando sobre su tamaño. Reconocer que las comparaciones solo son válidas cuando los dos decimales se refieren al mismo entero. Registrar los resultados de las comparaciones con los símbolos >, = o <, y justificar las conclusiones, por ejemplo, usando un modelo visual."
-  },
-  "concept:ccss_4_oa_a_1:name": {
-    "hash": "9c0ddedd338e5928",
-    "text": "Leer ecuaciones de multiplicación como comparaciones multiplicativas"
-  },
-  "concept:ccss_4_oa_a_1:statement": {
-    "hash": "f8ed786c3b79d89f",
-    "text": "Interpretar una ecuación de multiplicación como una comparación, por ejemplo, interpretar $35 = 5 \\times 7$ como una afirmación de que 35 es 5 veces tanto como 7 y 7 veces tanto como 5. Representar enunciados verbales de comparaciones multiplicativas como ecuaciones de multiplicación."
   },
   "concept:ccss_4_oa_a_2:name": {
     "hash": "3f0159fa0e9e4c32",
@@ -979,14 +899,6 @@
     "hash": "595f80e6d87229c0",
     "text": "Usar un par de rectas numéricas perpendiculares, llamadas ejes, para definir un sistema de coordenadas, con la intersección de las rectas (el origen) colocada de manera que coincida con el 0 en cada recta, y ubicar un punto dado en el plano mediante un par ordenado de números, llamados sus coordenadas. Entender que el primer número indica cuánto hay que avanzar desde el origen en la dirección de un eje, y el segundo número indica cuánto hay que avanzar en la dirección del segundo eje, con la convención de que los nombres de los dos ejes y las coordenadas se corresponden (por ejemplo, eje x y coordenada x, eje y y coordenada y)."
   },
-  "concept:ccss_5_g_a_2:name": {
-    "hash": "dc1d43ddc526f09c",
-    "text": "Graficar e interpretar puntos en el primer cuadrante"
-  },
-  "concept:ccss_5_g_a_2:statement": {
-    "hash": "2cd5e979447e42a3",
-    "text": "Representar problemas de la vida real y problemas matemáticos graficando puntos en el primer cuadrante del plano de coordenadas, e interpretar los valores de las coordenadas de los puntos en el contexto de la situación."
-  },
   "concept:ccss_5_g_b_3:name": {
     "hash": "c681399aa77ee367",
     "text": "Aplicar atributos compartidos entre subcategorías de figuras"
@@ -1019,14 +931,6 @@
     "hash": "8f98c635b657222a",
     "text": "Hacer un diagrama de puntos para representar un conjunto de datos de medidas en fracciones de una unidad ($\\frac{1}{2}$, $\\frac{1}{4}$, $\\frac{1}{8}$). Usar operaciones con fracciones de este grado para resolver problemas que involucren información presentada en diagramas de puntos. *Por ejemplo, dadas diferentes medidas de líquido en vasos de precipitado idénticos, hallar la cantidad de líquido que contendría cada vaso si la cantidad total de todos los vasos se repartiera por igual.*"
   },
-  "concept:ccss_5_md_c_3:name": {
-    "hash": "67069ba2dc062885",
-    "text": "Entender el volumen como atributo de un sólido"
-  },
-  "concept:ccss_5_md_c_3:statement": {
-    "hash": "6e410a888d9b3739",
-    "text": "Reconocer el volumen como un atributo de las figuras sólidas y entender los conceptos de medición de volumen."
-  },
   "concept:ccss_5_md_c_4:name": {
     "hash": "089272c8fa2e413c",
     "text": "Medir el volumen contando cubos unitarios"
@@ -1034,14 +938,6 @@
   "concept:ccss_5_md_c_4:statement": {
     "hash": "ef9b6a21f97c4d0d",
     "text": "Medir volúmenes contando cubos unitarios, usando centímetros cúbicos, pulgadas cúbicas, pies cúbicos y unidades improvisadas."
-  },
-  "concept:ccss_5_md_c_5_a:name": {
-    "hash": "46edbb11fcdd889c",
-    "text": "Hallar el volumen llenando con cubos unitarios"
-  },
-  "concept:ccss_5_md_c_5_a:statement": {
-    "hash": "967feec14bd90e11",
-    "text": "Hallar el volumen de un prisma rectangular recto con longitudes de lado enteras llenándolo con cubos unitarios, y mostrar que el volumen es el mismo que se obtendría multiplicando las longitudes de las aristas, o equivalentemente multiplicando la altura por el área de la base. Representar productos de tres números enteros como volúmenes, por ejemplo, para representar la propiedad asociativa de la multiplicación."
   },
   "concept:ccss_5_md_c_5_b:name": {
     "hash": "984818af4d827070",
@@ -1058,14 +954,6 @@
   "concept:ccss_5_md_c_5_c:statement": {
     "hash": "36f15f68e9a5f23f",
     "text": "Reconocer que el volumen es aditivo. Hallar los volúmenes de figuras sólidas formadas por dos prismas rectangulares rectos que no se superponen, sumando los volúmenes de las partes que no se superponen, y aplicar esta técnica para resolver problemas de la vida real."
-  },
-  "concept:ccss_5_nbt_a_1:name": {
-    "hash": "87959b7581a0a9a1",
-    "text": "Relacionar los valores de las cifras en todos los lugares vecinos"
-  },
-  "concept:ccss_5_nbt_a_1:statement": {
-    "hash": "0db03f705cd5df2f",
-    "text": "Reconocer que en un número de varias cifras, una cifra en un lugar representa 10 veces lo que representa en el lugar que está a su derecha y $\\frac{1}{10}$ de lo que representa en el lugar que está a su izquierda."
   },
   "concept:ccss_5_nbt_a_2:name": {
     "hash": "3fbea89741bfaa87",
@@ -1091,14 +979,6 @@
     "hash": "66e282180d281cb7",
     "text": "Usar la comprensión del valor posicional para redondear decimales a cualquier posición."
   },
-  "concept:ccss_5_nbt_b_5:name": {
-    "hash": "5ee40bbc97f08c89",
-    "text": "Multiplicar números enteros de varias cifras con fluidez"
-  },
-  "concept:ccss_5_nbt_b_5:statement": {
-    "hash": "89731d7eff4c91f7",
-    "text": "Multiplicar con fluidez números enteros de varias cifras usando el algoritmo estándar."
-  },
   "concept:ccss_5_nbt_b_6:name": {
     "hash": "076b6e5d4534f098",
     "text": "Dividir números de cuatro cifras entre divisores de dos cifras"
@@ -1122,14 +1002,6 @@
   "concept:ccss_5_nf_a_1:statement": {
     "hash": "ff44c04a960192a8",
     "text": "Sumar y restar fracciones con distinto denominador (incluidos los números mixtos) reemplazando las fracciones dadas por fracciones equivalentes, de forma que se obtenga una suma o diferencia equivalente de fracciones con el mismo denominador. *Por ejemplo, $\\frac{2}{3} + \\frac{5}{4} = \\frac{8}{12} + \\frac{15}{12} = \\frac{23}{12}$. (En general, $\\frac{a}{b} + \\frac{c}{d} = \\frac{(ad + bc)}{bd}$.)*"
-  },
-  "concept:ccss_5_nf_a_2:name": {
-    "hash": "a997128ab1922f9d",
-    "text": "Resolver problemas de suma y resta de fracciones"
-  },
-  "concept:ccss_5_nf_a_2:statement": {
-    "hash": "cc8990745d3ac7ee",
-    "text": "Resolver problemas verbales que impliquen suma y resta de fracciones referidas a la misma unidad, incluidos casos con distinto denominador, por ejemplo, usando modelos visuales de fracciones o ecuaciones para representar el problema. Usar fracciones de referencia y el sentido numérico de las fracciones para estimar mentalmente y evaluar si las respuestas son razonables. *Por ejemplo, reconocer un resultado incorrecto $\\frac{2}{5} + \\frac{1}{2} = \\frac{3}{7}$, observando que $\\frac{3}{7} < \\frac{1}{2}$.*"
   },
   "concept:ccss_5_nf_b_3:name": {
     "hash": "70a17a23b7492851",
@@ -1155,14 +1027,6 @@
     "hash": "1bd9fa59e2f9ac88",
     "text": "Interpretar la multiplicación como escalamiento (cambio de tamaño), mediante:"
   },
-  "concept:ccss_5_nf_b_6:name": {
-    "hash": "0606854d77672067",
-    "text": "Resolver problemas reales de multiplicación de fracciones"
-  },
-  "concept:ccss_5_nf_b_6:statement": {
-    "hash": "9675dfad977e3225",
-    "text": "Resolver problemas del mundo real que impliquen la multiplicación de fracciones y números mixtos, por ejemplo, usando modelos visuales de fracciones o ecuaciones para representar el problema."
-  },
   "concept:ccss_5_nf_b_7:name": {
     "hash": "b3ae23fde3330b66",
     "text": "Dividir fracciones unitarias entre números enteros"
@@ -1178,14 +1042,6 @@
   "concept:ccss_5_oa_a_1:statement": {
     "hash": "b01b22aee183990c",
     "text": "Usar paréntesis, corchetes o llaves en expresiones numéricas, y evaluar expresiones con estos símbolos."
-  },
-  "concept:ccss_5_oa_a_2:name": {
-    "hash": "ec08bcfc8eb5faf3",
-    "text": "Escribir e interpretar expresiones numéricas"
-  },
-  "concept:ccss_5_oa_a_2:statement": {
-    "hash": "238cbfa0f139ac30",
-    "text": "Escribir expresiones sencillas que registren cálculos con números, e interpretar expresiones numéricas sin evaluarlas. *Por ejemplo, expresar el cálculo \"sumar 8 y 7, y luego multiplicar por 2\" como $2 \\times (8 + 7)$. Reconocer que $3 \\times (18932 + 921)$ es tres veces más grande que 18932 + 921, sin tener que calcular la suma o el producto indicados.*"
   },
   "concept:ccss_5_oa_b_3:name": {
     "hash": "a4a034f912c158eb",
@@ -1218,22 +1074,6 @@
   "concept:ccss_6_ee_a_3:statement": {
     "hash": "8c500e250a27780e",
     "text": "Aplicar las propiedades de las operaciones para generar expresiones equivalentes. *Por ejemplo, aplicar la propiedad distributiva a la expresión $3(2 + x)$ para obtener la expresión equivalente 6 + 3x; aplicar la propiedad distributiva a la expresión 24x + 18y para obtener la expresión equivalente $6(4x + 3y)$; aplicar las propiedades de las operaciones a y + y + y para obtener la expresión equivalente 3y.*"
-  },
-  "concept:ccss_6_ee_a_4:name": {
-    "hash": "622763a136af6e2f",
-    "text": "Identificar expresiones algebraicas equivalentes"
-  },
-  "concept:ccss_6_ee_a_4:statement": {
-    "hash": "ca07af9f4eff193c",
-    "text": "Identificar cuándo dos expresiones son equivalentes (es decir, cuándo las dos expresiones representan el mismo número sin importar qué valor se sustituya en ellas). *Por ejemplo, las expresiones y + y + y y 3y son equivalentes porque representan el mismo número sin importar qué número represente y.*"
-  },
-  "concept:ccss_6_ee_b_5:name": {
-    "hash": "aedcab701346809e",
-    "text": "Comprobar si los valores hacen verdaderas las ecuaciones"
-  },
-  "concept:ccss_6_ee_b_5:statement": {
-    "hash": "6989fc8539144d8a",
-    "text": "Entender que resolver una ecuación o una desigualdad es un proceso de responder a una pregunta: ¿qué valores de un conjunto dado, si los hay, hacen verdadera la ecuación o la desigualdad? Usar la sustitución para determinar si un número dado de un conjunto especificado hace verdadera una ecuación o una desigualdad."
   },
   "concept:ccss_6_ee_b_6:name": {
     "hash": "d4775a3d3ea11eab",
@@ -1339,14 +1179,6 @@
     "hash": "5cca7f61dbac1746",
     "text": "Entender que los números positivos y negativos se usan juntos para describir cantidades con direcciones o valores opuestos (por ejemplo, temperatura sobre/bajo cero, altitud sobre/bajo el nivel del mar, créditos/débitos, carga eléctrica positiva/negativa); usar números positivos y negativos para representar cantidades en situaciones reales, explicando el significado del 0 en cada situación."
   },
-  "concept:ccss_6_ns_c_6_a:name": {
-    "hash": "28d1a0c4eac2a65c",
-    "text": "Ubicar números opuestos en la recta numérica"
-  },
-  "concept:ccss_6_ns_c_6_a:statement": {
-    "hash": "fb40c5e818d1ed90",
-    "text": "Reconocer que los signos opuestos de los números indican ubicaciones en lados opuestos del 0 en la recta numérica; reconocer que el opuesto del opuesto de un número es el mismo número, por ejemplo, -(-3) = 3, y que 0 es su propio opuesto."
-  },
   "concept:ccss_6_ns_c_6_b:name": {
     "hash": "8861c30f881eacc3",
     "text": "Ubicar puntos y reflejarlos en los ejes"
@@ -1363,14 +1195,6 @@
     "hash": "7a8b56be7190b589",
     "text": "Encontrar y ubicar números enteros y otros números racionales en un diagrama de recta numérica horizontal o vertical; encontrar y ubicar pares de números enteros y otros números racionales en un plano de coordenadas."
   },
-  "concept:ccss_6_ns_c_7_a:name": {
-    "hash": "5869b519a3511b77",
-    "text": "Leer desigualdades como posiciones en la recta numérica"
-  },
-  "concept:ccss_6_ns_c_7_a:statement": {
-    "hash": "ed45779dddd7516e",
-    "text": "Interpretar enunciados de desigualdad como enunciados sobre la posición relativa de dos números en un diagrama de recta numérica. *Por ejemplo, interpretar -3 > -7 como un enunciado de que -3 está ubicado a la derecha de -7 en una recta numérica orientada de izquierda a derecha.*"
-  },
   "concept:ccss_6_ns_c_7_b:name": {
     "hash": "cc1ebc443d407a6d",
     "text": "Explicar el orden de los números racionales en contextos"
@@ -1386,14 +1210,6 @@
   "concept:ccss_6_ns_c_7_c:statement": {
     "hash": "bece0776ced23907",
     "text": "Entender el valor absoluto de un número racional como su distancia a 0 en la recta numérica; interpretar el valor absoluto como la magnitud de una cantidad positiva o negativa en una situación real. *Por ejemplo, para un saldo de cuenta de -30 dólares, escribir |-30| = 30 para describir el tamaño de la deuda en dólares.*"
-  },
-  "concept:ccss_6_ns_c_7_d:name": {
-    "hash": "7155a7f8bda6aaad",
-    "text": "Comparar valores absolutos frente al orden"
-  },
-  "concept:ccss_6_ns_c_7_d:statement": {
-    "hash": "0a51ff0ffdb21d8a",
-    "text": "Distinguir las comparaciones de valor absoluto de los enunciados sobre el orden. *Por ejemplo, reconocer que un saldo de cuenta menor que -30 dólares representa una deuda mayor que 30 dólares.*"
   },
   "concept:ccss_6_ns_c_8:name": {
     "hash": "936f0223d5688a02",
@@ -1426,22 +1242,6 @@
   "concept:ccss_6_rp_a_3:statement": {
     "hash": "8a7a09a8b4a6bb1a",
     "text": "Usar el razonamiento de razones y tasas para resolver problemas reales y matemáticos, por ejemplo, razonando sobre tablas de razones equivalentes, diagramas de cinta, diagramas de doble recta numérica o ecuaciones."
-  },
-  "concept:ccss_6_rp_a_3_a:name": {
-    "hash": "d9e1333a2d6ee007",
-    "text": "Hacer y usar tablas de razones equivalentes"
-  },
-  "concept:ccss_6_rp_a_3_a:statement": {
-    "hash": "9b517bee88e11c19",
-    "text": "Hacer tablas de razones equivalentes que relacionen cantidades con medidas de números enteros, hallar valores faltantes en las tablas y graficar los pares de valores en el plano de coordenadas. Usar tablas para comparar razones."
-  },
-  "concept:ccss_6_rp_a_3_b:name": {
-    "hash": "ef10a9ca6cb5a7b0",
-    "text": "Resolver problemas de tasa unitaria y precio unitario"
-  },
-  "concept:ccss_6_rp_a_3_b:statement": {
-    "hash": "5e23ff212c178270",
-    "text": "Resolver problemas de tasa unitaria, incluidos los que involucran precios unitarios y velocidad constante. *Por ejemplo, si se tardaron 7 horas en cortar 4 céspedes, ¿cuántos céspedes se podrían cortar en 35 horas a ese ritmo? ¿A qué ritmo se cortaban los céspedes?*"
   },
   "concept:ccss_6_rp_a_3_c:name": {
     "hash": "ca31532e10c80a51",
@@ -1507,25 +1307,9 @@
     "hash": "c72e26c43b42209e",
     "text": "Aplicar las propiedades de las operaciones como estrategias para sumar, restar, factorizar y expandir expresiones lineales con coeficientes racionales."
   },
-  "concept:ccss_7_ee_a_2:name": {
-    "hash": "f241a21ddc044a9c",
-    "text": "Reescribir expresiones para mostrar las relaciones del problema"
-  },
-  "concept:ccss_7_ee_a_2:statement": {
-    "hash": "6031dda81d0c7e58",
-    "text": "Entender que reescribir una expresión en distintas formas dentro de un contexto de problema puede aclarar el problema y cómo se relacionan las cantidades que contiene. *Por ejemplo, $a + 0.05a = 1.05a$ significa que \"aumentar en 5 %\" es lo mismo que \"multiplicar por 1,05\".*"
-  },
   "concept:ccss_7_ee_b_3:name": {
     "hash": "2728648ab31a376b",
     "text": "Resolver problemas de varios pasos con números racionales"
-  },
-  "concept:ccss_7_ee_b_4:name": {
-    "hash": "be8f61647b9e2c11",
-    "text": "Escribir ecuaciones e inecuaciones a partir de cantidades"
-  },
-  "concept:ccss_7_ee_b_4:statement": {
-    "hash": "87911a1e75802b67",
-    "text": "Usa variables para representar cantidades en un problema de la vida real o matemático, y construye ecuaciones y desigualdades sencillas para resolver problemas razonando sobre las cantidades."
   },
   "concept:ccss_7_ee_b_4_a:name": {
     "hash": "dab4cca130f19c47",
@@ -1591,14 +1375,6 @@
     "hash": "f38242ae3f70d1a1",
     "text": "Resuelve problemas reales y matemáticos que involucren el área, el volumen y el área superficial de objetos bidimensionales y tridimensionales formados por triángulos, cuadriláteros, polígonos, cubos y prismas rectos."
   },
-  "concept:ccss_7_ns_a_1_a:name": {
-    "hash": "4f049bd7db9b26f7",
-    "text": ""
-  },
-  "concept:ccss_7_ns_a_1_a:statement": {
-    "hash": "958ce3a64e295d5c",
-    "text": "Describe situaciones en las que cantidades opuestas se combinan para dar 0. *Por ejemplo, un átomo de hidrógeno tiene carga 0 porque sus dos componentes tienen cargas opuestas.*"
-  },
   "concept:ccss_7_ns_a_1_b:name": {
     "hash": "d36530848dcf5d00",
     "text": ""
@@ -1615,14 +1391,6 @@
     "hash": "b448e69576872ef4",
     "text": "Comprender la resta de números racionales como la suma del inverso aditivo, p - q = p + (-q). Mostrar que la distancia entre dos números racionales en la recta numérica es el valor absoluto de su diferencia, y aplicar este principio en contextos del mundo real."
   },
-  "concept:ccss_7_ns_a_1_d:name": {
-    "hash": "e0a7c0e2d177d168",
-    "text": "Sumar y restar números racionales de forma flexible"
-  },
-  "concept:ccss_7_ns_a_1_d:statement": {
-    "hash": "0fb4c0975158ef76",
-    "text": "Aplica las propiedades de las operaciones como estrategias para sumar y restar números racionales."
-  },
   "concept:ccss_7_ns_a_2:name": {
     "hash": "321ea2147f1f2027",
     "text": ""
@@ -1631,22 +1399,6 @@
     "hash": "715fb4b16fd19951",
     "text": "Aplicar y ampliar conocimientos previos sobre la multiplicación y la división, y sobre las fracciones, para multiplicar y dividir números racionales."
   },
-  "concept:ccss_7_ns_a_2_a:name": {
-    "hash": "1c511ad3eac89b84",
-    "text": ""
-  },
-  "concept:ccss_7_ns_a_2_a:statement": {
-    "hash": "1529add85302aa47",
-    "text": "Entender que la multiplicación se extiende de las fracciones a los números racionales exigiendo que las operaciones sigan cumpliendo las propiedades de las operaciones, en particular la propiedad distributiva, lo que lleva a productos como (-1)(-1) = 1 y a las reglas para multiplicar números con signo. Interpretar productos de números racionales describiendo contextos de la vida real."
-  },
-  "concept:ccss_7_ns_a_2_c:name": {
-    "hash": "4cb575c1681de5e9",
-    "text": "Multiplicar y dividir números racionales usando propiedades"
-  },
-  "concept:ccss_7_ns_a_2_c:statement": {
-    "hash": "2af55a87f1c40852",
-    "text": "Aplica las propiedades de las operaciones como estrategias para multiplicar y dividir números racionales."
-  },
   "concept:ccss_7_ns_a_2_d:name": {
     "hash": "a34f1fed6696d298",
     "text": "Convertir fracciones en decimales exactos o periódicos"
@@ -1654,14 +1406,6 @@
   "concept:ccss_7_ns_a_2_d:statement": {
     "hash": "bcb41b7b7993e6a9",
     "text": "Convertir un número racional en un decimal usando la división larga; saber que la forma decimal de un número racional termina en 0 o se repite a partir de cierto punto."
-  },
-  "concept:ccss_7_ns_a_3:name": {
-    "hash": "8bcb61fdac6d3150",
-    "text": ""
-  },
-  "concept:ccss_7_ns_a_3:statement": {
-    "hash": "b7a34e1da9582e18",
-    "text": "Resuelve problemas reales y matemáticos que involucren las cuatro operaciones con números racionales."
   },
   "concept:ccss_7_rp_a_1:name": {
     "hash": "10e9a8a15e0cf359",
@@ -1799,14 +1543,6 @@
     "hash": "2959a5f791d14c3b",
     "text": "Usa triángulos semejantes para explicar por qué la pendiente m es la misma entre cualquier par de puntos distintos de una recta no vertical en el plano de coordenadas; deduce la ecuación y = mx para una recta que pasa por el origen, y la ecuación y = mx + b para una recta que corta el eje vertical en b."
   },
-  "concept:ccss_8_ee_c_7:name": {
-    "hash": "30610ae015ed5cc5",
-    "text": ""
-  },
-  "concept:ccss_8_ee_c_7:statement": {
-    "hash": "be7b53aa2d745658",
-    "text": ""
-  },
   "concept:ccss_8_ee_c_7_b:name": {
     "hash": "afb8b59de42c232e",
     "text": "Resolver ecuaciones lineales usando la propiedad distributiva"
@@ -1898,14 +1634,6 @@
   "concept:ccss_8_g_a_5:statement": {
     "hash": "9638e09749666332",
     "text": "Usa argumentos informales para establecer hechos sobre la suma de los ángulos y el ángulo exterior de los triángulos, sobre los ángulos que se forman cuando unas rectas paralelas son cortadas por una transversal, y el criterio de semejanza de triángulos ángulo-ángulo. *Por ejemplo, coloca tres copias del mismo triángulo de forma que la suma de los tres ángulos parezca formar una recta, y da un argumento, en términos de transversales, de por qué esto es así.*"
-  },
-  "concept:ccss_8_g_b_6:name": {
-    "hash": "478a316b030e1b68",
-    "text": "Explica el teorema de Pitágoras y su recíproco"
-  },
-  "concept:ccss_8_g_b_6:statement": {
-    "hash": "fcf1ceac1998113b",
-    "text": "Explica una demostración del teorema de Pitágoras y su recíproco."
   },
   "concept:ccss_8_g_b_7:name": {
     "hash": "d8801b9c2666669b",
@@ -2019,14 +1747,6 @@
     "hash": "b8399fd043c82840",
     "text": "Reescribir expresiones racionales simples en distintas formas; escribir $\\frac{a(x)}{b(x)}$ en la forma $q(x) + \\frac{r(x)}{b(x)}$, donde $a(x)$, $b(x)$, $q(x)$ y $r(x)$ son polinomios con el grado de $r(x)$ menor que el grado de $b(x)$, usando inspección, división larga o, para los ejemplos más complicados, un sistema de álgebra computacional."
   },
-  "concept:ccss_hsa_apr_d_7:name": {
-    "hash": "6a94115cb2a709b4",
-    "text": "Operar con expresiones racionales"
-  },
-  "concept:ccss_hsa_apr_d_7:statement": {
-    "hash": "43422b18f04c01f2",
-    "text": "(+) Entender que las expresiones racionales forman un sistema análogo a los números racionales, cerrado bajo la suma, la resta, la multiplicación y la división por una expresión racional no nula; sumar, restar, multiplicar y dividir expresiones racionales."
-  },
   "concept:ccss_hsa_ced_a_1:name": {
     "hash": "db186baba50f2c07",
     "text": "Crear y resolver ecuaciones e inecuaciones"
@@ -2042,14 +1762,6 @@
   "concept:ccss_hsa_ced_a_2:statement": {
     "hash": "65d7af7d3f587466",
     "text": "Crear ecuaciones en dos o más variables para representar relaciones entre cantidades; graficar ecuaciones en ejes de coordenadas con etiquetas y escalas."
-  },
-  "concept:ccss_hsa_ced_a_3:name": {
-    "hash": "eb4fa977a0d0a416",
-    "text": "Representar restricciones con desigualdades y sistemas"
-  },
-  "concept:ccss_hsa_ced_a_3:statement": {
-    "hash": "46b7edfc8ffa6944",
-    "text": "Representar restricciones mediante ecuaciones o desigualdades, y mediante sistemas de ecuaciones y/o desigualdades, e interpretar las soluciones como opciones viables o no viables en un contexto de modelado. *Por ejemplo, representar con desigualdades las restricciones de nutrición y costo en combinaciones de distintos alimentos.*"
   },
   "concept:ccss_hsa_ced_a_4:name": {
     "hash": "b9772193be626623",
@@ -2082,14 +1794,6 @@
   "concept:ccss_hsa_rei_b_3:statement": {
     "hash": "ccf4f5d97dcae7c9",
     "text": "Resolver ecuaciones y desigualdades lineales en una variable, incluidas ecuaciones con coeficientes representados por letras."
-  },
-  "concept:ccss_hsa_rei_b_4_a:name": {
-    "hash": "00a6b3ce1bc6da70",
-    "text": "Completar el cuadrado para deducir la fórmula cuadrática"
-  },
-  "concept:ccss_hsa_rei_b_4_a:statement": {
-    "hash": "7e4e27c011189e00",
-    "text": "Usar el método de completar el cuadrado para transformar cualquier ecuación cuadrática en x en una ecuación de la forma $(x - p)^{2} = q$ que tenga las mismas soluciones. Deducir la fórmula cuadrática a partir de esta forma."
   },
   "concept:ccss_hsa_rei_b_4_b:name": {
     "hash": "514e2e1ea6a035dd",
@@ -2146,14 +1850,6 @@
   "concept:ccss_hsa_rei_d_12:statement": {
     "hash": "4f5ee6e624651f4a",
     "text": "Graficar las soluciones de una desigualdad lineal con dos variables como un semiplano (excluyendo la frontera en el caso de una desigualdad estricta), y graficar el conjunto solución de un sistema de desigualdades lineales con dos variables como la intersección de los semiplanos correspondientes."
-  },
-  "concept:ccss_hsa_sse_a_1:name": {
-    "hash": "e56c5d15bfb895e5",
-    "text": "Interpretar partes de expresiones en contexto"
-  },
-  "concept:ccss_hsa_sse_a_1:statement": {
-    "hash": "18ece0955341c07e",
-    "text": "Interpretar expresiones que representan una cantidad en función de su contexto."
   },
   "concept:ccss_hsa_sse_a_2:name": {
     "hash": "89cfcc990d1f83a5",
@@ -2243,14 +1939,6 @@
     "hash": "c508d5da56d47a0a",
     "text": "(+) Comprende la relación inversa entre exponentes y logaritmos y usa esta relación para resolver problemas que involucren logaritmos y exponentes."
   },
-  "concept:ccss_hsf_if_a_1:name": {
-    "hash": "6e4dbdd1224fb999",
-    "text": "Comprender las funciones como asignaciones de dominio a rango"
-  },
-  "concept:ccss_hsf_if_a_1:statement": {
-    "hash": "7a232488b52326b4",
-    "text": "Comprende que una función de un conjunto (llamado dominio) a otro conjunto (llamado rango) asigna a cada elemento del dominio exactamente un elemento del rango. Si f es una función y x es un elemento de su dominio, entonces f(x) denota la salida de f correspondiente a la entrada x. La gráfica de f es la gráfica de la ecuación y = f(x)."
-  },
   "concept:ccss_hsf_if_a_2:name": {
     "hash": "dbcd66f9a7295e6d",
     "text": "Evaluar funciones e interpretar la notación de funciones"
@@ -2330,30 +2018,6 @@
   "concept:ccss_hsf_if_c_7_e:statement": {
     "hash": "29cf91d13956e83e",
     "text": "Graficar funciones exponenciales y logarítmicas, mostrando las intersecciones y el comportamiento en los extremos, y funciones trigonométricas, mostrando el período, la línea media y la amplitud."
-  },
-  "concept:ccss_hsf_if_c_8_a:name": {
-    "hash": "64ae33526bd6f312",
-    "text": "Usar factorización y completar el cuadrado en cuadráticas"
-  },
-  "concept:ccss_hsf_if_c_8_a:statement": {
-    "hash": "705e26f0ee6d70b7",
-    "text": "Usar el proceso de factorización y de completar el cuadrado en una función cuadrática para mostrar los ceros, los valores extremos y la simetría de la gráfica, e interpretar estos en términos de un contexto."
-  },
-  "concept:ccss_hsf_if_c_8_b:name": {
-    "hash": "b93367bafc8439e8",
-    "text": "Identificar crecimiento y decrecimiento en expresiones exponenciales"
-  },
-  "concept:ccss_hsf_if_c_8_b:statement": {
-    "hash": "7fd0550e89cc03a7",
-    "text": "Usar las propiedades de los exponentes para interpretar expresiones de funciones exponenciales. *Por ejemplo, identificar la tasa de cambio porcentual en funciones como $y = (1.02)^{t}$, $y = (0.97)^{t}$, $y = (1.01)^{12t}$, $y = (1.2)^{\\frac{t}{10}}$, y clasificarlas como representaciones de crecimiento o decrecimiento exponencial.*"
-  },
-  "concept:ccss_hsf_if_c_9:name": {
-    "hash": "42114c82ad6417f0",
-    "text": "Comparar dos funciones representadas de forma diferente"
-  },
-  "concept:ccss_hsf_if_c_9:statement": {
-    "hash": "639b0b3fb4e32b5f",
-    "text": "Comparar las propiedades de dos funciones, cada una representada de una manera diferente (algebraicamente, gráficamente, numéricamente en tablas o mediante descripciones verbales). *Por ejemplo, dada la gráfica de una función cuadrática y una expresión algebraica para otra, indicar cuál tiene el máximo mayor.*"
   },
   "concept:ccss_hsf_le_a_1:name": {
     "hash": "3b6cec40f5055504",
@@ -2539,14 +2203,6 @@
     "hash": "d6d5f36fe770690a",
     "text": "Desarrolla definiciones de rotaciones, reflexiones y traslaciones en términos de ángulos, círculos, rectas perpendiculares, rectas paralelas y segmentos de recta."
   },
-  "concept:ccss_hsg_co_a_5:name": {
-    "hash": "873a434f34a4a36a",
-    "text": "Dibujar transformaciones y secuencias que relacionan figuras"
-  },
-  "concept:ccss_hsg_co_a_5:statement": {
-    "hash": "85d6810aabd55555",
-    "text": "Dada una figura geométrica y una rotación, reflexión o traslación, dibuja la figura transformada usando, por ejemplo, papel cuadriculado, papel de calco o software de geometría. Especifica una secuencia de transformaciones que lleve una figura dada sobre otra."
-  },
   "concept:ccss_hsg_co_b_6:name": {
     "hash": "e047e030293ac45c",
     "text": "Usar movimientos rígidos para decidir la congruencia"
@@ -2554,22 +2210,6 @@
   "concept:ccss_hsg_co_b_6:statement": {
     "hash": "82df6f65f968cc50",
     "text": "Usa descripciones geométricas de movimientos rígidos para transformar figuras y para predecir el efecto de un movimiento rígido dado sobre una figura; dadas dos figuras, usa la definición de congruencia en términos de movimientos rígidos para decidir si son congruentes."
-  },
-  "concept:ccss_hsg_co_b_7:name": {
-    "hash": "17a43615ef0b92d8",
-    "text": "Mostrar la congruencia de triángulos mediante partes correspondientes"
-  },
-  "concept:ccss_hsg_co_b_7:statement": {
-    "hash": "3a4fa66d02ac612a",
-    "text": "Usa la definición de congruencia en términos de movimientos rígidos para demostrar que dos triángulos son congruentes si y solo si los pares de lados correspondientes y los pares de ángulos correspondientes son congruentes."
-  },
-  "concept:ccss_hsg_co_b_8:name": {
-    "hash": "7615aad641db66aa",
-    "text": "Explicar los criterios de congruencia de triángulos usando movimientos rígidos"
-  },
-  "concept:ccss_hsg_co_b_8:statement": {
-    "hash": "a9db98b5ec69ea06",
-    "text": "Explica cómo los criterios de congruencia de triángulos (ALA, LAL y LLL) se deducen de la definición de congruencia en términos de movimientos rígidos."
   },
   "concept:ccss_hsg_co_c_10:name": {
     "hash": "3b06a18de53c7bae",
@@ -2602,14 +2242,6 @@
   "concept:ccss_hsg_co_d_12:statement": {
     "hash": "7ecb3172aed359c5",
     "text": "Realiza construcciones geométricas formales con una variedad de herramientas y métodos (regla y compás, cuerda, dispositivos reflectantes, doblado de papel, software de geometría dinámica, etc.). Copiar un segmento; copiar un ángulo; bisecar un segmento; bisecar un ángulo; construir rectas perpendiculares, incluida la mediatriz de un segmento; y construir una recta paralela a una recta dada que pase por un punto que no está en ella."
-  },
-  "concept:ccss_hsg_co_d_13:name": {
-    "hash": "4b65d64adc82b32d",
-    "text": "Construir triángulos equiláteros, cuadrados y hexágonos en círculos"
-  },
-  "concept:ccss_hsg_co_d_13:statement": {
-    "hash": "956ed784267373d2",
-    "text": "Construye un triángulo equilátero, un cuadrado y un hexágono regular inscritos en un círculo."
   },
   "concept:ccss_hsg_gmd_a_1:name": {
     "hash": "d7f4545ddce717d0",
@@ -2747,14 +2379,6 @@
     "hash": "f5626b40d70037d9",
     "text": "Usar las propiedades de las transformaciones de semejanza para establecer el criterio AA para que dos triángulos sean semejantes."
   },
-  "concept:ccss_hsg_srt_b_4:name": {
-    "hash": "3b06a18de53c7bae",
-    "text": "Demostrar teoremas sobre triángulos"
-  },
-  "concept:ccss_hsg_srt_b_4:statement": {
-    "hash": "3a25f28a02482403",
-    "text": "Demostrar teoremas sobre triángulos."
-  },
   "concept:ccss_hsg_srt_b_5:name": {
     "hash": "a050783cb364e2a2",
     "text": "Usar los criterios de congruencia y semejanza de triángulos"
@@ -2786,14 +2410,6 @@
   "concept:ccss_hsg_srt_c_8:statement": {
     "hash": "bae91a29b6031e7e",
     "text": "Usar las razones trigonométricas y el teorema de Pitágoras para resolver triángulos rectángulos en problemas aplicados."
-  },
-  "concept:ccss_hsg_srt_d_10:name": {
-    "hash": "97478c29adf66235",
-    "text": "Demostrar y usar las leyes de los senos y de los cosenos"
-  },
-  "concept:ccss_hsg_srt_d_10:statement": {
-    "hash": "749ef603ee96e86b",
-    "text": "(+) Demostrar las leyes de los senos y de los cosenos y usarlas para resolver problemas."
   },
   "concept:ccss_hsg_srt_d_11:name": {
     "hash": "bc2f00cf661f5aa9",
@@ -2891,14 +2507,6 @@
     "hash": "e7e52807b0e473f0",
     "text": "Usa las unidades como una forma de entender los problemas y de guiar la solución de problemas de varios pasos; elige e interpreta las unidades de manera consistente en las fórmulas; elige e interpreta la escala y el origen en las gráficas y en las representaciones de datos."
   },
-  "concept:ccss_hsn_rn_a_1:name": {
-    "hash": "b0b1221dd276f3be",
-    "text": ""
-  },
-  "concept:ccss_hsn_rn_a_1:statement": {
-    "hash": "31dd216f7657eef2",
-    "text": "Explica cómo la definición del significado de los exponentes racionales se deduce de extender las propiedades de los exponentes enteros a esos valores, lo que permite una notación para los radicales en términos de exponentes racionales. *Por ejemplo, definimos $5^{\\frac{1}{3}}$ como la raíz cúbica de $5$ porque queremos que $\\left(5^{\\frac{1}{3}}\\right)^{3} = 5^{\\left(\\frac{1}{3}\\right)3}$ se cumpla, así que $\\left(5^{\\frac{1}{3}}\\right)^{3}$ debe ser igual a $5$."
-  },
   "concept:ccss_hsn_rn_a_2:name": {
     "hash": "8b1366369f28e215",
     "text": "Reescribir radicales usando exponentes racionales"
@@ -2946,14 +2554,6 @@
   "concept:ccss_hss_cp_a_4:statement": {
     "hash": "79f3d1343ac7ffa6",
     "text": "Construya e interprete tablas de frecuencia de dos entradas con datos cuando dos categorías están asociadas con cada objeto que se clasifica. Use la tabla de dos entradas como espacio muestral para decidir si los sucesos son independientes y para aproximar probabilidades condicionales. *Por ejemplo, recoja datos de una muestra aleatoria de estudiantes de su escuela sobre su asignatura favorita entre matemáticas, ciencias e inglés. Estime la probabilidad de que un estudiante de su escuela elegido al azar prefiera ciencias, dado que el estudiante está en décimo grado. Haga lo mismo para las otras asignaturas y compare los resultados.*"
-  },
-  "concept:ccss_hss_cp_b_6:name": {
-    "hash": "98d737988969f4a7",
-    "text": "Calcular la probabilidad condicional a partir de los resultados"
-  },
-  "concept:ccss_hss_cp_b_6:statement": {
-    "hash": "b9e8c8d7861f7bf5",
-    "text": "Halla la probabilidad condicional de A dado B como la fracción de los resultados de B que también pertenecen a A, e interpreta la respuesta en términos del modelo."
   },
   "concept:ccss_hss_cp_b_7:name": {
     "hash": "da1e8af1ccbcf2aa",
@@ -3027,14 +2627,6 @@
     "hash": "d97e072b2c8a36aa",
     "text": ""
   },
-  "concept:ccss_hss_id_a_1:name": {
-    "hash": "7ad475de9f87dc82",
-    "text": ""
-  },
-  "concept:ccss_hss_id_a_1:statement": {
-    "hash": "d5b5b57851e095d8",
-    "text": "Representar datos con gráficos sobre la recta numérica real (diagramas de puntos, histogramas y diagramas de caja)."
-  },
   "concept:ccss_hss_id_a_2:name": {
     "hash": "ec79de0c78e4806a",
     "text": ""
@@ -3042,14 +2634,6 @@
   "concept:ccss_hss_id_a_2:statement": {
     "hash": "591472ea870ad608",
     "text": "Utiliza estadísticas adecuadas a la forma de la distribución de los datos para comparar el centro (mediana, media) y la dispersión (rango intercuartílico, desviación estándar) de dos o más conjuntos de datos diferentes."
-  },
-  "concept:ccss_hss_id_a_3:name": {
-    "hash": "ebdc82fc6d6f0425",
-    "text": "Interpretar diferencias en la forma y la dispersión de los datos"
-  },
-  "concept:ccss_hss_id_a_3:statement": {
-    "hash": "3067a0d71ef7dfcd",
-    "text": "Interpretar las diferencias en la forma, el centro y la dispersión en el contexto de los conjuntos de datos, teniendo en cuenta los posibles efectos de los valores extremos (valores atípicos)."
   },
   "concept:ccss_hss_id_a_4:name": {
     "hash": "8b121135792114fd",
@@ -3059,14 +2643,6 @@
     "hash": "472ef829ba521449",
     "text": "Usa la media y la desviación estándar de un conjunto de datos para ajustarlo a una distribución normal y para estimar porcentajes de una población. Reconoce que hay conjuntos de datos para los que este procedimiento no es adecuado. Usa calculadoras, hojas de cálculo y tablas para estimar áreas bajo la curva normal."
   },
-  "concept:ccss_hss_id_b_5:name": {
-    "hash": "59ab846cb8949cb7",
-    "text": "Resumir tablas de frecuencias de doble entrada y frecuencias relativas"
-  },
-  "concept:ccss_hss_id_b_5:statement": {
-    "hash": "65b39b18b6c98575",
-    "text": "Resume los datos categóricos de dos categorías en tablas de frecuencias de doble entrada. Interpreta las frecuencias relativas en el contexto de los datos (incluyendo las frecuencias relativas conjuntas, marginales y condicionales). Reconoce posibles asociaciones y tendencias en los datos."
-  },
   "concept:ccss_hss_id_b_6_a:name": {
     "hash": "a111cb4e4883d7ff",
     "text": ""
@@ -3074,30 +2650,6 @@
   "concept:ccss_hss_id_b_6_a:statement": {
     "hash": "2cf6e9127c83142a",
     "text": "Ajustar una función a los datos; usar las funciones ajustadas a los datos para resolver problemas en el contexto de los datos."
-  },
-  "concept:ccss_hss_id_b_6_b:name": {
-    "hash": "39278a0f2b9d3e95",
-    "text": ""
-  },
-  "concept:ccss_hss_id_b_6_b:statement": {
-    "hash": "86c7912a20329fba",
-    "text": "Evalúa de forma informal el ajuste de una función graficando y analizando los residuos."
-  },
-  "concept:ccss_hss_id_b_6_c:name": {
-    "hash": "7afbd625bd8a717b",
-    "text": ""
-  },
-  "concept:ccss_hss_id_b_6_c:statement": {
-    "hash": "38e2c9302014c0eb",
-    "text": "Ajusta una función lineal a un diagrama de dispersión que sugiere una asociación lineal."
-  },
-  "concept:ccss_hss_id_c_7:name": {
-    "hash": "acb9c2bc8ddda0cd",
-    "text": "Interpretar la pendiente y la ordenada al origen de modelos lineales"
-  },
-  "concept:ccss_hss_id_c_7:statement": {
-    "hash": "ff1efb079446786a",
-    "text": "Interpreta la pendiente (tasa de cambio) y la ordenada en el origen (término constante) de un modelo lineal en el contexto de los datos."
   },
   "concept:ccss_hss_id_c_8:name": {
     "hash": "8e50be2c461f089c",
@@ -3122,22 +2674,6 @@
   "concept:ccss_k_cc_a_1:statement": {
     "hash": "4b235139588be438",
     "text": "Cuenta hasta 100 de uno en uno y de diez en diez."
-  },
-  "concept:ccss_k_cc_b_4_a:name": {
-    "hash": "dce27dc86726240a",
-    "text": "Asignar cada objeto a un nombre de número"
-  },
-  "concept:ccss_k_cc_b_4_a:statement": {
-    "hash": "ca39f022c1a5f7b6",
-    "text": "Al contar objetos, decir los nombres de los números en el orden estándar, asignando cada objeto a un solo nombre de número y cada nombre de número a un solo objeto."
-  },
-  "concept:ccss_k_cc_b_4_b:name": {
-    "hash": "43092d8fba5dc180",
-    "text": "Entender que el último número contado da el total"
-  },
-  "concept:ccss_k_cc_b_4_b:statement": {
-    "hash": "2102871024502a0f",
-    "text": "Entender que el último nombre de número dicho indica la cantidad de objetos contados. La cantidad de objetos es la misma sin importar su disposición o el orden en que se contaron."
   },
   "concept:ccss_k_cc_b_4_c:name": {
     "hash": "cb90802248c0c863",
@@ -3275,14 +2811,6 @@
     "hash": "b7af7212d53b4f3e",
     "text": "Descomponer números menores o iguales que 10 en pares de más de una forma, por ejemplo, usando objetos o dibujos, y registrar cada descomposición con un dibujo o una ecuación (por ejemplo, 5 = 2 + 3 y 5 = 4 + 1)."
   },
-  "concept:ccss_k_oa_a_4:name": {
-    "hash": "7bddb5b540db8176",
-    "text": "Encontrar la pareja que forma diez"
-  },
-  "concept:ccss_k_oa_a_4:statement": {
-    "hash": "86e80f735745d183",
-    "text": "Para cualquier número del 1 al 9, encontrar el número que forma 10 al sumarlo al número dado, por ejemplo, usando objetos o dibujos, y registrar la respuesta con un dibujo o una ecuación."
-  },
   "concept:ccss_k_oa_a_5:name": {
     "hash": "cbb4ca11c38056d4",
     "text": "Sumar y restar con fluidez dentro del cinco"
@@ -3354,14 +2882,6 @@
   "concept:uni_calculus_1__extreme_value_theorem:statement": {
     "hash": "4d8819590f6457d4",
     "text": "Un estudiante puede hallar los máximos y mínimos absolutos de una función continua en un intervalo cerrado, comprobando los puntos críticos y los extremos del intervalo."
-  },
-  "concept:uni_calculus_1__function_limit_intuition:name": {
-    "hash": "62d1d8757f9ca2c4",
-    "text": "Límites a partir de tablas y gráficas"
-  },
-  "concept:uni_calculus_1__function_limit_intuition:statement": {
-    "hash": "813b99394209da25",
-    "text": "Dada la gráfica o la tabla de valores de una función, un estudiante puede indicar el límite al que se aproxima la función en un punto, incluidos los límites laterales, y reconocer cuándo no existe ningún límite."
   },
   "concept:uni_calculus_1__implicit_differentiation:name": {
     "hash": "ec66b481018ca55d",
@@ -3499,14 +3019,6 @@
     "hash": "b9d02eb31682ce93",
     "text": "Un estudiante puede descomponer una función racional propia en fracciones parciales con denominadores distintos, repetidos o cuadráticos irreducibles, e integrar el resultado."
   },
-  "concept:uni_calculus_2__riemann_sums:name": {
-    "hash": "163e805b3ee82b14",
-    "text": "Sumas de Riemann y aproximación de áreas"
-  },
-  "concept:uni_calculus_2__riemann_sums:statement": {
-    "hash": "7a1963431e37a0b1",
-    "text": "Un estudiante puede aproximar el área bajo una curva en un intervalo usando sumas de Riemann por la izquierda, por la derecha o por el punto medio, con n subintervalos."
-  },
   "concept:uni_calculus_2__sequences_and_limits:name": {
     "hash": "899171ea9e247c57",
     "text": "Sucesiones y sus límites"
@@ -3530,14 +3042,6 @@
   "concept:uni_calculus_2__substitution_rule:statement": {
     "hash": "9e6ef38bd614e7fb",
     "text": "Un estudiante puede evaluar integrales de funciones compuestas eligiendo una sustitución adecuada, cambiando los límites o volviendo a la variable original, y comprobando el resultado."
-  },
-  "concept:uni_calculus_2__taylor_polynomials:name": {
-    "hash": "26083cfb29b5879a",
-    "text": "Polinomios de Taylor y aproximación"
-  },
-  "concept:uni_calculus_2__taylor_polynomials:statement": {
-    "hash": "f000da00bf101832",
-    "text": "Un estudiante puede construir el polinomio de Taylor de una función suave alrededor de un punto a partir de sus derivadas, y usarlo para aproximar valores de la función."
   },
   "concept:uni_calculus_2__taylor_series_convergence:name": {
     "hash": "55fd18a3689c2eb7",
@@ -3603,14 +3107,6 @@
     "hash": "027d666ada165677",
     "text": "Un estudiante puede escribir una demostración completa por inducción, con caso base y paso inductivo, para un enunciado sobre todos los números naturales, incluyendo sumas y divisibilidad."
   },
-  "concept:uni_discrete_math__logical_equivalence:name": {
-    "hash": "aaf935b8ae9b4b5a",
-    "text": "Equivalencia lógica y leyes de De Morgan"
-  },
-  "concept:uni_discrete_math__logical_equivalence:statement": {
-    "hash": "df68c78efbffbd01",
-    "text": "Un estudiante puede decidir si dos enunciados compuestos son lógicamente equivalentes y usar las leyes de De Morgan y el contrarrecíproco para reescribir enunciados."
-  },
   "concept:uni_discrete_math__modular_arithmetic:name": {
     "hash": "75660bc87a36e993",
     "text": "Aritmética modular y congruencias"
@@ -3618,14 +3114,6 @@
   "concept:uni_discrete_math__modular_arithmetic:statement": {
     "hash": "f5f84aa43cad5810",
     "text": "Un estudiante puede trabajar con congruencias módulo n, realizar sumas y multiplicaciones en Z_n y hallar inversos módulo n cuando existen."
-  },
-  "concept:uni_discrete_math__propositions_and_connectives:name": {
-    "hash": "2e4d9ac20351328d",
-    "text": "Proposiciones y conectivos lógicos"
-  },
-  "concept:uni_discrete_math__propositions_and_connectives:statement": {
-    "hash": "03f978951382a1b0",
-    "text": "Un estudiante puede identificar proposiciones y combinarlas usando no, y, o e implica, escribiendo enunciados compuestos en forma simbólica."
   },
   "concept:uni_discrete_math__quantifiers:name": {
     "hash": "bccd667ce7d01a08",
@@ -3642,14 +3130,6 @@
   "concept:uni_discrete_math__recurrence_relations:statement": {
     "hash": "6a57e48b81e33462",
     "text": "Un estudiante puede definir una sucesión mediante una recurrencia, calcular términos y resolver recurrencias lineales de coeficientes constantes hallando una forma cerrada y comprobándola por inducción."
-  },
-  "concept:uni_discrete_math__set_proofs_and_venn:name": {
-    "hash": "ee7a53fe6655a97f",
-    "text": "Demostración de identidades entre conjuntos"
-  },
-  "concept:uni_discrete_math__set_proofs_and_venn:statement": {
-    "hash": "0611aa1a7691bb40",
-    "text": "Un estudiante puede demostrar una identidad entre conjuntos mostrando la inclusión mutua de elementos, y puede comprobar afirmaciones con diagramas de Venn o ejemplos pequeños."
   },
   "concept:uni_discrete_math__sets_and_set_operations:name": {
     "hash": "9225f9f7a2cec17a",
@@ -3754,14 +3234,6 @@
   "concept:uni_linear_algebra__matrix_operations:statement": {
     "hash": "a36e5e681a298989",
     "text": "Un estudiante puede sumar, multiplicar por escalares y multiplicar matrices correctamente, comprobando la compatibilidad de dimensiones, e interpretar un producto de matrices como una composición de acciones lineales."
-  },
-  "concept:uni_linear_algebra__orthogonal_diagonalisation:name": {
-    "hash": "25d5d21a8fcc8488",
-    "text": "Diagonalización ortogonal de matrices simétricas"
-  },
-  "concept:uni_linear_algebra__orthogonal_diagonalisation:statement": {
-    "hash": "f0dc0c98e9aed6f5",
-    "text": "Un estudiante puede diagonalizar ortogonalmente una matriz simétrica eligiendo vectores propios ortonormales, y explicar por qué los vectores propios correspondientes a valores propios distintos son ortogonales."
   },
   "concept:uni_linear_algebra__orthogonality_projection:name": {
     "hash": "eac1b4ae4d1b9976",

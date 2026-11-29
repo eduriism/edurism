@@ -113,38 +113,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_hsf_bf_a_2__g4",
-      "concept": "ccss_hsf_bf_a_2",
-      "text": {
-        "en": "A sequence starts at 3 and each term is 4 more than the term before it. What is the 10th term?",
-        "de": "Eine Folge beginnt bei 3, und jedes Glied ist 4 mehr als das Glied davor. Was ist das 10. Glied?",
-        "tr": "Bir dizi 3 ile başlar ve her terim, kendisinden önceki terimden 4 fazladır. 10. terim nedir?",
-        "es": "Una sucesión empieza en 3 y cada término es 4 más que el término anterior. ¿Cuál es el 10.º término?"
-      },
-      "answer": "39",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "term",
-          "text": {
-            "en": "term",
-            "de": "Glied",
-            "tr": "terim",
-            "es": "término"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_hsf_bf_a_2__g5",
       "concept": "ccss_hsf_bf_a_2",
       "text": {
@@ -245,38 +213,6 @@
             "de": "expliziten Formel",
             "tr": "açık formül",
             "es": "fórmula explícita"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_hsf_bf_a_2__g8",
-      "concept": "ccss_hsf_bf_a_2",
-      "text": {
-        "en": "A sequence starts at 5 and each term is 2 times the term before it. What is the 5th term?",
-        "de": "Eine Folge beginnt bei 5, und jedes Glied ist das 2-Fache des Gliedes davor. Was ist das 5. Glied?",
-        "tr": "Bir dizi 5 ile başlar ve her terim, kendisinden önceki terimin 2 katıdır. 5. terim nedir?",
-        "es": "Una sucesión empieza en 5 y cada término es 2 veces el término anterior. ¿Cuál es el 5.º término?"
-      },
-      "answer": "80",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "term",
-          "text": {
-            "en": "term",
-            "de": "Glied",
-            "tr": "terim",
-            "es": "término"
           }
         }
       ],

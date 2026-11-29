@@ -72,70 +72,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_7_ns_a_1_b__g3",
-      "concept": "ccss_7_ns_a_1_b",
-      "text": {
-        "en": "A number line starts at -7. You move 4 steps to the right. Where do you land?",
-        "de": "Ein Zahlenstrahl beginnt bei -7. Du gehst 4 Schritte nach rechts. Wo landest du?",
-        "tr": "Bir sayı doğrusu -7'den başlıyor. Sağa doğru 4 adım ilerliyorsun. Nerede duruyorsun?",
-        "es": "Una recta numérica empieza en -7. Te mueves 4 pasos a la derecha. ¿Dónde caes?"
-      },
-      "answer": "-3",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "step",
-          "text": {
-            "en": "steps",
-            "de": "Schritte",
-            "tr": "adım",
-            "es": "pasos"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_7_ns_a_1_b__g4",
-      "concept": "ccss_7_ns_a_1_b",
-      "text": {
-        "en": "A number line starts at -2. You move 9 steps to the right. Where do you land?",
-        "de": "Ein Zahlenstrahl beginnt bei -2. Du gehst 9 Schritte nach rechts. Wo landest du?",
-        "tr": "Bir sayı doğrusu -2'den başlıyor. Sağa doğru 9 adım ilerliyorsun. Nerede duruyorsun?",
-        "es": "Una recta numérica empieza en -2. Te mueves 9 pasos a la derecha. ¿Dónde caes?"
-      },
-      "answer": "7",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "step",
-          "text": {
-            "en": "steps",
-            "de": "Schritte",
-            "tr": "adım",
-            "es": "pasos"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_7_ns_a_1_b__g5",
       "concept": "ccss_7_ns_a_1_b",
       "text": {
@@ -158,16 +94,16 @@
       "review": "auto"
     },
     {
-      "id": "ccss_7_ns_a_1_b__g6",
+      "id": "ccss_7_ns_a_1_a__g1",
       "concept": "ccss_7_ns_a_1_b",
       "text": {
-        "en": "Find $-\\frac{5}{4} + \\frac{2}{4}$.",
-        "de": "Berechne $-\\frac{5}{4} + \\frac{2}{4}$.",
-        "tr": "$-\\frac{5}{4} + \\frac{2}{4}$ işleminin sonucunu bul.",
-        "es": "Calcula $-\\frac{5}{4} + \\frac{2}{4}$."
+        "en": "Find the number that added to -16 gives 0.",
+        "de": "Finde die Zahl, die man zu -16 addieren muss, damit 0 herauskommt.",
+        "tr": "-16 ile toplandığında sonuç 0 veren sayıyı bulun.",
+        "es": "Encuentra el número que sumado a -16 da 0."
       },
-      "answer": "-0.75",
-      "answer_type": "decimal",
+      "answer": "16",
+      "answer_type": "integer",
       "key_terms": [],
       "translation_status": {
         "en": "human",
@@ -180,63 +116,50 @@
       "review": "auto"
     },
     {
-      "id": "ccss_7_ns_a_1_b__g7",
+      "id": "ccss_7_ns_a_1_a__g3",
       "concept": "ccss_7_ns_a_1_b",
       "text": {
-        "en": "Start at 6 on the number line. Move 10 units to the left. What number do you reach?",
-        "de": "Beginne bei 6 auf dem Zahlenstrahl. Gehe 10 Einheiten nach links. Welche Zahl erreichst du?",
-        "tr": "Sayı doğrusunda 6'dan başla. 10 birim sola git. Hangi sayıya ulaşırsın?",
-        "es": "Empieza en 6 en la recta numérica. Muévete 10 unidades a la izquierda. ¿A qué número llegas?"
+        "en": "Find the number that added to 23 gives 0.",
+        "tr": "23 ile toplandığında sonuç 0 veren sayıyı bulun.",
+        "es": "Encuentra el número que sumado a 23 da 0.",
+        "de": "Finde die Zahl, die zu 23 addiert 0 ergibt."
       },
-      "answer": "-4",
+      "answer": "-23",
       "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "units",
-          "text": {
-            "en": "units",
-            "de": "Einheiten",
-            "tr": "birim",
-            "es": "unidades"
-          }
-        }
-      ],
+      "key_terms": [],
       "translation_status": {
         "en": "human",
-        "de": "machine",
         "tr": "machine",
-        "es": "machine"
+        "es": "machine",
+        "de": "machine"
       },
       "source_id": "edurism",
       "origin": "generated",
       "review": "auto"
     },
     {
-      "id": "ccss_7_ns_a_1_b__g8",
+      "id": "ccss_7_ns_a_1_d__g1",
       "concept": "ccss_7_ns_a_1_b",
       "text": {
-        "en": "Start at 4 on the number line. Move 9 units to the left. What number do you reach?",
-        "de": "Beginne bei 4 auf dem Zahlenstrahl. Gehe 9 Einheiten nach links. Welche Zahl erreichst du?",
-        "tr": "Sayı doğrusunda 4'ten başla. 9 birim sola git. Hangi sayıya ulaşırsın?",
-        "es": "Empieza en 4 en la recta numérica. Muévete 9 unidades a la izquierda. ¿A qué número llegas?"
+        "en": "Find 3/2 minus 1/3 minus 1/6. Group the numbers that make the easiest sum first.",
+        "de": "Berechne 3/2 minus 1/3 minus 1/6. Fasse die Zahlen zu der Gruppe zusammen, die die einfachste Summe ergibt, und rechne diese zuerst.",
+        "es": "Calcula 3/2 menos 1/3 menos 1/6. Agrupa los números que den la suma más fácil primero."
       },
-      "answer": "-5",
+      "answer": "1",
       "answer_type": "integer",
       "key_terms": [
         {
-          "id": "units",
+          "id": "group",
           "text": {
-            "en": "units",
-            "de": "Einheiten",
-            "tr": "birim",
-            "es": "unidades"
+            "en": "group",
+            "de": "Gruppe",
+            "es": "Agrupa"
           }
         }
       ],
       "translation_status": {
         "en": "human",
         "de": "machine",
-        "tr": "machine",
         "es": "machine"
       },
       "source_id": "edurism",

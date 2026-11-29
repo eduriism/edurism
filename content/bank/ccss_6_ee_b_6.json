@@ -170,60 +170,6 @@
       "source_id": "edurism",
       "origin": "generated",
       "review": "auto"
-    },
-    {
-      "id": "ccss_6_ee_b_6__g6",
-      "concept": "ccss_6_ee_b_6",
-      "text": {
-        "en": "A box holds 6 pens. Mia has 4 boxes. How many pens does she have in total?",
-        "de": "Eine Schachtel enthält 6 Stifte. Mia hat 4 Schachteln. Wie viele Stifte hat sie insgesamt?",
-        "tr": "Bir kutuda 6 kalem vardır. Mia'nın 4 kutusu var. Toplam kaç kalemi var?",
-        "es": "Una caja contiene 6 bolígrafos. Mia tiene 4 cajas. ¿Cuántos bolígrafos tiene en total?"
-      },
-      "answer": "24",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_6_ee_b_6__g8",
-      "concept": "ccss_6_ee_b_6",
-      "text": {
-        "en": "A number $n$ is doubled and then 5 is added. The result is 21. What is the number $n$?",
-        "de": "Eine Zahl $n$ wird verdoppelt und dann wird 5 addiert. Das Ergebnis ist 21. Wie lautet die Zahl $n$?",
-        "es": "Un número $n$ se multiplica por dos y luego se suma 5. El resultado es 21. ¿Cuál es el número $n$?",
-        "tr": "Bir $n$ sayısı iki katına çıkarılıyor ve sonra 5 ekleniyor. Sonuç 21. Buna göre $n$ sayısı kaçtır?"
-      },
-      "answer": "8",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "doubled",
-          "text": {
-            "en": "doubled",
-            "de": "verdoppelt",
-            "es": "multiplica por dos",
-            "tr": "iki katına"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "es": "machine",
-        "tr": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
     }
   ]
 }

@@ -72,38 +72,6 @@
       "review": "auto"
     },
     {
-      "id": "uni_linear_algebra__diagonalisation__g3",
-      "concept": "uni_linear_algebra__diagonalisation",
-      "text": {
-        "en": "Let $A = PDP^{-1}$ with $D = \\begin{pmatrix} 1 & 0 \\\\ 0 & 2 \\end{pmatrix}$. Find the trace of $A^{4}$.",
-        "de": "Sei $A = PDP^{-1}$ mit $D = \\begin{pmatrix} 1 & 0 \\\\ 0 & 2 \\end{pmatrix}$. Bestimme die Spur von $A^{4}$.",
-        "tr": "$A = PDP^{-1}$ ve $D = \\begin{pmatrix} 1 & 0 \\\\ 0 & 2 \\end{pmatrix}$ olsun. $A^{4}$ matrisinin izini bulun.",
-        "es": "Sea $A = PDP^{-1}$ con $D = \\begin{pmatrix} 1 & 0 \\\\ 0 & 2 \\end{pmatrix}$. Halla la traza de $A^{4}$."
-      },
-      "answer": "17",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "trace",
-          "text": {
-            "en": "trace",
-            "de": "Spur",
-            "tr": "iz",
-            "es": "traza"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "uni_linear_algebra__diagonalisation__g4",
       "concept": "uni_linear_algebra__diagonalisation",
       "text": {
@@ -245,47 +213,6 @@
             "de": "Diagonal",
             "tr": "köşegen",
             "es": "diagonal"
-          }
-        },
-        {
-          "id": "determinant",
-          "text": {
-            "en": "determinant",
-            "de": "Determinante",
-            "tr": "determinant",
-            "es": "determinante"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "uni_linear_algebra__diagonalisation__g8",
-      "concept": "uni_linear_algebra__diagonalisation",
-      "text": {
-        "en": "A $2 \\times 2$ matrix has eigenvalues 4 and -1, each with a full set of eigenvectors. What is the determinant of the matrix?",
-        "de": "Eine $2 \\times 2$-Matrix hat die Eigenwerte 4 und -1, jeweils mit einem vollständigen Satz von Eigenvektoren. Wie groß ist die Determinante der Matrix?",
-        "tr": "Bir $2 \\times 2$ matrisinin özdeğerleri 4 ve -1'dir ve her biri için tam bir özvektör kümesi vardır. Matrisin determinantı nedir?",
-        "es": "Una matriz de $2 \\times 2$ tiene los valores propios 4 y -1, y cada uno tiene un conjunto completo de vectores propios. ¿Cuál es el determinante de la matriz?"
-      },
-      "answer": "-4",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "eigenvector",
-          "text": {
-            "en": "eigenvectors",
-            "de": "Eigenvektoren",
-            "tr": "özvektör",
-            "es": "vectores propios"
           }
         },
         {

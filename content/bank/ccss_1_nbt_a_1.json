@@ -168,60 +168,6 @@
       "source_id": "edurism",
       "origin": "generated",
       "review": "auto"
-    },
-    {
-      "id": "ccss_1_nbt_a_1__g7",
-      "concept": "ccss_1_nbt_a_1",
-      "text": {
-        "en": "There are 98 apples in a basket. What number is 98 plus 10?",
-        "de": "In einem Korb liegen 98 Äpfel. Welche Zahl ist 98 plus 10?",
-        "tr": "Bir sepette 98 elma var. 98 artı 10 kaç eder?",
-        "es": "Hay 98 manzanas en una canasta. ¿Qué número es 98 más 10?"
-      },
-      "answer": "108",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_1_nbt_a_1__g8",
-      "concept": "ccss_1_nbt_a_1",
-      "text": {
-        "en": "Count on by ones. What number comes right after 97?",
-        "de": "Zähle in Einerschritten weiter. Welche Zahl kommt direkt nach 97?",
-        "tr": "Birer birer ileri say. 97'den hemen sonra hangi sayı gelir?",
-        "es": "Cuenta hacia adelante de uno en uno. ¿Qué número viene justo después de 97?"
-      },
-      "answer": "98",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "after",
-          "text": {
-            "en": "after",
-            "de": "nach",
-            "tr": "sonra",
-            "es": "después"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
     }
   ]
 }
