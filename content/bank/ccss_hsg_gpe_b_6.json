@@ -90,47 +90,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_hsg_gpe_b_6__g3",
-      "concept": "ccss_hsg_gpe_b_6",
-      "text": {
-        "en": "Point A is at coordinate 1 on a number line and point B is at coordinate 13. Point P lies between them so that the distance from A to P is 1 times the distance from P to B. Give the coordinate of P.",
-        "de": "Punkt A liegt auf einer Zahlengeraden bei der Koordinate 1 und Punkt B bei der Koordinate 13. Punkt P liegt zwischen ihnen, sodass der Abstand von A bis P das 1-Fache des Abstands von P bis B ist. Gib die Koordinate von P an.",
-        "tr": "A noktası sayı doğrusunda 1 koordinatında, B noktası ise 13 koordinatındadır. P noktası, A'dan P'ye olan uzaklık P'den B'ye olan uzaklığın 1 katı olacak şekilde aralarında yer alır. P'nin koordinatını verin.",
-        "es": "El punto A está en la coordenada 1 de una recta numérica y el punto B está en la coordenada 13. El punto P está entre ellos de modo que la distancia de A a P es 1 vez la distancia de P a B. Indica la coordenada de P."
-      },
-      "answer": "7",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "coordinate",
-          "text": {
-            "en": "coordinate",
-            "de": "Koordinate",
-            "tr": "koordinatı",
-            "es": "coordenada"
-          }
-        },
-        {
-          "id": "distance",
-          "text": {
-            "en": "distance",
-            "de": "Abstand",
-            "tr": "uzaklığın",
-            "es": "distancia"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_hsg_gpe_b_6__g4",
       "concept": "ccss_hsg_gpe_b_6",
       "text": {

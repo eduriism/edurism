@@ -195,38 +195,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_hsg_co_a_3__g6",
-      "concept": "ccss_hsg_co_a_3",
-      "text": {
-        "en": "A regular polygon has 3 sides. How many rotations, including the one by 0 degrees, map the polygon onto itself?",
-        "de": "Ein regelmäßiges Vieleck hat 3 Seiten. Wie viele Drehungen, einschließlich der Drehung um 0 Grad, bilden das Vieleck auf sich selbst ab?",
-        "tr": "Düzgün bir çokgenin 3 kenarı vardır. 0 derecelik dönme dahil, çokgeni kendi üzerine eşleyen kaç dönme vardır?",
-        "es": "Un polígono regular tiene 3 lados. ¿Cuántas rotaciones, incluida la de 0 grados, llevan el polígono sobre sí mismo?"
-      },
-      "answer": "3",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "rotation",
-          "text": {
-            "en": "rotation",
-            "de": "Drehungen",
-            "tr": "dönme",
-            "es": "rotaciones"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_hsg_co_a_3__g7",
       "concept": "ccss_hsg_co_a_3",
       "text": {
@@ -245,47 +213,6 @@
             "de": "Innenwinkel",
             "tr": "iç açılar",
             "es": "ángulos interiores"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_hsg_co_a_3__g8",
-      "concept": "ccss_hsg_co_a_3",
-      "text": {
-        "en": "A regular polygon has 4 equal sides. What is the smallest positive angle, in degrees, of a rotation that maps the polygon onto itself?",
-        "de": "Ein regelmäßiges Vieleck hat 4 gleich lange Seiten. Wie groß ist der kleinste positive Winkel in Grad einer Drehung, die das Vieleck auf sich selbst abbildet?",
-        "tr": "Düzgün bir çokgenin 4 eşit kenarı vardır. Çokgeni kendi üzerine eşleyen bir dönmenin derece cinsinden en küçük pozitif açısı nedir?",
-        "es": "Un polígono regular tiene 4 lados iguales. ¿Cuál es el menor ángulo positivo, en grados, de una rotación que lleva el polígono sobre sí mismo?"
-      },
-      "answer": "90",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "rotation",
-          "text": {
-            "en": "rotation",
-            "de": "Drehung",
-            "tr": "dönme",
-            "es": "rotación"
-          }
-        },
-        {
-          "id": "regular_polygon",
-          "text": {
-            "en": "regular polygon",
-            "de": "regelmäßiges Vieleck",
-            "tr": "düzgün çokgen",
-            "es": "polígono regular"
           }
         }
       ],

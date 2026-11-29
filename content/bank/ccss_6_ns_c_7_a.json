@@ -1,6 +1,0 @@
-{
-  "concept": "ccss_6_ns_c_7_a",
-  "assessable": false,
-  "reason": "The concept is about interpreting an inequality as a position on a number line, which is a statement about relative position (a left/right judgement). Its answer is a word (left or right) rather than a single number, and the text cannot refer to a figure. Templates were therefore not written; a numeric-answer proxy would test arithmetic or ordering rather than the position interpretation itself.",
-  "questions": []
-}

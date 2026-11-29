@@ -210,38 +210,6 @@
       "source_id": "edurism",
       "origin": "generated",
       "review": "auto"
-    },
-    {
-      "id": "ccss_hsf_bf_a_1_b__g8",
-      "concept": "ccss_hsf_bf_a_1_b",
-      "text": {
-        "en": "Let $f(x) = 2^x$ and $g(x) = 5$. What is $(f \\cdot g)(3)$?",
-        "de": "Sei $f(x) = 2^x$ und $g(x) = 5$. Was ist $(f \\cdot g)(3)$?",
-        "tr": "$f(x) = 2^x$ ve $g(x) = 5$ olsun. $(f \\cdot g)(3)$ değeri nedir?",
-        "es": "Sea $f(x) = 2^x$ y $g(x) = 5$. ¿Cuál es el producto $(f \\cdot g)(3)$?"
-      },
-      "answer": "40",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "product",
-          "text": {
-            "en": "f \\cdot g",
-            "de": "f \\cdot g",
-            "tr": "$f \\cdot g$",
-            "es": "producto"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
     }
   ]
 }

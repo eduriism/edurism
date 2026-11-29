@@ -103,38 +103,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_8_ee_a_3__g4",
-      "concept": "ccss_8_ee_a_3",
-      "text": {
-        "en": "A small bag holds $2 \\times 10^{3}$ grains of rice. A large bag holds $4 \\times 10^{4}$ grains. How many times as many grains does the large bag hold as the small bag?",
-        "de": "Ein kleiner Beutel enthält $2 \\times 10^{3}$ Reiskörner. Ein großer Beutel enthält $4 \\times 10^{4}$ Körner. Wie viel mal so viele Körner enthält der große Beutel wie der kleine Beutel?",
-        "tr": "Küçük bir torbada $2 \\times 10^{3}$ tane pirinç vardır. Büyük bir torbada $4 \\times 10^{4}$ tane vardır. Büyük torba, küçük torbaya göre kaç kat fazla tane içerir?",
-        "es": "Una bolsa pequeña contiene $2 \\times 10^{3}$ granos de arroz. Una bolsa grande contiene $4 \\times 10^{4}$ granos. ¿Cuántas veces más granos contiene la bolsa grande que la bolsa pequeña?"
-      },
-      "answer": "20",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "grains",
-          "text": {
-            "en": "grains",
-            "de": "Körner",
-            "tr": "tane",
-            "es": "granos"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_8_ee_a_3__g5",
       "concept": "ccss_8_ee_a_3",
       "text": {
@@ -247,28 +215,6 @@
           }
         }
       ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_8_ee_a_3__g8",
-      "concept": "ccss_8_ee_a_3",
-      "text": {
-        "en": "Write $\\frac{7}{10^{3}}$ as a decimal. What is the answer?",
-        "de": "Schreibe $\\frac{7}{10^{3}}$ als Dezimalzahl. Wie lautet die Antwort?",
-        "tr": "$\\frac{7}{10^{3}}$ sayısını ondalık sayı olarak yazın. Cevap nedir?",
-        "es": "Escribe $\\frac{7}{10^{3}}$ como número decimal. ¿Cuál es la respuesta?"
-      },
-      "answer": "0.007",
-      "answer_type": "decimal",
-      "key_terms": [],
       "translation_status": {
         "en": "human",
         "de": "machine",

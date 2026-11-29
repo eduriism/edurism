@@ -168,38 +168,6 @@
       "source_id": "edurism",
       "origin": "generated",
       "review": "auto"
-    },
-    {
-      "id": "uni_calculus_1__continuity_at_point__g8",
-      "concept": "uni_calculus_1__continuity_at_point",
-      "text": {
-        "en": "Let $g(x) = \\frac{x^2 - 5^2}{x - 5}$ for $x \\neq 5$. What is the limit of $g(x)$ as $x$ approaches $5$?",
-        "de": "Es sei $g(x) = \\frac{x^2 - 5^2}{x - 5}$ für $x \\neq 5$. Was ist der Grenzwert von $g(x)$ für $x$ gegen $5$?",
-        "tr": "$x \\neq 5$ için $g(x) = \\frac{x^2 - 5^2}{x - 5}$ olsun. $x$, $5$'e yaklaşırken $g(x)$ fonksiyonunun limiti nedir?",
-        "es": "Sea $g(x) = \\frac{x^2 - 5^2}{x - 5}$ para $x \\neq 5$. ¿Cuál es el límite de $g(x)$ cuando $x$ se aproxima a $5$?"
-      },
-      "answer": "10",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "approaches",
-          "text": {
-            "en": "approaches",
-            "de": "gegen",
-            "tr": "yaklaşırken",
-            "es": "se aproxima"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
     }
   ]
 }

@@ -172,47 +172,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_hsg_mg_a_1__g5",
-      "concept": "ccss_hsg_mg_a_1",
-      "text": {
-        "en": "A storage box is a rectangular prism 4 cm long, 3 cm wide and 2 cm high. Find its total surface area in square centimetres.",
-        "de": "Eine Aufbewahrungsbox ist ein Quader, 4 cm lang, 3 cm breit und 2 cm hoch. Berechne ihre gesamte Oberfläche in Quadratzentimetern.",
-        "tr": "Bir depolama kutusu 4 cm uzunluğunda, 3 cm genişliğinde ve 2 cm yüksekliğinde dikdörtgen prizmadır. Toplam yüzey alanını santimetrekare cinsinden bulun.",
-        "es": "Una caja de almacenaje es un prisma rectangular de 4 cm de largo, 3 cm de ancho y 2 cm de alto. Calcula su área total en centímetros cuadrados."
-      },
-      "answer": "52",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "prism",
-          "text": {
-            "en": "prism",
-            "de": "Quader",
-            "tr": "prizma",
-            "es": "prisma"
-          }
-        },
-        {
-          "id": "surface_area",
-          "text": {
-            "en": "surface area",
-            "de": "Oberfläche",
-            "tr": "yüzey alanı",
-            "es": "área total"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_hsg_mg_a_1__g6",
       "concept": "ccss_hsg_mg_a_1",
       "text": {
@@ -281,47 +240,6 @@
             "de": "Fläche",
             "tr": "alan",
             "es": "área"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_hsg_mg_a_1__g8",
-      "concept": "ccss_hsg_mg_a_1",
-      "text": {
-        "en": "A block of wood is shaped like a rectangular prism, 10 cm long, 3 cm wide and 5 cm high. What is its volume in cubic centimetres?",
-        "de": "Ein Holzblock hat die Form eines Quaders, 10 cm lang, 3 cm breit und 5 cm hoch. Wie groß ist sein Volumen in Kubikzentimetern?",
-        "tr": "Bir tahta blok, 10 cm uzunluğunda, 3 cm genişliğinde ve 5 cm yüksekliğinde bir dikdörtgen prism şeklindedir. Hacmi kaç santimetreküptür?",
-        "es": "Un bloque de madera tiene forma de prisma rectangular, de 10 cm de largo, 3 cm de ancho y 5 cm de alto. ¿Cuál es su volumen en centímetros cúbicos?"
-      },
-      "answer": "150",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "prism",
-          "text": {
-            "en": "prism",
-            "de": "Quaders",
-            "tr": "prism",
-            "es": "prisma"
-          }
-        },
-        {
-          "id": "volume",
-          "text": {
-            "en": "volume",
-            "de": "Volumen",
-            "tr": "Hacmi",
-            "es": "volumen"
           }
         }
       ],

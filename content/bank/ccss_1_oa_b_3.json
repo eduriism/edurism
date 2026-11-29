@@ -148,60 +148,6 @@
       "source_id": "edurism",
       "origin": "generated",
       "review": "auto"
-    },
-    {
-      "id": "ccss_1_oa_b_3__g7",
-      "concept": "ccss_1_oa_b_3",
-      "text": {
-        "en": "Find 58 + 26 - 18 by changing the order so the easy numbers are added first. What is the answer?",
-        "de": "Finde 58 + 26 - 18, indem du die Reihenfolge so änderst, dass die einfachen Zahlen zuerst addiert werden. Was ist die Antwort?",
-        "tr": "58 + 26 - 18 işleminin sonucunu bulun. Kolay sayılar önce toplanacak şekilde işlem sırasını değiştirin. Cevap nedir?",
-        "es": "Calcula 58 + 26 - 18 cambiando el orden para sumar primero los números fáciles. ¿Cuál es la respuesta?"
-      },
-      "answer": "66",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_1_oa_b_3__g8",
-      "concept": "ccss_1_oa_b_3",
-      "text": {
-        "en": "A shop has 34 apples and 28 pears. Then 16 more apples arrive. What is the total number of apples and pears?",
-        "de": "Ein Laden hat 34 Äpfel und 28 Birnen. Dann kommen 16 weitere Äpfel dazu. Wie viele Äpfel und Birnen sind es insgesamt?",
-        "tr": "Bir dükkânda 34 elma ve 28 armut var. Sonra 16 elma daha geliyor. Elma ve armutların toplam sayısı kaçtır?",
-        "es": "Una tienda tiene 34 manzanas y 28 peras. Luego llegan 16 manzanas más. ¿Cuál es el número total de manzanas y peras?"
-      },
-      "answer": "78",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "pear",
-          "text": {
-            "en": "pears",
-            "de": "Birnen",
-            "tr": "armut",
-            "es": "peras"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
     }
   ]
 }

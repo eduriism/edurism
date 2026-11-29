@@ -116,38 +116,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_1_oa_c_5__g5",
-      "concept": "ccss_1_oa_c_5",
-      "text": {
-        "en": "Start at 5 and count on 2 more. What number do you reach?",
-        "de": "Beginne bei 5 und zähle 2 weiter. Welche Zahl erreichst du?",
-        "tr": "5'ten başla ve 2 adım daha ileriye say. Hangi sayıya ulaşırsın?",
-        "es": "Empieza en 5 y cuenta hacia adelante 2 más. ¿Qué número llegas?"
-      },
-      "answer": "7",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "count_on",
-          "text": {
-            "en": "count on",
-            "de": "weiter",
-            "tr": "ileriye say",
-            "es": "cuenta hacia adelante"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_1_oa_c_5__g6",
       "concept": "ccss_1_oa_c_5",
       "text": {
@@ -159,38 +127,6 @@
       "answer": "6",
       "answer_type": "integer",
       "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_1_oa_c_5__g7",
-      "concept": "ccss_1_oa_c_5",
-      "text": {
-        "en": "Start at 9 and count back 2 steps. What number do you reach?",
-        "de": "Beginne bei 9 und zähle 2 Schritte rückwärts. Welche Zahl erreichst du?",
-        "tr": "9'dan başla ve 2 adım geriye say. Hangi sayıya ulaşırsın?",
-        "es": "Empieza en 9 y cuenta hacia atrás 2 pasos. ¿Qué número llegas?"
-      },
-      "answer": "7",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "count_back",
-          "text": {
-            "en": "count back",
-            "de": "rückwärts",
-            "tr": "geriye say",
-            "es": "cuenta hacia atrás"
-          }
-        }
-      ],
       "translation_status": {
         "en": "human",
         "de": "machine",

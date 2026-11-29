@@ -198,38 +198,6 @@
       "source_id": "edurism",
       "origin": "generated",
       "review": "auto"
-    },
-    {
-      "id": "ccss_hsa_sse_b_3_a__g8",
-      "concept": "ccss_hsa_sse_b_3_a",
-      "text": {
-        "en": "Find the zeros of $f(x) = x^2 - 8x + 15$. Give the smaller zero.",
-        "de": "Bestimme die Nullstellen von $f(x) = x^2 - 8x + 15$. Gib die kleinere Nullstelle an.",
-        "tr": "$f(x) = x^2 - 8x + 15$ fonksiyonunun sıfırlarını bulun. Küçük sıfırı verin.",
-        "es": "Halla los ceros de $f(x) = x^2 - 8x + 15$. Indica el cero menor."
-      },
-      "answer": "3",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "zero",
-          "text": {
-            "en": "zeros",
-            "de": "Nullstellen",
-            "tr": "sıfırları",
-            "es": "ceros"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
     }
   ]
 }

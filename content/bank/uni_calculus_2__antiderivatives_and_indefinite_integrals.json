@@ -11,10 +11,10 @@
       "id": "uni_calculus_2__antiderivatives_and_indefinite_integrals__g1",
       "concept": "uni_calculus_2__antiderivatives_and_indefinite_integrals",
       "text": {
-        "en": "Let $F$ be an antiderivative of $f(x) = \\frac{{4}}{x}$ for $x > 0$ with $F(1) = 0$. What is $F(e^{{2}})$?",
-        "de": "Sei $F$ eine Stammfunktion von $f(x) = \\frac{{4}}{x}$ für $x > 0$ mit $F(1) = 0$. Was ist $F(e^{{2}})$?",
-        "tr": "$F$, $f(x) = \\frac{{4}}{x}$ fonksiyonunun, $x > 0$ için bir ilkeldir (antitürevidir) ve $F(1) = 0$ dır. $F(e^{{2}})$ kaçtır?",
-        "es": "Sea $F$ una antiderivada de $f(x) = \\frac{{4}}{x}$ para $x > 0$ con $F(1) = 0$. ¿Cuánto vale $F(e^{{2}})$?"
+        "en": "Let $F$ be an antiderivative of $f(x) = \\frac{4}{x}$ for $x > 0$ with $F(1) = 0$. What is $F(e^{2})$?",
+        "de": "Sei $F$ eine Stammfunktion von $f(x) = \\frac{4}{x}$ für $x > 0$ mit $F(1) = 0$. Was ist $F(e^{2})$?",
+        "tr": "$F$, $f(x) = \\frac{4}{x}$ fonksiyonunun, $x > 0$ için bir ilkeldir (antitürevidir) ve $F(1) = 0$ dır. $F(e^{2})$ kaçtır?",
+        "es": "Sea $F$ una antiderivada de $f(x) = \\frac{4}{x}$ para $x > 0$ con $F(1) = 0$. ¿Cuánto vale $F(e^{2})$?"
       },
       "answer": "8",
       "answer_type": "integer",
@@ -43,10 +43,10 @@
       "id": "uni_calculus_2__antiderivatives_and_indefinite_integrals__g2",
       "concept": "uni_calculus_2__antiderivatives_and_indefinite_integrals",
       "text": {
-        "en": "Let $F$ be an antiderivative of $f(x) = \\frac{{7}}{x}$ for $x > 0$ with $F(1) = 2$. What is $F(e^{{3}})$?",
-        "de": "Sei $F$ eine Stammfunktion von $f(x) = \\frac{{7}}{x}$ für $x > 0$ mit $F(1) = 2$. Was ist $F(e^{{3}})$?",
-        "tr": "$F$, $f(x) = \\frac{{7}}{x}$ fonksiyonunun, $x > 0$ için bir ilkeldir (antitürevidir) ve $F(1) = 2$ dir. $F(e^{{3}})$ kaçtır?",
-        "es": "Sea $F$ una antiderivada de $f(x) = \\frac{{7}}{x}$ para $x > 0$ con $F(1) = 2$. ¿Cuánto vale $F(e^{{3}})$?"
+        "en": "Let $F$ be an antiderivative of $f(x) = \\frac{7}{x}$ for $x > 0$ with $F(1) = 2$. What is $F(e^{3})$?",
+        "de": "Sei $F$ eine Stammfunktion von $f(x) = \\frac{7}{x}$ für $x > 0$ mit $F(1) = 2$. Was ist $F(e^{3})$?",
+        "tr": "$F$, $f(x) = \\frac{7}{x}$ fonksiyonunun, $x > 0$ için bir ilkeldir (antitürevidir) ve $F(1) = 2$ dir. $F(e^{3})$ kaçtır?",
+        "es": "Sea $F$ una antiderivada de $f(x) = \\frac{7}{x}$ para $x > 0$ con $F(1) = 2$. ¿Cuánto vale $F(e^{3})$?"
       },
       "answer": "23",
       "answer_type": "integer",
@@ -75,10 +75,10 @@
       "id": "uni_calculus_2__antiderivatives_and_indefinite_integrals__g3",
       "concept": "uni_calculus_2__antiderivatives_and_indefinite_integrals",
       "text": {
-        "en": "Let $F$ be an antiderivative of $f(x) = \\frac{{3}}{x}$ for $x > 0$ with $F(1) = 1$. What is $F(e^{{5}})$?",
-        "de": "Sei $F$ eine Stammfunktion von $f(x) = \\frac{{3}}{x}$ für $x > 0$ mit $F(1) = 1$. Was ist $F(e^{{5}})$?",
-        "tr": "$F$, $f(x) = \\frac{{3}}{x}$ fonksiyonunun, $x > 0$ için bir ilkeldir (antitürevidir) ve $F(1) = 1$ dir. $F(e^{{5}})$ kaçtır?",
-        "es": "Sea $F$ una antiderivada de $f(x) = \\frac{{3}}{x}$ para $x > 0$ con $F(1) = 1$. ¿Cuánto vale $F(e^{{5}})$?"
+        "en": "Let $F$ be an antiderivative of $f(x) = \\frac{3}{x}$ for $x > 0$ with $F(1) = 1$. What is $F(e^{5})$?",
+        "de": "Sei $F$ eine Stammfunktion von $f(x) = \\frac{3}{x}$ für $x > 0$ mit $F(1) = 1$. Was ist $F(e^{5})$?",
+        "tr": "$F$, $f(x) = \\frac{3}{x}$ fonksiyonunun, $x > 0$ için bir ilkeldir (antitürevidir) ve $F(1) = 1$ dir. $F(e^{5})$ kaçtır?",
+        "es": "Sea $F$ una antiderivada de $f(x) = \\frac{3}{x}$ para $x > 0$ con $F(1) = 1$. ¿Cuánto vale $F(e^{5})$?"
       },
       "answer": "16",
       "answer_type": "integer",

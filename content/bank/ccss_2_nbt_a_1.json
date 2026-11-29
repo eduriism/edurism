@@ -104,38 +104,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_2_nbt_a_1__g4",
-      "concept": "ccss_2_nbt_a_1",
-      "text": {
-        "en": "A number has 8 hundreds, 1 tens and 4 ones. What is the number?",
-        "de": "Eine Zahl hat 8 Hunderter, 1 Zehner und 4 Einer. Wie heißt die Zahl?",
-        "tr": "Bir sayıda 8 yüzlük, 1 onluk ve 4 birlik vardır. Bu sayı nedir?",
-        "es": "Un número tiene 8 centenas, 1 decenas y 4 unidades. ¿Cuál es el número?"
-      },
-      "answer": "814",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "hundreds",
-          "text": {
-            "en": "hundreds",
-            "de": "Hunderter",
-            "tr": "yüzlük",
-            "es": "centenas"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_2_nbt_a_1__g5",
       "concept": "ccss_2_nbt_a_1",
       "text": {

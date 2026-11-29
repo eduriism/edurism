@@ -168,38 +168,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_hsf_tf_c_9__g6",
-      "concept": "ccss_hsf_tf_c_9",
-      "text": {
-        "en": "Let $\\sin A = 8/17$ and $\\cos A = 15/17$, with $A$ acute. Let $\\sin B = 3/5$ and $\\cos B = 4/5$, with $B$ acute. Find $\\sin(A + B)$. Give the answer as a fraction.",
-        "de": "Es sei $\\sin A = 8/17$ und $\\cos A = 15/17$, wobei $A$ ein spitzer Winkel ist. Es sei $\\sin B = 3/5$ und $\\cos B = 4/5$, wobei $B$ ein spitzer Winkel ist. Berechne $\\sin(A + B)$. Gib die Antwort als Bruch an.",
-        "tr": "$\\sin A = 8/17$ ve $\\cos A = 15/17$, burada $A$ dar açı. $\\sin B = 3/5$ ve $\\cos B = 4/5$, burada $B$ dar açı. $\\sin(A + B)$ değerini bulun. Cevabı kesir olarak verin.",
-        "es": "Sea $\\sin A = 8/17$ y $\\cos A = 15/17$, con $A$ agudo. Sea $\\sin B = 3/5$ y $\\cos B = 4/5$, con $B$ agudo. Halla $\\sin(A + B)$. Da la respuesta como fracción."
-      },
-      "answer": "77/85",
-      "answer_type": "fraction",
-      "key_terms": [
-        {
-          "id": "acute",
-          "text": {
-            "en": "acute",
-            "de": "spitzer",
-            "tr": "dar",
-            "es": "agudo"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_hsf_tf_c_9__g7",
       "concept": "ccss_hsf_tf_c_9",
       "text": {

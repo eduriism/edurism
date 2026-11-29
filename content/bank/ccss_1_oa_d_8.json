@@ -40,156 +40,142 @@
       "review": "auto"
     },
     {
-      "id": "ccss_1_oa_d_8__g2",
+      "id": "ccss_1_oa_b_4__g1",
       "concept": "ccss_1_oa_d_8",
       "text": {
-        "en": "Find the box number that makes this true: $ 15 - \\Box = 9$.",
-        "de": "Finde die Zahl im Kästchen, die das wahr macht: $ 15 - \\Box = 9$.",
-        "tr": "$ 15 - \\Box = 9$ eşitliğini doğru yapan kutudaki sayıyı bulun.",
-        "es": "Encuentra el número de la casilla que hace que esto sea verdadero: $ 15 - \\Box = 9$."
+        "en": "A box holds some pencils. After 12 pencils are added, the box has 25 pencils. How many pencils were in the box at the start?",
+        "de": "In einer Schachtel liegen einige Bleistifte. Nachdem 12 Bleistifte hinzugelegt wurden, sind 25 Bleistifte in der Schachtel. Wie viele Bleistifte waren am Anfang in der Schachtel?",
+        "tr": "Bir kutuda bazı kalemler var. 12 kalem eklendikten sonra kutuda 25 kalem oluyor. Kutuda başlangıçta kaç kalem vardı?",
+        "es": "Una caja contiene algunos lápices. Después de añadir 12 lápices, la caja tiene 25 lápices. ¿Cuántos lápices había en la caja al principio?"
       },
-      "answer": "6",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_1_oa_d_8__g3",
-      "concept": "ccss_1_oa_d_8",
-      "text": {
-        "en": "Find the box number that makes this equation true: $ 6 + 6 = \\Box$.",
-        "de": "Finde die Zahl im Kästchen, die diese Gleichung wahr macht: $ 6 + 6 = \\Box$.",
-        "tr": "$ 6 + 6 = \\Box$ eşitliğini doğru yapan kutudaki sayıyı bulun.",
-        "es": "Encuentra el número de la casilla que hace que esta ecuación sea verdadera: $ 6 + 6 = \\Box$."
-      },
-      "answer": "12",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_1_oa_d_8__g4",
-      "concept": "ccss_1_oa_d_8",
-      "text": {
-        "en": "Find the box number that makes this true: $ 12 - \\Box = 5$.",
-        "de": "Finde die Zahl im Kästchen, die das wahr macht: $ 12 - \\Box = 5$.",
-        "tr": "$ 12 - \\Box = 5$ eşitliğini doğru yapan kutudaki sayıyı bulun.",
-        "es": "Encuentra el número de la casilla que hace que esto sea verdadero: $ 12 - \\Box = 5$."
-      },
-      "answer": "7",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_1_oa_d_8__g5",
-      "concept": "ccss_1_oa_d_8",
-      "text": {
-        "en": "Find the missing whole number in $ 5 = \\Box - 3$. What number goes in the box?",
-        "de": "Finde die fehlende ganze Zahl in $ 5 = \\Box - 3$. Welche Zahl gehört in das Kästchen?",
-        "tr": "$ 5 = \\Box - 3$ eşitliğindeki eksik tam sayıyı bulun. Kutuya hangi sayı gelir?",
-        "es": "Encuentra el número entero que falta en $ 5 = \\Box - 3$. ¿Qué número va en la casilla?"
-      },
-      "answer": "8",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_1_oa_d_8__g6",
-      "concept": "ccss_1_oa_d_8",
-      "text": {
-        "en": "Find the box number that makes this equation true: $ 7 + 5 = \\Box$.",
-        "de": "Finde die Zahl im Kästchen, die diese Gleichung wahr macht: $ 7 + 5 = \\Box$.",
-        "tr": "$ 7 + 5 = \\Box$ eşitliğini doğru yapan kutudaki sayıyı bulun.",
-        "es": "Encuentra el número de la casilla que hace que esta ecuación sea verdadera: $ 7 + 5 = \\Box$."
-      },
-      "answer": "12",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_1_oa_d_8__g7",
-      "concept": "ccss_1_oa_d_8",
-      "text": {
-        "en": "Find the missing whole number in $ 10 = \\Box - 4$. What number goes in the box?",
-        "de": "Finde die fehlende ganze Zahl in $ 10 = \\Box - 4$. Welche Zahl gehört in das Kästchen?",
-        "tr": "$ 10 = \\Box - 4$ eşitliğindeki eksik tam sayıyı bulun. Kutuya hangi sayı gelir?",
-        "es": "Encuentra el número entero que falta en $ 10 = \\Box - 4$. ¿Qué número va en la casilla?"
-      },
-      "answer": "14",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_1_oa_d_8__g8",
-      "concept": "ccss_1_oa_d_8",
-      "text": {
-        "en": "Find the missing whole number: $ 8 + ? = 11$. What is the missing number?",
-        "de": "Finde die fehlende ganze Zahl: $ 8 + ? = 11$. Welche Zahl fehlt?",
-        "tr": "$ 8 + ? = 11$ eşitliğini doğru yapan eksik tam sayıyı bulun. Eksik sayı kaçtır?",
-        "es": "Encuentra el número entero que falta: $ 8 + ? = 11$. ¿Cuál es el número que falta?"
-      },
-      "answer": "3",
+      "answer": "13",
       "answer_type": "integer",
       "key_terms": [
         {
-          "id": "whole_number",
+          "id": "start",
           "text": {
-            "en": "whole number",
-            "de": "ganze Zahl",
-            "tr": "tam sayı",
-            "es": "número entero"
+            "en": "start",
+            "de": "Anfang",
+            "tr": "başlangıçta",
+            "es": "al principio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_b_4__g2",
+      "concept": "ccss_1_oa_d_8",
+      "text": {
+        "en": "What number added to 14 gives 23? Find the missing number.",
+        "de": "Welche Zahl ergibt zusammen mit 14 die Zahl 23? Finde die fehlende Zahl.",
+        "tr": "14 ile toplandığında 23 eden sayı kaçtır? Eksik sayıyı bulun.",
+        "es": "¿Qué número sumado a 14 da 23? Encuentra el número que falta."
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "added",
+          "text": {
+            "en": "added",
+            "de": "zusammen",
+            "tr": "toplandığında",
+            "es": "sumado"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_b_4__g3",
+      "concept": "ccss_1_oa_d_8",
+      "text": {
+        "en": "Find the missing number: $\\square + 7 = 16$",
+        "de": "Finde die fehlende Zahl: $\\square + 7 = 16$",
+        "tr": "Eksik sayıyı bulun: $\\square + 7 = 16$",
+        "es": "Encuentra el número que falta: $\\square + 7 = 16$"
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_b_4__g6",
+      "concept": "ccss_1_oa_d_8",
+      "text": {
+        "en": "Sam has 10 apples. Some apples are eaten, and 8 are left. How many apples were eaten?",
+        "de": "Sam hat 10 Äpfel. Einige Äpfel werden gegessen, und 8 bleiben übrig. Wie viele Äpfel wurden gegessen?",
+        "tr": "Sam'in 10 elması var. Bazı elmalar yendi ve 8 tanesi kaldı. Kaç elma yendi?",
+        "es": "Sam tiene 10 manzanas. Se comen algunas manzanas y quedan 8. ¿Cuántas manzanas se comieron?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "left",
+          "text": {
+            "en": "left",
+            "de": "übrig",
+            "tr": "kaldı",
+            "es": "quedan"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_b_4__g7",
+      "concept": "ccss_1_oa_d_8",
+      "text": {
+        "en": "Mia walks some metres, then 35 more metres. In total she walks 80 metres. How many metres did she walk first?",
+        "de": "Mia geht einige Meter, dann noch 35 Meter weiter. Insgesamt geht sie 80 Meter. Wie viele Meter ist sie zuerst gegangen?",
+        "tr": "Mia bazı metreler yürüyor, sonra 35 metre daha yürüyor. Toplamda 80 metre yürüyor. İlk önce kaç metre yürüdü?",
+        "es": "Mia camina algunos metros y luego 35 metros más. En total camina 80 metros. ¿Cuántos metros caminó primero?"
+      },
+      "answer": "45",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "total",
+          "text": {
+            "en": "total",
+            "de": "Insgesamt",
+            "tr": "toplamda",
+            "es": "En total"
           }
         }
       ],

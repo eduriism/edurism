@@ -94,38 +94,6 @@
       "review": "auto"
     },
     {
-      "id": "uni_calculus_2__geometric_series__g4",
-      "concept": "uni_calculus_2__geometric_series",
-      "text": {
-        "en": "Find the sum of the series $\\sum_{n=1}^{\\infty} 9\\left(\\frac{1}{4}\\right)^{n-1}$.",
-        "de": "Berechne die Summe der Reihe $\\sum_{n=1}^{\\infty} 9\\left(\\frac{1}{4}\\right)^{n-1}$.",
-        "tr": "$\\sum_{n=1}^{\\infty} 9\\left(\\frac{1}{4}\\right)^{n-1}$ serisinin toplamını bulun.",
-        "es": "Halla la suma de la serie $\\sum_{n=1}^{\\infty} 9\\left(\\frac{1}{4}\\right)^{n-1}$."
-      },
-      "answer": "12",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "series",
-          "text": {
-            "en": "series",
-            "de": "Reihe",
-            "tr": "serisinin",
-            "es": "serie"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "uni_calculus_2__geometric_series__g5",
       "concept": "uni_calculus_2__geometric_series",
       "text": {
@@ -190,28 +158,6 @@
       },
       "answer": "45",
       "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "uni_calculus_2__geometric_series__g8",
-      "concept": "uni_calculus_2__geometric_series",
-      "text": {
-        "en": "A saving plan puts 20 euros in the first month, and each later month puts 1/4 times the amount of the month before. Over infinitely many months, what is the total amount saved in euros? Give the answer as a fraction.",
-        "de": "Ein Sparplan legt im ersten Monat 20 Euro an, und jeder weitere Monat legt das 1/4-Fache des Betrags des Vormonats an. Wie hoch ist der gesamte Betrag in Euro, der über unendlich viele Monate gespart wird? Gib die Antwort als Bruch an.",
-        "tr": "Bir birikim planında ilk ay 20 euro konur ve her sonraki ay, bir önceki ayda konan miktarın 1/4 katı kadar konur. Sonsuz sayıda ay boyunca toplam kaç euro biriktirilir? Cevabı kesir olarak verin.",
-        "es": "Un plan de ahorro aporta 20 euros en el primer mes, y cada mes posterior aporta 1/4 veces la cantidad del mes anterior. Si se continúa indefinidamente, ¿cuál es el total ahorrado en euros? Da la respuesta como fracción."
-      },
-      "answer": "80/3",
-      "answer_type": "fraction",
       "key_terms": [],
       "translation_status": {
         "en": "human",

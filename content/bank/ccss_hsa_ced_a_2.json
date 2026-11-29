@@ -138,27 +138,17 @@
       "review": "auto"
     },
     {
-      "id": "ccss_hsa_ced_a_2__g6",
+      "id": "ccss_hsa_ced_a_3__g1",
       "concept": "ccss_hsa_ced_a_2",
       "text": {
-        "en": "A phone plan costs 10 euros per month plus 2 euros for each gigabyte used. Let $m$ be the monthly cost and $g$ the gigabytes used. What is $m$ when $g = 6$?",
-        "de": "Ein Handytarif kostet 10 Euro pro Monat plus 2 Euro für jedes verbrauchte Gigabyte. Sei $m$ die monatlichen Kosten und $g$ die verbrauchten Gigabytes. Wie groß ist $m$, wenn $g = 6$ ist?",
-        "tr": "Bir telefon paketinin fiyatı ayda 10 avro artı kullanılan her gigabayt için 2 avrodur. $m$ aylık ücreti, $g$ ise kullanılan gigabayt sayısını göstersin. $g = 6$ olduğunda $m$ kaçtır?",
-        "es": "Un plan de teléfono cuesta 10 euros al mes más 2 euros por cada gigabyte usado. Sea $m$ el coste mensual y $g$ los gigabytes usados. ¿Cuánto vale $m$ cuando $g = 6$?"
+        "en": "Two numbers $x$ and $y$ satisfy $x + y = 10$ and $x - y = 4$. Find $x$.",
+        "de": "Zwei Zahlen $x$ und $y$ erfüllen $x + y = 10$ und $x - y = 4$. Finde $x$.",
+        "tr": "$x$ ve $y$ iki sayısı $x + y = 10$ ve $x - y = 4$ koşullarını sağlıyor. $x$'i bulun.",
+        "es": "Dos números $x$ e $y$ cumplen $x + y = 10$ y $x - y = 4$. Halla $x$."
       },
-      "answer": "22",
+      "answer": "7",
       "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "gigabyte",
-          "text": {
-            "en": "gigabytes",
-            "de": "Gigabytes",
-            "tr": "gigabayt",
-            "es": "gigabyte"
-          }
-        }
-      ],
+      "key_terms": [],
       "translation_status": {
         "en": "human",
         "de": "machine",

@@ -154,47 +154,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_8_f_a_1__g5",
-      "concept": "ccss_8_f_a_1",
-      "text": {
-        "en": "A rule takes a number, multiplies it by 3, and then adds 2. What is the output when the input is 4?",
-        "de": "Eine Regel nimmt eine Zahl, multipliziert sie mit 3 und addiert dann 2. Was ist der Ausgabewert, wenn der Eingabewert 4 ist?",
-        "tr": "Bir kural bir sayıyı alır, 3 ile çarpar ve sonra 2 ekler. Girdi 4 olduğunda çıktı nedir?",
-        "es": "Una regla toma un número, lo multiplica por 3 y luego le suma 2. ¿Cuál es la salida cuando la entrada es 4?"
-      },
-      "answer": "14",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "output",
-          "text": {
-            "en": "output",
-            "de": "Ausgabewert",
-            "tr": "çıktı",
-            "es": "salida"
-          }
-        },
-        {
-          "id": "input",
-          "text": {
-            "en": "input",
-            "de": "Eingabewert",
-            "tr": "girdi",
-            "es": "entrada"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_8_f_a_1__g6",
       "concept": "ccss_8_f_a_1",
       "text": {
@@ -236,56 +195,15 @@
       "review": "auto"
     },
     {
-      "id": "ccss_8_f_a_1__g7",
+      "id": "ccss_hsf_if_a_1__g1",
       "concept": "ccss_8_f_a_1",
       "text": {
-        "en": "A machine doubles the input and then subtracts 3. If the input is 10, what is the output?",
-        "de": "Eine Maschine verdoppelt den Eingabewert und subtrahiert dann 3. Wenn der Eingabewert 10 ist, was ist der Ausgabewert?",
-        "tr": "Bir makine girdiyi iki katına çıkarır ve sonra 3 çıkarır. Girdi 10 ise, çıktı nedir?",
-        "es": "Una máquina duplica la entrada y luego le resta 3. Si la entrada es 10, ¿cuál es la salida?"
+        "en": "A function is given by $f(x) = 3x + 7$. What is $f(-2)$?",
+        "de": "Eine Funktion ist gegeben durch $f(x) = 3x + 7$. Was ist $f(-2)$?",
+        "tr": "Bir fonksiyon $f(x) = 3x + 7$ ile veriliyor. $f(-2)$ kaçtır?",
+        "es": "Una función está dada por $f(x) = 3x + 7$. ¿Cuánto es $f(-2)$?"
       },
-      "answer": "17",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "input",
-          "text": {
-            "en": "input",
-            "de": "Eingabewert",
-            "tr": "girdi",
-            "es": "entrada"
-          }
-        },
-        {
-          "id": "output",
-          "text": {
-            "en": "output",
-            "de": "Ausgabewert",
-            "tr": "çıktı",
-            "es": "salida"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_8_f_a_1__g8",
-      "concept": "ccss_8_f_a_1",
-      "text": {
-        "en": "A function is given by $f(x) = 4x - 3$. What is $f(5)$?",
-        "de": "Eine Funktion ist gegeben durch $f(x) = 4x - 3$. Was ist $f(5)$?",
-        "tr": "Bir fonksiyon $f(x) = 4x - 3$ ile verilmiştir. $f(5)$ nedir?",
-        "es": "Una función está dada por $f(x) = 4x - 3$. ¿Cuánto es $f(5)$?"
-      },
-      "answer": "17",
+      "answer": "1",
       "answer_type": "integer",
       "key_terms": [
         {

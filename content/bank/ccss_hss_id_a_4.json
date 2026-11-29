@@ -163,47 +163,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_hss_id_a_4__g5",
-      "concept": "ccss_hss_id_a_4",
-      "text": {
-        "en": "Heights of plants in a field are normally distributed with mean 50 cm and standard deviation 5 cm. About what percentage of plants are between 40 cm and 60 cm? Give the answer as a whole number.",
-        "de": "Die Höhen der Pflanzen auf einem Feld sind normalverteilt mit einem Mittelwert von 50 cm und einer Standardabweichung von 5 cm. Wie viel Prozent der Pflanzen sind ungefähr zwischen 40 cm und 60 cm groß? Gib die Antwort als ganze Zahl an.",
-        "tr": "Bir tarladaki bitkilerin boyları ortalaması 50 cm ve standart sapması 5 cm olan normal dağılım gösterir. Bitkilerin yaklaşık yüzde kaçı 40 cm ile 60 cm arasındadır? Cevabı tam sayı olarak verin.",
-        "es": "Las alturas de las plantas de un campo se distribuyen normalmente con media 50 cm y desviación típica 5 cm. ¿Aproximadamente qué porcentaje de plantas miden entre 40 cm y 60 cm? Dé la respuesta como número entero."
-      },
-      "answer": "95",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "normally_distributed",
-          "text": {
-            "en": "normally distributed",
-            "de": "normalverteilt",
-            "tr": "normal dağılım gösterir",
-            "es": "se distribuyen normalmente"
-          }
-        },
-        {
-          "id": "standard_deviation",
-          "text": {
-            "en": "standard deviation",
-            "de": "Standardabweichung",
-            "tr": "standart sapması",
-            "es": "desviación típica"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_hss_id_a_4__g6",
       "concept": "ccss_hss_id_a_4",
       "text": {
@@ -243,38 +202,6 @@
         "de": "Die Massen von Äpfeln sind normalverteilt mit einem Mittelwert von 90 g und einer Standardabweichung von 6 g. Wie viel Prozent der Äpfel haben ungefähr eine Masse von weniger als 84 g? Gib die Antwort als ganze Zahl an.",
         "tr": "Elmaların kütleleri ortalaması 90 g ve standart sapması 6 g olan normal dağılım gösterir. Elmaların yaklaşık yüzde kaçının kütlesi 84 g'dan azdır? Cevabı tam sayı olarak verin.",
         "es": "Las masas de las manzanas se distribuyen normalmente con media 90 g y desviación típica 6 g. ¿Aproximadamente qué porcentaje de manzanas tienen una masa menor que 84 g? Dé la respuesta como número entero."
-      },
-      "answer": "16",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "standard_deviation",
-          "text": {
-            "en": "standard deviation",
-            "de": "Standardabweichung",
-            "tr": "standart sapması",
-            "es": "desviación típica"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_hss_id_a_4__g8",
-      "concept": "ccss_hss_id_a_4",
-      "text": {
-        "en": "The masses of apples are normally distributed with mean 200 g and standard deviation 20 g. About what percentage of apples have a mass less than 160 g? Give the answer as a whole number.",
-        "de": "Die Massen von Äpfeln sind normalverteilt mit einem Mittelwert von 200 g und einer Standardabweichung von 20 g. Wie viel Prozent der Äpfel haben ungefähr eine Masse von weniger als 160 g? Gib die Antwort als ganze Zahl an.",
-        "tr": "Elmaların kütleleri ortalaması 200 g ve standart sapması 20 g olan normal dağılım gösterir. Elmaların yaklaşık yüzde kaçının kütlesi 160 g'dan azdır? Cevabı tam sayı olarak verin.",
-        "es": "Las masas de las manzanas se distribuyen normalmente con media 200 g y desviación típica 20 g. ¿Aproximadamente qué porcentaje de manzanas tienen una masa menor que 160 g? Dé la respuesta como número entero."
       },
       "answer": "16",
       "answer_type": "integer",

@@ -138,28 +138,6 @@
       "source_id": "edurism",
       "origin": "generated",
       "review": "auto"
-    },
-    {
-      "id": "ccss_3_oa_c_7__g8",
-      "concept": "ccss_3_oa_c_7",
-      "text": {
-        "en": "What is 8 times 5?",
-        "de": "Was ist 8 mal 5?",
-        "tr": "8 çarpı 5 kaçtır?",
-        "es": "¿Cuánto es 8 por 5?"
-      },
-      "answer": "40",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
     }
   ]
 }

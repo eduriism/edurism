@@ -8,7 +8,8 @@ content/sources/university_graph.json (university part), content/sources/example
 (example problems for the start screen), content/sources/translations/<lang>.json (concept,
 area and example translations, from pipeline.v3.translate_bank) and content/bank/*.json.
 
-Every concept of both parts is kept, also those without questions: intake can still place a
+Every concept of both parts is kept (after `pipeline.v3.prune.MERGES` folds near-duplicates
+together), also those without questions: intake can still place a
 problem there and tell the learner it isn't covered yet. `questions` on a concept is the number
 of bank questions it has; the app offers a concept only with at least MIN_QUESTIONS.
 """

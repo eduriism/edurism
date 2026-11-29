@@ -40,38 +40,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_hsg_gpe_b_5__g2",
-      "concept": "ccss_hsg_gpe_b_5",
-      "text": {
-        "en": "Line L has equation $y = 2x + 1$. What is the slope of a line perpendicular to L?",
-        "de": "Die Gerade L hat die Gleichung $y = 2x + 1$. Welche Steigung hat eine Gerade, die senkrecht zu L ist?",
-        "tr": "L doğrusunun denklemi $y = 2x + 1$ dir. L doğrusuna dik olan bir doğrunun eğimi nedir?",
-        "es": "La recta L tiene la ecuación $y = 2x + 1$. ¿Cuál es la pendiente de una recta perpendicular a L?"
-      },
-      "answer": "-0.5",
-      "answer_type": "decimal",
-      "key_terms": [
-        {
-          "id": "perpendicular",
-          "text": {
-            "en": "perpendicular",
-            "de": "senkrecht",
-            "tr": "dik",
-            "es": "perpendicular"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_hsg_gpe_b_5__g3",
       "concept": "ccss_hsg_gpe_b_5",
       "text": {
@@ -263,47 +231,6 @@
             "de": "parallel",
             "tr": "paralel",
             "es": "paralela"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_hsg_gpe_b_5__g8",
-      "concept": "ccss_hsg_gpe_b_5",
-      "text": {
-        "en": "A line passes through the point $(0, 1)$ and is parallel to $y = 2x + 4$. What is its y-intercept?",
-        "de": "Eine Gerade verläuft durch den Punkt $(0, 1)$ und ist parallel zu $y = 2x + 4$. Wie groß ist ihr y-Achsenabschnitt?",
-        "tr": "Bir doğru $(0, 1)$ noktasından geçiyor ve $y = 2x + 4$ doğrusuna paraleldir. Bu doğrunun y eksenini kesme noktası nedir?",
-        "es": "Una recta pasa por el punto $(0, 1)$ y es paralela a $y = 2x + 4$. ¿Cuál es su ordenada en el origen?"
-      },
-      "answer": "1",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "parallel",
-          "text": {
-            "en": "parallel",
-            "de": "parallel",
-            "tr": "paralel",
-            "es": "paralela"
-          }
-        },
-        {
-          "id": "intercept",
-          "text": {
-            "en": "y-intercept",
-            "de": "y-Achsenabschnitt",
-            "tr": "y eksenini kesme noktası",
-            "es": "ordenada en el origen"
           }
         }
       ],

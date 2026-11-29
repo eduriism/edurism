@@ -176,47 +176,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_hsg_gpe_a_2__g6",
-      "concept": "ccss_hsg_gpe_a_2",
-      "text": {
-        "en": "A point has focus $(0, 4)$ and the directrix is the line $y = -4$. A point $(x, y)$ is equally far from both. Find the coefficient $a$ in $y = ax^2$ for this parabola.",
-        "de": "Ein Punkt hat den Brennpunkt $(0, 4)$ und die Leitlinie ist die Gerade $y = -4$. Ein Punkt $(x, y)$ hat von beiden denselben Abstand. Bestimme den Koeffizienten $a$ in $y = ax^2$ für diese Parabel.",
-        "tr": "Bir noktanın odağı $(0, 4)$ ve doğrultmanı $y = -4$ doğrusudur. Bir $(x, y)$ noktası ikisine de eşit uzaklıktadır. Bu parabol için $y = ax^2$ içindeki $a$ katsayısını bulun.",
-        "es": "Un punto tiene el foco $(0, 4)$ y la directriz es la recta $y = -4$. Un punto $(x, y)$ está a la misma distancia de ambos. Halla el coeficiente $a$ en $y = ax^2$ para esta parábola."
-      },
-      "answer": "0.0625",
-      "answer_type": "decimal",
-      "key_terms": [
-        {
-          "id": "focus",
-          "text": {
-            "en": "focus",
-            "de": "Brennpunkt",
-            "tr": "odak",
-            "es": "foco"
-          }
-        },
-        {
-          "id": "directrix",
-          "text": {
-            "en": "directrix",
-            "de": "Leitlinie",
-            "tr": "doğrultman",
-            "es": "directriz"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_hsg_gpe_a_2__g7",
       "concept": "ccss_hsg_gpe_a_2",
       "text": {
@@ -226,38 +185,6 @@
         "es": "Un punto $(x, y)$ está a la misma distancia del punto $(0, 1)$ que de la recta $y = -1$. Halla el valor de $y$ cuando $x = 4$ en esta curva."
       },
       "answer": "4",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "curve",
-          "text": {
-            "en": "curve",
-            "de": "Kurve",
-            "tr": "eğri",
-            "es": "curva"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_hsg_gpe_a_2__g8",
-      "concept": "ccss_hsg_gpe_a_2",
-      "text": {
-        "en": "A point $(x, y)$ is equally far from the point $(0, 2)$ and from the line $y = -2$. Find the value of $y$ when $x = 4$ on this curve.",
-        "de": "Ein Punkt $(x, y)$ hat von dem Punkt $(0, 2)$ und von der Geraden $y = -2$ den gleichen Abstand. Bestimme den Wert von $y$ für $x = 4$ auf dieser Kurve.",
-        "tr": "Bir $(x, y)$ noktası, $(0, 2)$ noktasına ve $y = -2$ doğrusuna eşit uzaklıktadır. Bu eğri üzerinde $x = 4$ iken $y$ değerini bulun.",
-        "es": "Un punto $(x, y)$ está a la misma distancia del punto $(0, 2)$ que de la recta $y = -2$. Halla el valor de $y$ cuando $x = 4$ en esta curva."
-      },
-      "answer": "2",
       "answer_type": "integer",
       "key_terms": [
         {

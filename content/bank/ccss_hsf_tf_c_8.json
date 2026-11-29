@@ -126,38 +126,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_hsf_tf_c_8__g5",
-      "concept": "ccss_hsf_tf_c_8",
-      "text": {
-        "en": "If $\\sin(\\theta) = \\frac{8}{17}$ and $\\theta$ is in the first quadrant, what is $\\cos(\\theta)$? Give the answer as a fraction.",
-        "de": "Wenn $\\sin(\\theta) = \\frac{8}{17}$ ist und $\\theta$ im ersten Quadranten liegt, was ist $\\cos(\\theta)$? Gib die Antwort als Bruch an.",
-        "tr": "$\\sin(\\theta) = \\frac{8}{17}$ ve $\\theta$ birinci bölgede ise, $\\cos(\\theta)$ kaçtır? Cevabı kesir olarak veriniz.",
-        "es": "Si $\\sin(\\theta) = \\frac{8}{17}$ y $\\theta$ está en el primer cuadrante, ¿cuánto vale $\\cos(\\theta)$? Da la respuesta como fracción."
-      },
-      "answer": "15/17",
-      "answer_type": "fraction",
-      "key_terms": [
-        {
-          "id": "quadrant",
-          "text": {
-            "en": "quadrant",
-            "de": "Quadranten",
-            "tr": "bölgede",
-            "es": "cuadrante"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_hsf_tf_c_8__g6",
       "concept": "ccss_hsf_tf_c_8",
       "text": {
@@ -206,38 +174,6 @@
         "de": "machine",
         "tr": "machine",
         "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_hsf_tf_c_8__g8",
-      "concept": "ccss_hsf_tf_c_8",
-      "text": {
-        "en": "The sine of an angle is 7/25, and the angle is in the second quadrant. Find its cosine.",
-        "de": "Der Sinus eines Winkels ist 7/25, und der Winkel liegt im zweiten Quadranten. Bestimme seinen Kosinus.",
-        "es": "El seno de un ángulo es 7/25, y el ángulo está en el segundo cuadrante. Halla su coseno.",
-        "tr": "Bir açının sinüsü 7/25'tir ve bu açı ikinci bölgededir. Kosinüsünü bulun."
-      },
-      "answer": "-0.96",
-      "answer_type": "decimal",
-      "key_terms": [
-        {
-          "id": "cosine",
-          "text": {
-            "en": "cosine",
-            "de": "Kosinus",
-            "es": "coseno",
-            "tr": "kosinüs"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "es": "machine",
-        "tr": "machine"
       },
       "source_id": "edurism",
       "origin": "generated",

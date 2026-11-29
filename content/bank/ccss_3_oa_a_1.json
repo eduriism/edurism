@@ -136,38 +136,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_3_oa_a_1__g5",
-      "concept": "ccss_3_oa_a_1",
-      "text": {
-        "en": "A box holds 9 pencils. How many pencils are in 6 boxes altogether?",
-        "de": "Eine Schachtel enthält 9 Bleistifte. Wie viele Bleistifte sind insgesamt in 6 Schachteln?",
-        "tr": "Bir kutuda 9 kalem var. 6 kutuda toplamda kaç kalem var?",
-        "es": "Una caja contiene 9 lápices. ¿Cuántos lápices hay en 6 cajas en total?"
-      },
-      "answer": "54",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "box",
-          "text": {
-            "en": "boxes",
-            "de": "Schachteln",
-            "tr": "kutuda",
-            "es": "cajas"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_3_oa_a_1__g6",
       "concept": "ccss_3_oa_a_1",
       "text": {
@@ -186,38 +154,6 @@
             "de": "Freunde",
             "tr": "arkadaşın",
             "es": "amigos"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_3_oa_a_1__g7",
-      "concept": "ccss_3_oa_a_1",
-      "text": {
-        "en": "A child places 8 stickers on each of 9 pages. How many stickers are used in total?",
-        "de": "Ein Kind klebt 8 Sticker auf jede von 9 Seiten. Wie viele Sticker werden insgesamt verwendet?",
-        "tr": "Bir çocuk 9 sayfanın her birine 8 çıkartma yapıştırıyor. Toplamda kaç çıkartma kullanılmış?",
-        "es": "Un niño coloca 8 pegatinas en cada una de 9 páginas. ¿Cuántas pegatinas se usan en total?"
-      },
-      "answer": "72",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "sticker",
-          "text": {
-            "en": "stickers",
-            "de": "Sticker",
-            "tr": "çıkartma",
-            "es": "pegatinas"
           }
         }
       ],

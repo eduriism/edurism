@@ -172,47 +172,6 @@
       "review": "auto"
     },
     {
-      "id": "uni_probability_statistics__confidence_intervals__g5",
-      "concept": "uni_probability_statistics__confidence_intervals",
-      "text": {
-        "en": "A sample of 64 bags has mean weight 250 grams. The population standard deviation is 8 grams. For a 95% confidence interval, the critical value is 1.96. What is the margin of error in grams?",
-        "de": "Eine Stichprobe von 64 Tüten hat ein mittleres Gewicht von 250 Gramm. Die Standardabweichung der Grundgesamtheit beträgt 8 Gramm. Für ein 95%-Konfidenzintervall ist der kritische Wert 1,96. Wie groß ist die Fehlerspanne in Gramm?",
-        "tr": "64 torbadan oluşan bir örneklemin ortalama ağırlığı 250 gramdır. Popülasyon standart sapması 8 gramdır. %95 güven aralığı için kritik değer 1,96'dır. Hata payı kaç gramdır?",
-        "es": "Una muestra de 64 bolsas tiene un peso medio de 250 gramos. La desviación estándar poblacional es de 8 gramos. Para un intervalo de confianza del 95%, el valor crítico es 1,96. ¿Cuál es el margen de error en gramos?"
-      },
-      "answer": "1.96",
-      "answer_type": "decimal",
-      "key_terms": [
-        {
-          "id": "margin_of_error",
-          "text": {
-            "en": "margin",
-            "de": "Fehlerspanne",
-            "tr": "hata payı",
-            "es": "margen"
-          }
-        },
-        {
-          "id": "sample",
-          "text": {
-            "en": "sample",
-            "de": "Stichprobe",
-            "tr": "örneklem",
-            "es": "muestra"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "uni_probability_statistics__confidence_intervals__g6",
       "concept": "uni_probability_statistics__confidence_intervals",
       "text": {
@@ -281,47 +240,6 @@
             "de": "Mittelwert der Grundgesamtheit",
             "tr": "anakütle ortalaması",
             "es": "media poblacional"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "uni_probability_statistics__confidence_intervals__g8",
-      "concept": "uni_probability_statistics__confidence_intervals",
-      "text": {
-        "en": "In a random survey of 80 people, 20 said they use public transport. Find the sample proportion as a decimal.",
-        "de": "In einer zufälligen Umfrage mit 80 Personen gaben 20 an, dass sie öffentliche Verkehrsmittel nutzen. Berechne den Anteil der Stichprobe als Dezimalzahl.",
-        "tr": "Rastgele yapılan 80 kişilik bir ankette 20 kişi toplu taşıma kullandığını söylemiştir. Örneklem oranını ondalık sayı olarak bulunuz.",
-        "es": "En una encuesta aleatoria de 80 personas, 20 dijeron que usan el transporte público. Calcula la proporción muestral como decimal."
-      },
-      "answer": "0.25",
-      "answer_type": "decimal",
-      "key_terms": [
-        {
-          "id": "sample_proportion",
-          "text": {
-            "en": "proportion",
-            "de": "Anteil",
-            "tr": "oran",
-            "es": "proporción"
-          }
-        },
-        {
-          "id": "survey",
-          "text": {
-            "en": "survey",
-            "de": "Umfrage",
-            "tr": "anket",
-            "es": "encuesta"
           }
         }
       ],

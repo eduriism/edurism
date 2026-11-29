@@ -207,38 +207,6 @@
       "source_id": "edurism",
       "origin": "generated",
       "review": "auto"
-    },
-    {
-      "id": "ccss_k_cc_b_4_c__g8",
-      "concept": "ccss_k_cc_b_4_c",
-      "text": {
-        "en": "Lena counts the coins in a jar. She counts 13, then the next number she says is what?",
-        "de": "Lena zählt die Münzen in einem Glas. Sie zählt 13, dann ist die nächste Zahl, die sie sagt, welche?",
-        "tr": "Lena kavanozdaki madeni paraları sayıyor. 13 sayıyor, sonra söylediği bir sonraki sayı nedir?",
-        "es": "Lena cuenta las monedas de un frasco. Cuenta 13, y el siguiente número que dice es ¿cuál?"
-      },
-      "answer": "14",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "coin",
-          "text": {
-            "en": "coins",
-            "de": "Münzen",
-            "tr": "madeni para",
-            "es": "monedas"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
     }
   ]
 }

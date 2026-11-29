@@ -198,38 +198,6 @@
       "source_id": "edurism",
       "origin": "generated",
       "review": "auto"
-    },
-    {
-      "id": "uni_linear_algebra__dot_product__g8",
-      "concept": "uni_linear_algebra__dot_product",
-      "text": {
-        "en": "A force vector is $\\vec{u} = (-2, 6)$ and a displacement vector is $\\vec{v} = (5, 1)$. What is the work $\\vec{u} \\cdot \\vec{v}$ done?",
-        "de": "Ein Kraftvektor ist $\\vec{u} = (-2, 6)$ und ein Verschiebungsvektor ist $\\vec{v} = (5, 1)$. Welche Arbeit $\\vec{u} \\cdot \\vec{v}$ wird verrichtet?",
-        "tr": "Bir kuvvet vektörü $\\vec{u} = (-2, 6)$ ve bir yer değiştirme vektörü $\\vec{v} = (5, 1)$ veriliyor. $\\vec{u} \\cdot \\vec{v}$ ile yapılan iş kaçtır?",
-        "es": "Un vector fuerza es $\\vec{u} = (-2, 6)$ y un vector desplazamiento es $\\vec{v} = (5, 1)$. ¿Cuál es el trabajo $\\vec{u} \\cdot \\vec{v}$ realizado?"
-      },
-      "answer": "-4",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "displacement",
-          "text": {
-            "en": "displacement",
-            "de": "Verschiebungsvektor",
-            "tr": "yer değiştirme",
-            "es": "desplazamiento"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
     }
   ]
 }

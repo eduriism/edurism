@@ -104,38 +104,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_1_md_a_2__g4",
-      "concept": "ccss_1_md_a_2",
-      "text": {
-        "en": "A pencil is laid end to end with paper clips, with no gaps. Each paper clip is 2 cm long. The pencil needs 7 paper clips. How long is the pencil in cm?",
-        "de": "Ein Bleistift wird lückenlos Ende an Ende mit Büroklammern gelegt. Jede Büroklammer ist 2 cm lang. Der Bleistift braucht 7 Büroklammern. Wie lang ist der Bleistift in cm?",
-        "tr": "Bir kurşun kalem, boşluk olmadan uçtan uca ataçlarla dizilmiştir. Her ataç 2 cm uzunluğundadır. Kurşun kalem 7 ataç gerektirir. Kurşun kalemin uzunluğu kaç cm'dir?",
-        "es": "Un lápiz se coloca de extremo a extremo con clips, sin espacios. Cada clip mide 2 cm de largo. El lápiz necesita 7 clips. ¿Cuánto mide el lápiz en cm?"
-      },
-      "answer": "14",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "paper_clip",
-          "text": {
-            "en": "paper clips",
-            "de": "Büroklammern",
-            "tr": "ataç",
-            "es": "clips"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_1_md_a_2__g5",
       "concept": "ccss_1_md_a_2",
       "text": {
@@ -209,38 +177,6 @@
         "de": "Ein Band wird mit Bausteinen gemessen, die lückenlos Ende an Ende gelegt werden. Jeder Baustein ist 3 cm lang, und 9 Bausteine passen entlang des Bandes. Wie lang ist das Band in cm?"
       },
       "answer": "27",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "ribbon",
-          "text": {
-            "en": "ribbon",
-            "tr": "şerit",
-            "es": "cinta",
-            "de": "Band"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "tr": "machine",
-        "es": "machine",
-        "de": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_1_md_a_2__g8",
-      "concept": "ccss_1_md_a_2",
-      "text": {
-        "en": "A ribbon is measured with blocks placed end to end with no gaps. Each block is 5 cm long, and 8 blocks fit along the ribbon. What is the length of the ribbon in cm?",
-        "tr": "Bir şerit, boşluk olmadan uçtan uca yerleştirilmiş bloklarla ölçülmüştür. Her blok 5 cm uzunluğundadır ve şerit boyunca 8 blok sığar. Şeridin uzunluğu kaç cm'dir?",
-        "es": "Una cinta se mide con bloques colocados de extremo a extremo, sin espacios. Cada bloque mide 5 cm de largo, y caben 8 bloques a lo largo de la cinta. ¿Cuánto mide la cinta en cm?",
-        "de": "Ein Band wird mit Bausteinen gemessen, die lückenlos Ende an Ende gelegt werden. Jeder Baustein ist 5 cm lang, und 8 Bausteine passen entlang des Bandes. Wie lang ist das Band in cm?"
-      },
-      "answer": "40",
       "answer_type": "integer",
       "key_terms": [
         {

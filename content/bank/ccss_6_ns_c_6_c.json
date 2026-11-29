@@ -136,38 +136,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_6_ns_c_6_c__g5",
-      "concept": "ccss_6_ns_c_6_c",
-      "text": {
-        "en": "On a number line, what number is 7 units to the right of $-4$?",
-        "de": "Welche Zahl auf dem Zahlenstrahl liegt 7 Einheiten rechts von $-4$?",
-        "tr": "Bir sayı doğrusunda $-4$ sayısının tam 7 birim sağındaki sayı kaçtır?",
-        "es": "En una recta numérica, ¿qué número está 7 unidades a la derecha de $-4$?"
-      },
-      "answer": "3",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "units",
-          "text": {
-            "en": "units",
-            "de": "Einheiten",
-            "tr": "birim",
-            "es": "unidades"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_6_ns_c_6_c__g6",
       "concept": "ccss_6_ns_c_6_c",
       "text": {
@@ -200,59 +168,17 @@
       "review": "auto"
     },
     {
-      "id": "ccss_6_ns_c_6_c__g7",
+      "id": "ccss_6_ns_c_6_a__g1",
       "concept": "ccss_6_ns_c_6_c",
       "text": {
-        "en": "On a number line, what number is 9 units to the right of $-6$?",
-        "de": "Welche Zahl auf dem Zahlenstrahl liegt 9 Einheiten rechts von $-6$?",
-        "tr": "Bir sayı doğrusunda $-6$ sayısının tam 9 birim sağındaki sayı kaçtır?",
-        "es": "En una recta numérica, ¿qué número está 9 unidades a la derecha de $-6$?"
+        "en": "What is $-(-3/2)$?",
+        "de": "Was ist $-(-3/2)$?",
+        "tr": "$-(-3/2)$ nedir?",
+        "es": "¿Cuánto es $-(-3/2)$?"
       },
-      "answer": "3",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "units",
-          "text": {
-            "en": "units",
-            "de": "Einheiten",
-            "tr": "birim",
-            "es": "unidades"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_6_ns_c_6_c__g8",
-      "concept": "ccss_6_ns_c_6_c",
-      "text": {
-        "en": "A number line has 0 in the middle. Which number is 8 units to the left of 0?",
-        "de": "Ein Zahlenstrahl hat die 0 in der Mitte. Welche Zahl liegt 8 Einheiten links von 0?",
-        "tr": "Bir sayı doğrusunda ortada 0 bulunmaktadır. 0'ın tam 8 birim solundaki sayı hangisidir?",
-        "es": "Una recta numérica tiene el 0 en el medio. ¿Qué número está 8 unidades a la izquierda del 0?"
-      },
-      "answer": "-8",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "units",
-          "text": {
-            "en": "units",
-            "de": "Einheiten",
-            "tr": "birim",
-            "es": "unidades"
-          }
-        }
-      ],
+      "answer": "1.5",
+      "answer_type": "decimal",
+      "key_terms": [],
       "translation_status": {
         "en": "human",
         "de": "machine",

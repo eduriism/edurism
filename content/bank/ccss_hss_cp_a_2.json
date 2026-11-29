@@ -130,32 +130,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_hss_cp_a_2__g6",
-      "concept": "ccss_hss_cp_a_2",
-      "text": {
-        "en": "Events A and B are independent. $P(A)=2/10$ and $P(B)=5/10$. Find $P(A \\text{ and } B)$.",
-        "de": "Die Ereignisse A und B sind unabhängig. $P(A)=2/10$ und $P(B)=5/10$. Berechne $P(A \\text{ und } B)$."
-      },
-      "answer": "0.1",
-      "answer_type": "decimal",
-      "key_terms": [
-        {
-          "id": "independent",
-          "text": {
-            "en": "independent",
-            "de": "unabhängig"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_hss_cp_a_2__g7",
       "concept": "ccss_hss_cp_a_2",
       "text": {

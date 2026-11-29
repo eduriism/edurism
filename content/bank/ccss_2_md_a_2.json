@@ -136,38 +136,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_2_md_a_2__g5",
-      "concept": "ccss_2_md_a_2",
-      "text": {
-        "en": "A pencil is 20 cm long. A paper clip is 4 cm long. How many paper clips long is the pencil, if the clips are placed end to end without gaps?",
-        "de": "Ein Bleistift ist 20 cm lang. Eine Büroklammer ist 4 cm lang. Wie viele Büroklammern lang ist der Bleistift, wenn die Klammern ohne Lücken Ende an Ende gelegt werden?",
-        "tr": "Bir kalem 20 cm uzunluğundadır. Bir ataş 4 cm uzunluğundadır. Ataşlar aralarında boşluk olmadan uç uca yerleştirilirse, kalem kaç ataş uzunluğundadır?",
-        "es": "Un lápiz mide 20 cm de largo. Un clip mide 4 cm de largo. ¿Cuántos clips de largo mide el lápiz, si los clips se colocan uno tras otro sin espacios?"
-      },
-      "answer": "5",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "paper_clip",
-          "text": {
-            "en": "paper clip",
-            "de": "Büroklammer",
-            "tr": "ataş",
-            "es": "clip"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_2_md_a_2__g6",
       "concept": "ccss_2_md_a_2",
       "text": {
@@ -209,38 +177,6 @@
         "es": "Una cinta mide 4 unidades cuando se mide con una unidad que mide 7 cm de largo. ¿Cuántos centímetros mide la cinta?"
       },
       "answer": "28",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "ribbon",
-          "text": {
-            "en": "ribbon",
-            "de": "Band",
-            "tr": "şerit",
-            "es": "cinta"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_2_md_a_2__g8",
-      "concept": "ccss_2_md_a_2",
-      "text": {
-        "en": "A ribbon measures 8 units when measured with a unit that is 3 cm long. How long is the ribbon in centimetres?",
-        "de": "Ein Band misst 8 Einheiten, wenn man mit einer Einheit misst, die 3 cm lang ist. Wie lang ist das Band in Zentimetern?",
-        "tr": "Bir şerit, 3 cm uzunluğundaki bir birimle ölçüldüğünde 8 birim ölçülüyor. Şerit santimetre cinsinden kaç cm uzunluğundadır?",
-        "es": "Una cinta mide 8 unidades cuando se mide con una unidad que mide 3 cm de largo. ¿Cuántos centímetros mide la cinta?"
-      },
-      "answer": "24",
       "answer_type": "integer",
       "key_terms": [
         {

@@ -168,38 +168,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_hsa_rei_d_11__g6",
-      "concept": "ccss_hsa_rei_d_11",
-      "text": {
-        "en": "The graphs of $y = |x - 5|$ and $y = 4$ meet at two points. Find the larger x-coordinate of these points.",
-        "de": "Die Graphen von $y = |x - 5|$ und $y = 4$ schneiden sich in zwei Punkten. Bestimme die größere x-Koordinate dieser Punkte.",
-        "tr": "$y = |x - 5|$ ve $y = 4$ grafikleri iki noktada kesişiyor. Bu noktaların en büyük x-koordinatını bulun.",
-        "es": "Las gráficas de $y = |x - 5|$ y $y = 4$ se cortan en dos puntos. Halla la mayor coordenada x de estos puntos."
-      },
-      "answer": "9",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "x_coordinate",
-          "text": {
-            "en": "x-coordinate",
-            "de": "x-Koordinate",
-            "tr": "x-koordinatı",
-            "es": "coordenada x"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_hsa_rei_d_11__g7",
       "concept": "ccss_hsa_rei_d_11",
       "text": {
@@ -209,28 +177,6 @@
         "es": "Las gráficas de $y = x^2$ y $y = 2x + 3$ se cortan en un punto con $x > 0$. Halla la coordenada x de este punto."
       },
       "answer": "3",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_hsa_rei_d_11__g8",
-      "concept": "ccss_hsa_rei_d_11",
-      "text": {
-        "en": "The graphs of $y = x^2$ and $y = 2x + 8$ cross at a point with $x > 0$. Find the x-coordinate of this point.",
-        "de": "Die Graphen von $y = x^2$ und $y = 2x + 8$ schneiden sich in einem Punkt mit $x > 0$. Bestimme die x-Koordinate dieses Punktes.",
-        "tr": "$y = x^2$ ve $y = 2x + 8$ grafikleri, $x > 0$ olan bir noktada kesişiyor. Bu noktanın x-koordinatını bulun.",
-        "es": "Las gráficas de $y = x^2$ y $y = 2x + 8$ se cortan en un punto con $x > 0$. Halla la coordenada x de este punto."
-      },
-      "answer": "4",
       "answer_type": "integer",
       "key_terms": [],
       "translation_status": {

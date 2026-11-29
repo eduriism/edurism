@@ -49,38 +49,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_hsa_sse_b_4__g2",
-      "concept": "ccss_hsa_sse_b_4",
-      "text": {
-        "en": "A savings account gets 1 euros on the first day. Each day the amount paid is 3 times the amount of the day before. How many euros in total are paid over the first 5 days?",
-        "de": "Ein Sparkonto bekommt am ersten Tag 1 Euro. Jeden Tag ist der gezahlte Betrag 3-mal so groß wie der Betrag am Tag davor. Wie viele Euro werden insgesamt in den ersten 5 Tagen gezahlt?",
-        "tr": "Bir tasarruf hesabı ilk gün 1 euro alır. Her gün ödenen miktar, bir önceki günkü miktarın 3 katıdır. İlk 5 günde toplam kaç euro ödenir?",
-        "es": "Una cuenta de ahorros recibe 1 euro el primer día. Cada día la cantidad pagada es 3 veces la cantidad del día anterior. ¿Cuántos euros en total se pagan durante los primeros 5 días?"
-      },
-      "answer": "121",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "total",
-          "text": {
-            "en": "total",
-            "de": "insgesamt",
-            "tr": "toplam",
-            "es": "total"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_hsa_sse_b_4__g3",
       "concept": "ccss_hsa_sse_b_4",
       "text": {
@@ -250,47 +218,6 @@
         "tr": "machine",
         "es": "machine",
         "de": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_hsa_sse_b_4__g8",
-      "concept": "ccss_hsa_sse_b_4",
-      "text": {
-        "en": "Find the sum of the first 4 terms of the geometric series $2 + 2r + 2r^2 + \\cdots$ when $r = 2$. Write the answer as a whole number.",
-        "de": "Berechne die Summe der ersten 4 Glieder der geometrischen Reihe $2 + 2r + 2r^2 + \\cdots$ für $r = 2$. Gib die Antwort als ganze Zahl an.",
-        "tr": "Geometrik seri $2 + 2r + 2r^2 + \\cdots$ için ilk 4 terimin toplamını bulun. $r = 2$ olduğunda cevabı tam sayı olarak yazın.",
-        "es": "Calcula la suma de los primeros 4 términos de la serie geométrica $2 + 2r + 2r^2 + \\cdots$ cuando $r = 2$. Escribe la respuesta como un número entero."
-      },
-      "answer": "30",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "geometric_series",
-          "text": {
-            "en": "geometric series",
-            "de": "geometrischen Reihe",
-            "tr": "Geometrik seri",
-            "es": "serie geométrica"
-          }
-        },
-        {
-          "id": "terms",
-          "text": {
-            "en": "terms",
-            "de": "Glieder",
-            "tr": "terimin",
-            "es": "términos"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
       },
       "source_id": "edurism",
       "origin": "generated",

@@ -157,69 +157,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_4_nf_b_4_a__g6",
-      "concept": "ccss_4_nf_b_4_a",
-      "text": {
-        "en": "Write $\\frac{5}{4}$ as a whole number times a unit fraction. What is the whole number?",
-        "de": "Schreibe $\\frac{5}{4}$ als ganze Zahl mal Stammbruch. Wie lautet die ganze Zahl?",
-        "tr": "$\\frac{5}{4}$ kesrini bir tam sayı ile bir birim kesrin çarpımı olarak yazın. Tam sayı kaçtır?",
-        "es": "Escribe $\\frac{5}{4}$ como un número entero por una fracción unitaria. ¿Cuál es el número entero?"
-      },
-      "answer": "5",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "whole_number",
-          "text": {
-            "en": "whole number",
-            "de": "ganze Zahl",
-            "tr": "tam sayı",
-            "es": "número entero"
-          }
-        },
-        {
-          "id": "unit_fraction",
-          "text": {
-            "en": "unit fraction",
-            "de": "Stammbruch",
-            "tr": "birim kesir",
-            "es": "fracción unitaria"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_4_nf_b_4_a__g7",
-      "concept": "ccss_4_nf_b_4_a",
-      "text": {
-        "en": "Find $\\frac{9}{5}$ as $n \\times \\frac{1}{5}$. What is the value of $n$?",
-        "de": "Schreibe $\\frac{9}{5}$ als $n \\times \\frac{1}{5}$. Wie groß ist der Wert von $n$?",
-        "tr": "$\\frac{9}{5}$ kesrini $n \\times \\frac{1}{5}$ biçiminde yazın. $n$ değeri kaçtır?",
-        "es": "Halla $\\frac{9}{5}$ como $n \\times \\frac{1}{5}$. ¿Cuál es el valor de $n$?"
-      },
-      "answer": "9",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_4_nf_b_4_a__g8",
       "concept": "ccss_4_nf_b_4_a",
       "text": {

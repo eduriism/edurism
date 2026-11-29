@@ -172,47 +172,6 @@
       "review": "auto"
     },
     {
-      "id": "uni_probability_statistics__equally_likely_probability__g5",
-      "concept": "uni_probability_statistics__equally_likely_probability",
-      "text": {
-        "en": "A box contains 5 red and 2 blue marbles. Two marbles are drawn at random without replacement. What is the probability that both are red? Give the answer as a fraction.",
-        "de": "Eine Schachtel enthält 5 rote und 2 blaue Murmeln. Zwei Murmeln werden zufällig ohne Zurücklegen gezogen. Wie groß ist die Wahrscheinlichkeit, dass beide rot sind? Gib die Antwort als Bruch an.",
-        "tr": "Bir kutuda 5 kırmızı ve 2 mavi bilye var. Geri koymadan rastgele iki bilye çekiliyor. İkisinin de kırmızı olma olasılığı nedir? Cevabı kesir olarak veriniz.",
-        "es": "Una caja contiene 5 canicas rojas y 2 azules. Se sacan dos canicas al azar sin reemplazo. ¿Cuál es la probabilidad de que ambas sean rojas? Dé la respuesta como fracción."
-      },
-      "answer": "10/21",
-      "answer_type": "fraction",
-      "key_terms": [
-        {
-          "id": "without_replacement",
-          "text": {
-            "en": "without replacement",
-            "de": "ohne Zurücklegen",
-            "tr": "geri koymadan",
-            "es": "sin reemplazo"
-          }
-        },
-        {
-          "id": "marbles",
-          "text": {
-            "en": "marbles",
-            "de": "Murmeln",
-            "tr": "bilye",
-            "es": "canicas"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "uni_probability_statistics__equally_likely_probability__g6",
       "concept": "uni_probability_statistics__equally_likely_probability",
       "text": {

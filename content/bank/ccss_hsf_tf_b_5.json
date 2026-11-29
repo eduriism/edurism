@@ -136,38 +136,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_hsf_tf_b_5__g5",
-      "concept": "ccss_hsf_tf_b_5",
-      "text": {
-        "en": "A model of daylight hours is $D(t) = 12 + 3\\sin\\left(\\frac{2\\pi t}{365}\\right)$ hours. What is the amplitude of this model in hours?",
-        "de": "Ein Modell für die Tageslichtstunden ist $D(t) = 12 + 3\\sin\\left(\\frac{2\\pi t}{365}\\right)$ Stunden. Wie groß ist die Amplitude dieses Modells in Stunden?",
-        "tr": "Günlük gün ışığı saatlerinin bir modeli $D(t) = 12 + 3\\sin\\left(\\frac{2\\pi t}{365}\\right)$ saattir. Bu modelin genliği saat cinsinden nedir?",
-        "es": "Un modelo de horas de luz diurna es $D(t) = 12 + 3\\sin\\left(\\frac{2\\pi t}{365}\\right)$ horas. ¿Cuál es la amplitud de este modelo en horas?"
-      },
-      "answer": "3",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "amplitude",
-          "text": {
-            "en": "amplitude",
-            "de": "Amplitude",
-            "tr": "genliği",
-            "es": "amplitud"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_hsf_tf_b_5__g6",
       "concept": "ccss_hsf_tf_b_5",
       "text": {
@@ -209,47 +177,6 @@
         "es": "Un resorte sube y baja con un periodo de 4 segundos. ¿Cuál es su frecuencia en ciclos por segundo?"
       },
       "answer": "0.25",
-      "answer_type": "decimal",
-      "key_terms": [
-        {
-          "id": "period",
-          "text": {
-            "en": "period",
-            "de": "Periodendauer",
-            "tr": "periyot",
-            "es": "periodo"
-          }
-        },
-        {
-          "id": "frequency",
-          "text": {
-            "en": "frequency",
-            "de": "Frequenz",
-            "tr": "frekans",
-            "es": "frecuencia"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_hsf_tf_b_5__g8",
-      "concept": "ccss_hsf_tf_b_5",
-      "text": {
-        "en": "A spring moves up and down with a period of 5 seconds. What is its frequency in cycles per second?",
-        "de": "Eine Feder bewegt sich auf und ab mit einer Periodendauer von 5 Sekunden. Wie groß ist ihre Frequenz in Schwingungen pro Sekunde?",
-        "tr": "Bir yay 5 saniyelik periyotla yukarı aşağı hareket etmektedir. Saniyedeki devir sayısı cinsinden frekansı nedir?",
-        "es": "Un resorte sube y baja con un periodo de 5 segundos. ¿Cuál es su frecuencia en ciclos por segundo?"
-      },
-      "answer": "0.2",
       "answer_type": "decimal",
       "key_terms": [
         {

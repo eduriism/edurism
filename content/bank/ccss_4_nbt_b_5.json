@@ -148,78 +148,24 @@
       "review": "auto"
     },
     {
-      "id": "ccss_4_nbt_b_5__g6",
+      "id": "ccss_5_nbt_b_5__g2",
       "concept": "ccss_4_nbt_b_5",
       "text": {
-        "en": "A box holds 2400 pencils. How many pencils are in 4 boxes?",
-        "de": "Eine Kiste enthält 2400 Bleistifte. Wie viele Bleistifte sind in 4 Kisten?",
-        "tr": "Bir kutuda 2400 kalem vardır. 4 kutuda kaç kalem vardır?",
-        "es": "Una caja contiene 2400 lápices. ¿Cuántos lápices hay en 4 cajas?"
+        "en": "A shop sells one notebook for 38 euros. What is the cost of 26 notebooks in euros?",
+        "de": "Ein Laden verkauft ein Heft für 38 Euro. Was kosten 26 Hefte in Euro?",
+        "tr": "Bir dükkan bir defteri 38 euroya satıyor. 26 defterin maliyeti euro olarak nedir?",
+        "es": "Una tienda vende un cuaderno por 38 euros. ¿Cuál es el coste de 26 cuadernos en euros?"
       },
-      "answer": "9600",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_4_nbt_b_5__g7",
-      "concept": "ccss_4_nbt_b_5",
-      "text": {
-        "en": "A shop sells 2034 cartons of juice. Each carton holds 3 cups. How many cups of juice are there in total?",
-        "de": "Ein Laden verkauft 2034 Kartons Saft. Jeder Karton enthält 3 Becher. Wie viele Becher Saft gibt es insgesamt?",
-        "tr": "Bir dükkan 2034 karton meyve suyu satıyor. Her kartonda 3 bardak vardır. Toplamda kaç bardak meyve suyu vardır?",
-        "es": "Una tienda vende 2034 cartones de jugo. Cada cartón tiene 3 tazas. ¿Cuántas tazas de jugo hay en total?"
-      },
-      "answer": "6102",
+      "answer": "988",
       "answer_type": "integer",
       "key_terms": [
         {
-          "id": "carton",
+          "id": "cost",
           "text": {
-            "en": "carton",
-            "de": "Karton",
-            "tr": "karton",
-            "es": "cartón"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_4_nbt_b_5__g8",
-      "concept": "ccss_4_nbt_b_5",
-      "text": {
-        "en": "Find the product of 24 and 13.",
-        "de": "Finde das Produkt von 24 und 13.",
-        "tr": "24 ile 13'ün çarpımını bulun.",
-        "es": "Halla el producto de 24 y 13."
-      },
-      "answer": "312",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "product",
-          "text": {
-            "en": "product",
-            "de": "Produkt",
-            "tr": "çarpım",
-            "es": "producto"
+            "en": "cost",
+            "de": "kosten",
+            "tr": "maliyeti",
+            "es": "coste"
           }
         }
       ],

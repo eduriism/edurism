@@ -104,67 +104,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_4_oa_a_2__g4",
-      "concept": "ccss_4_oa_a_2",
-      "text": {
-        "en": "A ribbon is 8 cm long. A second ribbon is 5 times as long as the first. How long is the second ribbon in centimetres?",
-        "tr": "Bir şerit 8 cm uzunluğundadır. İkinci bir şerit birincinin 5 katı uzunluktadır. İkinci şeritin uzunluğu santimetre cinsinden kaçtır?",
-        "es": "Una cinta mide 8 cm de largo. Una segunda cinta es 5 veces más larga que la primera. ¿Cuántos centímetros mide la segunda cinta?"
-      },
-      "answer": "40",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "ribbon",
-          "text": {
-            "en": "ribbon",
-            "tr": "şerit",
-            "es": "cinta"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_4_oa_a_2__g5",
-      "concept": "ccss_4_oa_a_2",
-      "text": {
-        "en": "A box holds 12 pencils. A bigger box holds 4 times as many pencils. How many pencils does the bigger box hold?",
-        "de": "Eine Kiste enthält 12 Bleistifte. Eine größere Kiste enthält 4-mal so viele Bleistifte. Wie viele Bleistifte enthält die größere Kiste?",
-        "tr": "Bir kutuya 12 kalem sığar. Daha büyük bir kutuya bunun 4 katı kadar kalem sığar. Daha büyük kutu kaç kalem alır?",
-        "es": "Una caja contiene 12 lápices. Una caja más grande contiene 4 veces más lápices. ¿Cuántos lápices contiene la caja más grande?"
-      },
-      "answer": "48",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "pencils",
-          "text": {
-            "en": "pencils",
-            "de": "Bleistifte",
-            "tr": "kalem",
-            "es": "lápices"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_4_oa_a_2__g6",
       "concept": "ccss_4_oa_a_2",
       "text": {
@@ -229,27 +168,17 @@
       "review": "auto"
     },
     {
-      "id": "ccss_4_oa_a_2__g8",
+      "id": "ccss_4_oa_a_1__g1",
       "concept": "ccss_4_oa_a_2",
       "text": {
-        "en": "Ali has 4 marbles. Ben has 3 times as many marbles as Ali. How many marbles does Ben have?",
-        "de": "Ali hat 4 Murmeln. Ben hat 3-mal so viele Murmeln wie Ali. Wie viele Murmeln hat Ben?",
-        "tr": "Ali'nin 4 bilyesi var. Ben'in Ali'nin 3 katı kadar bilyesi var. Ben'in kaç bilyesi var?",
-        "es": "Ali tiene 4 canicas. Ben tiene 3 veces más canicas que Ali. ¿Cuántas canicas tiene Ben?"
+        "en": "A number is 5. Another number is 7 times as large as the first number. What is the other number?",
+        "de": "Eine Zahl ist 5. Eine andere Zahl ist 7-mal so groß wie die erste Zahl. Wie groß ist die andere Zahl?",
+        "tr": "Bir sayı 5. Başka bir sayı, ilk sayının 7 katı kadar büyük. Diğer sayı kaç?",
+        "es": "Un número es 5. Otro número es 7 veces más grande que el primer número. ¿Cuál es el otro número?"
       },
-      "answer": "12",
+      "answer": "35",
       "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "times_as_many",
-          "text": {
-            "en": "times as many",
-            "de": "mal so viele",
-            "tr": "katı kadar",
-            "es": "veces más"
-          }
-        }
-      ],
+      "key_terms": [],
       "translation_status": {
         "en": "human",
         "de": "machine",

@@ -81,38 +81,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_hsg_gmd_a_3__g3",
-      "concept": "ccss_hsg_gmd_a_3",
-      "text": {
-        "en": "A box is 6 cm long, 2 cm wide and 7 cm high. What is its volume in cubic centimetres?",
-        "de": "Eine Kiste ist 6 cm lang, 2 cm breit und 7 cm hoch. Wie groß ist ihr Volumen in Kubikzentimetern?",
-        "tr": "Bir kutunun uzunluğu 6 cm, genişliği 2 cm ve yüksekliği 7 cm'dir. Hacmi kaç santimetreküptür?",
-        "es": "Una caja mide 6 cm de largo, 2 cm de ancho y 7 cm de alto. ¿Cuál es su volumen en centímetros cúbicos?"
-      },
-      "answer": "84",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "volume",
-          "text": {
-            "en": "volume",
-            "de": "Volumen",
-            "tr": "hacmi",
-            "es": "volumen"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_hsg_gmd_a_3__g4",
       "concept": "ccss_hsg_gmd_a_3",
       "text": {
@@ -263,47 +231,6 @@
             "de": "Radius",
             "tr": "yarıçapı",
             "es": "radio"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_hsg_gmd_a_3__g8",
-      "concept": "ccss_hsg_gmd_a_3",
-      "text": {
-        "en": "A square pyramid has a base of side 6 cm and height 5 cm. What is its volume in cubic centimetres?",
-        "de": "Eine quadratische Pyramide hat eine Grundfläche mit der Seitenlänge 6 cm und eine Höhe von 5 cm. Wie groß ist ihr Volumen in Kubikzentimetern?",
-        "tr": "Kare tabanlı bir piramidin taban kenarı 6 cm ve yüksekliği 5 cm'dir. Hacmi kaç santimetreküptür?",
-        "es": "Una pirámide cuadrada tiene una base de lado 6 cm y una altura de 5 cm. ¿Cuál es su volumen en centímetros cúbicos?"
-      },
-      "answer": "60",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "pyramid",
-          "text": {
-            "en": "pyramid",
-            "de": "Pyramide",
-            "tr": "piramidin",
-            "es": "pirámide"
-          }
-        },
-        {
-          "id": "base",
-          "text": {
-            "en": "base",
-            "de": "Grundfläche",
-            "tr": "taban",
-            "es": "base"
           }
         }
       ],

@@ -198,38 +198,6 @@
       "source_id": "edurism",
       "origin": "generated",
       "review": "auto"
-    },
-    {
-      "id": "ccss_hsa_apr_c_4__g7",
-      "concept": "ccss_hsa_apr_c_4",
-      "text": {
-        "en": "Find $(5 + 3)^{2} + (5 - 3)^{2}$ without multiplying out the brackets.",
-        "de": "Berechne $(5 + 3)^{2} + (5 - 3)^{2}$ ohne die Klammern auszumultiplizieren.",
-        "tr": "$(5 + 3)^{2} + (5 - 3)^{2}$ ifadesini parantezleri açmadan bulun.",
-        "es": "Calcula $(5 + 3)^{2} + (5 - 3)^{2}$ sin desarrollar los paréntesis."
-      },
-      "answer": "68",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "brackets",
-          "text": {
-            "en": "brackets",
-            "de": "Klammern",
-            "tr": "parantez",
-            "es": "paréntesis"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
     }
   ]
 }

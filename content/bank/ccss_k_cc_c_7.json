@@ -182,55 +182,6 @@
       "source_id": "edurism",
       "origin": "generated",
       "review": "auto"
-    },
-    {
-      "id": "ccss_k_cc_c_7__g7",
-      "concept": "ccss_k_cc_c_7",
-      "text": {
-        "en": "Find the bigger number: 6 or 8.",
-        "de": "Finde die größere Zahl: 6 oder 8.",
-        "es": "Encuentra el número más grande: 6 u 8."
-      },
-      "answer": "8",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_k_cc_c_7__g8",
-      "concept": "ccss_k_cc_c_7",
-      "text": {
-        "en": "Which number is greater: 7 or 4?",
-        "de": "Welche Zahl ist größer: 7 oder 4?",
-        "es": "¿Cuál número es mayor: 7 o 4?"
-      },
-      "answer": "7",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "greater",
-          "text": {
-            "en": "greater",
-            "de": "größer",
-            "es": "mayor"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
     }
   ]
 }

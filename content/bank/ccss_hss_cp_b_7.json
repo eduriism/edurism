@@ -136,38 +136,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_hss_cp_b_7__g5",
-      "concept": "ccss_hss_cp_b_7",
-      "text": {
-        "en": "A class has 30 students. 18 of them play a sport, 15 of them play an instrument, and 8 of them do both. How many students play a sport or an instrument?",
-        "de": "Eine Klasse hat 30 Schüler. 18 von ihnen spielen einen Sport, 15 spielen ein Instrument, und 8 von ihnen machen beides. Wie viele Schüler spielen einen Sport oder ein Instrument?",
-        "tr": "Bir sınıfta 30 öğrenci var. Bunların 18'i bir spor yapıyor, 15'i bir enstrüman çalıyor ve 8'i ikisini birden yapıyor. Bir spor veya bir enstrüman çalan kaç öğrenci vardır?",
-        "es": "Una clase tiene 30 estudiantes. 18 de ellos practican un deporte, 15 de ellos tocan un instrumento y 8 de ellos hacen ambas cosas. ¿Cuántos estudiantes practican un deporte o tocan un instrumento?"
-      },
-      "answer": "25",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "instrument",
-          "text": {
-            "en": "instrument",
-            "de": "Instrument",
-            "tr": "enstrüman",
-            "es": "instrumento"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_hss_cp_b_7__g6",
       "concept": "ccss_hss_cp_b_7",
       "text": {
@@ -209,38 +177,6 @@
         "es": "La probabilidad de que un estudiante le guste la música es 0,6. La probabilidad de que le guste el arte es 0,5. La probabilidad de que le guste ambas cosas es 0,2. ¿Cuál es la probabilidad de que al estudiante le guste la música o el arte?"
       },
       "answer": "0.9",
-      "answer_type": "decimal",
-      "key_terms": [
-        {
-          "id": "probability",
-          "text": {
-            "en": "probability",
-            "de": "Wahrscheinlichkeit",
-            "tr": "olasılık",
-            "es": "probabilidad"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_hss_cp_b_7__g8",
-      "concept": "ccss_hss_cp_b_7",
-      "text": {
-        "en": "The probability that a student likes music is 3/5. The probability that the student likes art is 1/2. The probability that the student likes both is 1/4. What is the probability that the student likes music or art?",
-        "de": "Die Wahrscheinlichkeit, dass ein Schüler Musik mag, beträgt 3/5. Die Wahrscheinlichkeit, dass der Schüler Kunst mag, beträgt 1/2. Die Wahrscheinlichkeit, dass der Schüler beides mag, beträgt 1/4. Wie groß ist die Wahrscheinlichkeit, dass der Schüler Musik oder Kunst mag?",
-        "tr": "Bir öğrencinin müziği sevme olasılığı 3/5'tir. Öğrencinin sanatı sevme olasılığı 1/2'dir. Öğrencinin ikisini birden sevme olasılığı 1/4'tür. Öğrencinin müziği veya sanatı sevme olasılığı nedir?",
-        "es": "La probabilidad de que a un estudiante le guste la música es 3/5. La probabilidad de que le guste el arte es 1/2. La probabilidad de que le gusten ambas cosas es 1/4. ¿Cuál es la probabilidad de que al estudiante le guste la música o el arte?"
-      },
-      "answer": "0.85",
       "answer_type": "decimal",
       "key_terms": [
         {

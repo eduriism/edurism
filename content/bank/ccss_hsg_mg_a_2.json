@@ -104,38 +104,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_hsg_mg_a_2__g4",
-      "concept": "ccss_hsg_mg_a_2",
-      "text": {
-        "en": "A garden plot has an area of 12 square metres and holds 7 plants. What is the number of plants per square metre? Give the answer as a fraction.",
-        "de": "Ein Gartenbeet hat eine Fläche von 12 Quadratmetern und enthält 7 Pflanzen. Wie viele Pflanzen gibt es pro Quadratmeter? Gib die Antwort als Bruch an.",
-        "tr": "Bir bahçe parselinin alanı 12 metrekare olup 7 bitki barındırıyor. Metrekare başına düşen bitki sayısı nedir? Cevabı kesir olarak veriniz.",
-        "es": "Una parcela de jardín tiene un área de 12 metros cuadrados y tiene 7 plantas. ¿Cuál es el número de plantas por metro cuadrado? Da la respuesta como una fracción."
-      },
-      "answer": "7/12",
-      "answer_type": "fraction",
-      "key_terms": [
-        {
-          "id": "square_metre",
-          "text": {
-            "en": "square metres",
-            "de": "Quadratmetern",
-            "tr": "metrekare",
-            "es": "metros cuadrados"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_hsg_mg_a_2__g5",
       "concept": "ccss_hsg_mg_a_2",
       "text": {
@@ -227,38 +195,6 @@
             "de": "Liter",
             "tr": "litre",
             "es": "litros"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_hsg_mg_a_2__g8",
-      "concept": "ccss_hsg_mg_a_2",
-      "text": {
-        "en": "A storage box has a volume of 40 cubic feet and holds 1000 BTUs of heat energy. How many BTUs are there per cubic foot?",
-        "de": "Eine Lagerbox hat ein Volumen von 40 Kubikfuß und enthält 1000 BTUs an Wärmeenergie. Wie viele BTUs gibt es pro Kubikfuß?",
-        "tr": "Bir depolama kutusunun hacmi 40 fit küp olup 1000 BTU ısı enerjisi tutuyor. Fit küp başına düşen BTU sayısı nedir?",
-        "es": "Una caja de almacenamiento tiene un volumen de 40 pies cúbicos y contiene 1000 BTU de energía calorífica. ¿Cuántos BTU hay por pie cúbico?"
-      },
-      "answer": "25",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "cubic_foot",
-          "text": {
-            "en": "cubic feet",
-            "de": "Kubikfuß",
-            "tr": "fit küp",
-            "es": "pies cúbicos"
           }
         }
       ],

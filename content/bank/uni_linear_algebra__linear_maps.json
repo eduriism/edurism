@@ -81,47 +81,6 @@
       "review": "auto"
     },
     {
-      "id": "uni_linear_algebra__linear_maps__g3",
-      "concept": "uni_linear_algebra__linear_maps",
-      "text": {
-        "en": "Let $T:\\mathbb{R}^2\\to\\mathbb{R}^2$ be given by $T(x,y)=(4x- y,\\ 0x+2y)$. What is the value of the entry in row 2, column 1 of the matrix of $T$?",
-        "de": "Sei $T:\\mathbb{R}^2\\to\\mathbb{R}^2$ gegeben durch $T(x,y)=(4x- y,\\ 0x+2y)$. Was ist der Wert des Eintrags in Zeile 2, Spalte 1 der Matrix von $T$?",
-        "tr": "$T:\\mathbb{R}^2\\to\\mathbb{R}^2$, $T(x,y)=(4x- y,\\ 0x+2y)$ ile verilen doğrusal dönüşüm olsun. $T$ dönüşümünün matrisinde 2. satır, 1. sütundaki elemanın değeri nedir?",
-        "es": "Sea $T:\\mathbb{R}^2\\to\\mathbb{R}^2$ dada por $T(x,y)=(4x- y,\\ 0x+2y)$. ¿Cuál es el valor del elemento de la fila 2, columna 1 de la matriz de $T$?"
-      },
-      "answer": "0",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "entry",
-          "text": {
-            "en": "entry",
-            "de": "Eintrag",
-            "tr": "eleman",
-            "es": "elemento"
-          }
-        },
-        {
-          "id": "matrix",
-          "text": {
-            "en": "matrix",
-            "de": "Matrix",
-            "tr": "matris",
-            "es": "matriz"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "uni_linear_algebra__linear_maps__g4",
       "concept": "uni_linear_algebra__linear_maps",
       "text": {
@@ -204,47 +163,6 @@
             "de": "Nullität",
             "tr": "boşluk",
             "es": "nulidad"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "uni_linear_algebra__linear_maps__g7",
-      "concept": "uni_linear_algebra__linear_maps",
-      "text": {
-        "en": "Let $T:\\mathbb{R}^2\\to\\mathbb{R}^2$ be given by $T(x,y)=(4x- y,\\ 0x+2y)$. What is the entry in row 1, column 2 of the matrix of $T$ with respect to the standard basis?",
-        "de": "Sei $T:\\mathbb{R}^2\\to\\mathbb{R}^2$ gegeben durch $T(x,y)=(4x- y,\\ 0x+2y)$. Was ist der Eintrag in Zeile 1, Spalte 2 der Matrix von $T$ bezüglich der Standardbasis?",
-        "tr": "$T:\\mathbb{R}^2\\to\\mathbb{R}^2$, $T(x,y)=(4x- y,\\ 0x+2y)$ ile verilen doğrusal dönüşüm olsun. Standart taban ile $T$ dönüşümünün matrisinde 1. satır, 2. sütundaki elemanın değeri nedir?",
-        "es": "Sea $T:\\mathbb{R}^2\\to\\mathbb{R}^2$ dada por $T(x,y)=(4x- y,\\ 0x+2y)$. ¿Cuál es el elemento de la fila 1, columna 2 de la matriz de $T$ respecto de la base canónica?"
-      },
-      "answer": "-1",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "standard_basis",
-          "text": {
-            "en": "standard basis",
-            "de": "Standardbasis",
-            "tr": "standart taban",
-            "es": "base canónica"
-          }
-        },
-        {
-          "id": "matrix",
-          "text": {
-            "en": "matrix",
-            "de": "Matrix",
-            "tr": "matris",
-            "es": "matriz"
           }
         }
       ],

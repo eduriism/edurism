@@ -178,60 +178,6 @@
       "source_id": "edurism",
       "origin": "generated",
       "review": "auto"
-    },
-    {
-      "id": "ccss_5_nf_b_4__g7",
-      "concept": "ccss_5_nf_b_4",
-      "text": {
-        "en": "Lena walks 2/5 of a kilometre each day. How far does she walk in 3 days?",
-        "de": "Lena geht jeden Tag 2/5 Kilometer. Wie weit geht sie in 3 Tagen?",
-        "tr": "Lena her gün 2/5 kilometre yürür. 3 günde ne kadar yol yürür?",
-        "es": "Lena camina 2/5 de kilómetro cada día. ¿Cuánto camina en 3 días?"
-      },
-      "answer": "1.2",
-      "answer_type": "decimal",
-      "key_terms": [
-        {
-          "id": "kilometre",
-          "text": {
-            "en": "kilometre",
-            "de": "Kilometer",
-            "tr": "kilometre",
-            "es": "kilómetro"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_5_nf_b_4__g8",
-      "concept": "ccss_5_nf_b_4",
-      "text": {
-        "en": "What is $\\frac{3}{4} \\times 8$?",
-        "de": "Was ist $\\frac{3}{4} \\times 8$?",
-        "tr": "$\\frac{3}{4} \\times 8$ kaçtır?",
-        "es": "¿Cuánto es $\\frac{3}{4} \\times 8$?"
-      },
-      "answer": "6",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
     }
   ]
 }

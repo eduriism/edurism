@@ -72,38 +72,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_hsa_rei_b_4_b__g3",
-      "concept": "ccss_hsa_rei_b_4_b",
-      "text": {
-        "en": "Find the larger solution of $x^2 - 8x + 15 = 0$.",
-        "de": "Finde die größere Lösung von $x^2 - 8x + 15 = 0$.",
-        "tr": "$x^2 - 8x + 15 = 0$ denkleminin büyük çözümünü bulun.",
-        "es": "Encuentra la solución mayor de $x^2 - 8x + 15 = 0$."
-      },
-      "answer": "5",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "larger_solution",
-          "text": {
-            "en": "larger solution",
-            "de": "größere Lösung",
-            "tr": "büyük çözümünü",
-            "es": "solución mayor"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_hsa_rei_b_4_b__g4",
       "concept": "ccss_hsa_rei_b_4_b",
       "text": {
@@ -122,38 +90,6 @@
             "de": "quadratisches Ergänzen",
             "tr": "tam kare tamamlama",
             "es": "completando el cuadrado"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_hsa_rei_b_4_b__g5",
-      "concept": "ccss_hsa_rei_b_4_b",
-      "text": {
-        "en": "Find the positive solution of $x^2 = 49$.",
-        "de": "Finde die positive Lösung von $x^2 = 49$.",
-        "tr": "$x^2 = 49$ denkleminin pozitif çözümünü bulun.",
-        "es": "Encuentra la solución positiva de $x^2 = 49$."
-      },
-      "answer": "7",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "positive_solution",
-          "text": {
-            "en": "positive solution",
-            "de": "positive Lösung",
-            "tr": "pozitif çözümünü",
-            "es": "solución positiva"
           }
         }
       ],
@@ -222,27 +158,17 @@
       "review": "auto"
     },
     {
-      "id": "ccss_hsa_rei_b_4_b__g8",
+      "id": "ccss_hsa_rei_b_4_a__g1",
       "concept": "ccss_hsa_rei_b_4_b",
       "text": {
-        "en": "Find the solution of $({x} + 2)^2 = 36$ that is greater than zero.",
-        "de": "Finde die Lösung von $({x} + 2)^2 = 36$, die größer als null ist.",
-        "tr": "$({x} + 2)^2 = 36$ denkleminin sıfırdan büyük olan çözümünü bulun.",
-        "es": "Encuentra la solución de $({x} + 2)^2 = 36$ que es mayor que cero."
+        "en": "Solve $2x^2 + 8x - 10 = 0$ by first dividing by 2 and completing the square. Find the positive solution.",
+        "de": "Löse $2x^2 + 8x - 10 = 0$, indem du zuerst durch 2 teilst und quadratisch ergänzt. Finde die positive Lösung.",
+        "tr": "$2x^2 + 8x - 10 = 0$ denklemini önce 2'ye bölerek ve kareyi tamamlayarak çözün. Pozitif çözümü bulun.",
+        "es": "Resuelve $2x^2 + 8x - 10 = 0$ primero dividiendo entre 2 y completando el cuadrado. Halla la solución positiva."
       },
-      "answer": "4",
+      "answer": "1",
       "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "greater_than_zero",
-          "text": {
-            "en": "greater than zero",
-            "de": "größer als null",
-            "tr": "sıfırdan büyük",
-            "es": "mayor que cero"
-          }
-        }
-      ],
+      "key_terms": [],
       "translation_status": {
         "en": "human",
         "de": "machine",

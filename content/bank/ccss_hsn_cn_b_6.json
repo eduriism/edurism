@@ -243,38 +243,6 @@
       "source_id": "edurism",
       "origin": "generated",
       "review": "auto"
-    },
-    {
-      "id": "ccss_hsn_cn_b_6__g8",
-      "concept": "ccss_hsn_cn_b_6",
-      "text": {
-        "en": "Find the distance between the complex numbers $-6$ and $8i$ in the complex plane. Give the answer as a whole number or decimal.",
-        "de": "Bestimme den Abstand zwischen den komplexen Zahlen $-6$ und $8i$ in der komplexen Zahlenebene. Gib die Antwort als ganze Zahl oder Dezimalzahl an.",
-        "tr": "Karmaşık düzlemde $-6$ ve $8i$ karmaşık sayıları arasındaki uzaklığı bulun. Cevabı tam sayı veya ondalık sayı olarak verin.",
-        "es": "Halla la distancia entre los números complejos $-6$ y $8i$ en el plano complejo. Da la respuesta como número entero o decimal."
-      },
-      "answer": "10",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "distance",
-          "text": {
-            "en": "distance",
-            "de": "Abstand",
-            "tr": "uzaklık",
-            "es": "distancia"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
     }
   ]
 }

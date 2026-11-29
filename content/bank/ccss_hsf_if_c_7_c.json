@@ -11,10 +11,10 @@
       "id": "ccss_hsf_if_c_7_c__g1",
       "concept": "ccss_hsf_if_c_7_c",
       "text": {
-        "en": "What is the degree of the polynomial $f(x) = (2x^{{2}} + 3)(x - 1)(x + 4)$?",
-        "de": "Was ist der Grad des Polynoms $f(x) = (2x^{{2}} + 3)(x - 1)(x + 4)$?",
-        "tr": "$f(x) = (2x^{{2}} + 3)(x - 1)(x + 4)$ polinomunun derecesi nedir?",
-        "es": "¿Cuál es el grado del polinomio $f(x) = (2x^{{2}} + 3)(x - 1)(x + 4)$?"
+        "en": "What is the degree of the polynomial $f(x) = (2x^{2} + 3)(x - 1)(x + 4)$?",
+        "de": "Was ist der Grad des Polynoms $f(x) = (2x^{2} + 3)(x - 1)(x + 4)$?",
+        "tr": "$f(x) = (2x^{2} + 3)(x - 1)(x + 4)$ polinomunun derecesi nedir?",
+        "es": "¿Cuál es el grado del polinomio $f(x) = (2x^{2} + 3)(x - 1)(x + 4)$?"
       },
       "answer": "4",
       "answer_type": "integer",
@@ -104,77 +104,13 @@
       "review": "auto"
     },
     {
-      "id": "ccss_hsf_if_c_7_c__g4",
-      "concept": "ccss_hsf_if_c_7_c",
-      "text": {
-        "en": "What is the degree of the polynomial $f(x) = (3x^{{2}} + 3)(x - 1)(x + 4)$?",
-        "de": "Was ist der Grad des Polynoms $f(x) = (3x^{{2}} + 3)(x - 1)(x + 4)$?",
-        "tr": "$f(x) = (3x^{{2}} + 3)(x - 1)(x + 4)$ polinomunun derecesi nedir?",
-        "es": "¿Cuál es el grado del polinomio $f(x) = (3x^{{2}} + 3)(x - 1)(x + 4)$?"
-      },
-      "answer": "4",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "degree",
-          "text": {
-            "en": "degree",
-            "de": "Grad",
-            "tr": "derecesi",
-            "es": "grado"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_hsf_if_c_7_c__g5",
-      "concept": "ccss_hsf_if_c_7_c",
-      "text": {
-        "en": "The polynomial $f(x) = -2(x - 1)^{{2}}(x + 3)$ has leading coefficient $-2$. As $x$ becomes very large and positive, does $f(x)$ go up or down? Answer 1 for up and -1 for down.",
-        "de": "Das Polynom $f(x) = -2(x - 1)^{{2}}(x + 3)$ hat den Leitkoeffizienten $-2$. Geht $f(x)$ nach oben oder nach unten, wenn $x$ sehr groß und positiv wird? Antworte 1 für nach oben und -1 für nach unten.",
-        "tr": "$f(x) = -2(x - 1)^{{2}}(x + 3)$ polinomunun baş katsayısı $-2$'dir. $x$ çok büyük ve pozitif olduğunda $f(x)$ yukarı mı aşağı mı gider? Yukarı için 1, aşağı için -1 ile cevap verin.",
-        "es": "El polinomio $f(x) = -2(x - 1)^{{2}}(x + 3)$ tiene coeficiente principal $-2$. Cuando $x$ se vuelve muy grande y positivo, ¿$f(x)$ sube o baja? Responde 1 para sube y -1 para baja."
-      },
-      "answer": "-1",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "leading_coefficient",
-          "text": {
-            "en": "leading coefficient",
-            "de": "Leitkoeffizienten",
-            "tr": "baş katsayısı",
-            "es": "coeficiente principal"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_hsf_if_c_7_c__g6",
       "concept": "ccss_hsf_if_c_7_c",
       "text": {
-        "en": "The polynomial $f(x) = x^{{3}} - 4x$ has zeros at $x = 0$ and two other values. What is the positive zero of $f$?",
-        "de": "Das Polynom $f(x) = x^{{3}} - 4x$ hat Nullstellen bei $x = 0$ und zwei weiteren Werten. Was ist die positive Nullstelle von $f$?",
-        "tr": "$f(x) = x^{{3}} - 4x$ polinomunun $x = 0$ ve iki başka değerde sıfırları vardır. $f$ fonksiyonunun pozitif sıfırı nedir?",
-        "es": "El polinomio $f(x) = x^{{3}} - 4x$ tiene ceros en $x = 0$ y otros dos valores. ¿Cuál es el cero positivo de $f$?"
+        "en": "The polynomial $f(x) = x^{3} - 4x$ has zeros at $x = 0$ and two other values. What is the positive zero of $f$?",
+        "de": "Das Polynom $f(x) = x^{3} - 4x$ hat Nullstellen bei $x = 0$ und zwei weiteren Werten. Was ist die positive Nullstelle von $f$?",
+        "tr": "$f(x) = x^{3} - 4x$ polinomunun $x = 0$ ve iki başka değerde sıfırları vardır. $f$ fonksiyonunun pozitif sıfırı nedir?",
+        "es": "El polinomio $f(x) = x^{3} - 4x$ tiene ceros en $x = 0$ y otros dos valores. ¿Cuál es el cero positivo de $f$?"
       },
       "answer": "2",
       "answer_type": "integer",
@@ -203,10 +139,10 @@
       "id": "ccss_hsf_if_c_7_c__g7",
       "concept": "ccss_hsf_if_c_7_c",
       "text": {
-        "en": "For the polynomial $f(x) = -3x^{{4}} + 2x^{{3}} - 5$, what is the value of $f(0)$?",
-        "de": "Für das Polynom $f(x) = -3x^{{4}} + 2x^{{3}} - 5$: Was ist der Wert von $f(0)$?",
-        "tr": "$f(x) = -3x^{{4}} + 2x^{{3}} - 5$ polinomu için $f(0)$ değeri nedir?",
-        "es": "Para el polinomio $f(x) = -3x^{{4}} + 2x^{{3}} - 5$, ¿cuál es el valor de $f(0)$?"
+        "en": "For the polynomial $f(x) = -3x^{4} + 2x^{3} - 5$, what is the value of $f(0)$?",
+        "de": "Für das Polynom $f(x) = -3x^{4} + 2x^{3} - 5$: Was ist der Wert von $f(0)$?",
+        "tr": "$f(x) = -3x^{4} + 2x^{3} - 5$ polinomu için $f(0)$ değeri nedir?",
+        "es": "Para el polinomio $f(x) = -3x^{4} + 2x^{3} - 5$, ¿cuál es el valor de $f(0)$?"
       },
       "answer": "-5",
       "answer_type": "integer",
@@ -225,10 +161,10 @@
       "id": "ccss_hsf_if_c_7_c__g8",
       "concept": "ccss_hsf_if_c_7_c",
       "text": {
-        "en": "The polynomial $f(x) = x^{{3}} - x$ has zeros at $x = 0$ and two other values. What is the positive zero of $f$?",
-        "de": "Das Polynom $f(x) = x^{{3}} - x$ hat Nullstellen bei $x = 0$ und zwei weiteren Werten. Was ist die positive Nullstelle von $f$?",
-        "tr": "$f(x) = x^{{3}} - x$ polinomunun $x = 0$ ve iki başka değerde sıfırları vardır. $f$ fonksiyonunun pozitif sıfırı nedir?",
-        "es": "El polinomio $f(x) = x^{{3}} - x$ tiene ceros en $x = 0$ y otros dos valores. ¿Cuál es el cero positivo de $f$?"
+        "en": "The polynomial $f(x) = x^{3} - x$ has zeros at $x = 0$ and two other values. What is the positive zero of $f$?",
+        "de": "Das Polynom $f(x) = x^{3} - x$ hat Nullstellen bei $x = 0$ und zwei weiteren Werten. Was ist die positive Nullstelle von $f$?",
+        "tr": "$f(x) = x^{3} - x$ polinomunun $x = 0$ ve iki başka değerde sıfırları vardır. $f$ fonksiyonunun pozitif sıfırı nedir?",
+        "es": "El polinomio $f(x) = x^{3} - x$ tiene ceros en $x = 0$ y otros dos valores. ¿Cuál es el cero positivo de $f$?"
       },
       "answer": "1",
       "answer_type": "integer",

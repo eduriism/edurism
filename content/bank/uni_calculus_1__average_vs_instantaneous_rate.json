@@ -178,38 +178,6 @@
       "source_id": "edurism",
       "origin": "generated",
       "review": "auto"
-    },
-    {
-      "id": "uni_calculus_1__average_vs_instantaneous_rate__g8",
-      "concept": "uni_calculus_1__average_vs_instantaneous_rate",
-      "text": {
-        "en": "A tank holds $V(t) = t^3$ litres after $t$ minutes. Find the average rate of change of $V$ over the interval from $t = 1$ to $t = 2$, in litres per minute.",
-        "de": "Ein Tank enthält nach $t$ Minuten $V(t) = t^3$ Liter. Bestimme die mittlere Änderungsrate von $V$ im Intervall von $t = 1$ bis $t = 2$ in Liter pro Minute.",
-        "tr": "Bir tank $t$ dakikadan sonra $V(t) = t^3$ litre su tutar. $t = 1$ ile $t = 2$ arasındaki aralıkta $V$'nin ortalama değişim oranını litre/dakika cinsinden bulun.",
-        "es": "Un depósito contiene $V(t) = t^3$ litros después de $t$ minutos. Halla la tasa media de cambio de $V$ en el intervalo desde $t = 1$ hasta $t = 2$, en litros por minuto."
-      },
-      "answer": "7",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "litres",
-          "text": {
-            "en": "litres",
-            "de": "Liter",
-            "tr": "litre",
-            "es": "litros"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
     }
   ]
 }

@@ -194,38 +194,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_4_nbt_a_2__g6",
-      "concept": "ccss_4_nbt_a_2",
-      "text": {
-        "en": "A shop sold 4 boxes of 1000 pencils and 7 boxes of 100 pencils. How many pencils were sold in total?",
-        "de": "Ein Geschäft hat 4 Kisten mit je 1000 Bleistiften und 7 Kisten mit je 100 Bleistiften verkauft. Wie viele Bleistifte wurden insgesamt verkauft?",
-        "tr": "Bir mağaza 4 kutu 1000 kalem ve 7 kutu 100 kalem sattı. Toplam kaç kalem satıldı?",
-        "es": "Una tienda vendió 4 cajas de 1000 lápices y 7 cajas de 100 lápices. ¿Cuántos lápices se vendieron en total?"
-      },
-      "answer": "4700",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "pencils",
-          "text": {
-            "en": "pencils",
-            "de": "Bleistifte",
-            "tr": "kalem",
-            "es": "lápices"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_4_nbt_a_2__g7",
       "concept": "ccss_4_nbt_a_2",
       "text": {
@@ -240,28 +208,6 @@
         "en": "human",
         "de": "machine",
         "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_4_nbt_a_2__g8",
-      "concept": "ccss_4_nbt_a_2",
-      "text": {
-        "en": "Which number is greater: 4826 or 4682? Give the greater number.",
-        "de": "Welche Zahl ist größer: 4826 oder 4682? Gib die größere Zahl an.",
-        "es": "¿Qué número es mayor: 4826 o 4682? Indica el número mayor.",
-        "tr": "4826 ile 4682 sayılarından hangisi daha büyük? Daha büyük sayıyı yazın."
-      },
-      "answer": "4826",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "es": "machine",
-        "tr": "machine"
       },
       "source_id": "edurism",
       "origin": "generated",

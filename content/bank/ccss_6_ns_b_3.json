@@ -158,60 +158,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_6_ns_b_3__g6",
-      "concept": "ccss_6_ns_b_3",
-      "text": {
-        "en": "What is 86.4 divided by 2.4?",
-        "de": "Was ist 86,4 geteilt durch 2,4?",
-        "tr": "86,4 sayısını 2,4'e bölün. Sonuç nedir?",
-        "es": "¿Cuánto es 86,4 dividido entre 2,4?"
-      },
-      "answer": "36",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_6_ns_b_3__g7",
-      "concept": "ccss_6_ns_b_3",
-      "text": {
-        "en": "A jug holds 7.36 litres of water. Ben pours out 2.85 litres. How many litres are left?",
-        "de": "Ein Krug enthält 7,36 Liter Wasser. Ben gießt 2,85 Liter aus. Wie viele Liter sind noch übrig?",
-        "tr": "Bir sürahi 7,36 litre su alabiliyor. Ben 2,85 litre su döküyor. Geriye kaç litre kalır?",
-        "es": "Una jarra contiene 7,36 litros de agua. Ben vierte 2,85 litros. ¿Cuántos litros quedan?"
-      },
-      "answer": "4.51",
-      "answer_type": "decimal",
-      "key_terms": [
-        {
-          "id": "litre",
-          "text": {
-            "en": "litres",
-            "de": "Liter",
-            "tr": "litre",
-            "es": "litros"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_6_ns_b_3__g8",
       "concept": "ccss_6_ns_b_3",
       "text": {

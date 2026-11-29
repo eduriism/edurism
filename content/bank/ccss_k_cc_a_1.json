@@ -138,50 +138,6 @@
       "source_id": "edurism",
       "origin": "generated",
       "review": "auto"
-    },
-    {
-      "id": "ccss_k_cc_a_1__g7",
-      "concept": "ccss_k_cc_a_1",
-      "text": {
-        "en": "Ali writes the number 86. Then he writes the numbers that come next, one at a time, up to the number 95. What is the last number he writes?",
-        "de": "Ali schreibt die Zahl 86. Dann schreibt er die nächsten Zahlen, eine nach der anderen, bis zur Zahl 95. Welche Zahl schreibt er zuletzt?",
-        "tr": "Ali 86 sayısını yazar. Sonra bir seferde bir tane olmak üzere, 95 sayısına kadar gelen sayıları yazar. Yazdığı son sayı hangisidir?",
-        "es": "Ali escribe el número 86. Después escribe los números que vienen a continuación, uno a la vez, hasta el número 95. ¿Cuál es el último número que escribe?"
-      },
-      "answer": "95",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_k_cc_a_1__g8",
-      "concept": "ccss_k_cc_a_1",
-      "text": {
-        "en": "A box holds 10 pencils. How many pencils are in 9 full boxes?",
-        "de": "In eine Schachtel passen 10 Stifte. Wie viele Stifte sind in 9 vollen Schachteln?",
-        "tr": "Bir kutuda 10 kalem vardır. 9 dolu kutuda kaç kalem vardır?",
-        "es": "Una caja contiene 10 lápices. ¿Cuántos lápices hay en 9 cajas llenas?"
-      },
-      "answer": "90",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
     }
   ]
 }

@@ -168,38 +168,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_hss_cp_a_4__g6",
-      "concept": "ccss_hss_cp_a_4",
-      "text": {
-        "en": "In a survey of 100 students, 40 are in tenth grade. Of the tenth graders, 10 favor science. What is the probability that a randomly chosen tenth grader favors science?",
-        "de": "In einer Umfrage unter 100 Schülern sind 40 in der zehnten Klasse. Von den Schülern der zehnten Klasse mögen 10 Naturwissenschaften. Wie groß ist die Wahrscheinlichkeit, dass ein zufällig ausgewählter Schüler der zehnten Klasse Naturwissenschaften mag?",
-        "tr": "100 öğrencilik bir ankette 40 öğrenci onuncu sınıftadır. Onuncu sınıf öğrencilerinden 10 tanesi fen bilimlerini tercih etmektedir. Rastgele seçilen bir onuncu sınıf öğrencisinin fen bilimlerini tercih etme olasılığı nedir?",
-        "es": "En una encuesta de 100 estudiantes, 40 están en décimo grado. De los de décimo grado, 10 prefieren ciencias. ¿Cuál es la probabilidad de que un estudiante de décimo grado elegido al azar prefiera ciencias?"
-      },
-      "answer": "0.25",
-      "answer_type": "decimal",
-      "key_terms": [
-        {
-          "id": "tenth_grade",
-          "text": {
-            "en": "tenth grade",
-            "de": "zehnten Klasse",
-            "tr": "onuncu sınıf",
-            "es": "décimo grado"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_hss_cp_a_4__g8",
       "concept": "ccss_hss_cp_a_4",
       "text": {

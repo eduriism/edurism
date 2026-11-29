@@ -40,38 +40,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_4_oa_b_4__g2",
-      "concept": "ccss_4_oa_b_4",
-      "text": {
-        "en": "Is 63 a multiple of 7? Answer 1 for yes and 0 for no.",
-        "de": "Ist 63 ein Vielfaches von 7? Antworte mit 1 für ja und 0 für nein.",
-        "tr": "63, 7'nin katı mı? Evet için 1, hayır için 0 yazın.",
-        "es": "¿Es 63 un múltiplo de 7? Responde 1 si es sí y 0 si es no."
-      },
-      "answer": "1",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "multiple",
-          "text": {
-            "en": "multiple",
-            "de": "Vielfaches",
-            "tr": "katı",
-            "es": "múltiplo"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_4_oa_b_4__g3",
       "concept": "ccss_4_oa_b_4",
       "text": {
@@ -152,38 +120,6 @@
         "de": "machine",
         "es": "machine",
         "tr": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_4_oa_b_4__g6",
-      "concept": "ccss_4_oa_b_4",
-      "text": {
-        "en": "Is 48 a multiple of 6? Answer 1 for yes and 0 for no.",
-        "de": "Ist 48 ein Vielfaches von 6? Antworte mit 1 für ja und 0 für nein.",
-        "tr": "48, 6'nın katı mı? Evet için 1, hayır için 0 yazın.",
-        "es": "¿Es 48 un múltiplo de 6? Responde 1 si es sí y 0 si es no."
-      },
-      "answer": "1",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "multiple",
-          "text": {
-            "en": "multiple",
-            "de": "Vielfaches",
-            "tr": "katı",
-            "es": "múltiplo"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
       },
       "source_id": "edurism",
       "origin": "generated",

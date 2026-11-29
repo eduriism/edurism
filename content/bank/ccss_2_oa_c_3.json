@@ -72,50 +72,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_2_oa_c_3__g3",
-      "concept": "ccss_2_oa_c_3",
-      "text": {
-        "en": "A group has 8 children. Is the number of children odd or even? Answer with 1 for odd and 0 for even.",
-        "de": "Eine Gruppe hat 8 Kinder. Ist die Anzahl der Kinder ungerade oder gerade? Antworte mit 1 für ungerade und 0 für gerade.",
-        "tr": "Bir grupta 8 çocuk var. Çocuk sayısı tek mi çift mi? Tek için 1, çift için 0 ile cevap ver.",
-        "es": "Un grupo tiene 8 niños. ¿El número de niños es impar o par? Responde con 1 para impar y 0 para par."
-      },
-      "answer": "0",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_2_oa_c_3__g5",
-      "concept": "ccss_2_oa_c_3",
-      "text": {
-        "en": "A group has 13 children. Is the number of children odd or even? Answer with 1 for odd and 0 for even.",
-        "de": "Eine Gruppe hat 13 Kinder. Ist die Anzahl der Kinder ungerade oder gerade? Antworte mit 1 für ungerade und 0 für gerade.",
-        "tr": "Bir grupta 13 çocuk var. Çocuk sayısı tek mi çift mi? Tek için 1, çift için 0 ile cevap ver.",
-        "es": "Un grupo tiene 13 niños. ¿El número de niños es impar o par? Responde con 1 para impar y 0 para par."
-      },
-      "answer": "1",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_2_oa_c_3__g6",
       "concept": "ccss_2_oa_c_3",
       "text": {

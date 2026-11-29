@@ -158,50 +158,6 @@
       "source_id": "edurism",
       "origin": "generated",
       "review": "auto"
-    },
-    {
-      "id": "uni_calculus_1__derivative_as_limit__g7",
-      "concept": "uni_calculus_1__derivative_as_limit",
-      "text": {
-        "en": "Let $f(x) = 4x + 7$. Find $\\lim_{h \\to 0} \\frac{f(a+h) - f(a)}{h}$ for $a = 2$.",
-        "de": "Es sei $f(x) = 4x + 7$. Bestimme $\\lim_{h \\to 0} \\frac{f(a+h) - f(a)}{h}$ für $a = 2$.",
-        "tr": "$f(x) = 4x + 7$ olsun. $a = 2$ için $\\lim_{h \\to 0} \\frac{f(a+h) - f(a)}{h}$ değerini bulun.",
-        "es": "Sea $f(x) = 4x + 7$. Halla $\\lim_{h \\to 0} \\frac{f(a+h) - f(a)}{h}$ para $a = 2$."
-      },
-      "answer": "4",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "uni_calculus_1__derivative_as_limit__g8",
-      "concept": "uni_calculus_1__derivative_as_limit",
-      "text": {
-        "en": "Let $f(x) = x^3$. Compute $\\lim_{h \\to 0} \\frac{(a+h)^3 - a^3}{h}$ for $a = 2$.",
-        "de": "Es sei $f(x) = x^3$. Berechne $\\lim_{h \\to 0} \\frac{(a+h)^3 - a^3}{h}$ für $a = 2$.",
-        "tr": "$f(x) = x^3$ olsun. $a = 2$ için $\\lim_{h \\to 0} \\frac{(a+h)^3 - a^3}{h}$ değerini hesaplayın.",
-        "es": "Sea $f(x) = x^3$. Calcula $\\lim_{h \\to 0} \\frac{(a+h)^3 - a^3}{h}$ para $a = 2$."
-      },
-      "answer": "12",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
     }
   ]
 }

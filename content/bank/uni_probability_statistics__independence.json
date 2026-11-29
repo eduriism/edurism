@@ -127,38 +127,6 @@
       "review": "auto"
     },
     {
-      "id": "uni_probability_statistics__independence__g6",
-      "concept": "uni_probability_statistics__independence",
-      "text": {
-        "en": "A bag has 3 red and 5 blue balls. A ball is drawn, its colour is noted, and it is put back before a second draw. What is the probability that both balls are red?",
-        "de": "Eine Tasche enthält 3 rote und 5 blaue Kugeln. Eine Kugel wird gezogen, ihre Farbe wird notiert, und sie wird zurückgelegt, bevor ein zweites Mal gezogen wird. Wie groß ist die Wahrscheinlichkeit, dass beide Kugeln rot sind?",
-        "tr": "Bir torbada 3 kırmızı ve 5 mavi top var. Bir top çekiliyor, rengi not ediliyor ve ikinci çekilişten önce geri konuluyor. İki topun da kırmızı olma olasılığı nedir?",
-        "es": "Una bolsa contiene 3 bolas rojas y 5 bolas azules. Se saca una bola, se anota su color y se devuelve a la bolsa antes de la segunda extracción. ¿Cuál es la probabilidad de que las dos bolas sean rojas?"
-      },
-      "answer": "0.140625",
-      "answer_type": "decimal",
-      "key_terms": [
-        {
-          "id": "blue",
-          "text": {
-            "en": "blue",
-            "de": "blaue",
-            "tr": "mavi",
-            "es": "azules"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "uni_probability_statistics__independence__g7",
       "concept": "uni_probability_statistics__independence",
       "text": {

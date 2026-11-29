@@ -145,111 +145,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_hsa_sse_b_3_b__g5",
-      "concept": "ccss_hsa_sse_b_3_b",
-      "text": {
-        "en": "Find the minimum value of $f(x) = x^2 - 4x + 7$.",
-        "de": "Finde den minimalen Wert von $f(x) = x^2 - 4x + 7$.",
-        "tr": "$f(x) = x^2 - 4x + 7$ fonksiyonunun minimum değerini bulun.",
-        "es": "Encuentra el valor mínimo de $f(x) = x^2 - 4x + 7$."
-      },
-      "answer": "3",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "minimum_value",
-          "text": {
-            "en": "minimum value",
-            "de": "minimalen Wert",
-            "tr": "minimum değerini",
-            "es": "valor mínimo"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_hsa_sse_b_3_b__g6",
-      "concept": "ccss_hsa_sse_b_3_b",
-      "text": {
-        "en": "Find the maximum value of $g(x) = -x^2 + 2x + 3$.",
-        "de": "Finde den maximalen Wert von $g(x) = -x^2 + 2x + 3$.",
-        "tr": "$g(x) = -x^2 + 2x + 3$ fonksiyonunun maksimum değerini bulun.",
-        "es": "Encuentra el valor máximo de $g(x) = -x^2 + 2x + 3$."
-      },
-      "answer": "4",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "maximum_value",
-          "text": {
-            "en": "maximum value",
-            "de": "maximalen Wert",
-            "tr": "maksimum değerini",
-            "es": "valor máximo"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_hsa_sse_b_3_b__g7",
-      "concept": "ccss_hsa_sse_b_3_b",
-      "text": {
-        "en": "A ball thrown upward has height $h(t) = -t^2 + 6t + 2$ metres after $t$ seconds. What is the greatest height it reaches, in metres?",
-        "de": "Ein nach oben geworfener Ball hat nach $t$ Sekunden die Höhe $h(t) = -t^2 + 6t + 2$ Meter. Welche größte Höhe erreicht er in Metern?",
-        "tr": "Yukarı doğru atılan bir top, $t$ saniye sonra $h(t) = -t^2 + 6t + 2$ metre yüksekliktedir. Ulaştığı en büyük yükseklik kaç metredir?",
-        "es": "Una pelota lanzada hacia arriba tiene una altura $h(t) = -t^2 + 6t + 2$ metros después de $t$ segundos. ¿Cuál es la mayor altura que alcanza, en metros?"
-      },
-      "answer": "11",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "height",
-          "text": {
-            "en": "height",
-            "de": "Höhe",
-            "tr": "yükseklik",
-            "es": "altura"
-          }
-        },
-        {
-          "id": "greatest",
-          "text": {
-            "en": "greatest",
-            "de": "größte",
-            "tr": "en büyük",
-            "es": "mayor"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_hsa_sse_b_3_b__g8",
       "concept": "ccss_hsa_sse_b_3_b",
       "text": {
@@ -277,6 +172,38 @@
             "de": "größte",
             "tr": "en büyük",
             "es": "mayor"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_c_8_a__g1",
+      "concept": "ccss_hsa_sse_b_3_b",
+      "text": {
+        "en": "Find the larger zero of $f(x) = (x - 7)(x + 3)$.",
+        "de": "Finde die größere Nullstelle von $f(x) = (x - 7)(x + 3)$.",
+        "tr": "$f(x) = (x - 7)(x + 3)$ fonksiyonunun büyük sıfırını bulun.",
+        "es": "Encuentra el cero mayor de $f(x) = (x - 7)(x + 3)$."
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "zero",
+          "text": {
+            "en": "zero",
+            "de": "Nullstelle",
+            "tr": "sıfırını",
+            "es": "cero"
           }
         }
       ],

@@ -8,28 +8,6 @@
   },
   "questions": [
     {
-      "id": "ccss_k_nbt_a_1__g1",
-      "concept": "ccss_k_nbt_a_1",
-      "text": {
-        "en": "Write $18 = 10 + ?$. What number goes in the box?",
-        "de": "Schreibe $18 = 10 + ?$. Welche Zahl gehört in das Kästchen?",
-        "tr": "$18 = 10 + ?$ yazın. Kutuya hangi sayı gelir?",
-        "es": "Escribe $18 = 10 + ?$. ¿Qué número va en la casilla?"
-      },
-      "answer": "8",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_k_nbt_a_1__g2",
       "concept": "ccss_k_nbt_a_1",
       "text": {
@@ -199,28 +177,6 @@
         "es": "Un número está formado por 10 unos y 6 unos más. ¿Cuál es el número?"
       },
       "answer": "16",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_k_nbt_a_1__g8",
-      "concept": "ccss_k_nbt_a_1",
-      "text": {
-        "en": "A number is made of 10 ones and 2 more ones. What is the number?",
-        "de": "Eine Zahl besteht aus 10 Einern und 2 weiteren Einern. Welche Zahl ist es?",
-        "tr": "Bir sayı 10 tane birlik ve 2 tane daha birlikten oluşuyor. Sayı kaçtır?",
-        "es": "Un número está formado por 10 unos y 2 unos más. ¿Cuál es el número?"
-      },
-      "answer": "12",
       "answer_type": "integer",
       "key_terms": [],
       "translation_status": {

@@ -138,50 +138,6 @@
       "source_id": "edurism",
       "origin": "generated",
       "review": "auto"
-    },
-    {
-      "id": "ccss_hsf_tf_a_4__g7",
-      "concept": "ccss_hsf_tf_a_4",
-      "text": {
-        "en": "Let $\\sin(x) = 3/5$. What is $\\sin(x + 360^\\circ)$?",
-        "de": "Es sei $\\sin(x) = 3/5$. Was ist $\\sin(x + 360^\\circ)$?",
-        "tr": "$\\sin(x) = 3/5$ olsun. $\\sin(x + 360^\\circ)$ kaça eşittir?",
-        "es": "Sea $\\sin(x) = 3/5$. ¿Cuánto vale $\\sin(x + 360^\\circ)$?"
-      },
-      "answer": "0.6",
-      "answer_type": "decimal",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_hsf_tf_a_4__g8",
-      "concept": "ccss_hsf_tf_a_4",
-      "text": {
-        "en": "What is $\\sin(-45^\\circ) + \\sin(45^\\circ)$?",
-        "de": "Was ist $\\sin(-45^\\circ) + \\sin(45^\\circ)$?",
-        "tr": "$\\sin(-45^\\circ) + \\sin(45^\\circ)$ kaça eşittir?",
-        "es": "¿Cuánto vale $\\sin(-45^\\circ) + \\sin(45^\\circ)$?"
-      },
-      "answer": "0",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
     }
   ]
 }

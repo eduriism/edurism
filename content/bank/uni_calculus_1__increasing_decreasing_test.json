@@ -104,38 +104,6 @@
       "review": "auto"
     },
     {
-      "id": "uni_calculus_1__increasing_decreasing_test__g4",
-      "concept": "uni_calculus_1__increasing_decreasing_test",
-      "text": {
-        "en": "Let $f(x) = x^2 - 4x + 5$. At what value of $x$ does $f$ have a local minimum?",
-        "de": "Sei $f(x) = x^2 - 4x + 5$. Bei welchem Wert von $x$ hat $f$ ein lokales Minimum?",
-        "tr": "$f(x) = x^2 - 4x + 5$ olsun. $f$ fonksiyonu hangi $x$ değerinde yerel minimuma sahiptir?",
-        "es": "Sea $f(x) = x^2 - 4x + 5$. ¿En qué valor de $x$ tiene $f$ un mínimo local?"
-      },
-      "answer": "2",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "local_minimum",
-          "text": {
-            "en": "local minimum",
-            "de": "lokales Minimum",
-            "tr": "yerel minimum",
-            "es": "mínimo local"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "uni_calculus_1__increasing_decreasing_test__g5",
       "concept": "uni_calculus_1__increasing_decreasing_test",
       "text": {
@@ -186,38 +154,6 @@
             "de": "lokales Maximum",
             "tr": "yerel maksimum",
             "es": "máximo local"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "uni_calculus_1__increasing_decreasing_test__g7",
-      "concept": "uni_calculus_1__increasing_decreasing_test",
-      "text": {
-        "en": "Let $f(x) = x^3 - 27x$. Find the value of $x$ in $(0, \\infty)$ where $f$ has a local minimum. Give your answer as a number.",
-        "de": "Sei $f(x) = x^3 - 27x$. Finde den Wert von $x$ in $(0, \\infty)$, an dem $f$ ein lokales Minimum hat. Gib deine Antwort als Zahl an.",
-        "tr": "$f(x) = x^3 - 27x$ olsun. $(0, \\infty)$ aralığında $f$ fonksiyonunun yerel minimum noktasına sahip olduğu $x$ değerini bulun. Cevabınızı bir sayı olarak verin.",
-        "es": "Sea $f(x) = x^3 - 27x$. Halla el valor de $x$ en $(0, \\infty)$ donde $f$ tiene un mínimo local. Da tu respuesta como un número."
-      },
-      "answer": "3",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "local_minimum",
-          "text": {
-            "en": "local minimum",
-            "de": "lokales Minimum",
-            "tr": "yerel minimum",
-            "es": "mínimo local"
           }
         }
       ],

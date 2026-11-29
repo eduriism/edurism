@@ -130,38 +130,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_2_md_a_4__g5",
-      "concept": "ccss_2_md_a_4",
-      "text": {
-        "en": "A pencil is 12 cm long. A pen is 15 cm long. How many centimetres longer is the pen than the pencil?",
-        "de": "Ein Bleistift ist 12 cm lang. Ein Kugelschreiber ist 15 cm lang. Wie viele Zentimeter länger ist der Kugelschreiber als der Bleistift?",
-        "tr": "Bir kurşun kalem 12 cm uzunluğunda. Bir kalem 15 cm uzunluğunda. Kalem kurşun kalemden kaç santimetre daha uzun?",
-        "es": "Un lápiz mide 12 cm de largo. Un bolígrafo mide 15 cm de largo. ¿Cuántos centímetros más largo es el bolígrafo que el lápiz?"
-      },
-      "answer": "3",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "centimetres",
-          "text": {
-            "en": "centimetres",
-            "de": "Zentimeter",
-            "tr": "santimetre",
-            "es": "centímetros"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_2_md_a_4__g6",
       "concept": "ccss_2_md_a_4",
       "text": {
@@ -182,38 +150,6 @@
       "translation_status": {
         "en": "human",
         "tr": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_2_md_a_4__g7",
-      "concept": "ccss_2_md_a_4",
-      "text": {
-        "en": "A ribbon is 5 m long. A second ribbon is 12 m long. How many metres longer is the second ribbon than the first?",
-        "de": "Ein Band ist 5 m lang. Ein zweites Band ist 12 m lang. Wie viele Meter länger ist das zweite Band als das erste?",
-        "tr": "Bir kurdele 5 m uzunluğunda. İkinci bir kurdele 12 m uzunluğunda. İkinci kurdele birincisinden kaç metre daha uzun?",
-        "es": "Una cinta mide 5 m de largo. Una segunda cinta mide 12 m de largo. ¿Cuántos metros más largo es la segunda cinta que la primera?"
-      },
-      "answer": "7",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "metres",
-          "text": {
-            "en": "metres",
-            "de": "Meter",
-            "tr": "metre",
-            "es": "metros"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
       },
       "source_id": "edurism",
       "origin": "generated",

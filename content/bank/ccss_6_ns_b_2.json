@@ -168,38 +168,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_6_ns_b_2__g6",
-      "concept": "ccss_6_ns_b_2",
-      "text": {
-        "en": "A school buys 3596 pencils and packs them into boxes of 38. How many full boxes can it make?",
-        "de": "Eine Schule kauft 3596 Bleistifte und packt sie in Schachteln zu je 38. Wie viele volle Schachteln kann sie machen?",
-        "tr": "Bir okul 3596 kalem satın alıyor ve bunları 38'lik kutulara koyuyor. Kaç tane tam dolu kutu yapabilir?",
-        "es": "Una escuela compra 3596 lápices y los empaqueta en cajas de 38. ¿Cuántas cajas completas puede hacer?"
-      },
-      "answer": "94",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "box",
-          "text": {
-            "en": "boxes",
-            "de": "Schachteln",
-            "tr": "kutu",
-            "es": "cajas"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_6_ns_b_2__g7",
       "concept": "ccss_6_ns_b_2",
       "text": {
@@ -218,38 +186,6 @@
             "de": "gleichmäßig",
             "tr": "eşit",
             "es": "equitativamente"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_6_ns_b_2__g8",
-      "concept": "ccss_6_ns_b_2",
-      "text": {
-        "en": "A bus trip covers 5184 kilometres in 48 equal parts. How many kilometres is each part?",
-        "de": "Eine Busfahrt legt 5184 Kilometer in 48 gleich großen Teilen zurück. Wie viele Kilometer ist jeder Teil lang?",
-        "tr": "Bir otobüs yolculuğu 5184 kilometre yolu 48 eşit parçaya bölüyor. Her parça kaç kilometre?",
-        "es": "Un viaje en autobús recorre 5184 kilómetros en 48 partes iguales. ¿Cuántos kilómetros tiene cada parte?"
-      },
-      "answer": "108",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "part",
-          "text": {
-            "en": "parts",
-            "de": "Teilen",
-            "tr": "parça",
-            "es": "partes"
           }
         }
       ],

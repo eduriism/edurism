@@ -103,69 +103,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_hsf_if_a_2__g4",
-      "concept": "ccss_hsf_if_a_2",
-      "text": {
-        "en": "A taxi company charges $C(d) = 3 + 2d$ euros for a trip of $d$ kilometres. What is $C(5)$?",
-        "de": "Ein Taxiunternehmen berechnet $C(d) = 3 + 2d$ Euro für eine Fahrt von $d$ Kilometern. Was ist $C(5)$?",
-        "tr": "Bir taksi şirketi $d$ kilometrelik bir yolculuk için $C(d) = 3 + 2d$ euro ücret alır. $C(5)$ kaçtır?",
-        "es": "Una empresa de taxis cobra $C(d) = 3 + 2d$ euros por un viaje de $d$ kilómetros. ¿Cuánto es $C(5)$?"
-      },
-      "answer": "13",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "charges",
-          "text": {
-            "en": "charges",
-            "de": "berechnet",
-            "tr": "ücret alır",
-            "es": "cobra"
-          }
-        },
-        {
-          "id": "trip",
-          "text": {
-            "en": "trip",
-            "de": "Fahrt",
-            "tr": "yolculuk",
-            "es": "viaje"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_hsf_if_a_2__g5",
-      "concept": "ccss_hsf_if_a_2",
-      "text": {
-        "en": "Let $g(x) = x^2 - 4x$. What is $g(2)$?",
-        "de": "Sei $g(x) = x^2 - 4x$. Was ist $g(2)$?",
-        "tr": "$g(x) = x^2 - 4x$ olsun. $g(2)$ kaçtır?",
-        "es": "Sea $g(x) = x^2 - 4x$. ¿Cuánto es $g(2)$?"
-      },
-      "answer": "-4",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_hsf_if_a_2__g6",
       "concept": "ccss_hsf_if_a_2",
       "text": {

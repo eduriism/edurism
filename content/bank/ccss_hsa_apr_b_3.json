@@ -198,38 +198,6 @@
       "source_id": "edurism",
       "origin": "generated",
       "review": "auto"
-    },
-    {
-      "id": "ccss_hsa_apr_b_3__g8",
-      "concept": "ccss_hsa_apr_b_3",
-      "text": {
-        "en": "The polynomial $f(x) = x(x - 4)(x + 1)$ has three zeros. What is the sum of the three zeros?",
-        "de": "Das Polynom $f(x) = x(x - 4)(x + 1)$ hat drei Nullstellen. Was ist die Summe der drei Nullstellen?",
-        "tr": "$f(x) = x(x - 4)(x + 1)$ polinomunun üç sıfırı vardır. Üç sıfırın toplamı nedir?",
-        "es": "El polinomio $f(x) = x(x - 4)(x + 1)$ tiene tres ceros. ¿Cuál es la suma de los tres ceros?"
-      },
-      "answer": "3",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "polynomial",
-          "text": {
-            "en": "polynomial",
-            "de": "Polynom",
-            "tr": "polinom",
-            "es": "polinomio"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
     }
   ]
 }

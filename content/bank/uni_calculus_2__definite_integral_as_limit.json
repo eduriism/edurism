@@ -93,47 +93,6 @@
       "review": "auto"
     },
     {
-      "id": "uni_calculus_2__definite_integral_as_limit__g4",
-      "concept": "uni_calculus_2__definite_integral_as_limit",
-      "text": {
-        "en": "Let $f(x) = x$ on $[0, 3]$. Using right endpoints and $n$ equal subintervals, the Riemann sum tends to a limit as $n \\to \\infty$. What is this limit?",
-        "de": "Sei $f(x) = x$ auf $[0, 3]$. Mit rechten Endpunkten und $n$ gleich großen Teilintervallen strebt die Riemann-Summe für $n \\to \\infty$ gegen einen Grenzwert. Wie groß ist dieser Grenzwert?",
-        "tr": "$f(x) = x$ olsun, $[0, 3]$ üzerinde. $n$ eşit alt aralık ve sağ uç noktaları kullanarak, Riemann toplamı $n \\to \\infty$ iken bir limite yaklaşır. Bu limit nedir?",
-        "es": "Sea $f(x) = x$ en $[0, 3]$. Usando puntos extremos derechos y $n$ subintervalos iguales, la suma de Riemann tiende a un límite cuando $n \\to \\infty$. ¿Cuál es este límite?"
-      },
-      "answer": "4.5",
-      "answer_type": "decimal",
-      "key_terms": [
-        {
-          "id": "subinterval",
-          "text": {
-            "en": "subintervals",
-            "de": "Teilintervallen",
-            "tr": "alt aralık",
-            "es": "subintervalos"
-          }
-        },
-        {
-          "id": "right_endpoint",
-          "text": {
-            "en": "right endpoints",
-            "de": "rechten Endpunkten",
-            "tr": "sağ uç noktaları",
-            "es": "extremos derechos"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "uni_calculus_2__definite_integral_as_limit__g5",
       "concept": "uni_calculus_2__definite_integral_as_limit",
       "text": {
@@ -225,47 +184,6 @@
             "de": "Stützstellen",
             "tr": "örnek noktaları",
             "es": "puntos de muestra"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "uni_calculus_2__definite_integral_as_limit__g8",
-      "concept": "uni_calculus_2__definite_integral_as_limit",
-      "text": {
-        "en": "Let $f(x) = x^2$ on $[0, 1]$. Using right endpoints and $n$ equal subintervals, the Riemann sum tends to a limit as $n \\to \\infty$. What is this limit? Give the answer as a fraction.",
-        "de": "Sei $f(x) = x^2$ auf $[0, 1]$. Mit rechten Endpunkten und $n$ gleich großen Teilintervallen strebt die Riemann-Summe für $n \\to \\infty$ gegen einen Grenzwert. Wie groß ist dieser Grenzwert? Gib die Antwort als Bruch an.",
-        "tr": "$f(x) = x^2$ olsun, $[0, 1]$ üzerinde. $n$ eşit alt aralık ve sağ uç noktaları kullanarak, Riemann toplamı $n \\to \\infty$ iken bir limite yaklaşır. Bu limit nedir? Cevabı kesir olarak verin.",
-        "es": "Sea $f(x) = x^2$ en $[0, 1]$. Usando puntos extremos derechos y $n$ subintervalos iguales, la suma de Riemann tiende a un límite cuando $n \\to \\infty$. ¿Cuál es este límite? Da la respuesta como fracción."
-      },
-      "answer": "1/3",
-      "answer_type": "fraction",
-      "key_terms": [
-        {
-          "id": "subinterval",
-          "text": {
-            "en": "subintervals",
-            "de": "Teilintervallen",
-            "tr": "alt aralık",
-            "es": "subintervalos"
-          }
-        },
-        {
-          "id": "right_endpoint",
-          "text": {
-            "en": "right endpoints",
-            "de": "rechten Endpunkten",
-            "tr": "sağ uç noktaları",
-            "es": "extremos derechos"
           }
         }
       ],

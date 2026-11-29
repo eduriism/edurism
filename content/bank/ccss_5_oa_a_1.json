@@ -72,70 +72,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_5_oa_a_1__g3",
-      "concept": "ccss_5_oa_a_1",
-      "text": {
-        "en": "Evaluate $(2 + 3) \\times 4$.",
-        "de": "Berechne $(2 + 3) \\times 4$.",
-        "tr": "$(2 + 3) \\times 4$ ifadesinin değerini hesaplayın.",
-        "es": "Evalúa $(2 + 3) \\times 4$."
-      },
-      "answer": "20",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "evaluate",
-          "text": {
-            "en": "Evaluate",
-            "de": "Berechne",
-            "tr": "hesaplayın",
-            "es": "Evalúa"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_5_oa_a_1__g4",
-      "concept": "ccss_5_oa_a_1",
-      "text": {
-        "en": "A shop sells 3 pens for 2 euros each and 4 pencils for 1 euros each. What is the total cost in euros? Write it as $(3 \\times 2) + (4 \\times 1)$ and evaluate.",
-        "de": "Ein Laden verkauft 3 Stifte für je 2 Euro und 4 Bleistifte für je 1 Euro. Wie hoch sind die Gesamtkosten in Euro? Schreibe es als $(3 \\times 2) + (4 \\times 1)$ und berechne es.",
-        "tr": "Bir mağaza 2 euroya 3 kalem ve 1 euroya 4 kurşun kalem satıyor. Toplam maliyet kaç euro eder? $(3 \\times 2) + (4 \\times 1)$ şeklinde yazıp ifadenin değerini hesaplayın.",
-        "es": "Una tienda vende 3 bolígrafos a 2 euros cada uno y 4 lápices a 1 euro cada uno. ¿Cuál es el coste total en euros? Escríbelo como $(3 \\times 2) + (4 \\times 1)$ y evalúalo."
-      },
-      "answer": "10",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "total_cost",
-          "text": {
-            "en": "total cost",
-            "de": "Gesamtkosten",
-            "tr": "toplam maliyet",
-            "es": "coste total"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_5_oa_a_1__g5",
       "concept": "ccss_5_oa_a_1",
       "text": {
@@ -154,70 +90,6 @@
             "de": "Wert",
             "tr": "değerini",
             "es": "valor"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_5_oa_a_1__g6",
-      "concept": "ccss_5_oa_a_1",
-      "text": {
-        "en": "Find the value of $ 10 - (6 - 3)$.",
-        "de": "Bestimme den Wert von $ 10 - (6 - 3)$.",
-        "tr": "$ 10 - (6 - 3)$ ifadesinin değerini bulun.",
-        "es": "Halla el valor de $ 10 - (6 - 3)$."
-      },
-      "answer": "7",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "value",
-          "text": {
-            "en": "value",
-            "de": "Wert",
-            "tr": "değerini",
-            "es": "valor"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_5_oa_a_1__g7",
-      "concept": "ccss_5_oa_a_1",
-      "text": {
-        "en": "Work out $[1 + (5 \\times 3)] \\div 4$.",
-        "de": "Berechne $[1 + (5 \\times 3)] \\div 4$.",
-        "tr": "$[1 + (5 \\times 3)] \\div 4$ işlemini yapın.",
-        "es": "Calcula $[1 + (5 \\times 3)] \\div 4$."
-      },
-      "answer": "4",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "work_out",
-          "text": {
-            "en": "Work out",
-            "de": "Berechne",
-            "tr": "işlemini yapın",
-            "es": "Calcula"
           }
         }
       ],
@@ -253,6 +125,60 @@
           }
         }
       ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_oa_a_2__g1",
+      "concept": "ccss_5_oa_a_1",
+      "text": {
+        "en": "Subtract 8 from 20, then divide the result by 4. What is the answer?",
+        "de": "Subtrahiere 8 von 20 und dividiere dann das Ergebnis durch 4. Was ist die Antwort?",
+        "tr": "20'den 8 çıkarın, sonra sonucu 4'e bölün. Cevap nedir?",
+        "es": "Resta 8 de 20, luego divide el resultado entre 4. ¿Cuál es la respuesta?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "divide",
+          "text": {
+            "en": "divide",
+            "de": "dividiere",
+            "tr": "bölün",
+            "es": "divide"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_oa_a_2__g2",
+      "concept": "ccss_5_oa_a_1",
+      "text": {
+        "en": "Find the value of $\\left(4 \\times 8\\right) + \\left(9 - 2\\right)$.",
+        "de": "Berechne den Wert von $\\left(4 \\times 8\\right) + \\left(9 - 2\\right)$.",
+        "tr": "$\\left(4 \\times 8\\right) + \\left(9 - 2\\right)$ değerini bulun.",
+        "es": "Halla el valor de $\\left(4 \\times 8\\right) + \\left(9 - 2\\right)$."
+      },
+      "answer": "39",
+      "answer_type": "integer",
+      "key_terms": [],
       "translation_status": {
         "en": "human",
         "de": "machine",

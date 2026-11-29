@@ -154,38 +154,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_hsf_if_b_6__g6",
-      "concept": "ccss_hsf_if_b_6",
-      "text": {
-        "en": "For $f(x) = x^2$, find the average rate of change of $f$ from $x = 0$ to $x = 4$.",
-        "de": "Für $f(x) = x^2$ bestimme die durchschnittliche Änderungsrate von $f$ von $x = 0$ bis $x = 4$.",
-        "tr": "$f(x) = x^2$ için, $x = 0$ ile $x = 4$ arasında $f$ fonksiyonunun ortalama değişim oranını bulun.",
-        "es": "Para $f(x) = x^2$, calcula la tasa de cambio promedio de $f$ desde $x = 0$ hasta $x = 4$."
-      },
-      "answer": "4",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "average_rate_of_change",
-          "text": {
-            "en": "average rate of change",
-            "de": "durchschnittliche Änderungsrate",
-            "tr": "ortalama değişim oranı",
-            "es": "tasa de cambio promedio"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_hsf_if_b_6__g7",
       "concept": "ccss_hsf_if_b_6",
       "text": {

@@ -168,38 +168,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_7_g_a_1__g6",
-      "concept": "ccss_7_g_a_1",
-      "text": {
-        "en": "On a scale drawing, 1 cm stands for 5 m in real life. A wall is 6 cm long on the drawing. How long is the real wall in metres?",
-        "de": "Auf einer Maßstabszeichnung entsprechen 1 cm in Wirklichkeit 5 m. Eine Wand ist auf der Zeichnung 6 cm lang. Wie lang ist die echte Wand in Metern?",
-        "tr": "Ölçekli bir çizimde 1 cm, gerçek hayatta 5 m'yi temsil eder. Çizimde bir duvar 6 cm uzunluğundadır. Gerçek duvar kaç metre uzunluğundadır?",
-        "es": "En un dibujo a escala, 1 cm representa 5 m en la vida real. Una pared mide 6 cm de largo en el dibujo. ¿Cuánto mide la pared real en metros?"
-      },
-      "answer": "30",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "scale_drawing",
-          "text": {
-            "en": "scale drawing",
-            "de": "Maßstabszeichnung",
-            "tr": "ölçekli çizim",
-            "es": "dibujo a escala"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_7_g_a_1__g7",
       "concept": "ccss_7_g_a_1",
       "text": {
@@ -209,38 +177,6 @@
         "es": "El plano de un jardín tiene una escala de 1 cm a 3 m. Un césped cuadrado en el plano tiene lados de 4 cm de largo. ¿Cuál es el área real del césped en metros cuadrados?"
       },
       "answer": "144",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "square_metres",
-          "text": {
-            "en": "square metres",
-            "de": "Quadratmetern",
-            "tr": "metrekare",
-            "es": "metros cuadrados"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_7_g_a_1__g8",
-      "concept": "ccss_7_g_a_1",
-      "text": {
-        "en": "A garden plan has a scale of 1 cm to 2 m. A square lawn on the plan has sides 3 cm long. What is the real area of the lawn in square metres?",
-        "de": "Ein Gartenplan hat den Maßstab 1 cm zu 2 m. Ein quadratischer Rasen auf dem Plan hat Seiten von 3 cm Länge. Wie groß ist die echte Fläche des Rasens in Quadratmetern?",
-        "tr": "Bir bahçe planının ölçeği 1 cm için 2 m'dir. Planda kare şeklinde bir çim alanın kenarları 3 cm uzunluğundadır. Çim alanın gerçek alanı kaç metrekaredir?",
-        "es": "El plano de un jardín tiene una escala de 1 cm a 2 m. Un césped cuadrado en el plano tiene lados de 3 cm de largo. ¿Cuál es el área real del césped en metros cuadrados?"
-      },
-      "answer": "36",
       "answer_type": "integer",
       "key_terms": [
         {

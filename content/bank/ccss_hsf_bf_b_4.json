@@ -118,28 +118,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_hsf_bf_b_4__g6",
-      "concept": "ccss_hsf_bf_b_4",
-      "text": {
-        "en": "Let $f(x) = \\frac{x + 4}{3}$. What is $f^{-1}(5)$?",
-        "de": "Sei $f(x) = \\frac{x + 4}{3}$. Was ist $f^{-1}(5)$?",
-        "tr": "$f(x) = \\frac{x + 4}{3}$ olsun. $f^{-1}(5)$ kaçtır?",
-        "es": "Sea $f(x) = \\frac{x + 4}{3}$. ¿Cuánto es $f^{-1}(5)$?"
-      },
-      "answer": "11",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_hsf_bf_b_4__g7",
       "concept": "ccss_hsf_bf_b_4",
       "text": {
@@ -150,28 +128,6 @@
       },
       "answer": "3",
       "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_hsf_bf_b_4__g8",
-      "concept": "ccss_hsf_bf_b_4",
-      "text": {
-        "en": "Let $f(x) = \\frac{3x - 1}{x + 2}$. Find $f^{-1}(1)$, giving the answer as a fraction if needed.",
-        "de": "Sei $f(x) = \\frac{3x - 1}{x + 2}$. Bestimme $f^{-1}(1)$und gib die Antwort, falls nötig, als Bruch an.",
-        "tr": "$f(x) = \\frac{3x - 1}{x + 2}$ olsun. $f^{-1}(1)$ değerini bulun. Gerekirse cevabı kesir olarak verin.",
-        "es": "Sea $f(x) = \\frac{3x - 1}{x + 2}$. Halla $f^{-1}(1)$, dando la respuesta como fracción si es necesario."
-      },
-      "answer": "1.5",
-      "answer_type": "decimal",
       "key_terms": [],
       "translation_status": {
         "en": "human",

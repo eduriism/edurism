@@ -233,69 +233,6 @@
       "source_id": "edurism",
       "origin": "generated",
       "review": "auto"
-    },
-    {
-      "id": "uni_calculus_1__intermediate_value_theorem__g7",
-      "concept": "uni_calculus_1__intermediate_value_theorem",
-      "text": {
-        "en": "A continuous function $g$ on $[0, 8]$ has $g(0) = -3$ and $g(8) = 1$. By bisection, what is the midpoint of the first interval tested?",
-        "de": "Eine stetige Funktion $g$ auf $[0, 8]$ hat $g(0) = -3$ und $g(8) = 1$. Was ist bei der Bisektionsmethode der Mittelpunkt des ersten getesteten Intervalls?",
-        "tr": "$[0, 8]$ üzerinde sürekli (continuous) bir $g$ fonksiyonu için $g(0) = -3$ ve $g(8) = 1$ olsun. İkiye bölme (bisection) ile test edilen ilk aralığın orta noktası nedir?",
-        "es": "Una función continua $g$ en $[0, 8]$ tiene $g(0) = -3$ y $g(8) = 1$. Por bisección, ¿cuál es el punto medio del primer intervalo probado?"
-      },
-      "answer": "4",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "midpoint",
-          "text": {
-            "en": "midpoint",
-            "de": "Mittelpunkt",
-            "tr": "orta noktası",
-            "es": "punto medio"
-          }
-        },
-        {
-          "id": "continuous",
-          "text": {
-            "en": "continuous",
-            "de": "stetige",
-            "tr": "sürekli",
-            "es": "continua"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "uni_calculus_1__intermediate_value_theorem__g8",
-      "concept": "uni_calculus_1__intermediate_value_theorem",
-      "text": {
-        "en": "Let $f(x) = x^3 + 3x - 10$. Find $f(1)$.",
-        "de": "Es sei $f(x) = x^3 + 3x - 10$. Berechne $f(1)$.",
-        "tr": "$f(x) = x^3 + 3x - 10$ olsun. $f(1)$ değerini bulun.",
-        "es": "Sea $f(x) = x^3 + 3x - 10$. Halla $f(1)$."
-      },
-      "answer": "-6",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
     }
   ]
 }

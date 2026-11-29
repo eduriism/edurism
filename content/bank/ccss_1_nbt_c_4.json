@@ -138,28 +138,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_1_nbt_c_4__g6",
-      "concept": "ccss_1_nbt_c_4",
-      "text": {
-        "en": "Tom has 41 apples and gets 7 more. How many apples does he have now?",
-        "de": "Tom hat 41 Äpfel und bekommt 7 weitere. Wie viele Äpfel hat er jetzt?",
-        "tr": "Tom'un 41 elması var ve 7 elma daha alıyor. Şimdi kaç elması var?",
-        "es": "Tom tiene 41 manzanas y recibe 7 más. ¿Cuántas manzanas tiene ahora?"
-      },
-      "answer": "48",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_1_nbt_c_4__g7",
       "concept": "ccss_1_nbt_c_4",
       "text": {
@@ -169,38 +147,6 @@
         "es": "Halla el total de 19 y 44."
       },
       "answer": "63",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "total",
-          "text": {
-            "en": "total",
-            "de": "Summe",
-            "tr": "toplamını",
-            "es": "total"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_1_nbt_c_4__g8",
-      "concept": "ccss_1_nbt_c_4",
-      "text": {
-        "en": "Find the total of 65 and 28.",
-        "de": "Berechne die Summe von 65 und 28.",
-        "tr": "65 ile 28'in toplamını bul.",
-        "es": "Halla el total de 65 y 28."
-      },
-      "answer": "93",
       "answer_type": "integer",
       "key_terms": [
         {

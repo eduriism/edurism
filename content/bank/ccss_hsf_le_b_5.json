@@ -213,33 +213,33 @@
       "review": "auto"
     },
     {
-      "id": "ccss_hsf_le_b_5__g8",
+      "id": "ccss_hsf_if_c_8_b__g1",
       "concept": "ccss_hsf_le_b_5",
       "text": {
-        "en": "A bacteria count is modelled by $N(t) = 500 \\cdot 2^t$, where $t$ is the number of hours. What is the number of bacteria at the start, when $t = 0$?",
-        "de": "Eine Bakterienanzahl wird durch $N(t) = 500 \\cdot 2^t$ modelliert, wobei $t$ die Anzahl der Stunden ist. Wie viele Bakterien gibt es zu Beginn, bei $t = 0$?",
-        "tr": "Bir bakteri sayısı $N(t) = 500 \\cdot 2^t$ ile modellenmiştir; burada $t$ saat sayısıdır. Başlangıçta, $t = 0$ iken bakteri sayısı ne kadardır?",
-        "es": "Un recuento de bacterias se modela con $N(t) = 500 \\cdot 2^t$, donde $t$ es el número de horas. ¿Cuál es el número de bacterias al inicio, cuando $t = 0$?"
+        "en": "A population is given by $P = 500(1.03)^{t}$. Find the percent change per year as a whole number, and enter a negative number if it is decay.",
+        "de": "Eine Population wird durch $P = 500(1.03)^{t}$ beschrieben. Finde die prozentuale Änderung pro Jahr als ganze Zahl und gib eine negative Zahl an, wenn es eine Abnahme ist.",
+        "tr": "Bir nüfus $P = 500(1.03)^{t}$ ile veriliyor. Yıllık yüzde değişimi tam sayı olarak bulun; azalma ise negatif sayı girin.",
+        "es": "Una población está dada por $P = 500(1.03)^{t}$. Halla el porcentaje de cambio por año como un número entero, e introduce un número negativo si es decrecimiento."
       },
-      "answer": "500",
+      "answer": "3",
       "answer_type": "integer",
       "key_terms": [
         {
-          "id": "bacteria",
+          "id": "percent",
           "text": {
-            "en": "bacteria",
-            "de": "Bakterien",
-            "tr": "bakteri",
-            "es": "bacterias"
+            "en": "percent",
+            "de": "prozentuale",
+            "tr": "yüzde",
+            "es": "porcentaje"
           }
         },
         {
-          "id": "hours",
+          "id": "change",
           "text": {
-            "en": "hours",
-            "de": "Stunden",
-            "tr": "saat",
-            "es": "horas"
+            "en": "change",
+            "de": "Änderung",
+            "tr": "değişim",
+            "es": "cambio"
           }
         }
       ],

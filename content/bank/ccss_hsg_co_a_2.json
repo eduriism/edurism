@@ -187,38 +187,6 @@
       "source_id": "edurism",
       "origin": "generated",
       "review": "auto"
-    },
-    {
-      "id": "ccss_hsg_co_a_2__g8",
-      "concept": "ccss_hsg_co_a_2",
-      "text": {
-        "en": "A map sends each point $(x, y)$ to $f(x, y) = (3x, y)$. What is the x-coordinate of $f(4, 6)$?",
-        "de": "Eine Abbildung sendet jeden Punkt $(x, y)$ auf $f(x, y) = (3x, y)$. Wie lautet die x-Koordinate von $f(4, 6)$?",
-        "tr": "Bir dönüşüm her $(x, y)$ noktasını $f(x, y) = (3x, y)$ noktasına gönderir. $f(4, 6)$ noktasının x koordinatı nedir?",
-        "es": "Un mapa envía cada punto $(x, y)$ a $f(x, y) = (3x, y)$. ¿Cuál es la coordenada x de $f(4, 6)$?"
-      },
-      "answer": "12",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "map",
-          "text": {
-            "en": "map",
-            "de": "Abbildung",
-            "tr": "dönüşüm",
-            "es": "mapa"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
     }
   ]
 }

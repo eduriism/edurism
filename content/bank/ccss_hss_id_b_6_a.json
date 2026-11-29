@@ -49,47 +49,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_hss_id_b_6_a__g2",
-      "concept": "ccss_hss_id_b_6_a",
-      "text": {
-        "en": "A fitted function for the price of a bike is $P(y) = 500\\cdot 0.9^y$ euros, where $y$ is the number of years since purchase. What is the predicted price in euros after 1 years?",
-        "de": "Eine angepasste Funktion für den Preis eines Fahrrads ist $P(y) = 500\\cdot 0.9^y$ Euro, wobei $y$ die Anzahl der Jahre seit dem Kauf ist. Wie hoch ist der vorhergesagte Preis in Euro nach 1 Jahr?",
-        "tr": "Bir bisikletin fiyatı için uydurulmuş bir fonksiyon $P(y) = 500\\cdot 0.9^y$ avrodur, burada $y$ satın alındığı günden itibaren geçen yıl sayısıdır. 1 yıl sonra tahmin edilen fiyat kaç avrodur?",
-        "es": "Una función ajustada para el precio de una bicicleta es $P(y) = 500\\cdot 0.9^y$ euros, donde $y$ es el número de años desde la compra. ¿Cuál es el precio predicho en euros después de 1 año?"
-      },
-      "answer": "450",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "predicted",
-          "text": {
-            "en": "predicted",
-            "de": "vorhergesagte",
-            "tr": "tahmin edilen",
-            "es": "predicho"
-          }
-        },
-        {
-          "id": "price",
-          "text": {
-            "en": "price",
-            "de": "Preis",
-            "tr": "fiyat",
-            "es": "precio"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_hss_id_b_6_a__g3",
       "concept": "ccss_hss_id_b_6_a",
       "text": {
@@ -272,47 +231,6 @@
             "de": "Modell",
             "tr": "model",
             "es": "modelo"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_hss_id_b_6_a__g8",
-      "concept": "ccss_hss_id_b_6_a",
-      "text": {
-        "en": "A model for the cost of a taxi ride is $C(d) = 3 + 2d$ euros, where $d$ is the distance in kilometres. What is the predicted cost in euros for a ride of 6 kilometres?",
-        "de": "Ein Modell für die Kosten einer Taxifahrt ist $C(d) = 3 + 2d$ Euro, wobei $d$ die Entfernung in Kilometern ist. Welche vorhergesagten Kosten in Euro ergibt das für eine Fahrt von 6 Kilometern?",
-        "tr": "Bir taksi yolculuğunun maliyeti için bir model $C(d) = 3 + 2d$ avrodur, burada $d$ kilometre cinsinden mesafedir. 6 kilometrelik bir yolculuk için tahmin edilen maliyet kaç avrodur?",
-        "es": "Un modelo para el costo de un viaje en taxi es $C(d) = 3 + 2d$ euros, donde $d$ es la distancia en kilómetros. ¿Cuál es el costo previsto en euros para un viaje de 6 kilómetros?"
-      },
-      "answer": "15",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "predicted",
-          "text": {
-            "en": "predicted",
-            "de": "vorhergesagten",
-            "tr": "tahmin edilen",
-            "es": "previsto"
-          }
-        },
-        {
-          "id": "distance",
-          "text": {
-            "en": "distance",
-            "de": "Entfernung",
-            "tr": "mesafe",
-            "es": "distancia"
           }
         }
       ],

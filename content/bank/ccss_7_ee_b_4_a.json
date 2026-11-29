@@ -102,28 +102,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_7_ee_b_4_a__g3",
-      "concept": "ccss_7_ee_b_4_a",
-      "text": {
-        "en": "A number is multiplied by 6, then 2 is added, and the result is 38. What is the number?",
-        "de": "Eine Zahl wird mit 6 multipliziert, dann werden 2 addiert, und das Ergebnis ist 38. Wie lautet die Zahl?",
-        "tr": "Bir sayı 6 ile çarpılıyor, sonra 2 ekleniyor ve sonuç 38 oluyor. Sayı kaçtır?",
-        "es": "Un número se multiplica por 6, luego se suma 2 y el resultado es 38. ¿Cuál es el número?"
-      },
-      "answer": "6",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_7_ee_b_4_a__g4",
       "concept": "ccss_7_ee_b_4_a",
       "text": {
@@ -165,69 +143,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_7_ee_b_4_a__g5",
-      "concept": "ccss_7_ee_b_4_a",
-      "text": {
-        "en": "The perimeter of a rectangle is 30 cm. Its length is 5 cm. What is its width in cm?",
-        "de": "Der Umfang eines Rechtecks beträgt 30 cm. Seine Länge beträgt 5 cm. Wie groß ist seine Breite in cm?",
-        "tr": "Bir dikdörtgenin çevresi 30 cm. Uzun kenarı 5 cm. Genişliği kaç cm'dir?",
-        "es": "El perímetro de un rectángulo es 30 cm. Su largo es 5 cm. ¿Cuál es su ancho en cm?"
-      },
-      "answer": "10",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "perimeter",
-          "text": {
-            "en": "perimeter",
-            "de": "Umfang",
-            "tr": "çevresi",
-            "es": "perímetro"
-          }
-        },
-        {
-          "id": "width",
-          "text": {
-            "en": "width",
-            "de": "Breite",
-            "tr": "genişliği",
-            "es": "ancho"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_7_ee_b_4_a__g6",
-      "concept": "ccss_7_ee_b_4_a",
-      "text": {
-        "en": "A number is multiplied by 4, then 5 is added, and the result is 25. What is the number?",
-        "de": "Eine Zahl wird mit 4 multipliziert, dann werden 5 addiert, und das Ergebnis ist 25. Wie lautet die Zahl?",
-        "tr": "Bir sayı 4 ile çarpılıyor, sonra 5 ekleniyor ve sonuç 25 oluyor. Sayı kaçtır?",
-        "es": "Un número se multiplica por 4, luego se suma 5 y el resultado es 25. ¿Cuál es el número?"
-      },
-      "answer": "5",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_7_ee_b_4_a__g7",
       "concept": "ccss_7_ee_b_4_a",
       "text": {
@@ -246,6 +161,38 @@
             "de": "Grundgebühr",
             "tr": "sabit",
             "es": "fija"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ee_b_4__g1",
+      "concept": "ccss_7_ee_b_4_a",
+      "text": {
+        "en": "A shop sells pens for 4 euros each. Sam pays 28 euros in total for some pens. How many pens did Sam buy?",
+        "de": "Ein Laden verkauft Stifte für 4 Euro das Stück. Sam bezahlt insgesamt 28 Euro für einige Stifte. Wie viele Stifte hat Sam gekauft?",
+        "tr": "Bir dükkan kalemleri her biri 4 euroya satıyor. Sam, bazı kalemler için toplam 28 euro ödüyor. Sam kaç kalem almış?",
+        "es": "Una tienda vende bolígrafos a 4 euros cada uno. Sam paga 28 euros en total por varios bolígrafos. ¿Cuántos bolígrafos compró Sam?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "total",
+          "text": {
+            "en": "total",
+            "de": "insgesamt",
+            "tr": "toplam",
+            "es": "total"
           }
         }
       ],

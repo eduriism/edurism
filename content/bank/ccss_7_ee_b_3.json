@@ -40,38 +40,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_7_ee_b_3__g2",
-      "concept": "ccss_7_ee_b_3",
-      "text": {
-        "en": "A rope is 8 metres long. You cut off 5/8 of its length. How many metres of rope are left?",
-        "de": "Ein Seil ist 8 Meter lang. Du schneidest 5/8 seiner Länge ab. Wie viele Meter Seil bleiben übrig?",
-        "tr": "Bir ip 8 metre uzunluğundadır. Uzunluğunun 5/8'ini kesip atıyorsunuz. Ipten kaç metre kalır?",
-        "es": "Una cuerda mide 8 metros de largo. Cortas 5/8 de su longitud. ¿Cuántos metros de cuerda quedan?"
-      },
-      "answer": "3",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "metre",
-          "text": {
-            "en": "metres",
-            "de": "Meter",
-            "tr": "metre",
-            "es": "metros"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_7_ee_b_3__g3",
       "concept": "ccss_7_ee_b_3",
       "text": {
@@ -126,88 +94,86 @@
       "review": "auto"
     },
     {
-      "id": "ccss_7_ee_b_3__g5",
+      "id": "ccss_7_ns_a_3_1",
       "concept": "ccss_7_ee_b_3",
-      "text": {
-        "en": "A tank holds 20 litres. Sam pours out 4.5 litres, then adds 3.75 litres. How many litres are in the tank now?",
-        "de": "Ein Tank fasst 20 Liter. Sam gießt 4,5 Liter aus und gießt dann 3,75 Liter hinzu. Wie viele Liter sind jetzt im Tank?",
-        "tr": "Bir tank 20 litre alabilir. Sam 4,5 litre boşaltır, sonra 3,75 litre ekler. Tankta şimdi kaç litre var?",
-        "es": "Un tanque contiene 20 litros. Sam vierte 4,5 litros y luego añade 3,75 litros. ¿Cuántos litros hay ahora en el tanque?"
-      },
-      "answer": "19.25",
-      "answer_type": "decimal",
-      "key_terms": [
-        {
-          "id": "litre",
-          "text": {
-            "en": "litres",
-            "de": "Liter",
-            "tr": "litre",
-            "es": "litros"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_7_ee_b_3__g6",
-      "concept": "ccss_7_ee_b_3",
-      "text": {
-        "en": "A rope is 12 metres long. You cut off 3/4 of its length. How many metres of rope are left?",
-        "de": "Ein Seil ist 12 Meter lang. Du schneidest 3/4 seiner Länge ab. Wie viele Meter Seil bleiben übrig?",
-        "tr": "Bir ip 12 metre uzunluğundadır. Uzunluğunun 3/4'ünü kesip atıyorsunuz. Ipten kaç metre kalır?",
-        "es": "Una cuerda mide 12 metros de largo. Cortas 3/4 de su longitud. ¿Cuántos metros de cuerda quedan?"
-      },
-      "answer": "3",
+      "answer": "12",
       "answer_type": "integer",
+      "text": {
+        "de": "Eine Bank berechnet für ein Girokonto eine Kontoführungsgebühr von \\$7,50 pro Monat. Auf einem Bankkonto sind \\$85,00. Es wird kein Geld eingezahlt oder abgehoben, außer der Gebühr. Nach wie vielen Monaten ist der Kontostand negativ?",
+        "en": "A bank charges a service fee of \\$7.50 per month for a checking account. A bank account has \\$85.00. If no money is deposited or withdrawn except the service charge, how many months until the account balance is negative?",
+        "tr": "Bir banka, vadesiz hesap için aylık \\$7,50 hizmet ücreti alıyor. Bir banka hesabında \\$85,00 var. Hizmet ücretinin dışında hesaba para yatırılmıyor ve hesaptan para çekilmiyorsa, hesap bakiyesi kaç ay sonra negatif olur?",
+        "es": "Un banco cobra una tarifa de servicio de \\$7,50 al mes por una cuenta corriente. En una cuenta bancaria hay \\$85,00. Si no se deposita ni se retira dinero, excepto el cargo por servicio, ¿cuántos meses pasan hasta que el saldo de la cuenta sea negativo?"
+      },
+      "key_terms": [],
+      "translation_status": {
+        "de": "machine",
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "im_6_8",
+      "source_ref": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 5, Lesson 14, Practice Problem 1",
+        "url": "https://im.kendallhunt.com/MS/students/2/5/14/practice.html"
+      },
+      "origin": "imported",
+      "review": "human"
+    },
+    {
+      "id": "ccss_7_ns_a_3_3",
+      "concept": "ccss_7_ee_b_3",
+      "answer": "-17",
+      "answer_type": "integer",
+      "text": {
+        "de": "Berechne den Wert des Terms. $-22 -(-5)$",
+        "en": "Find the value of the expression. $-22 -(-5)$",
+        "tr": "$-22 -(-5)$ ifadesinin değerini bulun.",
+        "es": "Halla el valor de la expresión. $-22 -(-5)$"
+      },
       "key_terms": [
         {
-          "id": "metre",
+          "id": "expression",
           "text": {
-            "en": "metres",
-            "de": "Meter",
-            "tr": "metre",
-            "es": "metros"
+            "de": "Term",
+            "en": "expression",
+            "tr": "ifade",
+            "es": "expresión"
           }
         }
       ],
       "translation_status": {
-        "en": "human",
         "de": "machine",
+        "en": "human",
         "tr": "machine",
         "es": "machine"
       },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
+      "source_id": "im_6_8",
+      "source_ref": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 5, Lesson 13, Practice Problem 3",
+        "url": "https://im.kendallhunt.com/MS/students/2/5/13/practice.html"
+      },
+      "origin": "imported",
+      "review": "human"
     },
     {
-      "id": "ccss_7_ee_b_3__g7",
+      "id": "ccss_7_ns_a_3__g1",
       "concept": "ccss_7_ee_b_3",
       "text": {
-        "en": "A tank holds 30 litres. Sam pours out 8.2 litres, then adds 5.6 litres. How many litres are in the tank now?",
-        "de": "Ein Tank fasst 30 Liter. Sam gießt 8,2 Liter aus und gießt dann 5,6 Liter hinzu. Wie viele Liter sind jetzt im Tank?",
-        "tr": "Bir tank 30 litre alabilir. Sam 8,2 litre boşaltır, sonra 5,6 litre ekler. Tankta şimdi kaç litre var?",
-        "es": "Un tanque contiene 30 litros. Sam vierte 8,2 litros y luego añade 5,6 litros. ¿Cuántos litros hay ahora en el tanque?"
+        "en": "A bag has 12.5 kilograms of rice. Ten equal bags are made from it. What is the mass of each bag in kilograms?",
+        "de": "Ein Sack hat 12,5 Kilogramm Reis. Daraus werden zehn gleich schwere Säcke gemacht. Wie viel Masse hat jeder Sack in Kilogramm?",
+        "tr": "Bir torbada 12,5 kilogram pirinç var. Bundan on eşit torba yapılıyor. Her torbanın kütlesi kaç kilogramdır?",
+        "es": "Una bolsa tiene 12,5 kilogramos de arroz. Con ese arroz se hacen diez bolsas iguales. ¿Cuál es la masa de cada bolsa en kilogramos?"
       },
-      "answer": "27.4",
+      "answer": "1.25",
       "answer_type": "decimal",
       "key_terms": [
         {
-          "id": "litre",
+          "id": "kilograms",
           "text": {
-            "en": "litres",
-            "de": "Liter",
-            "tr": "litre",
-            "es": "litros"
+            "en": "kilograms",
+            "de": "Kilogramm",
+            "tr": "kilogram",
+            "es": "kilogramos"
           }
         }
       ],

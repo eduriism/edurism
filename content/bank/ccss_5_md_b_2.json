@@ -72,38 +72,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_5_md_b_2__g3",
-      "concept": "ccss_5_md_b_2",
-      "text": {
-        "en": "Three beakers hold 1/4, 1/4 and 1/2 liters of liquid. If the total is shared equally among 4 identical beakers, how many liters does each beaker hold?",
-        "de": "Drei Messbecher fassen 1/4, 1/4 und 1/2 Liter Flüssigkeit. Wenn die Gesamtmenge gleichmäßig auf 4 gleiche Messbecher verteilt wird, wie viele Liter fasst dann jeder Becher?",
-        "es": "Tres vasos graduados contienen 1/4, 1/4 y 1/2 litros de líquido. Si el total se reparte por igual entre 4 vasos graduados idénticos, ¿cuántos litros contiene cada vaso?",
-        "tr": "Üç ölçekli kap sırasıyla 1/4, 1/4 ve 1/2 litre sıvı tutuyor. Toplam miktar eşit olarak 4 özdeş ölçekli kaba paylaştırılırsa, her kap kaç litre tutar?"
-      },
-      "answer": "0.25",
-      "answer_type": "decimal",
-      "key_terms": [
-        {
-          "id": "identical",
-          "text": {
-            "en": "identical",
-            "de": "gleiche",
-            "es": "idénticos",
-            "tr": "özdeş"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "es": "machine",
-        "tr": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_5_md_b_2__g5",
       "concept": "ccss_5_md_b_2",
       "text": {

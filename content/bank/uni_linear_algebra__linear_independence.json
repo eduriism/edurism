@@ -225,47 +225,6 @@
       "source_id": "edurism",
       "origin": "generated",
       "review": "auto"
-    },
-    {
-      "id": "uni_linear_algebra__linear_independence__g8",
-      "concept": "uni_linear_algebra__linear_independence",
-      "text": {
-        "en": "A homogeneous system has the coefficient matrix with rows $(1, 2, 5)$ and $(0, 1, 7)$ and $(0, 0, 0)$. How many free variables does the solution have? Give the number.",
-        "de": "Ein homogenes System hat die Koeffizientenmatrix mit den Zeilen $(1, 2, 5)$ und $(0, 1, 7)$ und $(0, 0, 0)$. Wie viele freie Variablen hat die Lösung? Gib die Anzahl an.",
-        "tr": "Bir homojen sistemin katsayı matrisinin satırları $(1, 2, 5)$, $(0, 1, 7)$ ve $(0, 0, 0)$'dır. Çözümün kaç serbest değişkeni vardır? Sayıyı yazın.",
-        "es": "Un sistema homogéneo tiene la matriz de coeficientes con filas $(1, 2, 5)$ y $(0, 1, 7)$ y $(0, 0, 0)$. ¿Cuántas variables libres tiene la solución? Indique el número."
-      },
-      "answer": "1",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "free_variables",
-          "text": {
-            "en": "free variables",
-            "de": "freie Variablen",
-            "tr": "serbest değişken",
-            "es": "variables libres"
-          }
-        },
-        {
-          "id": "homogeneous",
-          "text": {
-            "en": "homogeneous",
-            "de": "homogenes",
-            "tr": "homojen",
-            "es": "homogéneo"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
     }
   ]
 }

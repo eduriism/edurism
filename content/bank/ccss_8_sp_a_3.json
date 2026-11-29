@@ -145,70 +145,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_8_sp_a_3__g5",
-      "concept": "ccss_8_sp_a_3",
-      "text": {
-        "en": "A plant grows by a fixed amount each day. The model is $h = 3t + 10$, where $h$ is height in cm and $t$ is days. What is the height in cm at the start, when $t = 0$?",
-        "de": "Eine Pflanze wächst jeden Tag um einen festen Betrag. Das Modell lautet $h = 3t + 10$, wobei $h$ die Höhe in cm und $t$ die Tage sind. Wie groß ist die Höhe in cm am Anfang, also bei $t = 0$?",
-        "tr": "Bir bitki her gün sabit bir miktar büyür. Model $h = 3t + 10$ şeklindedir, burada $h$ cm cinsinden boydur ve $t$ gündür. $t = 0$ iken, başlangıçtaki boy kaç cm'dir?",
-        "es": "Una planta crece una cantidad fija cada día. El modelo es $h = 3t + 10$, donde $h$ es la altura en cm y $t$ son días. ¿Cuál es la altura en cm al principio, cuando $t = 0$?"
-      },
-      "answer": "10",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "height",
-          "text": {
-            "en": "height",
-            "de": "Höhe",
-            "tr": "boy",
-            "es": "altura"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_8_sp_a_3__g6",
-      "concept": "ccss_8_sp_a_3",
-      "text": {
-        "en": "The cost of a taxi ride in euros is modelled by $C = 1.5k + 4$, where $k$ is the number of kilometres. By how many euros does the cost increase for each extra kilometre?",
-        "de": "Die Kosten einer Taxifahrt in Euro werden durch $C = 1.5k + 4$ modelliert, wobei $k$ die Anzahl der Kilometer ist. Um wie viele Euro steigen die Kosten für jeden zusätzlichen Kilometer?",
-        "tr": "Bir taksi yolculuğunun ücreti euro cinsinden $C = 1.5k + 4$ ile modellenir, burada $k$ kilometre sayısıdır. Her ek kilometrede ücret kaç euro artar?",
-        "es": "El costo de un viaje en taxi en euros se modela con $C = 1.5k + 4$, donde $k$ es el número de kilómetros. ¿En cuántos euros aumenta el costo por cada kilómetro adicional?"
-      },
-      "answer": "1.5",
-      "answer_type": "decimal",
-      "key_terms": [
-        {
-          "id": "increase",
-          "text": {
-            "en": "increase",
-            "de": "steigen",
-            "tr": "artar",
-            "es": "aumenta"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_8_sp_a_3__g7",
       "concept": "ccss_8_sp_a_3",
       "text": {
@@ -250,41 +186,32 @@
       "review": "auto"
     },
     {
-      "id": "ccss_8_sp_a_3__g8",
+      "id": "ccss_hss_id_c_7__g1",
       "concept": "ccss_8_sp_a_3",
       "text": {
-        "en": "A car company models the fuel used, $F = 0.05d + 3$, where $F$ is litres and $d$ is kilometres driven. How many litres does the model predict for $d = 0$?",
-        "de": "Ein Autohersteller modelliert den Kraftstoffverbrauch, $F = 0.05d + 3$, wobei $F$ Liter und $d$ die gefahrenen Kilometer sind. Wie viele Liter sagt das Modell für $d = 0$ voraus?",
-        "tr": "Bir otomobil şirketi harcanan yakıtı $F = 0.05d + 3$ ile modeller, burada $F$ litre ve $d$ sürülen kilometredir. $d = 0$ için model kaç litre tahmin eder?",
-        "es": "Una empresa automotriz modela el combustible usado, $F = 0.05d + 3$, donde $F$ son litros y $d$ son kilómetros recorridos. ¿Cuántos litros predice el modelo para $d = 0$?"
+        "en": "A shop's model is $S(w) = 20w + 150$, where $S$ is the sales in euros in week $w$. What are the sales in euros in week 0?",
+        "de": "Das Modell eines Ladens ist $S(w) = 20w + 150$, wobei $S$ die Umsätze in Euro in der Woche $w$ sind. Wie hoch sind die Umsätze in Euro in Woche 0?",
+        "es": "El modelo de una tienda es $S(w) = 20w + 150$, donde $S$ son las ventas en euros en la semana $w$. ¿Cuáles son las ventas en euros en la semana 0?",
+        "tr": "Bir dükkanın modeli $S(w) = 20w + 150$ şeklindedir; burada $S$, $w$. haftadaki satış tutarıdır (euro cinsinden). 0. haftadaki satış tutarı nedir?"
       },
-      "answer": "3",
+      "answer": "150",
       "answer_type": "integer",
       "key_terms": [
         {
-          "id": "litres",
+          "id": "sales",
           "text": {
-            "en": "litres",
-            "de": "Liter",
-            "tr": "litre",
-            "es": "litros"
-          }
-        },
-        {
-          "id": "predict",
-          "text": {
-            "en": "predicts",
-            "de": "voraus",
-            "tr": "tahmin eder",
-            "es": "predice"
+            "en": "sales",
+            "de": "Umsätze",
+            "es": "ventas",
+            "tr": "satış"
           }
         }
       ],
       "translation_status": {
         "en": "human",
         "de": "machine",
-        "tr": "machine",
-        "es": "machine"
+        "es": "machine",
+        "tr": "machine"
       },
       "source_id": "edurism",
       "origin": "generated",

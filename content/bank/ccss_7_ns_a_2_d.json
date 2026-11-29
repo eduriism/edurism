@@ -186,38 +186,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_7_ns_a_2_d__g6",
-      "concept": "ccss_7_ns_a_2_d",
-      "text": {
-        "en": "Write $\\frac{7}{20}$ as a decimal. What is the decimal?",
-        "de": "Schreibe $\\frac{7}{20}$ als Dezimalzahl. Wie lautet die Dezimalzahl?",
-        "tr": "$\\frac{7}{20}$ sayısını ondalık sayı olarak yazın. Ondalık sayı nedir?",
-        "es": "Escribe $\\frac{7}{20}$ como decimal. ¿Cuál es el decimal?"
-      },
-      "answer": "0.35",
-      "answer_type": "decimal",
-      "key_terms": [
-        {
-          "id": "decimal",
-          "text": {
-            "en": "decimal",
-            "de": "Dezimalzahl",
-            "tr": "ondalık sayı",
-            "es": "decimal"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_7_ns_a_2_d__g7",
       "concept": "ccss_7_ns_a_2_d",
       "text": {
@@ -227,47 +195,6 @@
         "es": "Una jarra contiene 3 litros de agua. Repártelos en partes iguales entre 4 vasos. ¿Cuál es la cantidad por vaso como decimal?"
       },
       "answer": "0.75",
-      "answer_type": "decimal",
-      "key_terms": [
-        {
-          "id": "litre",
-          "text": {
-            "en": "litres",
-            "de": "Liter",
-            "tr": "litre",
-            "es": "litros"
-          }
-        },
-        {
-          "id": "glass",
-          "text": {
-            "en": "glasses",
-            "de": "Gläser",
-            "tr": "bardak",
-            "es": "vasos"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_7_ns_a_2_d__g8",
-      "concept": "ccss_7_ns_a_2_d",
-      "text": {
-        "en": "A jug holds 5 litres of water. Divide this equally among 8 glasses. What is the amount per glass as a decimal?",
-        "de": "Ein Krug enthält 5 Liter Wasser. Teile dies gleichmäßig auf 8 Gläser auf. Wie viel Wasser ist pro Glas als Dezimalzahl?",
-        "tr": "Bir sürahide 5 litre su vardır. Bu suyu 8 bardak arasında eşit olarak paylaştırın. Her bardaktaki miktar ondalık sayı olarak nedir?",
-        "es": "Una jarra contiene 5 litros de agua. Repártelos en partes iguales entre 8 vasos. ¿Cuál es la cantidad por vaso como decimal?"
-      },
-      "answer": "0.625",
       "answer_type": "decimal",
       "key_terms": [
         {

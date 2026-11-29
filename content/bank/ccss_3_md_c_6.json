@@ -131,47 +131,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_3_md_c_6__g5",
-      "concept": "ccss_3_md_c_6",
-      "text": {
-        "en": "A rectangle is covered by rows of unit squares. There are 3 rows with 5 squares in each row. How many square centimetres is the area?",
-        "de": "Ein Rechteck ist mit Reihen von Einheitsquadraten bedeckt. Es gibt 3 Reihen mit je 5 Quadraten in jeder Reihe. Wie viele Quadratzentimeter beträgt der Flächeninhalt?",
-        "tr": "Bir dikdörtgen birim karelerin sıralarıyla kaplanmıştır. 3 sıra vardır ve her sırada 5 kare bulunur. Alanı kaç santimetrekaredir?",
-        "es": "Un rectángulo está cubierto por filas de cuadrados unitarios. Hay 3 filas con 5 cuadrados en cada fila. ¿Cuál es el área en centímetros cuadrados?"
-      },
-      "answer": "15",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "row",
-          "text": {
-            "en": "rows",
-            "de": "Reihen",
-            "tr": "sıra",
-            "es": "filas"
-          }
-        },
-        {
-          "id": "unit_square",
-          "text": {
-            "en": "square centimetres",
-            "de": "Quadratzentimeter",
-            "tr": "santimetrekaredir",
-            "es": "centímetros cuadrados"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_3_md_c_6__g6",
       "concept": "ccss_3_md_c_6",
       "text": {
@@ -213,32 +172,32 @@
       "review": "auto"
     },
     {
-      "id": "ccss_3_md_c_6__g7",
+      "id": "ccss_3_md_c_5__g1",
       "concept": "ccss_3_md_c_6",
       "text": {
-        "en": "A tile floor is 5 tiles long and 4 tiles wide, and each tile is one square metre. What is the area of the floor in square metres?",
-        "de": "Ein Fliesenboden ist 5 Fliesen lang und 4 Fliesen breit, und jede Fliese ist ein Quadratmeter. Wie groß ist die Fläche des Bodens in Quadratmetern?",
-        "tr": "Bir karo zemin 5 karo uzunluğunda ve 4 karo genişliğindedir. Her karo bir metrekaredir. Zeminin alanı kaç metrekaredir?",
-        "es": "Un suelo de baldosas tiene 5 baldosas de largo y 4 baldosas de ancho, y cada baldosa es un metro cuadrado. ¿Cuál es el área del suelo en metros cuadrados?"
+        "en": "A rectangle is 6 m long and 4 m wide. What is its area in square metres?",
+        "de": "Ein Rechteck ist 6 m lang und 4 m breit. Wie groß ist sein Flächeninhalt in Quadratmetern?",
+        "tr": "Bir dikdörtgenin uzunluğu 6 m ve genişliği 4 m. Alanı kaç metrekaredir?",
+        "es": "Un rectángulo mide 6 m de largo y 4 m de ancho. ¿Cuál es su área en metros cuadrados?"
       },
-      "answer": "20",
+      "answer": "24",
       "answer_type": "integer",
       "key_terms": [
         {
-          "id": "tile",
+          "id": "rectangle",
           "text": {
-            "en": "tiles",
-            "de": "Fliesen",
-            "tr": "karo",
-            "es": "baldosas"
+            "en": "rectangle",
+            "de": "Rechteck",
+            "tr": "dikdörtgen",
+            "es": "rectángulo"
           }
         },
         {
           "id": "area",
           "text": {
             "en": "area",
-            "de": "Fläche",
-            "tr": "alanı",
+            "de": "Flächeninhalt",
+            "tr": "alan",
             "es": "área"
           }
         }
@@ -254,33 +213,33 @@
       "review": "auto"
     },
     {
-      "id": "ccss_3_md_c_6__g8",
+      "id": "ccss_3_md_c_5__g2",
       "concept": "ccss_3_md_c_6",
       "text": {
-        "en": "A sheet of paper is covered by 5 rows of stickers, with 7 stickers in each row. Each sticker is one square inch. How many square inches is the sheet covered by?",
-        "de": "Ein Blatt Papier ist mit 5 Reihen von Aufklebern bedeckt, mit je 7 Aufklebern in jeder Reihe. Jeder Aufkleber ist ein Quadratzoll. Wie viele Quadratzoll bedeckt das Blatt?",
-        "tr": "Bir kâğıt parçası 5 sıra çıkartmayla kaplanmıştır ve her sırada 7 çıkartma vardır. Her çıkartma bir square inch büyüklüğündedir. Kâğıt kaç square inch ile kaplıdır?",
-        "es": "Una hoja de papel está cubierta por 5 filas de pegatinas, con 7 pegatinas en cada fila. Cada pegatina es un pulgada cuadrada. ¿Cuántas pulgadas cuadradas cubren la hoja?"
+        "en": "A rectangle has an area of 24 square metres and a width of 4 m. What is its length in metres?",
+        "de": "Ein Rechteck hat einen Flächeninhalt von 24 Quadratmetern und eine Breite von 4 m. Wie lang ist es in Metern?",
+        "tr": "Bir dikdörtgenin alanı 24 metrekare ve genişliği 4 m. Uzunluğu kaç metredir?",
+        "es": "Un rectángulo tiene un área de 24 metros cuadrados y un ancho de 4 m. ¿Cuál es su largo en metros?"
       },
-      "answer": "35",
+      "answer": "6",
       "answer_type": "integer",
       "key_terms": [
         {
-          "id": "sticker",
+          "id": "width",
           "text": {
-            "en": "stickers",
-            "de": "Aufklebern",
-            "tr": "çıkartma",
-            "es": "pegatinas"
+            "en": "width",
+            "de": "Breite",
+            "tr": "genişlik",
+            "es": "ancho"
           }
         },
         {
-          "id": "row",
+          "id": "length",
           "text": {
-            "en": "rows",
-            "de": "Reihen",
-            "tr": "sıra",
-            "es": "filas"
+            "en": "length",
+            "de": "lang",
+            "tr": "uzunluk",
+            "es": "largo"
           }
         }
       ],

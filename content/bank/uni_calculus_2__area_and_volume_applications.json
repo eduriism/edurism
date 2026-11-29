@@ -217,43 +217,6 @@
       "source_id": "edurism",
       "origin": "generated",
       "review": "auto"
-    },
-    {
-      "id": "uni_calculus_2__area_and_volume_applications__g7",
-      "concept": "uni_calculus_2__area_and_volume_applications",
-      "text": {
-        "en": "The region under $y = x^2$ from $x = 0$ to $x = 1$ is rotated about the x-axis. Find the volume of the solid in cubic units, in terms of $\\pi$ as a fraction times $\\pi$; give the coefficient only.",
-        "tr": "$x = 0$ ile $x = 1$ arasında, $y = x^2$ eğrisinin altındaki bölge x ekseni etrafında döndürülüyor. Katı cismin hacmini küp birim cinsinden bulun; $\\pi$ cinsinden bir kesir çarpı $\\pi$ olarak, yalnızca katsayıyı verin.",
-        "es": "La región bajo $y = x^2$ desde $x = 0$ hasta $x = 1$ se hace girar alrededor del eje x. Halla el volumen del sólido en unidades cúbicas, en términos de $\\pi$ como fracción por $\\pi$; da solo el coeficiente."
-      },
-      "answer": "0.2",
-      "answer_type": "decimal",
-      "key_terms": [
-        {
-          "id": "rotated",
-          "text": {
-            "en": "rotated",
-            "tr": "döndürülüyor",
-            "es": "girar"
-          }
-        },
-        {
-          "id": "solid",
-          "text": {
-            "en": "solid",
-            "tr": "katı cismin",
-            "es": "sólido"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
     }
   ]
 }

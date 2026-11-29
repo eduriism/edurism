@@ -136,38 +136,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_3_nf_a_1__g5",
-      "concept": "ccss_3_nf_a_1",
-      "text": {
-        "en": "A cake is cut into 8 equal pieces. What fraction of the cake is one piece?",
-        "de": "Ein Kuchen wird in 8 gleich große Stücke geschnitten. Welcher Bruchteil des Kuchens ist ein Stück?",
-        "tr": "Bir pasta 8 eşit dilime kesilmiştir. Bir dilim pastanın hangi kesridir?",
-        "es": "Un pastel se corta en 8 trozos iguales. ¿Qué fracción del pastel es un trozo?"
-      },
-      "answer": "0.125",
-      "answer_type": "decimal",
-      "key_terms": [
-        {
-          "id": "equal_pieces",
-          "text": {
-            "en": "equal pieces",
-            "de": "gleich große Stücke",
-            "tr": "eşit dilime",
-            "es": "trozos iguales"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_3_nf_a_1__g6",
       "concept": "ccss_3_nf_a_1",
       "text": {
@@ -218,38 +186,6 @@
             "de": "gleich große Stücke",
             "tr": "eşit dilime",
             "es": "trozos iguales"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_3_nf_a_1__g8",
-      "concept": "ccss_3_nf_a_1",
-      "text": {
-        "en": "A rope is 5 m long and is cut into 5 equal pieces. How long is 2 of these pieces together, in metres?",
-        "de": "Ein Seil ist 5 m lang und wird in 5 gleich große Stücke geschnitten. Wie lang sind 2 dieser Stücke zusammen, in Metern?",
-        "tr": "Bir ip 5 m uzunluğundadır ve 5 eşit parçaya kesilmiştir. Bu parçalardan 2 tanesi birlikte kaç metre uzunluğundadır?",
-        "es": "Una cuerda mide 5 m de largo y se corta en 5 trozos iguales. ¿Cuánto miden 2 de estos trozos juntos, en metros?"
-      },
-      "answer": "2",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "pieces",
-          "text": {
-            "en": "pieces",
-            "de": "Stücke",
-            "tr": "parçaya",
-            "es": "trozos"
           }
         }
       ],

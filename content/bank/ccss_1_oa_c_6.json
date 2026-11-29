@@ -84,28 +84,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_1_oa_c_6__g4",
-      "concept": "ccss_1_oa_c_6",
-      "text": {
-        "en": "What is 15 - 8?",
-        "de": "Was ist 15 - 8?",
-        "tr": "15 - 8 kaç eder?",
-        "es": "¿Cuánto es 15 - 8?"
-      },
-      "answer": "7",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_1_oa_c_6__g5",
       "concept": "ccss_1_oa_c_6",
       "text": {
@@ -150,39 +128,27 @@
       "review": "auto"
     },
     {
-      "id": "ccss_1_oa_c_6__g7",
+      "id": "ccss_2_oa_b_2__g1",
       "concept": "ccss_1_oa_c_6",
       "text": {
-        "en": "A box holds 8 pencils. Sam puts in 7 more pencils. How many pencils are in the box now?",
-        "de": "In einer Schachtel liegen 8 Stifte. Sam legt noch 7 Stifte hinein. Wie viele Stifte liegen jetzt in der Schachtel?",
-        "tr": "Bir kutuya 8 kalem sığar. Sam kutuya 7 kalem daha koyar. Şimdi kutuda kaç kalem var?",
-        "es": "Una caja contiene 8 lápices. Sam pone 7 lápices más. ¿Cuántos lápices hay en la caja ahora?"
+        "en": "A bag has 14 marbles. 6 marbles are red and the rest are blue. How many marbles are blue?",
+        "de": "Eine Tasche hat 14 Murmeln. 6 Murmeln sind rot und der Rest ist blau. Wie viele Murmeln sind blau?",
+        "tr": "Bir torbada 14 bilye var. 6 bilye kırmızı, geri kalanı ise mavi. Kaç bilye mavi?",
+        "es": "Una bolsa tiene 14 canicas. 6 canicas son rojas y el resto son azules. ¿Cuántas canicas son azules?"
       },
-      "answer": "15",
+      "answer": "8",
       "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_1_oa_c_6__g8",
-      "concept": "ccss_1_oa_c_6",
-      "text": {
-        "en": "What is 7 + 9?",
-        "de": "Was ist 7 + 9?",
-        "tr": "7 + 9 kaç eder?",
-        "es": "¿Cuánto es 7 + 9?"
-      },
-      "answer": "16",
-      "answer_type": "integer",
-      "key_terms": [],
+      "key_terms": [
+        {
+          "id": "marbles",
+          "text": {
+            "en": "marbles",
+            "de": "Murmeln",
+            "tr": "bilye",
+            "es": "canicas"
+          }
+        }
+      ],
       "translation_status": {
         "en": "human",
         "de": "machine",

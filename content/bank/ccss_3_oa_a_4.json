@@ -84,38 +84,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_3_oa_a_4__g4",
-      "concept": "ccss_3_oa_a_4",
-      "text": {
-        "en": "A number divided by 4 equals 9. What is the number?",
-        "de": "Eine Zahl geteilt durch 4 ergibt 9. Welche Zahl ist es?",
-        "tr": "Bir sayının 4'e bölümü 9'a eşittir. Sayı kaçtır?",
-        "es": "Un número dividido entre 4 es igual a 9. ¿Cuál es el número?"
-      },
-      "answer": "36",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "divided_by",
-          "text": {
-            "en": "divided by",
-            "de": "geteilt durch",
-            "tr": "bölümü",
-            "es": "dividido entre"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_3_oa_a_4__g5",
       "concept": "ccss_3_oa_a_4",
       "text": {
@@ -125,28 +93,6 @@
         "es": "Halla el número que falta: $12 \\times ? = 144$."
       },
       "answer": "12",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_3_oa_a_4__g6",
-      "concept": "ccss_3_oa_a_4",
-      "text": {
-        "en": "What number times 8 equals 48? Write the missing number.",
-        "de": "Welche Zahl mal 8 ergibt 48? Schreibe die fehlende Zahl auf.",
-        "tr": "Kaç ile çarpıldığında 8 sonucu 48 olur? Eksik sayıyı yazın.",
-        "es": "¿Qué número multiplicado por 8 es igual a 48? Escribe el número que falta."
-      },
-      "answer": "6",
       "answer_type": "integer",
       "key_terms": [],
       "translation_status": {
@@ -182,17 +128,27 @@
       "review": "auto"
     },
     {
-      "id": "ccss_3_oa_a_4__g8",
+      "id": "ccss_3_oa_b_6__g1",
       "concept": "ccss_3_oa_a_4",
       "text": {
-        "en": "Find the missing number: $\\frac{?}{3} = 5$.",
-        "de": "Finde die fehlende Zahl: $\\frac{?}{3} = 5$.",
-        "tr": "Eksik sayıyı bulun: $\\frac{?}{3} = 5$.",
-        "es": "Halla el número que falta: $\\frac{?}{3} = 5$."
+        "en": "What number times 8 equals 32?",
+        "de": "Welche Zahl mal 8 ergibt 32?",
+        "tr": "8 ile çarpıldığında 32 eden sayı kaçtır?",
+        "es": "¿Qué número por 8 es igual a 32?"
       },
-      "answer": "15",
+      "answer": "4",
       "answer_type": "integer",
-      "key_terms": [],
+      "key_terms": [
+        {
+          "id": "times",
+          "text": {
+            "en": "times",
+            "de": "mal",
+            "tr": "çarpıldığında",
+            "es": "por"
+          }
+        }
+      ],
       "translation_status": {
         "en": "human",
         "de": "machine",

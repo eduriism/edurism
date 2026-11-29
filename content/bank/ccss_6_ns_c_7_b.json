@@ -130,35 +130,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_6_ns_c_7_b__g6",
-      "concept": "ccss_6_ns_c_7_b",
-      "text": {
-        "en": "A bank account has a balance of -2.5 euros. Which is greater, this balance or a balance of -1.5 euros? Give the greater balance in euros.",
-        "tr": "Bir banka hesabının bakiyesi -2,5 eurodur. Bu bakiye mi yoksa -1,5 euro bakiye mi daha büyüktür? Daha büyük bakiyeyi euro cinsinden yazın.",
-        "es": "Una cuenta bancaria tiene un saldo de -2,5 euros. ¿Cuál es mayor, este saldo o un saldo de -1,5 euros? Indica el saldo mayor en euros."
-      },
-      "answer": "-1.5",
-      "answer_type": "decimal",
-      "key_terms": [
-        {
-          "id": "balance",
-          "text": {
-            "en": "balance",
-            "tr": "bakiye",
-            "es": "saldo"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_6_ns_c_7_b__g7",
       "concept": "ccss_6_ns_c_7_b",
       "text": {

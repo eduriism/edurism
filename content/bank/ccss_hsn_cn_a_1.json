@@ -136,38 +136,6 @@
       "review": "auto"
     },
     {
-      "id": "ccss_hsn_cn_a_1__g5",
-      "concept": "ccss_hsn_cn_a_1",
-      "text": {
-        "en": "Let $z = 2 + 4i$, where $i^2 = -1$. What is the imaginary part of $z^2$?",
-        "de": "Sei $z = 2 + 4i$, wobei $i^2 = -1$. Was ist der Imaginärteil von $z^2$?",
-        "tr": "$z = 2 + 4i$ olsun, burada $i^2 = -1$. $z^2$ ifadesinin sanal kısmı nedir?",
-        "es": "Sea $z = 2 + 4i$, donde $i^2 = -1$. ¿Cuál es la parte imaginaria de $z^2$?"
-      },
-      "answer": "16",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "imaginary_part",
-          "text": {
-            "en": "imaginary part",
-            "de": "Imaginärteil",
-            "tr": "sanal kısmı",
-            "es": "parte imaginaria"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
       "id": "ccss_hsn_cn_a_1__g6",
       "concept": "ccss_hsn_cn_a_1",
       "text": {

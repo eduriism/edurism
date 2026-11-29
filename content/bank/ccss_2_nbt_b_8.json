@@ -158,60 +158,6 @@
       "source_id": "edurism",
       "origin": "generated",
       "review": "auto"
-    },
-    {
-      "id": "ccss_2_nbt_b_8__g7",
-      "concept": "ccss_2_nbt_b_8",
-      "text": {
-        "en": "What is 582 plus 10?",
-        "de": "Was ist 582 plus 10?",
-        "tr": "582 artı 10 kaçtır?",
-        "es": "¿Cuánto es 582 más 10?"
-      },
-      "answer": "592",
-      "answer_type": "integer",
-      "key_terms": [],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
-    },
-    {
-      "id": "ccss_2_nbt_b_8__g8",
-      "concept": "ccss_2_nbt_b_8",
-      "text": {
-        "en": "A shop has 275 apples. It gets 100 more apples. How many apples does it have now?",
-        "de": "Ein Laden hat 275 Äpfel. Er bekommt 100 weitere Äpfel. Wie viele Äpfel hat er jetzt?",
-        "tr": "Bir dükkânda 275 elma var. Dükkâna 100 elma daha geliyor. Şimdi dükkânda kaç elma var?",
-        "es": "Una tienda tiene 275 manzanas. Recibe 100 manzanas más. ¿Cuántas manzanas tiene ahora?"
-      },
-      "answer": "375",
-      "answer_type": "integer",
-      "key_terms": [
-        {
-          "id": "shop",
-          "text": {
-            "en": "shop",
-            "de": "Laden",
-            "tr": "dükkân",
-            "es": "tienda"
-          }
-        }
-      ],
-      "translation_status": {
-        "en": "human",
-        "de": "machine",
-        "tr": "machine",
-        "es": "machine"
-      },
-      "source_id": "edurism",
-      "origin": "generated",
-      "review": "auto"
     }
   ]
 }
