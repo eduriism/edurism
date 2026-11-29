@@ -228,5 +228,8 @@
   "credits.intro": "Edurism builds on trusted open work: the map of school maths comes from the Math Coherence Map, an expert map of how Common Core standards build on each other, and every step shows its official standard text.",
   "credits.ai.title": "How the questions are made and checked",
   "credits.ai.body": "Each step has short practice questions written for its standard. Some come from Illustrative Mathematics and GSM8K; most are drafted with AI. A question is kept only if code computes and confirms its answer and it passes a separate review for clear wording. Translations are made with AI and labelled. The diagnosis itself never uses AI.",
-  "credits.sources": "Sources"
+  "credits.sources": "Sources",
+  "journey.label": "Your path",
+  "start.section.languages": "Your languages",
+  "start.section.exercise": "Your exercise"
 }

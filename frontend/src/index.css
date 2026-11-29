@@ -128,6 +128,25 @@
   @apply block min-h-12 w-full min-w-0 rounded-xl border-2 border-mist bg-white px-4 py-3 text-lg text-navy transition-colors placeholder:text-slate/70 hover:border-slate/50 focus:border-navy focus:outline-none aria-invalid:border-coral-ink;
 }
 
+/* The big numeric answer field of a question card: a soft well that lights up lime-wash on focus. */
+@utility field-answer {
+  @apply block min-h-16 w-full min-w-0 rounded-2xl border-2 border-navy/15 bg-cloud px-4 py-3 text-step-2 font-medium text-navy tabular-nums transition-colors placeholder:text-slate/70 hover:border-slate/50 focus:border-navy focus:bg-white focus:shadow-[0_0_0_4px_var(--color-lime-wash)] focus:outline-none aria-invalid:border-coral-ink;
+}
+
+/* Flow surfaces: a white card lifted over the navy band, without hard form borders. */
+@utility card {
+  @apply rounded-3xl bg-white p-5 shadow-[0_24px_48px_-28px_rgba(16,44,64,0.35)] ring-1 ring-navy/8 sm:p-8;
+}
+@utility card-inset {
+  @apply rounded-2xl bg-cloud p-4 sm:p-5;
+}
+@utility chip {
+  @apply inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-sm font-medium;
+}
+@utility btn-on-navy {
+  @apply btn border-2 border-cloud/60 text-cloud hover:bg-harbor;
+}
+
 /* Small marker for the learner's next step: the found node as a navy disc with a lime centre. */
 @utility found-node {
   @apply relative inline-block shrink-0 rounded-full bg-navy;
@@ -178,6 +197,37 @@
   }
 }
 
+/* Dotted map grounds: light pages and the navy band. */
+.bg-map {
+  background-image: radial-gradient(var(--color-mist) 1.2px, transparent 1.4px);
+  background-size: 24px 24px;
+}
+.band-map {
+  background-image: radial-gradient(var(--color-harbor) 1.2px, transparent 1.4px);
+  background-size: 24px 24px;
+}
+
+/* A node that lands when something real happens (a solved exercise, the found step). */
+.node-pop {
+  animation: trail-found 520ms var(--ease-out-soft) both;
+}
+
+/* Loading: three trail nodes pulse in turn. Static under reduced motion. */
+.loader-node {
+  animation: loader 1.2s ease-in-out infinite;
+}
+@keyframes loader {
+  0%,
+  100% {
+    opacity: 0.35;
+    transform: scale(0.8);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
 /* A new step of the flow slides in a little: it answers the learner's action. */
 .step-enter {
   animation: step-enter 260ms var(--ease-out-soft);
@@ -192,6 +242,9 @@
 @media (prefers-reduced-motion: reduce) {
   .trail-draw {
     stroke-dashoffset: 0;
+  }
+  .loader-node {
+    animation: none !important;
   }
   *,
   *::before,

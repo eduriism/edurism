@@ -1,5 +1,6 @@
 import { useId, useState, type SubmitEvent } from 'react';
 
+import { Arrow } from './Arrow';
 import { useT } from '../i18n/useT';
 import type { MessageKey } from '../i18n/translate';
 import { parseAnswer, type Fraction, type ParseError } from '../lib/answer';
@@ -69,7 +70,7 @@ export function AnswerInput({
           {hintText}
         </p>
       ) : null}
-      <div className="mt-3 flex gap-2">
+      <div className="mt-3 flex flex-wrap gap-3">
         <input
           id={inputId}
           type="text"
@@ -89,10 +90,11 @@ export function AnswerInput({
             setRaw(e.target.value);
             if (error !== null) setError(null);
           }}
-          className="field max-w-[16rem] text-xl tabular-nums disabled:opacity-60"
+          className="field-answer max-w-[14rem] flex-1 disabled:opacity-60"
         />
-        <button type="submit" disabled={disabled} className="btn-primary shrink-0">
+        <button type="submit" disabled={disabled} className="btn-primary min-h-16 shrink-0 px-7">
           {submitLabel ?? t('answer.submit')}
+          <Arrow />
         </button>
       </div>
       <p id={errorId} aria-live="polite" className="mt-2 min-h-6 text-base text-coral-ink">

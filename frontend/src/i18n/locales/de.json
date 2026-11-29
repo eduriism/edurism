@@ -228,5 +228,8 @@
   "credits.intro": "Edurism baut auf vertrauenswürdigen offenen Werken auf: Die Karte der Schulmathematik stammt aus der Math Coherence Map, einer Expertenkarte, wie die Common-Core-Standards aufeinander aufbauen, und jeder Schritt zeigt seinen offiziellen Standardtext.",
   "credits.ai.title": "Wie die Fragen entstehen und geprüft werden",
   "credits.ai.body": "Zu jedem Schritt gibt es kurze Übungsfragen, die für seinen Standard geschrieben wurden. Einige stammen von Illustrative Mathematics und GSM8K, die meisten werden mit KI entworfen. Eine Frage bleibt nur, wenn Code ihre Antwort berechnet und bestätigt und sie eine eigene Prüfung auf klare Formulierung besteht. Übersetzungen entstehen mit KI und sind gekennzeichnet. Die Diagnose selbst nutzt nie KI.",
-  "credits.sources": "Quellen"
+  "credits.sources": "Quellen",
+  "journey.label": "Dein Weg",
+  "start.section.languages": "Deine Sprachen",
+  "start.section.exercise": "Deine Aufgabe"
 }

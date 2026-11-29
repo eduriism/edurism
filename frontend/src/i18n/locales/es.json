@@ -228,5 +228,8 @@
   "credits.intro": "Edurism se basa en trabajos abiertos de confianza: el mapa de las matemáticas escolares viene del Math Coherence Map, un mapa de expertos sobre cómo se apoyan entre sí los estándares Common Core, y cada paso muestra su texto oficial.",
   "credits.ai.title": "Cómo se hacen y se comprueban las preguntas",
   "credits.ai.body": "Cada paso tiene preguntas cortas de práctica escritas para su estándar. Algunas vienen de Illustrative Mathematics y GSM8K; la mayoría se redactan con IA. Una pregunta solo se conserva si el código calcula y confirma su respuesta y pasa una revisión aparte de redacción clara. Las traducciones se hacen con IA y están marcadas. El diagnóstico en sí nunca usa IA.",
-  "credits.sources": "Fuentes"
+  "credits.sources": "Fuentes",
+  "journey.label": "Tu camino",
+  "start.section.languages": "Tus idiomas",
+  "start.section.exercise": "Tu ejercicio"
 }

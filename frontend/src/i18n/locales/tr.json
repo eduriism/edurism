@@ -228,5 +228,8 @@
   "credits.intro": "Edurism güvenilir açık çalışmalar üzerine kuruludur: okul matematiği haritası, Common Core standartlarının birbirine nasıl dayandığını gösteren uzman haritası Math Coherence Map'ten gelir ve her adım resmi standart metnini gösterir.",
   "credits.ai.title": "Sorular nasıl hazırlanıyor ve kontrol ediliyor",
   "credits.ai.body": "Her adımın, kendi standardı için yazılmış kısa alıştırma soruları vardır. Bazıları Illustrative Mathematics ve GSM8K'den gelir; çoğu yapay zekâ ile taslak olarak hazırlanır. Bir soru, ancak cevabını kod hesaplayıp doğrularsa ve açık ifade için ayrı bir kontrolden geçerse kalır. Çeviriler yapay zekâ ile yapılır ve işaretlenir. Teşhisin kendisi asla yapay zekâ kullanmaz.",
-  "credits.sources": "Kaynaklar"
+  "credits.sources": "Kaynaklar",
+  "journey.label": "Yolun",
+  "start.section.languages": "Dillerin",
+  "start.section.exercise": "Alıştırman"
 }
