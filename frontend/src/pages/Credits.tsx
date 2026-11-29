@@ -1,4 +1,5 @@
 import { useId } from 'react';
+import { FlowPage } from '../components/FlowPage';
 import { useGraph } from '../content/ContentProvider';
 import type { SourceRecord } from '../content/graph';
 import { useI18n } from '../i18n/useT';
@@ -34,25 +35,14 @@ export default function Credits() {
     (s) => !OWN_SOURCE_IDS.has(s.id),
   );
   return (
-    <div className="flow step-enter">
-      <header className="flex flex-col gap-3">
-        <h1 id={`${ids}-title`} className="page-title">
-          {t('credits.title')}
-        </h1>
-        <p className="lead">{t('credits.intro')}</p>
-      </header>
-      <section aria-labelledby={`${ids}-sources`} className="flex flex-col gap-4">
+    <FlowPage titleId={`${ids}-title`} title={t('credits.title')} lead={t('credits.intro')}>
+      <section aria-labelledby={`${ids}-sources`} className="card flex flex-col gap-4">
         <h2 id={`${ids}-sources`} className="text-step-1 font-semibold text-navy">
           {t('credits.sources')}
         </h2>
-        <ul className="flex flex-col gap-5">
+        <ul className="grid gap-4 sm:grid-cols-2">
           {sources.map((s) => (
-            <li
-              key={s.id}
-              className="flex flex-col gap-1 border-t border-mist pt-4"
-              lang="en"
-              dir="ltr"
-            >
+            <li key={s.id} className="card-inset flex flex-col gap-1" lang="en" dir="ltr">
               <p className="font-semibold text-navy">
                 {s.url ? (
                   <a
@@ -74,10 +64,10 @@ export default function Credits() {
           ))}
         </ul>
       </section>
-      <section className="flex flex-col gap-2">
+      <section className="card flex flex-col gap-2">
         <h2 className="text-step-1 font-semibold text-navy">{t('credits.ai.title')}</h2>
         <p className="text-base text-navy">{t('credits.ai.body')}</p>
       </section>
-    </div>
+    </FlowPage>
   );
 }
