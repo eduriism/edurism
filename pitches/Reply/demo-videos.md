@@ -38,6 +38,17 @@ The persona: solid maths, but English sentences that start with “Suppose…”
 
 **Needs from the devs:** today question 5 has no key terms, so the words screen would say it found no specific words. Ask them to add the key term `suppose` (en “Suppose”, es “Supongamos”, de “Es gilt”, tr “olsun”, each written as it appears in that question's text).
 
+**Screen by screen:**
+1. Landing → **Start**.
+2. `/start`: language you think in **Spanish (Español)**, class language **English**; paste the derivative exercise and the answer `2/13` → submit.
+3. Exercise screen (the exercise and “What you wrote”) → **Find my next step**.
+4. Diagnosis: the 11 questions in the table above, typing exactly those answers → **Next** each time.
+5. “Where do you think it broke?” → **Quotient rule** → **Show my next step**. (The result then says the maths there is fine and the words got in the way: a nice moment to hold.)
+6. Result: “It's not the math. It's the language.”, 92% → **See the words**.
+7. Words: **Suppose → Supongamos** → **Try again in English** → type `13/36` → “You solved it!”.
+
+Button labels are the app's current English ones; if the redesign renames a button, click the one in the same place. If the interface switches to Spanish because the student thinks in Spanish, the labels are the Spanish ones in the same places.
+
 **What to show:** the English exercise typed on `/start` and 2/13 → questions 1–4 fast (Spanish, all right) → question 5 wrong and question 6 right (hold both) → jump cut → the verdict with the confidence (hold about 3 s) → the word → the retry in English.
 
 ## Video 2 · Student 2, the maths case (`Reply-demo-2-maths.mp4`, slide 4, about 15 s)
@@ -58,6 +69,21 @@ Same exercise, same answer, same languages. The persona: reads English fine, but
 **Expected result:** next step *Adding fractions* · **95%** · **8 questions** · the map · the three-step path (adding fractions → algebraic fractions → back to the quotient rule) · then the original exercise, solved with `13/36`.
 
 **Needs from the devs:** the retry must be graded with the exercise's own answer (13/36). Today it is graded with another question's answer (−5), so typing 13/36 says “not yet”. For a pasted exercise, confirm what the retry shows.
+
+**Screen by screen:**
+1. Landing → **Start**.
+2. `/start`: thinks in **Spanish**, class **English**; paste the derivative exercise and `2/13` → submit.
+3. Exercise screen → **Find my next step**.
+4. Diagnosis: the 8 questions in the table above → **Next** each time.
+5. “Where do you think it broke?” → **Quotient rule** → **Show my next step**. (The result then says: the questions point to Adding fractions. The gap was lower than they thought.)
+6. Result: “Your next step: Adding fractions.”, 95%, the map → **Start your steps**.
+7. The path back, two exercises per step, then **Next step**:
+   - Step 1, *Adding fractions: same denominator first*: `7/10` (1/2 + 1/5), `5/6` (2/3 + 1/6)
+   - Step 2, *Adding algebraic fractions*: `3`, `3` (the numbers in the boxes)
+   - Step 3, *Back to the quotient rule*: `-5/4`, `17/36` → **Try the original exercise**
+8. Retry: type `13/36` → “You solved it!” (hold about 2 s).
+
+Button labels are the app's current English ones; if the redesign renames a button, click the one in the same place.
 
 **What to show:** the typed exercise → questions 4 and 6 (wrong even in Spanish) → jump cut → the result and the map → the three steps → the retry, solved (hold about 2 s).
 

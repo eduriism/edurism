@@ -31,6 +31,17 @@ Both videos use the **start flow**: on `/start` the pupil types the problem they
 
 **Expected verdict:** “It’s not the math. It’s the language.” · **94%** · **7 questions** · words: uzunluk (length), genişlik (width), alan (area), çevre (perimeter).
 
+**Screen by screen:**
+1. Landing → **Start**.
+2. `/start`: language you think in **English**, class language **Turkish**; paste the Turkish garden exercise and the answer `26` → submit.
+3. Exercise screen (the exercise and “What you wrote”) → **Find my next step**.
+4. Diagnosis: the 7 questions in the table above, typing exactly those answers → **Next** each time.
+5. “Where do you think it broke?” → **Rectangle word problems** → **Show my next step**. (The result then says the maths there is fine and the words got in the way.)
+6. Result: “It's not the math. It's the language.”, 94% → **See the words**.
+7. Words: uzunluk, genişlik, alan, çevre, each with its English translation. Optional ending: **Try again in Turkish** → type `40` → “You solved it!”.
+
+Button labels are the app's current English ones; if the redesign renames a button, click the one in the same place.
+
 **What to show:** the Turkish exercise typed on `/start` (hold about 3 s) → the exercise screen with the answer 26 → jump cut through the questions (keep 3 → 4 and 6 → 7 on screen: Turkish wrong, English right) → the verdict with the confidence (hold about 3 s) → the words.
 
 ## Video 2 · Pupil 2, the maths case at 1F level (`IMC-demo-2-maths.mp4`, slide 4, about 20 s)
@@ -54,6 +65,17 @@ Both videos use the **start flow**: on `/start` the pupil types the problem they
 | 6 | Turkish | Kutunun içine hangi sayı gelir? 2/3 = □/12 | `8` | right |
 
 **Expected result:** next step *Adding fractions* · **95%** · **6 questions** · the map of four concepts (multiplication, what a fraction is, equivalent fractions, adding fractions) · the path back: *Adding fractions: same denominator first*, with the worked example 1/3 + 1/4 = 7/12.
+
+**Screen by screen:**
+1. Landing → **Start**.
+2. `/start`: thinks in **English**, class **Turkish**; paste the (checked) Turkish cake problem and the answer `2/7` → submit.
+3. Exercise screen → **Find my next step**.
+4. Diagnosis: the 6 questions in the table above → **Next** each time.
+5. “Where do you think it broke?” → **I'm not sure** → **Show my next step**. (The result then says: now you know where to start.)
+6. Result: “Your next step: Adding fractions.”, 95%, the map of four concepts → **Start your steps**.
+7. Step 1, *Adding fractions: same denominator first*: hold on the worked example (1/3 + 1/4 = 7/12). If you show the exercises: `7/10` (1/2 + 1/5) and `5/6` (2/3 + 1/6). The video ends here.
+
+Button labels are the app's current English ones; if the redesign renames a button, click the one in the same place.
 
 **What to show:** the problem typed on `/start` and 2/7 → jump cut → the result screen with the confidence → the map (hold about 3 s) → the first repair step.
 
