@@ -10,6 +10,8 @@ export interface FlowPageProps {
   /** Id of the element naming the section; defaults to `titleId`. */
   labelledBy?: string;
   lead?: ReactNode;
+  /** Id for the lead paragraph, e.g. to describe a fieldset. */
+  leadId?: string;
   headingRef?: Ref<HTMLHeadingElement>;
   /** Extra content inside the navy band, under the title and lead. */
   band?: ReactNode;
@@ -57,6 +59,7 @@ export function FlowPage({
   title,
   labelledBy,
   lead,
+  leadId,
   headingRef,
   band,
   width = 'read',
@@ -86,7 +89,11 @@ export function FlowPage({
               {title}
             </h1>
           ) : null}
-          {lead ? <p className="mt-3 text-step-1 leading-relaxed text-navy-tint">{lead}</p> : null}
+          {lead ? (
+            <p id={leadId} className="mt-3 text-step-1 leading-relaxed text-navy-tint">
+              {lead}
+            </p>
+          ) : null}
           {band ? (
             <div className={`${title !== undefined ? 'mt-5' : ''} flex flex-col gap-4`}>{band}</div>
           ) : null}

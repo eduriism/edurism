@@ -1,5 +1,8 @@
 import { useId, useState, type SubmitEvent } from 'react';
 import { Navigate, useNavigate } from 'react-router';
+import { Arrow } from '../components/Arrow';
+import { FlowPage } from '../components/FlowPage';
+import { FlowError, FlowLoading } from '../components/FlowStates';
 import { useContent } from '../content/ContentProvider';
 import type { ContentIndex } from '../content/load';
 import { shown } from '../content/machine';
@@ -44,18 +47,8 @@ export function Reflect() {
   const [choice, setChoice] = useState<string | null>(state.reflection);
   const [submitted, setSubmitted] = useState(false);
 
-  if (content.status === 'loading')
-    return (
-      <div className="flow">
-        <p role="status">{t('content.loading')}</p>
-      </div>
-    );
-  if (content.status === 'error')
-    return (
-      <div className="flow">
-        <p role="alert">{t('content.error')}</p>
-      </div>
-    );
+  if (content.status === 'loading') return <FlowLoading stage={2} text={t('content.loading')} />;
+  if (content.status === 'error') return <FlowError stage={2} message={t('content.error')} />;
 
   const entry = state.entryId ? content.index.entries.get(state.entryId) : undefined;
   if (!entry) return <Navigate to="/start" replace />;
@@ -82,53 +75,69 @@ export function Reflect() {
     void navigate('/result');
   }
 
+  const renderOption = (opt: (typeof options)[number]) => {
+    const inputId = `${ids}-${opt.value}`;
+    const checked = choice === opt.value;
+    const notSure = opt.value === NOT_SURE;
+    return (
+      <label
+        key={opt.value}
+        htmlFor={inputId}
+        className="flex min-h-16 cursor-pointer items-center gap-4 rounded-2xl bg-cloud px-5 py-3 transition-colors hover:bg-mist/60 has-checked:bg-lime-wash has-checked:ring-2 has-checked:ring-navy has-focus-visible:outline-3 has-focus-visible:outline-offset-3 has-focus-visible:outline-harbor has-focus-visible:outline-solid"
+      >
+        <input
+          id={inputId}
+          type="radio"
+          name="reflection"
+          value={opt.value}
+          checked={checked}
+          onChange={() => {
+            setChoice(opt.value);
+          }}
+          className="sr-only"
+        />
+        <span
+          aria-hidden="true"
+          className={
+            checked
+              ? 'found-node size-5'
+              : `size-5 shrink-0 rounded-full border-2 border-slate ${notSure ? 'border-dashed' : ''}`
+          }
+        />
+        <span
+          lang={opt.label.lang}
+          dir={textDirection(opt.label.lang)}
+          className="text-lg text-navy"
+        >
+          {opt.label.text}
+          {opt.label.auto ? (
+            <span lang={uiLang} className="ms-2 text-sm text-slate">
+              ({t('translation.auto')})
+            </span>
+          ) : null}
+        </span>
+      </label>
+    );
+  };
+
   return (
-    <section aria-labelledby={`${ids}-title`} className="flow step-enter">
-      <form onSubmit={onSubmit} noValidate className="flow step-enter">
-        <fieldset className="flex flex-col gap-3" aria-describedby={`${ids}-intro`}>
-          <legend id={`${ids}-title`} className="page-title mb-3">
-            <h1>{t('reflect.title')}</h1>
-          </legend>
-          <p id={`${ids}-intro`} className="lead mb-3">
-            {t('reflect.intro')}
-          </p>
-          {options.map((opt) => {
-            const inputId = `${ids}-${opt.value}`;
-            const checked = choice === opt.value;
-            return (
-              <label
-                key={opt.value}
-                htmlFor={inputId}
-                className={`flex min-h-14 cursor-pointer items-center gap-4 rounded-2xl border-2 bg-white px-5 py-3 transition-colors has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-offset-3 has-[:focus-visible]:outline-harbor ${
-                  checked ? 'border-navy' : 'border-mist hover:border-slate/60'
-                }`}
-              >
-                <input
-                  id={inputId}
-                  type="radio"
-                  name="reflection"
-                  value={opt.value}
-                  checked={checked}
-                  onChange={() => {
-                    setChoice(opt.value);
-                  }}
-                  className="size-5 shrink-0 accent-navy"
-                />
-                <span
-                  lang={opt.label.lang}
-                  dir={textDirection(opt.label.lang)}
-                  className="text-lg text-navy"
-                >
-                  {opt.label.text}
-                  {opt.label.auto ? (
-                    <span lang={uiLang} className="ms-2 text-sm text-slate">
-                      ({t('translation.auto')})
-                    </span>
-                  ) : null}
-                </span>
-              </label>
-            );
-          })}
+    <FlowPage
+      stage={2}
+      titleId={`${ids}-title`}
+      title={t('reflect.title')}
+      lead={t('reflect.intro')}
+      leadId={`${ids}-intro`}
+    >
+      <form onSubmit={onSubmit} noValidate className="flex flex-col gap-6">
+        <fieldset
+          aria-labelledby={`${ids}-title`}
+          aria-describedby={`${ids}-intro`}
+          className="card flex flex-col gap-3"
+        >
+          {options.filter((o) => o.value !== NOT_SURE).map(renderOption)}
+          <div className="mt-2 border-t border-mist pt-4">
+            {options.filter((o) => o.value === NOT_SURE).map(renderOption)}
+          </div>
           {submitted && choice === null ? (
             <p role="alert" className="text-base text-coral-ink">
               {t('reflect.missing')}
@@ -136,11 +145,12 @@ export function Reflect() {
           ) : null}
         </fieldset>
 
-        <button type="submit" className="btn-primary self-start">
+        <button type="submit" className="btn-primary min-h-14 self-start px-8 text-lg">
           {t('reflect.continue')}
+          <Arrow />
         </button>
       </form>
-    </section>
+    </FlowPage>
   );
 }
 
