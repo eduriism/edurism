@@ -16,7 +16,7 @@ The editable deck is the Slides artifact “Edurism — IMC pitch” (link in `R
 - Eyebrow: EDURISM · IMC CHARITY CHALLENGE · HACKATUM 2026
 - Title: **Is it the maths, or the language?** (“maths” in lime, “language” in coral)
 - Line: Edurism finds where a pupil’s maths broke — and whether language is in the way.
-- Footer: [Team names]
+- Footer: Aditya · Daniel · Furkan · Jesus
 
 ### 2 · Demo video 1, Pupil 1 (dark)
 - Eyebrow: DEMO · PUPIL 1
@@ -74,7 +74,7 @@ The editable deck is the Slides artifact “Edurism — IMC pitch” (link in `R
 ### 8 · Close (Harbor statement)
 - Title: **Is it the maths, or the language? Edurism finds out in about ten questions.**
 - Next steps: 1. Pilot with The Bridge’s tutors — we’d love an intro · 2. A no-text version for pupils who only speak Dutch · 3. Validate with real pupils against tutors’ judgement
-- Footer: [Team names] · Thank you
+- Footer: Aditya · Daniel · Furkan · Jesus · Thank you
 
 ### 9 · Run of show (team only, not presented)
 - The timing table from `README.md`. Its speaker notes hold the Q&A owners and the checks with the devs.

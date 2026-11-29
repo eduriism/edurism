@@ -12,7 +12,7 @@ Same as the IMC deck: Domine (headings, 700) and Nunito Sans (text); palette fro
 - Eyebrow: EDURISM · AI ON CAMPUS · HACKATUM 2026
 - Title: **Is it the maths, or the English?** (“maths” in lime, “English” in coral)
 - Line: Edurism asks the same question in your own language — and finds out in about ten questions.
-- Footer: [Team names]
+- Footer: Aditya · Daniel · Furkan · Jesus
 
 ### 2 · The problem is real (paper)
 - Eyebrow: WHY IT MATTERS AT TUM
@@ -48,7 +48,7 @@ Same as the IMC deck: Domine (headings, 700) and Nunito Sans (text); palette fro
 - Title: **Is it the maths, or the language? Edurism finds out in about ten questions.**
 - Three columns: **Who it's for** Any exercise on the map / Any language, on your phone / No account, no data stored · **Not yet** Students weak in both languages / Two gaps at once / Topics off the map: it says so · **Not only maths** Any skill with prerequisites: a failed deployment can be Docker, networking — or the English in the docs
 - Next: a pilot in a TUM maths prep course, checked against tutors' judgement.
-- QR box “Try it now” (placeholder until the app URL is known) · [Team names] · Thank you
+- QR box “Try it now” (placeholder until the app URL is known) · Aditya · Daniel · Furkan · Jesus · Thank you
 
 ## Backup slides (8–13, only if asked)
 

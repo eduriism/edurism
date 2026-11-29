@@ -64,7 +64,7 @@ eyebrow(s, 'Edurism · AI on Campus · hackaTUM 2026', ORANGEL);
 T(s, [{ text: 'Is it the ' }, { text: 'maths', options: { color: BLUEL } }, { text: ',', options: { breakLine: true } }, { text: 'or the ' }, { text: 'English', options: { color: ORANGEL } }, { text: '?' }],
   { x: M, y: 1.0, w: W, h: 1.9, fontFace: H, bold: true, fontSize: 48, color: PAPER });
 T(s, 'Edurism asks the same question in your own language — and finds out in about ten questions.', { x: M, y: 3.15, w: W, h: 0.9, fontSize: 22, color: SOFTD });
-T(s, '[Team names]', { x: M, y: 6.6, w: W, h: 0.3, fontSize: 12, color: SOFTD });
+T(s, 'Aditya · Daniel · Furkan · Jesus', { x: M, y: 6.6, w: W, h: 0.3, fontSize: 12, color: SOFTD });
 s.addNotes(notes('cover'));
 
 // 2 · the problem is real
@@ -140,7 +140,7 @@ T(s, 'Next: a pilot in a TUM maths prep course, checked against tutors’ judgem
 card(s, SW - M - 1.72, 4.5, 1.72, 1.72, PAPER);
 T(s, 'QR code\n[app URL]', { x: SW - M - 1.72, y: 5.1, w: 1.72, h: 0.6, fontSize: 12, color: INK, align: 'center' });
 T(s, 'Try it now', { x: SW - M - 1.72, y: 6.3, w: 1.72, h: 0.3, fontSize: 14, bold: true, color: PAPER, align: 'center' });
-T(s, '[Team names] · Thank you', { x: M, y: 6.6, w: 6, h: 0.3, fontSize: 12, color: PAPER });
+T(s, 'Aditya · Daniel · Furkan · Jesus · Thank you', { x: M, y: 6.6, w: 6, h: 0.3, fontSize: 12, color: PAPER });
 s.addNotes(notes('close'));
 
 // 8 · B1 hypotheses

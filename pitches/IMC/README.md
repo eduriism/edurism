@@ -71,7 +71,7 @@ IMC’s judges are engineers and traders at a quantitative firm. The probabilist
 
 ## Open items
 
-- [ ] Fill `[Team names]` on the cover and close slides.
+- [x] Team names on the cover and close: Aditya · Daniel · Furkan · Jesus.
 - [x] Demo numbers filled from the shipped engine on scripted answers (seven questions, 94%; six questions, 95%). Re-check after the content freeze.
 - [ ] Go through `dev-requirements.md` with the devs: the start flow, the retry grading, the Pupil 2 path stopping at adding fractions.
 - [ ] Rebuild the PowerPoint, PDF and PNGs (`slides/source/`, needs Node): the slide 5 band changed.

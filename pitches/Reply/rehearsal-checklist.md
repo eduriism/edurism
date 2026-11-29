@@ -5,7 +5,7 @@
 - [ ] The pitch runs 2:45–2:55, twice in a row. On slide 7 when the clock turns orange (2:30).
 - [ ] Both videos play inside the slides 3 times out of 3, and the speech keeps pace.
 - [ ] Every number in the script has its ID in `edurism_reply_sources.md`; no dropout numbers anywhere.
-- [ ] The presenter's story is filled in and true; `[Team names]`, video numbers and the QR are filled in.
+- [ ] The presenter's story is filled in and true; team names (done), video numbers and the QR are filled in.
 - [ ] Everyone knows which questions are theirs (`qa.md`) and where the backup slides are (8–13).
 
 ## Roles (to decide)

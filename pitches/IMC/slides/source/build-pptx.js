@@ -24,7 +24,7 @@ const icon = async (Comp, color) => { const svg = RDS.renderToStaticMarkup(React
   T(s, [{ text: 'Is it the ', options: {} }, { text: 'maths', options: { color: BLUEL } }, { text: ',', options: { breakLine: true } }, { text: 'or the ' }, { text: 'language', options: { color: ORANGEL } }, { text: '?' }],
     { x: M, y: 1.0, w: W, h: 1.9, fontFace: H, bold: true, fontSize: 48, color: PAPER, lineSpacingMultiple: 1.0 });
   T(s, 'Edurism finds where a pupil’s maths broke — and whether language is in the way.', { x: M, y: 3.15, w: W, h: 0.9, fontSize: 22, color: SOFTD });
-  T(s, '[Team names]', { x: M, y: 6.6, w: W, h: 0.3, fontSize: 12, color: SOFTD });
+  T(s, 'Aditya · Daniel · Furkan · Jesus', { x: M, y: 6.6, w: W, h: 0.3, fontSize: 12, color: SOFTD });
   s.addNotes(notes('cover'));
 
   // 2, 4 dividers
@@ -116,7 +116,7 @@ const icon = async (Comp, color) => { const svg = RDS.renderToStaticMarkup(React
     { text: 'A no-text version for pupils who only speak Dutch', options: { bullet: { type: 'number' }, breakLine: true } },
     { text: 'Validate with real pupils against tutors’ judgement', options: { bullet: { type: 'number' } } }],
     { x: M, y: 3.25, w: W, h: 1.6, fontSize: 16, color: PAPER, paraSpaceAfter: 8 });
-  T(s, '[Team names] · Thank you', { x: M, y: 6.6, w: W, h: 0.3, fontSize: 12, color: PAPER });
+  T(s, 'Aditya · Daniel · Furkan · Jesus · Thank you', { x: M, y: 6.6, w: W, h: 0.3, fontSize: 12, color: PAPER });
   s.addNotes(notes('close'));
 
   // 9 run of show

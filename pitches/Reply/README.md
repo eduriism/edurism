@@ -89,7 +89,7 @@ The benchmark behind slide 6 and backup B4 is shared with IMC: `../IMC/evidence/
 ## Open items
 
 - [x] Slide 1 and `script.md`: Daniel’s story, differential geometry at TUM, “chart” = *carta* (true, ~15 s).
-- [ ] `[Team names]` on the cover and close.
+- [x] Team names on the cover and close: Aditya · Daniel · Furkan · Jesus.
 - [x] Video numbers filled from the shipped engine on scripted answers (eleven questions, 92%, the word “Suppose”; eight questions, 95%). Re-check after the content freeze.
 - [ ] The devs: key term `suppose` on `deriv_quotient_1`, the retry graded with 13/36, `/intake` live (`dev-requirements.md`).
 - [ ] The app URL → QR code on slide 7 (live per `docs/DEPLOY.md`: https://d2h3fdsl95u9lj.cloudfront.net).

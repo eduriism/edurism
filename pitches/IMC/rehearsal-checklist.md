@@ -6,7 +6,7 @@
 - [ ] Both demo videos play from inside the slides 3 times out of 3, and the speech keeps pace with them.
 - [ ] Every number in the script has its ID in `edurism_imc_sources.md`.
 - [ ] Everyone knows which questions are theirs (`qa.md`).
-- [ ] `[Team names]` filled in; the demo numbers in the script match the recorded videos.
+- [ ] Team names filled in (done); the demo numbers in the script match the recorded videos.
 
 ## Roles (to decide)
 
