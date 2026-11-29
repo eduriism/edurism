@@ -1,0 +1,285 @@
+{
+  "concept": "ccss_4_md_a_3",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_4_md_a_3__g1",
+      "concept": "ccss_4_md_a_3",
+      "text": {
+        "en": "A rectangular room has an area of 24 square metres. Its length is 6 metres. What is its width in metres?",
+        "de": "Ein rechteckiges Zimmer hat eine Fläche von 24 Quadratmetern. Seine Länge beträgt 6 Meter. Wie breit ist es in Metern?",
+        "tr": "Dikdörtgen biçimindeki bir odanın alanı 24 metrekaredir. Uzunluğu 6 metredir. Genişliği kaç metredir?",
+        "es": "Una habitación rectangular tiene un área de 24 metros cuadrados. Su largo es de 6 metros. ¿Cuál es su ancho en metros?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "area",
+          "text": {
+            "en": "area",
+            "de": "Fläche",
+            "tr": "alanı",
+            "es": "área"
+          }
+        },
+        {
+          "id": "width",
+          "text": {
+            "en": "width",
+            "de": "Breite",
+            "tr": "Genişliği",
+            "es": "ancho"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_md_a_3__g2",
+      "concept": "ccss_4_md_a_3",
+      "text": {
+        "en": "A rectangular poster is 15 cm wide and 8 cm tall. What is its area in square centimetres?",
+        "de": "Ein rechteckiges Poster ist 15 cm breit und 8 cm hoch. Wie groß ist seine Fläche in Quadratzentimetern?",
+        "tr": "Dikdörtgen biçimindeki bir afişin genişliği 15 cm, yüksekliği 8 cm'dir. Alanı kaç santimetrekaredir?",
+        "es": "Un póster rectangular tiene 15 cm de ancho y 8 cm de alto. ¿Cuál es su área en centímetros cuadrados?"
+      },
+      "answer": "120",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "area",
+          "text": {
+            "en": "area",
+            "de": "Fläche",
+            "tr": "Alanı",
+            "es": "área"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_md_a_3__g3",
+      "concept": "ccss_4_md_a_3",
+      "text": {
+        "en": "A rectangular rug has an area of 12 square metres and a width of 3 metres. Find its perimeter in metres.",
+        "de": "Ein rechteckiger Teppich hat eine Fläche von 12 Quadratmetern und eine Breite von 3 Metern. Berechne seinen Umfang in Metern.",
+        "tr": "Dikdörtgen biçimindeki bir halının alanı 12 metrekare, genişliği 3 metredir. Çevresini metre cinsinden bulun.",
+        "es": "Una alfombra rectangular tiene un área de 12 metros cuadrados y un ancho de 3 metros. Calcula su perímetro en metros."
+      },
+      "answer": "14",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "perimeter",
+          "text": {
+            "en": "perimeter",
+            "de": "Umfang",
+            "tr": "Çevresini",
+            "es": "perímetro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_md_a_3__g4",
+      "concept": "ccss_4_md_a_3",
+      "text": {
+        "en": "A rectangle is 7 cm long and 3 cm wide. What is its perimeter in centimetres?",
+        "de": "Ein Rechteck ist 7 cm lang und 3 cm breit. Wie groß ist sein Umfang in Zentimetern?",
+        "tr": "Bir dikdörtgenin uzunluğu 7 cm, genişliği 3 cm'dir. Çevresi kaç santimetredir?",
+        "es": "Un rectángulo mide 7 cm de largo y 3 cm de ancho. ¿Cuál es su perímetro en centímetros?"
+      },
+      "answer": "20",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "perimeter",
+          "text": {
+            "en": "perimeter",
+            "de": "Umfang",
+            "tr": "Çevresi",
+            "es": "perímetro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_md_a_3__g5",
+      "concept": "ccss_4_md_a_3",
+      "text": {
+        "en": "A rectangle is 12 cm long and 5 cm wide. What is its perimeter in centimetres?",
+        "de": "Ein Rechteck ist 12 cm lang und 5 cm breit. Wie groß ist sein Umfang in Zentimetern?",
+        "tr": "Bir dikdörtgenin uzunluğu 12 cm, genişliği 5 cm'dir. Çevresi kaç santimetredir?",
+        "es": "Un rectángulo mide 12 cm de largo y 5 cm de ancho. ¿Cuál es su perímetro en centímetros?"
+      },
+      "answer": "34",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "perimeter",
+          "text": {
+            "en": "perimeter",
+            "de": "Umfang",
+            "tr": "Çevresi",
+            "es": "perímetro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_md_a_3__g6",
+      "concept": "ccss_4_md_a_3",
+      "text": {
+        "en": "A rectangular garden has a perimeter of 30 metres. Its length is 10 metres. What is its width in metres?",
+        "de": "Ein rechteckiger Garten hat einen Umfang von 30 Metern. Seine Länge beträgt 10 Meter. Wie breit ist er in Metern?",
+        "tr": "Dikdörtgen biçimindeki bir bahçenin çevresi 30 metredir. Uzunluğu 10 metredir. Genişliği kaç metredir?",
+        "es": "Un jardín rectangular tiene un perímetro de 30 metros. Su largo es de 10 metros. ¿Cuál es su ancho en metros?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "perimeter",
+          "text": {
+            "en": "perimeter",
+            "de": "Umfang",
+            "tr": "çevresi",
+            "es": "perímetro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_md_a_3__g7",
+      "concept": "ccss_4_md_a_3",
+      "text": {
+        "en": "A rectangular room has an area of 45 square metres. Its length is 9 metres. What is its width in metres?",
+        "de": "Ein rechteckiges Zimmer hat eine Fläche von 45 Quadratmetern. Seine Länge beträgt 9 Meter. Wie breit ist es in Metern?",
+        "tr": "Dikdörtgen biçimindeki bir odanın alanı 45 metrekaredir. Uzunluğu 9 metredir. Genişliği kaç metredir?",
+        "es": "Una habitación rectangular tiene un área de 45 metros cuadrados. Su largo es de 9 metros. ¿Cuál es su ancho en metros?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "area",
+          "text": {
+            "en": "area",
+            "de": "Fläche",
+            "tr": "alanı",
+            "es": "área"
+          }
+        },
+        {
+          "id": "width",
+          "text": {
+            "en": "width",
+            "de": "Breite",
+            "tr": "Genişliği",
+            "es": "ancho"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_md_a_3__g8",
+      "concept": "ccss_4_md_a_3",
+      "text": {
+        "en": "A rectangular garden has a perimeter of 26 metres. Its length is 8 metres. What is its width in metres?",
+        "de": "Ein rechteckiger Garten hat einen Umfang von 26 Metern. Seine Länge beträgt 8 Meter. Wie breit ist er in Metern?",
+        "tr": "Dikdörtgen biçimindeki bir bahçenin çevresi 26 metredir. Uzunluğu 8 metredir. Genişliği kaç metredir?",
+        "es": "Un jardín rectangular tiene un perímetro de 26 metros. Su largo es de 8 metros. ¿Cuál es su ancho en metros?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "perimeter",
+          "text": {
+            "en": "perimeter",
+            "de": "Umfang",
+            "tr": "çevresi",
+            "es": "perímetro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

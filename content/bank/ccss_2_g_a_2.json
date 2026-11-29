@@ -1,0 +1,303 @@
+{
+  "concept": "ccss_2_g_a_2",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_2_g_a_2__g1",
+      "concept": "ccss_2_g_a_2",
+      "text": {
+        "en": "A rectangle is split into equal small squares. It has 9 rows, and each row has 6 squares. How many squares are there altogether?",
+        "de": "Ein Rechteck ist in gleich große kleine Quadrate geteilt. Es hat 9 Reihen, und in jeder Reihe sind 6 Quadrate. Wie viele Quadrate gibt es insgesamt?",
+        "tr": "Bir dikdörtgen eşit küçük karelere bölünmüştür. 9 sıra var ve her sırada 6 kare var. Toplam kaç kare vardır?",
+        "es": "Un rectángulo está dividido en cuadraditos iguales. Tiene 9 filas y cada fila tiene 6 cuadraditos. ¿Cuántos cuadraditos hay en total?"
+      },
+      "answer": "54",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rectangle",
+          "text": {
+            "en": "rectangle",
+            "de": "Rechteck",
+            "tr": "dikdörtgen",
+            "es": "rectángulo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_g_a_2__g2",
+      "concept": "ccss_2_g_a_2",
+      "text": {
+        "en": "A square board is made of small squares arranged in 4 rows and 5 columns. How many small squares are there in total?",
+        "de": "Ein quadratisches Brett besteht aus kleinen Quadraten, die in 4 Reihen und 5 Spalten angeordnet sind. Wie viele kleine Quadrate gibt es insgesamt?",
+        "tr": "Kare bir tahta, 4 sıra ve 5 sütundan oluşan küçük karelerden yapılmıştır. Toplamda kaç küçük kare vardır?",
+        "es": "Un tablero cuadrado está formado por cuadraditos colocados en 4 filas y 5 columnas. ¿Cuántos cuadraditos hay en total?"
+      },
+      "answer": "20",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "column",
+          "text": {
+            "en": "columns",
+            "de": "Spalten",
+            "tr": "sütun",
+            "es": "columnas"
+          }
+        },
+        {
+          "id": "row",
+          "text": {
+            "en": "rows",
+            "de": "Reihen",
+            "tr": "sıra",
+            "es": "filas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_g_a_2__g3",
+      "concept": "ccss_2_g_a_2",
+      "text": {
+        "en": "A chocolate bar has 4 rows and 6 columns of equal squares. After 5 squares are eaten, how many squares are left?",
+        "de": "Eine Schokolade hat 4 Reihen und 6 Spalten aus gleich großen Quadraten. Nachdem 5 Quadrate gegessen wurden, wie viele Quadrate sind übrig?",
+        "tr": "Bir çikolata tabletinde eşit karelerden oluşan 4 sıra ve 6 sütun vardır. 5 kare yendikten sonra kaç kare kalır?",
+        "es": "Una barra de chocolate tiene 4 filas y 6 columnas de cuadrados iguales. Después de comerse 5 cuadrados, ¿cuántos cuadrados quedan?"
+      },
+      "answer": "19",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "column",
+          "text": {
+            "en": "columns",
+            "de": "Spalten",
+            "tr": "sütun",
+            "es": "columnas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_g_a_2__g4",
+      "concept": "ccss_2_g_a_2",
+      "text": {
+        "en": "A tray has 5 rows of eggs with 6 eggs in each row. How many eggs are on the tray?",
+        "de": "Ein Tablett hat 5 Reihen mit Eiern, und in jeder Reihe sind 6 Eier. Wie viele Eier liegen auf dem Tablett?",
+        "tr": "Bir tepside her sırada 6 yumurta olacak şekilde 5 sıra yumurta vardır. Tepside kaç yumurta vardır?",
+        "es": "Una bandeja tiene 5 filas de huevos con 6 huevos en cada fila. ¿Cuántos huevos hay en la bandeja?"
+      },
+      "answer": "30",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "row",
+          "text": {
+            "en": "rows",
+            "de": "Reihen",
+            "tr": "sıra",
+            "es": "filas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_g_a_2__g5",
+      "concept": "ccss_2_g_a_2",
+      "text": {
+        "en": "A garden is divided into a grid of equal square beds with 8 rows and 8 columns. How many square beds are in the garden?",
+        "de": "Ein Garten ist in ein Raster aus gleich großen quadratischen Beeten mit 8 Reihen und 8 Spalten geteilt. Wie viele quadratische Beete gibt es im Garten?",
+        "tr": "Bir bahçe, 8 sıra ve 8 sütunlu eşit kare yataklardan oluşan bir ızgaraya bölünmüştür. Bahçede kaç kare yatak vardır?",
+        "es": "Un jardín está dividido en una cuadrícula de parcelas cuadradas iguales con 8 filas y 8 columnas. ¿Cuántas parcelas cuadradas hay en el jardín?"
+      },
+      "answer": "64",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "grid",
+          "text": {
+            "en": "grid",
+            "de": "Raster",
+            "tr": "ızgara",
+            "es": "cuadrícula"
+          }
+        },
+        {
+          "id": "column",
+          "text": {
+            "en": "columns",
+            "de": "Spalten",
+            "tr": "sütun",
+            "es": "columnas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_g_a_2__g6",
+      "concept": "ccss_2_g_a_2",
+      "text": {
+        "en": "A square board is made of small squares arranged in 6 rows and 9 columns. How many small squares are there in total?",
+        "de": "Ein quadratisches Brett besteht aus kleinen Quadraten, die in 6 Reihen und 9 Spalten angeordnet sind. Wie viele kleine Quadrate gibt es insgesamt?",
+        "tr": "Kare bir tahta, 6 sıra ve 9 sütunda düzenlenmiş küçük karelerden yapılmıştır. Toplamda kaç küçük kare vardır?",
+        "es": "Un tablero cuadrado está formado por cuadraditos colocados en 6 filas y 9 columnas. ¿Cuántos cuadraditos hay en total?"
+      },
+      "answer": "54",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "column",
+          "text": {
+            "en": "columns",
+            "de": "Spalten",
+            "tr": "sütun",
+            "es": "columnas"
+          }
+        },
+        {
+          "id": "row",
+          "text": {
+            "en": "rows",
+            "de": "Reihen",
+            "tr": "sıra",
+            "es": "filas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_g_a_2__g7",
+      "concept": "ccss_2_g_a_2",
+      "text": {
+        "en": "A garden is divided into a grid of equal square beds with 2 rows and 7 columns. How many square beds are in the garden?",
+        "de": "Ein Garten ist in ein Raster aus gleich großen quadratischen Beeten mit 2 Reihen und 7 Spalten geteilt. Wie viele quadratische Beete gibt es im Garten?",
+        "tr": "Bir bahçe, 2 sıra ve 7 sütunlu eşit kare yataklardan oluşan bir ızgaraya bölünmüştür. Bahçede kaç kare yatak vardır?",
+        "es": "Un jardín está dividido en una cuadrícula de parcelas cuadradas iguales con 2 filas y 7 columnas. ¿Cuántas parcelas cuadradas hay en el jardín?"
+      },
+      "answer": "14",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "grid",
+          "text": {
+            "en": "grid",
+            "de": "Raster",
+            "tr": "ızgara",
+            "es": "cuadrícula"
+          }
+        },
+        {
+          "id": "column",
+          "text": {
+            "en": "columns",
+            "de": "Spalten",
+            "tr": "sütun",
+            "es": "columnas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_g_a_2__g8",
+      "concept": "ccss_2_g_a_2",
+      "text": {
+        "en": "A tray has 3 rows of eggs with 4 eggs in each row. How many eggs are on the tray?",
+        "de": "Ein Tablett hat 3 Reihen mit Eiern, und in jeder Reihe sind 4 Eier. Wie viele Eier liegen auf dem Tablett?",
+        "tr": "Bir tepside her sırada 4 yumurta olacak şekilde 3 sıra yumurta vardır. Tepside kaç yumurta vardır?",
+        "es": "Una bandeja tiene 3 filas de huevos con 4 huevos en cada fila. ¿Cuántos huevos hay en la bandeja?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "row",
+          "text": {
+            "en": "rows",
+            "de": "Reihen",
+            "tr": "sıra",
+            "es": "filas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

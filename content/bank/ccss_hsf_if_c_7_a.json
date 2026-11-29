@@ -1,0 +1,267 @@
+{
+  "concept": "ccss_hsf_if_c_7_a",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_hsf_if_c_7_a__g1",
+      "concept": "ccss_hsf_if_c_7_a",
+      "text": {
+        "en": "The function $f(x) = 9 - x^2$ has a maximum value. What is this maximum value?",
+        "de": "Die Funktion $f(x) = 9 - x^2$ hat einen Maximalwert. Wie groß ist dieser Maximalwert?",
+        "tr": "$f(x) = 9 - x^2$ fonksiyonunun bir maksimum değeri vardır. Bu maksimum değer nedir?",
+        "es": "La función $f(x) = 9 - x^2$ tiene un valor máximo. ¿Cuál es este valor máximo?"
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "maximum",
+          "text": {
+            "en": "maximum",
+            "de": "Maximalwert",
+            "tr": "maksimum",
+            "es": "máximo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_c_7_a__g2",
+      "concept": "ccss_hsf_if_c_7_a",
+      "text": {
+        "en": "A quadratic function is $f(x) = x^2 - 6x + 5$. Find the x-coordinate of its vertex.",
+        "de": "Eine quadratische Funktion ist $f(x) = x^2 - 6x + 5$. Bestimme die x-Koordinate ihres Scheitelpunkts.",
+        "tr": "Bir ikinci dereceden fonksiyon $f(x) = x^2 - 6x + 5$ şeklindedir. Tepe noktasının x koordinatını bulun.",
+        "es": "Una función cuadrática es $f(x) = x^2 - 6x + 5$. Halla la coordenada x de su vértice."
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "vertex",
+          "text": {
+            "en": "vertex",
+            "de": "Scheitelpunkts",
+            "tr": "tepe noktası",
+            "es": "vértice"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_c_7_a__g3",
+      "concept": "ccss_hsf_if_c_7_a",
+      "text": {
+        "en": "Find the y-intercept of the function $f(x) = 3x - 4$.",
+        "de": "Bestimme den y-Achsenabschnitt der Funktion $f(x) = 3x - 4$.",
+        "tr": "$f(x) = 3x - 4$ fonksiyonunun y eksenini kestiği noktayı bulun.",
+        "es": "Halla la ordenada en el origen de la función $f(x) = 3x - 4$."
+      },
+      "answer": "-4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "y_intercept",
+          "text": {
+            "en": "y-intercept",
+            "de": "y-Achsenabschnitt",
+            "tr": "y eksenini kestiği nokta",
+            "es": "ordenada en el origen"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_c_7_a__g4",
+      "concept": "ccss_hsf_if_c_7_a",
+      "text": {
+        "en": "A quadratic function is $f(x) = x^2 - 4x + 1$. Find the x-coordinate of its vertex.",
+        "de": "Eine quadratische Funktion ist $f(x) = x^2 - 4x + 1$. Bestimme die x-Koordinate ihres Scheitelpunkts.",
+        "tr": "Bir ikinci dereceden fonksiyon $f(x) = x^2 - 4x + 1$ şeklindedir. Tepe noktasının x koordinatını bulun.",
+        "es": "Una función cuadrática es $f(x) = x^2 - 4x + 1$. Halla la coordenada x de su vértice."
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "vertex",
+          "text": {
+            "en": "vertex",
+            "de": "Scheitelpunkts",
+            "tr": "tepe noktası",
+            "es": "vértice"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_c_7_a__g5",
+      "concept": "ccss_hsf_if_c_7_a",
+      "text": {
+        "en": "Find the x-intercept of the line $y = 4x - 10$.",
+        "de": "Bestimme den x-Achsenabschnitt der Geraden $y = 4x - 10$.",
+        "tr": "$y = 4x - 10$ doğrusunun x eksenini kestiği noktayı bulun.",
+        "es": "Halla la abscisa en el origen de la recta $y = 4x - 10$."
+      },
+      "answer": "2.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "x_intercept",
+          "text": {
+            "en": "x-intercept",
+            "de": "x-Achsenabschnitt",
+            "tr": "x eksenini kestiği nokta",
+            "es": "abscisa en el origen"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_c_7_a__g6",
+      "concept": "ccss_hsf_if_c_7_a",
+      "text": {
+        "en": "Find the x-intercept of the line $y = 2x - 6$.",
+        "de": "Bestimme den x-Achsenabschnitt der Geraden $y = 2x - 6$.",
+        "tr": "$y = 2x - 6$ doğrusunun x eksenini kestiği noktayı bulun.",
+        "es": "Halla la abscisa en el origen de la recta $y = 2x - 6$."
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "x_intercept",
+          "text": {
+            "en": "x-intercept",
+            "de": "x-Achsenabschnitt",
+            "tr": "x eksenini kestiği nokta",
+            "es": "abscisa en el origen"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_c_7_a__g7",
+      "concept": "ccss_hsf_if_c_7_a",
+      "text": {
+        "en": "The function $f(x) = (x - 2)^2 + 3$ has a minimum value. What is the minimum value?",
+        "de": "Die Funktion $f(x) = (x - 2)^2 + 3$ hat einen Minimalwert. Wie groß ist der Minimalwert?",
+        "tr": "$f(x) = (x - 2)^2 + 3$ fonksiyonunun bir minimum değeri vardır. Bu minimum değer nedir?",
+        "es": "La función $f(x) = (x - 2)^2 + 3$ tiene un valor mínimo. ¿Cuál es el valor mínimo?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "minimum",
+          "text": {
+            "en": "minimum",
+            "de": "Minimalwert",
+            "tr": "minimum",
+            "es": "mínimo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_c_7_a__g8",
+      "concept": "ccss_hsf_if_c_7_a",
+      "text": {
+        "en": "Find the y-intercept of the function $f(x) = 2x + 5$.",
+        "de": "Bestimme den y-Achsenabschnitt der Funktion $f(x) = 2x + 5$.",
+        "tr": "$f(x) = 2x + 5$ fonksiyonunun y eksenini kestiği noktayı bulun.",
+        "es": "Halla la ordenada en el origen de la función $f(x) = 2x + 5$."
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "y_intercept",
+          "text": {
+            "en": "y-intercept",
+            "de": "y-Achsenabschnitt",
+            "tr": "y eksenini kestiği nokta",
+            "es": "ordenada en el origen"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

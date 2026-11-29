@@ -1,0 +1,267 @@
+{
+  "concept": "ccss_3_oa_a_2",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_3_oa_a_2__g1",
+      "concept": "ccss_3_oa_a_2",
+      "text": {
+        "en": "36 stickers are put into bags with 4 stickers in each bag. How many bags are needed?",
+        "de": "36 Aufkleber werden in Tüten mit je 4 Aufklebern gepackt. Wie viele Tüten werden benötigt?",
+        "tr": "36 çıkartma 4 çıkartmalık torbalara konuyor. Kaç torba gerekir?",
+        "es": "Se colocan 36 pegatinas en bolsas con 4 pegatinas en cada bolsa. ¿Cuántas bolsas se necesitan?"
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "bags",
+          "text": {
+            "en": "bags",
+            "de": "Tüten",
+            "tr": "torba",
+            "es": "bolsas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_a_2__g2",
+      "concept": "ccss_3_oa_a_2",
+      "text": {
+        "en": "A baker packs 60 cookies equally into 5 trays. How many cookies are on each tray?",
+        "de": "Ein Bäcker verteilt 60 Kekse gleichmäßig auf 5 Bleche. Wie viele Kekse liegen auf jedem Blech?",
+        "tr": "Bir fırıncı 60 kurabiyeyi 5 tepsiye eşit olarak yerleştiriyor. Her tepside kaç kurabiye vardır?",
+        "es": "Un panadero pone 60 galletas en partes iguales en 5 bandejas. ¿Cuántas galletas hay en cada bandeja?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "trays",
+          "text": {
+            "en": "trays",
+            "de": "Bleche",
+            "tr": "tepsi",
+            "es": "bandejas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_a_2__g3",
+      "concept": "ccss_3_oa_a_2",
+      "text": {
+        "en": "A teacher has 45 pencils and puts them into boxes of 5. How many full boxes can she make?",
+        "de": "Eine Lehrerin hat 45 Bleistifte und legt sie in Schachteln zu je 5. Wie viele volle Schachteln kann sie machen?",
+        "tr": "Bir öğretmenin 45 kalemi var ve bunları 5'erli kutulara koyuyor. Kaç tane dolu kutu yapabilir?",
+        "es": "Una maestra tiene 45 lápices y los pone en cajas de 5. ¿Cuántas cajas llenas puede hacer?"
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "boxes",
+          "text": {
+            "en": "boxes",
+            "de": "Schachteln",
+            "tr": "kutu",
+            "es": "cajas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_a_2__g4",
+      "concept": "ccss_3_oa_a_2",
+      "text": {
+        "en": "A teacher has 48 pencils and puts them into boxes of 6. How many full boxes can she make?",
+        "de": "Eine Lehrerin hat 48 Bleistifte und legt sie in Schachteln zu je 6. Wie viele volle Schachteln kann sie machen?",
+        "tr": "Bir öğretmenin 48 kalemi var ve bunları 6'şar kutulara koyuyor. Kaç tane dolu kutu yapabilir?",
+        "es": "Una maestra tiene 48 lápices y los pone en cajas de 6. ¿Cuántas cajas llenas puede hacer?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "boxes",
+          "text": {
+            "en": "boxes",
+            "de": "Schachteln",
+            "tr": "kutu",
+            "es": "cajas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_a_2__g5",
+      "concept": "ccss_3_oa_a_2",
+      "text": {
+        "en": "54 metres of rope is cut into 6 pieces of equal length. How many metres long is each piece?",
+        "de": "54 Meter Seil werden in 6 Stücke gleicher Länge geschnitten. Wie lang ist jedes Stück in Metern?",
+        "tr": "54 metre ip, eşit uzunlukta 6 parçaya kesiliyor. Her parça kaç metre uzunluğundadır?",
+        "es": "Una cuerda de 54 metros se corta en 6 trozos de igual longitud. ¿Cuántos metros mide cada trozo?"
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "pieces",
+          "text": {
+            "en": "pieces",
+            "de": "Stücke",
+            "tr": "parça",
+            "es": "trozos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_a_2__g6",
+      "concept": "ccss_3_oa_a_2",
+      "text": {
+        "en": "56 stickers are put into bags with 8 stickers in each bag. How many bags are needed?",
+        "de": "56 Aufkleber werden in Tüten mit je 8 Aufklebern gepackt. Wie viele Tüten werden benötigt?",
+        "tr": "56 çıkartma 8 çıkartmalık torbalara konuyor. Kaç torba gerekir?",
+        "es": "Se colocan 56 pegatinas en bolsas con 8 pegatinas en cada bolsa. ¿Cuántas bolsas se necesitan?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "bags",
+          "text": {
+            "en": "bags",
+            "de": "Tüten",
+            "tr": "torba",
+            "es": "bolsas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_a_2__g7",
+      "concept": "ccss_3_oa_a_2",
+      "text": {
+        "en": "42 apples are shared equally among 6 children. How many apples does each child get?",
+        "de": "42 Äpfel werden gleichmäßig unter 6 Kindern aufgeteilt. Wie viele Äpfel bekommt jedes Kind?",
+        "tr": "42 elma 6 çocuk arasında eşit olarak paylaştırılıyor. Her çocuk kaç elma alır?",
+        "es": "Se reparten 42 manzanas en partes iguales entre 6 niños. ¿Cuántas manzanas recibe cada niño?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "equally",
+          "text": {
+            "en": "equally",
+            "de": "gleichmäßig",
+            "tr": "eşit",
+            "es": "iguales"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_a_2__g8",
+      "concept": "ccss_3_oa_a_2",
+      "text": {
+        "en": "56 apples are shared equally among 8 children. How many apples does each child get?",
+        "de": "56 Äpfel werden gleichmäßig unter 8 Kindern aufgeteilt. Wie viele Äpfel bekommt jedes Kind?",
+        "tr": "56 elma 8 çocuk arasında eşit olarak paylaştırılıyor. Her çocuk kaç elma alır?",
+        "es": "Se reparten 56 manzanas en partes iguales entre 8 niños. ¿Cuántas manzanas recibe cada niño?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "equally",
+          "text": {
+            "en": "equally",
+            "de": "gleichmäßig",
+            "tr": "eşit",
+            "es": "iguales"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

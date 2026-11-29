@@ -1,0 +1,230 @@
+{
+  "concept": "ccss_hsf_if_a_1",
+  "assessable": true,
+  "stats": {
+    "candidates": 6,
+    "rejected_by_code": 9,
+    "accepted_by_check": 6
+  },
+  "questions": [
+    {
+      "id": "ccss_hsf_if_a_1__g1",
+      "concept": "ccss_hsf_if_a_1",
+      "text": {
+        "en": "A function is given by $f(x) = 3x + 7$. What is $f(-2)$?",
+        "de": "Eine Funktion ist gegeben durch $f(x) = 3x + 7$. Was ist $f(-2)$?",
+        "tr": "Bir fonksiyon $f(x) = 3x + 7$ ile veriliyor. $f(-2)$ kaçtır?",
+        "es": "Una función está dada por $f(x) = 3x + 7$. ¿Cuánto es $f(-2)$?"
+      },
+      "answer": "1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "function",
+          "text": {
+            "en": "function",
+            "de": "Funktion",
+            "tr": "fonksiyon",
+            "es": "función"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_a_1__g2",
+      "concept": "ccss_hsf_if_a_1",
+      "text": {
+        "en": "A function is given by $f(x) = 5x - 1$. What is $f(2)$?",
+        "de": "Eine Funktion ist gegeben durch $f(x) = 5x - 1$. Was ist $f(2)$?",
+        "tr": "Bir fonksiyon $f(x) = 5x - 1$ ile veriliyor. $f(2)$ kaçtır?",
+        "es": "Una función está dada por $f(x) = 5x - 1$. ¿Cuánto es $f(2)$?"
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "function",
+          "text": {
+            "en": "function",
+            "de": "Funktion",
+            "tr": "fonksiyon",
+            "es": "función"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_a_1__g3",
+      "concept": "ccss_hsf_if_a_1",
+      "text": {
+        "en": "A function is given by $f(x) = 2x + 3$. What is $f(4)$?",
+        "de": "Eine Funktion ist gegeben durch $f(x) = 2x + 3$. Was ist $f(4)$?",
+        "tr": "Bir fonksiyon $f(x) = 2x + 3$ ile veriliyor. $f(4)$ kaçtır?",
+        "es": "Una función está dada por $f(x) = 2x + 3$. ¿Cuánto es $f(4)$?"
+      },
+      "answer": "11",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "function",
+          "text": {
+            "en": "function",
+            "de": "Funktion",
+            "tr": "fonksiyon",
+            "es": "función"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_a_1__g4",
+      "concept": "ccss_hsf_if_a_1",
+      "text": {
+        "en": "A rule sends each number $x$ to $f(x) = 10 - 3x$. What is the output $f(2)$ for the input 2?",
+        "de": "Eine Regel ordnet jeder Zahl $x$ den Wert $f(x) = 10 - 3x$ zu. Was ist der Ausgabewert $f(2)$ für den Eingabewert 2?",
+        "tr": "Bir kural her $x$ sayısını $f(x) = 10 - 3x$ değerine gönderiyor. Girdi 2 için çıktı $f(2)$ kaçtır?",
+        "es": "Una regla envía cada número $x$ a $f(x) = 10 - 3x$. ¿Cuál es la salida $f(2)$ para la entrada 2?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "input",
+          "text": {
+            "en": "input",
+            "de": "Eingabewert",
+            "tr": "girdi",
+            "es": "entrada"
+          }
+        },
+        {
+          "id": "output",
+          "text": {
+            "en": "output",
+            "de": "Ausgabewert",
+            "tr": "çıktı",
+            "es": "salida"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_a_1__g5",
+      "concept": "ccss_hsf_if_a_1",
+      "text": {
+        "en": "A rule sends each number $x$ to $f(x) = 1 - 4x$. What is the output $f(-1)$ for the input -1?",
+        "de": "Eine Regel ordnet jeder Zahl $x$ den Wert $f(x) = 1 - 4x$ zu. Was ist der Ausgabewert $f(-1)$ für den Eingabewert -1?",
+        "tr": "Bir kural her $x$ sayısını $f(x) = 1 - 4x$ değerine gönderiyor. Girdi -1 için çıktı $f(-1)$ kaçtır?",
+        "es": "Una regla envía cada número $x$ a $f(x) = 1 - 4x$. ¿Cuál es la salida $f(-1)$ para la entrada -1?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "input",
+          "text": {
+            "en": "input",
+            "de": "Eingabewert",
+            "tr": "girdi",
+            "es": "entrada"
+          }
+        },
+        {
+          "id": "output",
+          "text": {
+            "en": "output",
+            "de": "Ausgabewert",
+            "tr": "çıktı",
+            "es": "salida"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_a_1__g6",
+      "concept": "ccss_hsf_if_a_1",
+      "text": {
+        "en": "A rule sends each number $x$ to $f(x) = 8 - 2x$. What is the output $f(5)$ for the input 5?",
+        "de": "Eine Regel ordnet jeder Zahl $x$ den Wert $f(x) = 8 - 2x$ zu. Was ist der Ausgabewert $f(5)$ für den Eingabewert 5?",
+        "tr": "Bir kural her $x$ sayısını $f(x) = 8 - 2x$ değerine gönderiyor. Girdi 5 için çıktı $f(5)$ kaçtır?",
+        "es": "Una regla envía cada número $x$ a $f(x) = 8 - 2x$. ¿Cuál es la salida $f(5)$ para la entrada 5?"
+      },
+      "answer": "-2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "input",
+          "text": {
+            "en": "input",
+            "de": "Eingabewert",
+            "tr": "girdi",
+            "es": "entrada"
+          }
+        },
+        {
+          "id": "output",
+          "text": {
+            "en": "output",
+            "de": "Ausgabewert",
+            "tr": "çıktı",
+            "es": "salida"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

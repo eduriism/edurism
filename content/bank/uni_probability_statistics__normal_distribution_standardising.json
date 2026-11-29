@@ -1,0 +1,275 @@
+{
+  "concept": "uni_probability_statistics__normal_distribution_standardising",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 14
+  },
+  "questions": [
+    {
+      "id": "uni_probability_statistics__normal_distribution_standardising__g1",
+      "concept": "uni_probability_statistics__normal_distribution_standardising",
+      "text": {
+        "en": "Times to finish a race are normal with mean 30 minutes and standard deviation 4 minutes. Find the z-score of a time of 22 minutes.",
+        "de": "Die Zeiten für das Beenden eines Rennens sind normalverteilt mit dem Mittelwert 30 Minuten und der Standardabweichung 4 Minuten. Berechne den z-Wert einer Zeit von 22 Minuten.",
+        "tr": "Bir yarışı bitirme süreleri ortalaması 30 dakika ve standart sapması 4 dakika olan normal dağılımlıdır. 22 dakikalık bir sürenin z-skorunu bulun.",
+        "es": "Los tiempos para terminar una carrera son normales con media 30 minutos y desviación típica 4 minutos. Halla la puntuación z de un tiempo de 22 minutos."
+      },
+      "answer": "-2",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__normal_distribution_standardising__g2",
+      "concept": "uni_probability_statistics__normal_distribution_standardising",
+      "text": {
+        "en": "Heights of adult women are normal with mean 170 cm and standard deviation 8 cm. What is the z-score of a height of 162 cm?",
+        "de": "Die Körpergrößen erwachsener Frauen sind normalverteilt mit dem Mittelwert 170 cm und der Standardabweichung 8 cm. Wie groß ist der z-Wert einer Körpergröße von 162 cm?",
+        "tr": "Yetişkin kadınların boyları ortalaması 170 cm ve standart sapması 8 cm olan normal dağılımlıdır. 162 cm'lik bir boyun z-skoru nedir?",
+        "es": "Las alturas de las mujeres adultas son normales con media 170 cm y desviación típica 8 cm. ¿Cuál es la puntuación z de una altura de 162 cm?"
+      },
+      "answer": "-1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "mean",
+          "text": {
+            "en": "mean",
+            "de": "Mittelwert",
+            "tr": "ortalaması",
+            "es": "media"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__normal_distribution_standardising__g3",
+      "concept": "uni_probability_statistics__normal_distribution_standardising",
+      "text": {
+        "en": "Heights of adult women are normal with mean 165 cm and standard deviation 6 cm. What is the z-score of a height of 177 cm?",
+        "de": "Die Körpergrößen erwachsener Frauen sind normalverteilt mit dem Mittelwert 165 cm und der Standardabweichung 6 cm. Wie groß ist der z-Wert einer Körpergröße von 177 cm?",
+        "tr": "Yetişkin kadınların boyları ortalaması 165 cm ve standart sapması 6 cm olan normal dağılımlıdır. 177 cm'lik bir boyun z-skoru nedir?",
+        "es": "Las alturas de las mujeres adultas son normales con media 165 cm y desviación típica 6 cm. ¿Cuál es la puntuación z de una altura de 177 cm?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "mean",
+          "text": {
+            "en": "mean",
+            "de": "Mittelwert",
+            "tr": "ortalaması",
+            "es": "media"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__normal_distribution_standardising__g4",
+      "concept": "uni_probability_statistics__normal_distribution_standardising",
+      "text": {
+        "en": "A normal variable X has mean 100 and standard deviation 15. Find $P(X \\le 100)$ as a decimal, using the standard normal distribution. Use $z = \\frac{X - \\mu}{\\sigma}$.",
+        "de": "Eine normalverteilte Zufallsvariable X hat den Mittelwert 100 und die Standardabweichung 15. Bestimme $P(X \\le 100)$ als Dezimalzahl mithilfe der Standardnormalverteilung. Verwende $z = \\frac{X - \\mu}{\\sigma}$.",
+        "tr": "X normal değişkeninin ortalaması 100 ve standart sapması 15'tir. Standart normal dağılımı kullanarak $P(X \\le 100)$ değerini ondalık sayı olarak bulun. $z = \\frac{X - \\mu}{\\sigma}$ kullanın.",
+        "es": "Una variable normal X tiene media 100 y desviación típica 15. Halla $P(X \\le 100)$ como decimal, usando la distribución normal estándar. Usa $z = \\frac{X - \\mu}{\\sigma}$."
+      },
+      "answer": "0.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "standard_normal",
+          "text": {
+            "en": "standard normal",
+            "de": "Standardnormalverteilung",
+            "tr": "standart normal",
+            "es": "normal estándar"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__normal_distribution_standardising__g5",
+      "concept": "uni_probability_statistics__normal_distribution_standardising",
+      "text": {
+        "en": "A variable X is normal with mean 10 and variance 16. Find the z-score of the value 12.",
+        "de": "Eine Zufallsvariable X ist normalverteilt mit dem Mittelwert 10 und der Varianz 16. Bestimme den z-Wert des Wertes 12.",
+        "tr": "X değişkeni ortalaması 10 ve varyansı 16 olan normal dağılımlıdır. 12 değerinin z-skorunu bulun.",
+        "es": "Una variable X es normal con media 10 y varianza 16. Halla la puntuación z del valor 12."
+      },
+      "answer": "0.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "variance",
+          "text": {
+            "en": "variance",
+            "de": "Varianz",
+            "tr": "varyansı",
+            "es": "varianza"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__normal_distribution_standardising__g6",
+      "concept": "uni_probability_statistics__normal_distribution_standardising",
+      "text": {
+        "en": "The weights of bags of rice are normally distributed with mean 50 kg and standard deviation 5 kg. Find the z-score of a bag weighing 42.5 kg.",
+        "de": "Die Gewichte von Reissäcken sind normalverteilt mit dem Mittelwert 50 kg und der Standardabweichung 5 kg. Bestimme den z-Wert eines Sacks mit einem Gewicht von 42,5 kg.",
+        "tr": "Pirinç torbalarının ağırlıkları ortalaması 50 kg ve standart sapması 5 kg olan normal dağılımlıdır. 42,5 kg ağırlığındaki bir torbanın z-skorunu bulun.",
+        "es": "Los pesos de los sacos de arroz se distribuyen normalmente con media 50 kg y desviación típica 5 kg. Halla la puntuación z de un saco que pesa 42,5 kg."
+      },
+      "answer": "-1.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "standard_deviation",
+          "text": {
+            "en": "standard deviation",
+            "de": "Standardabweichung",
+            "tr": "standart sapma",
+            "es": "desviación típica"
+          }
+        },
+        {
+          "id": "z_score",
+          "text": {
+            "en": "z-score",
+            "de": "z-Wert",
+            "tr": "z-skor",
+            "es": "puntuación z"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__normal_distribution_standardising__g7",
+      "concept": "uni_probability_statistics__normal_distribution_standardising",
+      "text": {
+        "en": "A normal variable X has mean 0 and standard deviation 1. Find $P(X \\le 0)$ as a decimal, using the standard normal distribution. Use $z = \\frac{X - \\mu}{\\sigma}$.",
+        "de": "Eine normalverteilte Zufallsvariable X hat den Mittelwert 0 und die Standardabweichung 1. Bestimme $P(X \\le 0)$ als Dezimalzahl mithilfe der Standardnormalverteilung. Verwende $z = \\frac{X - \\mu}{\\sigma}$.",
+        "tr": "X normal değişkeninin ortalaması 0 ve standart sapması 1'dir. Standart normal dağılımı kullanarak $P(X \\le 0)$ değerini ondalık sayı olarak bulun. $z = \\frac{X - \\mu}{\\sigma}$ kullanın.",
+        "es": "Una variable normal X tiene media 0 y desviación típica 1. Halla $P(X \\le 0)$ como decimal, usando la distribución normal estándar. Usa $z = \\frac{X - \\mu}{\\sigma}$."
+      },
+      "answer": "0.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "standard_normal",
+          "text": {
+            "en": "standard normal",
+            "de": "Standardnormalverteilung",
+            "tr": "standart normal",
+            "es": "normal estándar"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__normal_distribution_standardising__g8",
+      "concept": "uni_probability_statistics__normal_distribution_standardising",
+      "text": {
+        "en": "The weights of bags of rice are normally distributed with mean 10 kg and standard deviation 2 kg. Find the z-score of a bag weighing 13 kg.",
+        "de": "Die Gewichte von Reissäcken sind normalverteilt mit dem Mittelwert 10 kg und der Standardabweichung 2 kg. Bestimme den z-Wert eines Sacks mit einem Gewicht von 13 kg.",
+        "tr": "Pirinç torbalarının ağırlıkları ortalaması 10 kg ve standart sapması 2 kg olan normal dağılımlıdır. 13 kg ağırlığındaki bir torbanın z-skorunu bulun.",
+        "es": "Los pesos de los sacos de arroz se distribuyen normalmente con media 10 kg y desviación típica 2 kg. Halla la puntuación z de un saco que pesa 13 kg."
+      },
+      "answer": "1.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "standard_deviation",
+          "text": {
+            "en": "standard deviation",
+            "de": "Standardabweichung",
+            "tr": "standart sapma",
+            "es": "desviación típica"
+          }
+        },
+        {
+          "id": "z_score",
+          "text": {
+            "en": "z-score",
+            "de": "z-Wert",
+            "tr": "z-skor",
+            "es": "puntuación z"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

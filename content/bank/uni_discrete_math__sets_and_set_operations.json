@@ -1,0 +1,267 @@
+{
+  "concept": "uni_discrete_math__sets_and_set_operations",
+  "assessable": true,
+  "stats": {
+    "candidates": 18,
+    "rejected_by_code": 12,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "uni_discrete_math__sets_and_set_operations__g1",
+      "concept": "uni_discrete_math__sets_and_set_operations",
+      "text": {
+        "en": "The universal set U has 50 elements. Set A has 18 elements. How many elements are in the complement of A?",
+        "de": "Die Universalmenge U hat 50 Elemente. Die Menge A hat 18 Elemente. Wie viele Elemente hat das Komplement von A?",
+        "tr": "Evrensel küme U'nun 50 elemanı var. A kümesinin 18 elemanı var. A'nın tümleyeninde kaç eleman vardır?",
+        "es": "El conjunto universal U tiene 50 elementos. El conjunto A tiene 18 elementos. ¿Cuántos elementos hay en el complemento de A?"
+      },
+      "answer": "32",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "complement",
+          "text": {
+            "en": "complement",
+            "de": "Komplement",
+            "tr": "tümleyen",
+            "es": "complemento"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_discrete_math__sets_and_set_operations__g2",
+      "concept": "uni_discrete_math__sets_and_set_operations",
+      "text": {
+        "en": "Set A has 12 elements and set B has 9 elements, with 4 elements in both. How many elements are in the union of A and B?",
+        "de": "Die Menge A hat 12 Elemente und die Menge B hat 9 Elemente, davon sind 4 Elemente in beiden Mengen. Wie viele Elemente hat die Vereinigung von A und B?",
+        "tr": "A kümesinin 12 elemanı, B kümesinin 9 elemanı var ve ikisinde de 4 eleman vardır. A ile B'nin birleşiminde kaç eleman vardır?",
+        "es": "El conjunto A tiene 12 elementos y el conjunto B tiene 9 elementos, con 4 elementos en ambos. ¿Cuántos elementos hay en la unión de A y B?"
+      },
+      "answer": "17",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "union",
+          "text": {
+            "en": "union",
+            "de": "Vereinigung",
+            "tr": "birleşim",
+            "es": "unión"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_discrete_math__sets_and_set_operations__g3",
+      "concept": "uni_discrete_math__sets_and_set_operations",
+      "text": {
+        "en": "Set A has 15 elements and set B has 10 elements, with 6 elements in both. How many elements are in A but not in B?",
+        "de": "Die Menge A hat 15 Elemente und die Menge B hat 10 Elemente, davon sind 6 Elemente in beiden Mengen. Wie viele Elemente sind in A, aber nicht in B?",
+        "tr": "A kümesinin 15 elemanı, B kümesinin 10 elemanı var ve ikisinde de 6 eleman vardır. A'da olup B'de olmayan kaç eleman vardır?",
+        "es": "El conjunto A tiene 15 elementos y el conjunto B tiene 10 elementos, con 6 elementos en ambos. ¿Cuántos elementos hay en A pero no en B?"
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "difference",
+          "text": {
+            "en": "but not",
+            "de": "aber nicht",
+            "tr": "olup B'de olmayan",
+            "es": "pero no"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_discrete_math__sets_and_set_operations__g4",
+      "concept": "uni_discrete_math__sets_and_set_operations",
+      "text": {
+        "en": "Set A has 3 elements and set B has 4 elements. How many ordered pairs $(x, y)$ are in the Cartesian product $A \\times B$?",
+        "de": "Die Menge A hat 3 Elemente und die Menge B hat 4 Elemente. Wie viele geordnete Paare $(x, y)$ liegen im kartesischen Produkt $A \\times B$?",
+        "tr": "A kümesinin 3 elemanı, B kümesinin 4 elemanı var. Kartezyen çarpım $A \\times B$ içindeki kaç tane sıralı ikili $(x, y)$ vardır?",
+        "es": "El conjunto A tiene 3 elementos y el conjunto B tiene 4 elementos. ¿Cuántos pares ordenados $(x, y)$ hay en el producto cartesiano $A \\times B$?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "cartesian_product",
+          "text": {
+            "en": "Cartesian product",
+            "de": "kartesischen Produkt",
+            "tr": "Kartezyen çarpım",
+            "es": "producto cartesiano"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_discrete_math__sets_and_set_operations__g5",
+      "concept": "uni_discrete_math__sets_and_set_operations",
+      "text": {
+        "en": "Set A has 12 elements and set B has 9 elements, with 4 elements in both. How many elements are in A but not in B?",
+        "de": "Die Menge A hat 12 Elemente und die Menge B hat 9 Elemente, davon sind 4 Elemente in beiden Mengen. Wie viele Elemente sind in A, aber nicht in B?",
+        "tr": "A kümesinin 12 elemanı, B kümesinin 9 elemanı var ve ikisinde de 4 eleman vardır. A'da olup B'de olmayan kaç eleman vardır?",
+        "es": "El conjunto A tiene 12 elementos y el conjunto B tiene 9 elementos, con 4 elementos en ambos. ¿Cuántos elementos hay en A pero no en B?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "difference",
+          "text": {
+            "en": "but not",
+            "de": "aber nicht",
+            "tr": "olup B'de olmayan",
+            "es": "pero no"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_discrete_math__sets_and_set_operations__g6",
+      "concept": "uni_discrete_math__sets_and_set_operations",
+      "text": {
+        "en": "Set A has 15 elements and set B has 10 elements, with 6 elements in both. How many elements are in the union of A and B?",
+        "de": "Die Menge A hat 15 Elemente und die Menge B hat 10 Elemente, davon sind 6 Elemente in beiden Mengen. Wie viele Elemente hat die Vereinigung von A und B?",
+        "tr": "A kümesinin 15 elemanı, B kümesinin 10 elemanı var ve ikisinde de 6 eleman vardır. A ile B'nin birleşiminde kaç eleman vardır?",
+        "es": "El conjunto A tiene 15 elementos y el conjunto B tiene 10 elementos, con 6 elementos en ambos. ¿Cuántos elementos hay en la unión de A y B?"
+      },
+      "answer": "19",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "union",
+          "text": {
+            "en": "union",
+            "de": "Vereinigung",
+            "tr": "birleşim",
+            "es": "unión"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_discrete_math__sets_and_set_operations__g7",
+      "concept": "uni_discrete_math__sets_and_set_operations",
+      "text": {
+        "en": "Set A has 5 elements and set B has 6 elements. How many ordered pairs $(x, y)$ are in the Cartesian product $A \\times B$?",
+        "de": "Die Menge A hat 5 Elemente und die Menge B hat 6 Elemente. Wie viele geordnete Paare $(x, y)$ liegen im kartesischen Produkt $A \\times B$?",
+        "tr": "A kümesinin 5 elemanı, B kümesinin 6 elemanı var. Kartezyen çarpım $A \\times B$ içindeki kaç tane sıralı ikili $(x, y)$ vardır?",
+        "es": "El conjunto A tiene 5 elementos y el conjunto B tiene 6 elementos. ¿Cuántos pares ordenados $(x, y)$ hay en el producto cartesiano $A \\times B$?"
+      },
+      "answer": "30",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "cartesian_product",
+          "text": {
+            "en": "Cartesian product",
+            "de": "kartesischen Produkt",
+            "tr": "Kartezyen çarpım",
+            "es": "producto cartesiano"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_discrete_math__sets_and_set_operations__g8",
+      "concept": "uni_discrete_math__sets_and_set_operations",
+      "text": {
+        "en": "The universal set U has 30 elements. Set A has 11 elements. How many elements are in the complement of A?",
+        "de": "Die Universalmenge U hat 30 Elemente. Die Menge A hat 11 Elemente. Wie viele Elemente hat das Komplement von A?",
+        "tr": "Evrensel küme U'nun 30 elemanı var. A kümesinin 11 elemanı var. A'nın tümleyeninde kaç eleman vardır?",
+        "es": "El conjunto universal U tiene 30 elementos. El conjunto A tiene 11 elementos. ¿Cuántos elementos hay en el complemento de A?"
+      },
+      "answer": "19",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "complement",
+          "text": {
+            "en": "complement",
+            "de": "Komplement",
+            "tr": "tümleyen",
+            "es": "complemento"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

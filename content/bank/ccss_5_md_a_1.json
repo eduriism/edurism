@@ -1,0 +1,267 @@
+{
+  "concept": "ccss_5_md_a_1",
+  "assessable": true,
+  "stats": {
+    "candidates": 13,
+    "rejected_by_code": 0,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_5_md_a_1__g1",
+      "concept": "ccss_5_md_a_1",
+      "text": {
+        "en": "A ribbon is 75 cm long. How many metres long is it?",
+        "de": "Ein Band ist 75 cm lang. Wie viele Meter lang ist er?",
+        "tr": "Bir kurdele 75 cm uzunluğundadır. Kaç metre uzunluğundadır?",
+        "es": "Una cinta mide 75 cm de largo. ¿Cuántos metros de largo tiene?"
+      },
+      "answer": "0.75",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "metre",
+          "text": {
+            "en": "metres",
+            "de": "Meter",
+            "tr": "metre",
+            "es": "metros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_a_1__g2",
+      "concept": "ccss_5_md_a_1",
+      "text": {
+        "en": "A runner covers 2.4 km in a race. How many metres is that?",
+        "de": "Ein Läufer legt bei einem Rennen 2,4 km zurück. Wie viele Meter sind das?",
+        "tr": "Bir koşucu bir yarışta 2,4 km yol kat eder. Bu kaç metredir?",
+        "es": "Un corredor recorre 2,4 km en una carrera. ¿Cuántos metros son?"
+      },
+      "answer": "2400",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "kilometre",
+          "text": {
+            "en": "km",
+            "de": "km",
+            "tr": "km",
+            "es": "km"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_a_1__g3",
+      "concept": "ccss_5_md_a_1",
+      "text": {
+        "en": "A runner covers 5 km in a race. How many metres is that?",
+        "de": "Ein Läufer legt bei einem Rennen 5 km zurück. Wie viele Meter sind das?",
+        "tr": "Bir koşucu bir yarışta 5 km yol kat eder. Bu kaç metredir?",
+        "es": "Un corredor recorre 5 km en una carrera. ¿Cuántos metros son?"
+      },
+      "answer": "5000",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "kilometre",
+          "text": {
+            "en": "km",
+            "de": "km",
+            "tr": "km",
+            "es": "km"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_a_1__g4",
+      "concept": "ccss_5_md_a_1",
+      "text": {
+        "en": "A ribbon is 250 cm long. How many metres long is it?",
+        "de": "Ein Band ist 250 cm lang. Wie viele Meter lang ist es?",
+        "tr": "Bir kurdele 250 cm uzunluğundadır. Kaç metre uzunluğundadır?",
+        "es": "Una cinta mide 250 cm de largo. ¿Cuántos metros de largo tiene?"
+      },
+      "answer": "2.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "metre",
+          "text": {
+            "en": "metres",
+            "de": "Meter",
+            "tr": "metre",
+            "es": "metros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_a_1__g5",
+      "concept": "ccss_5_md_a_1",
+      "text": {
+        "en": "A box weighs 3 kilograms. How many grams does it weigh?",
+        "de": "Eine Schachtel wiegt 3 kg. Wie viele Gramm wiegt sie?",
+        "tr": "Bir kutu 3 kilogram ağırlığındadır. Kaç gram ağırlığındadır?",
+        "es": "Una caja pesa 3 kilogramos. ¿Cuántos gramos pesa?"
+      },
+      "answer": "3000",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "gram",
+          "text": {
+            "en": "grams",
+            "de": "Gramm",
+            "tr": "gram",
+            "es": "gramos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_a_1__g6",
+      "concept": "ccss_5_md_a_1",
+      "text": {
+        "en": "A box weighs 0.4 kilograms. How many grams does it weigh?",
+        "de": "Eine Schachtel wiegt 0,4 kg. Wie viele Gramm wiegt sie?",
+        "tr": "Bir kutu 0,4 kilogram ağırlığındadır. Kaç gram ağırlığındadır?",
+        "es": "Una caja pesa 0,4 kilogramos. ¿Cuántos gramos pesa?"
+      },
+      "answer": "400",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "gram",
+          "text": {
+            "en": "grams",
+            "de": "Gramm",
+            "tr": "gram",
+            "es": "gramos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_a_1__g7",
+      "concept": "ccss_5_md_a_1",
+      "text": {
+        "en": "A jug holds 1.5 litres of water. How many millilitres of water does it hold?",
+        "de": "Ein Krug fasst 1,5 Liter Wasser. Wie viele Milliliter Wasser fasst er?",
+        "tr": "Bir sürahi 1,5 litre su alır. Kaç mililitre su alır?",
+        "es": "Una jarra contiene 1,5 litros de agua. ¿Cuántos mililitros de agua contiene?"
+      },
+      "answer": "1500",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "millilitre",
+          "text": {
+            "en": "millilitres",
+            "de": "Milliliter",
+            "tr": "mililitre",
+            "es": "mililitros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_a_1__g8",
+      "concept": "ccss_5_md_a_1",
+      "text": {
+        "en": "A jug holds 2 litres of water. How many millilitres of water does it hold?",
+        "de": "Ein Krug fasst 2 Liter Wasser. Wie viele Milliliter Wasser fasst er?",
+        "tr": "Bir sürahi 2 litre su alır. Kaç mililitre su alır?",
+        "es": "Una jarra contiene 2 litros de agua. ¿Cuántos mililitros de agua contiene?"
+      },
+      "answer": "2000",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "millilitre",
+          "text": {
+            "en": "millilitres",
+            "de": "Milliliter",
+            "tr": "mililitre",
+            "es": "mililitros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

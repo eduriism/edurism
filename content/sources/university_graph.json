@@ -1,0 +1,1304 @@
+{
+  "note": "AI-drafted university concept map (Edurism). review: ai_draft until a tutor checks a concept and sets it to reviewed.",
+  "areas": [
+    {
+      "id": "uni_calculus_1",
+      "level": "university",
+      "title": "Calculus: limits and derivatives"
+    },
+    {
+      "id": "uni_calculus_2",
+      "level": "university",
+      "title": "Calculus: integrals and series"
+    },
+    {
+      "id": "uni_linear_algebra",
+      "level": "university",
+      "title": "Linear algebra"
+    },
+    {
+      "id": "uni_probability_statistics",
+      "level": "university",
+      "title": "Probability and statistics"
+    },
+    {
+      "id": "uni_discrete_math",
+      "level": "university",
+      "title": "Discrete mathematics"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "uni_calculus_1__function_limit_intuition",
+      "level": "university",
+      "area": "uni_calculus_1",
+      "prereqs": [
+        "ccss_hsf_if_b_4"
+      ],
+      "name": {
+        "en": "Limits from tables and graphs"
+      },
+      "statement": {
+        "en": "Given a function's graph or table of values, a student can state the limit the function approaches at a point, including one-sided limits, and recognise when no limit exists."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_calculus_1__limit_laws_algebra",
+      "level": "university",
+      "area": "uni_calculus_1",
+      "prereqs": [
+        "ccss_hsa_sse_b_3_a",
+        "uni_calculus_1__function_limit_intuition"
+      ],
+      "name": {
+        "en": "Evaluating limits with algebraic laws"
+      },
+      "statement": {
+        "en": "A student can evaluate limits of polynomial, rational and root expressions using sum, product, quotient and composition laws, including by factoring or rationalising to remove 0/0 forms."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_calculus_1__epsilon_delta_limits",
+      "level": "university",
+      "area": "uni_calculus_1",
+      "prereqs": [
+        "ccss_hsf_bf_b_3",
+        "uni_calculus_1__limit_laws_algebra"
+      ],
+      "name": {
+        "en": "Formal epsilon-delta definition of a limit"
+      },
+      "statement": {
+        "en": "A student can state the epsilon-delta definition of a limit and use it to verify a simple limit such as a linear or quadratic function at a point."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_calculus_1__continuity_at_point",
+      "level": "university",
+      "area": "uni_calculus_1",
+      "prereqs": [
+        "ccss_hsf_if_c_7_b",
+        "uni_calculus_1__limit_laws_algebra"
+      ],
+      "name": {
+        "en": "Continuity at a point and on intervals"
+      },
+      "statement": {
+        "en": "A student can decide whether a function is continuous at a point by checking its value, its limit and their equality, and can identify discontinuities of removable, jump and infinite type."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_calculus_1__intermediate_value_theorem",
+      "level": "university",
+      "area": "uni_calculus_1",
+      "prereqs": [
+        "ccss_hsa_apr_b_3",
+        "uni_calculus_1__continuity_at_point"
+      ],
+      "name": {
+        "en": "Applying continuity to find roots"
+      },
+      "statement": {
+        "en": "A student can apply the Intermediate Value Theorem on a closed interval to show that a continuous function has a root and to locate it approximately by bisection."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_calculus_1__average_vs_instantaneous_rate",
+      "level": "university",
+      "area": "uni_calculus_1",
+      "prereqs": [
+        "ccss_hsf_if_b_6",
+        "uni_calculus_1__function_limit_intuition"
+      ],
+      "name": {
+        "en": "Average rate of change and secant slopes"
+      },
+      "statement": {
+        "en": "A student can compute the difference quotient of a function over an interval and explain how it approximates the instantaneous rate of change as the interval shrinks."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_calculus_1__derivative_as_limit",
+      "level": "university",
+      "area": "uni_calculus_1",
+      "prereqs": [
+        "ccss_hsa_apr_d_7",
+        "uni_calculus_1__average_vs_instantaneous_rate",
+        "uni_calculus_1__limit_laws_algebra"
+      ],
+      "name": {
+        "en": "The derivative defined as a limit"
+      },
+      "statement": {
+        "en": "A student can define the derivative as the limit of a difference quotient and compute it from first principles for simple polynomial and rational functions."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_calculus_1__derivative_continuity_link",
+      "level": "university",
+      "area": "uni_calculus_1",
+      "prereqs": [
+        "uni_calculus_1__continuity_at_point",
+        "uni_calculus_1__derivative_as_limit"
+      ],
+      "name": {
+        "en": "Differentiability implies continuity"
+      },
+      "statement": {
+        "en": "A student can explain why a differentiable function must be continuous and can identify points such as corners or cusps where a function is continuous but not differentiable."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_calculus_1__power_sum_rules",
+      "level": "university",
+      "area": "uni_calculus_1",
+      "prereqs": [
+        "ccss_hsn_rn_a_2",
+        "uni_calculus_1__derivative_as_limit"
+      ],
+      "name": {
+        "en": "Power, constant multiple and sum rules"
+      },
+      "statement": {
+        "en": "A student can differentiate polynomials and power functions with integer and rational exponents using the power rule, constant multiple rule and sum rule."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_calculus_1__product_quotient_rules",
+      "level": "university",
+      "area": "uni_calculus_1",
+      "prereqs": [
+        "ccss_hsa_apr_d_7",
+        "uni_calculus_1__power_sum_rules"
+      ],
+      "name": {
+        "en": "Product and quotient rules"
+      },
+      "statement": {
+        "en": "A student can differentiate products and quotients of functions correctly by applying the product and quotient rules, simplifying the result."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_calculus_1__chain_rule",
+      "level": "university",
+      "area": "uni_calculus_1",
+      "prereqs": [
+        "ccss_hsf_bf_a_1_b",
+        "uni_calculus_1__power_sum_rules"
+      ],
+      "name": {
+        "en": "Chain rule for composite functions"
+      },
+      "statement": {
+        "en": "A student can differentiate composite functions by identifying inner and outer functions and multiplying the outer derivative (evaluated at the inner function) by the inner derivative."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_calculus_1__exp_log_trig_derivatives",
+      "level": "university",
+      "area": "uni_calculus_1",
+      "prereqs": [
+        "ccss_hsf_tf_a_2",
+        "uni_calculus_1__chain_rule",
+        "uni_calculus_1__product_quotient_rules"
+      ],
+      "name": {
+        "en": "Derivatives of exponential, logarithmic and trigonometric functions"
+      },
+      "statement": {
+        "en": "A student can state and apply the derivatives of e^x, a^x, ln x, and sin x, cos x, tan x, and combine them with the product, quotient and chain rules."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_calculus_1__implicit_differentiation",
+      "level": "university",
+      "area": "uni_calculus_1",
+      "prereqs": [
+        "ccss_hsg_gpe_a_1",
+        "uni_calculus_1__chain_rule"
+      ],
+      "name": {
+        "en": "Implicit differentiation"
+      },
+      "statement": {
+        "en": "A student can find dy/dx for equations that define y implicitly in x, including circles and other curves, by differentiating both sides and solving for dy/dx."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_calculus_1__tangent_and_normal_lines",
+      "level": "university",
+      "area": "uni_calculus_1",
+      "prereqs": [
+        "ccss_hsa_rei_d_10",
+        "uni_calculus_1__exp_log_trig_derivatives",
+        "uni_calculus_1__implicit_differentiation"
+      ],
+      "name": {
+        "en": "Tangent and normal lines"
+      },
+      "statement": {
+        "en": "A student can write the equation of the tangent and normal lines to a curve at a given point, including for curves defined implicitly or parametrically in simple form."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_calculus_1__increasing_decreasing_test",
+      "level": "university",
+      "area": "uni_calculus_1",
+      "prereqs": [
+        "ccss_hsf_if_b_4",
+        "uni_calculus_1__exp_log_trig_derivatives"
+      ],
+      "name": {
+        "en": "Increasing, decreasing and the first derivative test"
+      },
+      "statement": {
+        "en": "A student can use the sign of the first derivative to determine intervals where a function is increasing or decreasing and classify local extrema."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_calculus_1__extreme_value_theorem",
+      "level": "university",
+      "area": "uni_calculus_1",
+      "prereqs": [
+        "uni_calculus_1__continuity_at_point",
+        "uni_calculus_1__increasing_decreasing_test"
+      ],
+      "name": {
+        "en": "Absolute extrema on closed intervals"
+      },
+      "statement": {
+        "en": "A student can find absolute maximum and minimum values of a continuous function on a closed interval by checking critical points and endpoints."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_calculus_1__optimisation_problems",
+      "level": "university",
+      "area": "uni_calculus_1",
+      "prereqs": [
+        "ccss_hsa_ced_a_4",
+        "uni_calculus_1__chain_rule",
+        "uni_calculus_1__extreme_value_theorem"
+      ],
+      "name": {
+        "en": "Optimisation in applied problems"
+      },
+      "statement": {
+        "en": "A student can turn a word problem into a function of one variable on a suitable domain, find its extreme value by derivatives, and justify that the result is the optimum."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_calculus_1__lhopitals_rule",
+      "level": "university",
+      "area": "uni_calculus_1",
+      "prereqs": [
+        "ccss_hsa_rei_a_2",
+        "uni_calculus_1__derivative_as_limit",
+        "uni_calculus_1__exp_log_trig_derivatives",
+        "uni_calculus_1__limit_laws_algebra"
+      ],
+      "name": {
+        "en": "L'Hopital's rule"
+      },
+      "statement": {
+        "en": "A student can evaluate limits of the forms 0/0 and infinity/infinity by applying L'Hopital's rule, repeating it when needed, and recognise when the rule does not apply."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_calculus_2__antiderivatives_and_indefinite_integrals",
+      "level": "university",
+      "area": "uni_calculus_2",
+      "prereqs": [
+        "ccss_hsf_bf_a_1_b",
+        "uni_calculus_1__exp_log_trig_derivatives",
+        "uni_calculus_1__power_sum_rules"
+      ],
+      "name": {
+        "en": "Antiderivatives and indefinite integrals"
+      },
+      "statement": {
+        "en": "A student can find a general antiderivative of a standard function and check it by differentiating."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_calculus_2__riemann_sums",
+      "level": "university",
+      "area": "uni_calculus_2",
+      "prereqs": [
+        "ccss_hsa_sse_b_4",
+        "uni_calculus_1__average_vs_instantaneous_rate"
+      ],
+      "name": {
+        "en": "Riemann sums and area approximation"
+      },
+      "statement": {
+        "en": "A student can approximate the area under a curve on an interval using left, right, or midpoint Riemann sums with n subintervals."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_calculus_2__definite_integral_as_limit",
+      "level": "university",
+      "area": "uni_calculus_2",
+      "prereqs": [
+        "uni_calculus_1__epsilon_delta_limits",
+        "uni_calculus_2__riemann_sums"
+      ],
+      "name": {
+        "en": "The definite integral as a limit of sums"
+      },
+      "statement": {
+        "en": "A student can explain the definite integral as the limit of Riemann sums as the number of subintervals grows without bound, and evaluate simple cases from that definition."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_calculus_2__fundamental_theorem_of_calculus",
+      "level": "university",
+      "area": "uni_calculus_2",
+      "prereqs": [
+        "uni_calculus_1__intermediate_value_theorem",
+        "uni_calculus_2__antiderivatives_and_indefinite_integrals",
+        "uni_calculus_2__definite_integral_as_limit"
+      ],
+      "name": {
+        "en": "The fundamental theorem of calculus"
+      },
+      "statement": {
+        "en": "A student can evaluate a definite integral by taking an antiderivative and computing the difference at the endpoints, and can differentiate an integral with variable upper limit."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_calculus_2__substitution_rule",
+      "level": "university",
+      "area": "uni_calculus_2",
+      "prereqs": [
+        "uni_calculus_1__chain_rule",
+        "uni_calculus_2__fundamental_theorem_of_calculus"
+      ],
+      "name": {
+        "en": "Integration by substitution"
+      },
+      "statement": {
+        "en": "A student can evaluate integrals of composite functions by choosing a suitable substitution, changing limits or converting back, and checking the result."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_calculus_2__integration_by_parts",
+      "level": "university",
+      "area": "uni_calculus_2",
+      "prereqs": [
+        "uni_calculus_1__product_quotient_rules",
+        "uni_calculus_2__substitution_rule"
+      ],
+      "name": {
+        "en": "Integration by parts"
+      },
+      "statement": {
+        "en": "A student can apply the integration by parts formula to products of functions, choosing u and dv sensibly, including repeated application."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_calculus_2__partial_fractions",
+      "level": "university",
+      "area": "uni_calculus_2",
+      "prereqs": [
+        "ccss_hsa_apr_d_6",
+        "ccss_hsa_sse_b_3_a",
+        "uni_calculus_2__substitution_rule"
+      ],
+      "name": {
+        "en": "Partial fraction decomposition"
+      },
+      "statement": {
+        "en": "A student can decompose a proper rational function into partial fractions with distinct, repeated, or irreducible quadratic denominators and integrate the result."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_calculus_2__area_and_volume_applications",
+      "level": "university",
+      "area": "uni_calculus_2",
+      "prereqs": [
+        "ccss_hsg_gmd_b_4",
+        "uni_calculus_2__fundamental_theorem_of_calculus",
+        "uni_calculus_2__substitution_rule"
+      ],
+      "name": {
+        "en": "Area between curves and volumes of revolution"
+      },
+      "statement": {
+        "en": "A student can set up and evaluate integrals for the area between two curves and for volumes of solids of revolution by disks, washers, or shells."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_calculus_2__improper_integrals",
+      "level": "university",
+      "area": "uni_calculus_2",
+      "prereqs": [
+        "uni_calculus_1__limit_laws_algebra",
+        "uni_calculus_2__integration_by_parts"
+      ],
+      "name": {
+        "en": "Improper integrals"
+      },
+      "statement": {
+        "en": "A student can evaluate improper integrals with infinite limits or unbounded integrands by using limits, and decide whether they converge."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_calculus_2__sequences_and_limits",
+      "level": "university",
+      "area": "uni_calculus_2",
+      "prereqs": [
+        "ccss_hsf_if_a_3",
+        "uni_calculus_1__function_limit_intuition",
+        "uni_calculus_1__lhopitals_rule"
+      ],
+      "name": {
+        "en": "Sequences and their limits"
+      },
+      "statement": {
+        "en": "A student can determine whether a sequence converges and find its limit using limit laws, squeeze reasoning, or monotone behaviour."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_calculus_2__geometric_series",
+      "level": "university",
+      "area": "uni_calculus_2",
+      "prereqs": [
+        "ccss_hsa_sse_b_4",
+        "uni_calculus_2__sequences_and_limits"
+      ],
+      "name": {
+        "en": "Geometric series"
+      },
+      "statement": {
+        "en": "A student can decide whether a geometric series converges and, when it does, compute its sum from the first term and common ratio."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_calculus_2__series_convergence_tests",
+      "level": "university",
+      "area": "uni_calculus_2",
+      "prereqs": [
+        "uni_calculus_2__geometric_series",
+        "uni_calculus_2__improper_integrals"
+      ],
+      "name": {
+        "en": "Convergence tests for infinite series"
+      },
+      "statement": {
+        "en": "A student can choose and apply the comparison, limit comparison, ratio, root, or integral test to decide whether a series of positive terms converges."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_calculus_2__taylor_polynomials",
+      "level": "university",
+      "area": "uni_calculus_2",
+      "prereqs": [
+        "ccss_hsa_apr_c_5",
+        "uni_calculus_1__derivative_as_limit",
+        "uni_calculus_2__sequences_and_limits"
+      ],
+      "name": {
+        "en": "Taylor polynomials and approximation"
+      },
+      "statement": {
+        "en": "A student can build the Taylor polynomial of a smooth function about a point from its derivatives and use it to approximate function values."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_calculus_2__taylor_series_convergence",
+      "level": "university",
+      "area": "uni_calculus_2",
+      "prereqs": [
+        "uni_calculus_2__series_convergence_tests",
+        "uni_calculus_2__taylor_polynomials"
+      ],
+      "name": {
+        "en": "Taylor series and interval of convergence"
+      },
+      "statement": {
+        "en": "A student can write a power series for a function, find its radius and interval of convergence using the ratio test, and bound the error of a Taylor approximation."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_linear_algebra__vectors_in_rn",
+      "level": "university",
+      "area": "uni_linear_algebra",
+      "prereqs": [
+        "ccss_hsn_cn_b_5"
+      ],
+      "name": {
+        "en": "Vectors and vector arithmetic"
+      },
+      "statement": {
+        "en": "A student can represent vectors as coordinate lists and add, subtract and scale them geometrically and algebraically."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_linear_algebra__dot_product",
+      "level": "university",
+      "area": "uni_linear_algebra",
+      "prereqs": [
+        "ccss_hsf_tf_c_9",
+        "uni_linear_algebra__vectors_in_rn"
+      ],
+      "name": {
+        "en": "Dot product and angle between vectors"
+      },
+      "statement": {
+        "en": "A student can compute the dot product of two vectors and use it to find the angle between them or test whether they are perpendicular."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_linear_algebra__linear_systems_meaning",
+      "level": "university",
+      "area": "uni_linear_algebra",
+      "prereqs": [
+        "ccss_hsa_rei_c_6"
+      ],
+      "name": {
+        "en": "Linear systems as equations and solution sets"
+      },
+      "statement": {
+        "en": "A student can write a system of linear equations in matrix form and interpret its solution set as a point, line, plane or empty set."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_linear_algebra__gaussian_elimination",
+      "level": "university",
+      "area": "uni_linear_algebra",
+      "prereqs": [
+        "ccss_hsa_rei_c_5",
+        "uni_linear_algebra__linear_systems_meaning"
+      ],
+      "name": {
+        "en": "Gaussian elimination and row reduction"
+      },
+      "statement": {
+        "en": "A student can row-reduce an augmented matrix to echelon and reduced echelon form and use it to solve a linear system completely."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_linear_algebra__matrix_operations",
+      "level": "university",
+      "area": "uni_linear_algebra",
+      "prereqs": [
+        "uni_linear_algebra__dot_product",
+        "uni_linear_algebra__vectors_in_rn"
+      ],
+      "name": {
+        "en": "Matrix addition, scalar multiple and multiplication"
+      },
+      "statement": {
+        "en": "A student can add, scale and multiply matrices correctly, checking dimension compatibility, and interpret a matrix product as a composition of linear actions."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_linear_algebra__matrix_inverse",
+      "level": "university",
+      "area": "uni_linear_algebra",
+      "prereqs": [
+        "uni_linear_algebra__gaussian_elimination",
+        "uni_linear_algebra__matrix_operations"
+      ],
+      "name": {
+        "en": "Matrix inverse and its computation"
+      },
+      "statement": {
+        "en": "A student can decide whether a square matrix is invertible and compute its inverse by row reduction, using it to solve systems."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_linear_algebra__determinants",
+      "level": "university",
+      "area": "uni_linear_algebra",
+      "prereqs": [
+        "uni_linear_algebra__matrix_inverse"
+      ],
+      "name": {
+        "en": "Determinants and their properties"
+      },
+      "statement": {
+        "en": "A student can compute determinants by cofactor expansion or row operations and use the fact that a zero determinant signals a non-invertible matrix."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_linear_algebra__linear_independence",
+      "level": "university",
+      "area": "uni_linear_algebra",
+      "prereqs": [
+        "uni_linear_algebra__gaussian_elimination",
+        "uni_linear_algebra__vectors_in_rn"
+      ],
+      "name": {
+        "en": "Linear independence and dependence"
+      },
+      "statement": {
+        "en": "A student can test whether a set of vectors is linearly independent by solving a homogeneous system and explain what a dependence relation means."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_linear_algebra__span_basis_dimension",
+      "level": "university",
+      "area": "uni_linear_algebra",
+      "prereqs": [
+        "uni_linear_algebra__linear_independence"
+      ],
+      "name": {
+        "en": "Span, basis and dimension"
+      },
+      "statement": {
+        "en": "A student can determine whether vectors span a subspace, find a basis for it, and state its dimension."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_linear_algebra__rank_and_nullity",
+      "level": "university",
+      "area": "uni_linear_algebra",
+      "prereqs": [
+        "uni_linear_algebra__gaussian_elimination",
+        "uni_linear_algebra__span_basis_dimension"
+      ],
+      "name": {
+        "en": "Rank and nullity of a matrix"
+      },
+      "statement": {
+        "en": "A student can find the rank and null space of a matrix from its row reduction and relate rank to the number of independent columns."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_linear_algebra__linear_maps",
+      "level": "university",
+      "area": "uni_linear_algebra",
+      "prereqs": [
+        "ccss_hsf_bf_b_4",
+        "uni_linear_algebra__matrix_operations",
+        "uni_linear_algebra__rank_and_nullity"
+      ],
+      "name": {
+        "en": "Linear maps and their matrices"
+      },
+      "statement": {
+        "en": "A student can verify that a map is linear, write its matrix with respect to standard bases, and find its kernel and image."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_linear_algebra__orthogonality_projection",
+      "level": "university",
+      "area": "uni_linear_algebra",
+      "prereqs": [
+        "uni_linear_algebra__dot_product",
+        "uni_linear_algebra__span_basis_dimension"
+      ],
+      "name": {
+        "en": "Orthogonal sets and projections"
+      },
+      "statement": {
+        "en": "A student can test orthogonality of vectors, compute orthogonal projections onto a line or subspace, and build an orthogonal basis using Gram-Schmidt."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_linear_algebra__eigenvalues_eigenvectors",
+      "level": "university",
+      "area": "uni_linear_algebra",
+      "prereqs": [
+        "uni_linear_algebra__determinants",
+        "uni_linear_algebra__linear_independence"
+      ],
+      "name": {
+        "en": "Eigenvalues and eigenvectors"
+      },
+      "statement": {
+        "en": "A student can find eigenvalues from the characteristic equation and compute the matching eigenvectors for a square matrix."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_linear_algebra__diagonalisation",
+      "level": "university",
+      "area": "uni_linear_algebra",
+      "prereqs": [
+        "uni_linear_algebra__eigenvalues_eigenvectors",
+        "uni_linear_algebra__matrix_inverse",
+        "uni_linear_algebra__span_basis_dimension"
+      ],
+      "name": {
+        "en": "Diagonalisation of matrices"
+      },
+      "statement": {
+        "en": "A student can decide whether a matrix is diagonalisable, write it as PDP inverse, and use this form to compute powers of the matrix."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_linear_algebra__orthogonal_diagonalisation",
+      "level": "university",
+      "area": "uni_linear_algebra",
+      "prereqs": [
+        "uni_linear_algebra__diagonalisation",
+        "uni_linear_algebra__orthogonality_projection"
+      ],
+      "name": {
+        "en": "Orthogonal diagonalisation of symmetric matrices"
+      },
+      "statement": {
+        "en": "A student can orthogonally diagonalise a symmetric matrix by choosing orthonormal eigenvectors and explain why its eigenvectors for distinct eigenvalues are orthogonal."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_probability_statistics__sample_spaces_and_events",
+      "level": "university",
+      "area": "uni_probability_statistics",
+      "prereqs": [
+        "ccss_hss_cp_a_1"
+      ],
+      "name": {
+        "en": "Sample spaces and events as sets"
+      },
+      "statement": {
+        "en": "A student can list the outcomes of a random experiment as a sample space and describe events as subsets of it."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_probability_statistics__counting_permutations_combinations",
+      "level": "university",
+      "area": "uni_probability_statistics",
+      "prereqs": [
+        "ccss_hss_cp_b_9",
+        "uni_probability_statistics__sample_spaces_and_events"
+      ],
+      "name": {
+        "en": "Counting with permutations and combinations"
+      },
+      "statement": {
+        "en": "A student can count arrangements and selections, deciding correctly between ordered permutations and unordered combinations."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_probability_statistics__probability_axioms",
+      "level": "university",
+      "area": "uni_probability_statistics",
+      "prereqs": [
+        "uni_probability_statistics__sample_spaces_and_events"
+      ],
+      "name": {
+        "en": "Probability axioms and complement rule"
+      },
+      "statement": {
+        "en": "A student can assign and check probabilities on a finite sample space using non-negativity, total probability 1, and the complement rule."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_probability_statistics__addition_rule",
+      "level": "university",
+      "area": "uni_probability_statistics",
+      "prereqs": [
+        "ccss_hss_cp_b_7",
+        "uni_probability_statistics__probability_axioms"
+      ],
+      "name": {
+        "en": "Addition rule for unions of events"
+      },
+      "statement": {
+        "en": "A student can compute the probability of a union of two events using the addition rule, including the correction for overlap."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_probability_statistics__equally_likely_probability",
+      "level": "university",
+      "area": "uni_probability_statistics",
+      "prereqs": [
+        "uni_probability_statistics__counting_permutations_combinations",
+        "uni_probability_statistics__probability_axioms"
+      ],
+      "name": {
+        "en": "Probability by counting equally likely outcomes"
+      },
+      "statement": {
+        "en": "A student can compute probabilities of events by counting favourable outcomes over total outcomes in equally likely settings, using counting techniques."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_probability_statistics__conditional_probability",
+      "level": "university",
+      "area": "uni_probability_statistics",
+      "prereqs": [
+        "ccss_hss_cp_b_8",
+        "uni_probability_statistics__addition_rule",
+        "uni_probability_statistics__equally_likely_probability"
+      ],
+      "name": {
+        "en": "Conditional probability and the multiplication rule"
+      },
+      "statement": {
+        "en": "A student can compute P(A given B) as P(A and B) over P(B) and use the multiplication rule to find joint probabilities."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_probability_statistics__independence",
+      "level": "university",
+      "area": "uni_probability_statistics",
+      "prereqs": [
+        "ccss_hss_cp_a_2",
+        "uni_probability_statistics__conditional_probability"
+      ],
+      "name": {
+        "en": "Independence of events"
+      },
+      "statement": {
+        "en": "A student can decide whether two events are independent by checking whether P(A and B) equals P(A) times P(B) or whether conditioning changes the probability."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_probability_statistics__bayes_theorem",
+      "level": "university",
+      "area": "uni_probability_statistics",
+      "prereqs": [
+        "uni_probability_statistics__conditional_probability"
+      ],
+      "name": {
+        "en": "Bayes' theorem"
+      },
+      "statement": {
+        "en": "A student can reverse a conditional probability using the law of total probability and Bayes' theorem to update probabilities from evidence."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_probability_statistics__discrete_random_variables",
+      "level": "university",
+      "area": "uni_probability_statistics",
+      "prereqs": [
+        "uni_probability_statistics__independence",
+        "uni_probability_statistics__probability_axioms"
+      ],
+      "name": {
+        "en": "Discrete random variables and probability mass functions"
+      },
+      "statement": {
+        "en": "A student can define a discrete random variable and write its probability mass function, checking that the probabilities sum to 1."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_probability_statistics__expected_value_variance",
+      "level": "university",
+      "area": "uni_probability_statistics",
+      "prereqs": [
+        "uni_probability_statistics__discrete_random_variables"
+      ],
+      "name": {
+        "en": "Expected value and variance of discrete variables"
+      },
+      "statement": {
+        "en": "A student can compute the expected value and variance of a discrete random variable, and use linearity of expectation."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_probability_statistics__binomial_distribution",
+      "level": "university",
+      "area": "uni_probability_statistics",
+      "prereqs": [
+        "uni_probability_statistics__counting_permutations_combinations",
+        "uni_probability_statistics__expected_value_variance",
+        "uni_probability_statistics__independence"
+      ],
+      "name": {
+        "en": "Binomial distribution"
+      },
+      "statement": {
+        "en": "A student can identify a binomial setting, compute binomial probabilities, and find its mean and variance."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_probability_statistics__poisson_distribution",
+      "level": "university",
+      "area": "uni_probability_statistics",
+      "prereqs": [
+        "uni_probability_statistics__binomial_distribution"
+      ],
+      "name": {
+        "en": "Poisson distribution as a count model"
+      },
+      "statement": {
+        "en": "A student can model counts of rare events with a Poisson distribution, compute its probabilities, and recognise that its mean equals its variance."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_probability_statistics__normal_distribution_standardising",
+      "level": "university",
+      "area": "uni_probability_statistics",
+      "prereqs": [
+        "ccss_hss_id_a_4",
+        "uni_probability_statistics__expected_value_variance"
+      ],
+      "name": {
+        "en": "Normal distribution and standardising"
+      },
+      "statement": {
+        "en": "A student can convert a normal variable to a z-score and use standard normal tables or software to find tail and interval probabilities."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_probability_statistics__central_limit_theorem",
+      "level": "university",
+      "area": "uni_probability_statistics",
+      "prereqs": [
+        "uni_probability_statistics__binomial_distribution",
+        "uni_probability_statistics__normal_distribution_standardising"
+      ],
+      "name": {
+        "en": "Central limit theorem"
+      },
+      "statement": {
+        "en": "A student can state the central limit theorem and use it to approximate the distribution of a sample mean for large samples."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_probability_statistics__confidence_intervals",
+      "level": "university",
+      "area": "uni_probability_statistics",
+      "prereqs": [
+        "ccss_hss_ic_b_4",
+        "uni_probability_statistics__central_limit_theorem"
+      ],
+      "name": {
+        "en": "Confidence intervals for a mean or proportion"
+      },
+      "statement": {
+        "en": "A student can construct a confidence interval for a population mean or proportion from sample data and interpret its confidence level correctly."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_probability_statistics__hypothesis_tests",
+      "level": "university",
+      "area": "uni_probability_statistics",
+      "prereqs": [
+        "ccss_hss_ic_a_2",
+        "uni_probability_statistics__bayes_theorem",
+        "uni_probability_statistics__confidence_intervals"
+      ],
+      "name": {
+        "en": "Hypothesis tests and p-values"
+      },
+      "statement": {
+        "en": "A student can set up null and alternative hypotheses, compute a test statistic and p-value, and state a correct decision and conclusion."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_discrete_math__propositions_and_connectives",
+      "level": "university",
+      "area": "uni_discrete_math",
+      "prereqs": [
+        "ccss_hsf_if_a_1"
+      ],
+      "name": {
+        "en": "Propositions and logical connectives"
+      },
+      "statement": {
+        "en": "A student can identify propositions and combine them using not, and, or, and implies, writing compound statements in symbolic form."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_discrete_math__truth_tables",
+      "level": "university",
+      "area": "uni_discrete_math",
+      "prereqs": [
+        "uni_discrete_math__propositions_and_connectives"
+      ],
+      "name": {
+        "en": "Truth tables for compound statements"
+      },
+      "statement": {
+        "en": "A student can build a truth table for any compound statement and use it to decide whether the statement is a tautology, contradiction, or contingency."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_discrete_math__logical_equivalence",
+      "level": "university",
+      "area": "uni_discrete_math",
+      "prereqs": [
+        "uni_discrete_math__truth_tables"
+      ],
+      "name": {
+        "en": "Logical equivalence and De Morgan's laws"
+      },
+      "statement": {
+        "en": "A student can decide whether two compound statements are logically equivalent and use De Morgan's laws and the contrapositive to rewrite statements."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_discrete_math__quantifiers",
+      "level": "university",
+      "area": "uni_discrete_math",
+      "prereqs": [
+        "uni_discrete_math__logical_equivalence"
+      ],
+      "name": {
+        "en": "Quantifiers and negating statements"
+      },
+      "statement": {
+        "en": "A student can read statements with for all and there exists, and write the negation of a quantified statement correctly."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_discrete_math__sets_and_set_operations",
+      "level": "university",
+      "area": "uni_discrete_math",
+      "prereqs": [
+        "ccss_hsf_if_a_1",
+        "uni_discrete_math__propositions_and_connectives"
+      ],
+      "name": {
+        "en": "Sets and set operations"
+      },
+      "statement": {
+        "en": "A student can define sets by listing or by a rule and compute unions, intersections, complements, differences, and Cartesian products."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_discrete_math__set_proofs_and_venn",
+      "level": "university",
+      "area": "uni_discrete_math",
+      "prereqs": [
+        "uni_discrete_math__logical_equivalence",
+        "uni_discrete_math__sets_and_set_operations"
+      ],
+      "name": {
+        "en": "Proving set identities"
+      },
+      "statement": {
+        "en": "A student can prove an identity between sets by showing mutual inclusion of elements, and can check claims with Venn diagrams or small examples."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_discrete_math__functions_and_relations",
+      "level": "university",
+      "area": "uni_discrete_math",
+      "prereqs": [
+        "ccss_hsf_bf_b_4",
+        "ccss_hsf_if_a_2",
+        "uni_discrete_math__quantifiers",
+        "uni_discrete_math__sets_and_set_operations"
+      ],
+      "name": {
+        "en": "Functions, relations and their properties"
+      },
+      "statement": {
+        "en": "A student can decide whether a relation is a function and determine whether a function is injective, surjective, or bijective, including composing functions and finding inverses."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_discrete_math__equivalence_relations",
+      "level": "university",
+      "area": "uni_discrete_math",
+      "prereqs": [
+        "uni_discrete_math__functions_and_relations"
+      ],
+      "name": {
+        "en": "Equivalence relations and partitions"
+      },
+      "statement": {
+        "en": "A student can check reflexive, symmetric and transitive properties of a relation and describe the equivalence classes it forms."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_discrete_math__direct_and_contradiction_proofs",
+      "level": "university",
+      "area": "uni_discrete_math",
+      "prereqs": [
+        "ccss_hsa_rei_a_1",
+        "uni_discrete_math__logical_equivalence",
+        "uni_discrete_math__quantifiers"
+      ],
+      "name": {
+        "en": "Direct proof and proof by contradiction"
+      },
+      "statement": {
+        "en": "A student can write a direct proof of a universally quantified statement and a proof by contradiction or contrapositive for a simple claim about integers."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_discrete_math__induction_proofs",
+      "level": "university",
+      "area": "uni_discrete_math",
+      "prereqs": [
+        "ccss_hsa_apr_c_5",
+        "uni_discrete_math__direct_and_contradiction_proofs",
+        "uni_discrete_math__sets_and_set_operations"
+      ],
+      "name": {
+        "en": "Proof by mathematical induction"
+      },
+      "statement": {
+        "en": "A student can write a complete induction proof, with base case and inductive step, for a statement about all natural numbers, including sums and divisibility."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_discrete_math__divisibility_and_gcd",
+      "level": "university",
+      "area": "uni_discrete_math",
+      "prereqs": [
+        "ccss_hsa_sse_b_3_a",
+        "uni_discrete_math__direct_and_contradiction_proofs"
+      ],
+      "name": {
+        "en": "Divisibility, primes and greatest common divisor"
+      },
+      "statement": {
+        "en": "A student can state the division algorithm, decide divisibility, identify primes, and compute the greatest common divisor of two integers."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_discrete_math__euclidean_algorithm_and_bezout",
+      "level": "university",
+      "area": "uni_discrete_math",
+      "prereqs": [
+        "uni_discrete_math__divisibility_and_gcd",
+        "uni_discrete_math__induction_proofs"
+      ],
+      "name": {
+        "en": "Euclidean algorithm and Bézout's identity"
+      },
+      "statement": {
+        "en": "A student can run the Euclidean algorithm, express the gcd as an integer linear combination of two numbers, and use this to solve linear Diophantine equations."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_discrete_math__modular_arithmetic",
+      "level": "university",
+      "area": "uni_discrete_math",
+      "prereqs": [
+        "uni_discrete_math__equivalence_relations",
+        "uni_discrete_math__euclidean_algorithm_and_bezout"
+      ],
+      "name": {
+        "en": "Modular arithmetic and congruences"
+      },
+      "statement": {
+        "en": "A student can work with congruences modulo n, perform addition and multiplication in Z_n, and find inverses modulo n when they exist."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_discrete_math__recurrence_relations",
+      "level": "university",
+      "area": "uni_discrete_math",
+      "prereqs": [
+        "ccss_hsf_bf_a_2",
+        "ccss_hsg_co_a_1",
+        "uni_discrete_math__functions_and_relations",
+        "uni_discrete_math__induction_proofs"
+      ],
+      "name": {
+        "en": "Recurrence relations and their solutions"
+      },
+      "statement": {
+        "en": "A student can define a sequence by a recurrence, compute terms, and solve linear constant-coefficient recurrences by finding a closed form and verifying it by induction."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_discrete_math__graphs_degrees_and_paths",
+      "level": "university",
+      "area": "uni_discrete_math",
+      "prereqs": [
+        "uni_discrete_math__functions_and_relations",
+        "uni_discrete_math__sets_and_set_operations"
+      ],
+      "name": {
+        "en": "Graphs, degrees, walks and paths"
+      },
+      "statement": {
+        "en": "A student can describe a graph with vertices and edges, compute vertex degrees, and decide whether two vertices are connected by a path, using the handshake lemma."
+      },
+      "review": "ai_draft"
+    },
+    {
+      "id": "uni_discrete_math__trees_and_connectivity",
+      "level": "university",
+      "area": "uni_discrete_math",
+      "prereqs": [
+        "uni_discrete_math__graphs_degrees_and_paths",
+        "uni_discrete_math__induction_proofs"
+      ],
+      "name": {
+        "en": "Trees and their characterisations"
+      },
+      "statement": {
+        "en": "A student can identify trees, prove that a connected graph on n vertices with n-1 edges is a tree, and use induction to count edges in a tree."
+      },
+      "review": "ai_draft"
+    }
+  ]
+}

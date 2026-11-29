@@ -1,0 +1,236 @@
+{
+  "concept": "ccss_2_nbt_a_2",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_2_nbt_a_2__g1",
+      "concept": "ccss_2_nbt_a_2",
+      "text": {
+        "en": "Start at 480. Count on by 10s. What number do you reach after 5 jumps of 10?",
+        "de": "Beginne bei 480. Zähle in 10er-Schritten weiter. Welche Zahl erreichst du nach 5 Sprüngen von 10?",
+        "tr": "480'den başla. 10'arlı ileri say. 10'luk 5 adım attıktan sonra hangi sayıya ulaşırsın?"
+      },
+      "answer": "530",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "count_on",
+          "text": {
+            "en": "count on",
+            "de": "weiter zählen",
+            "tr": "ileri say"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_nbt_a_2__g2",
+      "concept": "ccss_2_nbt_a_2",
+      "text": {
+        "en": "Start at 150. Count on by 100s. What number do you reach after 4 jumps of 100?",
+        "de": "Beginne bei 150. Zähle in 100er-Schritten weiter. Welche Zahl erreichst du nach 4 Sprüngen von 100?",
+        "tr": "150'den başla. 100'erli ileri say. 100'lük 4 adım attıktan sonra hangi sayıya ulaşırsın?"
+      },
+      "answer": "550",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "count_on",
+          "text": {
+            "en": "count on",
+            "de": "weiter zählen",
+            "tr": "ileri say"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_nbt_a_2__g3",
+      "concept": "ccss_2_nbt_a_2",
+      "text": {
+        "en": "Count back by 5s from 600. What number do you reach after 8 steps back?",
+        "de": "Zähle von 600 in 5er-Schritten rückwärts. Welche Zahl erreichst du nach 8 Schritten rückwärts?",
+        "tr": "600'den 5'erli geriye say. 8 adım geri attıktan sonra hangi sayıya ulaşırsın?"
+      },
+      "answer": "560",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "count_back",
+          "text": {
+            "en": "count back",
+            "de": "rückwärts zählen",
+            "tr": "geriye say"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_nbt_a_2__g4",
+      "concept": "ccss_2_nbt_a_2",
+      "text": {
+        "en": "Start at 37. Count on by 100s. What number do you reach after 6 jumps of 100?",
+        "de": "Beginne bei 37. Zähle in 100er-Schritten weiter. Welche Zahl erreichst du nach 6 Sprüngen von 100?",
+        "tr": "37'den başla. 100'erli ileri say. 100'lük 6 adım attıktan sonra hangi sayıya ulaşırsın?"
+      },
+      "answer": "637",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "count_on",
+          "text": {
+            "en": "count on",
+            "de": "weiter zählen",
+            "tr": "ileri say"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_nbt_a_2__g5",
+      "concept": "ccss_2_nbt_a_2",
+      "text": {
+        "en": "Start at 340. Count on by 5s. What number do you say after 4 jumps of 5?",
+        "de": "Beginne bei 340. Zähle in 5er-Schritten weiter. Welche Zahl sagst du nach 4 Sprüngen von 5?",
+        "tr": "340'tan başla. 5'erli ileri say. 5'lik 4 adım attıktan sonra hangi sayıyı söylersin?"
+      },
+      "answer": "360",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "skip_count",
+          "text": {
+            "en": "count on",
+            "de": "weiter zählen",
+            "tr": "ileri say"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_nbt_a_2__g6",
+      "concept": "ccss_2_nbt_a_2",
+      "text": {
+        "en": "A box holds 10 pencils. How many pencils are in 38 boxes?",
+        "de": "Eine Schachtel enthält 10 Stifte. Wie viele Stifte sind in 38 Schachteln?",
+        "tr": "Bir kutuda 10 kalem bulunur. 38 kutuda kaç kalem vardır?",
+        "es": "Una caja contiene 10 lápices. ¿Cuántos lápices hay en 38 cajas?"
+      },
+      "answer": "380",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_nbt_a_2__g7",
+      "concept": "ccss_2_nbt_a_2",
+      "text": {
+        "en": "Start at 236. Count on by 10s. What number do you reach after 7 jumps of 10?",
+        "de": "Beginne bei 236. Zähle in 10er-Schritten weiter. Welche Zahl erreichst du nach 7 Sprüngen von 10?",
+        "tr": "236'dan başla. 10'arlı ileri say. 10'luk 7 adım attıktan sonra hangi sayıya ulaşırsın?"
+      },
+      "answer": "306",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "count_on",
+          "text": {
+            "en": "count on",
+            "de": "weiter zählen",
+            "tr": "ileri say"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_nbt_a_2__g8",
+      "concept": "ccss_2_nbt_a_2",
+      "text": {
+        "en": "Start at 125. Count on by 5s. What number do you say after 6 jumps of 5?",
+        "de": "Beginne bei 125. Zähle in 5er-Schritten weiter. Welche Zahl sagst du nach 6 Sprüngen von 5?",
+        "tr": "125'ten başla. 5'erli ileri say. 5'lik 6 adım attıktan sonra hangi sayıyı söylersin?"
+      },
+      "answer": "155",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "skip_count",
+          "text": {
+            "en": "count on",
+            "de": "weiter zählen",
+            "tr": "ileri say"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

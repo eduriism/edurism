@@ -1,0 +1,271 @@
+{
+  "concept": "ccss_8_g_b_7",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_8_g_b_7__g1",
+      "concept": "ccss_8_g_b_7",
+      "text": {
+        "en": "A right triangle has legs of 3 cm and 4 cm. What is the length of the hypotenuse in centimetres?",
+        "de": "Ein rechtwinkliges Dreieck hat Katheten von 3 cm und 4 cm. Wie lang ist die Hypotenuse in Zentimetern?",
+        "tr": "Bir dik üçgenin dik kenarları 3 cm ve 4 cm'dir. Hipotenüsün uzunluğu santimetre cinsinden kaçtır?",
+        "es": "Un triángulo rectángulo tiene catetos de 3 cm y 4 cm. ¿Cuál es la longitud de la hipotenusa en centímetros?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "leg",
+          "text": {
+            "en": "legs",
+            "de": "Katheten",
+            "tr": "kenarları",
+            "es": "catetos"
+          }
+        },
+        {
+          "id": "hypotenuse",
+          "text": {
+            "en": "hypotenuse",
+            "de": "Hypotenuse",
+            "tr": "Hipotenüsün",
+            "es": "hipotenusa"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_g_b_7__g3",
+      "concept": "ccss_8_g_b_7",
+      "text": {
+        "en": "A ladder leans against a wall. Its base is 9 m from the wall and it reaches 12 m up the wall. How long is the ladder in metres?",
+        "de": "Eine Leiter lehnt an einer Wand. Ihr Fuß steht 9 m von der Wand entfernt, und sie reicht 12 m an der Wand hinauf. Wie lang ist die Leiter in Metern?",
+        "tr": "Bir merdiven bir duvara yaslanmıştır. Tabanı duvardan 9 m uzaktadır ve duvarda 12 m yüksekliğe ulaşmaktadır. Merdivenin uzunluğu metre cinsinden kaçtır?",
+        "es": "Una escalera está apoyada contra una pared. Su base está a 9 m de la pared y llega a 12 m de altura en la pared. ¿Cuánto mide la escalera en metros?"
+      },
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "base",
+          "text": {
+            "en": "base",
+            "de": "Fuß",
+            "tr": "Tabanı",
+            "es": "base"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_g_b_7__g4",
+      "concept": "ccss_8_g_b_7",
+      "text": {
+        "en": "A ladder leans against a wall. Its base is 6 m from the wall and it reaches 8 m up the wall. How long is the ladder in metres?",
+        "de": "Eine Leiter lehnt an einer Wand. Ihr Fuß steht 6 m von der Wand entfernt, und sie reicht 8 m an der Wand hinauf. Wie lang ist die Leiter in Metern?",
+        "tr": "Bir merdiven bir duvara yaslanmıştır. Tabanı duvardan 6 m uzaktadır ve duvarda 8 m yüksekliğe ulaşmaktadır. Merdivenin uzunluğu metre cinsinden kaçtır?",
+        "es": "Una escalera está apoyada contra una pared. Su base está a 6 m de la pared y llega a 8 m de altura en la pared. ¿Cuánto mide la escalera en metros?"
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "base",
+          "text": {
+            "en": "base",
+            "de": "Fuß",
+            "tr": "Tabanı",
+            "es": "base"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_g_b_7__g5",
+      "concept": "ccss_8_g_b_7",
+      "text": {
+        "en": "A right triangle has legs of 5 cm and 12 cm. What is the length of the hypotenuse in centimetres?",
+        "de": "Ein rechtwinkliges Dreieck hat Katheten von 5 cm und 12 cm. Wie lang ist die Hypotenuse in Zentimetern?",
+        "tr": "Bir dik üçgenin dik kenarları 5 cm ve 12 cm'dir. Hipotenüsün uzunluğu santimetre cinsinden kaçtır?",
+        "es": "Un triángulo rectángulo tiene catetos de 5 cm y 12 cm. ¿Cuál es la longitud de la hipotenusa en centímetros?"
+      },
+      "answer": "13",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "leg",
+          "text": {
+            "en": "legs",
+            "de": "Katheten",
+            "tr": "kenarları",
+            "es": "catetos"
+          }
+        },
+        {
+          "id": "hypotenuse",
+          "text": {
+            "en": "hypotenuse",
+            "de": "Hypotenuse",
+            "tr": "Hipotenüsün",
+            "es": "hipotenusa"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_g_b_7__g6",
+      "concept": "ccss_8_g_b_7",
+      "text": {
+        "en": "A right triangle has a hypotenuse of 13 cm and one leg of 5 cm. What is the length of the other leg in centimetres?",
+        "de": "Ein rechtwinkliges Dreieck hat eine Hypotenuse von 13 cm und eine Kathete von 5 cm. Wie lang ist die andere Kathete in Zentimetern?",
+        "tr": "Bir dik üçgenin hipotenüsü 13 cm ve bir dik kenarı 5 cm'dir. Diğer dik kenarın uzunluğu santimetre cinsinden kaçtır?",
+        "es": "Un triángulo rectángulo tiene una hipotenusa de 13 cm y un cateto de 5 cm. ¿Cuál es la longitud del otro cateto en centímetros?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "hypotenuse",
+          "text": {
+            "en": "hypotenuse",
+            "de": "Hypotenuse",
+            "tr": "hipotenüsü",
+            "es": "hipotenusa"
+          }
+        },
+        {
+          "id": "leg",
+          "text": {
+            "en": "leg",
+            "de": "Kathete",
+            "tr": "dik kenarı",
+            "es": "cateto"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_g_b_7__g7",
+      "concept": "ccss_8_g_b_7",
+      "text": {
+        "en": "A rectangle is 6 m long and 8 m wide. What is the length of its diagonal in metres?",
+        "de": "Ein Rechteck ist 6 m lang und 8 m breit. Wie lang ist seine Diagonale in Metern?",
+        "tr": "Bir dikdörtgenin uzunluğu 6 m ve genişliği 8 m'dir. Köşegeninin uzunluğu metre cinsinden kaçtır?",
+        "es": "Un rectángulo mide 6 m de largo y 8 m de ancho. ¿Cuál es la longitud de su diagonal en metros?"
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "diagonal",
+          "text": {
+            "en": "diagonal",
+            "de": "Diagonale",
+            "tr": "Köşegeninin",
+            "es": "diagonal"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_g_b_7__g8",
+      "concept": "ccss_8_g_b_7",
+      "text": {
+        "en": "A right triangle has a hypotenuse of 10 cm and one leg of 6 cm. What is the length of the other leg in centimetres?",
+        "de": "Ein rechtwinkliges Dreieck hat eine Hypotenuse von 10 cm und eine Kathete von 6 cm. Wie lang ist die andere Kathete in Zentimetern?",
+        "tr": "Bir dik üçgenin hipotenüsü 10 cm ve bir dik kenarı 6 cm'dir. Diğer dik kenarın uzunluğu santimetre cinsinden kaçtır?",
+        "es": "Un triángulo rectángulo tiene una hipotenusa de 10 cm y un cateto de 6 cm. ¿Cuál es la longitud del otro cateto en centímetros?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "hypotenuse",
+          "text": {
+            "en": "hypotenuse",
+            "de": "Hypotenuse",
+            "tr": "hipotenüsü",
+            "es": "hipotenusa"
+          }
+        },
+        {
+          "id": "leg",
+          "text": {
+            "en": "leg",
+            "de": "Kathete",
+            "tr": "dik kenarı",
+            "es": "cateto"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

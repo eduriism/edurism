@@ -1,0 +1,339 @@
+{
+  "concept": "ccss_5_md_c_4",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_5_md_c_4__g1",
+      "concept": "ccss_5_md_c_4",
+      "text": {
+        "en": "A solid is packed with 1 cubic inch cubes. It has 5 cubes along its length, 2 along its width and 3 along its height. How many cubic inches is its volume?",
+        "de": "Ein Körper ist mit Würfeln von 1 Kubikzoll gefüllt. Er hat 5 Würfel in der Länge, 2 in der Breite und 3 in der Höhe. Wie viele Kubikzoll beträgt sein Volumen?",
+        "tr": "Katı bir cisim 1 kübik inç küplerle doldurulmuştur. Uzunluğu boyunca 5 küp, genişliği boyunca 2 küp ve yüksekliği boyunca 3 küp vardır. Hacmi kaç kübik inçtir?",
+        "es": "Un sólido está lleno de cubos de 1 pulgada cúbica. Tiene 5 cubos a lo largo, 2 a lo ancho y 3 a lo alto. ¿Cuántas pulgadas cúbicas es su volumen?"
+      },
+      "answer": "30",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "width",
+          "text": {
+            "en": "width",
+            "de": "Breite",
+            "tr": "genişlik",
+            "es": "ancho"
+          }
+        },
+        {
+          "id": "height",
+          "text": {
+            "en": "height",
+            "de": "Höhe",
+            "tr": "yükseklik",
+            "es": "alto"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_c_4__g2",
+      "concept": "ccss_5_md_c_4",
+      "text": {
+        "en": "A box is built from 5 layers of unit cubes, and each layer has 6 cubes. How many unit cubes are in the box?",
+        "de": "Eine Kiste besteht aus 5 Schichten von Einheitswürfeln, und jede Schicht hat 6 Würfel. Wie viele Einheitswürfel sind in der Kiste?",
+        "tr": "Bir kutu 5 kat birim küpten oluşturulmuştur ve her katta 6 küp vardır. Kutuda kaç birim küp vardır?",
+        "es": "Una caja se construye con 5 capas de cubos unitarios, y cada capa tiene 6 cubos. ¿Cuántos cubos unitarios hay en la caja?"
+      },
+      "answer": "30",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "layer",
+          "text": {
+            "en": "layers",
+            "de": "Schichten",
+            "tr": "kat",
+            "es": "capas"
+          }
+        },
+        {
+          "id": "unit_cube",
+          "text": {
+            "en": "unit cubes",
+            "de": "Einheitswürfel",
+            "tr": "birim küp",
+            "es": "cubos unitarios"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_c_4__g3",
+      "concept": "ccss_5_md_c_4",
+      "text": {
+        "en": "A tray is filled with small blocks of 1 cubic foot each. It has 3 blocks along one side, 5 along the other side and is 2 blocks high. How many cubic feet of blocks fill it?",
+        "de": "Ein Tablett wird mit kleinen Blöcken von je 1 Kubikfuß gefüllt. Es hat 3 Blöcke entlang einer Seite, 5 entlang der anderen Seite und ist 2 Blöcke hoch. Wie viele Kubikfuß Blöcke füllen es?",
+        "tr": "Bir tepsi her biri 1 kübik fit olan küçük bloklarla doldurulmuştur. Bir kenarı boyunca 3 blok, diğer kenarı boyunca 5 blok vardır ve yüksekliği 2 bloktur. Tepsiyi dolduran blokların hacmi kaç kübik fittir?",
+        "es": "Una bandeja se llena con bloques pequeños de 1 pie cúbico cada uno. Tiene 3 bloques a lo largo de un lado, 5 a lo largo del otro lado y una altura de 2 bloques. ¿Cuántos pies cúbicos de bloques la llenan?"
+      },
+      "answer": "30",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "tray",
+          "text": {
+            "en": "tray",
+            "de": "Tablett",
+            "tr": "tepsi",
+            "es": "bandeja"
+          }
+        },
+        {
+          "id": "blocks",
+          "text": {
+            "en": "blocks",
+            "de": "Blöcke",
+            "tr": "blok",
+            "es": "bloques"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_c_4__g4",
+      "concept": "ccss_5_md_c_4",
+      "text": {
+        "en": "A box is built from 3 layers of unit cubes, and each layer has 4 cubes. How many unit cubes are in the box?",
+        "de": "Eine Kiste besteht aus 3 Schichten von Einheitswürfeln, und jede Schicht hat 4 Würfel. Wie viele Einheitswürfel sind in der Kiste?",
+        "tr": "Bir kutu 3 kat birim küpten oluşturulmuştur ve her katta 4 küp vardır. Kutuda kaç birim küp vardır?",
+        "es": "Una caja se construye con 3 capas de cubos unitarios, y cada capa tiene 4 cubos. ¿Cuántos cubos unitarios hay en la caja?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "layer",
+          "text": {
+            "en": "layers",
+            "de": "Schichten",
+            "tr": "kat",
+            "es": "capas"
+          }
+        },
+        {
+          "id": "unit_cube",
+          "text": {
+            "en": "unit cubes",
+            "de": "Einheitswürfel",
+            "tr": "birim küp",
+            "es": "cubos unitarios"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_c_4__g5",
+      "concept": "ccss_5_md_c_4",
+      "text": {
+        "en": "A shoebox is packed with sugar cubes, each one a unit cube. It has 5 cubes in each row, 3 rows in each layer and 4 layers. How many sugar cubes fill the box?",
+        "de": "Ein Schuhkarton ist mit Zuckerwürfeln gefüllt, jeder ist ein Einheitswürfel. Er hat 5 Würfel in jeder Reihe, 3 Reihen in jeder Schicht und 4 Schichten. Wie viele Zuckerwürfel füllen die Kiste?",
+        "tr": "Bir ayakkabı kutusu, her biri birim küp olan şeker küpleriyle doldurulmuştur. Her sırada 5 küp, her katta 3 sıra ve 4 kat vardır. Kutuyu kaç şeker küpü doldurur?",
+        "es": "Una caja de zapatos se llena con cubos de azúcar, cada uno un cubo unitario. Tiene 5 cubos en cada fila, 3 filas en cada capa y 4 capas. ¿Cuántos cubos de azúcar llenan la caja?"
+      },
+      "answer": "60",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sugar_cube",
+          "text": {
+            "en": "sugar cubes",
+            "de": "Zuckerwürfel",
+            "tr": "şeker küpü",
+            "es": "cubos de azúcar"
+          }
+        },
+        {
+          "id": "layer",
+          "text": {
+            "en": "layers",
+            "de": "Schichten",
+            "tr": "kat",
+            "es": "capas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_c_4__g6",
+      "concept": "ccss_5_md_c_4",
+      "text": {
+        "en": "A solid is packed with 1 cubic inch cubes. It has 2 cubes along its length, 3 along its width and 4 along its height. How many cubic inches is its volume?",
+        "de": "Ein Körper ist mit Würfeln von 1 Kubikzoll gefüllt. Er hat 2 Würfel in der Länge, 3 in der Breite und 4 in der Höhe. Wie viele Kubikzoll beträgt sein Volumen?",
+        "tr": "Katı bir cisim 1 kübik inç küplerle doldurulmuştur. Uzunluğu boyunca 2 küp, genişliği boyunca 3 küp ve yüksekliği boyunca 4 küp vardır. Hacmi kaç kübik inçtir?",
+        "es": "Un sólido está lleno de cubos de 1 pulgada cúbica. Tiene 2 cubos a lo largo, 3 a lo ancho y 4 a lo alto. ¿Cuántas pulgadas cúbicas es su volumen?"
+      },
+      "answer": "24",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "width",
+          "text": {
+            "en": "width",
+            "de": "Breite",
+            "tr": "genişlik",
+            "es": "ancho"
+          }
+        },
+        {
+          "id": "height",
+          "text": {
+            "en": "height",
+            "de": "Höhe",
+            "tr": "yükseklik",
+            "es": "alto"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_c_4__g7",
+      "concept": "ccss_5_md_c_4",
+      "text": {
+        "en": "A shoebox is packed with sugar cubes, each one a unit cube. It has 2 cubes in each row, 6 rows in each layer and 3 layers. How many sugar cubes fill the box?",
+        "de": "Ein Schuhkarton ist mit Zuckerwürfeln gefüllt, jeder ist ein Einheitswürfel. Er hat 2 Würfel in jeder Reihe, 6 Reihen in jeder Schicht und 3 Schichten. Wie viele Zuckerwürfel füllen die Kiste?",
+        "tr": "Bir ayakkabı kutusu, her biri birim küp olan şeker küpleriyle doldurulmuştur. Her sırada 2 küp, her katta 6 sıra ve 3 kat vardır. Kutuyu kaç şeker küpü doldurur?",
+        "es": "Una caja de zapatos se llena con cubos de azúcar, cada uno un cubo unitario. Tiene 2 cubos en cada fila, 6 filas en cada capa y 3 capas. ¿Cuántos cubos de azúcar llenan la caja?"
+      },
+      "answer": "36",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sugar_cube",
+          "text": {
+            "en": "sugar cubes",
+            "de": "Zuckerwürfel",
+            "tr": "şeker küpü",
+            "es": "cubos de azúcar"
+          }
+        },
+        {
+          "id": "layer",
+          "text": {
+            "en": "layers",
+            "de": "Schichten",
+            "tr": "kat",
+            "es": "capas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_c_4__g8",
+      "concept": "ccss_5_md_c_4",
+      "text": {
+        "en": "A tray is filled with small blocks of 1 cubic foot each. It has 4 blocks along one side, 4 along the other side and is 3 blocks high. How many cubic feet of blocks fill it?",
+        "de": "Ein Tablett wird mit kleinen Blöcken von je 1 Kubikfuß gefüllt. Es hat 4 Blöcke entlang einer Seite, 4 entlang der anderen Seite und ist 3 Blöcke hoch. Wie viele Kubikfuß Blöcke füllen es?",
+        "tr": "Bir tepsi her biri 1 kübik fit olan küçük bloklarla doldurulmuştur. Bir kenarı boyunca 4 blok, diğer kenarı boyunca 4 blok vardır ve yüksekliği 3 bloktur. Tepsiyi dolduran blokların hacmi kaç kübik fittir?",
+        "es": "Una bandeja se llena con bloques pequeños de 1 pie cúbico cada uno. Tiene 4 bloques a lo largo de un lado, 4 a lo largo del otro lado y una altura de 3 bloques. ¿Cuántos pies cúbicos de bloques la llenan?"
+      },
+      "answer": "48",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "tray",
+          "text": {
+            "en": "tray",
+            "de": "Tablett",
+            "tr": "tepsi",
+            "es": "bandeja"
+          }
+        },
+        {
+          "id": "blocks",
+          "text": {
+            "en": "blocks",
+            "de": "Blöcke",
+            "tr": "blok",
+            "es": "bloques"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

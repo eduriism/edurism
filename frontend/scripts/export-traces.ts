@@ -38,6 +38,8 @@ interface ParityCase {
   think_lang: string;
   class_lang: string;
   learner: { root: string; lang_barrier: boolean };
+  /** Engine prior weights per root (v3 sessions: intake's suspects). */
+  prior?: Record<string, number>;
 }
 
 function fail(message: string): never {
@@ -73,7 +75,13 @@ function isCase(x: unknown): x is ParityCase {
 export function traceFor(content: Content, c: ParityCase) {
   const sim = simulateLearner(
     content,
-    { entryId: c.entry_id, thinkLang: c.think_lang, classLang: c.class_lang, seed: c.seed },
+    {
+      entryId: c.entry_id,
+      thinkLang: c.think_lang,
+      classLang: c.class_lang,
+      seed: c.seed,
+      ...(c.prior ? { prior: c.prior } : {}),
+    },
     { root: c.learner.root, langBarrier: c.learner.lang_barrier },
   );
   const d = sim.diagnosis;

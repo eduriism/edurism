@@ -1,0 +1,214 @@
+{
+  "concept": "uni_calculus_2__fundamental_theorem_of_calculus",
+  "assessable": true,
+  "stats": {
+    "candidates": 13,
+    "rejected_by_code": 15,
+    "accepted_by_check": 9
+  },
+  "questions": [
+    {
+      "id": "uni_calculus_2__fundamental_theorem_of_calculus__g1",
+      "concept": "uni_calculus_2__fundamental_theorem_of_calculus",
+      "text": {
+        "en": "Compute $\\int_{0}^{2} (x^2 + 1) \\, dx$. Give the answer as a fraction.",
+        "de": "Berechne $\\int_{0}^{2} (x^2 + 1) \\, dx$. Gib das Ergebnis als Bruch an.",
+        "tr": "$\\int_{0}^{2} (x^2 + 1) \\, dx$ integralini hesaplayın. Cevabı kesir olarak verin.",
+        "es": "Calcula $\\int_{0}^{2} (x^2 + 1) \\, dx$. Da la respuesta como una fracción."
+      },
+      "answer": "14/3",
+      "answer_type": "fraction",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_2__fundamental_theorem_of_calculus__g2",
+      "concept": "uni_calculus_2__fundamental_theorem_of_calculus",
+      "text": {
+        "en": "Let $F(x) = \\int_{0}^{x} t^{2} \\, dt$. What is $F'(5)$?",
+        "de": "Es sei $F(x) = \\int_{0}^{x} t^{2} \\, dt$. Was ist $F'(5)$?",
+        "es": "Sea $F(x) = \\int_{0}^{x} t^{2} \\, dt$. ¿Cuál es $F'(5)$?"
+      },
+      "answer": "25",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "derivative",
+          "text": {
+            "en": "F",
+            "de": "F'",
+            "es": "F'"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_2__fundamental_theorem_of_calculus__g3",
+      "concept": "uni_calculus_2__fundamental_theorem_of_calculus",
+      "text": {
+        "en": "Let $F(x) = \\int_{0}^{x} t^{2} \\, dt$. What is $F'(3)$?",
+        "de": "Sei $F(x) = \\int_{0}^{x} t^{2} \\, dt$. Was ist $F'(3)$?",
+        "tr": "$F(x) = \\int_{0}^{x} t^{2} \\, dt$ olsun. $F'(3)$ türevi nedir?",
+        "es": "Sea $F(x) = \\int_{0}^{x} t^{2} \\, dt$. ¿Cuánto vale $F'(3)$?"
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "derivative",
+          "text": {
+            "en": "F",
+            "de": "F",
+            "tr": "türevi",
+            "es": "F"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_2__fundamental_theorem_of_calculus__g4",
+      "concept": "uni_calculus_2__fundamental_theorem_of_calculus",
+      "text": {
+        "en": "Let $G(x) = \\int_{1}^{x} 5t \\, dt$. Find $G'(2)$.",
+        "de": "Sei $G(x) = \\int_{1}^{x} 5t \\, dt$. Bestimme $G'(2)$.",
+        "tr": "$G(x) = \\int_{1}^{x} 5t \\, dt$ olsun. $G'(2)$ değerini bulun.",
+        "es": "Sea $G(x) = \\int_{1}^{x} 5t \\, dt$. Halla $G'(2)$."
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_2__fundamental_theorem_of_calculus__g5",
+      "concept": "uni_calculus_2__fundamental_theorem_of_calculus",
+      "text": {
+        "en": "Let $G(x) = \\int_{1}^{x} 2t \\, dt$. Find $G'(3)$.",
+        "de": "Sei $G(x) = \\int_{1}^{x} 2t \\, dt$. Bestimme $G'(3)$.",
+        "tr": "$G(x) = \\int_{1}^{x} 2t \\, dt$ olsun. $G'(3)$ değerini bulun.",
+        "es": "Sea $G(x) = \\int_{1}^{x} 2t \\, dt$. Halla $G'(3)$."
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_2__fundamental_theorem_of_calculus__g6",
+      "concept": "uni_calculus_2__fundamental_theorem_of_calculus",
+      "text": {
+        "en": "Compute $\\int_{0}^{3} (x^2 + 4) \\, dx$.",
+        "de": "Berechne $\\int_{0}^{3} (x^2 + 4) \\, dx$.",
+        "tr": "$\\int_{0}^{3} (x^2 + 4) \\, dx$ integralini hesaplayın.",
+        "es": "Calcula $\\int_{0}^{3} (x^2 + 4) \\, dx$."
+      },
+      "answer": "21",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_2__fundamental_theorem_of_calculus__g7",
+      "concept": "uni_calculus_2__fundamental_theorem_of_calculus",
+      "text": {
+        "en": "Let $F(x) = \\int_{0}^{x} t^{2} \\, dt$. What is $F'(2)$?",
+        "es": "Sea $F(x) = \\int_{0}^{x} t^{2} \\, dt$. ¿Cuál es $F'(2)$?",
+        "de": "Sei $F(x) = \\int_{0}^{x} t^{2} \\, dt$. Was ist $F'(2)$?",
+        "tr": "$F(x) = \\int_{0}^{x} t^{2} \\, dt$ olsun. $F'(2)$ kaçtır?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "derivative",
+          "text": {
+            "en": "F",
+            "es": "F",
+            "de": "F",
+            "tr": "F'"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "es": "machine",
+        "de": "machine",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_2__fundamental_theorem_of_calculus__g8",
+      "concept": "uni_calculus_2__fundamental_theorem_of_calculus",
+      "text": {
+        "en": "Find the value of $\\int_{0}^{\\pi/2} \\cos(x) \\, dx$.",
+        "de": "Bestimme den Wert von $\\int_{0}^{\\pi/2} \\cos(x) \\, dx$.",
+        "tr": "$\\int_{0}^{\\pi/2} \\cos(x) \\, dx$ değerini bulun.",
+        "es": "Halla el valor de $\\int_{0}^{\\pi/2} \\cos(x) \\, dx$."
+      },
+      "answer": "1",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

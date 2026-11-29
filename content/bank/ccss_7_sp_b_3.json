@@ -1,0 +1,330 @@
+{
+  "concept": "ccss_7_sp_b_3",
+  "assessable": true,
+  "stats": {
+    "candidates": 14,
+    "rejected_by_code": 1,
+    "accepted_by_check": 14
+  },
+  "questions": [
+    {
+      "id": "ccss_7_sp_b_3__g1",
+      "concept": "ccss_7_sp_b_3",
+      "text": {
+        "en": "The mean weight of a sample of apples is 50 g. The mean weight of a sample of pears is 62 g. The mean absolute deviation for both samples is 8 g. Give the difference of the means as a fraction of the mean absolute deviation.",
+        "de": "Das arithmetische Mittel des Gewichts einer Stichprobe von Äpfeln beträgt 50 g. Das arithmetische Mittel des Gewichts einer Stichprobe von Birnen beträgt 62 g. Die mittlere absolute Abweichung für beide Stichproben beträgt 8 g. Gib die Differenz der Mittelwerte als Bruch der mittleren absoluten Abweichung an.",
+        "tr": "Bir elma örneğinin ortalama ağırlığı 50 g'dır. Bir armut örneğinin ortalama ağırlığı 62 g'dır. Her iki örneğin ortalama mutlak sapması 8 g'dır. İki ortalama arasındaki farkı, ortalama mutlak sapmanın bir kesri olarak veriniz.",
+        "es": "La masa media de una muestra de manzanas es de 50 g. La masa media de una muestra de peras es de 62 g. La desviación media absoluta de ambas muestras es de 8 g. Indica la diferencia de las medias como fracción de la desviación media absoluta."
+      },
+      "answer": "1.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "sample",
+          "text": {
+            "en": "sample",
+            "de": "Stichprobe",
+            "tr": "örneğin",
+            "es": "muestra"
+          }
+        },
+        {
+          "id": "fraction",
+          "text": {
+            "en": "fraction",
+            "de": "Bruch",
+            "tr": "kesri",
+            "es": "fracción"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_sp_b_3__g2",
+      "concept": "ccss_7_sp_b_3",
+      "text": {
+        "en": "Team A has a mean height of 160 cm. Team B has a mean height of 170 cm. Both teams have a mean absolute deviation of 5 cm. How many times the mean absolute deviation is the difference between the two means?",
+        "de": "Team A hat eine mittlere Größe von 160 cm. Team B hat eine mittlere Größe von 170 cm. Beide Teams haben eine mittlere absolute Abweichung von 5 cm. Wie oft ist die mittlere absolute Abweichung in der Differenz der beiden Mittelwerte enthalten?",
+        "tr": "A takımının ortalama boyu 160 cm'dir. B takımının ortalama boyu 170 cm'dir. İki takımın da ortalama mutlak sapması 5 cm'dir. İki ortalama arasındaki fark, ortalama mutlak sapmanın kaç katıdır?",
+        "es": "El equipo A tiene una altura media de 160 cm. El equipo B tiene una altura media de 170 cm. Ambos equipos tienen una desviación media absoluta de 5 cm. ¿Cuántas veces la desviación media absoluta es la diferencia entre las dos medias?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "mean",
+          "text": {
+            "en": "mean",
+            "de": "Mittelwert",
+            "tr": "ortalama",
+            "es": "media"
+          }
+        },
+        {
+          "id": "mean_absolute_deviation",
+          "text": {
+            "en": "mean absolute deviation",
+            "de": "mittlere absolute Abweichung",
+            "tr": "ortalama mutlak sapma",
+            "es": "desviación media absoluta"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_sp_b_3__g3",
+      "concept": "ccss_7_sp_b_3",
+      "text": {
+        "en": "Team A has a mean height of 150 cm. Team B has a mean height of 162 cm. Both teams have a mean absolute deviation of 6 cm. How many times the mean absolute deviation is the difference between the two means?",
+        "de": "Team A hat eine mittlere Größe von 150 cm. Team B hat eine mittlere Größe von 162 cm. Beide Teams haben eine mittlere absolute Abweichung von 6 cm. Wie oft ist die mittlere absolute Abweichung in der Differenz der beiden Mittelwerte enthalten?",
+        "tr": "A takımının ortalama boyu 150 cm'dir. B takımının ortalama boyu 162 cm'dir. İki takımın da ortalama mutlak sapması 6 cm'dir. İki ortalama arasındaki fark, ortalama mutlak sapmanın kaç katıdır?",
+        "es": "El equipo A tiene una altura media de 150 cm. El equipo B tiene una altura media de 162 cm. Ambos equipos tienen una desviación media absoluta de 6 cm. ¿Cuántas veces la desviación media absoluta es la diferencia entre las dos medias?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "mean",
+          "text": {
+            "en": "mean",
+            "de": "Mittelwert",
+            "tr": "ortalama",
+            "es": "media"
+          }
+        },
+        {
+          "id": "mean_absolute_deviation",
+          "text": {
+            "en": "mean absolute deviation",
+            "de": "mittlere absolute Abweichung",
+            "tr": "ortalama mutlak sapma",
+            "es": "desviación media absoluta"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_sp_b_3__g4",
+      "concept": "ccss_7_sp_b_3",
+      "text": {
+        "en": "The mean time for Group X to finish a puzzle is 12 minutes. For Group Y it is 18 minutes. Each group's mean absolute deviation is 3 minutes. Find the difference of the means divided by the mean absolute deviation.",
+        "de": "Die mittlere Zeit, die Gruppe X für das Lösen eines Puzzles braucht, beträgt 12 Minuten. Für Gruppe Y beträgt sie 18 Minuten. Die mittlere absolute Abweichung jeder Gruppe beträgt 3 Minuten. Berechne die Differenz der Mittelwerte geteilt durch die mittlere absolute Abweichung.",
+        "tr": "X grubunun bir bulmacayı bitirmesi için geçen ortalama süre 12 dakikadır. Y grubu için bu süre 18 dakikadır. Her grubun ortalama mutlak sapması 3 dakikadır. İki ortalamanın farkını ortalama mutlak sapmaya bölün.",
+        "es": "El tiempo medio que el Grupo X tarda en terminar un rompecabezas es de 12 minutos. Para el Grupo Y es de 18 minutos. La desviación media absoluta de cada grupo es de 3 minutos. Calcula la diferencia de las medias dividida entre la desviación media absoluta."
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "puzzle",
+          "text": {
+            "en": "puzzle",
+            "de": "Puzzles",
+            "tr": "bulmacayı",
+            "es": "rompecabezas"
+          }
+        },
+        {
+          "id": "difference",
+          "text": {
+            "en": "difference",
+            "de": "Differenz",
+            "tr": "farkını",
+            "es": "diferencia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_sp_b_3__g5",
+      "concept": "ccss_7_sp_b_3",
+      "text": {
+        "en": "Two bags of apples have mean masses of 95 g and 125 g. The spread of each bag is 15 g. How many times the spread is the gap between the two means?",
+        "de": "Zwei Beutel Äpfel haben mittlere Massen von 95 g und 125 g. Die Streuung jedes Beutels beträgt 15 g. Wie oft ist die Streuung in der Lücke zwischen den beiden Mittelwerten enthalten?",
+        "tr": "İki torba elmanın ortalama kütleleri 95 g ve 125 g'dır. Her torbanın yayılımı 15 g'dır. İki ortalama arasındaki aralık, yayılımın kaç katıdır?",
+        "es": "Dos bolsas de manzanas tienen masas medias de 95 g y 125 g. La dispersión de cada bolsa es de 15 g. ¿Cuántas veces la dispersión es la separación entre las dos medias?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "spread",
+          "text": {
+            "en": "spread",
+            "de": "Streuung",
+            "tr": "yayılımın",
+            "es": "dispersión"
+          }
+        },
+        {
+          "id": "gap",
+          "text": {
+            "en": "gap",
+            "de": "Lücke",
+            "tr": "aralık",
+            "es": "separación"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_sp_b_3__g6",
+      "concept": "ccss_7_sp_b_3",
+      "text": {
+        "en": "Shop A sells cups with a mean price of 4 euros. Shop B has a mean price of 7 euros. Both shops have a mean absolute deviation of 1 euros. What multiple of the mean absolute deviation is the difference between the means?",
+        "de": "Laden A verkauft Becher mit einem mittleren Preis von 4 Euro. Laden B hat einen mittleren Preis von 7 Euro. Beide Läden haben eine mittlere absolute Abweichung von 1 Euro. Das Vielfache der mittleren absoluten Abweichung ergibt die Differenz der Mittelwerte: Welches Vielfache ist die Differenz der Mittelwerte?",
+        "tr": "A mağazası ortalama fiyatı 4 avro olan bardaklar satmaktadır. B mağazasının ortalama fiyatı 7 avrodur. İki mağazanın da ortalama mutlak sapması 1 avrodur. İki ortalama arasındaki fark, ortalama mutlak sapmanın hangi katıdır?",
+        "es": "La tienda A vende tazas con un precio medio de 4 euros. La tienda B tiene un precio medio de 7 euros. Ambas tiendas tienen una desviación media absoluta de 1 euros. ¿Qué múltiplo de la desviación media absoluta es la diferencia entre las medias?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "multiple",
+          "text": {
+            "en": "multiple",
+            "de": "Vielfache",
+            "tr": "katıdır",
+            "es": "múltiplo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_sp_b_3__g7",
+      "concept": "ccss_7_sp_b_3",
+      "text": {
+        "en": "Two bags of apples have mean masses of 200 g and 230 g. The spread of each bag is 10 g. How many times the spread is the gap between the two means?",
+        "de": "Zwei Beutel Äpfel haben mittlere Massen von 200 g und 230 g. Die Streuung jedes Beutels beträgt 10 g. Wie oft ist die Streuung in der Lücke zwischen den beiden Mittelwerten enthalten?",
+        "tr": "İki torba elmanın ortalama kütleleri 200 g ve 230 g'dır. Her torbanın yayılımı 10 g'dır. İki ortalama arasındaki aralık, yayılımın kaç katıdır?",
+        "es": "Dos bolsas de manzanas tienen masas medias de 200 g y 230 g. La dispersión de cada bolsa es de 10 g. ¿Cuántas veces la dispersión es la separación entre las dos medias?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "spread",
+          "text": {
+            "en": "spread",
+            "de": "Streuung",
+            "tr": "yayılımın",
+            "es": "dispersión"
+          }
+        },
+        {
+          "id": "gap",
+          "text": {
+            "en": "gap",
+            "de": "Lücke",
+            "tr": "aralık",
+            "es": "separación"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_sp_b_3__g8",
+      "concept": "ccss_7_sp_b_3",
+      "text": {
+        "en": "The mean time for Group X to finish a puzzle is 24 minutes. For Group Y it is 9 minutes. Each group's mean absolute deviation is 5 minutes. Find the difference of the means divided by the mean absolute deviation.",
+        "de": "Die mittlere Zeit, die Gruppe X für das Lösen eines Puzzles braucht, beträgt 24 Minuten. Für Gruppe Y beträgt sie 9 Minuten. Die mittlere absolute Abweichung jeder Gruppe beträgt 5 Minuten. Berechne die Differenz der Mittelwerte geteilt durch die mittlere absolute Abweichung.",
+        "tr": "X grubunun bir bulmacayı bitirmesi için geçen ortalama süre 24 dakikadır. Y grubu için bu süre 9 dakikadır. Her grubun ortalama mutlak sapması 5 dakikadır. İki ortalamanın farkını ortalama mutlak sapmaya bölün.",
+        "es": "El tiempo medio que el Grupo X tarda en terminar un rompecabezas es de 24 minutos. Para el Grupo Y es de 9 minutos. La desviación media absoluta de cada grupo es de 5 minutos. Calcula la diferencia de las medias dividida entre la desviación media absoluta."
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "puzzle",
+          "text": {
+            "en": "puzzle",
+            "de": "Puzzles",
+            "tr": "bulmacayı",
+            "es": "rompecabezas"
+          }
+        },
+        {
+          "id": "difference",
+          "text": {
+            "en": "difference",
+            "de": "Differenz",
+            "tr": "farkını",
+            "es": "diferencia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

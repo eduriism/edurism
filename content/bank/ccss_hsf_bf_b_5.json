@@ -1,0 +1,143 @@
+{
+  "concept": "ccss_hsf_bf_b_5",
+  "assessable": true,
+  "stats": {
+    "candidates": 6,
+    "rejected_by_code": 9,
+    "accepted_by_check": 6
+  },
+  "questions": [
+    {
+      "id": "ccss_hsf_bf_b_5__g1",
+      "concept": "ccss_hsf_bf_b_5",
+      "text": {
+        "en": "What is $10^{\\log_{10}(120)}$?",
+        "de": "Was ist $10^{\\log_{10}(120)}$?",
+        "tr": "$10^{\\log_{10}(120)}$ nedir?",
+        "es": "¿Cuánto es $10^{\\log_{10}(120)}$?"
+      },
+      "answer": "120",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_bf_b_5__g2",
+      "concept": "ccss_hsf_bf_b_5",
+      "text": {
+        "en": "What is $10^{\\log_{10}(45)}$?",
+        "de": "Was ist $10^{\\log_{10}(45)}$?",
+        "tr": "$10^{\\log_{10}(45)}$ nedir?",
+        "es": "¿Cuánto es $10^{\\log_{10}(45)}$?"
+      },
+      "answer": "45",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_bf_b_5__g3",
+      "concept": "ccss_hsf_bf_b_5",
+      "text": {
+        "en": "Find $x$ if $\\log_{3}(x) = 4$.",
+        "de": "Bestimme $x$, wenn $\\log_{3}(x) = 4$ ist.",
+        "tr": "$\\log_{3}(x) = 4$ ise $x$ değerini bulun.",
+        "es": "Halla $x$ si $\\log_{3}(x) = 4$."
+      },
+      "answer": "81",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_bf_b_5__g4",
+      "concept": "ccss_hsf_bf_b_5",
+      "text": {
+        "en": "Find $x$ if $\\log_{3}(x) = 3$.",
+        "de": "Bestimme $x$, wenn $\\log_{3}(x) = 3$ ist.",
+        "tr": "$\\log_{3}(x) = 3$ ise $x$ değerini bulun.",
+        "es": "Halla $x$ si $\\log_{3}(x) = 3$."
+      },
+      "answer": "27",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_bf_b_5__g5",
+      "concept": "ccss_hsf_bf_b_5",
+      "text": {
+        "en": "Find $x$ if $\\log_{3}(x) = 2$.",
+        "de": "Bestimme $x$, wenn $\\log_{3}(x) = 2$ ist.",
+        "tr": "$\\log_{3}(x) = 2$ ise $x$ değerini bulun.",
+        "es": "Halla $x$ si $\\log_{3}(x) = 2$."
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_bf_b_5__g6",
+      "concept": "ccss_hsf_bf_b_5",
+      "text": {
+        "en": "What is $10^{\\log_{10}(7)}$?",
+        "de": "Was ist $10^{\\log_{10}(7)}$?",
+        "tr": "$10^{\\log_{10}(7)}$ nedir?",
+        "es": "¿Cuánto es $10^{\\log_{10}(7)}$?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

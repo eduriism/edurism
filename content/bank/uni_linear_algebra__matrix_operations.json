@@ -1,0 +1,288 @@
+{
+  "concept": "uni_linear_algebra__matrix_operations",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 8
+  },
+  "questions": [
+    {
+      "id": "uni_linear_algebra__matrix_operations__g1",
+      "concept": "uni_linear_algebra__matrix_operations",
+      "text": {
+        "en": "Let $A = \\begin{pmatrix} 2 & 7 \\\\ 1 & 0 \\end{pmatrix}$. What is the entry in row 1, column 2 of $3A$?",
+        "de": "Sei $A = \\begin{pmatrix} 2 & 7 \\\\ 1 & 0 \\end{pmatrix}$. Welcher Eintrag steht in Zeile 1, Spalte 2 von $3A$?",
+        "tr": "$A = \\begin{pmatrix} 2 & 7 \\\\ 1 & 0 \\end{pmatrix}$ olsun. $3A$ matrisinin 1. satır, 2. sütunundaki girdi nedir?",
+        "es": "Sea $A = \\begin{pmatrix} 2 & 7 \\\\ 1 & 0 \\end{pmatrix}$. ¿Cuál es el elemento de la fila 1, columna 2 de $3A$?"
+      },
+      "answer": "21",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "entry",
+          "text": {
+            "en": "entry",
+            "de": "Eintrag",
+            "tr": "girdi",
+            "es": "elemento"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__matrix_operations__g2",
+      "concept": "uni_linear_algebra__matrix_operations",
+      "text": {
+        "en": "A 2 by 3 matrix $A$ has first row $(1, 2, 1)$ and a 3 by 1 matrix $x$ has entries $1$, $2$, 3. What is the first entry of $Ax$?",
+        "es": "Una matriz $A$ de 2 por 3 tiene como primera fila $(1, 2, 1)$ y una matriz $x$ de 3 por 1 tiene elementos $1$, $2$, 3. ¿Cuál es el primer elemento de $Ax$?",
+        "de": "Eine 2 mal 3 Matrix $A$ hat die erste Zeile $(1, 2, 1)$ und eine 3 mal 1 Matrix $x$ hat die Einträge $1$, $2$, 3. Was ist der erste Eintrag von $Ax$?",
+        "tr": "Bir 2 satırlı 3 sütunlu $A$ matrisinin birinci satırı $(1, 2, 1)$ dir ve 3 satırlı 1 sütunlu $x$ matrisinin girdileri $1$, $2$, 3 tür. $Ax$ in birinci girdisi nedir?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "entry",
+          "text": {
+            "en": "entry",
+            "es": "elemento",
+            "de": "Eintrag",
+            "tr": "girdi"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "es": "machine",
+        "de": "machine",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__matrix_operations__g3",
+      "concept": "uni_linear_algebra__matrix_operations",
+      "text": {
+        "en": "A 2 by 3 matrix $A$ has first row $(4, -1, 1)$ and a 3 by 1 matrix $x$ has entries $1$, $2$, 2. What is the first entry of $Ax$?",
+        "es": "Una matriz $A$ de 2 por 3 tiene como primera fila $(4, -1, 1)$ y una matriz $x$ de 3 por 1 tiene elementos $1$, $2$, 2. ¿Cuál es el primer elemento de $Ax$?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "entry",
+          "text": {
+            "en": "entry",
+            "es": "elemento"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__matrix_operations__g4",
+      "concept": "uni_linear_algebra__matrix_operations",
+      "text": {
+        "en": "Let $A = \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$ and $B = \\begin{pmatrix} -2 & 0 \\\\ 1 & 7 \\end{pmatrix}$. What is the entry in row 1, column 1 of $A + B$?",
+        "de": "Sei $A = \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$ und $B = \\begin{pmatrix} -2 & 0 \\\\ 1 & 7 \\end{pmatrix}$. Welcher Eintrag steht in Zeile 1, Spalte 1 von $A + B$?",
+        "tr": "$A = \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$ ve $B = \\begin{pmatrix} -2 & 0 \\\\ 1 & 7 \\end{pmatrix}$ olsun. $A + B$ matrisinin 1. satır, 1. sütunundaki eleman nedir?",
+        "es": "Sean $A = \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$ y $B = \\begin{pmatrix} -2 & 0 \\\\ 1 & 7 \\end{pmatrix}$. ¿Cuál es el elemento de la fila 1, columna 1 de $A + B$?"
+      },
+      "answer": "-1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "entry",
+          "text": {
+            "en": "entry",
+            "de": "Eintrag",
+            "tr": "eleman",
+            "es": "elemento"
+          }
+        },
+        {
+          "id": "row",
+          "text": {
+            "en": "row",
+            "de": "Zeile",
+            "tr": "satır",
+            "es": "fila"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__matrix_operations__g5",
+      "concept": "uni_linear_algebra__matrix_operations",
+      "text": {
+        "en": "Let $A = \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$ and $B = \\begin{pmatrix} 3 & 0 \\\\ 1 & 9 \\end{pmatrix}$. What is the entry in row 1, column 1 of $A + B$?",
+        "de": "Sei $A = \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$ und $B = \\begin{pmatrix} 3 & 0 \\\\ 1 & 9 \\end{pmatrix}$. Welcher Eintrag steht in Zeile 1, Spalte 1 von $A + B$?",
+        "tr": "$A = \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$ ve $B = \\begin{pmatrix} 3 & 0 \\\\ 1 & 9 \\end{pmatrix}$ olsun. $A + B$ matrisinin 1. satır, 1. sütunundaki eleman nedir?",
+        "es": "Sean $A = \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$ y $B = \\begin{pmatrix} 3 & 0 \\\\ 1 & 9 \\end{pmatrix}$. ¿Cuál es el elemento de la fila 1, columna 1 de $A + B$?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "entry",
+          "text": {
+            "en": "entry",
+            "de": "Eintrag",
+            "tr": "eleman",
+            "es": "elemento"
+          }
+        },
+        {
+          "id": "row",
+          "text": {
+            "en": "row",
+            "de": "Zeile",
+            "tr": "satır",
+            "es": "fila"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__matrix_operations__g6",
+      "concept": "uni_linear_algebra__matrix_operations",
+      "text": {
+        "en": "Let $A = \\begin{pmatrix} 2 & 4 \\\\ 1 & 0 \\end{pmatrix}$. What is the entry in row 1, column 2 of $3A$?",
+        "de": "Sei $A = \\begin{pmatrix} 2 & 4 \\\\ 1 & 0 \\end{pmatrix}$. Welcher Eintrag steht in Zeile 1, Spalte 2 von $3A$?",
+        "tr": "$A = \\begin{pmatrix} 2 & 4 \\\\ 1 & 0 \\end{pmatrix}$ olsun. $3A$ matrisinin 1. satır, 2. sütunundaki girdi nedir?",
+        "es": "Sea $A = \\begin{pmatrix} 2 & 4 \\\\ 1 & 0 \\end{pmatrix}$. ¿Cuál es el elemento de la fila 1, columna 2 de $3A$?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "entry",
+          "text": {
+            "en": "entry",
+            "de": "Eintrag",
+            "tr": "girdi",
+            "es": "elemento"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__matrix_operations__g7",
+      "concept": "uni_linear_algebra__matrix_operations",
+      "text": {
+        "en": "Let $A = \\begin{pmatrix} 2 & -5 \\\\ 1 & 0 \\end{pmatrix}$. What is the entry in row 1, column 2 of $3A$?",
+        "de": "Sei $A = \\begin{pmatrix} 2 & -5 \\\\ 1 & 0 \\end{pmatrix}$. Welcher Eintrag steht in Zeile 1, Spalte 2 von $3A$?",
+        "tr": "$A = \\begin{pmatrix} 2 & -5 \\\\ 1 & 0 \\end{pmatrix}$ olsun. $3A$ matrisinin 1. satır, 2. sütunundaki eleman nedir?",
+        "es": "Sea $A = \\begin{pmatrix} 2 & -5 \\\\ 1 & 0 \\end{pmatrix}$. ¿Cuál es el elemento de la fila 1, columna 2 de $3A$?"
+      },
+      "answer": "-15",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "entry",
+          "text": {
+            "en": "entry",
+            "de": "Eintrag",
+            "tr": "eleman",
+            "es": "elemento"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__matrix_operations__g8",
+      "concept": "uni_linear_algebra__matrix_operations",
+      "text": {
+        "en": "Let $A = \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$ and $B = \\begin{pmatrix} 5 & 0 \\\\ 1 & 2 \\end{pmatrix}$. What is the entry in row 1, column 1 of $A + B$?",
+        "de": "Sei $A = \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$ und $B = \\begin{pmatrix} 5 & 0 \\\\ 1 & 2 \\end{pmatrix}$. Welcher Eintrag steht in Zeile 1, Spalte 1 von $A + B$?",
+        "tr": "$A = \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$ ve $B = \\begin{pmatrix} 5 & 0 \\\\ 1 & 2 \\end{pmatrix}$ olsun. $A + B$ matrisinin 1. satır, 1. sütundaki elemanı nedir?",
+        "es": "Sean $A = \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$ y $B = \\begin{pmatrix} 5 & 0 \\\\ 1 & 2 \\end{pmatrix}$. ¿Cuál es el elemento de la fila 1, columna 1 de $A + B$?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "entry",
+          "text": {
+            "en": "entry",
+            "de": "Eintrag",
+            "tr": "eleman",
+            "es": "elemento"
+          }
+        },
+        {
+          "id": "row",
+          "text": {
+            "en": "row",
+            "de": "Zeile",
+            "tr": "satır",
+            "es": "fila"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

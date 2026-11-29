@@ -1,0 +1,246 @@
+{
+  "concept": "ccss_5_nf_b_7",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 14
+  },
+  "questions": [
+    {
+      "id": "ccss_5_nf_b_7__g1",
+      "concept": "ccss_5_nf_b_7",
+      "text": {
+        "en": "You share $\\frac{1}{5}$ of a cake equally among 3 people. What fraction of the whole cake does each person get? Give the answer as a fraction.",
+        "de": "Du teilst $\\frac{1}{5}$ eines Kuchens gleichmäßig unter 3 Personen auf. Welchen Bruchteil des ganzen Kuchens bekommt jede Person? Gib die Antwort als Bruch an.",
+        "tr": "Bir pastanın $\\frac{1}{5}$ parçasını 3 kişiye eşit olarak paylaştırıyorsunuz. Her kişi bütün pastanın hangi kesrini alır? Cevabı kesir olarak yazın.",
+        "es": "Repartes $\\frac{1}{5}$ de un pastel equitativamente entre 3 personas. ¿Qué fracción del pastel entero recibe cada persona? Da la respuesta como fracción."
+      },
+      "answer": "1/15",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "equally",
+          "text": {
+            "en": "equally",
+            "de": "gleichmäßig",
+            "tr": "eşit olarak",
+            "es": "equitativamente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nf_b_7__g2",
+      "concept": "ccss_5_nf_b_7",
+      "text": {
+        "en": "Find $\\frac{1}{2} \\div 3$. Give the answer as a fraction.",
+        "de": "Berechne $\\frac{1}{2} \\div 3$. Gib die Antwort als Bruch an.",
+        "tr": "$\\frac{1}{2} \\div 3$ işlemini bulun. Cevabı kesir olarak yazın.",
+        "es": "Calcula $\\frac{1}{2} \\div 3$. Da la respuesta como fracción."
+      },
+      "answer": "1/6",
+      "answer_type": "fraction",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nf_b_7__g3",
+      "concept": "ccss_5_nf_b_7",
+      "text": {
+        "en": "A jug holds 2 litres. How many litres are in $\\frac{1}{3}$ of a jug? Give the answer as a fraction.",
+        "de": "Ein Krug fasst 2 Liter. Wie viele Liter sind in $\\frac{1}{3}$ eines Kruges? Gib die Antwort als Bruch an.",
+        "tr": "Bir sürahi 2 litre alır. Sürahinin $\\frac{1}{3}$ kısmında kaç litre vardır? Cevabı kesir olarak yazın.",
+        "es": "Una jarra contiene 2 litros. ¿Cuántos litros hay en $\\frac{1}{3}$ de una jarra? Da la respuesta como fracción."
+      },
+      "answer": "2/3",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "jug",
+          "text": {
+            "en": "jug",
+            "de": "Krug",
+            "tr": "sürahi",
+            "es": "jarra"
+          }
+        },
+        {
+          "id": "litres",
+          "text": {
+            "en": "litres",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nf_b_7__g4",
+      "concept": "ccss_5_nf_b_7",
+      "text": {
+        "en": "A ribbon is $\\frac{1}{3}$ metre long. It is cut into 4 equal pieces. How long is each piece in metres? Give the answer as a fraction.",
+        "de": "Ein Band ist $\\frac{1}{3}$ Meter lang. Es wird in 4 gleich große Stücke geschnitten. Wie lang ist jedes Stück in Metern? Gib die Antwort als Bruch an.",
+        "tr": "Bir şeridin uzunluğu $\\frac{1}{3}$ metredir. Şerit 4 eşit parçaya kesiliyor. Her parça kaç metre uzunluğundadır? Cevabı kesir olarak yazın.",
+        "es": "Una cinta mide $\\frac{1}{3}$ de metro de largo. Se corta en 4 trozos iguales. ¿Cuánto mide cada trozo en metros? Da la respuesta como fracción."
+      },
+      "answer": "1/12",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "ribbon",
+          "text": {
+            "en": "ribbon",
+            "de": "Band",
+            "tr": "şerit",
+            "es": "cinta"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nf_b_7__g5",
+      "concept": "ccss_5_nf_b_7",
+      "text": {
+        "en": "Find $ 3 \\div \\frac{1}{4}$.",
+        "de": "Berechne $ 3 \\div \\frac{1}{4}$.",
+        "tr": "$ 3 \\div \\frac{1}{4}$ işlemini bulun.",
+        "es": "Calcula $ 3 \\div \\frac{1}{4}$."
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nf_b_7__g6",
+      "concept": "ccss_5_nf_b_7",
+      "text": {
+        "en": "A ribbon is $\\frac{1}{2}$ metre long. It is cut into 3 equal pieces. How long is each piece in metres? Give the answer as a fraction.",
+        "de": "Ein Band ist $\\frac{1}{2}$ Meter lang. Es wird in 3 gleich große Stücke geschnitten. Wie lang ist jedes Stück in Metern? Gib die Antwort als Bruch an.",
+        "tr": "Bir şeridin uzunluğu $\\frac{1}{2}$ metredir. Şerit 3 eşit parçaya kesiliyor. Her parça kaç metre uzunluğundadır? Cevabı kesir olarak yazın.",
+        "es": "Una cinta mide $\\frac{1}{2}$ de metro de largo. Se corta en 3 trozos iguales. ¿Cuánto mide cada trozo en metros? Da la respuesta como fracción."
+      },
+      "answer": "1/6",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "ribbon",
+          "text": {
+            "en": "ribbon",
+            "de": "Band",
+            "tr": "şerit",
+            "es": "cinta"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nf_b_7__g7",
+      "concept": "ccss_5_nf_b_7",
+      "text": {
+        "en": "Find $\\frac{1}{5} \\div 4$.",
+        "de": "Berechne $\\frac{1}{5} \\div 4$.",
+        "tr": "$\\frac{1}{5} \\div 4$ işlemini bulun.",
+        "es": "Calcula $\\frac{1}{5} \\div 4$."
+      },
+      "answer": "0.05",
+      "answer_type": "decimal",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nf_b_7__g8",
+      "concept": "ccss_5_nf_b_7",
+      "text": {
+        "en": "You share $\\frac{1}{3}$ of a cake equally among 2 people. What fraction of the whole cake does each person get? Give the answer as a fraction.",
+        "de": "Du teilst $\\frac{1}{3}$ eines Kuchens gleichmäßig unter 2 Personen auf. Welchen Bruchteil des ganzen Kuchens bekommt jede Person? Gib die Antwort als Bruch an.",
+        "tr": "Bir pastanın $\\frac{1}{3}$ parçasını 2 kişiye eşit olarak paylaştırıyorsunuz. Her kişi bütün pastanın hangi kesrini alır? Cevabı kesir olarak yazın.",
+        "es": "Repartes $\\frac{1}{3}$ de un pastel equitativamente entre 2 personas. ¿Qué fracción del pastel entero recibe cada persona? Da la respuesta como fracción."
+      },
+      "answer": "1/6",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "equally",
+          "text": {
+            "en": "equally",
+            "de": "gleichmäßig",
+            "tr": "eşit olarak",
+            "es": "equitativamente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

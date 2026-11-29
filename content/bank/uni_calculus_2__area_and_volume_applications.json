@@ -1,0 +1,259 @@
+{
+  "concept": "uni_calculus_2__area_and_volume_applications",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 3,
+    "accepted_by_check": 7
+  },
+  "questions": [
+    {
+      "id": "uni_calculus_2__area_and_volume_applications__g1",
+      "concept": "uni_calculus_2__area_and_volume_applications",
+      "text": {
+        "en": "The region between $y = 3$ and the x-axis for $0 \\le x \\le 1$ is rotated about the x-axis. Find the volume divided by $\\pi$.",
+        "de": "Die Fläche zwischen $y = 3$ und der x-Achse für $0 \\le x \\le 1$ wird um die x-Achse gedreht. Berechne das Volumen geteilt durch $\\pi$.",
+        "tr": "$y = 3$ doğrusu ile x ekseni arasında, $0 \\le x \\le 1$ için kalan bölge x ekseni etrafında döndürülüyor. Hacmin $\\pi$'ye bölümünü bulun.",
+        "es": "La región entre $y = 3$ y el eje x para $0 \\le x \\le 1$ se hace girar alrededor del eje x. Halla el volumen dividido entre $\\pi$."
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "volume",
+          "text": {
+            "en": "volume",
+            "de": "Volumen",
+            "tr": "hacmin",
+            "es": "volumen"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_2__area_and_volume_applications__g2",
+      "concept": "uni_calculus_2__area_and_volume_applications",
+      "text": {
+        "en": "Find the area between the curves $y = x$ and $y = x^2$ from $x = 0$ to $x = 1$. Give the answer as a fraction.",
+        "de": "Berechne die Fläche zwischen den Kurven $y = x$ und $y = x^2$ von $x = 0$ bis $x = 1$. Gib das Ergebnis als Bruch an.",
+        "tr": "$y = x$ ve $y = x^2$ eğrileri arasında, $x = 0$ ile $x = 1$ arasındaki alanı bulun. Cevabı kesir olarak verin.",
+        "es": "Halla el área entre las curvas $y = x$ e $y = x^2$ desde $x = 0$ hasta $x = 1$. Da la respuesta como fracción."
+      },
+      "answer": "1/6",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "area",
+          "text": {
+            "en": "area",
+            "de": "Fläche",
+            "tr": "alanı",
+            "es": "área"
+          }
+        },
+        {
+          "id": "between_curves",
+          "text": {
+            "en": "between the curves",
+            "de": "zwischen den Kurven",
+            "tr": "eğriler arasındaki",
+            "es": "entre las curvas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_2__area_and_volume_applications__g3",
+      "concept": "uni_calculus_2__area_and_volume_applications",
+      "text": {
+        "en": "The region between $y = 2$ and the x-axis for $0 \\le x \\le 1$ is rotated about the x-axis. Find the volume divided by $\\pi$.",
+        "de": "Die Fläche zwischen $y = 2$ und der x-Achse für $0 \\le x \\le 1$ wird um die x-Achse gedreht. Berechne das Volumen geteilt durch $\\pi$.",
+        "tr": "$y = 2$ doğrusu ile x ekseni arasında, $0 \\le x \\le 1$ için kalan bölge x ekseni etrafında döndürülüyor. Hacmin $\\pi$'ye bölümünü bulun.",
+        "es": "La región entre $y = 2$ y el eje x para $0 \\le x \\le 1$ se hace girar alrededor del eje x. Halla el volumen dividido entre $\\pi$."
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "volume",
+          "text": {
+            "en": "volume",
+            "de": "Volumen",
+            "tr": "hacmin",
+            "es": "volumen"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_2__area_and_volume_applications__g4",
+      "concept": "uni_calculus_2__area_and_volume_applications",
+      "text": {
+        "en": "The region under $y = x^2$ from $x = 0$ to $x = 3$ is rotated about the x-axis. Find the volume of the solid in cubic units, in terms of $\\pi$ as a fraction times $\\pi$; give the coefficient only.",
+        "tr": "$x = 0$ ile $x = 3$ arasında, $y = x^2$ eğrisinin altındaki bölge x ekseni etrafında döndürülüyor. Katı cismin hacmini küp birim cinsinden bulun; $\\pi$ cinsinden bir kesir çarpı $\\pi$ olarak, yalnızca katsayıyı verin.",
+        "es": "La región bajo $y = x^2$ desde $x = 0$ hasta $x = 3$ se hace girar alrededor del eje x. Halla el volumen del sólido en unidades cúbicas, en términos de $\\pi$ como fracción por $\\pi$; da solo el coeficiente."
+      },
+      "answer": "48.6",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "rotated",
+          "text": {
+            "en": "rotated",
+            "tr": "döndürülüyor",
+            "es": "girar"
+          }
+        },
+        {
+          "id": "solid",
+          "text": {
+            "en": "solid",
+            "tr": "katı cismin",
+            "es": "sólido"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_2__area_and_volume_applications__g5",
+      "concept": "uni_calculus_2__area_and_volume_applications",
+      "text": {
+        "en": "The region under $y = x^2$ from $x = 0$ to $x = 2$ is rotated about the x-axis. Find the volume of the solid in cubic units, in terms of $\\pi$ as a fraction times $\\pi$; give the coefficient only.",
+        "tr": "$x = 0$ ile $x = 2$ arasında, $y = x^2$ eğrisinin altındaki bölge x ekseni etrafında döndürülüyor. Katı cismin hacmini küp birim cinsinden bulun; $\\pi$ cinsinden bir kesir çarpı $\\pi$ olarak, yalnızca katsayıyı verin.",
+        "es": "La región bajo $y = x^2$ desde $x = 0$ hasta $x = 2$ se hace girar alrededor del eje x. Halla el volumen del sólido en unidades cúbicas, en términos de $\\pi$ como fracción por $\\pi$; da solo el coeficiente."
+      },
+      "answer": "6.4",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "rotated",
+          "text": {
+            "en": "rotated",
+            "tr": "döndürülüyor",
+            "es": "girar"
+          }
+        },
+        {
+          "id": "solid",
+          "text": {
+            "en": "solid",
+            "tr": "katı cismin",
+            "es": "sólido"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_2__area_and_volume_applications__g6",
+      "concept": "uni_calculus_2__area_and_volume_applications",
+      "text": {
+        "en": "The region between $y = 1$ and the x-axis for $0 \\le x \\le 1$ is rotated about the x-axis. Find the volume divided by $\\pi$.",
+        "de": "Die Fläche zwischen $y = 1$ und der x-Achse für $0 \\le x \\le 1$ wird um die x-Achse gedreht. Berechne das Volumen geteilt durch $\\pi$.",
+        "tr": "$y = 1$ doğrusu ile x ekseni arasında, $0 \\le x \\le 1$ için kalan bölge x ekseni etrafında döndürülüyor. Hacmin $\\pi$'ye bölümünü bulun.",
+        "es": "La región entre $y = 1$ y el eje x para $0 \\le x \\le 1$ se hace girar alrededor del eje x. Halla el volumen dividido entre $\\pi$."
+      },
+      "answer": "1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "volume",
+          "text": {
+            "en": "volume",
+            "de": "Volumen",
+            "tr": "hacmin",
+            "es": "volumen"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_2__area_and_volume_applications__g7",
+      "concept": "uni_calculus_2__area_and_volume_applications",
+      "text": {
+        "en": "The region under $y = x^2$ from $x = 0$ to $x = 1$ is rotated about the x-axis. Find the volume of the solid in cubic units, in terms of $\\pi$ as a fraction times $\\pi$; give the coefficient only.",
+        "tr": "$x = 0$ ile $x = 1$ arasında, $y = x^2$ eğrisinin altındaki bölge x ekseni etrafında döndürülüyor. Katı cismin hacmini küp birim cinsinden bulun; $\\pi$ cinsinden bir kesir çarpı $\\pi$ olarak, yalnızca katsayıyı verin.",
+        "es": "La región bajo $y = x^2$ desde $x = 0$ hasta $x = 1$ se hace girar alrededor del eje x. Halla el volumen del sólido en unidades cúbicas, en términos de $\\pi$ como fracción por $\\pi$; da solo el coeficiente."
+      },
+      "answer": "0.2",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "rotated",
+          "text": {
+            "en": "rotated",
+            "tr": "döndürülüyor",
+            "es": "girar"
+          }
+        },
+        {
+          "id": "solid",
+          "text": {
+            "en": "solid",
+            "tr": "katı cismin",
+            "es": "sólido"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "concept": "uni_discrete_math__logical_equivalence",
+  "assessable": false,
+  "reason": "Logical equivalence and De Morgan's laws are about deciding equivalence and rewriting statements in words or symbols. The answer is a statement or a truth judgement, not a single number, so a short question with one numeric answer cannot check this concept. Templates could only ask indirect numeric proxies (for example counting true rows in a truth table), which would not test the concept itself.",
+  "questions": []
+}

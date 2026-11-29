@@ -1,0 +1,321 @@
+{
+  "concept": "ccss_3_g_a_2",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_3_g_a_2__g1",
+      "concept": "ccss_3_g_a_2",
+      "text": {
+        "en": "A garden of 24 square metres is split into 3 equal parts. What is the area of one part in square metres?",
+        "de": "Ein Garten mit 24 Quadratmetern wird in 3 gleich große Teile geteilt. Wie groß ist der Flächeninhalt eines Teils in Quadratmetern?",
+        "tr": "24 metrekarelik bir bahçe 3 eşit parçaya ayrılıyor. Bir parçanın alanı kaç metrekaredir?",
+        "es": "Un jardín de 24 metros cuadrados se divide en 3 partes iguales. ¿Cuál es el área de una parte en metros cuadrados?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "equal_parts",
+          "text": {
+            "en": "equal parts",
+            "de": "gleich große Teile",
+            "tr": "eşit parçaya",
+            "es": "partes iguales"
+          }
+        },
+        {
+          "id": "square_metres",
+          "text": {
+            "en": "square metres",
+            "de": "Quadratmetern",
+            "tr": "metrekare",
+            "es": "metros cuadrados"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_g_a_2__g2",
+      "concept": "ccss_3_g_a_2",
+      "text": {
+        "en": "A rectangle has an area of 20 square metres. It is cut into 5 parts of equal area. What fraction of the whole is each part?",
+        "de": "Ein Rechteck hat einen Flächeninhalt von 20 Quadratmetern. Es wird in 5 Teile mit gleichem Flächeninhalt geteilt. Welchen Bruchteil des Ganzen bildet jeder Teil?",
+        "tr": "Bir dikdörtgenin alanı 20 metrekaredir. Bu dikdörtgen eşit alanlı 5 parçaya bölünüyor. Her bir parça bütünün hangi kesridir?",
+        "es": "Un rectángulo tiene un área de 20 metros cuadrados. Se corta en 5 partes de igual área. ¿Qué fracción del total es cada parte?"
+      },
+      "answer": "0.2",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "equal_area",
+          "text": {
+            "en": "equal area",
+            "de": "gleichem Flächeninhalt",
+            "tr": "eşit alanlı",
+            "es": "igual área"
+          }
+        },
+        {
+          "id": "square_metres",
+          "text": {
+            "en": "square metres",
+            "de": "Quadratmetern",
+            "tr": "metrekare",
+            "es": "metros cuadrados"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_g_a_2__g3",
+      "concept": "ccss_3_g_a_2",
+      "text": {
+        "en": "A cake is cut into 8 pieces of equal size. What fraction of the whole cake is one piece?",
+        "de": "Ein Kuchen wird in 8 gleich große Stücke geschnitten. Welchen Bruchteil des ganzen Kuchens bildet ein Stück?",
+        "tr": "Bir pasta eşit büyüklükte 8 dilime kesiliyor. Bir dilim bütün pastanın hangi kesridir?",
+        "es": "Un pastel se corta en 8 trozos del mismo tamaño. ¿Qué fracción del pastel entero es un trozo?"
+      },
+      "answer": "0.125",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "pieces",
+          "text": {
+            "en": "pieces",
+            "de": "Stücke",
+            "tr": "dilime",
+            "es": "trozos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_g_a_2__g4",
+      "concept": "ccss_3_g_a_2",
+      "text": {
+        "en": "A rectangle has an area of 12 square metres. It is cut into 4 parts of equal area. What fraction of the whole is each part?",
+        "de": "Ein Rechteck hat einen Flächeninhalt von 12 Quadratmetern. Es wird in 4 Teile mit gleichem Flächeninhalt geteilt. Welchen Bruchteil des Ganzen bildet jeder Teil?",
+        "tr": "Bir dikdörtgenin alanı 12 metrekaredir. Bu dikdörtgen eşit alanlı 4 parçaya bölünüyor. Her bir parça bütünün hangi kesridir?",
+        "es": "Un rectángulo tiene un área de 12 metros cuadrados. Se corta en 4 partes de igual área. ¿Qué fracción del total es cada parte?"
+      },
+      "answer": "0.25",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "equal_area",
+          "text": {
+            "en": "equal area",
+            "de": "gleichem Flächeninhalt",
+            "tr": "eşit alanlı",
+            "es": "igual área"
+          }
+        },
+        {
+          "id": "square_metres",
+          "text": {
+            "en": "square metres",
+            "de": "Quadratmetern",
+            "tr": "metrekare",
+            "es": "metros cuadrados"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_g_a_2__g5",
+      "concept": "ccss_3_g_a_2",
+      "text": {
+        "en": "A shape with an area of 24 square centimetres is split into 8 parts with equal area. What is the area of 3 of these parts together in square centimetres?",
+        "de": "Eine Form mit einem Flächeninhalt von 24 Quadratzentimetern wird in 8 Teile mit gleichem Flächeninhalt geteilt. Wie groß ist der Flächeninhalt von 3 dieser Teile zusammen in Quadratzentimetern?",
+        "tr": "Alanı 24 santimetrekare olan bir şekil eşit alanlı 8 parçaya bölünüyor. Bu parçalardan 3 tanesinin birlikte alanı kaç santimetrekaredir?",
+        "es": "Una figura con un área de 24 centímetros cuadrados se divide en 8 partes de igual área. ¿Cuál es el área de 3 de estas partes juntas en centímetros cuadrados?"
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "equal_area",
+          "text": {
+            "en": "equal area",
+            "de": "gleichem Flächeninhalt",
+            "tr": "eşit alanlı",
+            "es": "igual área"
+          }
+        },
+        {
+          "id": "square_centimetres",
+          "text": {
+            "en": "square centimetres",
+            "de": "Quadratzentimetern",
+            "tr": "santimetrekare",
+            "es": "centímetros cuadrados"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_g_a_2__g6",
+      "concept": "ccss_3_g_a_2",
+      "text": {
+        "en": "A garden of 30 square metres is split into 5 equal parts. What is the area of one part in square metres?",
+        "de": "Ein Garten mit 30 Quadratmetern wird in 5 gleich große Teile geteilt. Wie groß ist der Flächeninhalt eines Teils in Quadratmetern?",
+        "tr": "30 metrekarelik bir bahçe 5 eşit parçaya ayrılıyor. Bir parçanın alanı kaç metrekaredir?",
+        "es": "Un jardín de 30 metros cuadrados se divide en 5 partes iguales. ¿Cuál es el área de una parte en metros cuadrados?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "equal_parts",
+          "text": {
+            "en": "equal parts",
+            "de": "gleich große Teile",
+            "tr": "eşit parçaya",
+            "es": "partes iguales"
+          }
+        },
+        {
+          "id": "square_metres",
+          "text": {
+            "en": "square metres",
+            "de": "Quadratmetern",
+            "tr": "metrekare",
+            "es": "metros cuadrados"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_g_a_2__g7",
+      "concept": "ccss_3_g_a_2",
+      "text": {
+        "en": "A square field is divided into 4 strips of equal area. Each strip has an area of 15 square metres. What is the area of the whole field in square metres?",
+        "de": "Ein quadratisches Feld wird in 4 Streifen mit gleichem Flächeninhalt geteilt. Jeder Streifen hat einen Flächeninhalt von 15 Quadratmetern. Wie groß ist der Flächeninhalt des ganzen Feldes in Quadratmetern?",
+        "tr": "Kare şeklindeki bir tarla eşit alanlı 4 şerit halinde bölünüyor. Her şeridin alanı 15 metrekaredir. Tarlanın tüm alanı kaç metrekaredir?",
+        "es": "Un campo cuadrado se divide en 4 franjas de igual área. Cada franja tiene un área de 15 metros cuadrados. ¿Cuál es el área de todo el campo en metros cuadrados?"
+      },
+      "answer": "60",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "strips",
+          "text": {
+            "en": "strips",
+            "de": "Streifen",
+            "tr": "şerit",
+            "es": "franjas"
+          }
+        },
+        {
+          "id": "equal_area",
+          "text": {
+            "en": "equal area",
+            "de": "gleichem Flächeninhalt",
+            "tr": "eşit alanlı",
+            "es": "igual área"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_g_a_2__g8",
+      "concept": "ccss_3_g_a_2",
+      "text": {
+        "en": "A cake is cut into 5 pieces of equal size. What fraction of the whole cake is one piece?",
+        "de": "Ein Kuchen wird in 5 gleich große Stücke geschnitten. Welchen Bruchteil des ganzen Kuchens bildet ein Stück?",
+        "tr": "Bir pasta eşit büyüklükte 5 dilime kesiliyor. Bir dilim bütün pastanın hangi kesridir?",
+        "es": "Un pastel se corta en 5 trozos del mismo tamaño. ¿Qué fracción del pastel entero es un trozo?"
+      },
+      "answer": "0.2",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "pieces",
+          "text": {
+            "en": "pieces",
+            "de": "Stücke",
+            "tr": "dilime",
+            "es": "trozos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

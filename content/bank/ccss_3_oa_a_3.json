@@ -1,0 +1,285 @@
+{
+  "concept": "ccss_3_oa_a_3",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_3_oa_a_3__g1",
+      "concept": "ccss_3_oa_a_3",
+      "text": {
+        "en": "A box holds 4 pencils. There are 6 boxes. How many pencils are there in total?",
+        "de": "Eine Kiste enthält 4 Stifte. Es gibt 6 Kisten. Wie viele Stifte sind insgesamt da?",
+        "tr": "Bir kutuda 4 kalem vardır. 6 kutu vardır. Toplamda kaç kalem vardır?",
+        "es": "Una caja tiene 4 lápices. Hay 6 cajas. ¿Cuántos lápices hay en total?"
+      },
+      "answer": "24",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "box",
+          "text": {
+            "en": "box",
+            "de": "Kiste",
+            "tr": "kutu",
+            "es": "caja"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_a_3__g2",
+      "concept": "ccss_3_oa_a_3",
+      "text": {
+        "en": "A row of chairs has 5 chairs in each row. There are 7 rows. Let $n$ be the total number of chairs. Find $n$.",
+        "de": "Eine Reihe Stühle hat in jeder Reihe 5 Stühle. Es gibt 7 Reihen. Sei $n$ die Gesamtzahl der Stühle. Finde $n$.",
+        "tr": "Bir sıradaki her sırada 5 sandalye vardır. 7 sıra vardır. $n$ sandalyelerin toplam sayısı olsun. $n$ değerini bulun.",
+        "es": "Una fila de sillas tiene 5 sillas en cada fila. Hay 7 filas. Sea $n$ el número total de sillas. Halla $n$."
+      },
+      "answer": "35",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "row",
+          "text": {
+            "en": "rows",
+            "de": "Reihen",
+            "tr": "sıra",
+            "es": "filas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_a_3__g3",
+      "concept": "ccss_3_oa_a_3",
+      "text": {
+        "en": "Sam puts 3 apples into each bag. He fills 8 bags. How many apples does he use?",
+        "de": "Sam legt 3 Äpfel in jede Tüte. Er füllt 8 Tüten. Wie viele Äpfel verwendet er?",
+        "tr": "Sam her poşete 3 elma koyar. 8 poşeti doldurur. Kaç elma kullanır?",
+        "es": "Sam pone 3 manzanas en cada bolsa. Llena 8 bolsas. ¿Cuántas manzanas usa?"
+      },
+      "answer": "24",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "bag",
+          "text": {
+            "en": "bags",
+            "de": "Tüten",
+            "tr": "poşet",
+            "es": "bolsas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_a_3__g4",
+      "concept": "ccss_3_oa_a_3",
+      "text": {
+        "en": "Sam puts 6 apples into each bag. He fills 7 bags. How many apples does he use?",
+        "de": "Sam legt 6 Äpfel in jede Tüte. Er füllt 7 Tüten. Wie viele Äpfel verwendet er?",
+        "tr": "Sam her poşete 6 elma koyar. 7 poşeti doldurur. Kaç elma kullanır?",
+        "es": "Sam pone 6 manzanas en cada bolsa. Llena 7 bolsas. ¿Cuántas manzanas usa?"
+      },
+      "answer": "42",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "bag",
+          "text": {
+            "en": "bags",
+            "de": "Tüten",
+            "tr": "poşet",
+            "es": "bolsas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_a_3__g5",
+      "concept": "ccss_3_oa_a_3",
+      "text": {
+        "en": "There are 36 sweets shared equally between 6 children. How many sweets does each child get?",
+        "de": "36 Süßigkeiten werden gleichmäßig auf 6 Kinder verteilt. Wie viele Süßigkeiten bekommt jedes Kind?",
+        "tr": "36 şeker, 6 çocuk arasında eşit olarak paylaştırılıyor. Her çocuk kaç şeker alır?",
+        "es": "Hay 36 caramelos repartidos por igual entre 6 niños. ¿Cuántos caramelos recibe cada niño?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sweets",
+          "text": {
+            "en": "sweets",
+            "de": "Süßigkeiten",
+            "tr": "şeker",
+            "es": "caramelos"
+          }
+        },
+        {
+          "id": "equally",
+          "text": {
+            "en": "equally",
+            "de": "gleichmäßig",
+            "tr": "eşit olarak",
+            "es": "por igual"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_a_3__g6",
+      "concept": "ccss_3_oa_a_3",
+      "text": {
+        "en": "A box holds 7 pencils. There are 5 boxes. How many pencils are there in total?",
+        "de": "Eine Kiste enthält 7 Stifte. Es gibt 5 Kisten. Wie viele Stifte sind insgesamt da?",
+        "tr": "Bir kutuda 7 kalem vardır. 5 kutu vardır. Toplamda kaç kalem vardır?",
+        "es": "Una caja tiene 7 lápices. Hay 5 cajas. ¿Cuántos lápices hay en total?"
+      },
+      "answer": "35",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "box",
+          "text": {
+            "en": "box",
+            "de": "Kiste",
+            "tr": "kutu",
+            "es": "caja"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_a_3__g7",
+      "concept": "ccss_3_oa_a_3",
+      "text": {
+        "en": "A baker has 18 eggs. Each cake needs 3 eggs. How many cakes can the baker make with no eggs left over?",
+        "de": "Ein Bäcker hat 18 Eier. Jeder Kuchen braucht 3 Eier. Wie viele Kuchen kann der Bäcker backen, ohne dass Eier übrig bleiben?",
+        "tr": "Bir fırıncının 18 yumurtası vardır. Her kek için 3 yumurta gerekir. Fırıncı hiç yumurta artmadan kaç kek yapabilir?",
+        "es": "Un panadero tiene 18 huevos. Cada pastel necesita 3 huevos. ¿Cuántos pasteles puede hacer el panadero sin que sobre ningún huevo?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "cake",
+          "text": {
+            "en": "cakes",
+            "de": "Kuchen",
+            "tr": "kek",
+            "es": "pasteles"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_a_3__g8",
+      "concept": "ccss_3_oa_a_3",
+      "text": {
+        "en": "There are 24 sweets shared equally between 4 children. How many sweets does each child get?",
+        "de": "24 Süßigkeiten werden gleichmäßig auf 4 Kinder verteilt. Wie viele Süßigkeiten bekommt jedes Kind?",
+        "tr": "24 şeker, 4 çocuk arasında eşit olarak paylaştırılıyor. Her çocuk kaç şeker alır?",
+        "es": "Hay 24 caramelos repartidos por igual entre 4 niños. ¿Cuántos caramelos recibe cada niño?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sweets",
+          "text": {
+            "en": "sweets",
+            "de": "Süßigkeiten",
+            "tr": "şeker",
+            "es": "caramelos"
+          }
+        },
+        {
+          "id": "equally",
+          "text": {
+            "en": "equally",
+            "de": "gleichmäßig",
+            "tr": "eşit olarak",
+            "es": "por igual"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

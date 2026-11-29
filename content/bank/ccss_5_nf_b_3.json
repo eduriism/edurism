@@ -1,0 +1,283 @@
+{
+  "concept": "ccss_5_nf_b_3",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 9
+  },
+  "questions": [
+    {
+      "id": "ccss_5_nf_b_3__g1",
+      "concept": "ccss_5_nf_b_3",
+      "text": {
+        "en": "A sack holds 50 kg of rice. It is shared equally among 9 people. How many kilograms does each person get? Give the answer as a fraction.",
+        "de": "Ein Sack enthält 50 kg Reis. Er wird gleichmäßig auf 9 Personen verteilt. Wie viele Kilogramm bekommt jede Person? Gib die Antwort als Bruch an.",
+        "tr": "Bir çuvalda 50 kg pirinç var. Bu pirinç 9 kişiye eşit olarak paylaştırılıyor. Her kişi kaç kilogram alır? Cevabı kesir olarak verin.",
+        "es": "Un saco contiene 50 kg de arroz. Se reparte en partes iguales entre 9 personas. ¿Cuántos kilogramos recibe cada persona? Dé la respuesta como fracción."
+      },
+      "answer": "50/9",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "sack",
+          "text": {
+            "en": "sack",
+            "de": "Sack",
+            "tr": "çuval",
+            "es": "saco"
+          }
+        },
+        {
+          "id": "equally",
+          "text": {
+            "en": "equally",
+            "de": "gleichmäßig",
+            "tr": "eşit olarak",
+            "es": "iguales"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nf_b_3__g2",
+      "concept": "ccss_5_nf_b_3",
+      "text": {
+        "en": "Divide 2 by 7. Write the result as a fraction. Give the answer as a fraction.",
+        "de": "Dividiere 2 durch 7. Schreibe das Ergebnis als Bruch. Gib die Antwort als Bruch an.",
+        "tr": "2 sayısını 7'ye bölün. Sonucu kesir olarak yazın. Cevabı kesir olarak verin.",
+        "es": "Divida 2 entre 7. Escriba el resultado como fracción. Dé la respuesta como fracción."
+      },
+      "answer": "2/7",
+      "answer_type": "fraction",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nf_b_3__g3",
+      "concept": "ccss_5_nf_b_3",
+      "text": {
+        "en": "Divide 4 by 11. Write the result as a fraction. Give the answer as a fraction.",
+        "de": "Dividiere 4 durch 11. Schreibe das Ergebnis als Bruch. Gib die Antwort als Bruch an.",
+        "tr": "4 sayısını 11'e bölün. Sonucu kesir olarak yazın. Cevabı kesir olarak verin.",
+        "es": "Divida 4 entre 11. Escriba el resultado como fracción. Dé la respuesta como fracción."
+      },
+      "answer": "4/11",
+      "answer_type": "fraction",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nf_b_3__g4",
+      "concept": "ccss_5_nf_b_3",
+      "text": {
+        "en": "A sack holds 20 kg of rice. It is shared equally among 6 people. How many kilograms does each person get? Give the answer as a fraction.",
+        "de": "Ein Sack enthält 20 kg Reis. Er wird gleichmäßig auf 6 Personen verteilt. Wie viele Kilogramm bekommt jede Person? Gib die Antwort als Bruch an.",
+        "tr": "Bir çuvalda 20 kg pirinç var. Bu pirinç 6 kişiye eşit olarak paylaştırılıyor. Her kişi kaç kilogram alır? Cevabı kesir olarak verin.",
+        "es": "Un saco contiene 20 kg de arroz. Se reparte en partes iguales entre 6 personas. ¿Cuántos kilogramos recibe cada persona? Dé la respuesta como fracción."
+      },
+      "answer": "10/3",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "sack",
+          "text": {
+            "en": "sack",
+            "de": "Sack",
+            "tr": "çuval",
+            "es": "saco"
+          }
+        },
+        {
+          "id": "equally",
+          "text": {
+            "en": "equally",
+            "de": "gleichmäßig",
+            "tr": "eşit olarak",
+            "es": "iguales"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nf_b_3__g5",
+      "concept": "ccss_5_nf_b_3",
+      "text": {
+        "en": "7 litres of juice are shared equally among 6 cups. How many litres of juice go in each cup? Give the answer as a fraction.",
+        "de": "7 Liter Saft werden gleichmäßig auf 6 Becher verteilt. Wie viele Liter Saft kommen in jeden Becher? Gib die Antwort als Bruch an.",
+        "tr": "7 litre meyve suyu 6 bardağa eşit olarak paylaştırılıyor. Her bardağa kaç litre meyve suyu girer? Cevabı kesir olarak verin.",
+        "es": "7 litros de jugo se reparten en partes iguales entre 6 vasos. ¿Cuántos litros de jugo van en cada vaso? Dé la respuesta como fracción."
+      },
+      "answer": "7/6",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "litres",
+          "text": {
+            "en": "litres",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litros"
+          }
+        },
+        {
+          "id": "equally",
+          "text": {
+            "en": "equally",
+            "de": "gleichmäßig",
+            "tr": "eşit olarak",
+            "es": "iguales"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nf_b_3__g6",
+      "concept": "ccss_5_nf_b_3",
+      "text": {
+        "en": "What fraction is equal to 5 divided by 12? The fraction must have 5 on top. Give the answer as a fraction.",
+        "de": "Welcher Bruch ist gleich 5 geteilt durch 12? Der Bruch muss im Zähler eine 5 haben. Gib die Antwort als Bruch an.",
+        "tr": "5 bölü 12 hangi kesre eşittir? Kesrin payı 5 olmalıdır. Cevabı kesir olarak verin.",
+        "es": "¿Qué fracción es igual a 5 dividido entre 12? La fracción debe tener 5 en el numerador. Dé la respuesta como fracción."
+      },
+      "answer": "5/12",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "fraction",
+          "text": {
+            "en": "fraction",
+            "de": "Bruch",
+            "tr": "kesir",
+            "es": "fracción"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nf_b_3__g7",
+      "concept": "ccss_5_nf_b_3",
+      "text": {
+        "en": "A ribbon is 10 metres long. It is cut into 3 pieces of equal length. How long is each piece in metres? Give the answer as a fraction.",
+        "de": "Ein Band ist 10 Meter lang. Es wird in 3 Stücke gleicher Länge geschnitten. Wie lang ist jedes Stück in Metern? Gib die Antwort als Bruch an.",
+        "tr": "Bir şerit 10 metre uzunluğundadır. Eşit uzunlukta 3 parçaya kesiliyor. Her parça kaç metre uzunluğundadır? Cevabı kesir olarak verin.",
+        "es": "Una cinta mide 10 metros de largo. Se corta en 3 trozos de igual longitud. ¿Cuánto mide cada trozo en metros? Dé la respuesta como fracción."
+      },
+      "answer": "10/3",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "ribbon",
+          "text": {
+            "en": "ribbon",
+            "de": "Band",
+            "tr": "şerit",
+            "es": "cinta"
+          }
+        },
+        {
+          "id": "pieces",
+          "text": {
+            "en": "pieces",
+            "de": "Stücke",
+            "tr": "parça",
+            "es": "trozos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nf_b_3__g8",
+      "concept": "ccss_5_nf_b_3",
+      "text": {
+        "en": "What fraction is equal to 8 divided by 3? The fraction must have 8 on top. Give the answer as a fraction.",
+        "de": "Welcher Bruch ist gleich 8 geteilt durch 3? Der Bruch muss im Zähler eine 8 haben. Gib die Antwort als Bruch an.",
+        "tr": "8 bölü 3 hangi kesre eşittir? Kesrin payı 8 olmalıdır. Cevabı kesir olarak verin.",
+        "es": "¿Qué fracción es igual a 8 dividido entre 3? La fracción debe tener 8 en el numerador. Dé la respuesta como fracción."
+      },
+      "answer": "8/3",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "fraction",
+          "text": {
+            "en": "fraction",
+            "de": "Bruch",
+            "tr": "kesir",
+            "es": "fracción"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

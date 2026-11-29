@@ -1,0 +1,267 @@
+{
+  "concept": "ccss_6_sp_b_5",
+  "assessable": true,
+  "stats": {
+    "candidates": 11,
+    "rejected_by_code": 4,
+    "accepted_by_check": 10
+  },
+  "questions": [
+    {
+      "id": "ccss_6_sp_b_5__g1",
+      "concept": "ccss_6_sp_b_5",
+      "text": {
+        "en": "In a survey, 18 out of 60 shoppers said they prefer paper bags. What percentage of the shoppers prefer paper bags?",
+        "de": "In einer Umfrage sagten 18 von 60 Käufern, dass sie Papiertüten bevorzugen. Wie viel Prozent der Käufer bevorzugen Papiertüten?",
+        "tr": "Bir ankette, 60 alışverişçiden 18'i kağıt torba tercih ettiklerini söyledi. Alışverişçilerin yüzde kaçı kağıt torbayı tercih ediyor?",
+        "es": "En una encuesta, 18 de cada 60 compradores dijeron que prefieren bolsas de papel. ¿Qué porcentaje de los compradores prefiere bolsas de papel?"
+      },
+      "answer": "30",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "percentage",
+          "text": {
+            "en": "percentage",
+            "de": "Prozent",
+            "tr": "yüzde",
+            "es": "porcentaje"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_sp_b_5__g2",
+      "concept": "ccss_6_sp_b_5",
+      "text": {
+        "en": "A shop records the daily sales of a bakery for 5 days: 5, 7, 7, 9, 12 loaves. What is the mean number of loaves sold per day?",
+        "de": "Ein Laden erfasst die täglichen Verkäufe einer Bäckerei für 5 Tage: 5, 7, 7, 9, 12 Brote. Wie groß ist die mittlere Anzahl der pro Tag verkauften Brote?",
+        "tr": "Bir pastane 5 gün boyunca günlük satışlarını kaydediyor: 5, 7, 7, 9, 12 somun. Günde satılan somun sayısının aritmetik ortalaması nedir?",
+        "es": "Una tienda registra las ventas diarias de una panadería durante 5 días: 5, 7, 7, 9, 12 barras de pan. ¿Cuál es el número medio de barras de pan vendidas por día?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "mean",
+          "text": {
+            "en": "mean",
+            "de": "mittlere",
+            "tr": "aritmetik ortalaması",
+            "es": "medio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_sp_b_5__g3",
+      "concept": "ccss_6_sp_b_5",
+      "text": {
+        "en": "A class of 6 students each read some books in a month. The total number of books read is 10. What is the mean number of books read per student? Give the answer as a fraction.",
+        "de": "Eine Klasse mit 6 Schülern liest jeweils einige Bücher in einem Monat. Die Gesamtzahl der gelesenen Bücher beträgt 10. Wie groß ist die mittlere Anzahl der pro Schüler gelesenen Bücher? Gib die Antwort als Bruch an.",
+        "tr": "6 öğrencilik bir sınıfta her öğrenci bir ayda bazı kitaplar okudu. Okunan toplam kitap sayısı 10'dur. Öğrenci başına okunan kitap sayısının aritmetik ortalaması nedir? Cevabı kesir olarak veriniz.",
+        "es": "Una clase de 6 estudiantes lee algunos libros en un mes. El número total de libros leídos es 10. ¿Cuál es el número medio de libros leídos por estudiante? Da la respuesta como una fracción."
+      },
+      "answer": "5/3",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "mean",
+          "text": {
+            "en": "mean",
+            "de": "mittlere",
+            "tr": "aritmetik ortalaması",
+            "es": "medio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_sp_b_5__g4",
+      "concept": "ccss_6_sp_b_5",
+      "text": {
+        "en": "The heights of 5 plants in a garden are 3, 8, 5, 14 and 6 cm. What is the range of the heights in centimetres?",
+        "de": "Die Höhen von 5 Pflanzen in einem Garten betragen 3, 8, 5, 14 und 6 cm. Wie groß ist die Spannweite der Höhen in Zentimetern?",
+        "tr": "Bir bahçedeki 5 bitkinin boyları 3, 8, 5, 14 ve 6 cm'dir. Boyların açıklığı (genişliği) santimetre cinsinden nedir?",
+        "es": "Las alturas de 5 plantas de un jardín son 3, 8, 5, 14 y 6 cm. ¿Cuál es el rango de las alturas en centímetros?"
+      },
+      "answer": "11",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "range",
+          "text": {
+            "en": "range",
+            "de": "Spannweite",
+            "tr": "açıklık",
+            "es": "rango"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_sp_b_5__g5",
+      "concept": "ccss_6_sp_b_5",
+      "text": {
+        "en": "The heights of 5 plants in a garden are 12, 15, 9, 20 and 11 cm. What is the range of the heights in centimetres?",
+        "de": "Die Höhen von 5 Pflanzen in einem Garten betragen 12, 15, 9, 20 und 11 cm. Wie groß ist die Spannweite der Höhen in Zentimetern?",
+        "tr": "Bir bahçedeki 5 bitkinin boyları 12, 15, 9, 20 ve 11 cm'dir. Boyların açıklığı (genişliği) santimetre cinsinden nedir?",
+        "es": "Las alturas de 5 plantas de un jardín son 12, 15, 9, 20 y 11 cm. ¿Cuál es el rango de las alturas en centímetros?"
+      },
+      "answer": "11",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "range",
+          "text": {
+            "en": "range",
+            "de": "Spannweite",
+            "tr": "açıklık",
+            "es": "rango"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_sp_b_5__g6",
+      "concept": "ccss_6_sp_b_5",
+      "text": {
+        "en": "A shop records the daily sales of a bakery for 5 days: 8, 9, 11, 12, 20 loaves. What is the mean number of loaves sold per day?",
+        "de": "Ein Laden erfasst die täglichen Verkäufe einer Bäckerei für 5 Tage: 8, 9, 11, 12, 20 Brote. Wie groß ist die mittlere Anzahl der pro Tag verkauften Brote?",
+        "tr": "Bir pastane 5 gün boyunca günlük satışlarını kaydediyor: 8, 9, 11, 12, 20 somun. Günde satılan somun sayısının aritmetik ortalaması nedir?",
+        "es": "Una tienda registra las ventas diarias de una panadería durante 5 días: 8, 9, 11, 12, 20 barras de pan. ¿Cuál es el número medio de barras de pan vendidas por día?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "mean",
+          "text": {
+            "en": "mean",
+            "de": "mittlere",
+            "tr": "aritmetik ortalaması",
+            "es": "medio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_sp_b_5__g7",
+      "concept": "ccss_6_sp_b_5",
+      "text": {
+        "en": "A shop records the daily sales of a bakery for 5 days: 10, 12, 14, 16, 18 loaves. What is the mean number of loaves sold per day?",
+        "de": "Ein Laden erfasst die täglichen Verkäufe einer Bäckerei für 5 Tage: 10, 12, 14, 16, 18 Brote. Wie groß ist die mittlere Anzahl der pro Tag verkauften Brote?",
+        "tr": "Bir pastane 5 gün boyunca günlük satışlarını kaydediyor: 10, 12, 14, 16, 18 somun. Günde satılan somun sayısının aritmetik ortalaması nedir?",
+        "es": "Una tienda registra las ventas diarias de una panadería durante 5 días: 10, 12, 14, 16, 18 barras de pan. ¿Cuál es el número medio de barras de pan vendidas por día?"
+      },
+      "answer": "14",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "mean",
+          "text": {
+            "en": "mean",
+            "de": "mittlere",
+            "tr": "aritmetik ortalaması",
+            "es": "medio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_sp_b_5__g8",
+      "concept": "ccss_6_sp_b_5",
+      "text": {
+        "en": "In a survey, 21 out of 50 shoppers said they prefer paper bags. What percentage of the shoppers prefer paper bags?",
+        "de": "In einer Umfrage sagten 21 von 50 Käufern, dass sie Papiertüten bevorzugen. Wie viel Prozent der Käufer bevorzugen Papiertüten?",
+        "tr": "Bir ankette, 50 alışverişçiden 21'i kağıt torba tercih ettiklerini söyledi. Alışverişçilerin yüzde kaçı kağıt torbayı tercih ediyor?",
+        "es": "En una encuesta, 21 de cada 50 compradores dijeron que prefieren bolsas de papel. ¿Qué porcentaje de los compradores prefiere bolsas de papel?"
+      },
+      "answer": "42",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "percentage",
+          "text": {
+            "en": "percentage",
+            "de": "Prozent",
+            "tr": "yüzde",
+            "es": "porcentaje"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

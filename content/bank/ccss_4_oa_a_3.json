@@ -1,0 +1,267 @@
+{
+  "concept": "ccss_4_oa_a_3",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_4_oa_a_3__g1",
+      "concept": "ccss_4_oa_a_3",
+      "text": {
+        "en": "A bakery packs 95 rolls into bags of 8. How many full bags can it make?",
+        "de": "Eine Bäckerei packt 95 Brötchen in Tüten zu je 8. Wie viele volle Tüten kann sie machen?",
+        "tr": "Bir fırın 95 ekmeği 8'erli poşetlere koyuyor. Kaç tane dolu poşet yapabilir?",
+        "es": "Una panadería empaqueta 95 panecillos en bolsas de 8. ¿Cuántas bolsas llenas puede hacer?"
+      },
+      "answer": "11",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "bag",
+          "text": {
+            "en": "bags",
+            "de": "Tüten",
+            "tr": "poşet",
+            "es": "bolsas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_oa_a_3__g2",
+      "concept": "ccss_4_oa_a_3",
+      "text": {
+        "en": "A bakery packs 47 rolls into bags of 6. How many full bags can it make?",
+        "de": "Eine Bäckerei packt 47 Brötchen in Tüten zu je 6. Wie viele volle Tüten kann sie machen?",
+        "tr": "Bir fırın 47 ekmeği 6'şar poşetlere koyuyor. Kaç tane dolu poşet yapabilir?",
+        "es": "Una panadería empaqueta 47 panecillos en bolsas de 6. ¿Cuántas bolsas llenas puede hacer?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "bag",
+          "text": {
+            "en": "bags",
+            "de": "Tüten",
+            "tr": "poşet",
+            "es": "bolsas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_oa_a_3__g3",
+      "concept": "ccss_4_oa_a_3",
+      "text": {
+        "en": "A school buys 6 boxes of pencils with 12 pencils in each box. It gives away 29 pencils. How many pencils are left?",
+        "de": "Eine Schule kauft 6 Schachteln Bleistifte mit je 12 Bleistiften in jeder Schachtel. Sie verschenkt 29 Bleistifte. Wie viele Bleistifte bleiben übrig?",
+        "tr": "Bir okul her biri 12 kalemli 6 kutu kalem alıyor. 29 kalemi dağıtıyor. Kaç kalem kalır?",
+        "es": "Una escuela compra 6 cajas de lápices con 12 lápices en cada caja. Regala 29 lápices. ¿Cuántos lápices quedan?"
+      },
+      "answer": "43",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "boxes",
+          "text": {
+            "en": "boxes",
+            "de": "Schachteln",
+            "tr": "kutu",
+            "es": "cajas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_oa_a_3__g4",
+      "concept": "ccss_4_oa_a_3",
+      "text": {
+        "en": "A school buys 4 boxes of pencils with 25 pencils in each box. It gives away 37 pencils. How many pencils are left?",
+        "de": "Eine Schule kauft 4 Schachteln Bleistifte mit je 25 Bleistiften in jeder Schachtel. Sie verschenkt 37 Bleistifte. Wie viele Bleistifte bleiben übrig?",
+        "tr": "Bir okul her biri 25 kalemli 4 kutu kalem alıyor. 37 kalemi dağıtıyor. Kaç kalem kalır?",
+        "es": "Una escuela compra 4 cajas de lápices con 25 lápices en cada caja. Regala 37 lápices. ¿Cuántos lápices quedan?"
+      },
+      "answer": "63",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "boxes",
+          "text": {
+            "en": "boxes",
+            "de": "Schachteln",
+            "tr": "kutu",
+            "es": "cajas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_oa_a_3__g5",
+      "concept": "ccss_4_oa_a_3",
+      "text": {
+        "en": "A farmer has 53 apples. He puts them into crates of 10, and each full crate is sold for 4 euros. How many euros does he earn from the full crates?",
+        "de": "Ein Bauer hat 53 Äpfel. Er füllt sie in Kisten zu je 10, und jede volle Kiste wird für 4 Euro verkauft. Wie viele Euro verdient er mit den vollen Kisten?",
+        "tr": "Bir çiftçinin 53 elması var. Bunları 10'arlık sandıklara koyuyor ve dolu her sandık 4 avroya satılıyor. Dolu sandıklardan kaç avro kazanır?",
+        "es": "Un granjero tiene 53 manzanas. Las pone en cajones de 10, y cada cajón lleno se vende por 4 euros. ¿Cuántos euros gana con los cajones llenos?"
+      },
+      "answer": "20",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "crate",
+          "text": {
+            "en": "crates",
+            "de": "Kisten",
+            "tr": "sandık",
+            "es": "cajones"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_oa_a_3__g6",
+      "concept": "ccss_4_oa_a_3",
+      "text": {
+        "en": "Ten friends share 80 stickers equally. Each friend then gets 3 more stickers. How many stickers does each friend have now?",
+        "de": "Zehn Freunde teilen 80 Sticker gleichmäßig auf. Dann bekommt jeder Freund 3 weitere Sticker. Wie viele Sticker hat jeder Freund jetzt?",
+        "tr": "On arkadaş 80 çıkartmayı eşit olarak paylaşıyor. Sonra her arkadaş 3 çıkartma daha alıyor. Şimdi her arkadaşın kaç çıkartması var?",
+        "es": "Diez amigos comparten 80 pegatinas equitativamente. Luego, cada amigo recibe 3 pegatinas más. ¿Cuántas pegatinas tiene ahora cada amigo?"
+      },
+      "answer": "11",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "equally",
+          "text": {
+            "en": "equally",
+            "de": "gleichmäßig",
+            "tr": "eşit olarak",
+            "es": "equitativamente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_oa_a_3__g7",
+      "concept": "ccss_4_oa_a_3",
+      "text": {
+        "en": "A taxi ride costs 3 euros plus 4 euros for each kilometre. The ride is 10 kilometres long. What is the total cost in euros?",
+        "de": "Eine Taxifahrt kostet 3 Euro plus 4 Euro für jeden Kilometer. Die Fahrt ist 10 Kilometer lang. Wie hoch sind die Gesamtkosten in Euro?",
+        "tr": "Bir taksi yolculuğu, her kilometre için 4 avro artı 3 avro tutuyor. Yolculuk 10 kilometre. Toplam ücret kaç avro?",
+        "es": "Un viaje en taxi cuesta 3 euros más 4 euros por cada kilómetro. El viaje tiene 10 kilómetros de largo. ¿Cuál es el costo total en euros?"
+      },
+      "answer": "43",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "kilometre",
+          "text": {
+            "en": "kilometre",
+            "de": "Kilometer",
+            "tr": "kilometre",
+            "es": "kilómetro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_oa_a_3__g8",
+      "concept": "ccss_4_oa_a_3",
+      "text": {
+        "en": "A taxi ride costs 5 euros plus 2 euros for each kilometre. The ride is 7 kilometres long. What is the total cost in euros?",
+        "de": "Eine Taxifahrt kostet 5 Euro plus 2 Euro für jeden Kilometer. Die Fahrt ist 7 Kilometer lang. Wie hoch sind die Gesamtkosten in Euro?",
+        "tr": "Bir taksi yolculuğu, her kilometre için 2 avro artı 5 avro tutuyor. Yolculuk 7 kilometre. Toplam ücret kaç avro?",
+        "es": "Un viaje en taxi cuesta 5 euros más 2 euros por cada kilómetro. El viaje tiene 7 kilómetros de largo. ¿Cuál es el costo total en euros?"
+      },
+      "answer": "19",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "kilometre",
+          "text": {
+            "en": "kilometre",
+            "de": "Kilometer",
+            "tr": "kilometre",
+            "es": "kilómetro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

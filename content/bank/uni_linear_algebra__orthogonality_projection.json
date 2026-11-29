@@ -1,0 +1,203 @@
+{
+  "concept": "uni_linear_algebra__orthogonality_projection",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 3,
+    "accepted_by_check": 6
+  },
+  "questions": [
+    {
+      "id": "uni_linear_algebra__orthogonality_projection__g1",
+      "concept": "uni_linear_algebra__orthogonality_projection",
+      "text": {
+        "en": "Let $u = (1, -1, 2)$ and $v = (2, -1, 3)$. What is the dot product $u \\cdot v$?",
+        "de": "Es sei $u = (1, -1, 2)$ und $v = (2, -1, 3)$. Was ist das Skalarprodukt $u \\cdot v$?",
+        "tr": "$u = (1, -1, 2)$ ve $v = (2, -1, 3)$ olsun. $u \\cdot v$ iç çarpımı nedir?",
+        "es": "Sean $u = (1, -1, 2)$ y $v = (2, -1, 3)$. ¿Cuál es el producto escalar $u \\cdot v$?"
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "dot_product",
+          "text": {
+            "en": "dot product",
+            "de": "Skalarprodukt",
+            "tr": "iç çarpım",
+            "es": "producto escalar"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__orthogonality_projection__g2",
+      "concept": "uni_linear_algebra__orthogonality_projection",
+      "text": {
+        "en": "Let $L$ be the line through the vector $u = (2, 1)$. Find the orthogonal projection of $x = (1, 0)$ onto $L$, and give the first coordinate of the result as a fraction.",
+        "de": "Es sei $L$ die Gerade durch den Vektor $u = (2, 1)$. Bestimme die orthogonale Projektion von $x = (1, 0)$ auf $L$ und gib die erste Koordinate des Ergebnisses als Bruch an.",
+        "tr": "$L$, $u = (2, 1)$ vektöründen geçen doğru olsun. $x = (1, 0)$ vektörünün $L$ üzerine dik izdüşümünü bulun ve sonucun birinci koordinatını kesir olarak verin.",
+        "es": "Sea $L$ la recta que pasa por el vector $u = (2, 1)$. Halla la proyección ortogonal de $x = (1, 0)$ sobre $L$, y da la primera coordenada del resultado como fracción."
+      },
+      "answer": "0.8",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "projection",
+          "text": {
+            "en": "projection",
+            "de": "Projektion",
+            "tr": "izdüşüm",
+            "es": "proyección"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__orthogonality_projection__g3",
+      "concept": "uni_linear_algebra__orthogonality_projection",
+      "text": {
+        "en": "Let $u = (1, 2, 2)$ and $v = (2, -1, 4)$. What is the dot product $u \\cdot v$?",
+        "de": "Es sei $u = (1, 2, 2)$ und $v = (2, -1, 4)$. Was ist das Skalarprodukt $u \\cdot v$?",
+        "tr": "$u = (1, 2, 2)$ ve $v = (2, -1, 4)$ olsun. $u \\cdot v$ iç çarpımı nedir?",
+        "es": "Sean $u = (1, 2, 2)$ y $v = (2, -1, 4)$. ¿Cuál es el producto escalar $u \\cdot v$?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "dot_product",
+          "text": {
+            "en": "dot product",
+            "de": "Skalarprodukt",
+            "tr": "iç çarpım",
+            "es": "producto escalar"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__orthogonality_projection__g4",
+      "concept": "uni_linear_algebra__orthogonality_projection",
+      "text": {
+        "en": "Let $L$ be the line through the vector $u = (1, 2)$. Find the orthogonal projection of $x = (1, 0)$ onto $L$, and give the first coordinate of the result as a fraction.",
+        "de": "Es sei $L$ die Gerade durch den Vektor $u = (1, 2)$. Bestimme die orthogonale Projektion von $x = (1, 0)$ auf $L$ und gib die erste Koordinate des Ergebnisses als Bruch an.",
+        "tr": "$L$, $u = (1, 2)$ vektöründen geçen doğru olsun. $x = (1, 0)$ vektörünün $L$ üzerine dik izdüşümünü bulun ve sonucun birinci koordinatını kesir olarak verin.",
+        "es": "Sea $L$ la recta que pasa por el vector $u = (1, 2)$. Halla la proyección ortogonal de $x = (1, 0)$ sobre $L$, y da la primera coordenada del resultado como fracción."
+      },
+      "answer": "0.2",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "projection",
+          "text": {
+            "en": "projection",
+            "de": "Projektion",
+            "tr": "izdüşüm",
+            "es": "proyección"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__orthogonality_projection__g5",
+      "concept": "uni_linear_algebra__orthogonality_projection",
+      "text": {
+        "en": "Let $L$ be the line through the vector $u = (3, 1)$. Find the orthogonal projection of $x = (1, 0)$ onto $L$, and give the first coordinate of the result as a fraction.",
+        "de": "Es sei $L$ die Gerade durch den Vektor $u = (3, 1)$. Bestimme die orthogonale Projektion von $x = (1, 0)$ auf $L$ und gib die erste Koordinate des Ergebnisses als Bruch an.",
+        "tr": "$L$, $u = (3, 1)$ vektöründen geçen doğru olsun. $x = (1, 0)$ vektörünün $L$ üzerine dik izdüşümünü bulun ve sonucun birinci koordinatını kesir olarak verin.",
+        "es": "Sea $L$ la recta que pasa por el vector $u = (3, 1)$. Halla la proyección ortogonal de $x = (1, 0)$ sobre $L$, y da la primera coordenada del resultado como fracción."
+      },
+      "answer": "0.9",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "projection",
+          "text": {
+            "en": "projection",
+            "de": "Projektion",
+            "tr": "izdüşüm",
+            "es": "proyección"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__orthogonality_projection__g6",
+      "concept": "uni_linear_algebra__orthogonality_projection",
+      "text": {
+        "en": "Let $u_1 = (1, 0, 1)$ and $x = (2, 4, 3)$. Using Gram-Schmidt, find the coefficient $c$ in $x - c\\,u_1$ that makes this vector orthogonal to $u_1$.",
+        "de": "Es seien $u_1 = (1, 0, 1)$ und $x = (2, 4, 3)$. Bestimme mit dem Gram-Schmidt-Verfahren den Koeffizienten $c$ in $x - c\\,u_1$, sodass dieser Vektor orthogonal zu $u_1$ ist.",
+        "tr": "$u_1 = (1, 0, 1)$ ve $x = (2, 4, 3)$ olsun. Gram-Schmidt yöntemini kullanarak, $x - c\\,u_1$ vektörünün $u_1$ ile dik olmasını sağlayan $c$ katsayısını bulun.",
+        "es": "Sean $u_1 = (1, 0, 1)$ y $x = (2, 4, 3)$. Usando Gram-Schmidt, halla el coeficiente $c$ en $x - c\\,u_1$ que hace este vector ortogonal a $u_1$."
+      },
+      "answer": "2.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "gram_schmidt",
+          "text": {
+            "en": "Gram-Schmidt",
+            "de": "Gram-Schmidt",
+            "tr": "Gram-Schmidt",
+            "es": "Gram-Schmidt"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

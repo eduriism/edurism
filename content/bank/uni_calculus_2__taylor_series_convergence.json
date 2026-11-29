@@ -1,0 +1,321 @@
+{
+  "concept": "uni_calculus_2__taylor_series_convergence",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 3,
+    "accepted_by_check": 9
+  },
+  "questions": [
+    {
+      "id": "uni_calculus_2__taylor_series_convergence__g1",
+      "concept": "uni_calculus_2__taylor_series_convergence",
+      "text": {
+        "en": "Find the radius of convergence of the power series $\\sum_{n=0}^{\\infty} \\frac{x^n}{3^n}$. Give your answer as a number.",
+        "de": "Bestimme den Konvergenzradius der Potenzreihe $\\sum_{n=0}^{\\infty} \\frac{x^n}{3^n}$. Gib deine Antwort als Zahl an.",
+        "tr": "$\\sum_{n=0}^{\\infty} \\frac{x^n}{3^n}$ kuvvet serisinin yakınsama yarıçapını bulun. Cevabınızı bir sayı olarak verin.",
+        "es": "Halla el radio de convergencia de la serie de potencias $\\sum_{n=0}^{\\infty} \\frac{x^n}{3^n}$. Da tu respuesta como un número."
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "radius_of_convergence",
+          "text": {
+            "en": "radius",
+            "de": "Konvergenzradius",
+            "tr": "yakınsama yarıçapını",
+            "es": "radio"
+          }
+        },
+        {
+          "id": "power_series",
+          "text": {
+            "en": "power series",
+            "de": "Potenzreihe",
+            "tr": "kuvvet serisinin",
+            "es": "serie de potencias"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_2__taylor_series_convergence__g2",
+      "concept": "uni_calculus_2__taylor_series_convergence",
+      "text": {
+        "en": "Using the ratio test, find $\\lim_{n \\to \\infty} \\left|\\frac{a_{n+1}}{a_n}\\right|$ for $a_n = \\frac{3^n}{n!}$. Give your answer as a number.",
+        "de": "Berechne mit dem Quotientenkriterium $\\lim_{n \\to \\infty} \\left|\\frac{a_{n+1}}{a_n}\\right|$ für $a_n = \\frac{3^n}{n!}$. Gib deine Antwort als Zahl an.",
+        "tr": "Oran testini kullanarak, $a_n = \\frac{3^n}{n!}$ için $\\lim_{n \\to \\infty} \\left|\\frac{a_{n+1}}{a_n}\\right|$ değerini bulun. Cevabınızı bir sayı olarak verin.",
+        "es": "Usando el criterio del cociente, halla $\\lim_{n \\to \\infty} \\left|\\frac{a_{n+1}}{a_n}\\right|$ para $a_n = \\frac{3^n}{n!}$. Da tu respuesta como un número."
+      },
+      "answer": "0",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "ratio_test",
+          "text": {
+            "en": "ratio test",
+            "de": "Quotientenkriterium",
+            "tr": "Oran testini",
+            "es": "criterio del cociente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_2__taylor_series_convergence__g3",
+      "concept": "uni_calculus_2__taylor_series_convergence",
+      "text": {
+        "en": "Using the ratio test, find $\\lim_{n \\to \\infty} \\left|\\frac{a_{n+1}}{a_n}\\right|$ for $a_n = \\frac{2^n}{n!}$. Give your answer as a number.",
+        "de": "Berechne mit dem Quotientenkriterium $\\lim_{n \\to \\infty} \\left|\\frac{a_{n+1}}{a_n}\\right|$ für $a_n = \\frac{2^n}{n!}$. Gib deine Antwort als Zahl an.",
+        "tr": "Oran testini kullanarak, $a_n = \\frac{2^n}{n!}$ için $\\lim_{n \\to \\infty} \\left|\\frac{a_{n+1}}{a_n}\\right|$ değerini bulun. Cevabınızı bir sayı olarak verin.",
+        "es": "Usando el criterio del cociente, halla $\\lim_{n \\to \\infty} \\left|\\frac{a_{n+1}}{a_n}\\right|$ para $a_n = \\frac{2^n}{n!}$. Da tu respuesta como un número."
+      },
+      "answer": "0",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "ratio_test",
+          "text": {
+            "en": "ratio test",
+            "de": "Quotientenkriterium",
+            "tr": "Oran testini",
+            "es": "criterio del cociente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_2__taylor_series_convergence__g4",
+      "concept": "uni_calculus_2__taylor_series_convergence",
+      "text": {
+        "en": "Let $f(x) = \\frac{1}{1 - 5x}$. Find the coefficient of $x^3$ in the Taylor series of $f$ centred at 0.",
+        "de": "Sei $f(x) = \\frac{1}{1 - 5x}$. Bestimme den Koeffizienten von $x^3$ in der Taylorreihe von $f$ um 0.",
+        "tr": "$f(x) = \\frac{1}{1 - 5x}$ olsun. $f$ fonksiyonunun 0 merkezli Taylor serisinde $x^3$ teriminin katsayısını bulun.",
+        "es": "Sea $f(x) = \\frac{1}{1 - 5x}$. Halla el coeficiente de $x^3$ en la serie de Taylor de $f$ centrada en 0."
+      },
+      "answer": "125",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "coefficient",
+          "text": {
+            "en": "coefficient",
+            "de": "Koeffizienten",
+            "tr": "katsayısını",
+            "es": "coeficiente"
+          }
+        },
+        {
+          "id": "taylor_series",
+          "text": {
+            "en": "Taylor series",
+            "de": "Taylorreihe",
+            "tr": "Taylor serisinde",
+            "es": "serie de Taylor"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_2__taylor_series_convergence__g5",
+      "concept": "uni_calculus_2__taylor_series_convergence",
+      "text": {
+        "en": "Let $f(x) = \\frac{1}{1 - 2x}$. Find the coefficient of $x^3$ in the Taylor series of $f$ centred at 0.",
+        "de": "Sei $f(x) = \\frac{1}{1 - 2x}$. Bestimme den Koeffizienten von $x^3$ in der Taylorreihe von $f$ um 0.",
+        "tr": "$f(x) = \\frac{1}{1 - 2x}$ olsun. $f$ fonksiyonunun 0 merkezli Taylor serisinde $x^3$ teriminin katsayısını bulun.",
+        "es": "Sea $f(x) = \\frac{1}{1 - 2x}$. Halla el coeficiente de $x^3$ en la serie de Taylor de $f$ centrada en 0."
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "coefficient",
+          "text": {
+            "en": "coefficient",
+            "de": "Koeffizienten",
+            "tr": "katsayısını",
+            "es": "coeficiente"
+          }
+        },
+        {
+          "id": "taylor_series",
+          "text": {
+            "en": "Taylor series",
+            "de": "Taylorreihe",
+            "tr": "Taylor serisinde",
+            "es": "serie de Taylor"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_2__taylor_series_convergence__g6",
+      "concept": "uni_calculus_2__taylor_series_convergence",
+      "text": {
+        "en": "Find the radius of convergence of the power series $\\sum_{n=0}^{\\infty} \\frac{x^n}{5^n}$. Give your answer as a number.",
+        "de": "Bestimme den Konvergenzradius der Potenzreihe $\\sum_{n=0}^{\\infty} \\frac{x^n}{5^n}$. Gib deine Antwort als Zahl an.",
+        "tr": "$\\sum_{n=0}^{\\infty} \\frac{x^n}{5^n}$ kuvvet serisinin yakınsama yarıçapını bulun. Cevabınızı bir sayı olarak verin.",
+        "es": "Halla el radio de convergencia de la serie de potencias $\\sum_{n=0}^{\\infty} \\frac{x^n}{5^n}$. Da tu respuesta como un número."
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "radius_of_convergence",
+          "text": {
+            "en": "radius",
+            "de": "Konvergenzradius",
+            "tr": "yarıçap",
+            "es": "radio"
+          }
+        },
+        {
+          "id": "power_series",
+          "text": {
+            "en": "power series",
+            "de": "Potenzreihe",
+            "tr": "kuvvet serisi",
+            "es": "serie de potencias"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_2__taylor_series_convergence__g7",
+      "concept": "uni_calculus_2__taylor_series_convergence",
+      "text": {
+        "en": "Let $f(x) = \\frac{1}{1 - 3x}$. Find the coefficient of $x^3$ in the Taylor series of $f$ centred at 0.",
+        "de": "Sei $f(x) = \\frac{1}{1 - 3x}$. Bestimme den Koeffizienten von $x^3$ in der Taylorreihe von $f$ um 0.",
+        "tr": "$f(x) = \\frac{1}{1 - 3x}$ olsun. $f$ fonksiyonunun 0 merkezli Taylor serisinde $x^3$ teriminin katsayısını bulun.",
+        "es": "Sea $f(x) = \\frac{1}{1 - 3x}$. Halla el coeficiente de $x^3$ en la serie de Taylor de $f$ centrada en 0."
+      },
+      "answer": "27",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "coefficient",
+          "text": {
+            "en": "coefficient",
+            "de": "Koeffizienten",
+            "tr": "katsayısını",
+            "es": "coeficiente"
+          }
+        },
+        {
+          "id": "taylor_series",
+          "text": {
+            "en": "Taylor series",
+            "de": "Taylorreihe",
+            "tr": "Taylor serisinde",
+            "es": "serie de Taylor"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_2__taylor_series_convergence__g8",
+      "concept": "uni_calculus_2__taylor_series_convergence",
+      "text": {
+        "en": "Find the radius of convergence of the power series $\\sum_{n=0}^{\\infty} \\frac{x^n}{2^n}$. Give your answer as a number.",
+        "de": "Bestimme den Konvergenzradius der Potenzreihe $\\sum_{n=0}^{\\infty} \\frac{x^n}{2^n}$. Gib deine Antwort als Zahl an.",
+        "tr": "$\\sum_{n=0}^{\\infty} \\frac{x^n}{2^n}$ kuvvet serisinin yakınsama yarıçapını bulun. Cevabınızı bir sayı olarak verin.",
+        "es": "Halla el radio de convergencia de la serie de potencias $\\sum_{n=0}^{\\infty} \\frac{x^n}{2^n}$. Da tu respuesta como un número."
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "radius_of_convergence",
+          "text": {
+            "en": "radius",
+            "de": "Konvergenzradius",
+            "tr": "yakınsama yarıçapını",
+            "es": "radio"
+          }
+        },
+        {
+          "id": "power_series",
+          "text": {
+            "en": "power series",
+            "de": "Potenzreihe",
+            "tr": "kuvvet serisinin",
+            "es": "serie de potencias"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

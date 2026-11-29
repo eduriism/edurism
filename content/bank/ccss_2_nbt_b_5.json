@@ -1,0 +1,187 @@
+{
+  "concept": "ccss_2_nbt_b_5",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_2_nbt_b_5__g1",
+      "concept": "ccss_2_nbt_b_5",
+      "text": {
+        "en": "What is 83 - 39?",
+        "de": "Was ist 83 - 39?",
+        "tr": "83 - 39 kaça eşittir?",
+        "es": "¿Cuánto es 83 - 39?"
+      },
+      "answer": "44",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_nbt_b_5__g2",
+      "concept": "ccss_2_nbt_b_5",
+      "text": {
+        "en": "What is 71 - 28?",
+        "de": "Was ist 71 - 28?",
+        "tr": "71 - 28 kaça eşittir?",
+        "es": "¿Cuánto es 71 - 28?"
+      },
+      "answer": "43",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_nbt_b_5__g3",
+      "concept": "ccss_2_nbt_b_5",
+      "text": {
+        "en": "Sam has 45 stickers. His friend gives him 38 more. How many stickers does Sam have now?",
+        "de": "Sam hat 45 Sticker. Sein Freund gibt ihm 38 weitere. Wie viele Sticker hat Sam jetzt?",
+        "tr": "Sam'in 45 çıkartması var. Arkadaşı ona 38 tane daha veriyor. Sam'in şimdi kaç çıkartması var?",
+        "es": "Sam tiene 45 pegatinas. Su amigo le da 38 más. ¿Cuántas pegatinas tiene Sam ahora?"
+      },
+      "answer": "83",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_nbt_b_5__g4",
+      "concept": "ccss_2_nbt_b_5",
+      "text": {
+        "en": "What is 38 + 47?",
+        "de": "Was ist 38 + 47?",
+        "tr": "38 + 47 kaça eşittir?",
+        "es": "¿Cuánto es 38 + 47?"
+      },
+      "answer": "85",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_nbt_b_5__g5",
+      "concept": "ccss_2_nbt_b_5",
+      "text": {
+        "en": "What is 56 + 29?",
+        "de": "Was ist 56 + 29?",
+        "tr": "56 + 29 kaça eşittir?",
+        "es": "¿Cuánto es 56 + 29?"
+      },
+      "answer": "85",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_nbt_b_5__g6",
+      "concept": "ccss_2_nbt_b_5",
+      "text": {
+        "en": "A shop had 74 apples. It sold 36 apples. How many apples are left?",
+        "de": "Ein Laden hatte 74 Äpfel. Er verkaufte 36 Äpfel. Wie viele Äpfel sind übrig?",
+        "tr": "Bir dükkânda 74 elma vardı. 36 elma sattı. Geriye kaç elma kaldı?",
+        "es": "Una tienda tenía 74 manzanas. Vendió 36 manzanas. ¿Cuántas manzanas quedan?"
+      },
+      "answer": "38",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_nbt_b_5__g7",
+      "concept": "ccss_2_nbt_b_5",
+      "text": {
+        "en": "A shop had 92 apples. It sold 48 apples. How many apples are left?",
+        "de": "Ein Laden hatte 92 Äpfel. Er verkaufte 48 Äpfel. Wie viele Äpfel sind übrig?",
+        "tr": "Bir dükkânda 92 elma vardı. 48 elma sattı. Geriye kaç elma kaldı?",
+        "es": "Una tienda tenía 92 manzanas. Vendió 48 manzanas. ¿Cuántas manzanas quedan?"
+      },
+      "answer": "44",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_nbt_b_5__g8",
+      "concept": "ccss_2_nbt_b_5",
+      "text": {
+        "en": "Find the missing number: 46 + ? = 65",
+        "de": "Finde die fehlende Zahl: 46 + ? = 65",
+        "tr": "Eksik sayıyı bulun: 46 + ? = 65",
+        "es": "Encuentra el número que falta: 46 + ? = 65"
+      },
+      "answer": "19",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

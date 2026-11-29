@@ -1,0 +1,6 @@
+{
+  "concept": "ccss_hsg_gmd_b_4",
+  "assessable": false,
+  "reason": "The concept is about identifying the shape of cross-sections and solids of rotation. Its answer is a shape (for example circle, rectangle, cone), not a single number, and the rules require a single numeric answer. Questions could be built around counting sides or measuring a cross-section's dimensions, but those would test a different skill than identifying the shape itself, so the concept is not assessable under these rules.",
+  "questions": []
+}

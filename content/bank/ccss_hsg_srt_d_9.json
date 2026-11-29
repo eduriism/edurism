@@ -1,0 +1,6 @@
+{
+  "concept": "ccss_hsg_srt_d_9",
+  "assessable": false,
+  "reason": "The concept is a derivation: it asks the learner to derive A = ½ab sin(C) by drawing an auxiliary perpendicular from a vertex. Deriving or proving cannot be checked with a short question that has a single numeric answer, so no templates are provided.",
+  "questions": []
+}

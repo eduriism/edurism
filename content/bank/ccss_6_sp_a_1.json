@@ -1,0 +1,6 @@
+{
+  "concept": "ccss_6_sp_a_1",
+  "assessable": false,
+  "reason": "The concept is recognizing whether a question anticipates variability in data. This is a judgement about the nature of a question (explaining why it allows variability), not a computation with a single numeric answer. A short question with one numeric answer cannot check it, so it is not assessable in the required format.",
+  "questions": []
+}

@@ -1,0 +1,201 @@
+{
+  "concept": "ccss_hsa_apr_b_2",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 10
+  },
+  "questions": [
+    {
+      "id": "ccss_hsa_apr_b_2__g1",
+      "concept": "ccss_hsa_apr_b_2",
+      "text": {
+        "en": "Let $p(x) = 3x^3 + 2x^2 - 7$. What is the remainder when $p(x)$ is divided by $x - 1$?",
+        "de": "Es sei $p(x) = 3x^3 + 2x^2 - 7$. Welcher Rest bleibt, wenn $p(x)$ durch $x - 1$ geteilt wird?",
+        "tr": "$p(x) = 3x^3 + 2x^2 - 7$ olsun. $p(x)$, $x - 1$ ile bölündüğünde kalan nedir?",
+        "es": "Sea $p(x) = 3x^3 + 2x^2 - 7$. ¿Cuál es el residuo cuando $p(x)$ se divide entre $x - 1$?"
+      },
+      "answer": "-2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "remainder",
+          "text": {
+            "en": "remainder",
+            "de": "Rest",
+            "tr": "kalan",
+            "es": "residuo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_apr_b_2__g2",
+      "concept": "ccss_hsa_apr_b_2",
+      "text": {
+        "en": "Let $p(x) = x^3 + 2x^2 - x - 2$. Find the value of $p(-1)$.",
+        "de": "Es sei $p(x) = x^3 + 2x^2 - x - 2$. Bestimme den Wert von $p(-1)$.",
+        "tr": "$p(x) = x^3 + 2x^2 - x - 2$ olsun. $p(-1)$ değerini bulun.",
+        "es": "Sea $p(x) = x^3 + 2x^2 - x - 2$. Halla el valor de $p(-1)$."
+      },
+      "answer": "0",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_apr_b_2__g4",
+      "concept": "ccss_hsa_apr_b_2",
+      "text": {
+        "en": "Let $p(x) = x^2 - 5x + 6$. What is the remainder when $p(x)$ is divided by $x - 1$?",
+        "de": "Es sei $p(x) = x^2 - 5x + 6$. Welcher Rest bleibt, wenn $p(x)$ durch $x - 1$ geteilt wird?",
+        "tr": "$p(x) = x^2 - 5x + 6$ olsun. $p(x)$, $x - 1$ ile bölündüğünde kalan nedir?",
+        "es": "Sea $p(x) = x^2 - 5x + 6$. ¿Cuál es el residuo cuando $p(x)$ se divide entre $x - 1$?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "remainder",
+          "text": {
+            "en": "remainder",
+            "de": "Rest",
+            "tr": "kalan",
+            "es": "residuo"
+          }
+        },
+        {
+          "id": "divided",
+          "text": {
+            "en": "divided",
+            "de": "geteilt",
+            "tr": "bölündüğünde",
+            "es": "divide"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_apr_b_2__g5",
+      "concept": "ccss_hsa_apr_b_2",
+      "text": {
+        "en": "Let $p(x) = 2x^3 + x^2 - 5$. What is the remainder when $p(x)$ is divided by $x + 1$?",
+        "de": "Es sei $p(x) = 2x^3 + x^2 - 5$. Welcher Rest bleibt, wenn $p(x)$ durch $x + 1$ geteilt wird?",
+        "tr": "$p(x) = 2x^3 + x^2 - 5$ olsun. $p(x)$, $x + 1$ ile bölündüğünde kalan nedir?",
+        "es": "Sea $p(x) = 2x^3 + x^2 - 5$. ¿Cuál es el residuo cuando $p(x)$ se divide entre $x + 1$?"
+      },
+      "answer": "-6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "remainder",
+          "text": {
+            "en": "remainder",
+            "de": "Rest",
+            "tr": "kalan",
+            "es": "residuo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_apr_b_2__g7",
+      "concept": "ccss_hsa_apr_b_2",
+      "text": {
+        "en": "Let $p(x) = x^3 - 3x + 6$. Find $p(2)$.",
+        "de": "Es sei $p(x) = x^3 - 3x + 6$. Bestimme $p(2)$.",
+        "tr": "$p(x) = x^3 - 3x + 6$ olsun. $p(2)$ değerini bulun.",
+        "es": "Sea $p(x) = x^3 - 3x + 6$. Halla $p(2)$."
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_apr_b_2__g8",
+      "concept": "ccss_hsa_apr_b_2",
+      "text": {
+        "en": "Let $p(x) = x^2 + 3x - 4$. What is the remainder when $p(x)$ is divided by $x - 2$?",
+        "de": "Es sei $p(x) = x^2 + 3x - 4$. Welcher Rest bleibt, wenn $p(x)$ durch $x - 2$ geteilt wird?",
+        "tr": "$p(x) = x^2 + 3x - 4$ olsun. $p(x)$, $x - 2$ ile bölündüğünde kalan nedir?",
+        "es": "Sea $p(x) = x^2 + 3x - 4$. ¿Cuál es el residuo cuando $p(x)$ se divide entre $x - 2$?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "remainder",
+          "text": {
+            "en": "remainder",
+            "de": "Rest",
+            "tr": "kalan",
+            "es": "residuo"
+          }
+        },
+        {
+          "id": "divided",
+          "text": {
+            "en": "divided",
+            "de": "geteilt",
+            "tr": "bölündüğünde",
+            "es": "divide"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

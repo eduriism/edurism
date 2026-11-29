@@ -1,0 +1,301 @@
+{
+  "concept": "uni_calculus_1__intermediate_value_theorem",
+  "assessable": true,
+  "stats": {
+    "candidates": 14,
+    "rejected_by_code": 0,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "uni_calculus_1__intermediate_value_theorem__g1",
+      "concept": "uni_calculus_1__intermediate_value_theorem",
+      "text": {
+        "en": "Let $f(x) = x^2 - 2$. Bisection is applied on $[0, 4]$. What is the midpoint of this interval?",
+        "de": "Es sei $f(x) = x^2 - 2$. Die Bisektionsmethode wird auf $[0, 4]$ angewendet. Was ist der Mittelpunkt dieses Intervalls?",
+        "tr": "$f(x) = x^2 - 2$ olsun. $[0, 4]$ aralığına ikiye bölme (bisection) uygulanıyor. Bu aralığın orta noktası nedir?",
+        "es": "Sea $f(x) = x^2 - 2$. Se aplica bisección en $[0, 4]$. ¿Cuál es el punto medio de este intervalo?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "midpoint",
+          "text": {
+            "en": "midpoint",
+            "de": "Mittelpunkt",
+            "tr": "orta noktası",
+            "es": "punto medio"
+          }
+        },
+        {
+          "id": "bisection",
+          "text": {
+            "en": "bisection",
+            "de": "Bisektionsmethode",
+            "tr": "ikiye bölme",
+            "es": "bisección"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__intermediate_value_theorem__g2",
+      "concept": "uni_calculus_1__intermediate_value_theorem",
+      "text": {
+        "en": "Let $f(x) = x^3 - 5$. Using bisection on $[1, 2]$, what is the midpoint of the first interval you would test?",
+        "de": "Es sei $f(x) = x^3 - 5$. Was ist bei der Bisektionsmethode auf $[1, 2]$ der Mittelpunkt des ersten Intervalls, das du testen würdest?",
+        "tr": "$f(x) = x^3 - 5$ olsun. $[1, 2]$ üzerinde ikiye bölme (bisection) kullanılırsa, test edeceğiniz ilk aralığın orta noktası nedir?",
+        "es": "Sea $f(x) = x^3 - 5$. Usando bisección en $[1, 2]$, ¿cuál es el punto medio del primer intervalo que probarías?"
+      },
+      "answer": "1.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "midpoint",
+          "text": {
+            "en": "midpoint",
+            "de": "Mittelpunkt",
+            "tr": "orta noktası",
+            "es": "punto medio"
+          }
+        },
+        {
+          "id": "bisection",
+          "text": {
+            "en": "bisection",
+            "de": "Bisektionsmethode",
+            "tr": "ikiye bölme",
+            "es": "bisección"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__intermediate_value_theorem__g3",
+      "concept": "uni_calculus_1__intermediate_value_theorem",
+      "text": {
+        "en": "Let $f(x) = x^3 - 2$. Using bisection on $[1, 2]$, what is the midpoint of the first interval you would test?",
+        "de": "Es sei $f(x) = x^3 - 2$. Was ist bei der Bisektionsmethode auf $[1, 2]$ der Mittelpunkt des ersten Intervalls, das du testen würdest?",
+        "tr": "$f(x) = x^3 - 2$ olsun. $[1, 2]$ üzerinde ikiye bölme (bisection) kullanılırsa, test edeceğiniz ilk aralığın orta noktası nedir?",
+        "es": "Sea $f(x) = x^3 - 2$. Usando bisección en $[1, 2]$, ¿cuál es el punto medio del primer intervalo que probarías?"
+      },
+      "answer": "1.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "midpoint",
+          "text": {
+            "en": "midpoint",
+            "de": "Mittelpunkt",
+            "tr": "orta noktası",
+            "es": "punto medio"
+          }
+        },
+        {
+          "id": "bisection",
+          "text": {
+            "en": "bisection",
+            "de": "Bisektionsmethode",
+            "tr": "ikiye bölme",
+            "es": "bisección"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__intermediate_value_theorem__g4",
+      "concept": "uni_calculus_1__intermediate_value_theorem",
+      "text": {
+        "en": "Let $f(x) = x^3 + 2x - 5$. Find $f(1)$.",
+        "de": "Es sei $f(x) = x^3 + 2x - 5$. Berechne $f(1)$.",
+        "tr": "$f(x) = x^3 + 2x - 5$ olsun. $f(1)$ değerini bulun.",
+        "es": "Sea $f(x) = x^3 + 2x - 5$. Halla $f(1)$."
+      },
+      "answer": "-2",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__intermediate_value_theorem__g5",
+      "concept": "uni_calculus_1__intermediate_value_theorem",
+      "text": {
+        "en": "A continuous function $g$ on $[0, 4]$ has $g(0) = -2$ and $g(4) = 5$. By bisection, what is the midpoint of the first interval tested?",
+        "de": "Eine stetige Funktion $g$ auf $[0, 4]$ hat $g(0) = -2$ und $g(4) = 5$. Was ist bei der Bisektionsmethode der Mittelpunkt des ersten getesteten Intervalls?",
+        "tr": "$[0, 4]$ üzerinde sürekli (continuous) bir $g$ fonksiyonu için $g(0) = -2$ ve $g(4) = 5$ olsun. İkiye bölme (bisection) ile test edilen ilk aralığın orta noktası nedir?",
+        "es": "Una función continua $g$ en $[0, 4]$ tiene $g(0) = -2$ y $g(4) = 5$. Por bisección, ¿cuál es el punto medio del primer intervalo probado?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "midpoint",
+          "text": {
+            "en": "midpoint",
+            "de": "Mittelpunkt",
+            "tr": "orta noktası",
+            "es": "punto medio"
+          }
+        },
+        {
+          "id": "continuous",
+          "text": {
+            "en": "continuous",
+            "de": "stetige",
+            "tr": "sürekli",
+            "es": "continua"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__intermediate_value_theorem__g6",
+      "concept": "uni_calculus_1__intermediate_value_theorem",
+      "text": {
+        "en": "Let $f(x) = x^2 - 3$. Bisection is applied on $[0, 6]$. What is the midpoint of this interval?",
+        "de": "Es sei $f(x) = x^2 - 3$. Die Bisektionsmethode wird auf $[0, 6]$ angewendet. Was ist der Mittelpunkt dieses Intervalls?",
+        "tr": "$f(x) = x^2 - 3$ olsun. $[0, 6]$ aralığına ikiye bölme (bisection) uygulanıyor. Bu aralığın orta noktası nedir?",
+        "es": "Sea $f(x) = x^2 - 3$. Se aplica bisección en $[0, 6]$. ¿Cuál es el punto medio de este intervalo?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "midpoint",
+          "text": {
+            "en": "midpoint",
+            "de": "Mittelpunkt",
+            "tr": "orta noktası",
+            "es": "punto medio"
+          }
+        },
+        {
+          "id": "bisection",
+          "text": {
+            "en": "bisection",
+            "de": "Bisektionsmethode",
+            "tr": "ikiye bölme",
+            "es": "bisección"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__intermediate_value_theorem__g7",
+      "concept": "uni_calculus_1__intermediate_value_theorem",
+      "text": {
+        "en": "A continuous function $g$ on $[0, 8]$ has $g(0) = -3$ and $g(8) = 1$. By bisection, what is the midpoint of the first interval tested?",
+        "de": "Eine stetige Funktion $g$ auf $[0, 8]$ hat $g(0) = -3$ und $g(8) = 1$. Was ist bei der Bisektionsmethode der Mittelpunkt des ersten getesteten Intervalls?",
+        "tr": "$[0, 8]$ üzerinde sürekli (continuous) bir $g$ fonksiyonu için $g(0) = -3$ ve $g(8) = 1$ olsun. İkiye bölme (bisection) ile test edilen ilk aralığın orta noktası nedir?",
+        "es": "Una función continua $g$ en $[0, 8]$ tiene $g(0) = -3$ y $g(8) = 1$. Por bisección, ¿cuál es el punto medio del primer intervalo probado?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "midpoint",
+          "text": {
+            "en": "midpoint",
+            "de": "Mittelpunkt",
+            "tr": "orta noktası",
+            "es": "punto medio"
+          }
+        },
+        {
+          "id": "continuous",
+          "text": {
+            "en": "continuous",
+            "de": "stetige",
+            "tr": "sürekli",
+            "es": "continua"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__intermediate_value_theorem__g8",
+      "concept": "uni_calculus_1__intermediate_value_theorem",
+      "text": {
+        "en": "Let $f(x) = x^3 + 3x - 10$. Find $f(1)$.",
+        "de": "Es sei $f(x) = x^3 + 3x - 10$. Berechne $f(1)$.",
+        "tr": "$f(x) = x^3 + 3x - 10$ olsun. $f(1)$ değerini bulun.",
+        "es": "Sea $f(x) = x^3 + 3x - 10$. Halla $f(1)$."
+      },
+      "answer": "-6",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

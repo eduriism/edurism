@@ -1,0 +1,285 @@
+{
+  "concept": "ccss_5_nbt_a_3",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 1,
+    "accepted_by_check": 11
+  },
+  "questions": [
+    {
+      "id": "ccss_5_nbt_a_3__g1",
+      "concept": "ccss_5_nbt_a_3",
+      "text": {
+        "en": "Write 0.125 as a fraction in lowest terms.",
+        "de": "Schreibe 0,125 als Bruch in der niedrigsten Form.",
+        "tr": "0,125'i en sade kesir olarak yazın.",
+        "es": "Escribe 0,125 como una fracción en su forma más simple."
+      },
+      "answer": "0.125",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "fraction",
+          "text": {
+            "en": "fraction",
+            "de": "Bruch",
+            "tr": "kesir",
+            "es": "fracción"
+          }
+        },
+        {
+          "id": "lowest_terms",
+          "text": {
+            "en": "lowest terms",
+            "de": "niedrigsten Form",
+            "tr": "en sade kesir",
+            "es": "forma más simple"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nbt_a_3__g2",
+      "concept": "ccss_5_nbt_a_3",
+      "text": {
+        "en": "What is the difference between 3.150 and 2.875? Give the answer as a decimal.",
+        "de": "Wie groß ist die Differenz zwischen 3,150 und 2,875? Gib das Ergebnis als Dezimalzahl an.",
+        "tr": "3,150 ile 2,875 arasındaki fark nedir? Cevabı ondalık sayı olarak verin.",
+        "es": "¿Cuál es la diferencia entre 3,150 y 2,875? Da la respuesta como un decimal."
+      },
+      "answer": "0.275",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "difference",
+          "text": {
+            "en": "difference",
+            "de": "Differenz",
+            "tr": "fark",
+            "es": "diferencia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nbt_a_3__g3",
+      "concept": "ccss_5_nbt_a_3",
+      "text": {
+        "en": "A bottle holds 0.809 litres of water. How many thousandths of a litre is this, as a whole number?",
+        "de": "Eine Flasche enthält 0,809 Liter Wasser. Wie viele Tausendstel Liter sind das, als ganze Zahl?",
+        "tr": "Bir şişe 0,809 litre su alır. Bu, kaç binde bir litredir? Tam sayı olarak yazın.",
+        "es": "Una botella contiene 0,809 litros de agua. ¿Cuántas milésimas de litro son, como número entero?"
+      },
+      "answer": "809",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "thousandths",
+          "text": {
+            "en": "thousandths",
+            "de": "Tausendstel",
+            "tr": "binde bir",
+            "es": "milésimas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nbt_a_3__g4",
+      "concept": "ccss_5_nbt_a_3",
+      "text": {
+        "en": "What is the value of the digit 7 in the number 12.075?",
+        "de": "Welchen Wert hat die Ziffer 7 in der Zahl 12,075?",
+        "tr": "12,075 sayısındaki 7 rakamının değeri nedir?",
+        "es": "¿Cuál es el valor de la cifra 7 en el número 12,075?"
+      },
+      "answer": "0.07",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "digit",
+          "text": {
+            "en": "digit",
+            "de": "Ziffer",
+            "tr": "rakam",
+            "es": "cifra"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nbt_a_3__g5",
+      "concept": "ccss_5_nbt_a_3",
+      "text": {
+        "en": "What is the value of the digit 7 in the number 3.472?",
+        "de": "Welchen Wert hat die Ziffer 7 in der Zahl 3,472?",
+        "tr": "3,472 sayısındaki 7 rakamının değeri nedir?",
+        "es": "¿Cuál es el valor de la cifra 7 en el número 3,472?"
+      },
+      "answer": "0.07",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "digit",
+          "text": {
+            "en": "digit",
+            "de": "Ziffer",
+            "tr": "rakam",
+            "es": "cifra"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nbt_a_3__g6",
+      "concept": "ccss_5_nbt_a_3",
+      "text": {
+        "en": "Write 0.375 as a fraction in lowest terms.",
+        "de": "Schreibe 0,375 als Bruch in der niedrigsten Form.",
+        "tr": "0,375'i en sade kesir olarak yazın.",
+        "es": "Escribe 0,375 como una fracción en su forma más simple."
+      },
+      "answer": "0.375",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "fraction",
+          "text": {
+            "en": "fraction",
+            "de": "Bruch",
+            "tr": "kesir",
+            "es": "fracción"
+          }
+        },
+        {
+          "id": "lowest_terms",
+          "text": {
+            "en": "lowest terms",
+            "de": "niedrigsten Form",
+            "tr": "en sade kesir",
+            "es": "forma más simple"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nbt_a_3__g7",
+      "concept": "ccss_5_nbt_a_3",
+      "text": {
+        "en": "A bottle holds 2.345 litres of water. How many thousandths of a litre is this, as a whole number?",
+        "de": "Eine Flasche enthält 2,345 Liter Wasser. Wie viele Tausendstel Liter sind das, als ganze Zahl?",
+        "tr": "Bir şişe 2,345 litre su alır. Bu, kaç binde bir litredir? Tam sayı olarak yazın.",
+        "es": "Una botella contiene 2,345 litros de agua. ¿Cuántas milésimas de litro son, como número entero?"
+      },
+      "answer": "2345",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "thousandths",
+          "text": {
+            "en": "thousandths",
+            "de": "Tausendstel",
+            "tr": "binde bir",
+            "es": "milésimas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nbt_a_3__g8",
+      "concept": "ccss_5_nbt_a_3",
+      "text": {
+        "en": "What is the difference between 5.402 and 5.384? Give the answer as a decimal.",
+        "de": "Wie groß ist die Differenz zwischen 5,402 und 5,384? Gib das Ergebnis als Dezimalzahl an.",
+        "tr": "5,402 ile 5,384 arasındaki fark nedir? Cevabı ondalık sayı olarak verin.",
+        "es": "¿Cuál es la diferencia entre 5,402 y 5,384? Da la respuesta como un decimal."
+      },
+      "answer": "0.018",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "difference",
+          "text": {
+            "en": "difference",
+            "de": "Differenz",
+            "tr": "fark",
+            "es": "diferencia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "concept": "ccss_4_oa_a_2",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_4_oa_a_2__g1",
+      "concept": "ccss_4_oa_a_2",
+      "text": {
+        "en": "A ribbon is 6 cm long. A second ribbon is 4 times as long as the first. How long is the second ribbon in centimetres?",
+        "de": "Ein Band ist 6 cm lang. Ein zweiter Band ist 4-mal so lang wie der erste. Wie lang ist der zweite Band in Zentimetern?",
+        "tr": "Bir şerit 6 cm uzunluğundadır. İkinci bir şerit birincinin 4 katı uzunluktadır. İkinci şeritin uzunluğu santimetre cinsinden kaçtır?",
+        "es": "Una cinta mide 6 cm de largo. Una segunda cinta es 4 veces más larga que la primera. ¿Cuántos centímetros mide la segunda cinta?"
+      },
+      "answer": "24",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "ribbon",
+          "text": {
+            "en": "ribbon",
+            "de": "Band",
+            "tr": "şerit",
+            "es": "cinta"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_oa_a_2__g2",
+      "concept": "ccss_4_oa_a_2",
+      "text": {
+        "en": "A box holds 15 pencils. A bigger box holds 3 times as many pencils. How many pencils does the bigger box hold?",
+        "de": "Eine Box enthält 15 Bleistifte. Eine größere Box enthält 3-mal so viele Bleistifte. Wie viele Bleistifte enthält die größere Box?",
+        "tr": "Bir kutuya 15 kalem sığar. Daha büyük bir kutuya bunun 3 katı kadar kalem sığar. Daha büyük kutu kaç kalem alır?",
+        "es": "Una caja contiene 15 lápices. Una caja más grande contiene 3 veces más lápices. ¿Cuántos lápices contiene la caja más grande?"
+      },
+      "answer": "45",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "pencils",
+          "text": {
+            "en": "pencils",
+            "de": "Bleistifte",
+            "tr": "kalem",
+            "es": "lápices"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_oa_a_2__g3",
+      "concept": "ccss_4_oa_a_2",
+      "text": {
+        "en": "Mia has 5 stickers. Sam has 4 times as many stickers as Mia. How many fewer stickers does Mia have than Sam? Give the answer as a whole number.",
+        "de": "Mia hat 5 Sticker. Sam hat 4-mal so viele Sticker wie Mia. Wie viele Sticker weniger hat Mia als Sam? Gib die Antwort als ganze Zahl an.",
+        "tr": "Mia'nın 5 çıkartması var. Sam'in Mia'nın 4 katı kadar çıkartması var. Mia'nın Sam'den kaç çıkartma eksik olduğunu bulun. Cevabı tam sayı olarak verin.",
+        "es": "Mía tiene 5 pegatinas. Sam tiene 4 veces más pegatinas que Mía. ¿Cuántas pegatinas menos tiene Mía que Sam? Da la respuesta como un número entero."
+      },
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "stickers",
+          "text": {
+            "en": "stickers",
+            "de": "Sticker",
+            "tr": "çıkartma",
+            "es": "pegatinas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_oa_a_2__g4",
+      "concept": "ccss_4_oa_a_2",
+      "text": {
+        "en": "A ribbon is 8 cm long. A second ribbon is 5 times as long as the first. How long is the second ribbon in centimetres?",
+        "tr": "Bir şerit 8 cm uzunluğundadır. İkinci bir şerit birincinin 5 katı uzunluktadır. İkinci şeritin uzunluğu santimetre cinsinden kaçtır?",
+        "es": "Una cinta mide 8 cm de largo. Una segunda cinta es 5 veces más larga que la primera. ¿Cuántos centímetros mide la segunda cinta?"
+      },
+      "answer": "40",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "ribbon",
+          "text": {
+            "en": "ribbon",
+            "tr": "şerit",
+            "es": "cinta"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_oa_a_2__g5",
+      "concept": "ccss_4_oa_a_2",
+      "text": {
+        "en": "A box holds 12 pencils. A bigger box holds 4 times as many pencils. How many pencils does the bigger box hold?",
+        "de": "Eine Kiste enthält 12 Bleistifte. Eine größere Kiste enthält 4-mal so viele Bleistifte. Wie viele Bleistifte enthält die größere Kiste?",
+        "tr": "Bir kutuya 12 kalem sığar. Daha büyük bir kutuya bunun 4 katı kadar kalem sığar. Daha büyük kutu kaç kalem alır?",
+        "es": "Una caja contiene 12 lápices. Una caja más grande contiene 4 veces más lápices. ¿Cuántos lápices contiene la caja más grande?"
+      },
+      "answer": "48",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "pencils",
+          "text": {
+            "en": "pencils",
+            "de": "Bleistifte",
+            "tr": "kalem",
+            "es": "lápices"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_oa_a_2__g6",
+      "concept": "ccss_4_oa_a_2",
+      "text": {
+        "en": "A jar holds 24 sweets. This is 4 times as many sweets as a small bag holds. How many sweets does the small bag hold?",
+        "de": "Ein Glas enthält 24 Bonbons. Das sind 4-mal so viele Bonbons wie in einer kleinen Tüte. Wie viele Bonbons enthält die kleine Tüte?",
+        "tr": "Bir kavanozda 24 şeker vardır. Bu, küçük bir poşetin alabildiği şeker sayısının 4 katıdır. Küçük poşet kaç şeker alır?",
+        "es": "Un bote contiene 24 caramelos. Esto es 4 veces más caramelos que los que contiene una bolsa pequeña. ¿Cuántos caramelos contiene la bolsa pequeña?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sweets",
+          "text": {
+            "en": "sweets",
+            "de": "Bonbons",
+            "tr": "şeker",
+            "es": "caramelos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_oa_a_2__g7",
+      "concept": "ccss_4_oa_a_2",
+      "text": {
+        "en": "Ali has 5 marbles. Ben has 6 times as many marbles as Ali. How many marbles does Ben have?",
+        "de": "Ali hat 5 Murmeln. Ben hat 6-mal so viele Murmeln wie Ali. Wie viele Murmeln hat Ben?",
+        "tr": "Ali'nin 5 bilyesi var. Ben'in Ali'nin 6 katı kadar bilyesi var. Ben'in kaç bilyesi var?",
+        "es": "Ali tiene 5 canicas. Ben tiene 6 veces más canicas que Ali. ¿Cuántas canicas tiene Ben?"
+      },
+      "answer": "30",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "times_as_many",
+          "text": {
+            "en": "times as many",
+            "de": "6-mal so viele",
+            "tr": "katı kadar",
+            "es": "veces más"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_oa_a_2__g8",
+      "concept": "ccss_4_oa_a_2",
+      "text": {
+        "en": "Ali has 4 marbles. Ben has 3 times as many marbles as Ali. How many marbles does Ben have?",
+        "de": "Ali hat 4 Murmeln. Ben hat 3-mal so viele Murmeln wie Ali. Wie viele Murmeln hat Ben?",
+        "tr": "Ali'nin 4 bilyesi var. Ben'in Ali'nin 3 katı kadar bilyesi var. Ben'in kaç bilyesi var?",
+        "es": "Ali tiene 4 canicas. Ben tiene 3 veces más canicas que Ali. ¿Cuántas canicas tiene Ben?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "times_as_many",
+          "text": {
+            "en": "times as many",
+            "de": "mal so viele",
+            "tr": "katı kadar",
+            "es": "veces más"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

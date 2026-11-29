@@ -4,12 +4,12 @@ Read these first: `docs/DECISIONS.md` (final decisions + the data contract), `do
 
 ## Rules
 - The product name is **Edurism**. Don't introduce other product names in code, UI or docs.
-- **Don't change the `content/` format** (`docs/DECISIONS.md`, "Data contract") on your own. If it must change, update that section in the same PR and tell the team.
+- **Don't change the `content/` format** (`docs/DECISIONS.md`, "Data contract v3") on your own. If it must change, update that section in the same PR and tell the team.
 - Edurism isn't tied to any single charity. Don't hard-code charity names in the product.
 - `main` must always run. Work on your own branch and open small PRs.
 - **Never commit secrets** (`.env`, AWS keys, OpenRouter keys). Use `backend/.env` locally.
-- **No AI calls during a diagnosis** in the frontend. The only learner-triggered AI call is `POST /translate` for unprepared languages, and its result is cached.
-- **No AI-generated questions, answers or explanations.** Content must be sourced and licensed (see `content/SOURCES.md`): every concept, question and entry carries a `source` object (`docs/DECISIONS.md`, "Data contract"). AI is used only to translate curated text.
+- **No AI calls during a diagnosis** in the frontend. Learner-triggered AI calls: `POST /intake` (once, before the diagnosis, ids checked against the graph in code, text never logged) and `POST /translate` for unprepared languages (cached).
+- **AI-written content is allowed, never AI-decided answers.** Questions are generated offline (`backend/pipeline/v3/`): code computes every answer with sympy, a second AI pass must solve it to the same value, and `pipeline/v3/lint.py` rejects long, visual or multi-part items. Licences go in the source registry (`graph.json` `sources`), shown only on `/credits`.
 - Every AI output must be validated in code (JSON schema, plus sympy for answers) before it lands in `content/`.
 - **UI text:** plain language, never "you're X years behind", only "your next step". All learner-facing strings are translatable.
 - **Accessibility:** semantic HTML, keyboard-usable, `dir="rtl"` for RTL languages (math stays LTR).

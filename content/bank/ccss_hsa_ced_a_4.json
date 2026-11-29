@@ -1,0 +1,312 @@
+{
+  "concept": "ccss_hsa_ced_a_4",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 8
+  },
+  "questions": [
+    {
+      "id": "ccss_hsa_ced_a_4__g1",
+      "concept": "ccss_hsa_ced_a_4",
+      "text": {
+        "en": "A rectangle has area $A = lw$. Its area is 72 square metres and its width is 9 metres. What is its length $l$ in metres?",
+        "de": "Ein Rechteck hat den Flächeninhalt $A = lw$. Sein Flächeninhalt beträgt 72 Quadratmeter und seine Breite beträgt 9 Meter. Wie lang ist seine Länge $l$ in Metern?",
+        "tr": "Bir dikdörtgenin alanı $A = lw$ dir. Alanı 72 metrekare ve genişliği 9 metredir. Uzunluğu $l$ kaç metredir?",
+        "es": "Un rectángulo tiene área $A = lw$. Su área es de 72 metros cuadrados y su ancho es de 9 metros. ¿Cuál es su largo $l$ en metros?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "area",
+          "text": {
+            "en": "area",
+            "de": "Flächeninhalt",
+            "tr": "alanı",
+            "es": "área"
+          }
+        },
+        {
+          "id": "width",
+          "text": {
+            "en": "width",
+            "de": "Breite",
+            "tr": "genişliği",
+            "es": "ancho"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_ced_a_4__g2",
+      "concept": "ccss_hsa_ced_a_4",
+      "text": {
+        "en": "The temperature in degrees Fahrenheit is $F = \\frac{9}{5}C + 32$. Find $C$ when $F = 41$.",
+        "de": "Die Temperatur in Grad Fahrenheit ist $F = \\frac{9}{5}C + 32$. Bestimme $C$, wenn $F = 41$ ist.",
+        "tr": "Fahrenheit cinsinden sıcaklık $F = \\frac{9}{5}C + 32$ dir. $F = 41$ olduğunda $C$ değerini bulun.",
+        "es": "La temperatura en grados Fahrenheit es $F = \\frac{9}{5}C + 32$. Halla $C$ cuando $F = 41$."
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "fahrenheit",
+          "text": {
+            "en": "Fahrenheit",
+            "de": "Fahrenheit",
+            "tr": "Fahrenheit",
+            "es": "Fahrenheit"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_ced_a_4__g3",
+      "concept": "ccss_hsa_ced_a_4",
+      "text": {
+        "en": "The temperature in degrees Fahrenheit is $F = \\frac{9}{5}C + 32$. Find $C$ when $F = 86$.",
+        "de": "Die Temperatur in Grad Fahrenheit ist $F = \\frac{9}{5}C + 32$. Bestimme $C$, wenn $F = 86$ ist.",
+        "tr": "Fahrenheit cinsinden sıcaklık $F = \\frac{9}{5}C + 32$ dir. $F = 86$ olduğunda $C$ değerini bulun.",
+        "es": "La temperatura en grados Fahrenheit es $F = \\frac{9}{5}C + 32$. Halla $C$ cuando $F = 86$."
+      },
+      "answer": "30",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "fahrenheit",
+          "text": {
+            "en": "Fahrenheit",
+            "de": "Fahrenheit",
+            "tr": "Fahrenheit",
+            "es": "Fahrenheit"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_ced_a_4__g4",
+      "concept": "ccss_hsa_ced_a_4",
+      "text": {
+        "en": "The total cost of a taxi ride is $C = F + kd$, where $F$ is the starting fee in euros, $k$ is the price per kilometre and $d$ is the distance in kilometres. Find $k$ when $C = 17$, $F = 2$ and $d = 5$.",
+        "de": "Der Gesamtpreis einer Taxifahrt ist $C = F + kd$, wobei $F$ die Grundgebühr in Euro ist, $k$ der Preis pro Kilometer ist und $d$ die Entfernung in Kilometern ist. Bestimme $k$, wenn $C = 17$, $F = 2$ und $d = 5$ ist.",
+        "tr": "Bir taksi yolculuğunun toplam ücreti $C = F + kd$ dir. Burada $F$ euro cinsinden başlangıç ücreti, $k$ kilometre başına ücret ve $d$ kilometre cinsinden mesafedir. $C = 17$, $F = 2$ ve $d = 5$ olduğunda $k$ değerini bulun.",
+        "es": "El costo total de un viaje en taxi es $C = F + kd$, donde $F$ es la tarifa inicial en euros, $k$ es el precio por kilómetro y $d$ es la distancia en kilómetros. Halla $k$ cuando $C = 17$, $F = 2$ y $d = 5$."
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "fee",
+          "text": {
+            "en": "fee",
+            "de": "Grundgebühr",
+            "tr": "ücret",
+            "es": "tarifa"
+          }
+        },
+        {
+          "id": "kilometre",
+          "text": {
+            "en": "kilometre",
+            "de": "Kilometer",
+            "tr": "kilometre",
+            "es": "kilómetro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_ced_a_4__g5",
+      "concept": "ccss_hsa_ced_a_4",
+      "text": {
+        "en": "A rectangle has area $A = lw$. Its area is 48 square metres and its width is 6 metres. What is its length $l$ in metres?",
+        "de": "Ein Rechteck hat den Flächeninhalt $A = lw$. Sein Flächeninhalt beträgt 48 Quadratmeter und seine Breite beträgt 6 Meter. Wie lang ist seine Länge $l$ in Metern?",
+        "tr": "Bir dikdörtgenin alanı $A = lw$ dir. Alanı 48 metrekare ve genişliği 6 metredir. Uzunluğu $l$ kaç metredir?",
+        "es": "Un rectángulo tiene área $A = lw$. Su área es de 48 metros cuadrados y su ancho es de 6 metros. ¿Cuál es su largo $l$ en metros?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "area",
+          "text": {
+            "en": "area",
+            "de": "Flächeninhalt",
+            "tr": "alanı",
+            "es": "área"
+          }
+        },
+        {
+          "id": "width",
+          "text": {
+            "en": "width",
+            "de": "Breite",
+            "tr": "genişliği",
+            "es": "ancho"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_ced_a_4__g6",
+      "concept": "ccss_hsa_ced_a_4",
+      "text": {
+        "en": "The total cost of a taxi ride is $C = F + kd$, where $F$ is the starting fee in euros, $k$ is the price per kilometre and $d$ is the distance in kilometres. Find $k$ when $C = 30$, $F = 6$ and $d = 8$.",
+        "de": "Der Gesamtpreis einer Taxifahrt ist $C = F + kd$, wobei $F$ die Grundgebühr in Euro ist, $k$ der Preis pro Kilometer ist und $d$ die Entfernung in Kilometern ist. Bestimme $k$, wenn $C = 30$, $F = 6$ und $d = 8$ ist.",
+        "tr": "Bir taksi yolculuğunun toplam ücreti $C = F + kd$ dir. Burada $F$ euro cinsinden başlangıç ücreti, $k$ kilometre başına ücret ve $d$ kilometre cinsinden mesafedir. $C = 30$, $F = 6$ ve $d = 8$ olduğunda $k$ değerini bulun.",
+        "es": "El costo total de un viaje en taxi es $C = F + kd$, donde $F$ es la tarifa inicial en euros, $k$ es el precio por kilómetro y $d$ es la distancia en kilómetros. Halla $k$ cuando $C = 30$, $F = 6$ y $d = 8$."
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "fee",
+          "text": {
+            "en": "fee",
+            "de": "Grundgebühr",
+            "tr": "ücret",
+            "es": "tarifa"
+          }
+        },
+        {
+          "id": "kilometre",
+          "text": {
+            "en": "kilometre",
+            "de": "Kilometer",
+            "tr": "kilometre",
+            "es": "kilómetro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_ced_a_4__g7",
+      "concept": "ccss_hsa_ced_a_4",
+      "text": {
+        "en": "A rectangle has area $A = lw$. Its area is 35 square metres and its width is 5 metres. What is its length $l$ in metres?",
+        "de": "Ein Rechteck hat den Flächeninhalt $A = lw$. Sein Flächeninhalt beträgt 35 Quadratmeter und seine Breite beträgt 5 Meter. Wie lang ist seine Länge $l$ in Metern?",
+        "tr": "Bir dikdörtgenin alanı $A = lw$ dir. Alanı 35 metrekare ve genişliği 5 metredir. Uzunluğu $l$ kaç metredir?",
+        "es": "Un rectángulo tiene área $A = lw$. Su área es de 35 metros cuadrados y su ancho es de 5 metros. ¿Cuál es su largo $l$ en metros?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "area",
+          "text": {
+            "en": "area",
+            "de": "Flächeninhalt",
+            "tr": "alanı",
+            "es": "área"
+          }
+        },
+        {
+          "id": "width",
+          "text": {
+            "en": "width",
+            "de": "Breite",
+            "tr": "genişliği",
+            "es": "ancho"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_ced_a_4__g8",
+      "concept": "ccss_hsa_ced_a_4",
+      "text": {
+        "en": "The temperature in degrees Fahrenheit is $F = \\frac{9}{5}C + 32$. Find $C$ when $F = 68$.",
+        "de": "Die Temperatur in Grad Fahrenheit ist $F = \\frac{9}{5}C + 32$. Bestimme $C$, wenn $F = 68$ ist.",
+        "tr": "Fahrenheit cinsinden sıcaklık $F = \\frac{9}{5}C + 32$ dir. $F = 68$ olduğunda $C$ değerini bulun.",
+        "es": "La temperatura en grados Fahrenheit es $F = \\frac{9}{5}C + 32$. Halla $C$ cuando $F = 68$."
+      },
+      "answer": "20",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "fahrenheit",
+          "text": {
+            "en": "Fahrenheit",
+            "de": "Fahrenheit",
+            "tr": "Fahrenheit",
+            "es": "Fahrenheit"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

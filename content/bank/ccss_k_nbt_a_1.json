@@ -1,0 +1,237 @@
+{
+  "concept": "ccss_k_nbt_a_1",
+  "assessable": true,
+  "stats": {
+    "candidates": 13,
+    "rejected_by_code": 0,
+    "accepted_by_check": 13
+  },
+  "questions": [
+    {
+      "id": "ccss_k_nbt_a_1__g1",
+      "concept": "ccss_k_nbt_a_1",
+      "text": {
+        "en": "Write $18 = 10 + ?$. What number goes in the box?",
+        "de": "Schreibe $18 = 10 + ?$. Welche Zahl gehört in das Kästchen?",
+        "tr": "$18 = 10 + ?$ yazın. Kutuya hangi sayı gelir?",
+        "es": "Escribe $18 = 10 + ?$. ¿Qué número va en la casilla?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_nbt_a_1__g2",
+      "concept": "ccss_k_nbt_a_1",
+      "text": {
+        "en": "Ten eggs are in a carton. Another 4 eggs are next to it. What is the total number of eggs?",
+        "de": "Zehn Eier sind in einem Karton. Daneben liegen noch 4 Eier. Wie viele Eier sind es insgesamt?",
+        "tr": "Bir kartonda on yumurta var. Yanında 4 yumurta daha var. Toplam kaç yumurta vardır?",
+        "es": "Diez huevos están en un cartón. Otros 4 huevos están al lado. ¿Cuál es el total de huevos?"
+      },
+      "answer": "14",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "carton",
+          "text": {
+            "en": "carton",
+            "de": "Karton",
+            "tr": "karton",
+            "es": "cartón"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_nbt_a_1__g3",
+      "concept": "ccss_k_nbt_a_1",
+      "text": {
+        "en": "A box holds 10 pencils. There are 5 more pencils outside the box. How many pencils are there in total?",
+        "de": "In einer Schachtel sind 10 Stifte. Außerhalb der Schachtel liegen 5 weitere Stifte. Wie viele Stifte sind es insgesamt?",
+        "tr": "Bir kutuda 10 kalem var. Kutunun dışında 5 kalem daha var. Toplam kaç kalem vardır?",
+        "es": "Una caja tiene 10 lápices. Hay 5 lápices más fuera de la caja. ¿Cuántos lápices hay en total?"
+      },
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "pencil",
+          "text": {
+            "en": "pencils",
+            "de": "Stifte",
+            "tr": "kalem",
+            "es": "lápices"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_nbt_a_1__g4",
+      "concept": "ccss_k_nbt_a_1",
+      "text": {
+        "en": "Ten stickers are in one pack. You have 5 loose stickers too. How many stickers do you have altogether?",
+        "de": "Zehn Sticker sind in einer Packung. Du hast außerdem 5 lose Sticker. Wie viele Sticker hast du insgesamt?",
+        "tr": "Bir pakette on çıkartma var. Ayrıca 5 tane serbest çıkartman da var. Toplam kaç çıkartman var?",
+        "es": "Diez stickers están en un paquete. Tú también tienes 5 stickers sueltos. ¿Cuántos stickers tienes en total?"
+      },
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "loose",
+          "text": {
+            "en": "loose",
+            "de": "lose",
+            "tr": "serbest",
+            "es": "sueltos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_nbt_a_1__g5",
+      "concept": "ccss_k_nbt_a_1",
+      "text": {
+        "en": "Ten eggs are in a carton. Another 7 eggs are next to it. What is the total number of eggs?",
+        "de": "Zehn Eier sind in einem Karton. Daneben liegen noch 7 Eier. Wie viele Eier sind es insgesamt?",
+        "tr": "Bir kartonda on yumurta var. Yanında 7 yumurta daha var. Toplam kaç yumurta vardır?",
+        "es": "Diez huevos están en un cartón. Otros 7 huevos están al lado. ¿Cuál es el total de huevos?"
+      },
+      "answer": "17",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "carton",
+          "text": {
+            "en": "carton",
+            "de": "Karton",
+            "tr": "karton",
+            "es": "cartón"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_nbt_a_1__g6",
+      "concept": "ccss_k_nbt_a_1",
+      "text": {
+        "en": "A box holds 10 pencils. There are 8 more pencils outside the box. How many pencils are there in total?",
+        "de": "In einer Schachtel sind 10 Stifte. Außerhalb der Schachtel liegen 8 weitere Stifte. Wie viele Stifte sind es insgesamt?",
+        "tr": "Bir kutuda 10 kalem var. Kutunun dışında 8 kalem daha var. Toplam kaç kalem vardır?",
+        "es": "Una caja tiene 10 lápices. Hay 8 lápices más fuera de la caja. ¿Cuántos lápices hay en total?"
+      },
+      "answer": "18",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "pencil",
+          "text": {
+            "en": "pencils",
+            "de": "Stifte",
+            "tr": "kalem",
+            "es": "lápices"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_nbt_a_1__g7",
+      "concept": "ccss_k_nbt_a_1",
+      "text": {
+        "en": "A number is made of 10 ones and 6 more ones. What is the number?",
+        "de": "Eine Zahl besteht aus 10 Einern und 6 weiteren Einern. Welche Zahl ist es?",
+        "tr": "Bir sayı 10 tane birlik ve 6 tane daha birlikten oluşuyor. Sayı kaçtır?",
+        "es": "Un número está formado por 10 unos y 6 unos más. ¿Cuál es el número?"
+      },
+      "answer": "16",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_nbt_a_1__g8",
+      "concept": "ccss_k_nbt_a_1",
+      "text": {
+        "en": "A number is made of 10 ones and 2 more ones. What is the number?",
+        "de": "Eine Zahl besteht aus 10 Einern und 2 weiteren Einern. Welche Zahl ist es?",
+        "tr": "Bir sayı 10 tane birlik ve 2 tane daha birlikten oluşuyor. Sayı kaçtır?",
+        "es": "Un número está formado por 10 unos y 2 unos más. ¿Cuál es el número?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

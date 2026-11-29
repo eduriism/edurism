@@ -1,0 +1,195 @@
+{
+  "concept": "ccss_4_md_c_7",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 14
+  },
+  "questions": [
+    {
+      "id": "ccss_4_md_c_7__g2",
+      "concept": "ccss_4_md_c_7",
+      "text": {
+        "en": "A full turn is 360 degrees. Three angles at a point have sizes 90, 100 and 45 degrees. What is the size of the fourth angle in degrees?",
+        "de": "Ein voller Kreis hat 360 Grad. Drei Winkel an einem Punkt haben die Größen 90, 100 und 45 Grad. Wie groß ist der vierte Winkel in Grad?",
+        "tr": "Tam bir dönüş 360 derecedir. Bir noktada oluşan üç açının ölçüleri 90, 100 ve 45 derecedir. Dördüncü açının ölçüsü kaç derecedir?",
+        "es": "Una vuelta completa mide 360 grados. Tres ángulos alrededor de un punto miden 90, 100 y 45 grados. ¿Cuánto mide el cuarto ángulo en grados?"
+      },
+      "answer": "125",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_md_c_7__g3",
+      "concept": "ccss_4_md_c_7",
+      "text": {
+        "en": "A corner is made from two joined angles. The whole corner is 130 degrees and one part is 55 degrees. Find the other part in degrees.",
+        "de": "Ein Winkel wird aus zwei aneinanderliegenden Winkeln gebildet. Der ganze Winkel beträgt 130 Grad und ein Teil ist 55 Grad. Berechne den anderen Teil in Grad.",
+        "tr": "Bir köşe, birleştirilmiş iki açıdan oluşur. Tüm köşe 130 derecedir ve parçalardan biri 55 derecedir. Diğer parçayı derece cinsinden bulun.",
+        "es": "Una esquina se forma con dos ángulos unidos. Toda la esquina mide 130 grados y una parte mide 55 grados. Halla la otra parte en grados."
+      },
+      "answer": "75",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "corner",
+          "text": {
+            "en": "corner",
+            "de": "Winkel",
+            "tr": "köşe",
+            "es": "esquina"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_md_c_7__g4",
+      "concept": "ccss_4_md_c_7",
+      "text": {
+        "en": "Two angles together make a straight line. One angle is 125 degrees. What is the size of the other angle in degrees?",
+        "de": "Zwei Winkel ergeben zusammen eine gerade Linie. Ein Winkel ist 125 Grad. Wie groß ist der andere Winkel in Grad?",
+        "tr": "İki açı birlikte düz bir çizgi oluşturur. Açılardan biri 125 derecedir. Diğer açının ölçüsü kaç derecedir?",
+        "es": "Dos ángulos juntos forman una línea recta. Un ángulo mide 125 grados. ¿Cuánto mide el otro ángulo en grados?"
+      },
+      "answer": "55",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "straight_line",
+          "text": {
+            "en": "straight line",
+            "de": "gerade Linie",
+            "tr": "düz çizgi",
+            "es": "línea recta"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_md_c_7__g5",
+      "concept": "ccss_4_md_c_7",
+      "text": {
+        "en": "A large angle of 95 degrees is split into two smaller angles. One smaller angle is 60 degrees. What is the size of the other smaller angle in degrees?",
+        "de": "Ein großer Winkel von 95 Grad wird in zwei kleinere Winkel geteilt. Ein kleinerer Winkel ist 60 Grad. Wie groß ist der andere kleinere Winkel in Grad?",
+        "tr": "95 derecelik büyük bir açı, iki küçük açıya ayrılmıştır. Küçük açılardan biri 60 derecedir. Diğer küçük açının ölçüsü kaç derecedir?",
+        "es": "Un ángulo grande de 95 grados se divide en dos ángulos más pequeños. Uno de los ángulos pequeños mide 60 grados. ¿Cuánto mide el otro ángulo pequeño en grados?"
+      },
+      "answer": "35",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_md_c_7__g6",
+      "concept": "ccss_4_md_c_7",
+      "text": {
+        "en": "A full turn is 360 degrees. Three angles at a point have sizes 150, 60 and 33 degrees. What is the size of the fourth angle in degrees?",
+        "de": "Ein voller Kreis hat 360 Grad. Drei Winkel an einem Punkt haben die Größen 150, 60 und 33 Grad. Wie groß ist der vierte Winkel in Grad?",
+        "tr": "Tam bir dönüş 360 derecedir. Bir noktada oluşan üç açının ölçüleri 150, 60 ve 33 derecedir. Dördüncü açının ölçüsü kaç derecedir?",
+        "es": "Una vuelta completa mide 360 grados. Tres ángulos alrededor de un punto miden 150, 60 y 33 grados. ¿Cuánto mide el cuarto ángulo en grados?"
+      },
+      "answer": "117",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_md_c_7__g7",
+      "concept": "ccss_4_md_c_7",
+      "text": {
+        "en": "A large angle of 110 degrees is split into two smaller angles. One smaller angle is 45 degrees. What is the size of the other smaller angle in degrees?",
+        "de": "Ein großer Winkel von 110 Grad wird in zwei kleinere Winkel geteilt. Ein kleinerer Winkel ist 45 Grad. Wie groß ist der andere kleinere Winkel in Grad?",
+        "tr": "110 derecelik büyük bir açı, iki küçük açıya ayrılmıştır. Küçük açılardan biri 45 derecedir. Diğer küçük açının ölçüsü kaç derecedir?",
+        "es": "Un ángulo grande de 110 grados se divide en dos ángulos más pequeños. Uno de los ángulos pequeños mide 45 grados. ¿Cuánto mide el otro ángulo pequeño en grados?"
+      },
+      "answer": "65",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_md_c_7__g8",
+      "concept": "ccss_4_md_c_7",
+      "text": {
+        "en": "Two angles together make a straight line. One angle is 70 degrees. What is the size of the other angle in degrees?",
+        "de": "Zwei Winkel ergeben zusammen eine gerade Linie. Ein Winkel ist 70 Grad. Wie groß ist der andere Winkel in Grad?",
+        "tr": "İki açı birlikte düz bir çizgi oluşturur. Açılardan biri 70 derecedir. Diğer açının ölçüsü kaç derecedir?",
+        "es": "Dos ángulos juntos forman una línea recta. Un ángulo mide 70 grados. ¿Cuánto mide el otro ángulo en grados?"
+      },
+      "answer": "110",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "straight_line",
+          "text": {
+            "en": "straight line",
+            "de": "gerade Linie",
+            "tr": "düz çizgi",
+            "es": "línea recta"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

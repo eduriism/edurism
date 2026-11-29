@@ -1,0 +1,257 @@
+{
+  "concept": "ccss_6_ns_c_5",
+  "assessable": true,
+  "stats": {
+    "candidates": 6,
+    "rejected_by_code": 9,
+    "accepted_by_check": 6
+  },
+  "questions": [
+    {
+      "id": "ccss_6_ns_c_5__g1",
+      "concept": "ccss_6_ns_c_5",
+      "text": {
+        "en": "Sara's bank account has a balance of 20 euros. She writes a cheque for 35 euros, which makes the balance negative. What is the new balance in euros?",
+        "de": "Saras Bankkonto hat einen Kontostand von 20 Euro. Sie schreibt einen Scheck über 35 Euro aus, wodurch der Kontostand negativ wird. Wie hoch ist der neue Kontostand in Euro?",
+        "tr": "Sara'nın banka hesabının bakiyesi 20 euro. O, 35 euroluk bir çek yazıyor ve bu bakiyeyi eksiye düşürüyor. Yeni bakiye kaç euro?",
+        "es": "La cuenta bancaria de Sara tiene un saldo de 20 euros. Ella escribe un cheque por 35 euros, lo que hace que el saldo sea negativo. ¿Cuál es el nuevo saldo en euros?"
+      },
+      "answer": "-15",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "balance",
+          "text": {
+            "en": "balance",
+            "de": "Kontostand",
+            "tr": "bakiye",
+            "es": "saldo"
+          }
+        },
+        {
+          "id": "cheque",
+          "text": {
+            "en": "cheque",
+            "de": "Scheck",
+            "tr": "çek",
+            "es": "cheque"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_5__g2",
+      "concept": "ccss_6_ns_c_5",
+      "text": {
+        "en": "The temperature at noon was 7 degrees Celsius. By midnight it had dropped by 11 degrees. What was the temperature at midnight, in degrees Celsius?",
+        "de": "Die Temperatur war mittags 7 Grad Celsius. Bis Mitternacht war sie um 11 Grad gesunken. Wie hoch war die Temperatur um Mitternacht in Grad Celsius?",
+        "tr": "Öğlen saatindeki sıcaklık 7 santigrat dereceydi. Gece yarısına kadar 11 derece düştü. Gece yarısındaki sıcaklık kaç santigrat derece idi?",
+        "es": "La temperatura al mediodía era de 7 grados Celsius. A medianoche había bajado 11 grados. ¿Cuál era la temperatura a medianoche, en grados Celsius?"
+      },
+      "answer": "-4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "celsius",
+          "text": {
+            "en": "Celsius",
+            "de": "Celsius",
+            "tr": "santigrat",
+            "es": "Celsius"
+          }
+        },
+        {
+          "id": "midnight",
+          "text": {
+            "en": "midnight",
+            "de": "Mitternacht",
+            "tr": "gece yarısı",
+            "es": "medianoche"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_5__g3",
+      "concept": "ccss_6_ns_c_5",
+      "text": {
+        "en": "Sara's bank account has a balance of 10 euros. She writes a cheque for 42 euros, which makes the balance negative. What is the new balance in euros?",
+        "de": "Saras Bankkonto hat einen Kontostand von 10 Euro. Sie schreibt einen Scheck über 42 Euro aus, wodurch der Kontostand negativ wird. Wie hoch ist der neue Kontostand in Euro?",
+        "tr": "Sara'nın banka hesabının bakiyesi 10 euro. O, 42 euroluk bir çek yazıyor ve bu bakiyeyi eksiye düşürüyor. Yeni bakiye kaç euro?",
+        "es": "La cuenta bancaria de Sara tiene un saldo de 10 euros. Ella escribe un cheque por 42 euros, lo que hace que el saldo sea negativo. ¿Cuál es el nuevo saldo en euros?"
+      },
+      "answer": "-32",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "balance",
+          "text": {
+            "en": "balance",
+            "de": "Kontostand",
+            "tr": "bakiye",
+            "es": "saldo"
+          }
+        },
+        {
+          "id": "cheque",
+          "text": {
+            "en": "cheque",
+            "de": "Scheck",
+            "tr": "çek",
+            "es": "cheque"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_5__g4",
+      "concept": "ccss_6_ns_c_5",
+      "text": {
+        "en": "Sara's bank account has a balance of 50 euros. She writes a cheque for 80 euros, which makes the balance negative. What is the new balance in euros?",
+        "de": "Saras Bankkonto hat einen Kontostand von 50 Euro. Sie schreibt einen Scheck über 80 Euro aus, wodurch der Kontostand negativ wird. Wie hoch ist der neue Kontostand in Euro?",
+        "tr": "Sara'nın banka hesabının bakiyesi 50 euro. O, 80 euroluk bir çek yazıyor ve bu bakiyeyi eksiye düşürüyor. Yeni bakiye kaç euro?",
+        "es": "La cuenta bancaria de Sara tiene un saldo de 50 euros. Ella escribe un cheque por 80 euros, lo que hace que el saldo sea negativo. ¿Cuál es el nuevo saldo en euros?"
+      },
+      "answer": "-30",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "balance",
+          "text": {
+            "en": "balance",
+            "de": "Kontostand",
+            "tr": "bakiye",
+            "es": "saldo"
+          }
+        },
+        {
+          "id": "cheque",
+          "text": {
+            "en": "cheque",
+            "de": "Scheck",
+            "tr": "çek",
+            "es": "cheque"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_5__g5",
+      "concept": "ccss_6_ns_c_5",
+      "text": {
+        "en": "The temperature at noon was 4 degrees Celsius. By midnight it had dropped by 9 degrees. What was the temperature at midnight, in degrees Celsius?",
+        "de": "Die Temperatur war mittags 4 Grad Celsius. Bis Mitternacht war sie um 9 Grad gesunken. Wie hoch war die Temperatur um Mitternacht in Grad Celsius?",
+        "tr": "Öğlen saatindeki sıcaklık 4 santigrat dereceydi. Gece yarısına kadar 9 derece düştü. Gece yarısındaki sıcaklık kaç santigrat derece idi?",
+        "es": "La temperatura al mediodía era de 4 grados Celsius. A medianoche había bajado 9 grados. ¿Cuál era la temperatura a medianoche, en grados Celsius?"
+      },
+      "answer": "-5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "celsius",
+          "text": {
+            "en": "Celsius",
+            "de": "Celsius",
+            "tr": "santigrat",
+            "es": "Celsius"
+          }
+        },
+        {
+          "id": "midnight",
+          "text": {
+            "en": "midnight",
+            "de": "Mitternacht",
+            "tr": "gece yarısı",
+            "es": "medianoche"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_5__g6",
+      "concept": "ccss_6_ns_c_5",
+      "text": {
+        "en": "The temperature at noon was 2 degrees Celsius. By midnight it had dropped by 6 degrees. What was the temperature at midnight, in degrees Celsius?",
+        "de": "Die Temperatur war mittags 2 Grad Celsius. Bis Mitternacht war sie um 6 Grad gesunken. Wie hoch war die Temperatur um Mitternacht in Grad Celsius?",
+        "tr": "Öğlen saatindeki sıcaklık 2 santigrat dereceydi. Gece yarısına kadar 6 derece düştü. Gece yarısındaki sıcaklık kaç santigrat derece idi?",
+        "es": "La temperatura al mediodía era de 2 grados Celsius. A medianoche había bajado 6 grados. ¿Cuál era la temperatura a medianoche, en grados Celsius?"
+      },
+      "answer": "-4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "celsius",
+          "text": {
+            "en": "Celsius",
+            "de": "Celsius",
+            "tr": "santigrat",
+            "es": "Celsius"
+          }
+        },
+        {
+          "id": "midnight",
+          "text": {
+            "en": "midnight",
+            "de": "Mitternacht",
+            "tr": "gece yarısı",
+            "es": "medianoche"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

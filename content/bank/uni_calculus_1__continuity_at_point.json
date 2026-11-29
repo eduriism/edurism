@@ -1,0 +1,205 @@
+{
+  "concept": "uni_calculus_1__continuity_at_point",
+  "assessable": true,
+  "stats": {
+    "candidates": 21,
+    "rejected_by_code": 9,
+    "accepted_by_check": 14
+  },
+  "questions": [
+    {
+      "id": "uni_calculus_1__continuity_at_point__g2",
+      "concept": "uni_calculus_1__continuity_at_point",
+      "text": {
+        "en": "Let $h(x) = \\frac{x^2 - 3^2}{x - 3}$ for $x \\neq 3$ and $h(3) = 1$. Find the value of $h(3)$ minus the limit of $h(x)$ as $x$ approaches $3$.",
+        "de": "Es sei $h(x) = \\frac{x^2 - 3^2}{x - 3}$ für $x \\neq 3$ und $h(3) = 1$. Berechne den Wert von $h(3)$ minus dem Grenzwert von $h(x)$ für $x$ gegen $3$.",
+        "tr": "$h(x) = \\frac{x^2 - 3^2}{x - 3}$ ise $x \\neq 3$ için ve $h(3) = 1$. $h(3)$ eksi $x$, $3$'e yaklaşırken $h(x)$ fonksiyonunun limitinin değerini bulunuz.",
+        "es": "Sea $h(x) = \\frac{x^2 - 3^2}{x - 3}$ para $x \\neq 3$ y $h(3) = 1$. Halla el valor de $h(3)$ menos el límite de $h(x)$ cuando $x$ se aproxima a $3$."
+      },
+      "answer": "-5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "approaches",
+          "text": {
+            "en": "approaches",
+            "de": "gegen",
+            "tr": "yaklaşırken",
+            "es": "se aproxima"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__continuity_at_point__g3",
+      "concept": "uni_calculus_1__continuity_at_point",
+      "text": {
+        "en": "Let $g(x) = \\frac{x^2 - 1^2}{x - 1}$ for $x \\neq 1$. What is the limit of $g(x)$ as $x$ approaches $1$?",
+        "de": "Es sei $g(x) = \\frac{x^2 - 1^2}{x - 1}$ für $x \\neq 1$. Was ist der Grenzwert von $g(x)$ für $x$ gegen $1$?",
+        "tr": "$g(x) = \\frac{x^2 - 1^2}{x - 1}$ ise $x \\neq 1$ için. $x$, $1$'e yaklaşırken $g(x)$ fonksiyonunun limiti nedir?",
+        "es": "Sea $g(x) = \\frac{x^2 - 1^2}{x - 1}$ para $x \\neq 1$. ¿Cuál es el límite de $g(x)$ cuando $x$ se aproxima a $1$?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "approaches",
+          "text": {
+            "en": "approaches",
+            "de": "gegen",
+            "tr": "yaklaşırken",
+            "es": "se aproxima"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__continuity_at_point__g4",
+      "concept": "uni_calculus_1__continuity_at_point",
+      "text": {
+        "en": "Let $p(x) = |x - 10|$ for all $x$. Find the value of $p(10)$ plus $p(10 + 2)$.",
+        "de": "Es sei $p(x) = |x - 10|$ für alle $x$. Berechne den Wert von $p(10)$ plus $p(10 + 2)$.",
+        "tr": "Tüm $x$ değerleri için $p(x) = |x - 10|$ olsun. $p(10)$ ile $p(10 + 2)$ toplamının değerini bulunuz.",
+        "es": "Sea $p(x) = |x - 10|$ para todo $x$. Halla el valor de $p(10)$ más $p(10 + 2)$."
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__continuity_at_point__g5",
+      "concept": "uni_calculus_1__continuity_at_point",
+      "text": {
+        "en": "A tap fills a tank. The total water after $t$ minutes is $W(t) = 2t$ for $t < 5$ and $W(t) = 2t + 3$ for $t \\geq 5$. What is the jump in $W$ at $t = 5$?",
+        "de": "Ein Wasserhahn füllt einen Tank. Die gesamte Wassermenge nach $t$ Minuten ist $W(t) = 2t$ für $t < 5$ und $W(t) = 2t + 3$ für $t \\geq 5$. Wie groß ist der Sprung von $W$ bei $t = 5$?",
+        "tr": "Bir musluk bir depoyu doldurmaktadır. $t$ dakika sonra toplam su miktarı $W(t) = 2t$ ise $t < 5$ için ve $W(t) = 2t + 3$ ise $t \\geq 5$ için. $t = 5$ anında $W$ fonksiyonundaki sıçrama nedir?",
+        "es": "Un grifo llena un depósito. El agua total después de $t$ minutos es $W(t) = 2t$ para $t < 5$ y $W(t) = 2t + 3$ para $t \\geq 5$. ¿Cuál es el salto de $W$ en $t = 5$?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "jump",
+          "text": {
+            "en": "jump",
+            "de": "Sprung",
+            "tr": "sıçrama",
+            "es": "salto"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__continuity_at_point__g6",
+      "concept": "uni_calculus_1__continuity_at_point",
+      "text": {
+        "en": "Let $r(x) = \\frac{1}{(x - 1)^2}$ for $x \\neq 1$. Find the value of $r$ at $x = 1 + 0.5$.",
+        "de": "Es sei $r(x) = \\frac{1}{(x - 1)^2}$ für $x \\neq 1$. Berechne den Wert von $r$ bei $x = 1 + 0.5$.",
+        "tr": "$x \\neq 1$ için $r(x) = \\frac{1}{(x - 1)^2}$ olsun. $x = 1 + 0.5$ için $r$ değerini bulunuz.",
+        "es": "Sea $r(x) = \\frac{1}{(x - 1)^2}$ para $x \\neq 1$. Halla el valor de $r$ en $x = 1 + 0.5$."
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__continuity_at_point__g7",
+      "concept": "uni_calculus_1__continuity_at_point",
+      "text": {
+        "en": "Let $p(x) = |x - 4|$ for all $x$. Find the value of $p(4)$ plus $p(4 + 2)$.",
+        "de": "Es sei $p(x) = |x - 4|$ für alle $x$. Berechne den Wert von $p(4)$ plus $p(4 + 2)$.",
+        "tr": "Tüm $x$ değerleri için $p(x) = |x - 4|$ olsun. $p(4)$ ile $p(4 + 2)$ toplamının değerini bulunuz.",
+        "es": "Sea $p(x) = |x - 4|$ para todo $x$. Halla el valor de $p(4)$ más $p(4 + 2)$."
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__continuity_at_point__g8",
+      "concept": "uni_calculus_1__continuity_at_point",
+      "text": {
+        "en": "Let $g(x) = \\frac{x^2 - 5^2}{x - 5}$ for $x \\neq 5$. What is the limit of $g(x)$ as $x$ approaches $5$?",
+        "de": "Es sei $g(x) = \\frac{x^2 - 5^2}{x - 5}$ für $x \\neq 5$. Was ist der Grenzwert von $g(x)$ für $x$ gegen $5$?",
+        "tr": "$x \\neq 5$ için $g(x) = \\frac{x^2 - 5^2}{x - 5}$ olsun. $x$, $5$'e yaklaşırken $g(x)$ fonksiyonunun limiti nedir?",
+        "es": "Sea $g(x) = \\frac{x^2 - 5^2}{x - 5}$ para $x \\neq 5$. ¿Cuál es el límite de $g(x)$ cuando $x$ se aproxima a $5$?"
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "approaches",
+          "text": {
+            "en": "approaches",
+            "de": "gegen",
+            "tr": "yaklaşırken",
+            "es": "se aproxima"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

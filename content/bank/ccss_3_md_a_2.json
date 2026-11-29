@@ -1,0 +1,267 @@
+{
+  "concept": "ccss_3_md_a_2",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_3_md_a_2__g1",
+      "concept": "ccss_3_md_a_2",
+      "text": {
+        "en": "A box of tea has a mass of 250 g. How many grams do 4 identical boxes have altogether?",
+        "de": "Eine Packung Tee hat eine Masse von 250 g. Wie viele Gramm haben 4 gleiche Packungen zusammen?",
+        "tr": "Bir kutu çayın kütlesi 250 g'dır. Aynı 4 kutunun toplam kaç gramdır?",
+        "es": "Una caja de té tiene una masa de 250 g. ¿Cuántos gramos tienen 4 cajas idénticas en total?"
+      },
+      "answer": "1000",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "identical",
+          "text": {
+            "en": "identical",
+            "de": "gleiche",
+            "tr": "aynı",
+            "es": "idénticas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_md_a_2__g2",
+      "concept": "ccss_3_md_a_2",
+      "text": {
+        "en": "A large bottle holds 2 litres of water. It is shared equally into 5 cups. How many litres of water go into each cup?",
+        "de": "Eine große Flasche enthält 2 Liter Wasser. Es wird gleichmäßig auf 5 Tassen verteilt. Wie viele Liter Wasser kommen in jede Tasse?",
+        "tr": "Büyük bir şişede 2 litre su vardır. Bu su 5 bardağa eşit olarak paylaştırılıyor. Her bardağa kaç litre su düşer?",
+        "es": "Una botella grande contiene 2 litros de agua. Se reparte equitativamente en 5 tazas. ¿Cuántos litros de agua van en cada taza?"
+      },
+      "answer": "0.4",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "shared_equally",
+          "text": {
+            "en": "shared equally",
+            "de": "gleichmäßig",
+            "tr": "eşit olarak paylaştırılıyor",
+            "es": "reparte equitativamente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_md_a_2__g3",
+      "concept": "ccss_3_md_a_2",
+      "text": {
+        "en": "A jug holds 3 litres of juice. Sam pours out 1.25 litres. How many litres of juice are left in the jug?",
+        "de": "Ein Krug enthält 3 Liter Saft. Sam gießt 1,25 Liter aus. Wie viele Liter Saft sind noch im Krug?",
+        "tr": "Bir sürahide 3 litre meyve suyu vardır. Sam 1,25 litre döküyor. Sürahide kaç litre meyve suyu kalır?",
+        "es": "Una jarra contiene 3 litros de zumo. Sam vierte 1,25 litros. ¿Cuántos litros de zumo quedan en la jarra?"
+      },
+      "answer": "1.75",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "litres",
+          "text": {
+            "en": "litres",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_md_a_2__g4",
+      "concept": "ccss_3_md_a_2",
+      "text": {
+        "en": "A bag of flour has a mass of 2 kg. Another bag has a mass of 3 kg. What is the total mass of both bags in kilograms?",
+        "de": "Eine Tüte Mehl hat eine Masse von 2 kg. Eine andere Tüte hat eine Masse von 3 kg. Wie groß ist die Gesamtmasse beider Tüten in Kilogramm?",
+        "tr": "Bir torba unun kütlesi 2 kg'dır. Başka bir torbanın kütlesi 3 kg'dır. İki torbanın toplam kütlesi kilogram cinsinden kaçtır?",
+        "es": "Una bolsa de harina tiene una masa de 2 kg. Otra bolsa tiene una masa de 3 kg. ¿Cuál es la masa total de las dos bolsas en kilogramos?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "mass",
+          "text": {
+            "en": "mass",
+            "de": "Masse",
+            "tr": "kütle",
+            "es": "masa"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_md_a_2__g5",
+      "concept": "ccss_3_md_a_2",
+      "text": {
+        "en": "A box of tea has a mass of 125 g. How many grams do 6 identical boxes have altogether?",
+        "de": "Eine Packung Tee hat eine Masse von 125 g. Wie viele Gramm haben 6 gleiche Packungen zusammen?",
+        "tr": "Bir kutu çayın kütlesi 125 g'dır. Aynı 6 kutunun toplam kaç gramdır?",
+        "es": "Una caja de té tiene una masa de 125 g. ¿Cuántos gramos tienen 6 cajas idénticas en total?"
+      },
+      "answer": "750",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "identical",
+          "text": {
+            "en": "identical",
+            "de": "gleiche",
+            "tr": "aynı",
+            "es": "idénticas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_md_a_2__g6",
+      "concept": "ccss_3_md_a_2",
+      "text": {
+        "en": "A large bottle holds 3 litres of water. It is shared equally into 4 cups. How many litres of water go into each cup?",
+        "de": "Eine große Flasche enthält 3 Liter Wasser. Es wird gleichmäßig auf 4 Tassen verteilt. Wie viele Liter Wasser kommen in jede Tasse?",
+        "tr": "Büyük bir şişede 3 litre su vardır. Bu su 4 bardağa eşit olarak paylaştırılıyor. Her bardağa kaç litre su düşer?",
+        "es": "Una botella grande contiene 3 litros de agua. Se reparte equitativamente en 4 tazas. ¿Cuántos litros de agua van en cada taza?"
+      },
+      "answer": "0.75",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "shared_equally",
+          "text": {
+            "en": "shared equally",
+            "de": "gleichmäßig",
+            "tr": "eşit olarak paylaştırılıyor",
+            "es": "reparte equitativamente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_md_a_2__g7",
+      "concept": "ccss_3_md_a_2",
+      "text": {
+        "en": "A bag of flour has a mass of 1.5 kg. Another bag has a mass of 2.5 kg. What is the total mass of both bags in kilograms?",
+        "de": "Eine Tüte Mehl hat eine Masse von 1,5 kg. Eine andere Tüte hat eine Masse von 2,5 kg. Wie groß ist die Gesamtmasse beider Tüten in Kilogramm?",
+        "tr": "Bir torba unun kütlesi 1,5 kg'dır. Başka bir torbanın kütlesi 2,5 kg'dır. İki torbanın toplam kütlesi kilogram cinsinden kaçtır?",
+        "es": "Una bolsa de harina tiene una masa de 1,5 kg. Otra bolsa tiene una masa de 2,5 kg. ¿Cuál es la masa total de las dos bolsas en kilogramos?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "mass",
+          "text": {
+            "en": "mass",
+            "de": "Masse",
+            "tr": "kütle",
+            "es": "masa"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_md_a_2__g8",
+      "concept": "ccss_3_md_a_2",
+      "text": {
+        "en": "A jug holds 5 litres of juice. Sam pours out 2 litres. How many litres of juice are left in the jug?",
+        "de": "Ein Krug enthält 5 Liter Saft. Sam gießt 2 Liter aus. Wie viele Liter Saft sind noch im Krug?",
+        "tr": "Bir sürahide 5 litre meyve suyu vardır. Sam 2 litre döküyor. Sürahide kaç litre meyve suyu kalır?",
+        "es": "Una jarra contiene 5 litros de zumo. Sam vierte 2 litros. ¿Cuántos litros de zumo quedan en la jarra?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "litres",
+          "text": {
+            "en": "litres",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

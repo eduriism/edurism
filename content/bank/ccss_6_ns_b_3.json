@@ -1,0 +1,237 @@
+{
+  "concept": "ccss_6_ns_b_3",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 3,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_6_ns_b_3__g1",
+      "concept": "ccss_6_ns_b_3",
+      "text": {
+        "en": "What is 47.25 divided by 2.25?",
+        "de": "Was ist 47,25 geteilt durch 2,25?",
+        "tr": "47,25 sayısını 2,25'e bölün. Sonuç nedir?",
+        "es": "¿Cuánto es 47,25 dividido entre 2,25?"
+      },
+      "answer": "21",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_b_3__g2",
+      "concept": "ccss_6_ns_b_3",
+      "text": {
+        "en": "Find the sum of 368.27 and 149.85.",
+        "de": "Berechne die Summe von 368,27 und 149,85.",
+        "tr": "368,27 ile 149,85 sayılarının toplamını bulun.",
+        "es": "Halla la suma de 368,27 y 149,85."
+      },
+      "answer": "518.12",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "sum",
+          "text": {
+            "en": "sum",
+            "de": "Summe",
+            "tr": "toplamını",
+            "es": "suma"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_b_3__g3",
+      "concept": "ccss_6_ns_b_3",
+      "text": {
+        "en": "A jug holds 12.5 litres of water. Ben pours out 4.76 litres. How many litres are left?",
+        "de": "Ein Krug enthält 12,5 Liter Wasser. Ben gießt 4,76 Liter aus. Wie viele Liter sind noch übrig?",
+        "tr": "Bir sürahi 12,5 litre su alabiliyor. Ben 4,76 litre su döküyor. Geriye kaç litre kalır?",
+        "es": "Una jarra contiene 12,5 litros de agua. Ben vierte 4,76 litros. ¿Cuántos litros quedan?"
+      },
+      "answer": "7.74",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "litre",
+          "text": {
+            "en": "litres",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_b_3__g4",
+      "concept": "ccss_6_ns_b_3",
+      "text": {
+        "en": "A shop sells rice for 2.75 euros per kilogram. What does 16 kilograms cost in euros?",
+        "de": "Ein Laden verkauft Reis für 2,75 Euro pro Kilogramm. Was kosten 16 Kilogramm in Euro?",
+        "tr": "Bir markette pirinç kilogramı 2,75 euroya satılıyor. 16 kilogram pirincin fiyatı kaç euro eder?",
+        "es": "Una tienda vende arroz a 2,75 euros por kilogramo. ¿Cuánto cuestan 16 kilogramos en euros?"
+      },
+      "answer": "44",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "kilogram",
+          "text": {
+            "en": "kilogram",
+            "de": "Kilogramm",
+            "tr": "kilogram",
+            "es": "kilogramo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_b_3__g5",
+      "concept": "ccss_6_ns_b_3",
+      "text": {
+        "en": "A shop sells rice for 3.45 euros per kilogram. What does 12 kilograms cost in euros?",
+        "de": "Ein Laden verkauft Reis für 3,45 Euro pro Kilogramm. Was kosten 12 Kilogramm in Euro?",
+        "tr": "Bir markette pirinç kilogramı 3,45 euroya satılıyor. 12 kilogram pirincin fiyatı kaç euro eder?",
+        "es": "Una tienda vende arroz a 3,45 euros por kilogramo. ¿Cuánto cuestan 12 kilogramos en euros?"
+      },
+      "answer": "41.4",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "kilogram",
+          "text": {
+            "en": "kilogram",
+            "de": "Kilogramm",
+            "tr": "kilogram",
+            "es": "kilogramo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_b_3__g6",
+      "concept": "ccss_6_ns_b_3",
+      "text": {
+        "en": "What is 86.4 divided by 2.4?",
+        "de": "Was ist 86,4 geteilt durch 2,4?",
+        "tr": "86,4 sayısını 2,4'e bölün. Sonuç nedir?",
+        "es": "¿Cuánto es 86,4 dividido entre 2,4?"
+      },
+      "answer": "36",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_b_3__g7",
+      "concept": "ccss_6_ns_b_3",
+      "text": {
+        "en": "A jug holds 7.36 litres of water. Ben pours out 2.85 litres. How many litres are left?",
+        "de": "Ein Krug enthält 7,36 Liter Wasser. Ben gießt 2,85 Liter aus. Wie viele Liter sind noch übrig?",
+        "tr": "Bir sürahi 7,36 litre su alabiliyor. Ben 2,85 litre su döküyor. Geriye kaç litre kalır?",
+        "es": "Una jarra contiene 7,36 litros de agua. Ben vierte 2,85 litros. ¿Cuántos litros quedan?"
+      },
+      "answer": "4.51",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "litre",
+          "text": {
+            "en": "litres",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_b_3__g8",
+      "concept": "ccss_6_ns_b_3",
+      "text": {
+        "en": "Work out 4.6 times 3.7.",
+        "de": "Berechne 4,6 mal 3,7.",
+        "tr": "4,6 ile 3,7 sayılarını çarpın.",
+        "es": "Calcula 4,6 por 3,7."
+      },
+      "answer": "17.02",
+      "answer_type": "decimal",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

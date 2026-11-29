@@ -1,0 +1,321 @@
+{
+  "concept": "ccss_hsg_gmd_a_3",
+  "assessable": true,
+  "stats": {
+    "candidates": 18,
+    "rejected_by_code": 12,
+    "accepted_by_check": 18
+  },
+  "questions": [
+    {
+      "id": "ccss_hsg_gmd_a_3__g1",
+      "concept": "ccss_hsg_gmd_a_3",
+      "text": {
+        "en": "A box is 4 cm long, 3 cm wide and 5 cm high. What is its volume in cubic centimetres?",
+        "de": "Eine Kiste ist 4 cm lang, 3 cm breit und 5 cm hoch. Wie groß ist ihr Volumen in Kubikzentimetern?",
+        "tr": "Bir kutunun uzunluğu 4 cm, genişliği 3 cm ve yüksekliği 5 cm'dir. Hacmi kaç santimetreküptür?",
+        "es": "Una caja mide 4 cm de largo, 3 cm de ancho y 5 cm de alto. ¿Cuál es su volumen en centímetros cúbicos?"
+      },
+      "answer": "60",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "volume",
+          "text": {
+            "en": "volume",
+            "de": "Volumen",
+            "tr": "hacmi",
+            "es": "volumen"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_gmd_a_3__g2",
+      "concept": "ccss_hsg_gmd_a_3",
+      "text": {
+        "en": "A square pyramid has a base of side 4 cm and height 9 cm. What is its volume in cubic centimetres?",
+        "de": "Eine quadratische Pyramide hat eine Grundfläche mit der Seitenlänge 4 cm und eine Höhe von 9 cm. Wie groß ist ihr Volumen in Kubikzentimetern?",
+        "tr": "Kare tabanlı bir piramidin taban kenarı 4 cm ve yüksekliği 9 cm'dir. Hacmi kaç santimetreküptür?",
+        "es": "Una pirámide cuadrada tiene una base de lado 4 cm y una altura de 9 cm. ¿Cuál es su volumen en centímetros cúbicos?"
+      },
+      "answer": "48",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "pyramid",
+          "text": {
+            "en": "pyramid",
+            "de": "Pyramide",
+            "tr": "piramidin",
+            "es": "pirámide"
+          }
+        },
+        {
+          "id": "base",
+          "text": {
+            "en": "base",
+            "de": "Grundfläche",
+            "tr": "taban",
+            "es": "base"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_gmd_a_3__g3",
+      "concept": "ccss_hsg_gmd_a_3",
+      "text": {
+        "en": "A box is 6 cm long, 2 cm wide and 7 cm high. What is its volume in cubic centimetres?",
+        "de": "Eine Kiste ist 6 cm lang, 2 cm breit und 7 cm hoch. Wie groß ist ihr Volumen in Kubikzentimetern?",
+        "tr": "Bir kutunun uzunluğu 6 cm, genişliği 2 cm ve yüksekliği 7 cm'dir. Hacmi kaç santimetreküptür?",
+        "es": "Una caja mide 6 cm de largo, 2 cm de ancho y 7 cm de alto. ¿Cuál es su volumen en centímetros cúbicos?"
+      },
+      "answer": "84",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "volume",
+          "text": {
+            "en": "volume",
+            "de": "Volumen",
+            "tr": "hacmi",
+            "es": "volumen"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_gmd_a_3__g4",
+      "concept": "ccss_hsg_gmd_a_3",
+      "text": {
+        "en": "A cylindrical tin has a radius of 2 cm and a height of 10 cm. Find its volume divided by $\\pi$, in cubic centimetres.",
+        "de": "Eine zylindrische Dose hat einen Radius von 2 cm und eine Höhe von 10 cm. Berechne ihr Volumen geteilt durch $\\pi$ in Kubikzentimetern.",
+        "tr": "Silindir şeklindeki bir teneke kutunun yarıçapı 2 cm ve yüksekliği 10 cm'dir. Hacmini $\\pi$ 'ye bölünmüş olarak bulun, santimetreküp cinsinden.",
+        "es": "Una lata cilíndrica tiene un radio de 2 cm y una altura de 10 cm. Calcula su volumen dividido entre $\\pi$, en centímetros cúbicos."
+      },
+      "answer": "40",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "cylinder",
+          "text": {
+            "en": "cylindrical",
+            "de": "zylindrische",
+            "tr": "Silindir",
+            "es": "cilíndrica"
+          }
+        },
+        {
+          "id": "radius",
+          "text": {
+            "en": "radius",
+            "de": "Radius",
+            "tr": "yarıçapı",
+            "es": "radio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_gmd_a_3__g5",
+      "concept": "ccss_hsg_gmd_a_3",
+      "text": {
+        "en": "A pyramid has a square base of side 6 cm and a height of 9 cm. What is its volume in cubic centimetres?",
+        "de": "Eine Pyramide hat eine quadratische Grundfläche mit der Seitenlänge 6 cm und eine Höhe von 9 cm. Wie groß ist ihr Volumen in Kubikzentimetern?",
+        "tr": "Bir piramidin kare tabanının kenarı 6 cm ve yüksekliği 9 cm'dir. Hacmi kaç santimetreküptür?",
+        "es": "Una pirámide tiene una base cuadrada de lado 6 cm y una altura de 9 cm. ¿Cuál es su volumen en centímetros cúbicos?"
+      },
+      "answer": "108",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "pyramid",
+          "text": {
+            "en": "pyramid",
+            "de": "Pyramide",
+            "tr": "piramidin",
+            "es": "pirámide"
+          }
+        },
+        {
+          "id": "height",
+          "text": {
+            "en": "height",
+            "de": "Höhe",
+            "tr": "yüksekliği",
+            "es": "altura"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_gmd_a_3__g6",
+      "concept": "ccss_hsg_gmd_a_3",
+      "text": {
+        "en": "A cone has a radius of 3 cm and a height of 4 cm. Find the volume of the cone divided by $\\pi$, in cubic centimetres.",
+        "de": "Ein Kegel hat einen Radius von 3 cm und eine Höhe von 4 cm. Berechne das Volumen des Kegels geteilt durch $\\pi$ in Kubikzentimetern.",
+        "tr": "Bir koninin yarıçapı 3 cm ve yüksekliği 4 cm'dir. Koninin hacmini $\\pi$ 'ye bölünmüş olarak bulun, santimetreküp cinsinden.",
+        "es": "Un cono tiene un radio de 3 cm y una altura de 4 cm. Calcula el volumen del cono dividido entre $\\pi$, en centímetros cúbicos."
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "radius",
+          "text": {
+            "en": "radius",
+            "de": "Radius",
+            "tr": "yarıçapı",
+            "es": "radio"
+          }
+        },
+        {
+          "id": "cone",
+          "text": {
+            "en": "cone",
+            "de": "Kegel",
+            "tr": "koninin",
+            "es": "cono"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_gmd_a_3__g7",
+      "concept": "ccss_hsg_gmd_a_3",
+      "text": {
+        "en": "A sphere has a radius of 3 cm. Find its volume divided by $\\pi$, in cubic centimetres.",
+        "de": "Eine Kugel hat einen Radius von 3 cm. Berechne ihr Volumen geteilt durch $\\pi$ in Kubikzentimetern.",
+        "tr": "Bir kürenin yarıçapı 3 cm'dir. Hacmini $\\pi$ 'ye bölünmüş olarak bulun, santimetreküp cinsinden.",
+        "es": "Una esfera tiene un radio de 3 cm. Calcula su volumen dividido entre $\\pi$, en centímetros cúbicos."
+      },
+      "answer": "36",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sphere",
+          "text": {
+            "en": "sphere",
+            "de": "Kugel",
+            "tr": "kürenin",
+            "es": "esfera"
+          }
+        },
+        {
+          "id": "radius",
+          "text": {
+            "en": "radius",
+            "de": "Radius",
+            "tr": "yarıçapı",
+            "es": "radio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_gmd_a_3__g8",
+      "concept": "ccss_hsg_gmd_a_3",
+      "text": {
+        "en": "A square pyramid has a base of side 6 cm and height 5 cm. What is its volume in cubic centimetres?",
+        "de": "Eine quadratische Pyramide hat eine Grundfläche mit der Seitenlänge 6 cm und eine Höhe von 5 cm. Wie groß ist ihr Volumen in Kubikzentimetern?",
+        "tr": "Kare tabanlı bir piramidin taban kenarı 6 cm ve yüksekliği 5 cm'dir. Hacmi kaç santimetreküptür?",
+        "es": "Una pirámide cuadrada tiene una base de lado 6 cm y una altura de 5 cm. ¿Cuál es su volumen en centímetros cúbicos?"
+      },
+      "answer": "60",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "pyramid",
+          "text": {
+            "en": "pyramid",
+            "de": "Pyramide",
+            "tr": "piramidin",
+            "es": "pirámide"
+          }
+        },
+        {
+          "id": "base",
+          "text": {
+            "en": "base",
+            "de": "Grundfläche",
+            "tr": "taban",
+            "es": "base"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

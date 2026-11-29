@@ -1,0 +1,179 @@
+{
+  "nf_equiv": {
+    "concept": "nf_equiv",
+    "questions": [
+      {
+        "id": "nf_equiv__g1",
+        "concept": "nf_equiv",
+        "answer": "4",
+        "answer_type": "integer",
+        "text": {
+          "en": "Write $\\frac{1}{2}$ with denominator 8. What is the numerator?",
+          "de": "Schreibe $\\frac{1}{2}$ mit dem Nenner 8. Wie lautet der Zähler?"
+        },
+        "key_terms": [],
+        "translation_status": {
+          "en": "human",
+          "de": "machine"
+        },
+        "source_id": "edurism",
+        "origin": "generated",
+        "review": "auto"
+      },
+      {
+        "id": "nf_equiv__g2",
+        "concept": "nf_equiv",
+        "answer": "6",
+        "answer_type": "integer",
+        "text": {
+          "en": "Write $\\frac{2}{3}$ with denominator 9. What is the numerator?",
+          "de": "Schreibe $\\frac{2}{3}$ mit dem Nenner 9. Wie lautet der Zähler?"
+        },
+        "key_terms": [],
+        "translation_status": {
+          "en": "human",
+          "de": "machine"
+        },
+        "source_id": "edurism",
+        "origin": "generated",
+        "review": "auto"
+      },
+      {
+        "id": "nf_equiv__g3",
+        "concept": "nf_equiv",
+        "answer": "9",
+        "answer_type": "integer",
+        "text": {
+          "en": "Write $\\frac{3}{4}$ with denominator 12. What is the numerator?",
+          "de": "Schreibe $\\frac{3}{4}$ mit dem Nenner 12. Wie lautet der Zähler?"
+        },
+        "key_terms": [],
+        "translation_status": {
+          "en": "human",
+          "de": "machine"
+        },
+        "source_id": "edurism",
+        "origin": "generated",
+        "review": "auto"
+      }
+    ]
+  },
+  "nf_common": {
+    "concept": "nf_common",
+    "questions": [
+      {
+        "id": "nf_common__g1",
+        "concept": "nf_common",
+        "answer": "12",
+        "answer_type": "integer",
+        "text": {
+          "en": "What is the smallest common denominator of $\\frac{1}{4}$ and $\\frac{1}{6}$?",
+          "de": "Was ist der kleinste gemeinsame Nenner von $\\frac{1}{4}$ und $\\frac{1}{6}$?"
+        },
+        "key_terms": [],
+        "translation_status": {
+          "en": "human",
+          "de": "machine"
+        },
+        "source_id": "edurism",
+        "origin": "generated",
+        "review": "auto"
+      },
+      {
+        "id": "nf_common__g2",
+        "concept": "nf_common",
+        "answer": "15",
+        "answer_type": "integer",
+        "text": {
+          "en": "What is the smallest common denominator of $\\frac{1}{3}$ and $\\frac{1}{5}$?",
+          "de": "Was ist der kleinste gemeinsame Nenner von $\\frac{1}{3}$ und $\\frac{1}{5}$?"
+        },
+        "key_terms": [],
+        "translation_status": {
+          "en": "human",
+          "de": "machine"
+        },
+        "source_id": "edurism",
+        "origin": "generated",
+        "review": "auto"
+      },
+      {
+        "id": "nf_common__g3",
+        "concept": "nf_common",
+        "answer": "8",
+        "answer_type": "integer",
+        "text": {
+          "en": "What is the smallest common denominator of $\\frac{1}{2}$ and $\\frac{1}{8}$?",
+          "de": "Was ist der kleinste gemeinsame Nenner von $\\frac{1}{2}$ und $\\frac{1}{8}$?"
+        },
+        "key_terms": [],
+        "translation_status": {
+          "en": "human",
+          "de": "machine"
+        },
+        "source_id": "edurism",
+        "origin": "generated",
+        "review": "auto"
+      }
+    ]
+  },
+  "nf_add": {
+    "concept": "nf_add",
+    "questions": [
+      {
+        "id": "nf_add__g1",
+        "concept": "nf_add",
+        "answer": "5/6",
+        "answer_type": "fraction",
+        "text": {
+          "en": "What is $\\frac{1}{2} + \\frac{1}{3}$? Give the answer as a fraction.",
+          "de": "Was ist $\\frac{1}{2} + \\frac{1}{3}$? Gib das Ergebnis als Bruch an."
+        },
+        "key_terms": [],
+        "translation_status": {
+          "en": "human",
+          "de": "machine"
+        },
+        "source_id": "edurism",
+        "origin": "generated",
+        "review": "auto"
+      },
+      {
+        "id": "nf_add__g2",
+        "concept": "nf_add",
+        "answer": "7/12",
+        "answer_type": "fraction",
+        "text": {
+          "en": "What is $\\frac{1}{4} + \\frac{1}{3}$? Give the answer as a fraction.",
+          "de": "Was ist $\\frac{1}{4} + \\frac{1}{3}$? Gib das Ergebnis als Bruch an."
+        },
+        "key_terms": [],
+        "translation_status": {
+          "en": "human",
+          "de": "machine"
+        },
+        "source_id": "edurism",
+        "origin": "generated",
+        "review": "auto"
+      },
+      {
+        "id": "nf_add__g3",
+        "concept": "nf_add",
+        "answer": "0.9",
+        "answer_type": "decimal",
+        "text": {
+          "en": "What is $\\frac{2}{5} + \\frac{1}{2}$? Give the answer as a fraction.",
+          "de": "Was ist $\\frac{2}{5} + \\frac{1}{2}$? Gib das Ergebnis als Bruch an."
+        },
+        "key_terms": [],
+        "translation_status": {
+          "en": "human",
+          "de": "machine"
+        },
+        "source_id": "edurism",
+        "origin": "generated",
+        "review": "auto"
+      }
+    ]
+  }
+}

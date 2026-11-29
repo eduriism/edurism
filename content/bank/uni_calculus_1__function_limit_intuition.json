@@ -1,0 +1,6 @@
+{
+  "concept": "uni_calculus_1__function_limit_intuition",
+  "assessable": false,
+  "reason": "Limits from tables and graphs are read off a graph or table of values. The question text may not refer to a figure, graph or table, and a table of values cannot be given in plain text within the word limit for a clean single-number answer. Stating a limit from a described graph is essentially a reading/explaining task, so a short question with one numeric answer does not check this concept reliably. Limits themselves can be checked numerically (e.g. evaluating a function's limit by substitution or one-sided behaviour), but that tests a different concept than reading limits from tables and graphs.",
+  "questions": []
+}

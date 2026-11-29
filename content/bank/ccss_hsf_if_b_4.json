@@ -1,0 +1,280 @@
+{
+  "concept": "ccss_hsf_if_b_4",
+  "assessable": true,
+  "stats": {
+    "candidates": 27,
+    "rejected_by_code": 3,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_hsf_if_b_4__g1",
+      "concept": "ccss_hsf_if_b_4",
+      "text": {
+        "en": "The function $f(x) = 5x + 2$ gives the height of a plant in cm after x weeks. What is the rate of growth in cm per week?",
+        "de": "Die Funktion $f(x) = 5x + 2$ gibt die Höhe einer Pflanze in cm nach x Wochen an. Wie groß ist die Wachstumsrate in cm pro Woche?",
+        "tr": "$f(x) = 5x + 2$ fonksiyonu, x hafta sonra bir bitkinin cm cinsinden yüksekliğini verir. Haftada cm cinsinden büyüme hızı nedir?",
+        "es": "La función $f(x) = 5x + 2$ da la altura de una planta en cm después de x semanas. ¿Cuál es la velocidad de crecimiento en cm por semana?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rate",
+          "text": {
+            "en": "rate",
+            "de": "Rate",
+            "tr": "hızı",
+            "es": "velocidad"
+          }
+        },
+        {
+          "id": "growth",
+          "text": {
+            "en": "growth",
+            "de": "Wachstum",
+            "tr": "büyüme",
+            "es": "crecimiento"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_b_4__g3",
+      "concept": "ccss_hsf_if_b_4",
+      "text": {
+        "en": "A tank is filled at a steady rate. The volume in litres after $t$ minutes is $V(t) = 50 + 8t$. Find the rate of change of the volume in litres per minute.",
+        "de": "Ein Tank wird mit gleichmäßiger Geschwindigkeit gefüllt. Das Volumen in Liter nach $t$ Minuten ist $V(t) = 50 + 8t$. Bestimme die Änderungsrate des Volumens in Liter pro Minute.",
+        "tr": "Bir depo sabit bir hızla doldurulmaktadır. $t$ dakika sonra litre cinsinden hacim $V(t) = 50 + 8t$ dir. Hacmin dakika başına litre cinsinden değişim hızını bulun.",
+        "es": "Un depósito se llena a un ritmo constante. El volumen en litros después de $t$ minutos es $V(t) = 50 + 8t$. Halla la velocidad de cambio del volumen en litros por minuto."
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "volume",
+          "text": {
+            "en": "volume",
+            "de": "Volumen",
+            "tr": "hacim",
+            "es": "volumen"
+          }
+        },
+        {
+          "id": "rate",
+          "text": {
+            "en": "rate",
+            "de": "Änderungsrate",
+            "tr": "hızını",
+            "es": "velocidad"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_b_4__g4",
+      "concept": "ccss_hsf_if_b_4",
+      "text": {
+        "en": "A balloon's height in metres is $h(t) = 5 + 12t - 3t^2$, where $t$ is time in seconds. At what time in seconds does its height stop increasing and it reaches its highest point, i.e. the peak? Give the time as a number.",
+        "de": "Die Höhe eines Ballons in Metern ist $h(t) = 5 + 12t - 3t^2$, wobei $t$ die Zeit in Sekunden ist. Zu welcher Zeit in Sekunden hört die Höhe auf zu steigen und der Ballon erreicht seinen höchsten Punkt, also den Gipfel (Scheitelpunkt)? Gib die Zeit als Zahl an.",
+        "tr": "Bir balonun metre cinsinden yüksekliği $h(t) = 5 + 12t - 3t^2$ dir; burada $t$ saniye cinsinden zamandır. Yüksekliği artmayı bırakıp en yüksek noktaya, yani zirveye ulaştığı an kaç saniyedir? Zamanı bir sayı olarak verin.",
+        "es": "La altura de un globo en metros es $h(t) = 5 + 12t - 3t^2$, donde $t$ es el tiempo en segundos. ¿En qué instante, en segundos, deja de subir el globo y alcanza su altura máxima, es decir, el pico? Indica el tiempo como un número."
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "peak",
+          "text": {
+            "en": "peak",
+            "de": "Gipfel",
+            "tr": "zirveye",
+            "es": "pico"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_b_4__g5",
+      "concept": "ccss_hsf_if_b_4",
+      "text": {
+        "en": "The function $f(x) = 3x + 10$ gives the height of a plant in cm after x weeks. What is the rate of growth in cm per week?",
+        "de": "Die Funktion $f(x) = 3x + 10$ gibt die Höhe einer Pflanze in cm nach x Wochen an. Wie groß ist die Wachstumsrate in cm pro Woche?",
+        "tr": "$f(x) = 3x + 10$ fonksiyonu, x hafta sonra bir bitkinin cm cinsinden yüksekliğini verir. Haftada cm cinsinden büyüme hızı nedir?",
+        "es": "La función $f(x) = 3x + 10$ da la altura de una planta en cm después de x semanas. ¿Cuál es la velocidad de crecimiento en cm por semana?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rate",
+          "text": {
+            "en": "rate",
+            "de": "Rate",
+            "tr": "hızı",
+            "es": "velocidad"
+          }
+        },
+        {
+          "id": "growth",
+          "text": {
+            "en": "growth",
+            "de": "Wachstum",
+            "tr": "büyüme",
+            "es": "crecimiento"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_b_4__g6",
+      "concept": "ccss_hsf_if_b_4",
+      "text": {
+        "en": "A tank is filled at a steady rate. The volume in litres after $t$ minutes is $V(t) = 20 + 3t$. Find the rate of change of the volume in litres per minute.",
+        "de": "Ein Tank wird mit gleichmäßiger Geschwindigkeit gefüllt. Das Volumen in Liter nach $t$ Minuten ist $V(t) = 20 + 3t$. Bestimme die Änderungsrate des Volumens in Liter pro Minute.",
+        "tr": "Bir depo sabit bir hızla doldurulmaktadır. $t$ dakika sonra litre cinsinden hacim $V(t) = 20 + 3t$ dir. Hacmin dakika başına litre cinsinden değişim hızını bulun.",
+        "es": "Un depósito se llena a un ritmo constante. El volumen en litros después de $t$ minutos es $V(t) = 20 + 3t$. Halla la velocidad de cambio del volumen en litros por minuto."
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "volume",
+          "text": {
+            "en": "volume",
+            "de": "Volumen",
+            "tr": "hacim",
+            "es": "volumen"
+          }
+        },
+        {
+          "id": "rate",
+          "text": {
+            "en": "rate",
+            "de": "Änderungsrate",
+            "tr": "hızını",
+            "es": "velocidad"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_b_4__g7",
+      "concept": "ccss_hsf_if_b_4",
+      "text": {
+        "en": "A shop's profit in euros for selling $x$ items is $P(x) = 6x - 48$. How many items must be sold so that the profit is exactly zero, meaning the break-even point?",
+        "de": "Der Gewinn eines Ladens in Euro beim Verkauf von $x$ Artikeln ist $P(x) = 6x - 48$. Wie viele Artikel müssen verkauft werden, damit der Gewinn genau null ist, also der Gewinnschwellen-Punkt (Break-even-Punkt)?",
+        "tr": "Bir dükkânın $x$ ürün satarken elde ettiği kâr, euro cinsinden $P(x) = 6x - 48$ ile verilmektedir. Kâr tam olarak sıfır olsun, yani başa baş noktası olsun diye kaç ürün satılmalıdır?",
+        "es": "El beneficio de una tienda en euros por vender $x$ artículos es $P(x) = 6x - 48$. ¿Cuántos artículos hay que vender para que el beneficio sea exactamente cero, es decir, el punto de equilibrio?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "profit",
+          "text": {
+            "en": "profit",
+            "de": "Gewinn",
+            "tr": "kâr",
+            "es": "beneficio"
+          }
+        },
+        {
+          "id": "break_even",
+          "text": {
+            "en": "break-even",
+            "de": "Gewinnschwelle",
+            "tr": "başa baş",
+            "es": "punto de equilibrio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_b_4__g8",
+      "concept": "ccss_hsf_if_b_4",
+      "text": {
+        "en": "A balloon's height in metres is $h(t) = 20 + 8t - 2t^2$, where $t$ is time in seconds. At what time in seconds does its height stop increasing and it reaches its highest point, i.e. the peak? Give the time as a number.",
+        "de": "Die Höhe eines Ballons in Metern ist $h(t) = 20 + 8t - 2t^2$, wobei $t$ die Zeit in Sekunden ist. Zu welcher Zeit in Sekunden hört die Höhe auf zu steigen und der Ballon erreicht seinen höchsten Punkt, also den Gipfel (Scheitelpunkt)? Gib die Zeit als Zahl an.",
+        "tr": "Bir balonun metre cinsinden yüksekliği $h(t) = 20 + 8t - 2t^2$ dir; burada $t$ saniye cinsinden zamandır. Yüksekliği artmayı bırakıp en yüksek noktaya, yani zirveye ulaştığı an kaç saniyedir? Zamanı bir sayı olarak verin.",
+        "es": "La altura de un globo en metros es $h(t) = 20 + 8t - 2t^2$, donde $t$ es el tiempo en segundos. ¿En qué instante, en segundos, deja de subir el globo y alcanza su altura máxima, es decir, el pico? Indica el tiempo como un número."
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "peak",
+          "text": {
+            "en": "peak",
+            "de": "Gipfel",
+            "tr": "zirveye",
+            "es": "pico"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

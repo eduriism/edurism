@@ -1,0 +1,339 @@
+{
+  "concept": "ccss_hsg_mg_a_1",
+  "assessable": true,
+  "stats": {
+    "candidates": 18,
+    "rejected_by_code": 11,
+    "accepted_by_check": 18
+  },
+  "questions": [
+    {
+      "id": "ccss_hsg_mg_a_1__g1",
+      "concept": "ccss_hsg_mg_a_1",
+      "text": {
+        "en": "A block of wood is shaped like a rectangular prism, 6 cm long, 4 cm wide and 2 cm high. What is its volume in cubic centimetres?",
+        "de": "Ein Holzblock hat die Form eines Quaders, 6 cm lang, 4 cm breit und 2 cm hoch. Wie groß ist sein Volumen in Kubikzentimetern?",
+        "tr": "Bir tahta blok, 6 cm uzunluğunda, 4 cm genişliğinde ve 2 cm yüksekliğinde bir dikdörtgen prizma şeklindedir. Hacmi kaç santimetreküptür?",
+        "es": "Un bloque de madera tiene forma de prisma rectangular, de 6 cm de largo, 4 cm de ancho y 2 cm de alto. ¿Cuál es su volumen en centímetros cúbicos?"
+      },
+      "answer": "48",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "prism",
+          "text": {
+            "en": "prism",
+            "de": "Quaders",
+            "tr": "prizma",
+            "es": "prisma"
+          }
+        },
+        {
+          "id": "volume",
+          "text": {
+            "en": "volume",
+            "de": "Volumen",
+            "tr": "Hacmi",
+            "es": "volumen"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_mg_a_1__g2",
+      "concept": "ccss_hsg_mg_a_1",
+      "text": {
+        "en": "A toy box is a rectangular prism. Its base has area 24 square cm and its height is 5 cm. What is its total volume in cubic centimetres?",
+        "de": "Eine Spielzeugkiste ist ein Quader. Ihre Grundfläche hat einen Flächeninhalt von 24 cm² und ihre Höhe beträgt 5 cm. Wie groß ist ihr gesamtes Volumen in Kubikzentimetern?",
+        "tr": "Bir oyuncak kutusu dikdörtgen prizmadır. Tabanının alanı 24 santimetrekare ve yüksekliği 5 cm'dir. Toplam hacmi kübik santimetre cinsinden nedir?",
+        "es": "Una caja de juguetes es un prisma rectangular. Su base tiene un área de 24 cm² y su altura es de 5 cm. ¿Cuál es su volumen total en centímetros cúbicos?"
+      },
+      "answer": "120",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "base",
+          "text": {
+            "en": "base",
+            "de": "Grundfläche",
+            "tr": "Tabanının",
+            "es": "base"
+          }
+        },
+        {
+          "id": "volume",
+          "text": {
+            "en": "volume",
+            "de": "Volumen",
+            "tr": "hacmi",
+            "es": "volumen"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_mg_a_1__g3",
+      "concept": "ccss_hsg_mg_a_1",
+      "text": {
+        "en": "A storage box is a rectangular prism 5 cm long, 2 cm wide and 3 cm high. Find its total surface area in square centimetres.",
+        "de": "Eine Aufbewahrungsbox ist ein Quader, 5 cm lang, 2 cm breit und 3 cm hoch. Berechne ihre gesamte Oberfläche in Quadratzentimetern.",
+        "tr": "Bir depolama kutusu 5 cm uzunluğunda, 2 cm genişliğinde ve 3 cm yüksekliğinde dikdörtgen prizmadır. Toplam yüzey alanını santimetrekare cinsinden bulun.",
+        "es": "Una caja de almacenaje es un prisma rectangular de 5 cm de largo, 2 cm de ancho y 3 cm de alto. Calcula su área total en centímetros cuadrados."
+      },
+      "answer": "62",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "prism",
+          "text": {
+            "en": "prism",
+            "de": "Quader",
+            "tr": "prizma",
+            "es": "prisma"
+          }
+        },
+        {
+          "id": "surface_area",
+          "text": {
+            "en": "surface area",
+            "de": "Oberfläche",
+            "tr": "yüzey alanı",
+            "es": "área total"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_mg_a_1__g4",
+      "concept": "ccss_hsg_mg_a_1",
+      "text": {
+        "en": "A tent wall is a triangle with base 6 m and height 5 m. What is the area of this triangular wall in square metres?",
+        "de": "Eine Zeltwand ist ein Dreieck mit einer Grundseite von 6 m und einer Höhe von 5 m. Wie groß ist der Flächeninhalt dieser dreieckigen Wand in Quadratmetern?",
+        "tr": "Bir çadır duvarı, tabanı 6 m ve yüksekliği 5 m olan bir üçgendir. Bu üçgen duvarın alanı kaç metrekaredir?",
+        "es": "La pared de una tienda de campaña es un triángulo con base de 6 m y altura de 5 m. ¿Cuál es el área de esta pared triangular en metros cuadrados?"
+      },
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "triangle",
+          "text": {
+            "en": "triangle",
+            "de": "Dreieck",
+            "tr": "üçgen",
+            "es": "triángulo"
+          }
+        },
+        {
+          "id": "base",
+          "text": {
+            "en": "base",
+            "de": "Grundseite",
+            "tr": "taban",
+            "es": "base"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_mg_a_1__g5",
+      "concept": "ccss_hsg_mg_a_1",
+      "text": {
+        "en": "A storage box is a rectangular prism 4 cm long, 3 cm wide and 2 cm high. Find its total surface area in square centimetres.",
+        "de": "Eine Aufbewahrungsbox ist ein Quader, 4 cm lang, 3 cm breit und 2 cm hoch. Berechne ihre gesamte Oberfläche in Quadratzentimetern.",
+        "tr": "Bir depolama kutusu 4 cm uzunluğunda, 3 cm genişliğinde ve 2 cm yüksekliğinde dikdörtgen prizmadır. Toplam yüzey alanını santimetrekare cinsinden bulun.",
+        "es": "Una caja de almacenaje es un prisma rectangular de 4 cm de largo, 3 cm de ancho y 2 cm de alto. Calcula su área total en centímetros cuadrados."
+      },
+      "answer": "52",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "prism",
+          "text": {
+            "en": "prism",
+            "de": "Quader",
+            "tr": "prizma",
+            "es": "prisma"
+          }
+        },
+        {
+          "id": "surface_area",
+          "text": {
+            "en": "surface area",
+            "de": "Oberfläche",
+            "tr": "yüzey alanı",
+            "es": "área total"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_mg_a_1__g6",
+      "concept": "ccss_hsg_mg_a_1",
+      "text": {
+        "en": "A tin can is shaped like a cylinder with a circular base of area 5 square cm and height 4 cm. Find its volume in cubic centimetres, using that volume equals base area times height.",
+        "de": "Eine Konservendose hat die Form eines Zylinders mit einer kreisförmigen Grundfläche von 5 cm² und einer Höhe von 4 cm. Berechne ihr Volumen in Kubikzentimetern mit der Formel: Volumen gleich Grundfläche mal Höhe.",
+        "tr": "Bir teneke kutu, taban alanı 5 santimetrekare ve yüksekliği 4 cm olan bir silindir şeklindedir. Hacim, taban alanı çarpı yükseklik olduğuna göre, hacmini santimetreküp cinsinden bulun.",
+        "es": "Una lata tiene forma de cilindro con una base circular de área 5 cm² y altura de 4 cm. Calcula su volumen en centímetros cúbicos, usando que el volumen es igual al área de la base por la altura."
+      },
+      "answer": "20",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "cylinder",
+          "text": {
+            "en": "cylinder",
+            "de": "Zylinders",
+            "tr": "silindir",
+            "es": "cilindro"
+          }
+        },
+        {
+          "id": "height",
+          "text": {
+            "en": "height",
+            "de": "Höhe",
+            "tr": "yükseklik",
+            "es": "altura"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_mg_a_1__g7",
+      "concept": "ccss_hsg_mg_a_1",
+      "text": {
+        "en": "A garden bed is a rectangle 10 m long and 6 m wide, with a square pond of side 2 m cut out of it. What is the area of soil left in square metres?",
+        "de": "Ein Gartenbeet ist ein Rechteck, 10 m lang und 6 m breit, aus dem ein quadratischer Teich mit der Seitenlänge 2 m herausgeschnitten ist. Wie groß ist die Fläche der übrigen Erde in Quadratmetern?",
+        "tr": "Bir bahçe yatağı, 10 m uzunluğunda ve 6 m genişliğinde bir dikdörtgendir; içinden 2 m kenarlı bir kare gölet çıkarılmıştır. Geriye kalan toprağın alanı kaç metrekaredir?",
+        "es": "Un parterre de jardín es un rectángulo de 10 m de largo y 6 m de ancho, al que se le ha quitado un estanque cuadrado de lado 2 m. ¿Cuál es el área de tierra que queda, en metros cuadrados?"
+      },
+      "answer": "56",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "square",
+          "text": {
+            "en": "square",
+            "de": "quadratischer",
+            "tr": "kare",
+            "es": "cuadrado"
+          }
+        },
+        {
+          "id": "area",
+          "text": {
+            "en": "area",
+            "de": "Fläche",
+            "tr": "alan",
+            "es": "área"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_mg_a_1__g8",
+      "concept": "ccss_hsg_mg_a_1",
+      "text": {
+        "en": "A block of wood is shaped like a rectangular prism, 10 cm long, 3 cm wide and 5 cm high. What is its volume in cubic centimetres?",
+        "de": "Ein Holzblock hat die Form eines Quaders, 10 cm lang, 3 cm breit und 5 cm hoch. Wie groß ist sein Volumen in Kubikzentimetern?",
+        "tr": "Bir tahta blok, 10 cm uzunluğunda, 3 cm genişliğinde ve 5 cm yüksekliğinde bir dikdörtgen prism şeklindedir. Hacmi kaç santimetreküptür?",
+        "es": "Un bloque de madera tiene forma de prisma rectangular, de 10 cm de largo, 3 cm de ancho y 5 cm de alto. ¿Cuál es su volumen en centímetros cúbicos?"
+      },
+      "answer": "150",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "prism",
+          "text": {
+            "en": "prism",
+            "de": "Quaders",
+            "tr": "prism",
+            "es": "prisma"
+          }
+        },
+        {
+          "id": "volume",
+          "text": {
+            "en": "volume",
+            "de": "Volumen",
+            "tr": "Hacmi",
+            "es": "volumen"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

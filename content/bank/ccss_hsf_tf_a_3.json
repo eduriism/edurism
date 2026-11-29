@@ -1,0 +1,141 @@
+{
+  "concept": "ccss_hsf_tf_a_3",
+  "assessable": true,
+  "stats": {
+    "candidates": 5,
+    "rejected_by_code": 0,
+    "accepted_by_check": 5
+  },
+  "questions": [
+    {
+      "id": "ccss_hsf_tf_a_3__g1",
+      "concept": "ccss_hsf_tf_a_3",
+      "text": {
+        "en": "What is $\\tan\\left(\\frac{\\pi}{4}\\right)$?",
+        "de": "Was ist $\\tan\\left(\\frac{\\pi}{4}\\right)$?",
+        "tr": "$\\tan\\left(\\frac{\\pi}{4}\\right)$ kaçtır?",
+        "es": "¿Cuánto es $\\tan\\left(\\frac{\\pi}{4}\\right)$?"
+      },
+      "answer": "1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "tangent",
+          "text": {
+            "en": "tan",
+            "de": "tan",
+            "tr": "tan",
+            "es": "tan"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_tf_a_3__g2",
+      "concept": "ccss_hsf_tf_a_3",
+      "text": {
+        "en": "Let $x = \\frac{\\pi}{6}$. What is $\\sin(\\pi - x)$?",
+        "de": "Sei $x = \\frac{\\pi}{6}$. Was ist $\\sin(\\pi - x)$?",
+        "tr": "$x = \\frac{\\pi}{6}$ olsun. $\\sin(\\pi - x)$ kaçtır?",
+        "es": "Sea $x = \\frac{\\pi}{6}$. ¿Cuánto es $\\sin(\\pi - x)$?"
+      },
+      "answer": "0.5",
+      "answer_type": "decimal",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_tf_a_3__g3",
+      "concept": "ccss_hsf_tf_a_3",
+      "text": {
+        "en": "What is $\\sin\\left(\\frac{\\pi}{6}\\right)$?",
+        "de": "Was ist $\\sin\\left(\\frac{\\pi}{6}\\right)$?",
+        "tr": "$\\sin\\left(\\frac{\\pi}{6}\\right)$ kaçtır?",
+        "es": "¿Cuánto es $\\sin\\left(\\frac{\\pi}{6}\\right)$?"
+      },
+      "answer": "0.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "sine",
+          "text": {
+            "en": "sin",
+            "de": "sin",
+            "tr": "sin",
+            "es": "sin"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_tf_a_3__g4",
+      "concept": "ccss_hsf_tf_a_3",
+      "text": {
+        "en": "What is $\\cos\\left(\\frac{\\pi}{3}\\right)$?",
+        "de": "Was ist $\\cos\\left(\\frac{\\pi}{3}\\right)$?",
+        "tr": "$\\cos\\left(\\frac{\\pi}{3}\\right)$ kaçtır?",
+        "es": "¿Cuánto es $\\cos\\left(\\frac{\\pi}{3}\\right)$?"
+      },
+      "answer": "0.5",
+      "answer_type": "decimal",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_tf_a_3__g5",
+      "concept": "ccss_hsf_tf_a_3",
+      "text": {
+        "en": "Let $x = \\frac{\\pi}{3}$. What is $\\cos(\\pi + x)$?",
+        "de": "Sei $x = \\frac{\\pi}{3}$. Was ist $\\cos(\\pi + x)$?",
+        "tr": "$x = \\frac{\\pi}{3}$ olsun. $\\cos(\\pi + x)$ kaçtır?",
+        "es": "Sea $x = \\frac{\\pi}{3}$. ¿Cuánto es $\\cos(\\pi + x)$?"
+      },
+      "answer": "-0.5",
+      "answer_type": "decimal",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

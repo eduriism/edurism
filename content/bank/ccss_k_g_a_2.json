@@ -1,0 +1,6 @@
+{
+  "concept": "ccss_k_g_a_2",
+  "assessable": false,
+  "reason": "The concept is about naming shapes regardless of orientation or size. Naming a shape is a categorical judgement that needs a shape or figure to be seen, and the rules forbid referring to any figure or diagram. A text-only question cannot show a rotated or resized shape, and its answer is a word (e.g. \"triangle\"), not a single number, so it cannot be checked with a numeric answer.",
+  "questions": []
+}

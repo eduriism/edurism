@@ -1,0 +1,246 @@
+{
+  "concept": "ccss_8_ee_c_8",
+  "assessable": true,
+  "stats": {
+    "candidates": 18,
+    "rejected_by_code": 0,
+    "accepted_by_check": 13
+  },
+  "questions": [
+    {
+      "id": "ccss_8_ee_c_8__g1",
+      "concept": "ccss_8_ee_c_8",
+      "text": {
+        "en": "A shop sells pens and rulers. Two pens and one ruler cost 7 euros. One pen and one ruler cost 5 euros. What does one pen cost in euros?",
+        "de": "Ein Laden verkauft Stifte und Lineale. Zwei Stifte und ein Lineal kosten 7 Euro. Ein Stift und ein Lineal kosten 5 Euro. Was kostet ein Stift in Euro?",
+        "tr": "Bir dükkân kalem ve cetvel satıyor. İki kalem ile bir cetvel 7 euro. Bir kalem ile bir cetvel 5 euro. Bir kalem kaç euro?",
+        "es": "Una tienda vende bolígrafos y reglas. Dos bolígrafos y una regla cuestan 7 euros. Un bolígrafo y una regla cuestan 5 euros. ¿Cuánto cuesta un bolígrafo en euros?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "ruler",
+          "text": {
+            "en": "ruler",
+            "de": "Lineal",
+            "tr": "cetvel",
+            "es": "regla"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_c_8__g2",
+      "concept": "ccss_8_ee_c_8",
+      "text": {
+        "en": "Solve $x + y = 9$ and $x - y = 3$. What is the value of $x$?",
+        "de": "Löse $x + y = 9$ und $x - y = 3$. Was ist der Wert von $x$?",
+        "tr": "$x + y = 9$ ve $x - y = 3$ denklemlerini çözün. $x$ değeri nedir?",
+        "es": "Resuelve $x + y = 9$ y $x - y = 3$. ¿Cuál es el valor de $x$?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "value",
+          "text": {
+            "en": "value",
+            "de": "Wert",
+            "tr": "değeri",
+            "es": "valor"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_c_8__g3",
+      "concept": "ccss_8_ee_c_8",
+      "text": {
+        "en": "A shop sells pens and rulers. Two pens and one ruler cost 9 euros. One pen and one ruler cost 6 euros. What does one pen cost in euros?",
+        "de": "Ein Laden verkauft Stifte und Lineale. Zwei Stifte und ein Lineal kosten 9 Euro. Ein Stift und ein Lineal kosten 6 Euro. Was kostet ein Stift in Euro?",
+        "tr": "Bir dükkan kalem ve cetvel satıyor. İki kalem ve bir cetvel 9 euroya mal oluyor. Bir kalem bir cetvel 6 euroya mal oluyor. Bir kalem kaç euroya mal olur?",
+        "es": "Una tienda vende bolígrafos y reglas. Dos bolígrafos y una regla cuestan 9 euros. Un bolígrafo y una regla cuestan 6 euros. ¿Cuánto cuesta un bolígrafo en euros?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "ruler",
+          "text": {
+            "en": "ruler",
+            "de": "Lineal",
+            "tr": "cetvel",
+            "es": "regla"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_c_8__g4",
+      "concept": "ccss_8_ee_c_8",
+      "text": {
+        "en": "Solve $3x + 2y = 16$ and $x - y = 2$. What is the value of $x$?",
+        "de": "Löse $3x + 2y = 16$ und $x - y = 2$. Was ist der Wert von $x$?",
+        "tr": "$3x + 2y = 16$ ve $x - y = 2$ denklemlerini çözün. $x$ değeri nedir?",
+        "es": "Resuelve $3x + 2y = 16$ y $x - y = 2$. ¿Cuál es el valor de $x$?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_c_8__g5",
+      "concept": "ccss_8_ee_c_8",
+      "text": {
+        "en": "Solve $y = 2x + 3$ and $y = 5x + 1$. What is the value of $x$? Give the answer as a fraction.",
+        "de": "Löse $y = 2x + 3$ und $y = 5x + 1$. Was ist der Wert von $x$? Gib die Antwort als Bruch an.",
+        "tr": "$y = 2x + 3$ ve $y = 5x + 1$ denklemlerini çözün. $x$ değeri nedir? Cevabı kesir olarak verin.",
+        "es": "Resuelve $y = 2x + 3$ e $y = 5x + 1$. ¿Cuál es el valor de $x$? Da la respuesta como fracción."
+      },
+      "answer": "2/3",
+      "answer_type": "fraction",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_c_8__g6",
+      "concept": "ccss_8_ee_c_8",
+      "text": {
+        "en": "Two numbers have a sum of 15 and a difference of 3, with the first number larger. Find the larger number.",
+        "de": "Zwei Zahlen haben eine Summe von 15 und eine Differenz von 3, wobei die erste Zahl größer ist. Finde die größere Zahl.",
+        "tr": "İki sayının toplamı 15, farkı 3'tür ve ilk sayı daha büyüktür. Büyük sayıyı bulun.",
+        "es": "Dos números tienen una suma de 15 y una diferencia de 3, siendo el primer número mayor. Halla el número mayor."
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sum",
+          "text": {
+            "en": "sum",
+            "de": "Summe",
+            "tr": "toplamı",
+            "es": "suma"
+          }
+        },
+        {
+          "id": "difference",
+          "text": {
+            "en": "difference",
+            "de": "Differenz",
+            "tr": "farkı",
+            "es": "diferencia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_c_8__g7",
+      "concept": "ccss_8_ee_c_8",
+      "text": {
+        "en": "Solve $x + y = 10$ and $x - y = 4$. What is the value of $x$?",
+        "de": "Löse $x + y = 10$ und $x - y = 4$. Was ist der Wert von $x$?",
+        "tr": "$x + y = 10$ ve $x - y = 4$ denklemlerini çözün. $x$ değeri nedir?",
+        "es": "Resuelve $x + y = 10$ y $x - y = 4$. ¿Cuál es el valor de $x$?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "value",
+          "text": {
+            "en": "value",
+            "de": "Wert",
+            "tr": "değeri",
+            "es": "valor"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_c_8__g8",
+      "concept": "ccss_8_ee_c_8",
+      "text": {
+        "en": "Solve $3x + 2y = 19$ and $x - y = 3$. What is the value of $x$?",
+        "de": "Löse $3x + 2y = 19$ und $x - y = 3$. Was ist der Wert von $x$?",
+        "tr": "$3x + 2y = 19$ ve $x - y = 3$ denklemlerini çözün. $x$ değeri nedir?",
+        "es": "Resuelve $3x + 2y = 19$ y $x - y = 3$. ¿Cuál es el valor de $x$?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "concept": "ccss_3_md_d_8",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_3_md_d_8__g1",
+      "concept": "ccss_3_md_d_8",
+      "text": {
+        "en": "A triangle has sides 7 m, 3 m and 8 m. What is its perimeter in metres?",
+        "de": "Ein Dreieck hat die Seiten 7 m, 3 m und 8 m. Wie groß ist sein Umfang in Metern?",
+        "tr": "Bir üçgenin kenarları 7 m, 3 m ve 8 m'dir. Çevresi kaç metredir?",
+        "es": "Un triángulo tiene lados de 7 m, 3 m y 8 m. ¿Cuál es su perímetro en metros?"
+      },
+      "answer": "18",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "perimeter",
+          "text": {
+            "en": "perimeter",
+            "de": "Umfang",
+            "tr": "çevresi",
+            "es": "perímetro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_md_d_8__g2",
+      "concept": "ccss_3_md_d_8",
+      "text": {
+        "en": "A regular hexagon has each side 4.5 cm long. What is its perimeter in centimetres?",
+        "de": "Ein regelmäßiges Sechseck hat jede Seite 4,5 cm lang. Wie groß ist sein Umfang in Zentimetern?",
+        "tr": "Düzgün bir altıgenin her kenarı 4,5 cm uzunluğundadır. Çevresi kaç santimetredir?",
+        "es": "Un hexágono regular tiene cada lado de 4,5 cm de longitud. ¿Cuál es su perímetro en centímetros?"
+      },
+      "answer": "27",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "hexagon",
+          "text": {
+            "en": "hexagon",
+            "de": "Sechseck",
+            "tr": "altıgenin",
+            "es": "hexágono"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_md_d_8__g3",
+      "concept": "ccss_3_md_d_8",
+      "text": {
+        "en": "A rectangle has sides 5 cm and 3 cm. What is its perimeter in centimetres?",
+        "de": "Ein Rechteck hat die Seiten 5 cm und 3 cm. Wie groß ist sein Umfang in Zentimetern?",
+        "tr": "Bir dikdörtgenin kenarları 5 cm ve 3 cm'dir. Çevresi kaç santimetredir?",
+        "es": "Un rectángulo tiene lados de 5 cm y 3 cm. ¿Cuál es su perímetro en centímetros?"
+      },
+      "answer": "16",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "perimeter",
+          "text": {
+            "en": "perimeter",
+            "de": "Umfang",
+            "tr": "Çevresi",
+            "es": "perímetro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_md_d_8__g4",
+      "concept": "ccss_3_md_d_8",
+      "text": {
+        "en": "A regular hexagon has each side 3 cm long. What is its perimeter in centimetres?",
+        "de": "Ein regelmäßiges Sechseck hat jede Seite 3 cm lang. Wie groß ist sein Umfang in Zentimetern?",
+        "tr": "Düzgün bir altıgenin her kenarı 3 cm uzunluğundadır. Çevresi kaç santimetredir?",
+        "es": "Un hexágono regular tiene cada lado de 3 cm de longitud. ¿Cuál es su perímetro en centímetros?"
+      },
+      "answer": "18",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "hexagon",
+          "text": {
+            "en": "hexagon",
+            "de": "Sechseck",
+            "tr": "altıgenin",
+            "es": "hexágono"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_md_d_8__g5",
+      "concept": "ccss_3_md_d_8",
+      "text": {
+        "en": "A rectangle has a perimeter of 30 m and one side of 7 m. What is the length of the other side in metres?",
+        "de": "Ein Rechteck hat einen Umfang von 30 m und eine Seite von 7 m. Wie lang ist die andere Seite in Metern?",
+        "tr": "Bir dikdörtgenin çevresi 30 m ve bir kenarı 7 m'dir. Diğer kenarın uzunluğu kaç metredir?",
+        "es": "Un rectángulo tiene un perímetro de 30 m y un lado de 7 m. ¿Cuál es la longitud del otro lado en metros?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "perimeter",
+          "text": {
+            "en": "perimeter",
+            "de": "Umfang",
+            "tr": "çevresi",
+            "es": "perímetro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_md_d_8__g6",
+      "concept": "ccss_3_md_d_8",
+      "text": {
+        "en": "A rectangle has sides 7 cm and 2 cm. What is its perimeter in centimetres?",
+        "de": "Ein Rechteck hat die Seiten 7 cm und 2 cm. Wie groß ist sein Umfang in Zentimetern?",
+        "tr": "Bir dikdörtgenin kenarları 7 cm ve 2 cm'dir. Çevresi kaç santimetredir?",
+        "es": "Un rectángulo tiene lados de 7 cm y 2 cm. ¿Cuál es su perímetro en centímetros?"
+      },
+      "answer": "18",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "perimeter",
+          "text": {
+            "en": "perimeter",
+            "de": "Umfang",
+            "tr": "Çevresi",
+            "es": "perímetro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_md_d_8__g7",
+      "concept": "ccss_3_md_d_8",
+      "text": {
+        "en": "A rectangle has a perimeter of 20 m and one side of 4 m. What is the length of the other side in metres?",
+        "de": "Ein Rechteck hat einen Umfang von 20 m und eine Seite von 4 m. Wie lang ist die andere Seite in Metern?",
+        "tr": "Bir dikdörtgenin çevresi 20 m ve bir kenarı 4 m'dir. Diğer kenarın uzunluğu kaç metredir?",
+        "es": "Un rectángulo tiene un perímetro de 20 m y un lado de 4 m. ¿Cuál es la longitud del otro lado en metros?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "perimeter",
+          "text": {
+            "en": "perimeter",
+            "de": "Umfang",
+            "tr": "çevresi",
+            "es": "perímetro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_md_d_8__g8",
+      "concept": "ccss_3_md_d_8",
+      "text": {
+        "en": "A triangle has sides 4 m, 6 m and 5 m. What is its perimeter in metres?",
+        "de": "Ein Dreieck hat die Seiten 4 m, 6 m und 5 m. Wie groß ist sein Umfang in Metern?",
+        "tr": "Bir üçgenin kenarları 4 m, 6 m ve 5 m'dir. Çevresi kaç metredir?",
+        "es": "Un triángulo tiene lados de 4 m, 6 m y 5 m. ¿Cuál es su perímetro en metros?"
+      },
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "perimeter",
+          "text": {
+            "en": "perimeter",
+            "de": "Umfang",
+            "tr": "Çevresi",
+            "es": "perímetro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

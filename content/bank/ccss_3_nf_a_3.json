@@ -1,0 +1,189 @@
+{
+  "concept": "ccss_3_nf_a_3",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 13
+  },
+  "questions": [
+    {
+      "id": "ccss_3_nf_a_3__g1",
+      "concept": "ccss_3_nf_a_3",
+      "text": {
+        "en": "A bag holds 6 equal parts of flour. Mia uses 2 parts. What fraction of the flour is left? Give the answer as a fraction.",
+        "de": "Ein Beutel enthält 6 gleich große Teile Mehl. Mia verwendet 2 Teile. Welcher Bruchteil des Mehls ist übrig? Gib die Antwort als Bruch an.",
+        "tr": "Bir torbada 6 eşit parça un var. Mia 2 parça kullanıyor. Unun ne kadarı kaldı? Cevabı kesir olarak yazın.",
+        "es": "Una bolsa contiene 6 partes iguales de harina. Mia usa 2 partes. ¿Qué fracción de la harina queda? Da la respuesta como una fracción."
+      },
+      "answer": "2/3",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "parts",
+          "text": {
+            "en": "parts",
+            "de": "Teile",
+            "tr": "parça",
+            "es": "partes"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_nf_a_3__g2",
+      "concept": "ccss_3_nf_a_3",
+      "text": {
+        "en": "A cake is cut into 10 equal slices. Ali eats 2 slices. What fraction of the cake did Ali eat?",
+        "de": "Ein Kuchen wird in 10 gleich große Stücke geschnitten. Ali isst 2 Stücke. Welcher Bruchteil des Kuchens hat Ali gegessen?",
+        "tr": "Bir pasta 10 eşit dilime kesiliyor. Ali 2 dilim yiyor. Ali pastanın hangi kesrini yedi?",
+        "es": "Un pastel se corta en 10 porciones iguales. Ali come 2 porciones. ¿Qué fracción del pastel comió Ali?"
+      },
+      "answer": "0.2",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "slices",
+          "text": {
+            "en": "slices",
+            "de": "Stücke",
+            "tr": "dilim",
+            "es": "porciones"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_nf_a_3__g4",
+      "concept": "ccss_3_nf_a_3",
+      "text": {
+        "en": "Write $\\frac{5}{6}$ as an equivalent fraction with denominator 18. What is the numerator?",
+        "de": "Schreibe $\\frac{5}{6}$ als gleichwertigen Bruch mit dem Nenner 18. Wie lautet der Zähler?",
+        "tr": "$\\frac{5}{6}$ kesrini paydası 18 olan denk bir kesir olarak yazın. Pay kaç?",
+        "es": "Escribe $\\frac{5}{6}$ como una fracción equivalente con denominador 18. ¿Cuál es el numerador?"
+      },
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "numerator",
+          "text": {
+            "en": "numerator",
+            "de": "Zähler",
+            "tr": "pay",
+            "es": "numerador"
+          }
+        },
+        {
+          "id": "equivalent",
+          "text": {
+            "en": "equivalent",
+            "de": "gleichwertigen",
+            "tr": "denk",
+            "es": "equivalente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_nf_a_3__g5",
+      "concept": "ccss_3_nf_a_3",
+      "text": {
+        "en": "Write $\\frac{3}{4}$ as an equivalent fraction with denominator 8. What is the numerator?",
+        "de": "Schreibe $\\frac{3}{4}$ als gleichwertigen Bruch mit dem Nenner 8. Wie lautet der Zähler?",
+        "tr": "$\\frac{3}{4}$ kesrini paydası 8 olan denk bir kesir olarak yazın. Pay kaç?",
+        "es": "Escribe $\\frac{3}{4}$ como una fracción equivalente con denominador 8. ¿Cuál es el numerador?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "numerator",
+          "text": {
+            "en": "numerator",
+            "de": "Zähler",
+            "tr": "pay",
+            "es": "numerador"
+          }
+        },
+        {
+          "id": "equivalent",
+          "text": {
+            "en": "equivalent",
+            "de": "gleichwertigen",
+            "tr": "denk",
+            "es": "equivalente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_nf_a_3__g8",
+      "concept": "ccss_3_nf_a_3",
+      "text": {
+        "en": "A cake is cut into 12 equal slices. Ali eats 3 slices. What fraction of the cake did Ali eat?",
+        "de": "Ein Kuchen wird in 12 gleich große Stücke geschnitten. Ali isst 3 Stücke. Welcher Bruchteil des Kuchens hat Ali gegessen?",
+        "tr": "Bir pasta 12 eşit dilime kesiliyor. Ali 3 dilim yiyor. Ali pastanın hangi kesrini yedi?",
+        "es": "Un pastel se corta en 12 porciones iguales. Ali come 3 porciones. ¿Qué fracción del pastel comió Ali?"
+      },
+      "answer": "0.25",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "slices",
+          "text": {
+            "en": "slices",
+            "de": "Stücke",
+            "tr": "dilim",
+            "es": "porciones"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

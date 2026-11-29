@@ -1,0 +1,294 @@
+{
+  "concept": "ccss_hsg_srt_d_11",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 9
+  },
+  "questions": [
+    {
+      "id": "ccss_hsg_srt_d_11__g1",
+      "concept": "ccss_hsg_srt_d_11",
+      "text": {
+        "en": "Two sides of a triangle are 3 cm and 5 cm, and the angle between them is 60 degrees. Find the length of the third side squared, in square centimetres.",
+        "de": "Zwei Seiten eines Dreiecks sind 3 cm und 5 cm lang, und der Winkel zwischen ihnen beträgt 60 Grad. Berechne das Quadrat der Länge der dritten Seite in Quadratzentimetern.",
+        "tr": "Bir üçgenin iki kenarı 3 cm ve 5 cm'dir ve aralarındaki açı 60 derecedir. Üçüncü kenarın karesini, santimetrekare cinsinden bulun.",
+        "es": "Dos lados de un triángulo miden 3 cm y 5 cm, y el ángulo entre ellos es de 60 grados. Calcula el cuadrado de la longitud del tercer lado, en centímetros cuadrados."
+      },
+      "answer": "19",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "angle",
+          "text": {
+            "en": "angle",
+            "de": "Winkel",
+            "tr": "açı",
+            "es": "ángulo"
+          }
+        },
+        {
+          "id": "side",
+          "text": {
+            "en": "sides",
+            "de": "Seiten",
+            "tr": "kenarı",
+            "es": "lados"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_srt_d_11__g2",
+      "concept": "ccss_hsg_srt_d_11",
+      "text": {
+        "en": "A triangle has sides 3 m and 4 m, with an angle of 90 degrees between them. What is the length of the third side squared, in square metres?",
+        "de": "Ein Dreieck hat die Seiten 3 m und 4 m, und der Winkel zwischen ihnen beträgt 90 Grad. Wie groß ist das Quadrat der Länge der dritten Seite in Quadratmetern?",
+        "tr": "Bir üçgenin kenarları 3 m ve 4 m'dir ve aralarındaki açı 90 derecedir. Üçüncü kenarın karesi kaç metrekaredir?",
+        "es": "Un triángulo tiene lados de 3 m y 4 m, con un ángulo de 90 grados entre ellos. ¿Cuál es el cuadrado de la longitud del tercer lado, en metros cuadrados?"
+      },
+      "answer": "25",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "angle",
+          "text": {
+            "en": "angle",
+            "de": "Winkel",
+            "tr": "açı",
+            "es": "ángulo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_srt_d_11__g3",
+      "concept": "ccss_hsg_srt_d_11",
+      "text": {
+        "en": "Two sides of a triangle are 2 cm and 7 cm, and the angle between them is 60 degrees. Find the length of the third side squared, in square centimetres.",
+        "de": "Zwei Seiten eines Dreiecks sind 2 cm und 7 cm lang, und der Winkel zwischen ihnen beträgt 60 Grad. Berechne das Quadrat der Länge der dritten Seite in Quadratzentimetern.",
+        "tr": "Bir üçgenin iki kenarı 2 cm ve 7 cm'dir ve aralarındaki açı 60 derecedir. Üçüncü kenarın karesini, santimetrekare cinsinden bulun.",
+        "es": "Dos lados de un triángulo miden 2 cm y 7 cm, y el ángulo entre ellos es de 60 grados. Calcula el cuadrado de la longitud del tercer lado, en centímetros cuadrados."
+      },
+      "answer": "39",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "angle",
+          "text": {
+            "en": "angle",
+            "de": "Winkel",
+            "tr": "açı",
+            "es": "ángulo"
+          }
+        },
+        {
+          "id": "side",
+          "text": {
+            "en": "sides",
+            "de": "Seiten",
+            "tr": "kenarı",
+            "es": "lados"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_srt_d_11__g4",
+      "concept": "ccss_hsg_srt_d_11",
+      "text": {
+        "en": "Two sides of a triangle are 4 cm and 6 cm, and the angle between them is 60 degrees. Find the length of the third side squared, in square centimetres.",
+        "de": "Zwei Seiten eines Dreiecks sind 4 cm und 6 cm lang, und der Winkel zwischen ihnen beträgt 60 Grad. Berechne das Quadrat der Länge der dritten Seite in Quadratzentimetern.",
+        "tr": "Bir üçgenin iki kenarı 4 cm ve 6 cm'dir ve aralarındaki açı 60 derecedir. Üçüncü kenarın karesini, santimetrekare cinsinden bulun.",
+        "es": "Dos lados de un triángulo miden 4 cm y 6 cm, y el ángulo entre ellos es de 60 grados. Calcula el cuadrado de la longitud del tercer lado, en centímetros cuadrados."
+      },
+      "answer": "28",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "angle",
+          "text": {
+            "en": "angle",
+            "de": "Winkel",
+            "tr": "açı",
+            "es": "ángulo"
+          }
+        },
+        {
+          "id": "side",
+          "text": {
+            "en": "sides",
+            "de": "Seiten",
+            "tr": "kenarı",
+            "es": "lados"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_srt_d_11__g5",
+      "concept": "ccss_hsg_srt_d_11",
+      "text": {
+        "en": "A ship sails 2 km, then turns and sails 2 km, with an angle of 120 degrees between the two legs. What is the square of the straight distance from the start to the end, in square kilometres?",
+        "de": "Ein Schiff fährt 2 km, dann dreht es und fährt 2 km, wobei der Winkel zwischen den beiden Strecken 120 Grad beträgt. Wie groß ist das Quadrat der Luftlinie vom Start bis zum Ziel in Quadratkilometern?",
+        "tr": "Bir gemi 2 km yol gider, sonra döner ve 2 km daha gider. İki kol arasındaki açı 120 derecedir. Başlangıç noktası ile bitiş noktası arasındaki doğrusal uzaklığın karesi kaç kilometrekaredir?",
+        "es": "Un barco navega 2 km, luego gira y navega 2 km, con un ángulo de 120 grados entre los dos tramos. ¿Cuál es el cuadrado de la distancia en línea recta desde el punto de partida hasta el final, en kilómetros cuadrados?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "distance",
+          "text": {
+            "en": "distance",
+            "de": "Luftlinie",
+            "tr": "uzaklığın",
+            "es": "distancia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_srt_d_11__g6",
+      "concept": "ccss_hsg_srt_d_11",
+      "text": {
+        "en": "A triangle has sides 5 m and 12 m, with an angle of 90 degrees between them. What is the length of the third side squared, in square metres?",
+        "de": "Ein Dreieck hat die Seiten 5 m und 12 m, und der Winkel zwischen ihnen beträgt 90 Grad. Wie groß ist das Quadrat der Länge der dritten Seite in Quadratmetern?",
+        "tr": "Bir üçgenin kenarları 5 m ve 12 m'dir ve aralarındaki açı 90 derecedir. Üçüncü kenarın karesi kaç metrekaredir?",
+        "es": "Un triángulo tiene lados de 5 m y 12 m, con un ángulo de 90 grados entre ellos. ¿Cuál es el cuadrado de la longitud del tercer lado, en metros cuadrados?"
+      },
+      "answer": "169",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "angle",
+          "text": {
+            "en": "angle",
+            "de": "Winkel",
+            "tr": "açı",
+            "es": "ángulo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_srt_d_11__g7",
+      "concept": "ccss_hsg_srt_d_11",
+      "text": {
+        "en": "A ship sails 3 km, then turns and sails 5 km, with an angle of 120 degrees between the two legs. What is the square of the straight distance from the start to the end, in square kilometres?",
+        "de": "Ein Schiff fährt 3 km, dann dreht es und fährt 5 km, wobei der Winkel zwischen den beiden Strecken 120 Grad beträgt. Wie groß ist das Quadrat der Luftlinie vom Start bis zum Ziel in Quadratkilometern?",
+        "tr": "Bir gemi 3 km yol gider, sonra döner ve 5 km daha gider. İki kol arasındaki açı 120 derecedir. Başlangıç noktası ile bitiş noktası arasındaki doğrusal uzaklığın karesi kaç kilometrekaredir?",
+        "es": "Un barco navega 3 km, luego gira y navega 5 km, con un ángulo de 120 grados entre los dos tramos. ¿Cuál es el cuadrado de la distancia en línea recta desde el punto de partida hasta el final, en kilómetros cuadrados?"
+      },
+      "answer": "49",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "distance",
+          "text": {
+            "en": "distance",
+            "de": "Luftlinie",
+            "tr": "uzaklığın",
+            "es": "distancia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_srt_d_11__g8",
+      "concept": "ccss_hsg_srt_d_11",
+      "text": {
+        "en": "A triangle has sides 6 m and 8 m, with an angle of 90 degrees between them. What is the length of the third side squared, in square metres?",
+        "de": "Ein Dreieck hat die Seiten 6 m und 8 m, und der Winkel zwischen ihnen beträgt 90 Grad. Wie groß ist das Quadrat der Länge der dritten Seite in Quadratmetern?",
+        "tr": "Bir üçgenin kenarları 6 m ve 8 m'dir ve aralarındaki açı 90 derecedir. Üçüncü kenarın karesi kaç metrekaredir?",
+        "es": "Un triángulo tiene lados de 6 m y 8 m, con un ángulo de 90 grados entre ellos. ¿Cuál es el cuadrado de la longitud del tercer lado, en metros cuadrados?"
+      },
+      "answer": "100",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "angle",
+          "text": {
+            "en": "angle",
+            "de": "Winkel",
+            "tr": "açı",
+            "es": "ángulo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

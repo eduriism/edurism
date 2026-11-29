@@ -1,0 +1,171 @@
+{
+  "concept": "ccss_2_nbt_a_1",
+  "assessable": true,
+  "stats": {
+    "candidates": 6,
+    "rejected_by_code": 9,
+    "accepted_by_check": 5
+  },
+  "questions": [
+    {
+      "id": "ccss_2_nbt_a_1__g1",
+      "concept": "ccss_2_nbt_a_1",
+      "text": {
+        "en": "A box holds 2 hundreds, 6 tens and 5 ones of pencils. How many pencils are in the box?",
+        "de": "In einer Schachtel sind 2 Hunderter, 6 Zehner und 5 Einer Bleistifte. Wie viele Bleistifte sind in der Schachtel?",
+        "tr": "Bir kutuda 2 yüzlük, 6 onluk ve 5 birlik kalem vardır. Kutuda kaç kalem vardır?",
+        "es": "Una caja tiene 2 centenas, 6 decenas y 5 unidades de lápices. ¿Cuántos lápices hay en la caja?"
+      },
+      "answer": "265",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "ones",
+          "text": {
+            "en": "ones",
+            "de": "Einer",
+            "tr": "birlik",
+            "es": "unidades"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_nbt_a_1__g2",
+      "concept": "ccss_2_nbt_a_1",
+      "text": {
+        "en": "A box holds 7 hundreds, 3 tens and 0 ones of pencils. How many pencils are in the box?",
+        "de": "In einer Schachtel sind 7 Hunderter, 3 Zehner und 0 Einer Bleistifte. Wie viele Bleistifte sind in der Schachtel?",
+        "tr": "Bir kutuda 7 yüzlük, 3 onluk ve 0 birlik kalem vardır. Kutuda kaç kalem vardır?",
+        "es": "Una caja tiene 7 centenas, 3 decenas y 0 unidades de lápices. ¿Cuántos lápices hay en la caja?"
+      },
+      "answer": "730",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "ones",
+          "text": {
+            "en": "ones",
+            "de": "Einer",
+            "tr": "birlik",
+            "es": "unidades"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_nbt_a_1__g3",
+      "concept": "ccss_2_nbt_a_1",
+      "text": {
+        "en": "A number has 5 hundreds, 0 tens and 2 ones. What is the number?",
+        "de": "Eine Zahl hat 5 Hunderter, 0 Zehner und 2 Einer. Wie heißt die Zahl?",
+        "tr": "Bir sayıda 5 yüzlük, 0 onluk ve 2 birlik vardır. Bu sayı nedir?",
+        "es": "Un número tiene 5 centenas, 0 decenas y 2 unidades. ¿Cuál es el número?"
+      },
+      "answer": "502",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "hundreds",
+          "text": {
+            "en": "hundreds",
+            "de": "Hunderter",
+            "tr": "yüzlük",
+            "es": "centenas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_nbt_a_1__g4",
+      "concept": "ccss_2_nbt_a_1",
+      "text": {
+        "en": "A number has 8 hundreds, 1 tens and 4 ones. What is the number?",
+        "de": "Eine Zahl hat 8 Hunderter, 1 Zehner und 4 Einer. Wie heißt die Zahl?",
+        "tr": "Bir sayıda 8 yüzlük, 1 onluk ve 4 birlik vardır. Bu sayı nedir?",
+        "es": "Un número tiene 8 centenas, 1 decenas y 4 unidades. ¿Cuál es el número?"
+      },
+      "answer": "814",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "hundreds",
+          "text": {
+            "en": "hundreds",
+            "de": "Hunderter",
+            "tr": "yüzlük",
+            "es": "centenas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_nbt_a_1__g5",
+      "concept": "ccss_2_nbt_a_1",
+      "text": {
+        "en": "A number has 3 hundreds, 9 tens and 0 ones. What is the number?",
+        "de": "Eine Zahl hat 3 Hunderter, 9 Zehner und 0 Einer. Wie heißt die Zahl?",
+        "tr": "Bir sayıda 3 yüzlük, 9 onluk ve 0 birlik vardır. Bu sayı nedir?",
+        "es": "Un número tiene 3 centenas, 9 decenas y 0 unidades. ¿Cuál es el número?"
+      },
+      "answer": "390",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "hundreds",
+          "text": {
+            "en": "hundreds",
+            "de": "Hunderter",
+            "tr": "yüzlük",
+            "es": "centenas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

@@ -1,0 +1,357 @@
+{
+  "concept": "ccss_hss_cp_a_3",
+  "assessable": true,
+  "stats": {
+    "candidates": 9,
+    "rejected_by_code": 5,
+    "accepted_by_check": 8
+  },
+  "questions": [
+    {
+      "id": "ccss_hss_cp_a_3_1",
+      "concept": "ccss_hss_cp_a_3",
+      "answer": "1/6",
+      "answer_type": "fraction",
+      "text": {
+        "de": "Jada wirft einen normalen Würfel und danach wirft sie noch einen normalen Würfel. Wie groß ist die Wahrscheinlichkeit, dass der zweite Wurf eine 5 ist, unter der Bedingung, dass der erste Wurf eine 6 ist?",
+        "en": "Jada rolls one standard number cube, then she rolls another standard number cube. What is the probability that the second roll is a 5 under the condition that the first roll is a 6?",
+        "tr": "Jada standart bir zar atıyor, sonra bir zar daha atıyor. İlk atış 6 olduğu koşulunda, ikinci atışın 5 olma olasılığı nedir?",
+        "es": "Jada lanza un dado normal y luego lanza otro dado normal. ¿Cuál es la probabilidad de que la segunda tirada sea un 5, con la condición de que la primera tirada sea un 6?"
+      },
+      "key_terms": [
+        {
+          "id": "probability",
+          "text": {
+            "de": "Wahrscheinlichkeit",
+            "en": "probability",
+            "tr": "olasılık",
+            "es": "probabilidad"
+          }
+        },
+        {
+          "id": "condition",
+          "text": {
+            "de": "Bedingung",
+            "en": "condition",
+            "tr": "koşul",
+            "es": "condición"
+          }
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "im_9_12",
+      "source_ref": {
+        "name": "Illustrative Mathematics, IM 9–12 Math, Geometry, Unit 8, Lesson 8, Practice Problem 1, part 2",
+        "url": "https://im.kendallhunt.com/HS/students/2/8/8/practice.html"
+      },
+      "origin": "imported",
+      "review": "human"
+    },
+    {
+      "id": "ccss_hss_cp_a_3_2",
+      "concept": "ccss_hss_cp_a_3",
+      "answer": "1/2",
+      "answer_type": "fraction",
+      "text": {
+        "de": "Andre wirft eine faire Münze und danach noch eine faire Münze. Wie groß ist die Wahrscheinlichkeit, dass er bei der zweiten Münze Kopf erhält, unter der Bedingung, dass der erste Wurf Kopf ist?",
+        "en": "Andre flips one fair coin and then flips another fair coin. What is the probability that he gets heads on the second coin under the condition that the first flip is heads?",
+        "tr": "Andre bir adil madeni parayı atıyor ve sonra bir adil madeni para daha atıyor. İlk atış yazı geldiği koşulunda, ikinci parada yazı gelme olasılığı nedir?",
+        "es": "Andre lanza una moneda justa y luego lanza otra moneda justa. ¿Cuál es la probabilidad de que salga cara en la segunda moneda, con la condición de que el primer lanzamiento sea cara?"
+      },
+      "key_terms": [
+        {
+          "id": "probability",
+          "text": {
+            "de": "Wahrscheinlichkeit",
+            "en": "probability",
+            "tr": "olasılık",
+            "es": "probabilidad"
+          }
+        },
+        {
+          "id": "condition",
+          "text": {
+            "de": "Bedingung",
+            "en": "condition",
+            "tr": "koşul",
+            "es": "condición"
+          }
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "im_9_12",
+      "source_ref": {
+        "name": "Illustrative Mathematics, IM 9–12 Math, Geometry, Unit 8, Lesson 9, Practice Problem 5, part 2 (From Unit 8, Lesson 8)",
+        "url": "https://im.kendallhunt.com/HS/students/2/8/9/practice.html"
+      },
+      "origin": "imported",
+      "review": "human"
+    },
+    {
+      "id": "ccss_hss_cp_a_3__g1",
+      "concept": "ccss_hss_cp_a_3",
+      "text": {
+        "en": "A bag has 4 red balls and 6 blue balls. Two balls are drawn one after the other without replacement. Given that the first ball is red, what is the probability that the second ball is also red? Give the answer as a fraction.",
+        "de": "Ein Beutel enthält 4 rote Bälle und 6 blaue Bälle. Es werden nacheinander zwei Bälle ohne Zurücklegen gezogen. Angenommen, der erste Ball ist rot: Wie groß ist die Wahrscheinlichkeit, dass der zweite Ball ebenfalls rot ist? Gib die Antwort als Bruch an.",
+        "tr": "Bir torbada 4 kırmızı top ve 6 mavi top var. Toplar geri koymadan, biri ardından diğeri olmak üzere çekiliyor. İlk topun kırmızı olduğu bilindiğine göre, ikinci topun da kırmızı olma olasılığı nedir? Cevabı kesir olarak verin.",
+        "es": "Una bolsa tiene 4 pelotas rojas y 6 pelotas azules. Se sacan dos pelotas una tras otra sin reemplazo. Sabiendo que la primera pelota es roja, ¿cuál es la probabilidad de que la segunda pelota también sea roja? Dé la respuesta como fracción."
+      },
+      "answer": "1/3",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "without_replacement",
+          "text": {
+            "en": "without replacement",
+            "de": "ohne Zurücklegen",
+            "tr": "geri koymadan",
+            "es": "sin reemplazo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_cp_a_3__g2",
+      "concept": "ccss_hss_cp_a_3",
+      "text": {
+        "en": "In a survey of 50 people, 20 people like tea, 25 people like coffee, and 10 people like both. Given that a person likes tea, what is the probability that the person also likes coffee? Give the answer as a fraction.",
+        "de": "In einer Umfrage mit 50 Personen mögen 20 Personen Tee, 25 Personen mögen Kaffee und 10 Personen mögen beides. Angenommen, eine Person mag Tee: Wie groß ist die Wahrscheinlichkeit, dass diese Person auch Kaffee mag? Gib die Antwort als Bruch an.",
+        "tr": "50 kişilik bir anket çalışmasında, 20 kişi çayı, 25 kişi kahveyi sevmektedir ve 10 kişi her ikisini de sevmektedir. Bir kişinin çayı sevdiği bilindiğine göre, bu kişinin kahveyi de sevme olasılığı nedir? Cevabı kesir olarak verin.",
+        "es": "En una encuesta de 50 personas, a 20 personas les gusta el té, a 25 personas les gusta el café y a 10 personas les gustan ambos. Sabiendo que a una persona le gusta el té, ¿cuál es la probabilidad de que a esa persona también le guste el café? Dé la respuesta como fracción."
+      },
+      "answer": "0.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "survey",
+          "text": {
+            "en": "survey",
+            "de": "Umfrage",
+            "tr": "anket",
+            "es": "encuesta"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_cp_a_3__g3",
+      "concept": "ccss_hss_cp_a_3",
+      "text": {
+        "en": "In a class of 30 students, 12 students wear glasses. Of these 12 students, 3 are boys. What is the probability that a student chosen at random is a boy, given that the student wears glasses? Give the answer as a fraction.",
+        "de": "In einer Klasse mit 30 Schülerinnen und Schülern tragen 12 Schülerinnen und Schüler eine Brille. Von diesen 12 Schülerinnen und Schülern sind 3 Jungen. Wie groß ist die Wahrscheinlichkeit, dass ein zufällig ausgewählter Schüler ein Junge ist, angenommen, der Schüler trägt eine Brille? Gib die Antwort als Bruch an.",
+        "tr": "30 öğrencilik bir sınıfta, 12 öğrenci gözlük takmaktadır. Bu 12 öğrencinin 3 tanesi erkektir. Gözlük takan bir öğrencinin olduğu bilindiğine göre, rastgele seçilen bir öğrencinin erkek olma olasılığı nedir? Cevabı kesir olarak verin.",
+        "es": "En una clase de 30 estudiantes, 12 estudiantes usan gafas. De estos 12 estudiantes, 3 son chicos. ¿Cuál es la probabilidad de que un estudiante elegido al azar sea un chico, sabiendo que el estudiante usa gafas? Dé la respuesta como fracción."
+      },
+      "answer": "0.25",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "glasses",
+          "text": {
+            "en": "glasses",
+            "de": "Brille",
+            "tr": "gözlük",
+            "es": "gafas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_cp_a_3__g4",
+      "concept": "ccss_hss_cp_a_3",
+      "text": {
+        "en": "A bag has 6 red balls and 4 blue balls. Two balls are drawn one after the other without replacement. Given that the first ball is red, what is the probability that the second ball is also red? Give the answer as a fraction.",
+        "de": "Ein Beutel enthält 6 rote Bälle und 4 blaue Bälle. Es werden nacheinander zwei Bälle ohne Zurücklegen gezogen. Angenommen, der erste Ball ist rot: Wie groß ist die Wahrscheinlichkeit, dass der zweite Ball ebenfalls rot ist? Gib die Antwort als Bruch an.",
+        "tr": "Bir torbada 6 kırmızı top ve 4 mavi top var. Toplar geri koymadan, biri ardından diğeri olmak üzere çekiliyor. İlk topun kırmızı olduğu bilindiğine göre, ikinci topun da kırmızı olma olasılığı nedir? Cevabı kesir olarak verin.",
+        "es": "Una bolsa tiene 6 pelotas rojas y 4 pelotas azules. Se sacan dos pelotas una tras otra sin reemplazo. Sabiendo que la primera pelota es roja, ¿cuál es la probabilidad de que la segunda pelota también sea roja? Dé la respuesta como fracción."
+      },
+      "answer": "5/9",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "without_replacement",
+          "text": {
+            "en": "without replacement",
+            "de": "ohne Zurücklegen",
+            "tr": "geri koymadan",
+            "es": "sin reemplazo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_cp_a_3__g5",
+      "concept": "ccss_hss_cp_a_3",
+      "text": {
+        "en": "In a survey of 80 people, 40 people like tea, 30 people like coffee, and 12 people like both. Given that a person likes tea, what is the probability that the person also likes coffee? Give the answer as a fraction.",
+        "de": "In einer Umfrage mit 80 Personen mögen 40 Personen Tee, 30 Personen mögen Kaffee und 12 Personen mögen beides. Angenommen, eine Person mag Tee: Wie groß ist die Wahrscheinlichkeit, dass diese Person auch Kaffee mag? Gib die Antwort als Bruch an.",
+        "tr": "80 kişilik bir anket çalışmasında, 40 kişi çayı, 30 kişi kahveyi sevmektedir ve 12 kişi her ikisini de sevmektedir. Bir kişinin çayı sevdiği bilindiğine göre, bu kişinin kahveyi de sevme olasılığı nedir? Cevabı kesir olarak verin.",
+        "es": "En una encuesta de 80 personas, a 40 personas les gusta el té, a 30 personas les gusta el café y a 12 personas les gustan ambos. Sabiendo que a una persona le gusta el té, ¿cuál es la probabilidad de que a esa persona también le guste el café? Dé la respuesta como fracción."
+      },
+      "answer": "0.3",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "survey",
+          "text": {
+            "en": "survey",
+            "de": "Umfrage",
+            "tr": "anket",
+            "es": "encuesta"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_cp_a_3__g6",
+      "concept": "ccss_hss_cp_a_3",
+      "text": {
+        "en": "A bag has 5 red balls and 3 blue balls. Two balls are drawn one after the other without replacement. Given that the first ball is red, what is the probability that the second ball is also red? Give the answer as a fraction.",
+        "de": "Ein Beutel enthält 5 rote Bälle und 3 blaue Bälle. Es werden nacheinander zwei Bälle ohne Zurücklegen gezogen. Angenommen, der erste Ball ist rot: Wie groß ist die Wahrscheinlichkeit, dass der zweite Ball ebenfalls rot ist? Gib die Antwort als Bruch an.",
+        "tr": "Bir torbada 5 kırmızı top ve 3 mavi top var. Toplar geri koymadan, biri ardından diğeri olmak üzere çekiliyor. İlk topun kırmızı olduğu bilindiğine göre, ikinci topun da kırmızı olma olasılığı nedir? Cevabı kesir olarak verin.",
+        "es": "Una bolsa tiene 5 pelotas rojas y 3 pelotas azules. Se sacan dos pelotas una tras otra sin reemplazo. Sabiendo que la primera pelota es roja, ¿cuál es la probabilidad de que la segunda pelota también sea roja? Dé la respuesta como fracción."
+      },
+      "answer": "4/7",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "without_replacement",
+          "text": {
+            "en": "without replacement",
+            "de": "ohne Zurücklegen",
+            "tr": "geri koymadan",
+            "es": "sin reemplazo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_cp_a_3__g7",
+      "concept": "ccss_hss_cp_a_3",
+      "text": {
+        "en": "In a class of 40 students, 20 students wear glasses. Of these 20 students, 5 are boys. What is the probability that a student chosen at random is a boy, given that the student wears glasses? Give the answer as a fraction.",
+        "de": "In einer Klasse mit 40 Schülerinnen und Schülern tragen 20 Schülerinnen und Schüler eine Brille. Von diesen 20 Schülerinnen und Schülern sind 5 Jungen. Wie groß ist die Wahrscheinlichkeit, dass ein zufällig ausgewählter Schüler ein Junge ist, angenommen, der Schüler trägt eine Brille? Gib die Antwort als Bruch an.",
+        "tr": "40 öğrencilik bir sınıfta, 20 öğrenci gözlük takmaktadır. Bu 20 öğrencinin 5 tanesi erkektir. Gözlük takan bir öğrencinin olduğu bilindiğine göre, rastgele seçilen bir öğrencinin erkek olma olasılığı nedir? Cevabı kesir olarak verin.",
+        "es": "En una clase de 40 estudiantes, 20 estudiantes usan gafas. De estos 20 estudiantes, 5 son chicos. ¿Cuál es la probabilidad de que un estudiante elegido al azar sea un chico, sabiendo que el estudiante usa gafas? Dé la respuesta como fracción."
+      },
+      "answer": "0.25",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "glasses",
+          "text": {
+            "en": "glasses",
+            "de": "Brille",
+            "tr": "gözlük",
+            "es": "gafas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_cp_a_3__g8",
+      "concept": "ccss_hss_cp_a_3",
+      "text": {
+        "en": "In a class of 25 students, 10 students wear glasses. Of these 10 students, 4 are boys. What is the probability that a student chosen at random is a boy, given that the student wears glasses? Give the answer as a fraction.",
+        "de": "In einer Klasse mit 25 Schülerinnen und Schülern tragen 10 Schülerinnen und Schüler eine Brille. Von diesen 10 Schülerinnen und Schülern sind 4 Jungen. Wie groß ist die Wahrscheinlichkeit, dass ein zufällig ausgewählter Schüler ein Junge ist, angenommen, der Schüler trägt eine Brille? Gib die Antwort als Bruch an.",
+        "tr": "25 öğrencilik bir sınıfta, 10 öğrenci gözlük takmaktadır. Bu 10 öğrencinin 4 tanesi erkektir. Gözlük takan bir öğrencinin olduğu bilindiğine göre, rastgele seçilen bir öğrencinin erkek olma olasılığı nedir? Cevabı kesir olarak verin.",
+        "es": "En una clase de 25 estudiantes, 10 estudiantes usan gafas. De estos 10 estudiantes, 4 son chicos. ¿Cuál es la probabilidad de que un estudiante elegido al azar sea un chico, sabiendo que el estudiante usa gafas? Dé la respuesta como fracción."
+      },
+      "answer": "0.4",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "glasses",
+          "text": {
+            "en": "glasses",
+            "de": "Brille",
+            "tr": "gözlük",
+            "es": "gafas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

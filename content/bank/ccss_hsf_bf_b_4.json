@@ -1,0 +1,187 @@
+{
+  "concept": "ccss_hsf_bf_b_4",
+  "assessable": true,
+  "stats": {
+    "candidates": 10,
+    "rejected_by_code": 4,
+    "accepted_by_check": 10
+  },
+  "questions": [
+    {
+      "id": "ccss_hsf_bf_b_4__g1",
+      "concept": "ccss_hsf_bf_b_4",
+      "text": {
+        "en": "Let $f(x) = x^3 + 1$. What is $f^{-1}(9)$?",
+        "de": "Sei $f(x) = x^3 + 1$. Was ist $f^{-1}(9)$?",
+        "tr": "$f(x) = x^3 + 1$ olsun. $f^{-1}(9)$ kaçtır?",
+        "es": "Sea $f(x) = x^3 + 1$. ¿Cuánto es $f^{-1}(9)$?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_bf_b_4__g2",
+      "concept": "ccss_hsf_bf_b_4",
+      "text": {
+        "en": "Let $f(x) = \\frac{x + 1}{2}$. What is $f^{-1}(3)$?",
+        "de": "Sei $f(x) = \\frac{x + 1}{2}$. Was ist $f^{-1}(3)$?",
+        "tr": "$f(x) = \\frac{x + 1}{2}$ olsun. $f^{-1}(3)$ kaçtır?",
+        "es": "Sea $f(x) = \\frac{x + 1}{2}$. ¿Cuánto es $f^{-1}(3)$?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_bf_b_4__g3",
+      "concept": "ccss_hsf_bf_b_4",
+      "text": {
+        "en": "Let $f(x) = \\frac{6}{x}$ for $x \\neq 0$. What is $f^{-1}(2)$?",
+        "de": "Sei $f(x) = \\frac{6}{x}$ für $x \\neq 0$. Was ist $f^{-1}(2)$?",
+        "tr": "$f(x) = \\frac{6}{x}$, $x \\neq 0$ olsun. $f^{-1}(2)$ kaçtır?",
+        "es": "Sea $f(x) = \\frac{6}{x}$ para $x \\neq 0$. ¿Cuánto es $f^{-1}(2)$?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_bf_b_4__g4",
+      "concept": "ccss_hsf_bf_b_4",
+      "text": {
+        "en": "Let $f(x) = \\frac{12}{x}$ for $x \\neq 0$. What is $f^{-1}(4)$?",
+        "de": "Sei $f(x) = \\frac{12}{x}$ für $x \\neq 0$. Was ist $f^{-1}(4)$?",
+        "tr": "$f(x) = \\frac{12}{x}$, $x \\neq 0$ olsun. $f^{-1}(4)$ kaçtır?",
+        "es": "Sea $f(x) = \\frac{12}{x}$ para $x \\neq 0$. ¿Cuánto es $f^{-1}(4)$?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_bf_b_4__g5",
+      "concept": "ccss_hsf_bf_b_4",
+      "text": {
+        "en": "Let $f(x) = \\frac{2x - 3}{x + 1}$. Find $f^{-1}(0)$, giving the answer as a fraction if needed.",
+        "de": "Sei $f(x) = \\frac{2x - 3}{x + 1}$. Bestimme $f^{-1}(0)$und gib die Antwort, falls nötig, als Bruch an.",
+        "tr": "$f(x) = \\frac{2x - 3}{x + 1}$ olsun. $f^{-1}(0)$ değerini bulun. Gerekirse cevabı kesir olarak verin.",
+        "es": "Sea $f(x) = \\frac{2x - 3}{x + 1}$. Halla $f^{-1}(0)$, dando la respuesta como fracción si es necesario."
+      },
+      "answer": "1.5",
+      "answer_type": "decimal",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_bf_b_4__g6",
+      "concept": "ccss_hsf_bf_b_4",
+      "text": {
+        "en": "Let $f(x) = \\frac{x + 4}{3}$. What is $f^{-1}(5)$?",
+        "de": "Sei $f(x) = \\frac{x + 4}{3}$. Was ist $f^{-1}(5)$?",
+        "tr": "$f(x) = \\frac{x + 4}{3}$ olsun. $f^{-1}(5)$ kaçtır?",
+        "es": "Sea $f(x) = \\frac{x + 4}{3}$. ¿Cuánto es $f^{-1}(5)$?"
+      },
+      "answer": "11",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_bf_b_4__g7",
+      "concept": "ccss_hsf_bf_b_4",
+      "text": {
+        "en": "Let $f(x) = x^3 - 4$. What is $f^{-1}(23)$?",
+        "de": "Sei $f(x) = x^3 - 4$. Was ist $f^{-1}(23)$?",
+        "tr": "$f(x) = x^3 - 4$ olsun. $f^{-1}(23)$ kaçtır?",
+        "es": "Sea $f(x) = x^3 - 4$. ¿Cuánto es $f^{-1}(23)$?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_bf_b_4__g8",
+      "concept": "ccss_hsf_bf_b_4",
+      "text": {
+        "en": "Let $f(x) = \\frac{3x - 1}{x + 2}$. Find $f^{-1}(1)$, giving the answer as a fraction if needed.",
+        "de": "Sei $f(x) = \\frac{3x - 1}{x + 2}$. Bestimme $f^{-1}(1)$und gib die Antwort, falls nötig, als Bruch an.",
+        "tr": "$f(x) = \\frac{3x - 1}{x + 2}$ olsun. $f^{-1}(1)$ değerini bulun. Gerekirse cevabı kesir olarak verin.",
+        "es": "Sea $f(x) = \\frac{3x - 1}{x + 2}$. Halla $f^{-1}(1)$, dando la respuesta como fracción si es necesario."
+      },
+      "answer": "1.5",
+      "answer_type": "decimal",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

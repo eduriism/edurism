@@ -1,0 +1,62 @@
+{
+  "concept": "uni_calculus_2__integration_by_parts",
+  "assessable": true,
+  "stats": {
+    "candidates": 7,
+    "rejected_by_code": 9,
+    "accepted_by_check": 2
+  },
+  "questions": [
+    {
+      "id": "uni_calculus_2__integration_by_parts__g1",
+      "concept": "uni_calculus_2__integration_by_parts",
+      "text": {
+        "en": "Find $\\int_0^{1} x\\,e^{ax}\\,dx$ for $a = 1$.",
+        "tr": "$a = 1$ için $\\int_0^{1} x\\,e^{ax}\\,dx$ integralini bulun.",
+        "es": "Calcula $\\int_0^{1} x\\,e^{ax}\\,dx$ para $a = 1$."
+      },
+      "answer": "1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "integral",
+          "text": {
+            "en": "int",
+            "tr": "integral",
+            "es": "int"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_2__integration_by_parts__g2",
+      "concept": "uni_calculus_2__integration_by_parts",
+      "text": {
+        "en": "Evaluate $\\int_0^{1} x\\,e^{x}\\,dx$ exactly.",
+        "de": "Berechne $\\int_0^{1} x\\,e^{x}\\,dx$ exakt.",
+        "tr": "$\\int_0^{1} x\\,e^{x}\\,dx$ integralini tam olarak hesaplayın.",
+        "es": "Evalúa $\\int_0^{1} x\\,e^{x}\\,dx$ de forma exacta."
+      },
+      "answer": "1",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

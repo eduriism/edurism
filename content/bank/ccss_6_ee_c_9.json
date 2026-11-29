@@ -1,0 +1,339 @@
+{
+  "concept": "ccss_6_ee_c_9",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_6_ee_c_9__g1",
+      "concept": "ccss_6_ee_c_9",
+      "text": {
+        "en": "A car moves at a constant speed of 40 km per hour. The distance it travels is $d = 40t$ km, where $t$ is the time in hours. What is the distance after 2 hours, in kilometres?",
+        "de": "Ein Auto fährt mit einer konstanten Geschwindigkeit von 40 km pro Stunde. Die Strecke, die es zurücklegt, ist $d = 40t$ km, wobei $t$ die Zeit in Stunden ist. Wie groß ist die Strecke nach 2 Stunden, in Kilometern?",
+        "tr": "Bir araba saatte sabit 40 km hızla hareket ediyor. Aldığı yol $d = 40t$ km'dir; burada $t$ saat cinsinden zamandır. 2 saat sonra alınan yol kaç kilometredir?",
+        "es": "Un coche se mueve a una velocidad constante de 40 km por hora. La distancia que recorre es $d = 40t$ km, donde $t$ es el tiempo en horas. ¿Cuál es la distancia después de 2 horas, en kilómetros?"
+      },
+      "answer": "80",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "constant_speed",
+          "text": {
+            "en": "constant speed",
+            "de": "konstanten Geschwindigkeit",
+            "tr": "sabit",
+            "es": "velocidad constante"
+          }
+        },
+        {
+          "id": "distance",
+          "text": {
+            "en": "distance",
+            "de": "Strecke",
+            "tr": "yol",
+            "es": "distancia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ee_c_9__g2",
+      "concept": "ccss_6_ee_c_9",
+      "text": {
+        "en": "A plant is 2 cm tall and grows 5 cm every week. Its height is $h = 2 + 5w$ cm, where $w$ is the number of weeks. How tall is the plant after 6 weeks, in centimetres?",
+        "de": "Eine Pflanze ist 2 cm hoch und wächst jede Woche 5 cm. Ihre Höhe ist $h = 2 + 5w$ cm, wobei $w$ die Anzahl der Wochen ist. Wie hoch ist die Pflanze nach 6 Wochen, in Zentimetern?",
+        "tr": "Bir bitkinin boyu 2 cm'dir ve her hafta 5 cm uzar. Boyu $h = 2 + 5w$ cm'dir; burada $w$ hafta sayısıdır. 6 hafta sonra bitki kaç santimetre boyundadır?",
+        "es": "Una planta mide 2 cm de alto y crece 5 cm cada semana. Su altura es $h = 2 + 5w$ cm, donde $w$ es el número de semanas. ¿Qué altura tiene la planta después de 6 semanas, en centímetros?"
+      },
+      "answer": "32",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "height",
+          "text": {
+            "en": "tall",
+            "de": "hoch",
+            "tr": "boy",
+            "es": "alto"
+          }
+        },
+        {
+          "id": "weeks",
+          "text": {
+            "en": "weeks",
+            "de": "Wochen",
+            "tr": "hafta",
+            "es": "semanas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ee_c_9__g3",
+      "concept": "ccss_6_ee_c_9",
+      "text": {
+        "en": "A taxi charges 5 euros to start, then 2 euros for each kilometre. The total cost is $C = 5 + 2k$, where $k$ is the number of kilometres. What is the cost for 6 kilometres, in euros?",
+        "de": "Ein Taxi kostet 5 Euro Grundgebühr, dann 2 Euro für jeden Kilometer. Die Gesamtkosten sind $C = 5 + 2k$, wobei $k$ die Anzahl der Kilometer ist. Wie hoch sind die Kosten für 6 Kilometer, in Euro?",
+        "tr": "Bir taksi başlangıç ücreti olarak 5 euro, sonra her kilometre için 2 euro alır. Toplam ücret $C = 5 + 2k$ şeklindedir; burada $k$ kilometre sayısıdır. 6 kilometrelik yolculuğun ücreti kaç eurodur?",
+        "es": "Un taxi cobra 5 euros por el inicio del servicio, y después 2 euros por cada kilómetro. El coste total es $C = 5 + 2k$, donde $k$ es el número de kilómetros. ¿Cuál es el coste por 6 kilómetros, en euros?"
+      },
+      "answer": "17",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "kilometre",
+          "text": {
+            "en": "kilometres",
+            "de": "Kilometer",
+            "tr": "kilometre",
+            "es": "kilómetros"
+          }
+        },
+        {
+          "id": "total_cost",
+          "text": {
+            "en": "cost",
+            "de": "Kosten",
+            "tr": "ücret",
+            "es": "coste"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ee_c_9__g4",
+      "concept": "ccss_6_ee_c_9",
+      "text": {
+        "en": "A plant is 10 cm tall and grows 3 cm every week. Its height is $h = 10 + 3w$ cm, where $w$ is the number of weeks. How tall is the plant after 4 weeks, in centimetres?",
+        "de": "Eine Pflanze ist 10 cm hoch und wächst jede Woche 3 cm. Ihre Höhe ist $h = 10 + 3w$ cm, wobei $w$ die Anzahl der Wochen ist. Wie hoch ist die Pflanze nach 4 Wochen, in Zentimetern?",
+        "tr": "Bir bitkinin boyu 10 cm'dir ve her hafta 3 cm uzar. Boyu $h = 10 + 3w$ cm'dir; burada $w$ hafta sayısıdır. 4 hafta sonra bitki kaç santimetre boyundadır?",
+        "es": "Una planta mide 10 cm de alto y crece 3 cm cada semana. Su altura es $h = 10 + 3w$ cm, donde $w$ es el número de semanas. ¿Qué altura tiene la planta después de 4 semanas, en centímetros?"
+      },
+      "answer": "22",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "height",
+          "text": {
+            "en": "tall",
+            "de": "hoch",
+            "tr": "boy",
+            "es": "alto"
+          }
+        },
+        {
+          "id": "weeks",
+          "text": {
+            "en": "weeks",
+            "de": "Wochen",
+            "tr": "hafta",
+            "es": "semanas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ee_c_9__g5",
+      "concept": "ccss_6_ee_c_9",
+      "text": {
+        "en": "A tank holds 100 litres of water. Water drains out at 4 litres per minute, so the amount left is $V = 100 - 4m$ litres, where $m$ is the number of minutes. How many litres are left after 10 minutes?",
+        "de": "Ein Tank enthält 100 Liter Wasser. Das Wasser fließt mit 4 Litern pro Minute ab, sodass die verbleibende Menge $V = 100 - 4m$ Liter beträgt, wobei $m$ die Anzahl der Minuten ist. Wie viele Liter sind nach 10 Minuten noch übrig?",
+        "tr": "Bir tankta 100 litre su vardır. Su dakikada 4 litre boşalır, bu yüzden kalan miktar $V = 100 - 4m$ litredir; burada $m$ dakika sayısıdır. 10 dakika sonra kaç litre su kalır?",
+        "es": "Un depósito contiene 100 litros de agua. El agua sale a razón de 4 litros por minuto, así que la cantidad que queda es $V = 100 - 4m$ litros, donde $m$ es el número de minutos. ¿Cuántos litros quedan después de 10 minutos?"
+      },
+      "answer": "60",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "litres",
+          "text": {
+            "en": "litres",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litros"
+          }
+        },
+        {
+          "id": "drains",
+          "text": {
+            "en": "drains",
+            "de": "fließt ab",
+            "tr": "boşalır",
+            "es": "sale"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ee_c_9__g6",
+      "concept": "ccss_6_ee_c_9",
+      "text": {
+        "en": "A car moves at a constant speed of 65 km per hour. The distance it travels is $d = 65t$ km, where $t$ is the time in hours. What is the distance after 3 hours, in kilometres?",
+        "de": "Ein Auto fährt mit einer konstanten Geschwindigkeit von 65 km pro Stunde. Die Strecke, die es zurücklegt, ist $d = 65t$ km, wobei $t$ die Zeit in Stunden ist. Wie groß ist die Strecke nach 3 Stunden, in Kilometern?",
+        "tr": "Bir araba saatte sabit 65 km hızla hareket ediyor. Aldığı yol $d = 65t$ km'dir; burada $t$ saat cinsinden zamandır. 3 saat sonra alınan yol kaç kilometredir?",
+        "es": "Un coche se mueve a una velocidad constante de 65 km por hora. La distancia que recorre es $d = 65t$ km, donde $t$ es el tiempo en horas. ¿Cuál es la distancia después de 3 horas, en kilómetros?"
+      },
+      "answer": "195",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "constant_speed",
+          "text": {
+            "en": "constant speed",
+            "de": "konstanten Geschwindigkeit",
+            "tr": "sabit",
+            "es": "velocidad constante"
+          }
+        },
+        {
+          "id": "distance",
+          "text": {
+            "en": "distance",
+            "de": "Strecke",
+            "tr": "yol",
+            "es": "distancia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ee_c_9__g7",
+      "concept": "ccss_6_ee_c_9",
+      "text": {
+        "en": "A number of identical pencils costs 3 euros each. The total cost is $y = 3x$ euros, where $x$ is the number of pencils. If $y = 24$ euros, how many pencils were bought?",
+        "de": "Eine Anzahl gleicher Bleistifte kostet jeweils 3 Euro. Die Gesamtkosten sind $y = 3x$ Euro, wobei $x$ die Anzahl der Bleistifte ist. Wenn $y = 24$ Euro ist, wie viele Bleistifte wurden gekauft?",
+        "tr": "Aynı özellikteki bir grup kalem, her biri 3 euro olacak şekilde alınıyor. Toplam ücret $y = 3x$ eurodur; burada $x$ kalem sayısıdır. $y = 24$ euro ise kaç kalem satın alınmıştır?",
+        "es": "Se compran varios lápices idénticos que cuestan 3 euros cada uno. El coste total es $y = 3x$ euros, donde $x$ es el número de lápices. Si $y = 24$ euros, ¿cuántos lápices se compraron?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "identical",
+          "text": {
+            "en": "identical",
+            "de": "gleicher",
+            "tr": "aynı",
+            "es": "idénticos"
+          }
+        },
+        {
+          "id": "pencils",
+          "text": {
+            "en": "pencils",
+            "de": "Bleistifte",
+            "tr": "kalem",
+            "es": "lápices"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ee_c_9__g8",
+      "concept": "ccss_6_ee_c_9",
+      "text": {
+        "en": "A taxi charges 3 euros to start, then 4 euros for each kilometre. The total cost is $C = 3 + 4k$, where $k$ is the number of kilometres. What is the cost for 5 kilometres, in euros?",
+        "de": "Ein Taxi kostet 3 Euro Grundgebühr, dann 4 Euro für jeden Kilometer. Die Gesamtkosten sind $C = 3 + 4k$, wobei $k$ die Anzahl der Kilometer ist. Wie hoch sind die Kosten für 5 Kilometer, in Euro?",
+        "tr": "Bir taksi başlangıç ücreti olarak 3 euro, sonra her kilometre için 4 euro alır. Toplam ücret $C = 3 + 4k$ şeklindedir; burada $k$ kilometre sayısıdır. 5 kilometrelik yolculuğun ücreti kaç eurodur?",
+        "es": "Un taxi cobra 3 euros por el inicio del servicio, y después 4 euros por cada kilómetro. El coste total es $C = 3 + 4k$, donde $k$ es el número de kilómetros. ¿Cuál es el coste por 5 kilómetros, en euros?"
+      },
+      "answer": "23",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "kilometre",
+          "text": {
+            "en": "kilometres",
+            "de": "Kilometer",
+            "tr": "kilometre",
+            "es": "kilómetros"
+          }
+        },
+        {
+          "id": "total_cost",
+          "text": {
+            "en": "cost",
+            "de": "Kosten",
+            "tr": "ücret",
+            "es": "coste"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

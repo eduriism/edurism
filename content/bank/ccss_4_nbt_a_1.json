@@ -1,0 +1,286 @@
+{
+  "concept": "ccss_4_nbt_a_1",
+  "assessable": true,
+  "stats": {
+    "candidates": 14,
+    "rejected_by_code": 0,
+    "accepted_by_check": 8
+  },
+  "questions": [
+    {
+      "id": "ccss_4_nbt_a_1__g1",
+      "concept": "ccss_4_nbt_a_1",
+      "text": {
+        "en": "The digit 9 in the number 619 is in the tens place. What is the value of the digit 9 if it moves one place to the left? Give your answer as a whole number.",
+        "de": "Die Ziffer 9 in der Zahl 619 steht an der Zehnerstelle. Welchen Wert hat die Ziffer 9, wenn sie eine Stelle nach links rückt? Gib deine Antwort als ganze Zahl an.",
+        "tr": "619 sayısındaki 9 rakamı onlar basamağındadır. 9 rakamı bir basamak sola taşınırsa değeri nedir? Cevabınızı tam sayı olarak veriniz.",
+        "es": "El dígito 9 en el número 619 está en el lugar de las decenas. ¿Cuál es el valor del dígito 9 si se mueve un lugar a la izquierda? Da tu respuesta como un número entero."
+      },
+      "answer": "900",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "place",
+          "text": {
+            "en": "place",
+            "de": "Stelle",
+            "tr": "basamak",
+            "es": "lugar"
+          }
+        },
+        {
+          "id": "digit",
+          "text": {
+            "en": "digit",
+            "de": "Ziffer",
+            "tr": "rakam",
+            "es": "dígito"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nbt_a_1__g2",
+      "concept": "ccss_4_nbt_a_1",
+      "text": {
+        "en": "In the number 358, the digit 5 is in the hundreds place. How many times greater is its value than the value of the 5 in the tens place?",
+        "de": "In der Zahl 358 steht die 5 an der Stelle der Hunderter. Wie oft so groß ist ihr Wert wie der Wert der 5 an der Stelle der Zehner?",
+        "es": "En el número 358, el dígito 5 está en el lugar de las centenas. ¿Cuántas veces mayor es su valor que el valor del 5 en el lugar de las decenas?"
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "hundreds_place",
+          "text": {
+            "en": "hundreds place",
+            "de": "Stelle der Hunderter",
+            "es": "lugar de las centenas"
+          }
+        },
+        {
+          "id": "times",
+          "text": {
+            "en": "times",
+            "de": "oft",
+            "es": "veces"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nbt_a_1__g4",
+      "concept": "ccss_4_nbt_a_1",
+      "text": {
+        "en": "The digit 7 in the number 972 is worth 700. How many times greater is the value of that 7 than the value of a 7 in the tens place?",
+        "de": "Die Ziffer 7 in der Zahl 972 hat den Stellenwert 700. Wie oft so groß ist der Wert dieser 7 wie der Wert einer 7 an der Zehnerstelle?",
+        "tr": "972 sayısındaki 7 rakamı 700 değerindedir. Bu 7'nin değeri, onlar basamağındaki bir 7'nin değerinden kaç kat büyüktür?",
+        "es": "El dígito 7 en el número 972 vale 700. ¿Cuántas veces mayor es el valor de ese 7 que el valor de un 7 en el lugar de las decenas?"
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "value",
+          "text": {
+            "en": "worth",
+            "de": "Stellenwert",
+            "tr": "değerindedir",
+            "es": "vale"
+          }
+        },
+        {
+          "id": "tens_place",
+          "text": {
+            "en": "tens place",
+            "de": "Zehnerstelle",
+            "tr": "onlar basamağı",
+            "es": "lugar de las decenas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nbt_a_1__g5",
+      "concept": "ccss_4_nbt_a_1",
+      "text": {
+        "en": "In the number 651, the digit 5 is in the hundreds place. How many times greater is its value than the value of the 5 in the tens place?",
+        "de": "In der Zahl 651 steht die Ziffer 5 an der Hunderterstelle. Wie oft so viel ist ihr Wert wie der Wert der 5 an der Zehnerstelle?",
+        "es": "En el número 651, el dígito 5 está en el lugar de las centenas. ¿Cuántas veces mayor es su valor que el valor del 5 en el lugar de las decenas?"
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "hundreds_place",
+          "text": {
+            "en": "hundreds place",
+            "de": "Hunderterstelle",
+            "es": "lugar de las centenas"
+          }
+        },
+        {
+          "id": "times",
+          "text": {
+            "en": "times",
+            "de": "oft",
+            "es": "veces"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nbt_a_1__g6",
+      "concept": "ccss_4_nbt_a_1",
+      "text": {
+        "en": "The digit 9 in the number 293 is in the tens place. What is the value of the digit 9 if it moves one place to the left? Give your answer as a whole number.",
+        "de": "Die Ziffer 9 in der Zahl 293 steht an der Zehnerstelle. Welchen Wert hat die Ziffer 9, wenn sie eine Stelle nach links rückt? Gib deine Antwort als ganze Zahl an.",
+        "tr": "293 sayısındaki 9 rakamı onlar basamağındadır. 9 rakamı bir basamak sola taşınırsa değeri nedir? Cevabınızı tam sayı olarak veriniz.",
+        "es": "El dígito 9 en el número 293 está en el lugar de las decenas. ¿Cuál es el valor del dígito 9 si se mueve un lugar a la izquierda? Da tu respuesta como un número entero."
+      },
+      "answer": "900",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "place",
+          "text": {
+            "en": "place",
+            "de": "Stelle",
+            "tr": "basamak",
+            "es": "lugar"
+          }
+        },
+        {
+          "id": "digit",
+          "text": {
+            "en": "digit",
+            "de": "Ziffer",
+            "tr": "rakam",
+            "es": "dígito"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nbt_a_1__g7",
+      "concept": "ccss_4_nbt_a_1",
+      "text": {
+        "en": "The digit 7 in the number 537 is worth 700. How many times greater is the value of that 7 than the value of a 7 in the tens place?",
+        "de": "Die Ziffer 7 in der Zahl 537 hat den Stellenwert 700. Wie oft so groß ist der Wert dieser 7 wie der Wert einer 7 an der Zehnerstelle?",
+        "tr": "537 sayısındaki 7 rakamı 700 değerindedir. Bu 7'nin değeri, onlar basamağındaki bir 7'nin değerinden kaç kat büyüktür?",
+        "es": "El dígito 7 en el número 537 vale 700. ¿Cuántas veces mayor es el valor de ese 7 que el valor de un 7 en el lugar de las decenas?"
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "value",
+          "text": {
+            "en": "worth",
+            "de": "Stellenwert",
+            "tr": "değerindedir",
+            "es": "vale"
+          }
+        },
+        {
+          "id": "tens_place",
+          "text": {
+            "en": "tens place",
+            "de": "Zehnerstelle",
+            "tr": "onlar basamağı",
+            "es": "lugar de las decenas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nbt_a_1__g8",
+      "concept": "ccss_4_nbt_a_1",
+      "text": {
+        "en": "In the number 485, the digit 5 is in the hundreds place. How many times greater is its value than the value of the 5 in the tens place?",
+        "de": "In der Zahl 485 steht die Ziffer 5 an der Stelle der Hunderter. Wie oft so groß ist ihr Wert wie der Wert der 5 an der Stelle der Zehner?",
+        "es": "En el número 485, el dígito 5 está en el lugar de las centenas. ¿Cuántas veces mayor es su valor que el valor del 5 en el lugar de las decenas?"
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "hundreds_place",
+          "text": {
+            "en": "hundreds place",
+            "de": "Stelle der Hunderter",
+            "es": "lugar de las centenas"
+          }
+        },
+        {
+          "id": "times",
+          "text": {
+            "en": "times",
+            "de": "oft",
+            "es": "veces"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

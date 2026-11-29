@@ -1,0 +1,237 @@
+{
+  "concept": "ccss_k_oa_a_4",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_k_oa_a_4__g1",
+      "concept": "ccss_k_oa_a_4",
+      "text": {
+        "en": "Find the missing number: 1 + ? = 10.",
+        "de": "Finde die fehlende Zahl: 1 + ? = 10.",
+        "es": "Encuentra el número que falta: 1 + ? = 10.",
+        "tr": "Eksik sayıyı bul: 1 + ? = 10."
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "es": "machine",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_oa_a_4__g2",
+      "concept": "ccss_k_oa_a_4",
+      "text": {
+        "en": "You have 8 apples in a bowl. How many more apples do you need to have 10 apples?",
+        "de": "Du hast 8 Äpfel in einer Schüssel. Wie viele Äpfel musst du noch dazulegen, damit du 10 Äpfel hast?",
+        "tr": "Bir kasede 8 elma var. 10 elmaya sahip olmak için kaç elma daha lazım?",
+        "es": "Tienes 8 manzanas en un cuenco. ¿Cuántas manzanas más necesitas para tener 10 manzanas?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_oa_a_4__g3",
+      "concept": "ccss_k_oa_a_4",
+      "text": {
+        "en": "What number do you add to 7 to make 10?",
+        "de": "Welche Zahl musst du zu 7 addieren, damit 10 herauskommt?",
+        "tr": "7 sayısına hangi sayıyı eklersek 10 olur?",
+        "es": "¿Qué número debes sumar a 7 para obtener 10?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "add",
+          "text": {
+            "en": "add",
+            "de": "addieren",
+            "tr": "ekleriz",
+            "es": "sumar"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_oa_a_4__g4",
+      "concept": "ccss_k_oa_a_4",
+      "text": {
+        "en": "A jar has 6 red marbles. How many more marbles are needed to make 10 marbles in total?",
+        "de": "Ein Glas hat 6 rote Murmeln. Wie viele Murmeln werden noch benötigt, damit insgesamt 10 Murmeln da sind?",
+        "tr": "Bir kavanozda 6 kırmızı bilye var. Toplamda 10 bilye yapmak için kaç bilye daha gerekir?",
+        "es": "Un frasco tiene 6 canicas rojas. ¿Cuántas canicas más se necesitan para tener 10 canicas en total?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "total",
+          "text": {
+            "en": "total",
+            "de": "insgesamt",
+            "tr": "Toplamda",
+            "es": "total"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_oa_a_4__g5",
+      "concept": "ccss_k_oa_a_4",
+      "text": {
+        "en": "Find the missing number: 5 + ? = 10.",
+        "de": "Finde die fehlende Zahl: 5 + ? = 10.",
+        "es": "Encuentra el número que falta: 5 + ? = 10.",
+        "tr": "Eksik sayıyı bul: 5 + ? = 10."
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "es": "machine",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_oa_a_4__g6",
+      "concept": "ccss_k_oa_a_4",
+      "text": {
+        "en": "A bus has 2 seats taken out of 10 seats. How many seats are still free?",
+        "de": "Ein Bus hat 10 Sitzplätze, davon sind 2 besetzt. Wie viele Sitzplätze sind noch frei?",
+        "tr": "Bir otobüste 10 koltuktan 2 tanesi dolu. Kaç koltuk hâlâ boş?",
+        "es": "Un autobús tiene 2 asientos ocupados de 10 asientos. ¿Cuántos asientos siguen libres?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "free",
+          "text": {
+            "en": "free",
+            "de": "frei",
+            "tr": "boş",
+            "es": "libres"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_oa_a_4__g7",
+      "concept": "ccss_k_oa_a_4",
+      "text": {
+        "en": "What number do you add to 3 to make 10?",
+        "de": "Welche Zahl musst du zu 3 addieren, damit 10 herauskommt?",
+        "tr": "3 sayısına hangi sayıyı eklersek 10 olur?",
+        "es": "¿Qué número debes sumar a 3 para obtener 10?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "add",
+          "text": {
+            "en": "add",
+            "de": "addieren",
+            "tr": "eklersek",
+            "es": "sumar"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_oa_a_4__g8",
+      "concept": "ccss_k_oa_a_4",
+      "text": {
+        "en": "A jar has 4 red marbles. How many more marbles are needed to make 10 marbles in total?",
+        "de": "Ein Glas hat 4 rote Murmeln. Wie viele Murmeln werden noch benötigt, damit insgesamt 10 Murmeln da sind?",
+        "tr": "Bir kavanozda 4 kırmızı bilye var. Toplamda 10 bilye yapmak için kaç bilye daha gerekir?",
+        "es": "Un frasco tiene 4 canicas rojas. ¿Cuántas canicas más se necesitan para tener 10 canicas en total?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "total",
+          "text": {
+            "en": "total",
+            "de": "insgesamt",
+            "tr": "Toplamda",
+            "es": "total"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

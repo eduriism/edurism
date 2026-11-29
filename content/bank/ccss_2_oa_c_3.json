@@ -1,0 +1,203 @@
+{
+  "concept": "ccss_2_oa_c_3",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_2_oa_c_3__g1",
+      "concept": "ccss_2_oa_c_3",
+      "text": {
+        "en": "There are 7 apples in a bowl. Put them in pairs. How many apples are left without a pair?",
+        "de": "In einer Schale liegen 7 Äpfel. Bilde Paare daraus. Wie viele Äpfel bleiben ohne Paar übrig?",
+        "tr": "Bir kasede 7 elma var. Bunları çiftler halinde koy. Çifti olmadan kaç elma kalır?",
+        "es": "Hay 7 manzanas en un tazón. Ponlas en parejas. ¿Cuántas manzanas quedan sin pareja?"
+      },
+      "answer": "1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "pair",
+          "text": {
+            "en": "pairs",
+            "de": "Paar",
+            "tr": "çiftler",
+            "es": "parejas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_oa_c_3__g2",
+      "concept": "ccss_2_oa_c_3",
+      "text": {
+        "en": "Write the even number 14 as a sum of two equal numbers. What is the number each addend equals?",
+        "de": "Schreibe die gerade Zahl 14 als Summe zweier gleicher Zahlen. Welche Zahl ist jeder Summand?",
+        "tr": "Çift sayı 14'ü iki eşit sayının toplamı olarak yaz. Her toplananın değeri hangi sayıya eşittir?",
+        "es": "Escribe el número par 14 como una suma de dos números iguales. ¿Cuál es el número que vale cada sumando?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "addend",
+          "text": {
+            "en": "sum",
+            "de": "Summand",
+            "tr": "toplananın",
+            "es": "sumando"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_oa_c_3__g3",
+      "concept": "ccss_2_oa_c_3",
+      "text": {
+        "en": "A group has 8 children. Is the number of children odd or even? Answer with 1 for odd and 0 for even.",
+        "de": "Eine Gruppe hat 8 Kinder. Ist die Anzahl der Kinder ungerade oder gerade? Antworte mit 1 für ungerade und 0 für gerade.",
+        "tr": "Bir grupta 8 çocuk var. Çocuk sayısı tek mi çift mi? Tek için 1, çift için 0 ile cevap ver.",
+        "es": "Un grupo tiene 8 niños. ¿El número de niños es impar o par? Responde con 1 para impar y 0 para par."
+      },
+      "answer": "0",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_oa_c_3__g5",
+      "concept": "ccss_2_oa_c_3",
+      "text": {
+        "en": "A group has 13 children. Is the number of children odd or even? Answer with 1 for odd and 0 for even.",
+        "de": "Eine Gruppe hat 13 Kinder. Ist die Anzahl der Kinder ungerade oder gerade? Antworte mit 1 für ungerade und 0 für gerade.",
+        "tr": "Bir grupta 13 çocuk var. Çocuk sayısı tek mi çift mi? Tek için 1, çift için 0 ile cevap ver.",
+        "es": "Un grupo tiene 13 niños. ¿El número de niños es impar o par? Responde con 1 para impar y 0 para par."
+      },
+      "answer": "1",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_oa_c_3__g6",
+      "concept": "ccss_2_oa_c_3",
+      "text": {
+        "en": "You count 10 stickers by 2s: 2, 4, 6, and so on. How many 2s do you say to reach 10?",
+        "de": "Du zählst 10 Sticker in 2er-Schritten: 2, 4, 6, und so weiter. Wie viele 2er sagst du, um 10 zu erreichen?",
+        "tr": "2'şer saymayla 10 çıkartmayı sayıyorsun: 2, 4, 6, ve bu şekilde devam. 10'a ulaşmak için kaç tane 2 söylersin?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_oa_c_3__g7",
+      "concept": "ccss_2_oa_c_3",
+      "text": {
+        "en": "Write the even number 6 as a sum of two equal numbers. What is the number each addend equals?",
+        "de": "Schreibe die gerade Zahl 6 als Summe zweier gleicher Zahlen. Welche Zahl ist jeder Summand?",
+        "tr": "Çift sayı 6'yı iki eşit sayının toplamı olarak yaz. Her toplananın değeri hangi sayıya eşittir?",
+        "es": "Escribe el número par 6 como una suma de dos números iguales. ¿Cuál es el número que vale cada sumando?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "addend",
+          "text": {
+            "en": "sum",
+            "de": "Summand",
+            "tr": "toplananın",
+            "es": "sumando"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_oa_c_3__g8",
+      "concept": "ccss_2_oa_c_3",
+      "text": {
+        "en": "There are 11 apples in a bowl. Put them in pairs. How many apples are left without a pair?",
+        "de": "In einer Schale liegen 11 Äpfel. Bilde Paare daraus. Wie viele Äpfel bleiben ohne Paar übrig?",
+        "tr": "Bir kasede 11 elma var. Bunları çiftler halinde koy. Çifti olmadan kaç elma kalır?",
+        "es": "Hay 11 manzanas en un tazón. Ponlas en parejas. ¿Cuántas manzanas quedan sin pareja?"
+      },
+      "answer": "1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "pair",
+          "text": {
+            "en": "pairs",
+            "de": "Paar",
+            "tr": "çiftler",
+            "es": "parejas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

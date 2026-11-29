@@ -1,0 +1,229 @@
+{
+  "concept": "ccss_6_ee_b_6",
+  "assessable": true,
+  "stats": {
+    "candidates": 27,
+    "rejected_by_code": 3,
+    "accepted_by_check": 10
+  },
+  "questions": [
+    {
+      "id": "ccss_6_ee_b_6_1",
+      "concept": "ccss_6_ee_b_6",
+      "answer": "19",
+      "answer_type": "integer",
+      "text": {
+        "de": "Eine Bastelanleitung sagt, dass die Länge eines roten Bandes 7 Zoll weniger betragen soll als die Länge eines blauen Bandes. Wie lang ist das blaue Band, wenn das rote Band 12 Zoll lang ist?",
+        "en": "Instructions for a craft project say that the length of a piece of red ribbon should be 7 inches less than the length of a piece of blue ribbon. How long is the blue ribbon if the red ribbon is 12 inches?",
+        "tr": "Bir el işi projesinin talimatlarına göre, kırmızı bir şeridin uzunluğu, mavi bir şeridin uzunluğundan 7 inç eksik olmalıdır. Kırmızı şerit 12 inç ise mavi şerit ne kadar uzundur?",
+        "es": "Las instrucciones de un proyecto de manualidades dicen que la longitud de un trozo de cinta roja debe ser 7 pulgadas menor que la longitud de un trozo de cinta azul. ¿Cuánto mide la cinta azul si la cinta roja mide 12 pulgadas?"
+      },
+      "key_terms": [
+        {
+          "id": "length",
+          "text": {
+            "de": "Länge",
+            "en": "length",
+            "tr": "uzunluk",
+            "es": "longitud"
+          }
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "im_6_8",
+      "source_ref": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 6, Unit 6, Lesson 6, Practice Problem 1, part 4",
+        "url": "https://im.kendallhunt.com/MS/students/1/6/6/practice.html"
+      },
+      "origin": "imported",
+      "review": "human"
+    },
+    {
+      "id": "ccss_6_ee_b_6_2",
+      "concept": "ccss_6_ee_b_6",
+      "answer": "6",
+      "answer_type": "integer",
+      "text": {
+        "de": "Tyler hat 3-mal so viele Bücher wie Mai. Tyler hat 18 Bücher. Wie viele Bücher hat Mai?",
+        "en": "Tyler has 3 times as many books as Mai. Tyler has 18 books. How many books does Mai have?",
+        "tr": "Tyler'ın Mai'den 3 kat fazla kitabı var. Tyler'ın 18 kitabı var. Mai'nin kaç kitabı var?",
+        "es": "Tyler tiene 3 veces más libros que Mai. Tyler tiene 18 libros. ¿Cuántos libros tiene Mai?"
+      },
+      "key_terms": [],
+      "translation_status": {
+        "de": "machine",
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "im_6_8",
+      "source_ref": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 6, Unit 6, Lesson 6, Practice Problem 2, part 4",
+        "url": "https://im.kendallhunt.com/MS/students/1/6/6/practice.html"
+      },
+      "origin": "imported",
+      "review": "human"
+    },
+    {
+      "id": "ccss_6_ee_b_6_3",
+      "concept": "ccss_6_ee_b_6",
+      "answer": "43",
+      "answer_type": "integer",
+      "text": {
+        "de": "Kirans Tante ist 17 Jahre älter als Kiran. Wie alt wird Kiran sein, wenn seine Tante 60 Jahre alt ist?",
+        "en": "Kiran’s aunt is 17 years older than Kiran. How old will Kiran be when his aunt is 60 years old?",
+        "tr": "Kiran'ın teyzesi, Kiran'dan 17 yaş büyüktür. Teyzesi 60 yaşında olduğunda Kiran kaç yaşında olacak?",
+        "es": "La tía de Kiran tiene 17 años más que Kiran. ¿Cuántos años tendrá Kiran cuando su tía tenga 60 años?"
+      },
+      "key_terms": [],
+      "translation_status": {
+        "de": "machine",
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "im_6_8",
+      "source_ref": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 6, Unit 6, Lesson 9, Practice Problem 7, part 4 (From Unit 6, Lesson 6)",
+        "url": "https://im.kendallhunt.com/MS/students/1/6/9/practice.html"
+      },
+      "origin": "imported",
+      "review": "human"
+    },
+    {
+      "id": "ccss_6_ee_b_6__g2",
+      "concept": "ccss_6_ee_b_6",
+      "text": {
+        "en": "A box holds 8 pens. Mia has 3 boxes. How many pens does she have in total?",
+        "de": "Eine Schachtel enthält 8 Stifte. Mia hat 3 Schachteln. Wie viele Stifte hat sie insgesamt?",
+        "tr": "Bir kutuda 8 kalem vardır. Mia'nın 3 kutusu var. Toplam kaç kalemi var?",
+        "es": "Una caja contiene 8 bolígrafos. Mia tiene 3 cajas. ¿Cuántos bolígrafos tiene en total?"
+      },
+      "answer": "24",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ee_b_6__g3",
+      "concept": "ccss_6_ee_b_6",
+      "text": {
+        "en": "A number $n$ is doubled and then 3 is added. The result is 17. What is the number $n$?",
+        "de": "Eine Zahl $n$ wird verdoppelt und dann wird 3 addiert. Das Ergebnis ist 17. Wie lautet die Zahl $n$?",
+        "tr": "Bir $n$ sayısı iki katına çıkarılıyor ve sonra 3 ekleniyor. Sonuç 17. Buna göre $n$ sayısı kaçtır?",
+        "es": "Un número $n$ se multiplica por dos y luego se suma 3. El resultado es 17. ¿Cuál es el número $n$?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "doubled",
+          "text": {
+            "en": "doubled",
+            "de": "verdoppelt",
+            "tr": "iki katına",
+            "es": "multiplica por dos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ee_b_6__g4",
+      "concept": "ccss_6_ee_b_6",
+      "text": {
+        "en": "A box holds 5 pens. Mia has 7 boxes. How many pens does she have in total?",
+        "de": "Eine Schachtel enthält 5 Stifte. Mia hat 7 Schachteln. Wie viele Stifte hat sie insgesamt?",
+        "tr": "Bir kutuda 5 kalem vardır. Mia'nın 7 kutusu var. Toplam kaç kalemi var?",
+        "es": "Una caja contiene 5 bolígrafos. Mia tiene 7 cajas. ¿Cuántos bolígrafos tiene en total?"
+      },
+      "answer": "35",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ee_b_6__g6",
+      "concept": "ccss_6_ee_b_6",
+      "text": {
+        "en": "A box holds 6 pens. Mia has 4 boxes. How many pens does she have in total?",
+        "de": "Eine Schachtel enthält 6 Stifte. Mia hat 4 Schachteln. Wie viele Stifte hat sie insgesamt?",
+        "tr": "Bir kutuda 6 kalem vardır. Mia'nın 4 kutusu var. Toplam kaç kalemi var?",
+        "es": "Una caja contiene 6 bolígrafos. Mia tiene 4 cajas. ¿Cuántos bolígrafos tiene en total?"
+      },
+      "answer": "24",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ee_b_6__g8",
+      "concept": "ccss_6_ee_b_6",
+      "text": {
+        "en": "A number $n$ is doubled and then 5 is added. The result is 21. What is the number $n$?",
+        "de": "Eine Zahl $n$ wird verdoppelt und dann wird 5 addiert. Das Ergebnis ist 21. Wie lautet die Zahl $n$?",
+        "es": "Un número $n$ se multiplica por dos y luego se suma 5. El resultado es 21. ¿Cuál es el número $n$?",
+        "tr": "Bir $n$ sayısı iki katına çıkarılıyor ve sonra 5 ekleniyor. Sonuç 21. Buna göre $n$ sayısı kaçtır?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "doubled",
+          "text": {
+            "en": "doubled",
+            "de": "verdoppelt",
+            "es": "multiplica por dos",
+            "tr": "iki katına"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "es": "machine",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

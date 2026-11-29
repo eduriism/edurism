@@ -1,0 +1,294 @@
+{
+  "concept": "ccss_hsf_bf_a_2",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 3,
+    "accepted_by_check": 8
+  },
+  "questions": [
+    {
+      "id": "ccss_hsf_bf_a_2__g1",
+      "concept": "ccss_hsf_bf_a_2",
+      "text": {
+        "en": "A sequence has first term 2 and common difference 5. What is the explicit formula's value for the 8th term, $a_n = a_1 + (n-1)d$?",
+        "de": "Eine Folge hat das erste Glied 2 und die Differenz 5. Was ist der Wert der expliziten Formel für das 8. Glied, $a_n = a_1 + (n-1)d$?",
+        "tr": "Bir dizinin ilk terimi 2 ve ortak farkı 5'tir. $a_n = a_1 + (n-1)d$ açık formülüne göre 8. terimin değeri nedir?",
+        "es": "Una sucesión tiene primer término 2 y diferencia común 5. ¿Cuál es el valor de la fórmula explícita para el 8.º término, $a_n = a_1 + (n-1)d$?"
+      },
+      "answer": "37",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "common_difference",
+          "text": {
+            "en": "common difference",
+            "de": "Differenz",
+            "tr": "ortak fark",
+            "es": "diferencia común"
+          }
+        },
+        {
+          "id": "explicit_formula",
+          "text": {
+            "en": "explicit formula",
+            "de": "expliziten Formel",
+            "tr": "açık formül",
+            "es": "fórmula explícita"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_bf_a_2__g2",
+      "concept": "ccss_hsf_bf_a_2",
+      "text": {
+        "en": "A sequence starts at 7 and each term is 6 more than the term before it. What is the 10th term?",
+        "de": "Eine Folge beginnt bei 7, und jedes Glied ist 6 mehr als das Glied davor. Was ist das 10. Glied?",
+        "tr": "Bir dizi 7 ile başlar ve her terim, kendisinden önceki terimden 6 fazladır. 10. terim nedir?",
+        "es": "Una sucesión empieza en 7 y cada término es 6 más que el término anterior. ¿Cuál es el 10.º término?"
+      },
+      "answer": "61",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "term",
+          "text": {
+            "en": "term",
+            "de": "Glied",
+            "tr": "terim",
+            "es": "término"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_bf_a_2__g3",
+      "concept": "ccss_hsf_bf_a_2",
+      "text": {
+        "en": "A sequence starts at 5 and each term is 2 more than the term before it. What is the 10th term?",
+        "de": "Eine Folge beginnt bei 5, und jedes Glied ist 2 mehr als das Glied davor. Was ist das 10. Glied?",
+        "tr": "Bir dizi 5 ile başlar ve her terim, kendisinden önceki terimden 2 fazladır. 10. terim nedir?",
+        "es": "Una sucesión empieza en 5 y cada término es 2 más que el término anterior. ¿Cuál es el 10.º término?"
+      },
+      "answer": "23",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "term",
+          "text": {
+            "en": "term",
+            "de": "Glied",
+            "tr": "terim",
+            "es": "término"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_bf_a_2__g4",
+      "concept": "ccss_hsf_bf_a_2",
+      "text": {
+        "en": "A sequence starts at 3 and each term is 4 more than the term before it. What is the 10th term?",
+        "de": "Eine Folge beginnt bei 3, und jedes Glied ist 4 mehr als das Glied davor. Was ist das 10. Glied?",
+        "tr": "Bir dizi 3 ile başlar ve her terim, kendisinden önceki terimden 4 fazladır. 10. terim nedir?",
+        "es": "Una sucesión empieza en 3 y cada término es 4 más que el término anterior. ¿Cuál es el 10.º término?"
+      },
+      "answer": "39",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "term",
+          "text": {
+            "en": "term",
+            "de": "Glied",
+            "tr": "terim",
+            "es": "término"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_bf_a_2__g5",
+      "concept": "ccss_hsf_bf_a_2",
+      "text": {
+        "en": "A sequence starts at 2 and each term is 3 times the term before it. What is the 5th term?",
+        "de": "Eine Folge beginnt bei 2, und jedes Glied ist das 3-Fache des Gliedes davor. Was ist das 5. Glied?",
+        "tr": "Bir dizi 2 ile başlar ve her terim, kendisinden önceki terimin 3 katıdır. 5. terim nedir?",
+        "es": "Una sucesión empieza en 2 y cada término es 3 veces el término anterior. ¿Cuál es el 5.º término?"
+      },
+      "answer": "162",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "term",
+          "text": {
+            "en": "term",
+            "de": "Glied",
+            "tr": "terim",
+            "es": "término"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_bf_a_2__g6",
+      "concept": "ccss_hsf_bf_a_2",
+      "text": {
+        "en": "A sequence has first term 10 and common difference -3. What is the explicit formula's value for the 8th term, $a_n = a_1 + (n-1)d$?",
+        "de": "Eine Folge hat das erste Glied 10 und die Differenz -3. Was ist der Wert der expliziten Formel für das 8. Glied, $a_n = a_1 + (n-1)d$?",
+        "tr": "Bir dizinin ilk terimi 10 ve ortak farkı -3'tür. $a_n = a_1 + (n-1)d$ açık formülüne göre 8. terimin değeri nedir?",
+        "es": "Una sucesión tiene primer término 10 y diferencia común -3. ¿Cuál es el valor de la fórmula explícita para el 8.º término, $a_n = a_1 + (n-1)d$?"
+      },
+      "answer": "-11",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "common_difference",
+          "text": {
+            "en": "common difference",
+            "de": "Differenz",
+            "tr": "ortak fark",
+            "es": "diferencia común"
+          }
+        },
+        {
+          "id": "explicit_formula",
+          "text": {
+            "en": "explicit formula",
+            "de": "expliziten Formel",
+            "tr": "açık formül",
+            "es": "fórmula explícita"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_bf_a_2__g7",
+      "concept": "ccss_hsf_bf_a_2",
+      "text": {
+        "en": "A sequence has first term 1 and common difference 1/2. What is the explicit formula's value for the 8th term, $a_n = a_1 + (n-1)d$?",
+        "de": "Eine Folge hat das erste Glied 1 und die Differenz 1/2. Was ist der Wert der expliziten Formel für das 8. Glied, $a_n = a_1 + (n-1)d$?",
+        "tr": "Bir dizinin ilk terimi 1 ve ortak farkı 1/2'dir. $a_n = a_1 + (n-1)d$ açık formülüne göre 8. terimin değeri nedir?",
+        "es": "Una sucesión tiene primer término 1 y diferencia común 1/2. ¿Cuál es el valor de la fórmula explícita para el 8.º término, $a_n = a_1 + (n-1)d$?"
+      },
+      "answer": "4.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "common_difference",
+          "text": {
+            "en": "common difference",
+            "de": "Differenz",
+            "tr": "ortak fark",
+            "es": "diferencia común"
+          }
+        },
+        {
+          "id": "explicit_formula",
+          "text": {
+            "en": "explicit formula",
+            "de": "expliziten Formel",
+            "tr": "açık formül",
+            "es": "fórmula explícita"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_bf_a_2__g8",
+      "concept": "ccss_hsf_bf_a_2",
+      "text": {
+        "en": "A sequence starts at 5 and each term is 2 times the term before it. What is the 5th term?",
+        "de": "Eine Folge beginnt bei 5, und jedes Glied ist das 2-Fache des Gliedes davor. Was ist das 5. Glied?",
+        "tr": "Bir dizi 5 ile başlar ve her terim, kendisinden önceki terimin 2 katıdır. 5. terim nedir?",
+        "es": "Una sucesión empieza en 5 y cada término es 2 veces el término anterior. ¿Cuál es el 5.º término?"
+      },
+      "answer": "80",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "term",
+          "text": {
+            "en": "term",
+            "de": "Glied",
+            "tr": "terim",
+            "es": "término"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

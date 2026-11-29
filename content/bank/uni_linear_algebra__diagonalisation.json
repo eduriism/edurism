@@ -1,0 +1,312 @@
+{
+  "concept": "uni_linear_algebra__diagonalisation",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 8
+  },
+  "questions": [
+    {
+      "id": "uni_linear_algebra__diagonalisation__g1",
+      "concept": "uni_linear_algebra__diagonalisation",
+      "text": {
+        "en": "Let $A = PDP^{-1}$ with $D = \\begin{pmatrix} 3 & 0 \\\\ 0 & 1 \\end{pmatrix}$. Find the trace of $A^{4}$.",
+        "de": "Sei $A = PDP^{-1}$ mit $D = \\begin{pmatrix} 3 & 0 \\\\ 0 & 1 \\end{pmatrix}$. Bestimme die Spur von $A^{4}$.",
+        "tr": "$A = PDP^{-1}$ ve $D = \\begin{pmatrix} 3 & 0 \\\\ 0 & 1 \\end{pmatrix}$ olsun. $A^{4}$ matrisinin izini bulun.",
+        "es": "Sea $A = PDP^{-1}$ con $D = \\begin{pmatrix} 3 & 0 \\\\ 0 & 1 \\end{pmatrix}$. Halla la traza de $A^{4}$."
+      },
+      "answer": "82",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "trace",
+          "text": {
+            "en": "trace",
+            "de": "Spur",
+            "tr": "iz",
+            "es": "traza"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__diagonalisation__g2",
+      "concept": "uni_linear_algebra__diagonalisation",
+      "text": {
+        "en": "Let $A = PDP^{-1}$ with $D = \\begin{pmatrix} 2 & 0 \\\\ 0 & -1 \\end{pmatrix}$. Find the trace of $A^{4}$.",
+        "de": "Sei $A = PDP^{-1}$ mit $D = \\begin{pmatrix} 2 & 0 \\\\ 0 & -1 \\end{pmatrix}$. Bestimme die Spur von $A^{4}$.",
+        "tr": "$A = PDP^{-1}$ ve $D = \\begin{pmatrix} 2 & 0 \\\\ 0 & -1 \\end{pmatrix}$ olsun. $A^{4}$ matrisinin izini bulun.",
+        "es": "Sea $A = PDP^{-1}$ con $D = \\begin{pmatrix} 2 & 0 \\\\ 0 & -1 \\end{pmatrix}$. Halla la traza de $A^{4}$."
+      },
+      "answer": "17",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "trace",
+          "text": {
+            "en": "trace",
+            "de": "Spur",
+            "tr": "iz",
+            "es": "traza"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__diagonalisation__g3",
+      "concept": "uni_linear_algebra__diagonalisation",
+      "text": {
+        "en": "Let $A = PDP^{-1}$ with $D = \\begin{pmatrix} 1 & 0 \\\\ 0 & 2 \\end{pmatrix}$. Find the trace of $A^{4}$.",
+        "de": "Sei $A = PDP^{-1}$ mit $D = \\begin{pmatrix} 1 & 0 \\\\ 0 & 2 \\end{pmatrix}$. Bestimme die Spur von $A^{4}$.",
+        "tr": "$A = PDP^{-1}$ ve $D = \\begin{pmatrix} 1 & 0 \\\\ 0 & 2 \\end{pmatrix}$ olsun. $A^{4}$ matrisinin izini bulun.",
+        "es": "Sea $A = PDP^{-1}$ con $D = \\begin{pmatrix} 1 & 0 \\\\ 0 & 2 \\end{pmatrix}$. Halla la traza de $A^{4}$."
+      },
+      "answer": "17",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "trace",
+          "text": {
+            "en": "trace",
+            "de": "Spur",
+            "tr": "iz",
+            "es": "traza"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__diagonalisation__g4",
+      "concept": "uni_linear_algebra__diagonalisation",
+      "text": {
+        "en": "A diagonal matrix $D$ has diagonal entries 2 and 3. What is the determinant of $D^{3}$?",
+        "de": "Eine Diagonalmatrix $D$ hat die Diagonaleinträge 2 und 3. Wie groß ist die Determinante von $D^{3}$?",
+        "tr": "Bir $D$ köşegen matrisinin köşegen elemanları 2 ve 3'tür. $D^{3}$ matrisinin determinantı nedir?",
+        "es": "Una matriz diagonal $D$ tiene como elementos de la diagonal 2 y 3. ¿Cuál es el determinante de $D^{3}$?"
+      },
+      "answer": "216",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "diagonal",
+          "text": {
+            "en": "diagonal",
+            "de": "Diagonal",
+            "tr": "köşegen",
+            "es": "diagonal"
+          }
+        },
+        {
+          "id": "determinant",
+          "text": {
+            "en": "determinant",
+            "de": "Determinante",
+            "tr": "determinant",
+            "es": "determinante"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__diagonalisation__g5",
+      "concept": "uni_linear_algebra__diagonalisation",
+      "text": {
+        "en": "A $2 \\times 2$ matrix has eigenvalues 2 and 5, each with a full set of eigenvectors. What is the determinant of the matrix?",
+        "de": "Eine $2 \\times 2$-Matrix hat die Eigenwerte 2 und 5, jeweils mit einem vollständigen Satz von Eigenvektoren. Wie groß ist die Determinante der Matrix?",
+        "tr": "Bir $2 \\times 2$ matrisinin özdeğerleri 2 ve 5'tir ve her biri için tam bir özvektör kümesi vardır. Matrisin determinantı nedir?",
+        "es": "Una matriz de $2 \\times 2$ tiene los valores propios 2 y 5, y cada uno tiene un conjunto completo de vectores propios. ¿Cuál es el determinante de la matriz?"
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "eigenvector",
+          "text": {
+            "en": "eigenvectors",
+            "de": "Eigenvektoren",
+            "tr": "özvektör",
+            "es": "vectores propios"
+          }
+        },
+        {
+          "id": "determinant",
+          "text": {
+            "en": "determinant",
+            "de": "Determinante",
+            "tr": "determinant",
+            "es": "determinante"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__diagonalisation__g6",
+      "concept": "uni_linear_algebra__diagonalisation",
+      "text": {
+        "en": "A diagonal matrix $D$ has diagonal entries 1 and -2. What is the determinant of $D^{3}$?",
+        "de": "Eine Diagonalmatrix $D$ hat die Diagonaleinträge 1 und -2. Wie groß ist die Determinante von $D^{3}$?",
+        "tr": "Bir $D$ köşegen matrisinin köşegen elemanları 1 ve -2'dir. $D^{3}$ matrisinin determinantı nedir?",
+        "es": "Una matriz diagonal $D$ tiene como elementos de la diagonal 1 y -2. ¿Cuál es el determinante de $D^{3}$?"
+      },
+      "answer": "-8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "diagonal",
+          "text": {
+            "en": "diagonal",
+            "de": "Diagonal",
+            "tr": "köşegen",
+            "es": "diagonal"
+          }
+        },
+        {
+          "id": "determinant",
+          "text": {
+            "en": "determinant",
+            "de": "Determinante",
+            "tr": "determinant",
+            "es": "determinante"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__diagonalisation__g7",
+      "concept": "uni_linear_algebra__diagonalisation",
+      "text": {
+        "en": "A diagonal matrix $D$ has diagonal entries -1 and 4. What is the determinant of $D^{3}$?",
+        "de": "Eine Diagonalmatrix $D$ hat die Diagonaleinträge -1 und 4. Wie groß ist die Determinante von $D^{3}$?",
+        "tr": "Bir $D$ köşegen matrisinin köşegen elemanları -1 ve 4'tür. $D^{3}$ matrisinin determinantı nedir?",
+        "es": "Una matriz diagonal $D$ tiene como elementos de la diagonal -1 y 4. ¿Cuál es el determinante de $D^{3}$?"
+      },
+      "answer": "-64",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "diagonal",
+          "text": {
+            "en": "diagonal",
+            "de": "Diagonal",
+            "tr": "köşegen",
+            "es": "diagonal"
+          }
+        },
+        {
+          "id": "determinant",
+          "text": {
+            "en": "determinant",
+            "de": "Determinante",
+            "tr": "determinant",
+            "es": "determinante"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__diagonalisation__g8",
+      "concept": "uni_linear_algebra__diagonalisation",
+      "text": {
+        "en": "A $2 \\times 2$ matrix has eigenvalues 4 and -1, each with a full set of eigenvectors. What is the determinant of the matrix?",
+        "de": "Eine $2 \\times 2$-Matrix hat die Eigenwerte 4 und -1, jeweils mit einem vollständigen Satz von Eigenvektoren. Wie groß ist die Determinante der Matrix?",
+        "tr": "Bir $2 \\times 2$ matrisinin özdeğerleri 4 ve -1'dir ve her biri için tam bir özvektör kümesi vardır. Matrisin determinantı nedir?",
+        "es": "Una matriz de $2 \\times 2$ tiene los valores propios 4 y -1, y cada uno tiene un conjunto completo de vectores propios. ¿Cuál es el determinante de la matriz?"
+      },
+      "answer": "-4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "eigenvector",
+          "text": {
+            "en": "eigenvectors",
+            "de": "Eigenvektoren",
+            "tr": "özvektör",
+            "es": "vectores propios"
+          }
+        },
+        {
+          "id": "determinant",
+          "text": {
+            "en": "determinant",
+            "de": "Determinante",
+            "tr": "determinant",
+            "es": "determinante"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

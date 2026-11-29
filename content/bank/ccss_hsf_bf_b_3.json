@@ -1,0 +1,77 @@
+{
+  "concept": "ccss_hsf_bf_b_3",
+  "assessable": true,
+  "stats": {
+    "candidates": 11,
+    "rejected_by_code": 9,
+    "accepted_by_check": 3
+  },
+  "questions": [
+    {
+      "id": "ccss_hsf_bf_b_3__g1",
+      "concept": "ccss_hsf_bf_b_3",
+      "text": {
+        "en": "The point $(6, 8)$ lies on $y = f(x)$. For $y = f(kx)$, the matching point is $(3, 8)$. What is $k$?",
+        "de": "Der Punkt $(6, 8)$ liegt auf $y = f(x)$. Für $y = f(kx)$ ist der passende Punkt $(3, 8)$. Was ist $k$?",
+        "tr": "$(6, 8)$ noktası $y = f(x)$ üzerindedir. $y = f(kx)$ için karşılık gelen nokta $(3, 8)$'dir. $k$ kaçtır?",
+        "es": "El punto $(6, 8)$ está en $y = f(x)$. Para $y = f(kx)$, el punto correspondiente es $(3, 8)$. ¿Cuánto vale $k$?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_bf_b_3__g2",
+      "concept": "ccss_hsf_bf_b_3",
+      "text": {
+        "en": "A point on the graph of $y = f(x)$ is $(2, 5)$. The graph of $y = f(x) + k$ moves this point to $(2, 9)$. What is $k$?",
+        "de": "Ein Punkt auf dem Graphen von $y = f(x)$ ist $(2, 5)$. Der Graph von $y = f(x) + k$ verschiebt diesen Punkt nach $(2, 9)$. Was ist $k$?",
+        "tr": "$y = f(x)$ grafiği üzerinde bir nokta $(2, 5)$'tir. $y = f(x) + k$ grafiği bu noktayı $(2, 9)$'a taşır. $k$ kaçtır?",
+        "es": "Un punto de la gráfica de $y = f(x)$ es $(2, 5)$. La gráfica de $y = f(x) + k$ lleva este punto a $(2, 9)$. ¿Cuánto vale $k$?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_bf_b_3__g3",
+      "concept": "ccss_hsf_bf_b_3",
+      "text": {
+        "en": "The point $(3, 6)$ lies on $y = f(x)$. After the change $y = k\\,f(x)$, the point becomes $(3, 2)$. What is $k$? Give the answer as a fraction.",
+        "de": "Der Punkt $(3, 6)$ liegt auf $y = f(x)$. Nach der Änderung $y = k\\,f(x)$ wird der Punkt zu $(3, 2)$. Was ist $k$? Gib die Antwort als Bruch an.",
+        "tr": "$(3, 6)$ noktası $y = f(x)$ üzerindedir. $y = k\\,f(x)$ değişikliğinden sonra nokta $(3, 2)$ olur. $k$ kaçtır? Cevabı kesir olarak veriniz.",
+        "es": "El punto $(3, 6)$ está en $y = f(x)$. Después del cambio $y = k\\,f(x)$, el punto pasa a ser $(3, 2)$. ¿Cuánto vale $k$? Da la respuesta como fracción."
+      },
+      "answer": "1/3",
+      "answer_type": "fraction",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "concept": "ccss_1_md_c_4",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_1_md_c_4__g1",
+      "concept": "ccss_1_md_c_4",
+      "text": {
+        "en": "In a class survey, 9 students chose apples, 4 chose bananas and 3 chose oranges. How many more students chose apples than bananas?",
+        "de": "In einer Klassenumfrage wählten 9 Schüler Äpfel, 4 wählten Bananen und 3 wählten Orangen. Wie viele Schüler wählten mehr Äpfel als Bananen?",
+        "tr": "Bir sınıf anketinde 9 öğrenci elma, 4 öğrenci muz, 3 öğrenci portakal seçti. Elmayı seçen kaç öğrenci muzu seçenden fazla?",
+        "es": "En una encuesta de la clase, 9 estudiantes eligieron manzanas, 4 eligieron plátanos y 3 eligieron naranjas. ¿Cuántos estudiantes más eligieron manzanas que plátanos?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "survey",
+          "text": {
+            "en": "survey",
+            "de": "Umfrage",
+            "tr": "anket",
+            "es": "encuesta"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_md_c_4__g2",
+      "concept": "ccss_1_md_c_4",
+      "text": {
+        "en": "A bag holds 6 red balls, 2 blue balls and 7 green balls. How many balls are in the bag?",
+        "de": "Eine Tüte enthält 6 rote Bälle, 2 blaue Bälle und 7 grüne Bälle. Wie viele Bälle sind in der Tüte?",
+        "tr": "Bir torbada 6 kırmızı top, 2 mavi top ve 7 yeşil top var. Torbada kaç top var?",
+        "es": "Una bolsa contiene 6 pelotas rojas, 2 pelotas azules y 7 pelotas verdes. ¿Cuántas pelotas hay en la bolsa?"
+      },
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "green",
+          "text": {
+            "en": "green",
+            "de": "grüne",
+            "tr": "yeşil",
+            "es": "verdes"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_md_c_4__g3",
+      "concept": "ccss_1_md_c_4",
+      "text": {
+        "en": "In a box there are 10 pencils, 6 pens and 4 markers. How many fewer pens are there than pencils?",
+        "de": "In einer Schachtel liegen 10 Bleistifte, 6 Stifte und 4 Filzstifte. Wie viele Stifte weniger gibt es als Bleistifte?",
+        "tr": "Bir kutuda 10 kurşun kalem, 6 tükenmez kalem ve 4 işaretleme kalemi var. Kurşun kalemden kaç tane daha az tükenmez kalem var?",
+        "es": "En una caja hay 10 lápices, 6 bolígrafos y 4 marcadores. ¿Cuántos bolígrafos menos hay que lápices?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "markers",
+          "text": {
+            "en": "markers",
+            "de": "Filzstifte",
+            "tr": "işaretleme kalemi",
+            "es": "marcadores"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_md_c_4__g4",
+      "concept": "ccss_1_md_c_4",
+      "text": {
+        "en": "A bag holds 4 red balls, 3 blue balls and 5 green balls. How many balls are in the bag?",
+        "de": "Eine Tüte enthält 4 rote Bälle, 3 blaue Bälle und 5 grüne Bälle. Wie viele Bälle sind in der Tüte?",
+        "tr": "Bir torbada 4 kırmızı top, 3 mavi top ve 5 yeşil top var. Torbada kaç top var?",
+        "es": "Una bolsa contiene 4 pelotas rojas, 3 pelotas azules y 5 pelotas verdes. ¿Cuántas pelotas hay en la bolsa?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "green",
+          "text": {
+            "en": "green",
+            "de": "grüne",
+            "tr": "yeşil",
+            "es": "verdes"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_md_c_4__g5",
+      "concept": "ccss_1_md_c_4",
+      "text": {
+        "en": "A shop sold 11 cups of tea, 4 cups of coffee and 6 cups of juice on Monday. How many drinks were sold in total?",
+        "de": "Ein Laden verkaufte am Montag 11 Tassen Tee, 4 Tassen Kaffee und 6 Gläser Saft. Wie viele Getränke wurden insgesamt verkauft?",
+        "tr": "Bir dükkan pazartesi günü 11 bardak çay, 4 bardak kahve ve 6 bardak meyve suyu sattı. Toplam kaç içecek satıldı?",
+        "es": "Una tienda vendió 11 tazas de té, 4 tazas de café y 6 vasos de jugo el lunes. ¿Cuántas bebidas se vendieron en total?"
+      },
+      "answer": "21",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "juice",
+          "text": {
+            "en": "juice",
+            "de": "Saft",
+            "tr": "meyve suyu",
+            "es": "jugo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_md_c_4__g6",
+      "concept": "ccss_1_md_c_4",
+      "text": {
+        "en": "In a class survey, 12 students chose apples, 7 chose bananas and 5 chose oranges. How many more students chose apples than bananas?",
+        "de": "In einer Klassenumfrage wählten 12 Schüler Äpfel, 7 wählten Bananen und 5 wählten Orangen. Wie viele Schüler wählten mehr Äpfel als Bananen?",
+        "tr": "Bir sınıf anketinde 12 öğrenci elma, 7 öğrenci muz, 5 öğrenci portakal seçti. Elmayı seçen kaç öğrenci muzu seçenden fazla?",
+        "es": "En una encuesta de la clase, 12 estudiantes eligieron manzanas, 7 eligieron plátanos y 5 eligieron naranjas. ¿Cuántos estudiantes más eligieron manzanas que plátanos?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "survey",
+          "text": {
+            "en": "survey",
+            "de": "Umfrage",
+            "tr": "anket",
+            "es": "encuesta"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_md_c_4__g7",
+      "concept": "ccss_1_md_c_4",
+      "text": {
+        "en": "Sam sorts 12 stones into three piles: 5 smooth stones, 4 rough stones and some broken stones. How many stones are broken if the total is 12?",
+        "de": "Sam sortiert 12 Steine in drei Haufen: 5 glatte Steine, 4 raue Steine und einige kaputte Steine. Wie viele Steine sind kaputt, wenn die Gesamtzahl 12 ist?",
+        "tr": "Sam 12 taşı üç yığına ayırıyor: 5 pürüzsüz taş, 4 pürüzlü taş ve bazı kırık taşlar. Toplam 12 ise kaç taş kırıktır?",
+        "es": "Sam ordena 12 piedras en tres montones: 5 piedras lisas, 4 piedras ásperas y algunas piedras rotas. ¿Cuántas piedras están rotas si el total es 12?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "broken",
+          "text": {
+            "en": "broken",
+            "de": "kaputte",
+            "tr": "kırık",
+            "es": "rotas"
+          }
+        },
+        {
+          "id": "piles",
+          "text": {
+            "en": "piles",
+            "de": "Haufen",
+            "tr": "yığın",
+            "es": "montones"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_md_c_4__g8",
+      "concept": "ccss_1_md_c_4",
+      "text": {
+        "en": "A shop sold 5 cups of tea, 8 cups of coffee and 2 cups of juice on Monday. How many drinks were sold in total?",
+        "de": "Ein Laden verkaufte am Montag 5 Tassen Tee, 8 Tassen Kaffee und 2 Gläser Saft. Wie viele Getränke wurden insgesamt verkauft?",
+        "tr": "Bir dükkan pazartesi günü 5 bardak çay, 8 bardak kahve ve 2 bardak meyve suyu sattı. Toplam kaç içecek satıldı?",
+        "es": "Una tienda vendió 5 tazas de té, 8 tazas de café y 2 vasos de jugo el lunes. ¿Cuántas bebidas se vendieron en total?"
+      },
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "juice",
+          "text": {
+            "en": "juice",
+            "de": "Saft",
+            "tr": "meyve suyu",
+            "es": "jugo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

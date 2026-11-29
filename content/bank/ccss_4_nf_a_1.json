@@ -1,0 +1,235 @@
+{
+  "concept": "ccss_4_nf_a_1",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 14
+  },
+  "questions": [
+    {
+      "id": "ccss_4_nf_a_1__g1",
+      "concept": "ccss_4_nf_a_1",
+      "text": {
+        "en": "Find the number that makes $\\frac{2}{3} = \\frac{?}{{12}}$ true.",
+        "de": "Finde die Zahl, die $\\frac{2}{3} = \\frac{?}{{12}}$ wahr macht.",
+        "tr": "$\\frac{2}{3} = \\frac{?}{{12}}$ eşitliğini doğru yapan sayıyı bulun.",
+        "es": "Encuentra el número que hace que $\\frac{2}{3} = \\frac{?}{{12}}$ sea verdadero."
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "equivalent",
+          "text": {
+            "en": "true",
+            "de": "wahr",
+            "tr": "eşit",
+            "es": "verdadero"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_a_1__g2",
+      "concept": "ccss_4_nf_a_1",
+      "text": {
+        "en": "Multiply the top and bottom of $\\frac{3}{4}$ by 2. What is the new numerator?",
+        "de": "Multipliziere den Zähler und den Nenner von $\\frac{3}{4}$ mit 2. Wie lautet der neue Zähler?",
+        "tr": "$\\frac{3}{4}$ kesrinin pay ve paydasını 2 ile çarpın. Yeni pay kaçtır?",
+        "es": "Multiplica el numerador y el denominador de $\\frac{3}{4}$ por 2. ¿Cuál es el nuevo numerador?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "numerator",
+          "text": {
+            "en": "top",
+            "de": "Zähler",
+            "tr": "pay",
+            "es": "numerador"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_a_1__g3",
+      "concept": "ccss_4_nf_a_1",
+      "text": {
+        "en": "Write $\\frac{2}{3}$ as a fraction with denominator 9. What is its numerator?",
+        "de": "Schreibe $\\frac{2}{3}$ als Bruch mit dem Nenner 9. Wie lautet der Zähler?",
+        "tr": "$\\frac{2}{3}$ kesrini paydası 9 olan bir kesir olarak yazın. Payı kaçtır?",
+        "es": "Escribe $\\frac{2}{3}$ como una fracción con denominador 9. ¿Cuál es su numerador?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "denominator",
+          "text": {
+            "en": "denominator",
+            "de": "Nenner",
+            "tr": "payda",
+            "es": "denominador"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_a_1__g4",
+      "concept": "ccss_4_nf_a_1",
+      "text": {
+        "en": "Find the number that makes $\\frac{5}{4} = \\frac{?}{{20}}$ true.",
+        "de": "Finde die Zahl, die $\\frac{5}{4} = \\frac{?}{{20}}$ wahr macht.",
+        "tr": "$\\frac{5}{4} = \\frac{?}{{20}}$ eşitliğini doğru yapan sayıyı bulun.",
+        "es": "Encuentra el número que hace que $\\frac{5}{4} = \\frac{?}{{20}}$ sea verdadero."
+      },
+      "answer": "25",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "equivalent",
+          "text": {
+            "en": "true",
+            "de": "wahr",
+            "tr": "eşit",
+            "es": "verdadero"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_a_1__g6",
+      "concept": "ccss_4_nf_a_1",
+      "text": {
+        "en": "Multiply the top and bottom of $\\frac{3}{8}$ by 2. What is the new denominator?",
+        "de": "Multipliziere den Zähler und den Nenner von $\\frac{3}{8}$ mit 2. Wie lautet der neue Nenner?",
+        "tr": "$\\frac{3}{8}$ kesrinin pay ve paydasını 2 ile çarpın. Yeni payda kaçtır?",
+        "es": "Multiplica el numerador y el denominador de $\\frac{3}{8}$ por 2. ¿Cuál es el nuevo denominador?"
+      },
+      "answer": "16",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "denominator",
+          "text": {
+            "en": "bottom",
+            "de": "Nenner",
+            "tr": "payda",
+            "es": "denominador"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_a_1__g7",
+      "concept": "ccss_4_nf_a_1",
+      "text": {
+        "en": "Multiply the top and bottom of $\\frac{2}{5}$ by 3. What is the new numerator?",
+        "de": "Multipliziere den Zähler und den Nenner von $\\frac{2}{5}$ mit 3. Wie lautet der neue Zähler?",
+        "tr": "$\\frac{2}{5}$ kesrinin pay ve paydasını 3 ile çarpın. Yeni pay kaçtır?",
+        "es": "Multiplica el numerador y el denominador de $\\frac{2}{5}$ por 3. ¿Cuál es el nuevo numerador?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "numerator",
+          "text": {
+            "en": "top",
+            "de": "Zähler",
+            "tr": "pay",
+            "es": "numerador"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_a_1__g8",
+      "concept": "ccss_4_nf_a_1",
+      "text": {
+        "en": "Multiply the top and bottom of $\\frac{4}{7}$ by 3. What is the new denominator?",
+        "de": "Multipliziere den Zähler und den Nenner von $\\frac{4}{7}$ mit 3. Wie lautet der neue Nenner?",
+        "tr": "$\\frac{4}{7}$ kesrinin pay ve paydasını 3 ile çarpın. Yeni payda kaçtır?",
+        "es": "Multiplica el numerador y el denominador de $\\frac{4}{7}$ por 3. ¿Cuál es el nuevo denominador?"
+      },
+      "answer": "21",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "denominator",
+          "text": {
+            "en": "bottom",
+            "de": "Nenner",
+            "tr": "payda",
+            "es": "denominador"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

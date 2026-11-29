@@ -1,0 +1,6 @@
+{
+  "concept": "ccss_hsg_co_c_11",
+  "assessable": false,
+  "reason": "The concept is about proving theorems about parallelograms. Proofs require explaining reasoning step by step, which cannot be checked with a short question that has a single numeric answer. Numeric questions could only test computation with parallelogram properties, not the proof skill itself.",
+  "questions": []
+}

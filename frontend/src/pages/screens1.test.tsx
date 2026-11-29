@@ -47,28 +47,26 @@ afterEach(() => {
   vi.unstubAllGlobals();
 });
 
-describe('screens part 1', () => {
-  it('asks for the topic and the think language before searching', async () => {
+describe('screens part 1 (static v2 pack)', () => {
+  it('asks for the think language before starting a topic', async () => {
     renderApp();
     const [think, cls] = await screen.findAllByRole('combobox');
     expect(cls).toHaveValue('German (Deutsch)');
     expect(think).toHaveValue('');
-    fireEvent.click(screen.getByRole('button', { name: 'Find my topic' }));
-    expect(screen.getAllByRole('alert')).toHaveLength(2);
-    expect(
-      screen.getByRole('textbox', { name: 'What are you stuck on in maths?' }),
-    ).toHaveAttribute('aria-invalid', 'true');
+    const area = screen
+      .getByTestId('covered-topics')
+      .querySelector('[data-topic="entry_area_rect"]');
+    if (!area) throw new Error('no area topic');
+    fireEvent.click(area);
+    expect(screen.getByText('Please choose the language you think in.')).toBeInTheDocument();
     expect(screen.getByTestId('path')).toHaveTextContent(/^\/start$/);
   });
 
   it('asks the two language questions first; the class language only offers prepared ones', async () => {
     renderApp();
     const [think, cls] = await screen.findAllByRole('combobox');
-    const box = screen.getByRole('textbox', { name: 'What are you stuck on in maths?' });
     if (!think || !cls) throw new Error('no combobox');
-    // Document order: think language, class language, then the problem box.
     expect(think.compareDocumentPosition(cls) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
-    expect(cls.compareDocumentPosition(box) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
     fireEvent.change(cls, { target: { value: '' } });
     fireEvent.focus(cls);
     fireEvent.keyDown(cls, { key: 'ArrowDown' });
@@ -92,48 +90,6 @@ describe('screens part 1', () => {
       'Solving linear equations',
       'Area of rectangles (word problems)',
     ]);
-  });
-
-  it('suggests the closest topic and waits for the learner to confirm it', async () => {
-    renderApp();
-    const [think] = await screen.findAllByRole('combobox');
-    if (!think) throw new Error('no combobox');
-    fireEvent.change(think, { target: { value: 'engl' } });
-    fireEvent.keyDown(think, { key: 'Enter' });
-    fireEvent.change(screen.getByRole('textbox', { name: 'What are you stuck on in maths?' }), {
-      target: { value: 'P(A|B)' },
-    });
-    fireEvent.click(screen.getByRole('button', { name: 'Find my topic' }));
-    const suggestion = await screen.findByTestId('topic-suggestion');
-    expect(suggestion).toHaveTextContent('Closest topic we cover: Conditional probability');
-    expect(suggestion).toHaveTextContent('Is this what you need?');
-    // Never starts by itself.
-    expect(screen.getByTestId('path')).toHaveTextContent(/^\/start$/);
-    expect(within(screen.getByTestId('covered-topics')).getAllByRole('button')).toHaveLength(3);
-    fireEvent.click(within(suggestion).getByRole('button', { name: 'Yes, start with this topic' }));
-    expect(screen.getByTestId('path')).toHaveTextContent('/exercise');
-    expect(JSON.parse(window.sessionStorage.getItem('edurism.session.v2') ?? '{}')).toMatchObject({
-      entryId: 'entry_cond_prob',
-      problemText: 'P(A|B)',
-    });
-  });
-
-  it('says honestly when a topic is not covered, and still lists the covered ones', async () => {
-    renderApp();
-    const [think] = await screen.findAllByRole('combobox');
-    if (!think) throw new Error('no combobox');
-    fireEvent.change(think, { target: { value: 'engl' } });
-    fireEvent.keyDown(think, { key: 'Enter' });
-    fireEvent.change(screen.getByRole('textbox', { name: 'What are you stuck on in maths?' }), {
-      target: { value: 'derivatives with the quotient rule' },
-    });
-    fireEvent.click(screen.getByRole('button', { name: 'Find my topic' }));
-    expect(await screen.findByTestId('topic-not-covered')).toHaveTextContent(
-      "We don't cover this topic yet",
-    );
-    expect(screen.queryByTestId('topic-suggestion')).toBeNull();
-    expect(within(screen.getByTestId('covered-topics')).getAllByRole('button')).toHaveLength(3);
-    expect(screen.getByTestId('path')).toHaveTextContent(/^\/start$/);
   });
 
   it('runs the area flow from the start screen to the result (language barrier)', async () => {

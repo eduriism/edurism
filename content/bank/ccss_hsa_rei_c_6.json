@@ -1,0 +1,227 @@
+{
+  "concept": "ccss_hsa_rei_c_6",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 0,
+    "accepted_by_check": 11
+  },
+  "questions": [
+    {
+      "id": "ccss_hsa_rei_c_6__g1",
+      "concept": "ccss_hsa_rei_c_6",
+      "text": {
+        "en": "Solve $2x + y = 8$ and $x - y = 2$. What is the value of $y$? Give the answer as a fraction.",
+        "de": "Löse $2x + y = 8$ und $x - y = 2$. Was ist der Wert von $y$? Gib die Antwort als Bruch an.",
+        "tr": "$2x + y = 8$ ve $x - y = 2$ denklem sistemini çözün. $y$ değeri nedir? Cevabı kesir olarak verin.",
+        "es": "Resuelve $2x + y = 8$ y $x - y = 2$. ¿Cuál es el valor de $y$? Da la respuesta como fracción."
+      },
+      "answer": "4/3",
+      "answer_type": "fraction",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_rei_c_6__g2",
+      "concept": "ccss_hsa_rei_c_6",
+      "text": {
+        "en": "Solve $2x + y = 11$ and $x - y = 1$. What is the value of $y$?",
+        "de": "Löse $2x + y = 11$ und $x - y = 1$. Was ist der Wert von $y$?",
+        "tr": "$2x + y = 11$ ve $x - y = 1$ denklem sistemini çözün. $y$ değeri nedir?",
+        "es": "Resuelve $2x + y = 11$ y $x - y = 1$. ¿Cuál es el valor de $y$?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_rei_c_6__g3",
+      "concept": "ccss_hsa_rei_c_6",
+      "text": {
+        "en": "Solve $3x + 2y = 9$ and $x + 2y = 3$. What is the value of $x$?",
+        "de": "Löse $3x + 2y = 9$ und $x + 2y = 3$. Was ist der Wert von $x$?",
+        "tr": "$3x + 2y = 9$ ve $x + 2y = 3$ denklem sistemini çözün. $x$ değeri nedir?",
+        "es": "Resuelve $3x + 2y = 9$ y $x + 2y = 3$. ¿Cuál es el valor de $x$?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_rei_c_6__g4",
+      "concept": "ccss_hsa_rei_c_6",
+      "text": {
+        "en": "Solve $3x + 2y = 13$ and $x + 2y = 7$. What is the value of $x$?",
+        "de": "Löse $3x + 2y = 13$ und $x + 2y = 7$. Was ist der Wert von $x$?",
+        "tr": "$3x + 2y = 13$ ve $x + 2y = 7$ denklem sistemini çözün. $x$ değeri nedir?",
+        "es": "Resuelve $3x + 2y = 13$ y $x + 2y = 7$. ¿Cuál es el valor de $x$?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_rei_c_6__g5",
+      "concept": "ccss_hsa_rei_c_6",
+      "text": {
+        "en": "Solve the system $x + y = 9$ and $x - y = 1$. What is the value of $x$?",
+        "de": "Löse das System $x + y = 9$ und $x - y = 1$. Was ist der Wert von $x$?",
+        "tr": "$x + y = 9$ ve $x - y = 1$ denklem sistemini çözün. $x$ değeri nedir?",
+        "es": "Resuelve el sistema $x + y = 9$ y $x - y = 1$. ¿Cuál es el valor de $x$?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "system",
+          "text": {
+            "en": "system",
+            "de": "System",
+            "tr": "denklem sistemini",
+            "es": "sistema"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_rei_c_6__g6",
+      "concept": "ccss_hsa_rei_c_6",
+      "text": {
+        "en": "Two numbers add to 20. Their difference is 6. Find the larger number.",
+        "de": "Zwei Zahlen ergeben zusammen 20. Ihre Differenz ist 6. Finde die größere Zahl.",
+        "tr": "İki sayının toplamı 20'dir. Farkları 6'dır. Büyük sayıyı bulun.",
+        "es": "Dos números suman 20. Su diferencia es 6. Halla el número mayor."
+      },
+      "answer": "13",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "difference",
+          "text": {
+            "en": "difference",
+            "de": "Differenz",
+            "tr": "Farkları",
+            "es": "diferencia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_rei_c_6__g7",
+      "concept": "ccss_hsa_rei_c_6",
+      "text": {
+        "en": "Two numbers add to 15. Their difference is 3. Find the larger number.",
+        "de": "Zwei Zahlen ergeben zusammen 15. Ihre Differenz ist 3. Finde die größere Zahl.",
+        "tr": "İki sayının toplamı 15'tir. Farkları 3'tür. Büyük sayıyı bulun.",
+        "es": "Dos números suman 15. Su diferencia es 3. Halla el número mayor."
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "difference",
+          "text": {
+            "en": "difference",
+            "de": "Differenz",
+            "tr": "Farkları",
+            "es": "diferencia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_rei_c_6__g8",
+      "concept": "ccss_hsa_rei_c_6",
+      "text": {
+        "en": "Solve the system $x + y = 10$ and $x - y = 4$. What is the value of $x$?",
+        "de": "Löse das System $x + y = 10$ und $x - y = 4$. Was ist der Wert von $x$?",
+        "tr": "$x + y = 10$ ve $x - y = 4$ denklem sistemini çözün. $x$ değeri nedir?",
+        "es": "Resuelve el sistema $x + y = 10$ y $x - y = 4$. ¿Cuál es el valor de $x$?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "system",
+          "text": {
+            "en": "system",
+            "de": "System",
+            "tr": "denklem sistemini",
+            "es": "sistema"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

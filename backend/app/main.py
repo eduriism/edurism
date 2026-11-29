@@ -17,7 +17,7 @@ from mangum import Mangum
 from starlette.types import ASGIApp, Message, Receive, Scope, Send
 
 from app.config import Settings, get_settings
-from app.routes import health, translate
+from app.routes import health, intake, translate
 
 log = logging.getLogger("edurism.request")
 
@@ -105,6 +105,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
 
     app.include_router(health.router)
     app.include_router(translate.router)
+    app.include_router(intake.router)
     app.add_exception_handler(RequestValidationError, _bad_request)
 
     app.add_middleware(

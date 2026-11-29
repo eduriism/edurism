@@ -1,0 +1,267 @@
+{
+  "concept": "ccss_hss_cp_b_8",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_hss_cp_b_8__g1",
+      "concept": "ccss_hss_cp_b_8",
+      "text": {
+        "en": "A deck has 12 cards, of which 4 are hearts. Two cards are drawn one after the other without replacement. What is the probability that both are hearts? Give the answer as a fraction.",
+        "de": "Ein Stapel hat 12 Karten, davon sind 4 Herz. Zwei Karten werden nacheinander ohne Zurücklegen gezogen. Wie groß ist die Wahrscheinlichkeit, dass beide Herz sind? Gib die Antwort als Bruch an.",
+        "tr": "Bir destede 12 kart var ve bunlardan 4 tanesi kupa. Geri koymadan art arda iki kart çekiliyor. İkisinin de kupa olma olasılığı nedir? Cevabı kesir olarak veriniz.",
+        "es": "Un mazo tiene 12 cartas, de las cuales 4 son corazones. Se sacan dos cartas una después de la otra sin reemplazo. ¿Cuál es la probabilidad de que ambas sean corazones? Dé la respuesta como una fracción."
+      },
+      "answer": "1/11",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "without_replacement",
+          "text": {
+            "en": "without replacement",
+            "de": "ohne Zurücklegen",
+            "tr": "geri koymadan",
+            "es": "sin reemplazo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_cp_b_8__g2",
+      "concept": "ccss_hss_cp_b_8",
+      "text": {
+        "en": "A box has 5 white and 5 black socks. Two socks are taken one after the other without replacement. What is the probability that both are black? Give the answer as a fraction.",
+        "de": "Eine Schachtel enthält 5 weiße und 5 schwarze Socken. Zwei Socken werden nacheinander ohne Zurücklegen herausgenommen. Wie groß ist die Wahrscheinlichkeit, dass beide schwarz sind? Gib die Antwort als Bruch an.",
+        "tr": "Bir kutuda 5 beyaz ve 5 siyah çorap var. Geri koymadan art arda iki çorap alınıyor. İkisinin de siyah olma olasılığı nedir? Cevabı kesir olarak veriniz.",
+        "es": "Una caja tiene 5 calcetines blancos y 5 negros. Se sacan dos calcetines uno después del otro sin reemplazo. ¿Cuál es la probabilidad de que ambos sean negros? Dé la respuesta como una fracción."
+      },
+      "answer": "2/9",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "without_replacement",
+          "text": {
+            "en": "without replacement",
+            "de": "ohne Zurücklegen",
+            "tr": "geri koymadan",
+            "es": "sin reemplazo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_cp_b_8__g3",
+      "concept": "ccss_hss_cp_b_8",
+      "text": {
+        "en": "A bag holds 5 red and 3 blue marbles. You draw two marbles without replacement. What is the probability that both are red? Give the answer as a fraction.",
+        "de": "Ein Beutel enthält 5 rote und 3 blaue Murmeln. Du ziehst zwei Murmeln ohne Zurücklegen. Wie groß ist die Wahrscheinlichkeit, dass beide rot sind? Gib die Antwort als Bruch an.",
+        "tr": "Bir torbada 5 kırmızı ve 3 mavi bilye var. Geri koymadan iki bilye çekiyorsunuz. İkisinin de kırmızı olma olasılığı nedir? Cevabı kesir olarak veriniz.",
+        "es": "Una bolsa contiene 5 canicas rojas y 3 azules. Se sacan dos canicas sin reemplazo. ¿Cuál es la probabilidad de que ambas sean rojas? Dé la respuesta como una fracción."
+      },
+      "answer": "5/14",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "without_replacement",
+          "text": {
+            "en": "without replacement",
+            "de": "ohne Zurücklegen",
+            "tr": "geri koymadan",
+            "es": "sin reemplazo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_cp_b_8__g4",
+      "concept": "ccss_hss_cp_b_8",
+      "text": {
+        "en": "A bag holds 3 red and 5 blue marbles. You draw two marbles without replacement. What is the probability that both are red? Give the answer as a fraction.",
+        "de": "Ein Beutel enthält 3 rote und 5 blaue Murmeln. Du ziehst zwei Murmeln ohne Zurücklegen. Wie groß ist die Wahrscheinlichkeit, dass beide rot sind? Gib die Antwort als Bruch an.",
+        "tr": "Bir torbada 3 kırmızı ve 5 mavi bilye var. Geri koymadan iki bilye çekiyorsunuz. İkisinin de kırmızı olma olasılığı nedir? Cevabı kesir olarak veriniz.",
+        "es": "Una bolsa contiene 3 canicas rojas y 5 azules. Se sacan dos canicas sin reemplazo. ¿Cuál es la probabilidad de que ambas sean rojas? Dé la respuesta como una fracción."
+      },
+      "answer": "3/28",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "without_replacement",
+          "text": {
+            "en": "without replacement",
+            "de": "ohne Zurücklegen",
+            "tr": "geri koymadan",
+            "es": "sin reemplazo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_cp_b_8__g5",
+      "concept": "ccss_hss_cp_b_8",
+      "text": {
+        "en": "A class has 3 students who walk to school and 7 who do not. Two students are picked one after another without replacement. What is the probability that the first is a walker and the second is not? Give the answer as a fraction.",
+        "de": "In einer Klasse gibt es 3 Schülerinnen und Schüler, die zu Fuß zur Schule gehen, und 7, die das nicht tun. Zwei Schülerinnen oder Schüler werden nacheinander ohne Zurücklegen ausgewählt. Wie groß ist die Wahrscheinlichkeit, dass die erste Person zu Fuß geht und die zweite nicht? Gib die Antwort als Bruch an.",
+        "tr": "Bir sınıfta okula yürüyerek giden 3 öğrenci ve yürüyerek gitmeyen 7 öğrenci var. Geri koymadan art arda iki öğrenci seçiliyor. İlk öğrencinin yürüyerek giden, ikinci öğrencinin ise yürüyerek gitmeyen biri olma olasılığı nedir? Cevabı kesir olarak veriniz.",
+        "es": "En una clase hay 3 estudiantes que van a la escuela caminando y 7 que no. Se eligen dos estudiantes uno después del otro sin reemplazo. ¿Cuál es la probabilidad de que el primero vaya caminando y el segundo no? Dé la respuesta como una fracción."
+      },
+      "answer": "7/30",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "without_replacement",
+          "text": {
+            "en": "without replacement",
+            "de": "ohne Zurücklegen",
+            "tr": "geri koymadan",
+            "es": "sin reemplazo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_cp_b_8__g6",
+      "concept": "ccss_hss_cp_b_8",
+      "text": {
+        "en": "In a group of 10 people, 4 have a pet dog and the rest do not. Two people are chosen one after the other without replacement. What is the probability that both have a pet dog? Give the answer as a fraction.",
+        "de": "In einer Gruppe von 10 Personen haben 4 einen Hund als Haustier, die übrigen nicht. Zwei Personen werden nacheinander ohne Zurücklegen ausgewählt. Wie groß ist die Wahrscheinlichkeit, dass beide einen Hund als Haustier haben? Gib die Antwort als Bruch an.",
+        "tr": "10 kişilik bir grupta 4 kişinin evcil köpeği var, geri kalanların yok. Geri koymadan art arda iki kişi seçiliyor. İkisinin de evcil köpeği olma olasılığı nedir? Cevabı kesir olarak veriniz.",
+        "es": "En un grupo de 10 personas, 4 tienen un perro como mascota y las demás no. Se eligen dos personas una después de la otra sin reemplazo. ¿Cuál es la probabilidad de que ambas tengan un perro como mascota? Dé la respuesta como una fracción."
+      },
+      "answer": "2/15",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "without_replacement",
+          "text": {
+            "en": "without replacement",
+            "de": "ohne Zurücklegen",
+            "tr": "geri koymadan",
+            "es": "sin reemplazo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_cp_b_8__g7",
+      "concept": "ccss_hss_cp_b_8",
+      "text": {
+        "en": "A box has 6 white and 4 black socks. Two socks are taken one after the other without replacement. What is the probability that both are black? Give the answer as a fraction.",
+        "de": "Eine Schachtel enthält 6 weiße und 4 schwarze Socken. Zwei Socken werden nacheinander ohne Zurücklegen herausgenommen. Wie groß ist die Wahrscheinlichkeit, dass beide schwarz sind? Gib die Antwort als Bruch an.",
+        "tr": "Bir kutuda 6 beyaz ve 4 siyah çorap var. Geri koymadan art arda iki çorap alınıyor. İkisinin de siyah olma olasılığı nedir? Cevabı kesir olarak veriniz.",
+        "es": "Una caja tiene 6 calcetines blancos y 4 negros. Se sacan dos calcetines uno después del otro sin reemplazo. ¿Cuál es la probabilidad de que ambos sean negros? Dé la respuesta como una fracción."
+      },
+      "answer": "2/15",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "without_replacement",
+          "text": {
+            "en": "without replacement",
+            "de": "ohne Zurücklegen",
+            "tr": "geri koymadan",
+            "es": "sin reemplazo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_cp_b_8__g8",
+      "concept": "ccss_hss_cp_b_8",
+      "text": {
+        "en": "A deck has 20 cards, of which 5 are hearts. Two cards are drawn one after the other without replacement. What is the probability that both are hearts? Give the answer as a fraction.",
+        "de": "Ein Stapel hat 20 Karten, davon sind 5 Herz. Zwei Karten werden nacheinander ohne Zurücklegen gezogen. Wie groß ist die Wahrscheinlichkeit, dass beide Herz sind? Gib die Antwort als Bruch an.",
+        "tr": "Bir destede 20 kart var ve bunlardan 5 tanesi kupa. Geri koymadan art arda iki kart çekiliyor. İkisinin de kupa olma olasılığı nedir? Cevabı kesir olarak veriniz.",
+        "es": "Un mazo tiene 20 cartas, de las cuales 5 son corazones. Se sacan dos cartas una después de la otra sin reemplazo. ¿Cuál es la probabilidad de que ambas sean corazones? Dé la respuesta como una fracción."
+      },
+      "answer": "1/19",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "without_replacement",
+          "text": {
+            "en": "without replacement",
+            "de": "ohne Zurücklegen",
+            "tr": "geri koymadan",
+            "es": "sin reemplazo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

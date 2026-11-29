@@ -1,0 +1,283 @@
+{
+  "concept": "ccss_8_ee_a_3",
+  "assessable": true,
+  "stats": {
+    "candidates": 14,
+    "rejected_by_code": 8,
+    "accepted_by_check": 10
+  },
+  "questions": [
+    {
+      "id": "ccss_8_ee_a_3__g1",
+      "concept": "ccss_8_ee_a_3",
+      "text": {
+        "en": "A sand grain has a mass of $2 \\times 10^{-5}$ kilograms. What is the mass of $5 \\times 10^{3}$ such grains, written as a decimal with the same unit?",
+        "de": "Ein Sandkorn hat eine Masse von $2 \\times 10^{-5}$ Kilogramm. Welche Masse haben $5 \\times 10^{3}$ solcher Körner, als Dezimalzahl mit der gleichen Einheit geschrieben?",
+        "tr": "Bir kum tanesinin kütlesi $2 \\times 10^{-5}$ kilogramdır. Bu tür $5 \\times 10^{3}$ tanenin kütlesi nedir? Aynı birimle ondalık sayı olarak yazın.",
+        "es": "Un grano de arena tiene una masa de $2 \\times 10^{-5}$ kilogramos. ¿Cuál es la masa de $5 \\times 10^{3}$ granos de ese tipo, escrita como número decimal con la misma unidad?"
+      },
+      "answer": "0.1",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "grains",
+          "text": {
+            "en": "grains",
+            "de": "Körner",
+            "tr": "tane",
+            "es": "granos"
+          }
+        },
+        {
+          "id": "mass",
+          "text": {
+            "en": "mass",
+            "de": "Masse",
+            "tr": "kütle",
+            "es": "masa"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_a_3__g2",
+      "concept": "ccss_8_ee_a_3",
+      "text": {
+        "en": "A small bag holds $2 \\times 10^{3}$ grains of rice. A large bag holds $6 \\times 10^{4}$ grains. How many times as many grains does the large bag hold as the small bag?",
+        "de": "Ein kleiner Beutel enthält $2 \\times 10^{3}$ Reiskörner. Ein großer Beutel enthält $6 \\times 10^{4}$ Körner. Wie viel mal so viele Körner enthält der große Beutel wie der kleine Beutel?",
+        "tr": "Küçük bir torbada $2 \\times 10^{3}$ tane pirinç vardır. Büyük bir torbada $6 \\times 10^{4}$ tane vardır. Büyük torba, küçük torbaya göre kaç kat fazla tane içerir?",
+        "es": "Una bolsa pequeña contiene $2 \\times 10^{3}$ granos de arroz. Una bolsa grande contiene $6 \\times 10^{4}$ granos. ¿Cuántas veces más granos contiene la bolsa grande que la bolsa pequeña?"
+      },
+      "answer": "30",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "grains",
+          "text": {
+            "en": "grains",
+            "de": "Körner",
+            "tr": "tane",
+            "es": "granos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_a_3__g3",
+      "concept": "ccss_8_ee_a_3",
+      "text": {
+        "en": "A city has $3 \\times 10^{5}$ people. Each person uses 2 litres of water per day. What is the total water used per day in litres?",
+        "de": "Eine Stadt hat $3 \\times 10^{5}$ Einwohner. Jede Person verbraucht 2 Liter Wasser pro Tag. Wie viel Wasser in Litern wird pro Tag insgesamt verbraucht?",
+        "tr": "Bir şehirde $3 \\times 10^{5}$ kişi yaşıyor. Her kişi günde 2 litre su kullanıyor. Günde kullanılan toplam su miktarı kaç litredir?",
+        "es": "Una ciudad tiene $3 \\times 10^{5}$ personas. Cada persona usa 2 litros de agua por día. ¿Cuál es el total de agua usada por día, en litros?"
+      },
+      "answer": "600000",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_a_3__g4",
+      "concept": "ccss_8_ee_a_3",
+      "text": {
+        "en": "A small bag holds $2 \\times 10^{3}$ grains of rice. A large bag holds $4 \\times 10^{4}$ grains. How many times as many grains does the large bag hold as the small bag?",
+        "de": "Ein kleiner Beutel enthält $2 \\times 10^{3}$ Reiskörner. Ein großer Beutel enthält $4 \\times 10^{4}$ Körner. Wie viel mal so viele Körner enthält der große Beutel wie der kleine Beutel?",
+        "tr": "Küçük bir torbada $2 \\times 10^{3}$ tane pirinç vardır. Büyük bir torbada $4 \\times 10^{4}$ tane vardır. Büyük torba, küçük torbaya göre kaç kat fazla tane içerir?",
+        "es": "Una bolsa pequeña contiene $2 \\times 10^{3}$ granos de arroz. Una bolsa grande contiene $4 \\times 10^{4}$ granos. ¿Cuántas veces más granos contiene la bolsa grande que la bolsa pequeña?"
+      },
+      "answer": "20",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "grains",
+          "text": {
+            "en": "grains",
+            "de": "Körner",
+            "tr": "tane",
+            "es": "granos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_a_3__g5",
+      "concept": "ccss_8_ee_a_3",
+      "text": {
+        "en": "A tiny grain weighs $4 \\times 10^{-3}$ grams. A pebble weighs $2 \\times 10^{-1}$ grams. How many times heavier is the pebble than the grain?",
+        "de": "Ein winziges Korn wiegt $4 \\times 10^{-3}$ Gramm. Ein Kieselstein wiegt $2 \\times 10^{-1}$ Gramm. Wie viel mal schwerer ist der Kieselstein als das Korn?",
+        "tr": "Küçük bir tane $4 \\times 10^{-3}$ gram ağırlığındadır. Bir çakıl taşı $2 \\times 10^{-1}$ gram ağırlığındadır. Çakıl taşı, taneden kaç kat daha ağırdır?",
+        "es": "Un grano diminuto pesa $4 \\times 10^{-3}$ gramos. Una piedrecita pesa $2 \\times 10^{-1}$ gramos. ¿Cuántas veces más pesada es la piedrecita que el grano?"
+      },
+      "answer": "50",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "grain",
+          "text": {
+            "en": "grain",
+            "de": "Korn",
+            "tr": "tane",
+            "es": "grano"
+          }
+        },
+        {
+          "id": "pebble",
+          "text": {
+            "en": "pebble",
+            "de": "Kieselstein",
+            "tr": "çakıl taşı",
+            "es": "piedrecita"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_a_3__g6",
+      "concept": "ccss_8_ee_a_3",
+      "text": {
+        "en": "A bacteria colony has $2 \\times 10^{7}$ cells. Another has $8 \\times 10^{5}$ cells. How many times as many cells does the first colony have as the second?",
+        "de": "Eine Bakterienkolonie hat $2 \\times 10^{7}$ Zellen. Eine andere hat $8 \\times 10^{5}$ Zellen. Wie viel mal so viele Zellen hat die erste Kolonie wie die zweite?",
+        "tr": "Bir bakteri kolonisinde $2 \\times 10^{7}$ hücre vardır. Bir başkasında $8 \\times 10^{5}$ hücre vardır. Birinci koloni, ikinciye göre kaç kat fazla hücreye sahiptir?",
+        "es": "Una colonia de bacterias tiene $2 \\times 10^{7}$ células. Otra tiene $8 \\times 10^{5}$ células. ¿Cuántas veces más células tiene la primera colonia que la segunda?"
+      },
+      "answer": "25",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "colony",
+          "text": {
+            "en": "colony",
+            "de": "Kolonie",
+            "tr": "koloni",
+            "es": "colonia"
+          }
+        },
+        {
+          "id": "cells",
+          "text": {
+            "en": "cells",
+            "de": "Zellen",
+            "tr": "hücre",
+            "es": "células"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_a_3__g7",
+      "concept": "ccss_8_ee_a_3",
+      "text": {
+        "en": "A city has $3 \\times 10^{5}$ residents and a nearby town has $6 \\times 10^{3}$ residents. How many times as many residents does the city have as the town?",
+        "de": "Eine Stadt hat $3 \\times 10^{5}$ Einwohner, und eine nahe gelegene Kleinstadt hat $6 \\times 10^{3}$ Einwohner. Wie viel mal so viele Einwohner hat die Stadt wie die Kleinstadt?",
+        "tr": "Bir şehirde $3 \\times 10^{5}$ sakin vardır ve yakındaki bir kasabada $6 \\times 10^{3}$ sakin vardır. Şehir, kasabaya göre kaç kat fazla sakine sahiptir?",
+        "es": "Una ciudad tiene $3 \\times 10^{5}$ habitantes y un pueblo cercano tiene $6 \\times 10^{3}$ habitantes. ¿Cuántas veces más habitantes tiene la ciudad que el pueblo?"
+      },
+      "answer": "50",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "residents",
+          "text": {
+            "en": "residents",
+            "de": "Einwohner",
+            "tr": "sakin",
+            "es": "habitantes"
+          }
+        },
+        {
+          "id": "town",
+          "text": {
+            "en": "town",
+            "de": "Kleinstadt",
+            "tr": "kasaba",
+            "es": "pueblo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_a_3__g8",
+      "concept": "ccss_8_ee_a_3",
+      "text": {
+        "en": "Write $\\frac{7}{10^{3}}$ as a decimal. What is the answer?",
+        "de": "Schreibe $\\frac{7}{10^{3}}$ als Dezimalzahl. Wie lautet die Antwort?",
+        "tr": "$\\frac{7}{10^{3}}$ sayısını ondalık sayı olarak yazın. Cevap nedir?",
+        "es": "Escribe $\\frac{7}{10^{3}}$ como número decimal. ¿Cuál es la respuesta?"
+      },
+      "answer": "0.007",
+      "answer_type": "decimal",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

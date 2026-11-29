@@ -1,0 +1,285 @@
+{
+  "concept": "ccss_hsf_tf_b_5",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 3,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_hsf_tf_b_5__g1",
+      "concept": "ccss_hsf_tf_b_5",
+      "text": {
+        "en": "A model of daylight hours is $D(t) = 11 + 4\\sin\\left(\\frac{2\\pi t}{365}\\right)$ hours. What is the amplitude of this model in hours?",
+        "de": "Ein Modell für die Tageslichtstunden ist $D(t) = 11 + 4\\sin\\left(\\frac{2\\pi t}{365}\\right)$ Stunden. Wie groß ist die Amplitude dieses Modells in Stunden?",
+        "tr": "Günlük gün ışığı saatlerinin bir modeli $D(t) = 11 + 4\\sin\\left(\\frac{2\\pi t}{365}\\right)$ saattir. Bu modelin genliği saat cinsinden nedir?",
+        "es": "Un modelo de horas de luz diurna es $D(t) = 11 + 4\\sin\\left(\\frac{2\\pi t}{365}\\right)$ horas. ¿Cuál es la amplitud de este modelo en horas?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "amplitude",
+          "text": {
+            "en": "amplitude",
+            "de": "Amplitude",
+            "tr": "genliği",
+            "es": "amplitud"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_tf_b_5__g2",
+      "concept": "ccss_hsf_tf_b_5",
+      "text": {
+        "en": "The depth of water in a harbour is modelled by $h(t) = 10 + 3\\cos(t)$ metres. What is the maximum depth in metres?",
+        "de": "Die Wassertiefe in einem Hafen wird durch $h(t) = 10 + 3\\cos(t)$ Meter modelliert. Wie groß ist die maximale Tiefe in Metern?",
+        "tr": "Bir limandaki su derinliği $h(t) = 10 + 3\\cos(t)$ metre olarak modellenmiştir. Metre cinsinden en büyük derinlik nedir?",
+        "es": "La profundidad del agua en un puerto se modela con $h(t) = 10 + 3\\cos(t)$ metros. ¿Cuál es la profundidad máxima en metros?"
+      },
+      "answer": "13",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "maximum",
+          "text": {
+            "en": "maximum",
+            "de": "maximale",
+            "tr": "en büyük",
+            "es": "máxima"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_tf_b_5__g3",
+      "concept": "ccss_hsf_tf_b_5",
+      "text": {
+        "en": "A sound wave is modelled by $y = 2\\sin(x) - 4$. What is the midline of this model?",
+        "de": "Eine Schallwelle wird durch $y = 2\\sin(x) - 4$ modelliert. Wie lautet die Mittellinie dieses Modells?",
+        "tr": "Bir ses dalgası $y = 2\\sin(x) - 4$ ile modellenmiştir. Bu modelin orta doğrusu nedir?",
+        "es": "Una onda sonora se modela con $y = 2\\sin(x) - 4$. ¿Cuál es la línea media de este modelo?"
+      },
+      "answer": "-4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "midline",
+          "text": {
+            "en": "midline",
+            "de": "Mittellinie",
+            "tr": "orta doğrusu",
+            "es": "línea media"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_tf_b_5__g4",
+      "concept": "ccss_hsf_tf_b_5",
+      "text": {
+        "en": "The depth of water in a harbour is modelled by $h(t) = 6 + 2\\cos(t)$ metres. What is the maximum depth in metres?",
+        "de": "Die Wassertiefe in einem Hafen wird durch $h(t) = 6 + 2\\cos(t)$ Meter modelliert. Wie groß ist die maximale Tiefe in Metern?",
+        "tr": "Bir limandaki su derinliği $h(t) = 6 + 2\\cos(t)$ metre olarak modellenmiştir. Metre cinsinden en büyük derinlik nedir?",
+        "es": "La profundidad del agua en un puerto se modela con $h(t) = 6 + 2\\cos(t)$ metros. ¿Cuál es la profundidad máxima en metros?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "maximum",
+          "text": {
+            "en": "maximum",
+            "de": "maximale",
+            "tr": "en büyük",
+            "es": "máxima"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_tf_b_5__g5",
+      "concept": "ccss_hsf_tf_b_5",
+      "text": {
+        "en": "A model of daylight hours is $D(t) = 12 + 3\\sin\\left(\\frac{2\\pi t}{365}\\right)$ hours. What is the amplitude of this model in hours?",
+        "de": "Ein Modell für die Tageslichtstunden ist $D(t) = 12 + 3\\sin\\left(\\frac{2\\pi t}{365}\\right)$ Stunden. Wie groß ist die Amplitude dieses Modells in Stunden?",
+        "tr": "Günlük gün ışığı saatlerinin bir modeli $D(t) = 12 + 3\\sin\\left(\\frac{2\\pi t}{365}\\right)$ saattir. Bu modelin genliği saat cinsinden nedir?",
+        "es": "Un modelo de horas de luz diurna es $D(t) = 12 + 3\\sin\\left(\\frac{2\\pi t}{365}\\right)$ horas. ¿Cuál es la amplitud de este modelo en horas?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "amplitude",
+          "text": {
+            "en": "amplitude",
+            "de": "Amplitude",
+            "tr": "genliği",
+            "es": "amplitud"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_tf_b_5__g6",
+      "concept": "ccss_hsf_tf_b_5",
+      "text": {
+        "en": "A sound wave is modelled by $y = 3\\sin(x) + 5$. What is the midline of this model?",
+        "de": "Eine Schallwelle wird durch $y = 3\\sin(x) + 5$ modelliert. Wie lautet die Mittellinie dieses Modells?",
+        "tr": "Bir ses dalgası $y = 3\\sin(x) + 5$ ile modellenmiştir. Bu modelin orta doğrusu nedir?",
+        "es": "Una onda sonora se modela con $y = 3\\sin(x) + 5$. ¿Cuál es la línea media de este modelo?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "midline",
+          "text": {
+            "en": "midline",
+            "de": "Mittellinie",
+            "tr": "orta doğrusu",
+            "es": "línea media"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_tf_b_5__g7",
+      "concept": "ccss_hsf_tf_b_5",
+      "text": {
+        "en": "A spring moves up and down with a period of 4 seconds. What is its frequency in cycles per second?",
+        "de": "Eine Feder bewegt sich auf und ab mit einer Periodendauer von 4 Sekunden. Wie groß ist ihre Frequenz in Schwingungen pro Sekunde?",
+        "tr": "Bir yay 4 saniyelik periyotla yukarı aşağı hareket etmektedir. Saniyedeki devir sayısı cinsinden frekansı nedir?",
+        "es": "Un resorte sube y baja con un periodo de 4 segundos. ¿Cuál es su frecuencia en ciclos por segundo?"
+      },
+      "answer": "0.25",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "period",
+          "text": {
+            "en": "period",
+            "de": "Periodendauer",
+            "tr": "periyot",
+            "es": "periodo"
+          }
+        },
+        {
+          "id": "frequency",
+          "text": {
+            "en": "frequency",
+            "de": "Frequenz",
+            "tr": "frekans",
+            "es": "frecuencia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_tf_b_5__g8",
+      "concept": "ccss_hsf_tf_b_5",
+      "text": {
+        "en": "A spring moves up and down with a period of 5 seconds. What is its frequency in cycles per second?",
+        "de": "Eine Feder bewegt sich auf und ab mit einer Periodendauer von 5 Sekunden. Wie groß ist ihre Frequenz in Schwingungen pro Sekunde?",
+        "tr": "Bir yay 5 saniyelik periyotla yukarı aşağı hareket etmektedir. Saniyedeki devir sayısı cinsinden frekansı nedir?",
+        "es": "Un resorte sube y baja con un periodo de 5 segundos. ¿Cuál es su frecuencia en ciclos por segundo?"
+      },
+      "answer": "0.2",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "period",
+          "text": {
+            "en": "period",
+            "de": "Periodendauer",
+            "tr": "periyot",
+            "es": "periodo"
+          }
+        },
+        {
+          "id": "frequency",
+          "text": {
+            "en": "frequency",
+            "de": "Frequenz",
+            "tr": "frekans",
+            "es": "frecuencia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

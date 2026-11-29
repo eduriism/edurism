@@ -1,0 +1,107 @@
+{
+  "concept": "ccss_6_rp_a_1",
+  "assessable": true,
+  "stats": {
+    "candidates": 30,
+    "rejected_by_code": 0,
+    "accepted_by_check": 4
+  },
+  "questions": [
+    {
+      "id": "ccss_6_rp_a_1__g2",
+      "concept": "ccss_6_rp_a_1",
+      "text": {
+        "en": "In a class, the ratio of left-handed students to right-handed students is 4 to 6. How many left-handed students are there for each right-handed student? Give the answer as a fraction.",
+        "de": "In einer Klasse ist das Verhältnis von Linkshändern zu Rechtshändern 4 zu 6. Wie viele Linkshänder gibt es für jeden Rechtshänder? Gib die Antwort als Bruch an.",
+        "tr": "Bir sınıfta sol elini kullanan öğrencilerin sağ elini kullanan öğrencilere oranı 4'ten 6'ya şeklindedir. Her sağ elini kullanan öğrenci için kaç sol elini kullanan öğrenci vardır? Cevabı kesir olarak verin.",
+        "es": "En una clase, la razón de estudiantes zurdos a estudiantes diestros es 4 a 6. ¿Cuántos estudiantes zurdos hay por cada estudiante diestro? Dé la respuesta como una fracción."
+      },
+      "answer": "2/3",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "left_handed",
+          "text": {
+            "en": "left-handed",
+            "de": "Linkshänder",
+            "tr": "sol elini kullanan",
+            "es": "zurdos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_rp_a_1__g3",
+      "concept": "ccss_6_rp_a_1",
+      "text": {
+        "en": "A team has 6 members who wear hats and 4 members who wear scarves. What is the ratio of hat wearers to scarf wearers? Write it as a fraction in simplest form.",
+        "de": "Ein Team hat 6 Mitglieder, die Hüte tragen, und 4 Mitglieder, die Schals tragen. Wie lautet das Verhältnis der Hutträger zu den Schalträgern? Schreibe es als Bruch in der einfachsten Form.",
+        "tr": "Bir takımda şapka takan 6 üye ve atkı takan 4 üye vardır. Şapka takanların atkı takanlara oranı nedir? Bunu en sade haliyle kesir olarak yazın.",
+        "es": "Un equipo tiene 6 miembros que usan sombrero y 4 miembros que usan bufanda. ¿Cuál es la razón de quienes usan sombrero a quienes usan bufanda? Escríbala como una fracción en su forma más simple."
+      },
+      "answer": "1.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "ratio",
+          "text": {
+            "en": "ratio",
+            "de": "Verhältnis",
+            "tr": "oran",
+            "es": "razón"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_rp_a_1__g4",
+      "concept": "ccss_6_rp_a_1",
+      "text": {
+        "en": "A team has 9 members who wear hats and 12 members who wear scarves. What is the ratio of hat wearers to scarf wearers? Write it as a fraction in simplest form.",
+        "de": "Ein Team hat 9 Mitglieder, die Hüte tragen, und 12 Mitglieder, die Schals tragen. Wie lautet das Verhältnis der Hutträger zu den Schalträgern? Schreibe es als Bruch in der einfachsten Form.",
+        "tr": "Bir takımda şapka takan 9 üye ve atkı takan 12 üye vardır. Şapka takanların atkı takanlara oranı nedir? Bunu en sade haliyle kesir olarak yazın.",
+        "es": "Un equipo tiene 9 miembros que usan sombrero y 12 miembros que usan bufanda. ¿Cuál es la razón de quienes usan sombrero a quienes usan bufanda? Escríbala como una fracción en su forma más simple."
+      },
+      "answer": "0.75",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "ratio",
+          "text": {
+            "en": "ratio",
+            "de": "Verhältnis",
+            "tr": "oran",
+            "es": "razón"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

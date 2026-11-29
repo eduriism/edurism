@@ -13,9 +13,21 @@ const contentState: { current: ContentState } = {
 // These tests script their answers for the mock engine; pin it (the real engine is the default).
 vi.mock('../engine', async () => ({ createEngine: (await import('../engine/mock')).createEngine }));
 
-vi.mock('../content/ContentProvider', () => ({
-  useContent: () => contentState.current,
-}));
+vi.mock('../content/ContentProvider', async (importOriginal) => {
+  const actual = await importOriginal<typeof import('../content/ContentProvider')>();
+  const useContent = () => contentState.current;
+  return {
+    ...actual,
+    useContent,
+    // A static (v2) pack: no graph, no session packs.
+    useContentApi: () => ({
+      graph: { status: 'none' },
+      pack: useContent(),
+      key: null,
+      openSession: () => Promise.resolve(null),
+    }),
+  };
+});
 
 const wrapper = ({ children }: { children: ReactNode }) => (
   <SessionProvider>{children}</SessionProvider>

@@ -1,0 +1,6 @@
+{
+  "concept": "ccss_hsa_rei_c_5",
+  "assessable": false,
+  "reason": "The concept is about proving that a row operation on a system of two equations keeps the same solutions. That is an argument about equivalence, not a calculation with a single numeric answer. A short question can ask for the solution of a system, but that would test solving simultaneous equations, which is the prerequisite, not the idea that the operation preserves solutions. So no valid single-number template checks this concept.",
+  "questions": []
+}

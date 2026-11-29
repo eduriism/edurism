@@ -1,0 +1,6 @@
+{
+  "concept": "ccss_hsg_srt_a_3",
+  "assessable": false,
+  "reason": "The concept is about proving the AA similarity criterion using similarity transformations. A proof is an explanation, not a single numeric answer, so it cannot be checked with a short question that has one numeric answer. Templates are therefore not provided.",
+  "questions": []
+}

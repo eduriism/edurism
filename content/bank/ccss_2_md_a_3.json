@@ -1,0 +1,6 @@
+{
+  "concept": "ccss_2_md_a_3",
+  "assessable": false,
+  "reason": "Estimating a length is a judgement about which unit or approximate size fits an object, and the answer is not a single exact number. A short question with one correct numeric answer would have to assume a particular reference size, so the concept cannot be checked reliably with single-number templates.",
+  "questions": []
+}

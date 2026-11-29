@@ -1,0 +1,285 @@
+{
+  "concept": "ccss_5_nbt_b_7",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_5_nbt_b_7__g1",
+      "concept": "ccss_5_nbt_b_7",
+      "text": {
+        "en": "A rope of length 3.6 metres is cut into 4 equal parts. What is the length of one part in metres?",
+        "de": "Ein Seil mit der Länge 3,6 Meter wird in 4 gleich große Teile geschnitten. Wie lang ist ein Teil in Metern?",
+        "tr": "3,6 metre uzunluğundaki bir ip 4 eşit parçaya kesiliyor. Bir parçanın uzunluğu kaç metredir?",
+        "es": "Una cuerda de longitud 3,6 metros se corta en 4 partes iguales. ¿Cuál es la longitud de una parte en metros?"
+      },
+      "answer": "0.9",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "equal",
+          "text": {
+            "en": "equal",
+            "de": "gleich große",
+            "tr": "eşit",
+            "es": "iguales"
+          }
+        },
+        {
+          "id": "parts",
+          "text": {
+            "en": "parts",
+            "de": "Teile",
+            "tr": "parçaya",
+            "es": "partes"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nbt_b_7__g2",
+      "concept": "ccss_5_nbt_b_7",
+      "text": {
+        "en": "Sam buys a pen for 4.07 euros and a notebook for 3.26 euros. What is the total cost in euros?",
+        "de": "Sam kauft einen Stift für 4,07 Euro und ein Heft für 3,26 Euro. Wie hoch sind die Gesamtkosten in Euro?",
+        "tr": "Sam bir kalemi 4,07 euroya ve bir defteri 3,26 euroya satın alıyor. Toplam maliyet kaç eurodur?",
+        "es": "Sam compra un bolígrafo por 4,07 euros y un cuaderno por 3,26 euros. ¿Cuál es el coste total en euros?"
+      },
+      "answer": "7.33",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "total",
+          "text": {
+            "en": "total",
+            "de": "Gesamtkosten",
+            "tr": "Toplam",
+            "es": "total"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nbt_b_7__g3",
+      "concept": "ccss_5_nbt_b_7",
+      "text": {
+        "en": "A rope of length 7.5 metres is cut into 5 equal parts. What is the length of one part in metres?",
+        "tr": "7,5 metre uzunluğundaki bir ip 5 eşit parçaya kesiliyor. Bir parçanın uzunluğu kaç metredir?",
+        "es": "Una cuerda de longitud 7,5 metros se corta en 5 partes iguales. ¿Cuál es la longitud de una parte en metros?",
+        "de": "Ein Seil mit einer Länge von 7,5 Metern wird in 5 gleich große Teile geschnitten. Wie lang ist ein Teil in Metern?"
+      },
+      "answer": "1.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "equal",
+          "text": {
+            "en": "equal",
+            "tr": "eşit",
+            "es": "iguales",
+            "de": "gleich"
+          }
+        },
+        {
+          "id": "parts",
+          "text": {
+            "en": "parts",
+            "tr": "parçaya",
+            "es": "partes",
+            "de": "Teile"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nbt_b_7__g4",
+      "concept": "ccss_5_nbt_b_7",
+      "text": {
+        "en": "A bag of rice weighs 1.46 kilograms. Find the weight of 5 such bags in kilograms.",
+        "de": "Ein Sack Reis wiegt 1,46 Kilogramm. Berechne das Gewicht von 5 solchen Säcken in Kilogramm.",
+        "tr": "Bir torba pirinç 1,46 kilogram ağırlığındadır. Bu tür 5 torbanın ağırlığını kilogram cinsinden bulunuz.",
+        "es": "Una bolsa de arroz pesa 1,46 kilogramos. Calcula el peso de 5 bolsas como esta en kilogramos."
+      },
+      "answer": "7.3",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "weight",
+          "text": {
+            "en": "weight",
+            "de": "Gewicht",
+            "tr": "ağırlığını",
+            "es": "peso"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nbt_b_7__g5",
+      "concept": "ccss_5_nbt_b_7",
+      "text": {
+        "en": "A jug holds 3.6 litres of water. After pouring out 1.27 litres, how many litres are left?",
+        "de": "Ein Krug enthält 3,6 Liter Wasser. Nachdem 1,27 Liter ausgegossen wurden, wie viele Liter sind noch übrig?",
+        "tr": "Bir sürahi 3,6 litre su alabiliyor. 1,27 litre döküldükten sonra kaç litre kalır?",
+        "es": "Una jarra contiene 3,6 litros de agua. Después de verter 1,27 litros, ¿cuántos litros quedan?"
+      },
+      "answer": "2.33",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "litres",
+          "text": {
+            "en": "litres",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nbt_b_7__g6",
+      "concept": "ccss_5_nbt_b_7",
+      "text": {
+        "en": "A jug holds 5.08 litres of water. After pouring out 2.45 litres, how many litres are left?",
+        "de": "Ein Krug enthält 5,08 Liter Wasser. Nachdem 2,45 Liter ausgegossen wurden, wie viele Liter sind noch übrig?",
+        "tr": "Bir sürahi 5,08 litre su alabiliyor. 2,45 litre döküldükten sonra kaç litre kalır?",
+        "es": "Una jarra contiene 5,08 litros de agua. Después de verter 2,45 litros, ¿cuántos litros quedan?"
+      },
+      "answer": "2.63",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "litres",
+          "text": {
+            "en": "litres",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nbt_b_7__g7",
+      "concept": "ccss_5_nbt_b_7",
+      "text": {
+        "en": "A bag of rice weighs 2.35 kilograms. Find the weight of 6 such bags in kilograms.",
+        "de": "Ein Sack Reis wiegt 2,35 Kilogramm. Berechne das Gewicht von 6 solchen Säcken in Kilogramm.",
+        "tr": "Bir torba pirinç 2,35 kilogram ağırlığındadır. Bu tür 6 torbanın ağırlığını kilogram cinsinden bulunuz.",
+        "es": "Una bolsa de arroz pesa 2,35 kilogramos. Calcula el peso de 6 bolsas como esta en kilogramos."
+      },
+      "answer": "14.1",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "weight",
+          "text": {
+            "en": "weight",
+            "de": "Gewicht",
+            "tr": "ağırlığını",
+            "es": "peso"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nbt_b_7__g8",
+      "concept": "ccss_5_nbt_b_7",
+      "text": {
+        "en": "Sam buys a pen for 2.35 euros and a notebook for 1.48 euros. What is the total cost in euros?",
+        "de": "Sam kauft einen Stift für 2,35 Euro und ein Heft für 1,48 Euro. Wie hoch sind die Gesamtkosten in Euro?",
+        "tr": "Sam bir kalemi 2,35 euroya ve bir defteri 1,48 euroya satın alıyor. Toplam maliyet kaç eurodur?",
+        "es": "Sam compra un bolígrafo por 2,35 euros y un cuaderno por 1,48 euros. ¿Cuál es el coste total en euros?"
+      },
+      "answer": "3.83",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "total",
+          "text": {
+            "en": "total",
+            "de": "Gesamtkosten",
+            "tr": "Toplam",
+            "es": "total"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

@@ -1,0 +1,298 @@
+{
+  "concept": "ccss_hsn_cn_c_9",
+  "assessable": true,
+  "stats": {
+    "candidates": 9,
+    "rejected_by_code": 3,
+    "accepted_by_check": 7
+  },
+  "questions": [
+    {
+      "id": "ccss_hsn_cn_c_9__g1",
+      "concept": "ccss_hsn_cn_c_9",
+      "text": {
+        "en": "The polynomial $x^2 + 4x + 13$ has roots $r_1$ and $r_2$ over the complex numbers. What is $r_1 + r_2$?",
+        "de": "Das Polynom $x^2 + 4x + 13$ hat über den komplexen Zahlen die Nullstellen $r_1$ und $r_2$. Was ist $r_1 + r_2$?",
+        "tr": "$x^2 + 4x + 13$ polinomunun karmaşık sayılar kümesinde $r_1$ ve $r_2$ kökleri vardır. $r_1 + r_2$ kaçtır?",
+        "es": "El polinomio $x^2 + 4x + 13$ tiene raíces $r_1$ y $r_2$ en los números complejos. ¿Cuál es $r_1 + r_2$?"
+      },
+      "answer": "-4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "roots",
+          "text": {
+            "en": "roots",
+            "de": "Nullstellen",
+            "tr": "kökleri",
+            "es": "raíces"
+          }
+        },
+        {
+          "id": "complex_numbers",
+          "text": {
+            "en": "complex numbers",
+            "de": "komplexen Zahlen",
+            "tr": "karmaşık sayılar",
+            "es": "números complejos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_c_9__g2",
+      "concept": "ccss_hsn_cn_c_9",
+      "text": {
+        "en": "The polynomial $x^2 - 6x + 10$ has roots $r_1$ and $r_2$ over the complex numbers. What is $r_1 + r_2$?",
+        "de": "Das Polynom $x^2 - 6x + 10$ hat über den komplexen Zahlen die Nullstellen $r_1$ und $r_2$. Was ist $r_1 + r_2$?",
+        "tr": "$x^2 - 6x + 10$ polinomunun karmaşık sayılar kümesinde $r_1$ ve $r_2$ kökleri vardır. $r_1 + r_2$ kaçtır?",
+        "es": "El polinomio $x^2 - 6x + 10$ tiene raíces $r_1$ y $r_2$ en los números complejos. ¿Cuál es $r_1 + r_2$?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "roots",
+          "text": {
+            "en": "roots",
+            "de": "Nullstellen",
+            "tr": "kökleri",
+            "es": "raíces"
+          }
+        },
+        {
+          "id": "complex_numbers",
+          "text": {
+            "en": "complex numbers",
+            "de": "komplexen Zahlen",
+            "tr": "karmaşık sayılar",
+            "es": "números complejos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_c_9__g3",
+      "concept": "ccss_hsn_cn_c_9",
+      "text": {
+        "en": "The polynomial $x^2 + 2x + 5$ has roots $r_1$ and $r_2$ over the complex numbers. What is $r_1 r_2$?",
+        "de": "Das Polynom $x^2 + 2x + 5$ hat über den komplexen Zahlen die Nullstellen $r_1$ und $r_2$. Was ist $r_1 r_2$?",
+        "tr": "$x^2 + 2x + 5$ polinomunun karmaşık sayılar kümesinde $r_1$ ve $r_2$ kökleri vardır. $r_1 r_2$ kaçtır?",
+        "es": "El polinomio $x^2 + 2x + 5$ tiene raíces $r_1$ y $r_2$ en los números complejos. ¿Cuál es $r_1 r_2$?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "roots",
+          "text": {
+            "en": "roots",
+            "de": "Nullstellen",
+            "tr": "kökleri",
+            "es": "raíces"
+          }
+        },
+        {
+          "id": "complex_numbers",
+          "text": {
+            "en": "complex numbers",
+            "de": "komplexen Zahlen",
+            "tr": "karmaşık sayılar",
+            "es": "números complejos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_c_9__g4",
+      "concept": "ccss_hsn_cn_c_9",
+      "text": {
+        "en": "A quadratic polynomial has degree 2. How many complex roots does it have, counting repeated roots as many times as they occur?",
+        "de": "Ein quadratisches Polynom hat den Grad 2. Wie viele komplexe Nullstellen hat es, wenn man mehrfache Nullstellen so oft zählt, wie sie vorkommen?",
+        "tr": "İkinci dereceden bir polinomun derecesi 2'dir. Tekrar eden kökler, oluş sayısı kadar sayılarak, bu polinomun kaç tane karmaşık kökü vardır?",
+        "es": "Un polinomio cuadrático tiene grado 2. ¿Cuántas raíces complejas tiene, contando las raíces repetidas tantas veces como aparezcan?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "degree",
+          "text": {
+            "en": "degree",
+            "de": "Grad",
+            "tr": "derecesi",
+            "es": "grado"
+          }
+        },
+        {
+          "id": "complex_roots",
+          "text": {
+            "en": "complex roots",
+            "de": "komplexe Nullstellen",
+            "tr": "karmaşık kökü",
+            "es": "raíces complejas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_c_9__g5",
+      "concept": "ccss_hsn_cn_c_9",
+      "text": {
+        "en": "The polynomial $x^2 - 6x + 10$ has roots $r_1$ and $r_2$ over the complex numbers. What is $r_1 r_2$?",
+        "de": "Das Polynom $x^2 - 6x + 10$ hat über den komplexen Zahlen die Nullstellen $r_1$ und $r_2$. Was ist $r_1 r_2$?",
+        "tr": "$x^2 - 6x + 10$ polinomunun karmaşık sayılar kümesinde $r_1$ ve $r_2$ kökleri vardır. $r_1 r_2$ kaçtır?",
+        "es": "El polinomio $x^2 - 6x + 10$ tiene raíces $r_1$ y $r_2$ en los números complejos. ¿Cuál es $r_1 r_2$?"
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "roots",
+          "text": {
+            "en": "roots",
+            "de": "Nullstellen",
+            "tr": "kökleri",
+            "es": "raíces"
+          }
+        },
+        {
+          "id": "complex_numbers",
+          "text": {
+            "en": "complex numbers",
+            "de": "komplexen Zahlen",
+            "tr": "karmaşık sayılar",
+            "es": "números complejos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_c_9__g6",
+      "concept": "ccss_hsn_cn_c_9",
+      "text": {
+        "en": "The polynomial $x^2 + 2x + 5$ has roots $r_1$ and $r_2$ over the complex numbers. What is $r_1 + r_2$?",
+        "de": "Das Polynom $x^2 + 2x + 5$ hat über den komplexen Zahlen die Nullstellen $r_1$ und $r_2$. Was ist $r_1 + r_2$?",
+        "tr": "$x^2 + 2x + 5$ polinomunun karmaşık sayılar kümesinde $r_1$ ve $r_2$ kökleri vardır. $r_1 + r_2$ kaçtır?",
+        "es": "El polinomio $x^2 + 2x + 5$ tiene raíces $r_1$ y $r_2$ en los números complejos. ¿Cuál es $r_1 + r_2$?"
+      },
+      "answer": "-2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "roots",
+          "text": {
+            "en": "roots",
+            "de": "Nullstellen",
+            "tr": "kökleri",
+            "es": "raíces"
+          }
+        },
+        {
+          "id": "complex_numbers",
+          "text": {
+            "en": "complex numbers",
+            "de": "komplexen Zahlen",
+            "tr": "karmaşık sayılar",
+            "es": "números complejos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_c_9__g7",
+      "concept": "ccss_hsn_cn_c_9",
+      "text": {
+        "en": "The polynomial $x^2 + 4x + 13$ has roots $r_1$ and $r_2$ over the complex numbers. What is $r_1 r_2$?",
+        "de": "Das Polynom $x^2 + 4x + 13$ hat über den komplexen Zahlen die Nullstellen $r_1$ und $r_2$. Was ist $r_1 r_2$?",
+        "tr": "$x^2 + 4x + 13$ polinomunun karmaşık sayılar kümesinde $r_1$ ve $r_2$ kökleri vardır. $r_1 r_2$ kaçtır?",
+        "es": "El polinomio $x^2 + 4x + 13$ tiene raíces $r_1$ y $r_2$ en los números complejos. ¿Cuál es $r_1 r_2$?"
+      },
+      "answer": "13",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "roots",
+          "text": {
+            "en": "roots",
+            "de": "Nullstellen",
+            "tr": "kökleri",
+            "es": "raíces"
+          }
+        },
+        {
+          "id": "complex_numbers",
+          "text": {
+            "en": "complex numbers",
+            "de": "komplexen Zahlen",
+            "tr": "karmaşık sayılar",
+            "es": "números complejos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

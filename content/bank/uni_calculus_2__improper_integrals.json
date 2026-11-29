@@ -1,0 +1,235 @@
+{
+  "concept": "uni_calculus_2__improper_integrals",
+  "assessable": true,
+  "stats": {
+    "candidates": 11,
+    "rejected_by_code": 15,
+    "accepted_by_check": 7
+  },
+  "questions": [
+    {
+      "id": "uni_calculus_2__improper_integrals__g1",
+      "concept": "uni_calculus_2__improper_integrals",
+      "text": {
+        "en": "Evaluate $\\int_{0}^{\\infty} x e^{-x}\\,dx$ using integration by parts and a limit.",
+        "de": "Berechne $\\int_{0}^{\\infty} x e^{-x}\\,dx$ mit partieller Integration und einem Grenzwert.",
+        "tr": "$\\int_{0}^{\\infty} x e^{-x}\\,dx$ integralini kısmi integrasyon ve bir limit kullanarak hesaplayın.",
+        "es": "Calcula $\\int_{0}^{\\infty} x e^{-x}\\,dx$ usando integración por partes y un límite."
+      },
+      "answer": "1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "limit",
+          "text": {
+            "en": "limit",
+            "de": "Grenzwert",
+            "tr": "limit",
+            "es": "límite"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_2__improper_integrals__g2",
+      "concept": "uni_calculus_2__improper_integrals",
+      "text": {
+        "en": "Evaluate $\\int_{0}^{\\infty} x e^{-3x}\\,dx$ using integration by parts and a limit. Give the answer as a fraction.",
+        "de": "Berechne $\\int_{0}^{\\infty} x e^{-3x}\\,dx$ mit partieller Integration und einem Grenzwert. Gib das Ergebnis als Bruch an.",
+        "tr": "$\\int_{0}^{\\infty} x e^{-3x}\\,dx$ integralini kısmi integrasyon ve bir limit kullanarak hesaplayın. Cevabı kesir olarak verin.",
+        "es": "Calcula $\\int_{0}^{\\infty} x e^{-3x}\\,dx$ usando integración por partes y un límite. Da la respuesta como una fracción."
+      },
+      "answer": "1/9",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "limit",
+          "text": {
+            "en": "limit",
+            "de": "Grenzwert",
+            "tr": "limit",
+            "es": "límite"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_2__improper_integrals__g3",
+      "concept": "uni_calculus_2__improper_integrals",
+      "text": {
+        "en": "Evaluate $\\int_{0}^{\\infty} 5\\,e^{-2x}\\,dx$.",
+        "de": "Berechne $\\int_{0}^{\\infty} 5\\,e^{-2x}\\,dx$.",
+        "tr": "$\\int_{0}^{\\infty} 5\\,e^{-2x}\\,dx$ integralini hesaplayın.",
+        "es": "Calcula $\\int_{0}^{\\infty} 5\\,e^{-2x}\\,dx$."
+      },
+      "answer": "2.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "exponential",
+          "text": {
+            "en": "e",
+            "de": "e",
+            "tr": "e",
+            "es": "e"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_2__improper_integrals__g4",
+      "concept": "uni_calculus_2__improper_integrals",
+      "text": {
+        "en": "Evaluate $\\int_{0}^{\\infty} 3\\,e^{-x}\\,dx$.",
+        "de": "Berechne $\\int_{0}^{\\infty} 3\\,e^{-x}\\,dx$.",
+        "tr": "$\\int_{0}^{\\infty} 3\\,e^{-x}\\,dx$ integralini hesaplayın.",
+        "es": "Calcula $\\int_{0}^{\\infty} 3\\,e^{-x}\\,dx$."
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "exponential",
+          "text": {
+            "en": "e",
+            "de": "e",
+            "tr": "e",
+            "es": "e"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_2__improper_integrals__g5",
+      "concept": "uni_calculus_2__improper_integrals",
+      "text": {
+        "en": "Evaluate $\\int_{0}^{\\infty} 2\\,e^{-4x}\\,dx$.",
+        "de": "Berechne $\\int_{0}^{\\infty} 2\\,e^{-4x}\\,dx$.",
+        "tr": "$\\int_{0}^{\\infty} 2\\,e^{-4x}\\,dx$ integralini hesaplayın.",
+        "es": "Calcula $\\int_{0}^{\\infty} 2\\,e^{-4x}\\,dx$."
+      },
+      "answer": "0.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "exponential",
+          "text": {
+            "en": "e",
+            "de": "e",
+            "tr": "e",
+            "es": "e"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_2__improper_integrals__g6",
+      "concept": "uni_calculus_2__improper_integrals",
+      "text": {
+        "en": "Evaluate the improper integral $\\int_{0}^{1} \\frac{1}{\\sqrt{x}}\\,dx$.",
+        "de": "Berechne das uneigentliche Integral $\\int_{0}^{1} \\frac{1}{\\sqrt{x}}\\,dx$.",
+        "es": "Calcula la integral impropia $\\int_{0}^{1} \\frac{1}{\\sqrt{x}}\\,dx$.",
+        "tr": "$\\int_{0}^{1} \\frac{1}{\\sqrt{x}}\\,dx$ belirsiz olmayan integralini değerlendirin."
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "improper_integral",
+          "text": {
+            "en": "improper integral",
+            "de": "uneigentliche Integral",
+            "es": "integral impropia",
+            "tr": "belirsiz olmayan integralini"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "es": "machine",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_2__improper_integrals__g7",
+      "concept": "uni_calculus_2__improper_integrals",
+      "text": {
+        "en": "Evaluate $\\int_{0}^{\\infty} x e^{-2x}\\,dx$ using integration by parts and a limit.",
+        "de": "Berechne $\\int_{0}^{\\infty} x e^{-2x}\\,dx$ mit partieller Integration und einem Grenzwert.",
+        "tr": "Kısmi integrasyon ve bir limit kullanarak $\\int_{0}^{\\infty} x e^{-2x}\\,dx$ integralini hesaplayın.",
+        "es": "Calcula $\\int_{0}^{\\infty} x e^{-2x}\\,dx$ usando integración por partes y un límite."
+      },
+      "answer": "0.25",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "limit",
+          "text": {
+            "en": "limit",
+            "de": "Grenzwert",
+            "tr": "limit",
+            "es": "límite"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

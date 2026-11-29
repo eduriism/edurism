@@ -1,0 +1,267 @@
+{
+  "concept": "ccss_3_oa_a_1",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 14
+  },
+  "questions": [
+    {
+      "id": "ccss_3_oa_a_1__g1",
+      "concept": "ccss_3_oa_a_1",
+      "text": {
+        "en": "There are 8 bags with 3 apples in each bag. How many apples are there in total?",
+        "de": "Es gibt 8 Taschen mit je 3 Äpfeln in jeder Tasche. Wie viele Äpfel gibt es insgesamt?",
+        "tr": "8 torbada her torbada 3 elma var. Toplamda kaç elma var?",
+        "es": "Hay 8 bolsas con 3 manzanas en cada bolsa. ¿Cuántas manzanas hay en total?"
+      },
+      "answer": "24",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "bag",
+          "text": {
+            "en": "bags",
+            "de": "Taschen",
+            "tr": "torbada",
+            "es": "bolsas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_a_1__g2",
+      "concept": "ccss_3_oa_a_1",
+      "text": {
+        "en": "A child places 4 stickers on each of 5 pages. How many stickers are used in total?",
+        "de": "Ein Kind klebt 4 Sticker auf jede von 5 Seiten. Wie viele Sticker werden insgesamt verwendet?",
+        "tr": "Bir çocuk 5 sayfanın her birine 4 çıkartma yapıştırıyor. Toplamda kaç çıkartma kullanılmış?",
+        "es": "Un niño coloca 4 pegatinas en cada una de 5 páginas. ¿Cuántas pegatinas se usan en total?"
+      },
+      "answer": "20",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sticker",
+          "text": {
+            "en": "stickers",
+            "de": "Sticker",
+            "tr": "çıkartma",
+            "es": "pegatinas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_a_1__g3",
+      "concept": "ccss_3_oa_a_1",
+      "text": {
+        "en": "A box holds 12 pencils. How many pencils are in 3 boxes altogether?",
+        "de": "Eine Schachtel enthält 12 Bleistifte. Wie viele Bleistifte sind insgesamt in 3 Schachteln?",
+        "tr": "Bir kutuda 12 kalem var. 3 kutuda toplamda kaç kalem var?",
+        "es": "Una caja contiene 12 lápices. ¿Cuántos lápices hay en 3 cajas en total?"
+      },
+      "answer": "36",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "box",
+          "text": {
+            "en": "boxes",
+            "de": "Schachteln",
+            "tr": "kutuda",
+            "es": "cajas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_a_1__g4",
+      "concept": "ccss_3_oa_a_1",
+      "text": {
+        "en": "There are 4 bags with 6 apples in each bag. How many apples are there in total?",
+        "de": "Es gibt 4 Taschen mit je 6 Äpfeln in jeder Tasche. Wie viele Äpfel gibt es insgesamt?",
+        "tr": "4 torbada her torbada 6 elma var. Toplamda kaç elma var?",
+        "es": "Hay 4 bolsas con 6 manzanas en cada bolsa. ¿Cuántas manzanas hay en total?"
+      },
+      "answer": "24",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "bag",
+          "text": {
+            "en": "bags",
+            "de": "Taschen",
+            "tr": "torbada",
+            "es": "bolsas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_a_1__g5",
+      "concept": "ccss_3_oa_a_1",
+      "text": {
+        "en": "A box holds 9 pencils. How many pencils are in 6 boxes altogether?",
+        "de": "Eine Schachtel enthält 9 Bleistifte. Wie viele Bleistifte sind insgesamt in 6 Schachteln?",
+        "tr": "Bir kutuda 9 kalem var. 6 kutuda toplamda kaç kalem var?",
+        "es": "Una caja contiene 9 lápices. ¿Cuántos lápices hay en 6 cajas en total?"
+      },
+      "answer": "54",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "box",
+          "text": {
+            "en": "boxes",
+            "de": "Schachteln",
+            "tr": "kutuda",
+            "es": "cajas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_a_1__g6",
+      "concept": "ccss_3_oa_a_1",
+      "text": {
+        "en": "Each of 3 friends buys 8 cards. How many cards do the friends buy altogether?",
+        "de": "Jeder von 3 Freunden kauft 8 Karten. Wie viele Karten kaufen die Freunde insgesamt?",
+        "tr": "3 arkadaşın her biri 8 kart satın alıyor. Arkadaşlar toplamda kaç kart satın alıyor?",
+        "es": "Cada uno de 3 amigos compra 8 tarjetas. ¿Cuántas tarjetas compran los amigos en total?"
+      },
+      "answer": "24",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "friend",
+          "text": {
+            "en": "friends",
+            "de": "Freunde",
+            "tr": "arkadaşın",
+            "es": "amigos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_a_1__g7",
+      "concept": "ccss_3_oa_a_1",
+      "text": {
+        "en": "A child places 8 stickers on each of 9 pages. How many stickers are used in total?",
+        "de": "Ein Kind klebt 8 Sticker auf jede von 9 Seiten. Wie viele Sticker werden insgesamt verwendet?",
+        "tr": "Bir çocuk 9 sayfanın her birine 8 çıkartma yapıştırıyor. Toplamda kaç çıkartma kullanılmış?",
+        "es": "Un niño coloca 8 pegatinas en cada una de 9 páginas. ¿Cuántas pegatinas se usan en total?"
+      },
+      "answer": "72",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sticker",
+          "text": {
+            "en": "stickers",
+            "de": "Sticker",
+            "tr": "çıkartma",
+            "es": "pegatinas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_a_1__g8",
+      "concept": "ccss_3_oa_a_1",
+      "text": {
+        "en": "A farmer has 4 rows of trees with 9 trees in each row. How many trees does the farmer have?",
+        "de": "Ein Bauer hat 4 Reihen mit Bäumen und in jeder Reihe stehen 9 Bäume. Wie viele Bäume hat der Bauer?",
+        "tr": "Bir çiftçinin 4 sıra ağacı var ve her sırada 9 ağaç var. Çiftçinin kaç ağacı var?",
+        "es": "Un agricultor tiene 4 filas de árboles con 9 árboles en cada fila. ¿Cuántos árboles tiene el agricultor?"
+      },
+      "answer": "36",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "row",
+          "text": {
+            "en": "rows",
+            "de": "Reihen",
+            "tr": "sıra",
+            "es": "filas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

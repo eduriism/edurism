@@ -1,0 +1,262 @@
+{
+  "concept": "ccss_5_md_c_5_c",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 7
+  },
+  "questions": [
+    {
+      "id": "ccss_5_md_c_5_c__g1",
+      "concept": "ccss_5_md_c_5_c",
+      "text": {
+        "en": "A shed is built from a main room of 6 m by 4 m by 3 m and an attached store of 2 m by 4 m by 3 m. The two parts do not overlap. What is the total volume in cubic metres?",
+        "de": "Ein Schuppen besteht aus einem Hauptraum von 6 m mal 4 m mal 3 m und einem angebauten Lager von 2 m mal 4 m mal 3 m. Die beiden Teile überlappen sich nicht. Wie groß ist das Gesamtvolumen in Kubikmetern?",
+        "tr": "Bir kulübe, 6 m x 4 m x 3 m boyutlarında bir ana oda ve 2 m x 4 m x 3 m boyutlarında bitişik bir depodan yapılmıştır. İki kısım üst üste binmez. Toplam hacim metreküp olarak kaçtır?",
+        "es": "Un cobertizo se construye con una habitación principal de 6 m por 4 m por 3 m y un depósito anexo de 2 m por 4 m por 3 m. Las dos partes no se superponen. ¿Cuál es el volumen total en metros cúbicos?"
+      },
+      "answer": "96",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "attached",
+          "text": {
+            "en": "attached",
+            "de": "angebauten",
+            "tr": "bitişik",
+            "es": "anexo"
+          }
+        },
+        {
+          "id": "overlap",
+          "text": {
+            "en": "overlap",
+            "de": "überlappen",
+            "tr": "üst üste binmez",
+            "es": "superponen"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_c_5_c__g2",
+      "concept": "ccss_5_md_c_5_c",
+      "text": {
+        "en": "A box is 6 cm long, 3 cm wide and 4 cm high. A block of 6 cm by 3 cm by 5 cm is placed on top of it, and both parts are solid. What is the total volume in cubic centimetres?",
+        "de": "Eine Kiste ist 6 cm lang, 3 cm breit und 4 cm hoch. Ein Block von 6 cm mal 3 cm mal 5 cm wird oben auf sie gelegt, und beide Teile sind massiv. Wie groß ist das Gesamtvolumen in Kubikzentimetern?",
+        "tr": "Bir kutunun uzunluğu 6 cm, genişliği 3 cm ve yüksekliği 4 cm'dir. Üzerine 6 cm x 3 cm x 5 cm boyutlarında bir blok yerleştirilmiştir ve her iki kısım da dolu katıdır. Toplam hacim santimetreküp olarak kaçtır?",
+        "es": "Una caja mide 6 cm de largo, 3 cm de ancho y 4 cm de alto. Sobre ella se coloca un bloque de 6 cm por 3 cm por 5 cm, y ambas partes son macizas. ¿Cuál es el volumen total en centímetros cúbicos?"
+      },
+      "answer": "162",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "solid",
+          "text": {
+            "en": "solid",
+            "de": "massiv",
+            "tr": "dolu",
+            "es": "macizas"
+          }
+        },
+        {
+          "id": "total_volume",
+          "text": {
+            "en": "total volume",
+            "de": "Gesamtvolumen",
+            "tr": "toplam hacim",
+            "es": "volumen total"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_c_5_c__g3",
+      "concept": "ccss_5_md_c_5_c",
+      "text": {
+        "en": "A toy is made of two blocks glued side by side with no overlap. Block A is 3 cm by 3 cm by 3 cm. Block B is 2 cm by 3 cm by 3 cm. What is the total volume of the toy in cubic centimetres?",
+        "de": "Ein Spielzeug besteht aus zwei Blöcken, die ohne Überlappung nebeneinander zusammengeklebt sind. Block A ist 3 cm mal 3 cm mal 3 cm groß. Block B ist 2 cm mal 3 cm mal 3 cm groß. Wie groß ist das Gesamtvolumen des Spielzeugs in Kubikzentimetern?",
+        "tr": "Bir oyuncak, yan yana yapıştırılmış iki bloktan yapılmıştır ve üst üste binmezler. A bloğu 3 cm x 3 cm x 3 cm'dir. B bloğu 2 cm x 3 cm x 3 cm'dir. Oyuncağın toplam hacmi santimetreküp olarak kaçtır?",
+        "es": "Un juguete está hecho de dos bloques pegados uno al lado del otro sin superponerse. El bloque A mide 3 cm por 3 cm por 3 cm. El bloque B mide 2 cm por 3 cm por 3 cm. ¿Cuál es el volumen total del juguete en centímetros cúbicos?"
+      },
+      "answer": "45",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "block",
+          "text": {
+            "en": "block",
+            "de": "Block",
+            "tr": "blok",
+            "es": "bloque"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_c_5_c__g4",
+      "concept": "ccss_5_md_c_5_c",
+      "text": {
+        "en": "A cereal box is 20 cm long, 5 cm wide and 10 cm high. A smaller box of 10 cm by 5 cm by 4 cm is joined to its side without overlap. What is the combined volume in cubic centimetres?",
+        "de": "Eine Müslischachtel ist 20 cm lang, 5 cm breit und 10 cm hoch. Eine kleinere Schachtel von 10 cm mal 5 cm mal 4 cm wird ohne Überlappung an ihre Seite angesetzt. Wie groß ist das gemeinsame Volumen in Kubikzentimetern?",
+        "tr": "Bir gevrek kutusunun uzunluğu 20 cm, genişliği 5 cm ve yüksekliği 10 cm'dir. 10 cm x 5 cm x 4 cm boyutlarında daha küçük bir kutu, yanına üst üste binmeden eklenmiştir. Birleşik hacim santimetreküp olarak kaçtır?",
+        "es": "Una caja de cereales mide 20 cm de largo, 5 cm de ancho y 10 cm de alto. Una caja más pequeña de 10 cm por 5 cm por 4 cm se une a su lateral sin superponerse. ¿Cuál es el volumen combinado en centímetros cúbicos?"
+      },
+      "answer": "1200",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "combined",
+          "text": {
+            "en": "combined",
+            "de": "gemeinsame",
+            "tr": "birleşik",
+            "es": "combinado"
+          }
+        },
+        {
+          "id": "without_overlap",
+          "text": {
+            "en": "overlap",
+            "de": "Überlappung",
+            "tr": "üst üste binmeden",
+            "es": "superponerse"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_c_5_c__g5",
+      "concept": "ccss_5_md_c_5_c",
+      "text": {
+        "en": "A tank has a base part that is 5 m long, 2 m wide and 2 m high. On top of it sits a second part that is 5 m long, 2 m wide and 1 m high. What is the total volume in cubic metres?",
+        "de": "Ein Tank hat einen unteren Teil, der 5 m lang, 2 m breit und 2 m hoch ist. Darauf sitzt ein zweiter Teil, der 5 m lang, 2 m breit und 1 m hoch ist. Wie groß ist das Gesamtvolumen in Kubikmetern?",
+        "tr": "Bir tankın alt kısmının uzunluğu 5 m, genişliği 2 m ve yüksekliği 2 m'dir. Bunun üzerinde uzunluğu 5 m, genişliği 2 m ve yüksekliği 1 m olan ikinci bir kısım bulunur. Toplam hacim metreküp olarak kaçtır?",
+        "es": "Un tanque tiene una parte inferior que mide 5 m de largo, 2 m de ancho y 2 m de alto. Encima de ella hay una segunda parte que mide 5 m de largo, 2 m de ancho y 1 m de alto. ¿Cuál es el volumen total en metros cúbicos?"
+      },
+      "answer": "30",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "base",
+          "text": {
+            "en": "base",
+            "de": "unteren",
+            "tr": "alt",
+            "es": "inferior"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_c_5_c__g6",
+      "concept": "ccss_5_md_c_5_c",
+      "text": {
+        "en": "A toy is made of two blocks glued side by side with no overlap. Block A is 4 cm by 2 cm by 5 cm. Block B is 4 cm by 1 cm by 5 cm. What is the total volume of the toy in cubic centimetres?",
+        "de": "Ein Spielzeug besteht aus zwei Blöcken, die ohne Überlappung nebeneinander zusammengeklebt sind. Block A ist 4 cm mal 2 cm mal 5 cm groß. Block B ist 4 cm mal 1 cm mal 5 cm groß. Wie groß ist das Gesamtvolumen des Spielzeugs in Kubikzentimetern?",
+        "tr": "Bir oyuncak, yan yana yapıştırılmış ve üst üste binmeyen iki bloktan yapılmıştır. A bloğu 4 cm x 2 cm x 5 cm'dir. B bloğu 4 cm x 1 cm x 5 cm'dir. Oyuncağın toplam hacmi santimetreküp olarak kaçtır?",
+        "es": "Un juguete está hecho de dos bloques pegados uno al lado del otro sin superponerse. El bloque A mide 4 cm por 2 cm por 5 cm. El bloque B mide 4 cm por 1 cm por 5 cm. ¿Cuál es el volumen total del juguete en centímetros cúbicos?"
+      },
+      "answer": "60",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "block",
+          "text": {
+            "en": "block",
+            "de": "Block",
+            "tr": "blok",
+            "es": "bloque"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_c_5_c__g7",
+      "concept": "ccss_5_md_c_5_c",
+      "text": {
+        "en": "A tank has a base part that is 6 m long, 2 m wide and 3 m high. On top of it sits a second part that is 3 m long, 2 m wide and 2 m high. What is the total volume in cubic metres?",
+        "de": "Ein Tank hat einen unteren Teil, der 6 m lang, 2 m breit und 3 m hoch ist. Darauf sitzt ein zweiter Teil, der 3 m lang, 2 m breit und 2 m hoch ist. Wie groß ist das Gesamtvolumen in Kubikmetern?",
+        "tr": "Bir tankın alt kısmının uzunluğu 6 m, genişliği 2 m ve yüksekliği 3 m'dir. Bunun üzerinde uzunluğu 3 m, genişliği 2 m ve yüksekliği 2 m olan ikinci bir kısım bulunur. Toplam hacim metreküp olarak kaçtır?",
+        "es": "Un tanque tiene una parte inferior que mide 6 m de largo, 2 m de ancho y 3 m de alto. Encima de ella hay una segunda parte que mide 3 m de largo, 2 m de ancho y 2 m de alto. ¿Cuál es el volumen total en metros cúbicos?"
+      },
+      "answer": "48",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "base",
+          "text": {
+            "en": "base",
+            "de": "unteren",
+            "tr": "alt",
+            "es": "inferior"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

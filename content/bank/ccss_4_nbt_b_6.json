@@ -1,0 +1,235 @@
+{
+  "concept": "ccss_4_nbt_b_6",
+  "assessable": true,
+  "stats": {
+    "candidates": 9,
+    "rejected_by_code": 6,
+    "accepted_by_check": 9
+  },
+  "questions": [
+    {
+      "id": "ccss_4_nbt_b_6__g1",
+      "concept": "ccss_4_nbt_b_6",
+      "text": {
+        "en": "A baker has 47 eggs and packs them into boxes of 6. How many eggs are left over after filling as many full boxes as possible?",
+        "de": "Ein Bäcker hat 47 Eier und packt sie in Schachteln zu je 6. Wie viele Eier bleiben übrig, wenn er so viele volle Schachteln wie möglich füllt?",
+        "tr": "Bir fırıncının 47 yumurtası var ve bunları 6'lık kutulara koyuyor. Mümkün olduğunca çok dolu kutu doldurduktan sonra kaç yumurta artar?",
+        "es": "Un panadero tiene 47 huevos y los empaqueta en cajas de 6. ¿Cuántos huevos sobran después de llenar todas las cajas completas posibles?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "leftover",
+          "text": {
+            "en": "left over",
+            "de": "übrig",
+            "tr": "artar",
+            "es": "sobran"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nbt_b_6__g3",
+      "concept": "ccss_4_nbt_b_6",
+      "text": {
+        "en": "Find the remainder when 1864 is divided by 8.",
+        "de": "Berechne den Rest, wenn 1864 durch 8 geteilt wird.",
+        "tr": "1864 sayısını 8'e böldüğünüzde kalanı bulun.",
+        "es": "Halla el resto cuando 1864 se divide entre 8."
+      },
+      "answer": "0",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "remainder",
+          "text": {
+            "en": "remainder",
+            "de": "Rest",
+            "tr": "kalan",
+            "es": "resto"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nbt_b_6__g4",
+      "concept": "ccss_4_nbt_b_6",
+      "text": {
+        "en": "Find the remainder when 529 is divided by 7.",
+        "de": "Berechne den Rest, wenn 529 durch 7 geteilt wird.",
+        "tr": "529 sayısını 7'ye böldüğünüzde kalanı bulun.",
+        "es": "Halla el resto cuando 529 se divide entre 7."
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "remainder",
+          "text": {
+            "en": "remainder",
+            "de": "Rest",
+            "tr": "kalan",
+            "es": "resto"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nbt_b_6__g5",
+      "concept": "ccss_4_nbt_b_6",
+      "text": {
+        "en": "A baker has 152 eggs and packs them into boxes of 4. How many eggs are left over after filling as many full boxes as possible?",
+        "de": "Ein Bäcker hat 152 Eier und packt sie in Schachteln zu je 4. Wie viele Eier bleiben übrig, wenn er so viele volle Schachteln wie möglich füllt?",
+        "tr": "Bir fırıncının 152 yumurtası var ve bunları 4'lük kutulara koyuyor. Mümkün olduğunca çok dolu kutu doldurduktan sonra kaç yumurta artar?",
+        "es": "Un panadero tiene 152 huevos y los empaqueta en cajas de 4. ¿Cuántos huevos sobran después de llenar todas las cajas completas posibles?"
+      },
+      "answer": "0",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "leftover",
+          "text": {
+            "en": "left over",
+            "de": "übrig",
+            "tr": "artar",
+            "es": "sobran"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nbt_b_6__g6",
+      "concept": "ccss_4_nbt_b_6",
+      "text": {
+        "en": "A school buys 1408 pencils for 6 classes with the same number in each class. How many pencils are left over after sharing equally?",
+        "de": "Eine Schule kauft 1408 Bleistifte für 6 Klassen mit jeweils gleich vielen Schülern. Wie viele Bleistifte bleiben übrig, wenn man sie gleichmäßig verteilt?",
+        "tr": "Bir okul 6 sınıf için 1408 kalem satın alıyor. Her sınıfta eşit sayıda kalem olacak şekilde eşit paylaştırdıktan sonra kaç kalem artar?",
+        "es": "Un colegio compra 1408 lápices para 6 clases con el mismo número en cada clase. ¿Cuántos lápices sobran después de repartirlos por igual?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sharing",
+          "text": {
+            "en": "sharing",
+            "de": "verteilt",
+            "tr": "paylaştırma",
+            "es": "repartirlos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nbt_b_6__g7",
+      "concept": "ccss_4_nbt_b_6",
+      "text": {
+        "en": "A baker has 83 eggs and packs them into boxes of 9. How many eggs are left over after filling as many full boxes as possible?",
+        "de": "Ein Bäcker hat 83 Eier und packt sie in Schachteln zu je 9. Wie viele Eier bleiben übrig, wenn er so viele volle Schachteln wie möglich füllt?",
+        "tr": "Bir fırıncının 83 yumurtası var ve bunları 9'luk kutulara koyuyor. Mümkün olduğunca çok dolu kutu doldurduktan sonra kaç yumurta artar?",
+        "es": "Un panadero tiene 83 huevos y los empaqueta en cajas de 9. ¿Cuántos huevos sobran después de llenar todas las cajas completas posibles?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "leftover",
+          "text": {
+            "en": "left over",
+            "de": "übrig",
+            "tr": "artar",
+            "es": "sobran"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nbt_b_6__g8",
+      "concept": "ccss_4_nbt_b_6",
+      "text": {
+        "en": "Find the remainder when 3097 is divided by 5.",
+        "de": "Berechne den Rest, wenn 3097 durch 5 geteilt wird.",
+        "tr": "3097 sayısını 5'e böldüğünüzde kalanı bulun.",
+        "es": "Halla el resto cuando 3097 se divide entre 5."
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "remainder",
+          "text": {
+            "en": "remainder",
+            "de": "Rest",
+            "tr": "kalan",
+            "es": "resto"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

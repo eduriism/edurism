@@ -1,0 +1,267 @@
+{
+  "concept": "ccss_hsf_if_c_7_d",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 11
+  },
+  "questions": [
+    {
+      "id": "ccss_hsf_if_c_7_d__g1",
+      "concept": "ccss_hsf_if_c_7_d",
+      "text": {
+        "en": "Let $f(x) = \\frac{6}{x - 2} + 1$. As $x$ becomes very large, what value does $f(x)$ approach?",
+        "de": "Es sei $f(x) = \\frac{6}{x - 2} + 1$. Welchen Wert nähert sich $f(x)$, wenn $x$ sehr groß wird?",
+        "tr": "$f(x) = \\frac{6}{x - 2} + 1$ olsun. $x$ çok büyüdüğünde, $f(x)$ hangi değere yaklaşır?",
+        "es": "Sea $f(x) = \\frac{6}{x - 2} + 1$. Cuando $x$ se vuelve muy grande, ¿a qué valor se aproxima $f(x)$?"
+      },
+      "answer": "1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "end_behavior",
+          "text": {
+            "en": "very large",
+            "de": "sehr groß",
+            "tr": "çok büyük",
+            "es": "muy grande"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_c_7_d__g2",
+      "concept": "ccss_hsf_if_c_7_d",
+      "text": {
+        "en": "For the function $f(x) = \\frac{1}{(x + 4)(x + 2)}$, what is one of the vertical asymptotes? Give the larger value of $x$.",
+        "de": "Für die Funktion $f(x) = \\frac{1}{(x + 4)(x + 2)}$, was ist eine der senkrechten Asymptoten? Gib den größeren Wert von $x$ an.",
+        "tr": "$f(x) = \\frac{1}{(x + 4)(x + 2)}$ fonksiyonu için düşey asimptotlardan biri nedir? Daha büyük olan $x$ değerini verin.",
+        "es": "Para la función $f(x) = \\frac{1}{(x + 4)(x + 2)}$, ¿cuál es una de las asíntotas verticales? Indica el valor mayor de $x$."
+      },
+      "answer": "-2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "vertical_asymptote",
+          "text": {
+            "en": "vertical asymptote",
+            "de": "senkrechten Asymptoten",
+            "tr": "düşey asimptot",
+            "es": "asíntotas verticales"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_c_7_d__g3",
+      "concept": "ccss_hsf_if_c_7_d",
+      "text": {
+        "en": "For the function $f(x) = \\frac{x - 3}{x - 5}$, what is the zero of $f$?",
+        "de": "Für die Funktion $f(x) = \\frac{x - 3}{x - 5}$, was ist die Nullstelle von $f$?",
+        "tr": "$f(x) = \\frac{x - 3}{x - 5}$ fonksiyonu için, $f$ fonksiyonunun sıfırı nedir?",
+        "es": "Para la función $f(x) = \\frac{x - 3}{x - 5}$, ¿cuál es el cero de $f$?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "zero",
+          "text": {
+            "en": "zero",
+            "de": "Nullstelle",
+            "tr": "sıfırı",
+            "es": "cero"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_c_7_d__g4",
+      "concept": "ccss_hsf_if_c_7_d",
+      "text": {
+        "en": "The function $f(x) = \\frac{3x + 1}{4x - 3}$ has a horizontal asymptote $y = c$. What is $c$?",
+        "de": "Die Funktion $f(x) = \\frac{3x + 1}{4x - 3}$ hat eine waagerechte Asymptote $y = c$. Was ist $c$?",
+        "tr": "$f(x) = \\frac{3x + 1}{4x - 3}$ fonksiyonunun yatay asimptotu $y = c$ şeklindedir. $c$ nedir?",
+        "es": "La función $f(x) = \\frac{3x + 1}{4x - 3}$ tiene una asíntota horizontal $y = c$. ¿Cuánto vale $c$?"
+      },
+      "answer": "0.75",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "horizontal_asymptote",
+          "text": {
+            "en": "horizontal asymptote",
+            "de": "waagerechte Asymptote",
+            "tr": "yatay asimptot",
+            "es": "asíntota horizontal"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_c_7_d__g5",
+      "concept": "ccss_hsf_if_c_7_d",
+      "text": {
+        "en": "For the function $f(x) = \\frac{x - 4}{x - 1}$, what is the zero of $f$?",
+        "de": "Für die Funktion $f(x) = \\frac{x - 4}{x - 1}$, was ist die Nullstelle von $f$?",
+        "tr": "$f(x) = \\frac{x - 4}{x - 1}$ fonksiyonu için, $f$ fonksiyonunun sıfırı nedir?",
+        "es": "Para la función $f(x) = \\frac{x - 4}{x - 1}$, ¿cuál es el cero de $f$?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "zero",
+          "text": {
+            "en": "zero",
+            "de": "Nullstelle",
+            "tr": "sıfırı",
+            "es": "cero"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_c_7_d__g6",
+      "concept": "ccss_hsf_if_c_7_d",
+      "text": {
+        "en": "The function $f(x) = \\frac{2x + 1}{5x - 3}$ has a horizontal asymptote $y = c$. What is $c$?",
+        "de": "Die Funktion $f(x) = \\frac{2x + 1}{5x - 3}$ hat eine waagerechte Asymptote $y = c$. Was ist $c$?",
+        "tr": "$f(x) = \\frac{2x + 1}{5x - 3}$ fonksiyonunun yatay asimptotu $y = c$ şeklindedir. $c$ nedir?",
+        "es": "La función $f(x) = \\frac{2x + 1}{5x - 3}$ tiene una asíntota horizontal $y = c$. ¿Cuánto vale $c$?"
+      },
+      "answer": "0.4",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "horizontal_asymptote",
+          "text": {
+            "en": "horizontal asymptote",
+            "de": "waagerechte Asymptote",
+            "tr": "yatay asimptot",
+            "es": "asíntota horizontal"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_c_7_d__g7",
+      "concept": "ccss_hsf_if_c_7_d",
+      "text": {
+        "en": "For the function $f(x) = \\frac{1}{(x - 5)(x + 1)}$, what is one of the vertical asymptotes? Give the larger value of $x$.",
+        "de": "Für die Funktion $f(x) = \\frac{1}{(x - 5)(x + 1)}$, was ist eine der senkrechten Asymptoten? Gib den größeren Wert von $x$ an.",
+        "tr": "$f(x) = \\frac{1}{(x - 5)(x + 1)}$ fonksiyonu için düşey asimptotlardan biri nedir? Daha büyük olan $x$ değerini verin.",
+        "es": "Para la función $f(x) = \\frac{1}{(x - 5)(x + 1)}$, ¿cuál es una de las asíntotas verticales? Indica el valor mayor de $x$."
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "vertical_asymptote",
+          "text": {
+            "en": "vertical asymptote",
+            "de": "senkrechten Asymptoten",
+            "tr": "düşey asimptot",
+            "es": "asíntotas verticales"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_c_7_d__g8",
+      "concept": "ccss_hsf_if_c_7_d",
+      "text": {
+        "en": "Let $f(x) = \\frac{-3}{x - 4} + 5$. As $x$ becomes very large, what value does $f(x)$ approach?",
+        "de": "Es sei $f(x) = \\frac{-3}{x - 4} + 5$. Welchen Wert nähert sich $f(x)$, wenn $x$ sehr groß wird?",
+        "tr": "$f(x) = \\frac{-3}{x - 4} + 5$ olsun. $x$ çok büyüdüğünde, $f(x)$ hangi değere yaklaşır?",
+        "es": "Sea $f(x) = \\frac{-3}{x - 4} + 5$. Cuando $x$ se vuelve muy grande, ¿a qué valor se aproxima $f(x)$?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "end_behavior",
+          "text": {
+            "en": "very large",
+            "de": "sehr groß",
+            "tr": "çok büyük",
+            "es": "muy grande"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

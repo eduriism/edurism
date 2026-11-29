@@ -1,0 +1,280 @@
+{
+  "concept": "uni_probability_statistics__equally_likely_probability",
+  "assessable": true,
+  "stats": {
+    "candidates": 11,
+    "rejected_by_code": 3,
+    "accepted_by_check": 7
+  },
+  "questions": [
+    {
+      "id": "uni_probability_statistics__equally_likely_probability__g1",
+      "concept": "uni_probability_statistics__equally_likely_probability",
+      "text": {
+        "en": "A box contains 4 red and 3 blue marbles. Two marbles are drawn at random without replacement. What is the probability that both are red? Give the answer as a fraction.",
+        "de": "Eine Schachtel enthält 4 rote und 3 blaue Murmeln. Zwei Murmeln werden zufällig ohne Zurücklegen gezogen. Wie groß ist die Wahrscheinlichkeit, dass beide rot sind? Gib die Antwort als Bruch an.",
+        "tr": "Bir kutuda 4 kırmızı ve 3 mavi bilye var. Geri koymadan rastgele iki bilye çekiliyor. İkisinin de kırmızı olma olasılığı nedir? Cevabı kesir olarak veriniz.",
+        "es": "Una caja contiene 4 canicas rojas y 3 azules. Se sacan dos canicas al azar sin reemplazo. ¿Cuál es la probabilidad de que ambas sean rojas? Dé la respuesta como fracción."
+      },
+      "answer": "2/7",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "without_replacement",
+          "text": {
+            "en": "without replacement",
+            "de": "ohne Zurücklegen",
+            "tr": "geri koymadan",
+            "es": "sin reemplazo"
+          }
+        },
+        {
+          "id": "marbles",
+          "text": {
+            "en": "marbles",
+            "de": "Murmeln",
+            "tr": "bilye",
+            "es": "canicas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__equally_likely_probability__g2",
+      "concept": "uni_probability_statistics__equally_likely_probability",
+      "text": {
+        "en": "A password is made of 3 different letters chosen in order from 6 distinct letters. What is the probability that a random guess matches it? Give the answer as a fraction.",
+        "de": "Ein Passwort besteht aus 3 verschiedenen Buchstaben, die der Reihe nach aus 6 verschiedenen Buchstaben gewählt werden. Wie groß ist die Wahrscheinlichkeit, dass ein zufälliges Raten das Passwort trifft? Gib die Antwort als Bruch an.",
+        "tr": "Bir şifre, 6 farklı harf arasından sırayla seçilen 3 farklı harften oluşuyor. Rastgele bir tahminin şifreyi tutturma olasılığı nedir? Cevabı kesir olarak veriniz.",
+        "es": "Una contraseña está formada por 3 letras diferentes elegidas en orden entre 6 letras distintas. ¿Cuál es la probabilidad de que una suposición al azar coincida con ella? Dé la respuesta como fracción."
+      },
+      "answer": "1/120",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "password",
+          "text": {
+            "en": "password",
+            "de": "Passwort",
+            "tr": "şifre",
+            "es": "contraseña"
+          }
+        },
+        {
+          "id": "distinct",
+          "text": {
+            "en": "distinct",
+            "de": "verschiedenen",
+            "tr": "farklı",
+            "es": "distintas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__equally_likely_probability__g3",
+      "concept": "uni_probability_statistics__equally_likely_probability",
+      "text": {
+        "en": "A password is made of 2 different letters chosen in order from 4 distinct letters. What is the probability that a random guess matches it? Give the answer as a fraction.",
+        "de": "Ein Passwort besteht aus 2 verschiedenen Buchstaben, die der Reihe nach aus 4 verschiedenen Buchstaben gewählt werden. Wie groß ist die Wahrscheinlichkeit, dass ein zufälliges Raten das Passwort trifft? Gib die Antwort als Bruch an.",
+        "tr": "Bir şifre, 4 farklı harf arasından sırayla seçilen 2 farklı harften oluşuyor. Rastgele bir tahminin şifreyi tutturma olasılığı nedir? Cevabı kesir olarak veriniz.",
+        "es": "Una contraseña está formada por 2 letras diferentes elegidas en orden entre 4 letras distintas. ¿Cuál es la probabilidad de que una suposición al azar coincida con ella? Dé la respuesta como fracción."
+      },
+      "answer": "1/12",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "password",
+          "text": {
+            "en": "password",
+            "de": "Passwort",
+            "tr": "şifre",
+            "es": "contraseña"
+          }
+        },
+        {
+          "id": "distinct",
+          "text": {
+            "en": "distinct",
+            "de": "verschiedenen",
+            "tr": "farklı",
+            "es": "distintas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__equally_likely_probability__g4",
+      "concept": "uni_probability_statistics__equally_likely_probability",
+      "text": {
+        "en": "A box contains 3 red and 6 blue marbles. Two marbles are drawn at random without replacement. What is the probability that both are red? Give the answer as a fraction.",
+        "de": "Eine Schachtel enthält 3 rote und 6 blaue Murmeln. Zwei Murmeln werden zufällig ohne Zurücklegen gezogen. Wie groß ist die Wahrscheinlichkeit, dass beide rot sind? Gib die Antwort als Bruch an.",
+        "tr": "Bir kutuda 3 kırmızı ve 6 mavi bilye var. Yerine koymadan rastgele iki bilye çekiliyor. İkisinin de kırmızı olma olasılığı nedir? Cevabı kesir olarak yazın.",
+        "es": "Una caja contiene 3 canicas rojas y 6 azules. Se sacan dos canicas al azar sin reemplazo. ¿Cuál es la probabilidad de que ambas sean rojas? Dé la respuesta como fracción."
+      },
+      "answer": "1/12",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "without_replacement",
+          "text": {
+            "en": "without replacement",
+            "de": "ohne Zurücklegen",
+            "tr": "yerine koymadan",
+            "es": "sin reemplazo"
+          }
+        },
+        {
+          "id": "marbles",
+          "text": {
+            "en": "marbles",
+            "de": "Murmeln",
+            "tr": "bilye",
+            "es": "canicas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__equally_likely_probability__g5",
+      "concept": "uni_probability_statistics__equally_likely_probability",
+      "text": {
+        "en": "A box contains 5 red and 2 blue marbles. Two marbles are drawn at random without replacement. What is the probability that both are red? Give the answer as a fraction.",
+        "de": "Eine Schachtel enthält 5 rote und 2 blaue Murmeln. Zwei Murmeln werden zufällig ohne Zurücklegen gezogen. Wie groß ist die Wahrscheinlichkeit, dass beide rot sind? Gib die Antwort als Bruch an.",
+        "tr": "Bir kutuda 5 kırmızı ve 2 mavi bilye var. Geri koymadan rastgele iki bilye çekiliyor. İkisinin de kırmızı olma olasılığı nedir? Cevabı kesir olarak veriniz.",
+        "es": "Una caja contiene 5 canicas rojas y 2 azules. Se sacan dos canicas al azar sin reemplazo. ¿Cuál es la probabilidad de que ambas sean rojas? Dé la respuesta como fracción."
+      },
+      "answer": "10/21",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "without_replacement",
+          "text": {
+            "en": "without replacement",
+            "de": "ohne Zurücklegen",
+            "tr": "geri koymadan",
+            "es": "sin reemplazo"
+          }
+        },
+        {
+          "id": "marbles",
+          "text": {
+            "en": "marbles",
+            "de": "Murmeln",
+            "tr": "bilye",
+            "es": "canicas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__equally_likely_probability__g6",
+      "concept": "uni_probability_statistics__equally_likely_probability",
+      "text": {
+        "en": "A committee of 5 people is chosen at random from 12 people. What is the probability that a specific person, Ana, is chosen? Give the answer as a fraction.",
+        "de": "Ein Komitee aus 5 Personen wird zufällig aus 12 Personen gewählt. Wie groß ist die Wahrscheinlichkeit, dass eine bestimmte Person, Ana, gewählt wird? Gib die Antwort als Bruch an.",
+        "tr": "12 kişi arasından rastgele 5 kişilik bir komite seçiliyor. Belirli bir kişi olan Ana'nın seçilme olasılığı nedir? Cevabı kesir olarak veriniz.",
+        "es": "Se elige al azar un comité de 5 personas entre 12 personas. ¿Cuál es la probabilidad de que una persona específica, Ana, sea elegida? Dé la respuesta como fracción."
+      },
+      "answer": "5/12",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "committee",
+          "text": {
+            "en": "committee",
+            "de": "Komitee",
+            "tr": "komite",
+            "es": "comité"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__equally_likely_probability__g7",
+      "concept": "uni_probability_statistics__equally_likely_probability",
+      "text": {
+        "en": "A committee of 4 people is chosen at random from 9 people. What is the probability that a specific person, Ana, is chosen? Give the answer as a fraction.",
+        "de": "Ein Komitee aus 4 Personen wird zufällig aus 9 Personen gewählt. Wie groß ist die Wahrscheinlichkeit, dass eine bestimmte Person, Ana, gewählt wird? Gib die Antwort als Bruch an.",
+        "tr": "9 kişi arasından rastgele 4 kişilik bir komite seçiliyor. Belirli bir kişi olan Ana'nın seçilme olasılığı nedir? Cevabı kesir olarak veriniz.",
+        "es": "Se elige al azar un comité de 4 personas entre 9 personas. ¿Cuál es la probabilidad de que una persona específica, Ana, sea elegida? Dé la respuesta como fracción."
+      },
+      "answer": "4/9",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "committee",
+          "text": {
+            "en": "committee",
+            "de": "Komitee",
+            "tr": "komite",
+            "es": "comité"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

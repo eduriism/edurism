@@ -1,0 +1,285 @@
+{
+  "concept": "ccss_hsf_le_a_2",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_hsf_le_a_2__g1",
+      "concept": "ccss_hsf_le_a_2",
+      "text": {
+        "en": "A geometric sequence has first term 3 and second term 6. What is the fifth term?",
+        "de": "Eine geometrische Folge hat das erste Glied 3 und das zweite Glied 6. Wie lautet das fünfte Glied?",
+        "tr": "Bir geometrik dizinin ilk terimi 3 ve ikinci terimi 6'dır. Beşinci terim nedir?",
+        "es": "Una sucesión geométrica tiene primer término 3 y segundo término 6. ¿Cuál es el quinto término?"
+      },
+      "answer": "48",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "geometric_sequence",
+          "text": {
+            "en": "geometric sequence",
+            "de": "geometrische Folge",
+            "tr": "geometrik dizi",
+            "es": "sucesión geométrica"
+          }
+        },
+        {
+          "id": "term",
+          "text": {
+            "en": "term",
+            "de": "Glied",
+            "tr": "terim",
+            "es": "término"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_le_a_2__g2",
+      "concept": "ccss_hsf_le_a_2",
+      "text": {
+        "en": "A tank has 8 litres of water. Each minute, 2 litres are added. How many litres are in the tank after 10 minutes?",
+        "de": "Ein Tank enthält 8 Liter Wasser. Jede Minute werden 2 Liter hinzugefügt. Wie viele Liter sind nach 10 Minuten im Tank?",
+        "tr": "Bir tankta 8 litre su vardır. Her dakika 2 litre eklenir. 10 dakika sonra tankta kaç litre su olur?",
+        "es": "Un tanque tiene 8 litros de agua. Cada minuto se añaden 2 litros. ¿Cuántos litros hay en el tanque después de 10 minutos?"
+      },
+      "answer": "28",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "litre",
+          "text": {
+            "en": "litres",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_le_a_2__g3",
+      "concept": "ccss_hsf_le_a_2",
+      "text": {
+        "en": "An arithmetic sequence has first term 4 and second term 7. What is the tenth term?",
+        "de": "Eine arithmetische Folge hat das erste Glied 4 und das zweite Glied 7. Wie lautet das zehnte Glied?",
+        "tr": "Bir aritmetik dizinin ilk terimi 4 ve ikinci terimi 7'dir. Onuncu terim nedir?",
+        "es": "Una sucesión aritmética tiene primer término 4 y segundo término 7. ¿Cuál es el décimo término?"
+      },
+      "answer": "31",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "arithmetic_sequence",
+          "text": {
+            "en": "arithmetic sequence",
+            "de": "arithmetische Folge",
+            "tr": "aritmetik dizi",
+            "es": "sucesión aritmética"
+          }
+        },
+        {
+          "id": "term",
+          "text": {
+            "en": "term",
+            "de": "Glied",
+            "tr": "terim",
+            "es": "término"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_le_a_2__g4",
+      "concept": "ccss_hsf_le_a_2",
+      "text": {
+        "en": "A linear function passes through the points $(0, 5)$ and $(2, 1)$. What is its slope?",
+        "de": "Eine lineare Funktion verläuft durch die Punkte $(0, 5)$ und $(2, 1)$. Wie groß ist ihre Steigung?",
+        "tr": "Bir doğrusal fonksiyon $(0, 5)$ ve $(2, 1)$ noktalarından geçmektedir. Eğimi nedir?",
+        "es": "Una función lineal pasa por los puntos $(0, 5)$ y $(2, 1)$. ¿Cuál es su pendiente?"
+      },
+      "answer": "-2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "slope",
+          "text": {
+            "en": "slope",
+            "de": "Steigung",
+            "tr": "eğim",
+            "es": "pendiente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_le_a_2__g5",
+      "concept": "ccss_hsf_le_a_2",
+      "text": {
+        "en": "A function $f$ is exponential with $f(0) = 5$ and $f(1) = 10$. What is $f(3)$?",
+        "de": "Eine Funktion $f$ ist exponentiell mit $f(0) = 5$ und $f(1) = 10$. Was ist $f(3)$?",
+        "tr": "Bir $f$ fonksiyonu üstel bir fonksiyondur ve $f(0) = 5$, $f(1) = 10$'dur. $f(3)$ nedir?",
+        "es": "Una función $f$ es exponencial con $f(0) = 5$ y $f(1) = 10$. ¿Cuál es $f(3)$?"
+      },
+      "answer": "40",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "exponential",
+          "text": {
+            "en": "exponential",
+            "de": "exponentiell",
+            "tr": "üstel",
+            "es": "exponencial"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_le_a_2__g6",
+      "concept": "ccss_hsf_le_a_2",
+      "text": {
+        "en": "A tank has 20 litres of water. Each minute, 3 litres are added. How many litres are in the tank after 5 minutes?",
+        "de": "Ein Tank enthält 20 Liter Wasser. Jede Minute werden 3 Liter hinzugefügt. Wie viele Liter sind nach 5 Minuten im Tank?",
+        "tr": "Bir tankta 20 litre su vardır. Her dakika 3 litre eklenir. 5 dakika sonra tankta kaç litre su olur?",
+        "es": "Un tanque tiene 20 litros de agua. Cada minuto se añaden 3 litros. ¿Cuántos litros hay en el tanque después de 5 minutos?"
+      },
+      "answer": "35",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "litre",
+          "text": {
+            "en": "litres",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_le_a_2__g7",
+      "concept": "ccss_hsf_le_a_2",
+      "text": {
+        "en": "A linear function passes through the points $(0, 3)$ and $(2, 7)$. What is its slope?",
+        "de": "Eine lineare Funktion verläuft durch die Punkte $(0, 3)$ und $(2, 7)$. Wie groß ist ihre Steigung?",
+        "tr": "Bir doğrusal fonksiyon $(0, 3)$ ve $(2, 7)$ noktalarından geçmektedir. Eğimi nedir?",
+        "es": "Una función lineal pasa por los puntos $(0, 3)$ y $(2, 7)$. ¿Cuál es su pendiente?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "slope",
+          "text": {
+            "en": "slope",
+            "de": "Steigung",
+            "tr": "eğim",
+            "es": "pendiente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_le_a_2__g8",
+      "concept": "ccss_hsf_le_a_2",
+      "text": {
+        "en": "A function $f$ is exponential with $f(0) = 2$ and $f(1) = 6$. What is $f(3)$?",
+        "de": "Eine Funktion $f$ ist exponentiell mit $f(0) = 2$ und $f(1) = 6$. Was ist $f(3)$?",
+        "tr": "Bir $f$ fonksiyonu üstel bir fonksiyondur ve $f(0) = 2$, $f(1) = 6$'dır. $f(3)$ nedir?",
+        "es": "Una función $f$ es exponencial con $f(0) = 2$ y $f(1) = 6$. ¿Cuál es $f(3)$?"
+      },
+      "answer": "54",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "exponential",
+          "text": {
+            "en": "exponential",
+            "de": "exponentiell",
+            "tr": "üstel",
+            "es": "exponencial"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

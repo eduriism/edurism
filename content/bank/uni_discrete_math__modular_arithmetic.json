@@ -1,0 +1,10 @@
+{
+  "concept": "uni_discrete_math__modular_arithmetic",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 15,
+    "accepted_by_check": 0
+  },
+  "questions": []
+}

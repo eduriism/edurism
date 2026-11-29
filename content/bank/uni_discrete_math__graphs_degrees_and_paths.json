@@ -1,0 +1,339 @@
+{
+  "concept": "uni_discrete_math__graphs_degrees_and_paths",
+  "assessable": true,
+  "stats": {
+    "candidates": 13,
+    "rejected_by_code": 0,
+    "accepted_by_check": 11
+  },
+  "questions": [
+    {
+      "id": "uni_discrete_math__graphs_degrees_and_paths__g1",
+      "concept": "uni_discrete_math__graphs_degrees_and_paths",
+      "text": {
+        "en": "A simple graph has 5 vertices. What is the largest number of edges it can have? Each pair of distinct vertices is joined by at most one edge.",
+        "de": "Ein einfacher Graph hat 5 Knoten. Wie viele Kanten kann er höchstens haben? Jedes Paar verschiedener Knoten ist durch höchstens eine Kante verbunden.",
+        "tr": "Basit bir çizgede 5 köşe vardır. Bir çizgenin sahip olabileceği en fazla kenar sayısı nedir? Farklı her köşe çifti en fazla bir kenarla birleştirilir.",
+        "es": "Un grafo simple tiene 5 vértices. ¿Cuál es el mayor número de aristas que puede tener? Cada par de vértices distintos está unido por como máximo una arista."
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "simple",
+          "text": {
+            "en": "simple",
+            "de": "einfacher",
+            "tr": "basit",
+            "es": "simple"
+          }
+        },
+        {
+          "id": "pair",
+          "text": {
+            "en": "pair",
+            "de": "Paar",
+            "tr": "çifti",
+            "es": "par"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_discrete_math__graphs_degrees_and_paths__g2",
+      "concept": "uni_discrete_math__graphs_degrees_and_paths",
+      "text": {
+        "en": "A graph has 8 vertices, and every vertex has degree 2. How many edges does the graph have?",
+        "de": "Ein Graph hat 8 Knoten, und jeder Knoten hat den Grad 2. Wie viele Kanten hat der Graph?",
+        "tr": "Bir çizgede 8 köşe vardır ve her köşenin derecesi 2'dir. Çizgenin kaç kenarı vardır?",
+        "es": "Un grafo tiene 8 vértices, y cada vértice tiene grado 2. ¿Cuántas aristas tiene el grafo?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "vertex",
+          "text": {
+            "en": "vertices",
+            "de": "Knoten",
+            "tr": "köşe",
+            "es": "vértices"
+          }
+        },
+        {
+          "id": "degree",
+          "text": {
+            "en": "degree",
+            "de": "Grad",
+            "tr": "derece",
+            "es": "grado"
+          }
+        },
+        {
+          "id": "edge",
+          "text": {
+            "en": "edges",
+            "de": "Kanten",
+            "tr": "kenar",
+            "es": "aristas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_discrete_math__graphs_degrees_and_paths__g3",
+      "concept": "uni_discrete_math__graphs_degrees_and_paths",
+      "text": {
+        "en": "In a group of 7 people at a party, each person shakes hands with exactly 4 others. How many handshakes take place?",
+        "de": "In einer Gruppe von 7 Personen auf einer Party gibt jede Person genau 4 anderen die Hand. Wie viele Händedrücke finden statt?",
+        "tr": "Bir partide 7 kişilik bir grupta her kişi tam olarak 4 kişiyle el sıkışır. Kaç el sıkışma gerçekleşir?",
+        "es": "En un grupo de 7 personas en una fiesta, cada persona se da la mano con exactamente 4 otras. ¿Cuántos apretones de manos tienen lugar?"
+      },
+      "answer": "14",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "handshake",
+          "text": {
+            "en": "handshakes",
+            "de": "Händedrücke",
+            "tr": "el sıkışma",
+            "es": "apretones de manos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_discrete_math__graphs_degrees_and_paths__g4",
+      "concept": "uni_discrete_math__graphs_degrees_and_paths",
+      "text": {
+        "en": "A graph has 5 edges and 3 vertices, and the sum of all vertex degrees is 10. What is the average degree of a vertex? Give the answer as a fraction.",
+        "de": "Ein Graph hat 5 Kanten und 3 Knoten, und die Summe aller Knotengrade ist 10. Was ist der Durchschnittsgrad eines Knotens? Gib die Antwort als Bruch an.",
+        "tr": "Bir çizgede 5 kenar ve 3 köşe vardır ve tüm köşe derecelerinin toplamı 10'dur. Bir köşenin ortalama derecesi nedir? Cevabı kesir olarak veriniz.",
+        "es": "Un grafo tiene 5 aristas y 3 vértices, y la suma de todos los grados de los vértices es 10. ¿Cuál es el grado promedio de un vértice? Dé la respuesta como una fracción."
+      },
+      "answer": "10/3",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "average",
+          "text": {
+            "en": "average",
+            "de": "Durchschnittsgrad",
+            "tr": "ortalama",
+            "es": "promedio"
+          }
+        },
+        {
+          "id": "degree",
+          "text": {
+            "en": "degree",
+            "de": "Grad",
+            "tr": "derece",
+            "es": "grado"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_discrete_math__graphs_degrees_and_paths__g5",
+      "concept": "uni_discrete_math__graphs_degrees_and_paths",
+      "text": {
+        "en": "A graph has 9 edges and 6 vertices, and the sum of all vertex degrees is 18. What is the average degree of a vertex?",
+        "de": "Ein Graph hat 9 Kanten und 6 Knoten, und die Summe aller Knotengrade ist 18. Was ist der Durchschnittsgrad eines Knotens?",
+        "tr": "Bir çizgede 9 kenar ve 6 köşe vardır ve tüm köşe derecelerinin toplamı 18'dir. Bir köşenin ortalama derecesi nedir?",
+        "es": "Un grafo tiene 9 aristas y 6 vértices, y la suma de todos los grados de los vértices es 18. ¿Cuál es el grado promedio de un vértice?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "average",
+          "text": {
+            "en": "average",
+            "de": "Durchschnittsgrad",
+            "tr": "ortalama",
+            "es": "promedio"
+          }
+        },
+        {
+          "id": "degree",
+          "text": {
+            "en": "degree",
+            "de": "Grad",
+            "tr": "derece",
+            "es": "grado"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_discrete_math__graphs_degrees_and_paths__g6",
+      "concept": "uni_discrete_math__graphs_degrees_and_paths",
+      "text": {
+        "en": "A graph has 6 vertices, and every vertex has degree 3. How many edges does the graph have?",
+        "de": "Ein Graph hat 6 Knoten, und jeder Knoten hat den Grad 3. Wie viele Kanten hat der Graph?",
+        "tr": "Bir çizgede 6 köşe vardır ve her köşenin derecesi 3'tür. Çizgenin kaç kenarı vardır?",
+        "es": "Un grafo tiene 6 vértices, y cada vértice tiene grado 3. ¿Cuántas aristas tiene el grafo?"
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "vertex",
+          "text": {
+            "en": "vertices",
+            "de": "Knoten",
+            "tr": "köşe",
+            "es": "vértices"
+          }
+        },
+        {
+          "id": "degree",
+          "text": {
+            "en": "degree",
+            "de": "Grad",
+            "tr": "derece",
+            "es": "grado"
+          }
+        },
+        {
+          "id": "edge",
+          "text": {
+            "en": "edges",
+            "de": "Kanten",
+            "tr": "kenar",
+            "es": "aristas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_discrete_math__graphs_degrees_and_paths__g7",
+      "concept": "uni_discrete_math__graphs_degrees_and_paths",
+      "text": {
+        "en": "A simple graph has 4 vertices. What is the largest number of edges it can have? Each pair of distinct vertices is joined by at most one edge.",
+        "de": "Ein einfacher Graph hat 4 Knoten. Wie viele Kanten kann er höchstens haben? Jedes Paar verschiedener Knoten ist durch höchstens eine Kante verbunden.",
+        "tr": "Basit bir çizgede 4 köşe vardır. Bir çizgenin sahip olabileceği en fazla kenar sayısı nedir? Farklı her köşe çifti en fazla bir kenarla birleştirilir.",
+        "es": "Un grafo simple tiene 4 vértices. ¿Cuál es el mayor número de aristas que puede tener? Cada par de vértices distintos está unido por como máximo una arista."
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "simple",
+          "text": {
+            "en": "simple",
+            "de": "einfacher",
+            "tr": "basit",
+            "es": "simple"
+          }
+        },
+        {
+          "id": "pair",
+          "text": {
+            "en": "pair",
+            "de": "Paar",
+            "tr": "çifti",
+            "es": "par"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_discrete_math__graphs_degrees_and_paths__g8",
+      "concept": "uni_discrete_math__graphs_degrees_and_paths",
+      "text": {
+        "en": "In a group of 9 people at a party, each person shakes hands with exactly 2 others. How many handshakes take place?",
+        "de": "In einer Gruppe von 9 Personen auf einer Party gibt jede Person genau 2 anderen die Hand. Wie viele Händedrücke finden statt?",
+        "tr": "Bir partide 9 kişilik bir grupta her kişi tam olarak 2 kişiyle el sıkışır. Kaç el sıkışma gerçekleşir?",
+        "es": "En un grupo de 9 personas en una fiesta, cada persona se da la mano con exactamente 2 otras. ¿Cuántos apretones de manos tienen lugar?"
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "handshake",
+          "text": {
+            "en": "handshakes",
+            "de": "Händedrücke",
+            "tr": "el sıkışma",
+            "es": "apretones de manos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

@@ -31,3 +31,4 @@ infra/.build/
 # account-specific SAM settings; infra/deploy.sh passes every parameter explicitly
 samconfig.toml
 infra/deploy.env
+.secret

@@ -1,0 +1,237 @@
+{
+  "concept": "ccss_1_oa_c_5",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_1_oa_c_5__g1",
+      "concept": "ccss_1_oa_c_5",
+      "text": {
+        "en": "Sam has 4 apples. He gets 3 more apples. How many apples does he have now?",
+        "de": "Sam hat 4 Äpfel. Er bekommt 3 weitere Äpfel. Wie viele Äpfel hat er jetzt?",
+        "tr": "Sam'in 4 elması var. 3 elma daha alıyor. Şimdi kaç elması var?",
+        "es": "Sam tiene 4 manzanas. Le dan 3 manzanas más. ¿Cuántas manzanas tiene ahora?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_c_5__g2",
+      "concept": "ccss_1_oa_c_5",
+      "text": {
+        "en": "Start at 12 and count back 2 steps. What number do you reach?",
+        "de": "Beginne bei 12 und zähle 2 Schritte rückwärts. Welche Zahl erreichst du?",
+        "tr": "12'den başla ve 2 adım geriye say. Hangi sayıya ulaşırsın?",
+        "es": "Empieza en 12 y cuenta hacia atrás 2 pasos. ¿Qué número llegas?"
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "count_back",
+          "text": {
+            "en": "count back",
+            "de": "rückwärts",
+            "tr": "geriye say",
+            "es": "cuenta hacia atrás"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_c_5__g3",
+      "concept": "ccss_1_oa_c_5",
+      "text": {
+        "en": "Start at 8 and count on 2 more. What number do you reach?",
+        "de": "Beginne bei 8 und zähle 2 weiter. Welche Zahl erreichst du?",
+        "tr": "8'den başla ve 2 adım daha ileriye say. Hangi sayıya ulaşırsın?",
+        "es": "Empieza en 8 y cuenta hacia adelante 2 más. ¿Qué número llegas?"
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "count_on",
+          "text": {
+            "en": "count on",
+            "de": "weiter",
+            "tr": "ileriye say",
+            "es": "cuenta hacia adelante"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_c_5__g4",
+      "concept": "ccss_1_oa_c_5",
+      "text": {
+        "en": "Sam has 7 apples. He gets 3 more apples. How many apples does he have now?",
+        "de": "Sam hat 7 Äpfel. Er bekommt 3 weitere Äpfel. Wie viele Äpfel hat er jetzt?",
+        "tr": "Sam'in 7 elması var. 3 elma daha alıyor. Şimdi kaç elması var?",
+        "es": "Sam tiene 7 manzanas. Le dan 3 manzanas más. ¿Cuántas manzanas tiene ahora?"
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_c_5__g5",
+      "concept": "ccss_1_oa_c_5",
+      "text": {
+        "en": "Start at 5 and count on 2 more. What number do you reach?",
+        "de": "Beginne bei 5 und zähle 2 weiter. Welche Zahl erreichst du?",
+        "tr": "5'ten başla ve 2 adım daha ileriye say. Hangi sayıya ulaşırsın?",
+        "es": "Empieza en 5 y cuenta hacia adelante 2 más. ¿Qué número llegas?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "count_on",
+          "text": {
+            "en": "count on",
+            "de": "weiter",
+            "tr": "ileriye say",
+            "es": "cuenta hacia adelante"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_c_5__g6",
+      "concept": "ccss_1_oa_c_5",
+      "text": {
+        "en": "A box has 10 pencils. 4 pencils are taken out. How many pencils are left in the box?",
+        "de": "In einer Schachtel liegen 10 Bleistifte. 4 Bleistifte werden herausgenommen. Wie viele Bleistifte liegen noch in der Schachtel?",
+        "tr": "Bir kutuda 10 kalem var. 4 kalem dışarı çıkarılıyor. Kutuda kaç kalem kaldı?",
+        "es": "Una caja tiene 10 lápices. Se sacan 4 lápices. ¿Cuántos lápices quedan en la caja?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_c_5__g7",
+      "concept": "ccss_1_oa_c_5",
+      "text": {
+        "en": "Start at 9 and count back 2 steps. What number do you reach?",
+        "de": "Beginne bei 9 und zähle 2 Schritte rückwärts. Welche Zahl erreichst du?",
+        "tr": "9'dan başla ve 2 adım geriye say. Hangi sayıya ulaşırsın?",
+        "es": "Empieza en 9 y cuenta hacia atrás 2 pasos. ¿Qué número llegas?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "count_back",
+          "text": {
+            "en": "count back",
+            "de": "rückwärts",
+            "tr": "geriye say",
+            "es": "cuenta hacia atrás"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_c_5__g8",
+      "concept": "ccss_1_oa_c_5",
+      "text": {
+        "en": "Count on from 3 to 8. How many steps do you count?",
+        "de": "Zähle von 3 weiter bis 8. Wie viele Schritte zählst du?",
+        "tr": "3'ten 8'e ileriye say. Kaç adım saydın?",
+        "es": "Cuenta hacia adelante desde 3 hasta 8. ¿Cuántos pasos cuentas?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "steps",
+          "text": {
+            "en": "steps",
+            "de": "Schritte",
+            "tr": "adım",
+            "es": "pasos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

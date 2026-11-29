@@ -1,0 +1,43 @@
+{
+  "concept": "ccss_8_f_a_3",
+  "assessable": true,
+  "stats": {
+    "candidates": 20,
+    "rejected_by_code": 0,
+    "accepted_by_check": 1
+  },
+  "questions": [
+    {
+      "id": "ccss_8_f_a_3__g1",
+      "concept": "ccss_8_f_a_3",
+      "text": {
+        "en": "A rule gives the height of a plant in cm after $d$ days as $h(d) = 3d + 4$. Each day adds the same amount. How many cm does the plant grow per day?",
+        "de": "Eine Regel gibt die Höhe einer Pflanze in cm nach $d$ Tagen als $h(d) = 3d + 4$ an. Jeden Tag kommt immer dieselbe Menge hinzu. Wie viele cm wächst die Pflanze pro Tag?",
+        "tr": "Bir kural, bir bitkinin $d$ gün sonraki boyunu cm cinsinden $h(d) = 3d + 4$ olarak verir. Her gün aynı miktarda artış olur. Bitki günde kaç cm büyür?",
+        "es": "Una regla da la altura de una planta en cm después de $d$ días como $h(d) = 3d + 4$. Cada día aumenta la misma cantidad. ¿Cuántos cm crece la planta por día?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "height",
+          "text": {
+            "en": "height",
+            "de": "Höhe",
+            "tr": "boy",
+            "es": "altura"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

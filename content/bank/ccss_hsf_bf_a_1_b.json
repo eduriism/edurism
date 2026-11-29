@@ -1,0 +1,247 @@
+{
+  "concept": "ccss_hsf_bf_a_1_b",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 13
+  },
+  "questions": [
+    {
+      "id": "ccss_hsf_bf_a_1_b__g1",
+      "concept": "ccss_hsf_bf_a_1_b",
+      "text": {
+        "en": "Let $f(x) = x^2$ and $g(x) = 3x - 1$. What is $(f + g)(2)$?",
+        "tr": "$f(x) = x^2$ ve $g(x) = 3x - 1$ olsun. $(f + g)(2)$ kaçtır?",
+        "de": "Es seien $f(x) = x^2$ und $g(x) = 3x - 1$. Was ist $(f + g)(2)$?"
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sum",
+          "text": {
+            "en": "f + g",
+            "tr": "$f + g$",
+            "de": "$f + g$"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_bf_a_1_b__g2",
+      "concept": "ccss_hsf_bf_a_1_b",
+      "text": {
+        "en": "A cup of tea starts at 90 degrees Celsius. Its temperature after $t$ minutes is $T(t) = 20 + 70\\cdot(0.5)^t$, where room temperature is 20 degrees. What is $T(1)$ in degrees Celsius?",
+        "de": "Eine Tasse Tee hat zu Beginn eine Temperatur von 90 Grad Celsius. Ihre Temperatur nach $t$ Minuten ist $T(t) = 20 + 70\\cdot(0.5)^t$, wobei die Zimmertemperatur 20 Grad beträgt. Was ist $T(1)$ in Grad Celsius?",
+        "tr": "Bir bardak çay başlangıçta 90 derece Celsius'tadır. $t$ dakika sonra sıcaklığı $T(t) = 20 + 70\\cdot(0.5)^t$ şeklindedir; burada oda sıcaklığı 20 derecedir. $T(1)$ kaç derece Celsius'tur?",
+        "es": "Una taza de té empieza a 90 grados Celsius. Su temperatura después de $t$ minutos es $T(t) = 20 + 70\\cdot(0.5)^t$, donde la temperatura ambiente es de 20 grados. ¿Cuánto es $T(1)$ en grados Celsius?"
+      },
+      "answer": "55",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "temperature",
+          "text": {
+            "en": "temperature",
+            "de": "Temperatur",
+            "tr": "sıcaklık",
+            "es": "temperatura"
+          }
+        },
+        {
+          "id": "room",
+          "text": {
+            "en": "room temperature",
+            "de": "Zimmertemperatur",
+            "tr": "oda sıcaklığı",
+            "es": "temperatura ambiente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_bf_a_1_b__g3",
+      "concept": "ccss_hsf_bf_a_1_b",
+      "text": {
+        "en": "Let $f(x) = 2^x$ and $g(x) = 3$. What is $(f \\cdot g)(2)$?",
+        "de": "Sei $f(x) = 2^x$ und $g(x) = 3$. Was ist $(f \\cdot g)(2)$?",
+        "tr": "$f(x) = 2^x$ ve $g(x) = 3$ olsun. $(f \\cdot g)(2)$ kaçtır?",
+        "es": "Sea $f(x) = 2^x$ y $g(x) = 3$. ¿Cuál es el producto $(f \\cdot g)(2)$?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "product",
+          "text": {
+            "en": "f \\cdot g",
+            "de": "f \\cdot g",
+            "tr": "f \\cdot g",
+            "es": "producto"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_bf_a_1_b__g4",
+      "concept": "ccss_hsf_bf_a_1_b",
+      "text": {
+        "en": "A cup of tea starts at 100 degrees Celsius. Its temperature after $t$ minutes is $T(t) = 25 + 75\\cdot(0.5)^t$, where room temperature is 25 degrees. What is $T(1)$ in degrees Celsius?",
+        "de": "Eine Tasse Tee hat zu Beginn eine Temperatur von 100 Grad Celsius. Ihre Temperatur nach $t$ Minuten ist $T(t) = 25 + 75\\cdot(0.5)^t$, wobei die Zimmertemperatur 25 Grad beträgt. Was ist $T(1)$ in Grad Celsius?",
+        "tr": "Bir bardak çay başlangıçta 100 derece Celsius'tadır. $t$ dakika sonra sıcaklığı $T(t) = 25 + 75\\cdot(0.5)^t$ şeklindedir; burada oda sıcaklığı 25 derecedir. $T(1)$ kaç derece Celsius'tur?",
+        "es": "Una taza de té empieza a 100 grados Celsius. Su temperatura después de $t$ minutos es $T(t) = 25 + 75\\cdot(0.5)^t$, donde la temperatura ambiente es de 25 grados. ¿Cuánto es $T(1)$ en grados Celsius?"
+      },
+      "answer": "62.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "temperature",
+          "text": {
+            "en": "temperature",
+            "de": "Temperatur",
+            "tr": "sıcaklık",
+            "es": "temperatura"
+          }
+        },
+        {
+          "id": "room",
+          "text": {
+            "en": "room temperature",
+            "de": "Zimmertemperatur",
+            "tr": "oda sıcaklığı",
+            "es": "temperatura ambiente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_bf_a_1_b__g6",
+      "concept": "ccss_hsf_bf_a_1_b",
+      "text": {
+        "en": "Let $f(x) = x^2$ and $g(x) = 2x + 3$. What is $(f + g)(1)$?",
+        "de": "Sei $f(x) = x^2$ und $g(x) = 2x + 3$. Was ist $(f + g)(1)$?",
+        "tr": "$f(x) = x^2$ ve $g(x) = 2x + 3$ olsun. $(f + g)(1)$ kaçtır?",
+        "es": "Sea $f(x) = x^2$ y $g(x) = 2x + 3$. ¿Cuál es la suma $(f + g)(1)$?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sum",
+          "text": {
+            "en": "f + g",
+            "de": "f + g",
+            "tr": "f + g",
+            "es": "suma"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_bf_a_1_b__g7",
+      "concept": "ccss_hsf_bf_a_1_b",
+      "text": {
+        "en": "Let $f(x) = 3^x$ and $g(x) = x + 2$. What is $(f - g)(2)$?",
+        "es": "Sea $f(x) = 3^x$ y $g(x) = x + 2$. ¿Cuál es la diferencia $(f - g)(2)$?",
+        "tr": "$f(x) = 3^x$ ve $g(x) = x + 2$ olsun. $(f - g)(2)$ kaçtır?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "difference",
+          "text": {
+            "en": "f - g",
+            "es": "diferencia",
+            "tr": "f - g"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "es": "machine",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_bf_a_1_b__g8",
+      "concept": "ccss_hsf_bf_a_1_b",
+      "text": {
+        "en": "Let $f(x) = 2^x$ and $g(x) = 5$. What is $(f \\cdot g)(3)$?",
+        "de": "Sei $f(x) = 2^x$ und $g(x) = 5$. Was ist $(f \\cdot g)(3)$?",
+        "tr": "$f(x) = 2^x$ ve $g(x) = 5$ olsun. $(f \\cdot g)(3)$ değeri nedir?",
+        "es": "Sea $f(x) = 2^x$ y $g(x) = 5$. ¿Cuál es el producto $(f \\cdot g)(3)$?"
+      },
+      "answer": "40",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "product",
+          "text": {
+            "en": "f \\cdot g",
+            "de": "f \\cdot g",
+            "tr": "$f \\cdot g$",
+            "es": "producto"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

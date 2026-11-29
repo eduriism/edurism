@@ -1,0 +1,235 @@
+{
+  "concept": "ccss_5_md_b_2",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 2,
+    "accepted_by_check": 10
+  },
+  "questions": [
+    {
+      "id": "ccss_5_md_b_2__g1",
+      "concept": "ccss_5_md_b_2",
+      "text": {
+        "en": "Three beakers hold 3/4, 1/2 and 1/4 liters of liquid. If the total is shared equally among 4 identical beakers, how many liters does each beaker hold?",
+        "de": "Drei Messbecher fassen 3/4, 1/2 und 1/4 Liter Flüssigkeit. Wenn die Gesamtmenge gleichmäßig auf 4 gleiche Messbecher verteilt wird, wie viele Liter fasst dann jeder Becher?",
+        "es": "Tres vasos graduados contienen 3/4, 1/2 y 1/4 litros de líquido. Si el total se reparte por igual entre 4 vasos graduados idénticos, ¿cuántos litros contiene cada vaso?",
+        "tr": "Üç ölçekli kap sırasıyla 3/4, 1/2 ve 1/4 litre sıvı tutuyor. Toplam miktar eşit olarak 4 özdeş ölçekli kaba paylaştırılırsa, her kap kaç litre tutar?"
+      },
+      "answer": "0.375",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "identical",
+          "text": {
+            "en": "identical",
+            "de": "gleiche",
+            "es": "idénticos",
+            "tr": "özdeş"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "es": "machine",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_b_2__g2",
+      "concept": "ccss_5_md_b_2",
+      "text": {
+        "en": "Three beakers hold 1/2, 1/4 and 1/8 liters of liquid. If the total is shared equally among 4 identical beakers, how many liters does each beaker hold?",
+        "de": "Drei Messbecher fassen 1/2, 1/4 und 1/8 Liter Flüssigkeit. Wenn die Gesamtmenge gleichmäßig auf 4 gleiche Messbecher verteilt wird, wie viele Liter fasst dann jeder Becher?",
+        "es": "Tres vasos graduados contienen 1/2, 1/4 y 1/8 litros de líquido. Si el total se reparte por igual entre 4 vasos graduados idénticos, ¿cuántos litros contiene cada vaso?",
+        "tr": "Üç ölçekli kap sırasıyla 1/2, 1/4 ve 1/8 litre sıvı tutuyor. Toplam miktar eşit olarak 4 özdeş ölçekli kaba paylaştırılırsa, her kap kaç litre tutar?"
+      },
+      "answer": "0.21875",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "identical",
+          "text": {
+            "en": "identical",
+            "de": "gleiche",
+            "es": "idénticos",
+            "tr": "özdeş"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "es": "machine",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_b_2__g3",
+      "concept": "ccss_5_md_b_2",
+      "text": {
+        "en": "Three beakers hold 1/4, 1/4 and 1/2 liters of liquid. If the total is shared equally among 4 identical beakers, how many liters does each beaker hold?",
+        "de": "Drei Messbecher fassen 1/4, 1/4 und 1/2 Liter Flüssigkeit. Wenn die Gesamtmenge gleichmäßig auf 4 gleiche Messbecher verteilt wird, wie viele Liter fasst dann jeder Becher?",
+        "es": "Tres vasos graduados contienen 1/4, 1/4 y 1/2 litros de líquido. Si el total se reparte por igual entre 4 vasos graduados idénticos, ¿cuántos litros contiene cada vaso?",
+        "tr": "Üç ölçekli kap sırasıyla 1/4, 1/4 ve 1/2 litre sıvı tutuyor. Toplam miktar eşit olarak 4 özdeş ölçekli kaba paylaştırılırsa, her kap kaç litre tutar?"
+      },
+      "answer": "0.25",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "identical",
+          "text": {
+            "en": "identical",
+            "de": "gleiche",
+            "es": "idénticos",
+            "tr": "özdeş"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "es": "machine",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_b_2__g5",
+      "concept": "ccss_5_md_b_2",
+      "text": {
+        "en": "A recipe uses 2/3 cup of milk. You make the recipe 3 times. How many cups of milk do you need in total?",
+        "de": "Ein Rezept verwendet 2/3 Tasse Milch. Du machst das Rezept 3-mal. Wie viele Tassen Milch brauchst du insgesamt?",
+        "tr": "Bir tarifte 2/3 bardak süt kullanılır. Tarifi 3 kez yaparsın. Toplamda kaç bardak süte ihtiyacın olur?",
+        "es": "Una receta usa 2/3 de taza de leche. Preparas la receta 3 veces. ¿Cuántas tazas de leche necesitas en total?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "recipe",
+          "text": {
+            "en": "recipe",
+            "de": "Rezept",
+            "tr": "tarif",
+            "es": "receta"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_b_2__g6",
+      "concept": "ccss_5_md_b_2",
+      "text": {
+        "en": "A recipe uses 3/4 cup of milk. You make the recipe 2 times. How many cups of milk do you need in total?",
+        "de": "Ein Rezept verwendet 3/4 Tasse Milch. Du machst das Rezept 2-mal. Wie viele Tassen Milch brauchst du insgesamt?",
+        "tr": "Bir tarifte 3/4 bardak süt kullanılıyor. Bu tarifi 2 kez yapıyorsun. Toplam kaç bardak süte ihtiyacın var?",
+        "es": "Una receta usa 3/4 de taza de leche. Preparas la receta 2 veces. ¿Cuántas tazas de leche necesitas en total?"
+      },
+      "answer": "1.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "recipe",
+          "text": {
+            "en": "recipe",
+            "de": "Rezept",
+            "tr": "tarif",
+            "es": "receta"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_b_2__g7",
+      "concept": "ccss_5_md_b_2",
+      "text": {
+        "en": "Ten identical bags each hold 1/4 kilograms of flour. What is the total mass of flour in all ten bags, in kilograms?",
+        "de": "Zehn gleiche Beutel enthalten jeweils 1/4 Kilogramm Mehl. Wie groß ist die Gesamtmasse des Mehls in allen zehn Beuteln, in Kilogramm?",
+        "es": "Diez bolsas idénticas contienen cada una 1/4 de kilogramo de harina. ¿Cuál es la masa total de harina en las diez bolsas, en kilogramos?",
+        "tr": "On özdeş torbanın her biri 1/4 kilogram un tutuyor. On torbadaki toplam un kütlesi kaç kilogramdır?"
+      },
+      "answer": "2.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "kilograms",
+          "text": {
+            "en": "kilograms",
+            "de": "Kilogramm",
+            "es": "kilogramos",
+            "tr": "kilogram"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "es": "machine",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_b_2__g8",
+      "concept": "ccss_5_md_b_2",
+      "text": {
+        "en": "Ten identical bags each hold 3/8 kilograms of flour. What is the total mass of flour in all ten bags, in kilograms?",
+        "de": "Zehn gleiche Beutel enthalten jeweils 3/8 Kilogramm Mehl. Wie groß ist die Gesamtmasse des Mehls in allen zehn Beuteln, in Kilogramm?",
+        "es": "Diez bolsas idénticas contienen cada una 3/8 de kilogramo de harina. ¿Cuál es la masa total de harina en las diez bolsas, en kilogramos?",
+        "tr": "On özdeş torbanın her biri 3/8 kilogram un tutuyor. On torbadaki toplam un kütlesi kaç kilogramdır?"
+      },
+      "answer": "3.75",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "kilograms",
+          "text": {
+            "en": "kilograms",
+            "de": "Kilogramm",
+            "es": "kilogramos",
+            "tr": "kilogram"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "es": "machine",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

@@ -34,6 +34,8 @@ export interface EngineOptions {
   classLang: string; // BCP-47
   seed: number; // demo seed: 2026
   hasText?: (questionId: string, lang: string) => boolean; // includes cached translations
+  /** Prior weight per root concept id (intake's suspects); unlisted roots weigh 1. */
+  prior?: Readonly<Record<string, number>>;
 }
 
 export type CreateEngine = (content: Content, opts: EngineOptions) => Engine;

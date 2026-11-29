@@ -1,0 +1,173 @@
+{
+  "concept": "ccss_hsa_sse_a_2",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 6
+  },
+  "questions": [
+    {
+      "id": "ccss_hsa_sse_a_2__g1",
+      "concept": "ccss_hsa_sse_a_2",
+      "text": {
+        "en": "Use the difference of squares to find $p^2 - q^2$ when $p - q = 3$ and $p + q = 7$. What is the value?",
+        "de": "Benutze die dritte binomische Formel (Differenz der Quadrate), um $p^2 - q^2$ zu finden, wenn $p - q = 3$ und $p + q = 7$ ist. Wie groß ist der Wert?",
+        "tr": "Fark karelerini kullanarak $p - q = 3$ ve $p + q = 7$ iken $p^2 - q^2$ değerini bulun. Değer nedir?",
+        "es": "Usa la diferencia de cuadrados para hallar $p^2 - q^2$ cuando $p - q = 3$ y $p + q = 7$. ¿Cuál es el valor?"
+      },
+      "answer": "21",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "difference_of_squares",
+          "text": {
+            "en": "difference of squares",
+            "de": "Differenz der Quadrate",
+            "tr": "fark karelerini",
+            "es": "diferencia de cuadrados"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_sse_a_2__g2",
+      "concept": "ccss_hsa_sse_a_2",
+      "text": {
+        "en": "Use the difference of squares to find $p^2 - q^2$ when $p - q = 2$ and $p + q = 5$. What is the value?",
+        "de": "Benutze die Differenz der Quadrate, um $p^2 - q^2$ zu finden, wenn $p - q = 2$ und $p + q = 5$ ist. Wie groß ist der Wert?",
+        "tr": "Fark karelerini kullanarak $p - q = 2$ ve $p + q = 5$ iken $p^2 - q^2$ değerini bulun. Değer nedir?",
+        "es": "Usa la diferencia de cuadrados para hallar $p^2 - q^2$ cuando $p - q = 2$ y $p + q = 5$. ¿Cuál es el valor?"
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "difference_of_squares",
+          "text": {
+            "en": "difference of squares",
+            "de": "Differenz der Quadrate",
+            "tr": "fark karelerini",
+            "es": "diferencia de cuadrados"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_sse_a_2__g3",
+      "concept": "ccss_hsa_sse_a_2",
+      "text": {
+        "en": "Find the value of $x^2 + y^2$ when $x + y = 7$ and $xy = 10$. What is the answer?",
+        "de": "Finde den Wert von $x^2 + y^2$, wenn $x + y = 7$ und $xy = 10$ ist. Wie lautet die Antwort?",
+        "tr": "$x + y = 7$ ve $xy = 10$ iken $x^2 + y^2$ değerini bulun. Cevap nedir?",
+        "es": "Halla el valor de $x^2 + y^2$ cuando $x + y = 7$ y $xy = 10$. ¿Cuál es la respuesta?"
+      },
+      "answer": "29",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_sse_a_2__g4",
+      "concept": "ccss_hsa_sse_a_2",
+      "text": {
+        "en": "Use the difference of squares to find $p^2 - q^2$ when $p - q = 1$ and $p + q = 9$. What is the value?",
+        "de": "Benutze die Differenz der Quadrate, um $p^2 - q^2$ zu finden, wenn $p - q = 1$ und $p + q = 9$ ist. Wie groß ist der Wert?",
+        "tr": "Fark karelerini kullanarak $p - q = 1$ ve $p + q = 9$ iken $p^2 - q^2$ değerini bulun. Değer nedir?",
+        "es": "Usa la diferencia de cuadrados para hallar $p^2 - q^2$ cuando $p - q = 1$ y $p + q = 9$. ¿Cuál es el valor?"
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "difference_of_squares",
+          "text": {
+            "en": "difference of squares",
+            "de": "Differenz der Quadrate",
+            "tr": "fark karelerini",
+            "es": "diferencia de cuadrados"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_sse_a_2__g5",
+      "concept": "ccss_hsa_sse_a_2",
+      "text": {
+        "en": "Find the value of $x^2 + y^2$ when $x + y = 4$ and $xy = 3$. What is the answer?",
+        "de": "Finde den Wert von $x^2 + y^2$, wenn $x + y = 4$ und $xy = 3$ ist. Wie lautet die Antwort?",
+        "tr": "$x + y = 4$ ve $xy = 3$ iken $x^2 + y^2$ değerini bulun. Cevap nedir?",
+        "es": "Halla el valor de $x^2 + y^2$ cuando $x + y = 4$ y $xy = 3$. ¿Cuál es la respuesta?"
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_sse_a_2__g6",
+      "concept": "ccss_hsa_sse_a_2",
+      "text": {
+        "en": "Find the value of $x^2 + y^2$ when $x + y = 5$ and $xy = 6$. What is the answer?",
+        "de": "Finde den Wert von $x^2 + y^2$, wenn $x + y = 5$ und $xy = 6$ ist. Wie lautet die Antwort?",
+        "tr": "$x + y = 5$ ve $xy = 6$ iken $x^2 + y^2$ değerini bulun. Cevap nedir?",
+        "es": "Halla el valor de $x^2 + y^2$ cuando $x + y = 5$ y $xy = 6$. ¿Cuál es la respuesta?"
+      },
+      "answer": "13",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

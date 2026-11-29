@@ -1,0 +1,265 @@
+{
+  "concept": "ccss_5_md_c_5_b",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_5_md_c_5_b__g1",
+      "concept": "ccss_5_md_c_5_b",
+      "text": {
+        "en": "A box is 5 cm long, 3 cm wide and 4 cm high. What is its volume in cubic centimetres?",
+        "de": "Eine Kiste ist 5 cm lang, 3 cm breit und 4 cm hoch. Wie groß ist ihr Volumen in Kubikzentimetern?",
+        "tr": "Bir kutu 5 cm uzunluğunda, 3 cm genişliğinde ve 4 cm yüksekliğindedir. Hacmi kaç santimetre küptür?",
+        "es": "Una caja mide 5 cm de largo, 3 cm de ancho y 4 cm de alto. ¿Cuál es su volumen en centímetros cúbicos?"
+      },
+      "answer": "60",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "volume",
+          "text": {
+            "en": "volume",
+            "de": "Volumen",
+            "tr": "Hacmi",
+            "es": "volumen"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_c_5_b__g2",
+      "concept": "ccss_5_md_c_5_b",
+      "text": {
+        "en": "A tank is 4 m long and 3 m wide. Its volume is 36 cubic metres. What is its height in metres?",
+        "de": "Ein Tank ist 4 m lang und 3 m breit. Sein Volumen beträgt 36 Kubikmeter. Wie hoch ist er in Metern?",
+        "tr": "Bir tank 4 m uzunluğunda ve 3 m genişliğindedir. Hacmi 36 metreküptür. Yüksekliği kaç metredir?",
+        "es": "Un tanque mide 4 m de largo y 3 m de ancho. Su volumen es de 36 metros cúbicos. ¿Cuál es su altura en metros?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "height",
+          "text": {
+            "en": "height",
+            "de": "hoch",
+            "tr": "Yüksekliği",
+            "es": "altura"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_c_5_b__g3",
+      "concept": "ccss_5_md_c_5_b",
+      "text": {
+        "en": "A small cupboard is 2 m wide, 1 m deep and 3 m tall. How many cubic metres of air does it hold?",
+        "de": "Ein kleiner Schrank ist 2 m breit, 1 m tief und 3 m hoch. Wie viele Kubikmeter Luft passen hinein?",
+        "tr": "Küçük bir dolap 2 m genişliğinde, 1 m derinliğinde ve 3 m yüksekliğindedir. İçinde kaç metreküp hava tutar?",
+        "es": "Un armario pequeño mide 2 m de ancho, 1 m de profundidad y 3 m de alto. ¿Cuántos metros cúbicos de aire contiene?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_c_5_b__g4",
+      "concept": "ccss_5_md_c_5_b",
+      "text": {
+        "en": "A tank is 5 m long and 2 m wide. Its volume is 30 cubic metres. What is its height in metres?",
+        "de": "Ein Tank ist 5 m lang und 2 m breit. Sein Volumen beträgt 30 Kubikmeter. Wie hoch ist er in Metern?",
+        "tr": "Bir tank 5 m uzunluğunda ve 2 m genişliğindedir. Hacmi 30 metreküptür. Yüksekliği kaç metredir?",
+        "es": "Un tanque mide 5 m de largo y 2 m de ancho. Su volumen es de 30 metros cúbicos. ¿Cuál es su altura en metros?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "height",
+          "text": {
+            "en": "height",
+            "de": "hoch",
+            "tr": "Yüksekliği",
+            "es": "altura"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_c_5_b__g5",
+      "concept": "ccss_5_md_c_5_b",
+      "text": {
+        "en": "A box is 6 cm long, 2 cm wide and 7 cm high. What is its volume in cubic centimetres?",
+        "de": "Eine Kiste ist 6 cm lang, 2 cm breit und 7 cm hoch. Wie groß ist ihr Volumen in Kubikzentimetern?",
+        "tr": "Bir kutu 6 cm uzunluğunda, 2 cm genişliğinde ve 7 cm yüksekliğindedir. Hacmi kaç santimetre küptür?",
+        "es": "Una caja mide 6 cm de largo, 2 cm de ancho y 7 cm de alto. ¿Cuál es su volumen en centímetros cúbicos?"
+      },
+      "answer": "84",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "volume",
+          "text": {
+            "en": "volume",
+            "de": "Volumen",
+            "tr": "Hacmi",
+            "es": "volumen"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_c_5_b__g6",
+      "concept": "ccss_5_md_c_5_b",
+      "text": {
+        "en": "A rectangular prism has a base area of 12 square cm and a height of 5 cm. What is its volume in cubic centimetres?",
+        "de": "Ein Quader hat eine Grundfläche von 12 Quadratzentimetern und eine Höhe von 5 cm. Wie groß ist sein Volumen in Kubikzentimetern?",
+        "tr": "Bir dikdörtgen prizmanın taban alanı 12 santimetrekare ve yüksekliği 5 cm'dir. Hacmi kaç santimetre küptür?",
+        "es": "Un prisma rectangular tiene un área de la base de 12 cm² y una altura de 5 cm. ¿Cuál es su volumen en centímetros cúbicos?"
+      },
+      "answer": "60",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "base_area",
+          "text": {
+            "en": "base area",
+            "de": "Grundfläche",
+            "tr": "taban alanı",
+            "es": "área de la base"
+          }
+        },
+        {
+          "id": "prism",
+          "text": {
+            "en": "prism",
+            "de": "Quader",
+            "tr": "prizmanın",
+            "es": "prisma"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_c_5_b__g7",
+      "concept": "ccss_5_md_c_5_b",
+      "text": {
+        "en": "A rectangular prism has a base area of 20 square cm and a height of 3 cm. What is its volume in cubic centimetres?",
+        "de": "Ein Quader hat eine Grundfläche von 20 Quadratzentimetern und eine Höhe von 3 cm. Wie groß ist sein Volumen in Kubikzentimetern?",
+        "tr": "Bir dikdörtgen prizmanın taban alanı 20 santimetrekare ve yüksekliği 3 cm'dir. Hacmi kaç santimetre küptür?",
+        "es": "Un prisma rectangular tiene un área de la base de 20 cm² y una altura de 3 cm. ¿Cuál es su volumen en centímetros cúbicos?"
+      },
+      "answer": "60",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "base_area",
+          "text": {
+            "en": "base area",
+            "de": "Grundfläche",
+            "tr": "taban alanı",
+            "es": "área de la base"
+          }
+        },
+        {
+          "id": "prism",
+          "text": {
+            "en": "prism",
+            "de": "Quader",
+            "tr": "prizmanın",
+            "es": "prisma"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_c_5_b__g8",
+      "concept": "ccss_5_md_c_5_b",
+      "text": {
+        "en": "A small cupboard is 3 m wide, 2 m deep and 2 m tall. How many cubic metres of air does it hold?",
+        "de": "Ein kleiner Schrank ist 3 m breit, 2 m tief und 2 m hoch. Wie viele Kubikmeter Luft passen hinein?",
+        "tr": "Küçük bir dolap 3 m genişliğinde, 2 m derinliğinde ve 2 m yüksekliğindedir. İçinde kaç metreküp hava tutar?",
+        "es": "Un armario pequeño mide 3 m de ancho, 2 m de profundidad y 2 m de alto. ¿Cuántos metros cúbicos de aire contiene?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

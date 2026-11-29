@@ -1,0 +1,312 @@
+{
+  "concept": "ccss_8_f_a_1",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_8_f_a_1__g1",
+      "concept": "ccss_8_f_a_1",
+      "text": {
+        "en": "Each pen costs 4 euros. The total cost $C$ is a rule of the number of pens $n$, so $C(n) = 4n$. What is $C(6)$ in euros?",
+        "de": "Jeder Stift kostet 4 Euro. Die Gesamtkosten $C$ sind eine Regel der Anzahl der Stifte $n$, also $C(n) = 4n$. Was ist $C(6)$ in Euro?",
+        "tr": "Her kalem 4 euro. Toplam maliyet $C$, kalem sayısı $n$'nin bir kuralıdır, yani $C(n) = 4n$. $C(6)$ kaç euro eder?",
+        "es": "Cada bolígrafo cuesta 4 euros. El costo total $C$ es una regla del número de bolígrafos $n$, así que $C(n) = 4n$. ¿Cuál es $C(6)$ en euros?"
+      },
+      "answer": "24",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "total",
+          "text": {
+            "en": "total",
+            "de": "Gesamtkosten",
+            "tr": "Toplam",
+            "es": "total"
+          }
+        },
+        {
+          "id": "cost",
+          "text": {
+            "en": "cost",
+            "de": "Kosten",
+            "tr": "maliyet",
+            "es": "costo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_f_a_1__g2",
+      "concept": "ccss_8_f_a_1",
+      "text": {
+        "en": "A function is given by $f(x) = 2x - 9$. What is $f(7)$?",
+        "de": "Eine Funktion ist gegeben durch $f(x) = 2x - 9$. Was ist $f(7)$?",
+        "tr": "Bir fonksiyon $f(x) = 2x - 9$ ile verilmiştir. $f(7)$ nedir?",
+        "es": "Una función está dada por $f(x) = 2x - 9$. ¿Cuánto es $f(7)$?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "function",
+          "text": {
+            "en": "function",
+            "de": "Funktion",
+            "tr": "fonksiyon",
+            "es": "función"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_f_a_1__g3",
+      "concept": "ccss_8_f_a_1",
+      "text": {
+        "en": "A rule takes a number, multiplies it by 5, and then adds 1. What is the output when the input is 6?",
+        "de": "Eine Regel nimmt eine Zahl, multipliziert sie mit 5 und addiert dann 1. Was ist der Ausgabewert, wenn der Eingabewert 6 ist?",
+        "tr": "Bir kural bir sayıyı alır, 5 ile çarpar ve sonra 1 ekler. Girdi 6 olduğunda çıktı nedir?",
+        "es": "Una regla toma un número, lo multiplica por 5 y luego le suma 1. ¿Cuál es la salida cuando la entrada es 6?"
+      },
+      "answer": "31",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "output",
+          "text": {
+            "en": "output",
+            "de": "Ausgabewert",
+            "tr": "çıktı",
+            "es": "salida"
+          }
+        },
+        {
+          "id": "input",
+          "text": {
+            "en": "input",
+            "de": "Eingabewert",
+            "tr": "girdi",
+            "es": "entrada"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_f_a_1__g4",
+      "concept": "ccss_8_f_a_1",
+      "text": {
+        "en": "The rule $f(x) = x^2 + 1$ gives the output for each input $x$. What is $f(3)$?",
+        "de": "Die Regel $f(x) = x^2 + 1$ gibt den Ausgabewert für jeden Eingabewert $x$ an. Was ist $f(3)$?",
+        "tr": "$f(x) = x^2 + 1$ kuralı, her $x$ girdisi için çıktıyı verir. $f(3)$ nedir?",
+        "es": "La regla $f(x) = x^2 + 1$ da la salida para cada entrada $x$. ¿Cuánto es $f(3)$?"
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rule",
+          "text": {
+            "en": "rule",
+            "de": "Regel",
+            "tr": "kuralı",
+            "es": "regla"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_f_a_1__g5",
+      "concept": "ccss_8_f_a_1",
+      "text": {
+        "en": "A rule takes a number, multiplies it by 3, and then adds 2. What is the output when the input is 4?",
+        "de": "Eine Regel nimmt eine Zahl, multipliziert sie mit 3 und addiert dann 2. Was ist der Ausgabewert, wenn der Eingabewert 4 ist?",
+        "tr": "Bir kural bir sayıyı alır, 3 ile çarpar ve sonra 2 ekler. Girdi 4 olduğunda çıktı nedir?",
+        "es": "Una regla toma un número, lo multiplica por 3 y luego le suma 2. ¿Cuál es la salida cuando la entrada es 4?"
+      },
+      "answer": "14",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "output",
+          "text": {
+            "en": "output",
+            "de": "Ausgabewert",
+            "tr": "çıktı",
+            "es": "salida"
+          }
+        },
+        {
+          "id": "input",
+          "text": {
+            "en": "input",
+            "de": "Eingabewert",
+            "tr": "girdi",
+            "es": "entrada"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_f_a_1__g6",
+      "concept": "ccss_8_f_a_1",
+      "text": {
+        "en": "A machine doubles the input and then subtracts 5. If the input is 8, what is the output?",
+        "de": "Eine Maschine verdoppelt den Eingabewert und subtrahiert dann 5. Wenn der Eingabewert 8 ist, was ist der Ausgabewert?",
+        "tr": "Bir makine girdiyi iki katına çıkarır ve sonra 5 çıkarır. Girdi 8 ise, çıktı nedir?",
+        "es": "Una máquina duplica la entrada y luego le resta 5. Si la entrada es 8, ¿cuál es la salida?"
+      },
+      "answer": "11",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "input",
+          "text": {
+            "en": "input",
+            "de": "Eingabewert",
+            "tr": "girdi",
+            "es": "entrada"
+          }
+        },
+        {
+          "id": "output",
+          "text": {
+            "en": "output",
+            "de": "Ausgabewert",
+            "tr": "çıktı",
+            "es": "salida"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_f_a_1__g7",
+      "concept": "ccss_8_f_a_1",
+      "text": {
+        "en": "A machine doubles the input and then subtracts 3. If the input is 10, what is the output?",
+        "de": "Eine Maschine verdoppelt den Eingabewert und subtrahiert dann 3. Wenn der Eingabewert 10 ist, was ist der Ausgabewert?",
+        "tr": "Bir makine girdiyi iki katına çıkarır ve sonra 3 çıkarır. Girdi 10 ise, çıktı nedir?",
+        "es": "Una máquina duplica la entrada y luego le resta 3. Si la entrada es 10, ¿cuál es la salida?"
+      },
+      "answer": "17",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "input",
+          "text": {
+            "en": "input",
+            "de": "Eingabewert",
+            "tr": "girdi",
+            "es": "entrada"
+          }
+        },
+        {
+          "id": "output",
+          "text": {
+            "en": "output",
+            "de": "Ausgabewert",
+            "tr": "çıktı",
+            "es": "salida"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_f_a_1__g8",
+      "concept": "ccss_8_f_a_1",
+      "text": {
+        "en": "A function is given by $f(x) = 4x - 3$. What is $f(5)$?",
+        "de": "Eine Funktion ist gegeben durch $f(x) = 4x - 3$. Was ist $f(5)$?",
+        "tr": "Bir fonksiyon $f(x) = 4x - 3$ ile verilmiştir. $f(5)$ nedir?",
+        "es": "Una función está dada por $f(x) = 4x - 3$. ¿Cuánto es $f(5)$?"
+      },
+      "answer": "17",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "function",
+          "text": {
+            "en": "function",
+            "de": "Funktion",
+            "tr": "fonksiyon",
+            "es": "función"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

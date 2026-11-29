@@ -1,0 +1,6 @@
+{
+  "concept": "ccss_hsn_rn_b_3",
+  "assessable": false,
+  "reason": "The concept is about explaining why closure properties hold (proof-style reasoning). It asks for an explanation of why sums and products of rational and irrational numbers behave as they do, which cannot be checked with a short question that has a single numeric answer. Templates are therefore not produced.",
+  "questions": []
+}

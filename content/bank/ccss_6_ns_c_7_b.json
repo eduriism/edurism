@@ -1,0 +1,220 @@
+{
+  "concept": "ccss_6_ns_c_7_b",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 3,
+    "accepted_by_check": 9
+  },
+  "questions": [
+    {
+      "id": "ccss_6_ns_c_7_b__g2",
+      "concept": "ccss_6_ns_c_7_b",
+      "text": {
+        "en": "A bank account has a balance of -8 euros. Which is greater, this balance or a balance of -15 euros? Give the greater balance in euros.",
+        "de": "Ein Bankkonto hat einen Kontostand von -8 Euro. Welcher ist größer, dieser Kontostand oder ein Kontostand von -15 Euro? Gib den größeren Kontostand in Euro an.",
+        "tr": "Bir banka hesabının bakiyesi -8 eurodur. Bu bakiye mi yoksa -15 euro bakiye mi daha büyüktür? Daha büyük bakiyeyi euro cinsinden yazın.",
+        "es": "Una cuenta bancaria tiene un saldo de -8 euros. ¿Cuál es mayor, este saldo o un saldo de -15 euros? Indica el saldo mayor en euros."
+      },
+      "answer": "-8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "balance",
+          "text": {
+            "en": "balance",
+            "de": "Kontostand",
+            "tr": "bakiye",
+            "es": "saldo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_7_b__g3",
+      "concept": "ccss_6_ns_c_7_b",
+      "text": {
+        "en": "On a winter morning the temperature is -4 °C. Later it is 1 °C. How many degrees warmer is it later, in degrees Celsius?",
+        "tr": "Kışın bir sabah sıcaklık -4 °C'dir. Daha sonra sıcaklık 1 °C olur. Daha sonra kaç derece daha sıcak olur? Derece Celsius cinsinden yazın.",
+        "es": "En una mañana de invierno la temperatura es de -4 °C. Más tarde es de 1 °C. ¿Cuántos grados más cálida está más tarde, en grados Celsius?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "degrees_celsius",
+          "text": {
+            "en": "Celsius",
+            "tr": "Celsius",
+            "es": "Celsius"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_7_b__g4",
+      "concept": "ccss_6_ns_c_7_b",
+      "text": {
+        "en": "Two runners have times of 1/2 seconds and 2/3 seconds, where a smaller time is faster. Find the difference between the faster time and the slower time, in seconds, as a fraction if needed. Give the answer as a fraction.",
+        "tr": "İki koşucunun süreleri 1/2 saniye ve 2/3 saniyedir; daha küçük süre daha hızlı demektir. Daha hızlı süre ile daha yavaş süre arasındaki farkı saniye cinsinden bulun. Gerekirse kesir olarak yazın. Cevabı kesir olarak verin.",
+        "es": "Dos corredores tienen tiempos de 1/2 segundos y 2/3 segundos, donde un tiempo menor es más rápido. Halla la diferencia entre el tiempo más rápido y el tiempo más lento, en segundos, como fracción si hace falta. Da la respuesta como fracción."
+      },
+      "answer": "1/6",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "seconds",
+          "text": {
+            "en": "seconds",
+            "tr": "saniye",
+            "es": "segundos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_7_b__g5",
+      "concept": "ccss_6_ns_c_7_b",
+      "text": {
+        "en": "A bank account has a balance of -35 euros. Which is greater, this balance or a balance of -20 euros? Give the greater balance in euros.",
+        "de": "Ein Bankkonto hat einen Kontostand von -35 Euro. Welcher ist größer, dieser Kontostand oder ein Kontostand von -20 Euro? Gib den größeren Kontostand in Euro an.",
+        "tr": "Bir banka hesabının bakiyesi -35 eurodur. Bu bakiye mi yoksa -20 euro bakiye mi daha büyüktür? Daha büyük bakiyeyi euro cinsinden yazın.",
+        "es": "Una cuenta bancaria tiene un saldo de -35 euros. ¿Cuál es mayor, este saldo o un saldo de -20 euros? Indica el saldo mayor en euros."
+      },
+      "answer": "-20",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "balance",
+          "text": {
+            "en": "balance",
+            "de": "Kontostand",
+            "tr": "bakiye",
+            "es": "saldo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_7_b__g6",
+      "concept": "ccss_6_ns_c_7_b",
+      "text": {
+        "en": "A bank account has a balance of -2.5 euros. Which is greater, this balance or a balance of -1.5 euros? Give the greater balance in euros.",
+        "tr": "Bir banka hesabının bakiyesi -2,5 eurodur. Bu bakiye mi yoksa -1,5 euro bakiye mi daha büyüktür? Daha büyük bakiyeyi euro cinsinden yazın.",
+        "es": "Una cuenta bancaria tiene un saldo de -2,5 euros. ¿Cuál es mayor, este saldo o un saldo de -1,5 euros? Indica el saldo mayor en euros."
+      },
+      "answer": "-1.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "balance",
+          "text": {
+            "en": "balance",
+            "tr": "bakiye",
+            "es": "saldo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_7_b__g7",
+      "concept": "ccss_6_ns_c_7_b",
+      "text": {
+        "en": "On a winter morning the temperature is -7 °C. Later it is -3 °C. How many degrees warmer is it later, in degrees Celsius?",
+        "tr": "Kışın bir sabah sıcaklık -7 °C'dir. Daha sonra sıcaklık -3 °C olur. Daha sonra kaç derece daha sıcak olur? Derece Celsius cinsinden yazın.",
+        "es": "Una mañana de invierno la temperatura es de -7 °C. Más tarde es de -3 °C. ¿Cuántos grados más cálida está más tarde, en grados Celsius?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "degrees_celsius",
+          "text": {
+            "en": "Celsius",
+            "tr": "Celsius",
+            "es": "Celsius"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_7_b__g8",
+      "concept": "ccss_6_ns_c_7_b",
+      "text": {
+        "en": "On a winter morning the temperature is -12 °C. Later it is -5 °C. How many degrees warmer is it later, in degrees Celsius?",
+        "tr": "Kışın bir sabah sıcaklık -12 °C'dir. Daha sonra sıcaklık -5 °C olur. Daha sonra kaç derece daha sıcak olur? Derece Celsius cinsinden yazın.",
+        "es": "En una mañana de invierno la temperatura es de -12 °C. Más tarde es de -5 °C. ¿Cuántos grados más cálida está más tarde, en grados Celsius?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "degrees_celsius",
+          "text": {
+            "en": "Celsius",
+            "tr": "Celsius",
+            "es": "Celsius"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

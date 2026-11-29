@@ -14,9 +14,21 @@ import { DEMO_CLASS_LANG, DEMO_SEED, DEMO_THINK_LANG, isDemoMode, withDemoDefaul
 const contentState: { current: ContentState } = {
   current: { status: 'ready', index: parseContent(fixture) },
 };
-vi.mock('../content/ContentProvider', () => ({
-  useContent: () => contentState.current,
-}));
+vi.mock('../content/ContentProvider', async (importOriginal) => {
+  const actual = await importOriginal<typeof import('../content/ContentProvider')>();
+  const useContent = () => contentState.current;
+  return {
+    ...actual,
+    useContent,
+    // A static (v2) pack: no graph, no session packs.
+    useContentApi: () => ({
+      graph: { status: 'none' },
+      pack: useContent(),
+      key: null,
+      openSession: () => Promise.resolve(null),
+    }),
+  };
+});
 
 const wrapper = ({ children }: { children: ReactNode }) => (
   <I18nProvider lang="en">

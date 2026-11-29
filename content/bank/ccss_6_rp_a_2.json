@@ -1,0 +1,308 @@
+{
+  "concept": "ccss_6_rp_a_2",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_6_rp_a_2_1",
+      "concept": "ccss_6_rp_a_2",
+      "answer": "4",
+      "answer_type": "integer",
+      "text": {
+        "de": "Ein Bauernhof erlaubt dir, 3 Pints Himbeeren für \\$12,00 zu pflücken. Was kostet ein Pint?",
+        "en": "A farm lets you pick 3 pints of raspberries for \\$12.00. What is the cost per pint?",
+        "tr": "Bir çiftlikte 12,00 \\$ karşılığında 3 pint ahududu toplayabilirsin. Bir pintin fiyatı nedir?",
+        "es": "Una granja te deja recoger 3 pintas de frambuesas por \\$12,00. ¿Cuál es el costo por pinta?"
+      },
+      "key_terms": [],
+      "translation_status": {
+        "de": "machine",
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "im_6_8",
+      "source_ref": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 6, Unit 3, Lesson 6, Practice Problem 2, part 1",
+        "url": "https://im.kendallhunt.com/MS/students/1/3/6/practice.html"
+      },
+      "origin": "imported",
+      "review": "human"
+    },
+    {
+      "id": "ccss_6_rp_a_2_2",
+      "concept": "ccss_6_rp_a_2",
+      "answer": "1/4",
+      "answer_type": "fraction",
+      "text": {
+        "de": "Ein Bauernhof lässt dich 3 Pint Himbeeren für \\$12,00 pflücken. Wie viele Pint bekommst du pro Dollar?",
+        "en": "A farm lets you pick 3 pints of raspberries for \\$12.00. How many pints do you get per dollar?",
+        "tr": "Bir çiftlikte \\$12,00 karşılığında 3 pint ahududu toplayabilirsin. Her dolar karşılığında kaç pint alırsın?",
+        "es": "Una granja te deja recoger 3 pintas de frambuesas por \\$12,00. ¿Cuántas pintas obtienes por cada dólar?"
+      },
+      "key_terms": [],
+      "translation_status": {
+        "de": "machine",
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "im_6_8",
+      "source_ref": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 6, Unit 3, Lesson 6, Practice Problem 2, part 2",
+        "url": "https://im.kendallhunt.com/MS/students/1/3/6/practice.html"
+      },
+      "origin": "imported",
+      "review": "human"
+    },
+    {
+      "id": "ccss_6_rp_a_2_3",
+      "concept": "ccss_6_rp_a_2",
+      "answer": "525",
+      "answer_type": "integer",
+      "text": {
+        "de": "Ein Auto hat 15 Gallonen Benzin in seinem Tank. Das Auto fährt 35 Meilen pro Gallone Benzin. Es verbraucht $\\frac{1}{35}$ Gallone Benzin, um 1 Meile zu fahren. Wie weit kann das Auto mit 15 Gallonen fahren?",
+        "en": "A car has 15 gallons of gas in its tank. The car travels 35 miles per gallon of gas. It uses $\\frac{1}{35}$ of a gallon of gas to go 1 mile. How far can the car travel with 15 gallons?",
+        "tr": "Bir arabanın deposunda 15 galon benzin var. Araba her galon benzinle 35 mil yol gidiyor. Araba 1 mil gitmek için $\\frac{1}{35}$ galon benzin kullanıyor. Araba 15 galonla ne kadar yol gidebilir?",
+        "es": "Un coche tiene 15 galones de gasolina en su depósito. El coche recorre 35 millas por galón de gasolina. Usa $\\frac{1}{35}$ de galón de gasolina para recorrer 1 milla. ¿Qué distancia puede recorrer el coche con 15 galones?"
+      },
+      "key_terms": [],
+      "translation_status": {
+        "de": "machine",
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "im_6_8",
+      "source_ref": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 6, Unit 3, Lesson 7, Practice Problem 6, part 1 (From Unit 3, Lesson 6)",
+        "url": "https://im.kendallhunt.com/MS/students/1/3/7/practice.html"
+      },
+      "origin": "imported",
+      "review": "human"
+    },
+    {
+      "id": "ccss_6_rp_a_2__g2",
+      "concept": "ccss_6_rp_a_2",
+      "text": {
+        "en": "A baker uses 360 grams of flour for 4 loaves of bread. How many grams of flour are needed for one loaf?",
+        "de": "Ein Bäcker verwendet 360 Gramm Mehl für 4 Brote. Wie viele Gramm Mehl werden für ein Brot benötigt?",
+        "tr": "Bir fırıncı 4 somun ekmek için 360 gram un kullanır. Bir somun ekmek için kaç gram un gerekir?",
+        "es": "Un panadero usa 360 gramos de harina para 4 panes. ¿Cuántos gramos de harina se necesitan para un pan?"
+      },
+      "answer": "90",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "loaf",
+          "text": {
+            "en": "loaves",
+            "de": "Brote",
+            "tr": "somun",
+            "es": "panes"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_rp_a_2__g3",
+      "concept": "ccss_6_rp_a_2",
+      "text": {
+        "en": "A printer prints 45 pages in 3 minutes. What is the number of pages printed per minute?",
+        "de": "Ein Drucker druckt 45 Seiten in 3 Minuten. Wie viele Seiten werden pro Minute gedruckt?",
+        "tr": "Bir yazıcı 3 dakikada 45 sayfa yazdırır. Dakikada yazdırılan sayfa sayısı kaçtır?",
+        "es": "Una impresora imprime 45 páginas en 3 minutos. ¿Cuál es el número de páginas impresas por minuto?"
+      },
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_rp_a_2__g4",
+      "concept": "ccss_6_rp_a_2",
+      "text": {
+        "en": "A baker uses 900 grams of flour for 6 loaves of bread. How many grams of flour are needed for one loaf?",
+        "de": "Ein Bäcker verwendet 900 Gramm Mehl für 6 Brote. Wie viele Gramm Mehl werden für ein Brot benötigt?",
+        "tr": "Bir fırıncı 6 somun ekmek için 900 gram un kullanır. Bir somun ekmek için kaç gram un gerekir?",
+        "es": "Un panadero usa 900 gramos de harina para 6 panes. ¿Cuántos gramos de harina se necesitan para un pan?"
+      },
+      "answer": "150",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "loaf",
+          "text": {
+            "en": "loaves",
+            "de": "Brote",
+            "tr": "somun",
+            "es": "panes"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_rp_a_2__g5",
+      "concept": "ccss_6_rp_a_2",
+      "text": {
+        "en": "A runner covers 7 metres in 3 seconds at a steady speed. How many metres does the runner cover in one second? Give the answer as a fraction.",
+        "de": "Ein Läufer legt in gleichmäßigem Tempo 7 Meter in 3 Sekunden zurück. Wie viele Meter legt der Läufer in einer Sekunde zurück? Gib die Antwort als Bruch an.",
+        "tr": "Bir koşucu sabit hızla 3 saniyede 7 metre yol alır. Koşucu bir saniyede kaç metre yol alır? Cevabı kesir olarak veriniz.",
+        "es": "Un corredor recorre 7 metros en 3 segundos a una velocidad constante. ¿Cuántos metros recorre el corredor en un segundo? Da la respuesta como fracción."
+      },
+      "answer": "7/3",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "steady",
+          "text": {
+            "en": "steady",
+            "de": "gleichmäßigem",
+            "tr": "sabit",
+            "es": "constante"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_rp_a_2__g6",
+      "concept": "ccss_6_rp_a_2",
+      "text": {
+        "en": "A car travels 150 km using 10 litres of fuel. How many km does it travel per litre?",
+        "de": "Ein Auto fährt 150 km mit 10 Litern Kraftstoff. Wie viele km fährt es pro Liter?",
+        "tr": "Bir araba 10 litre yakıtla 150 km yol gider. Litre başına kaç km yol gider?",
+        "es": "Un coche recorre 150 km con 10 litros de combustible. ¿Cuántos km recorre por litro?"
+      },
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "litre",
+          "text": {
+            "en": "litres",
+            "de": "Litern",
+            "tr": "litre",
+            "es": "litros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_rp_a_2__g7",
+      "concept": "ccss_6_rp_a_2",
+      "text": {
+        "en": "A car travels 120 km using 8 litres of fuel. How many km does it travel per litre?",
+        "de": "Ein Auto fährt 120 km mit 8 Litern Kraftstoff. Wie viele km fährt es pro Liter?",
+        "tr": "Bir araba 8 litre yakıtla 120 km yol gider. Litre başına kaç km yol gider?",
+        "es": "Un coche recorre 120 km con 8 litros de combustible. ¿Cuántos km recorre por litro?"
+      },
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "litre",
+          "text": {
+            "en": "litres",
+            "de": "Litern",
+            "tr": "litre",
+            "es": "litros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_rp_a_2__g8",
+      "concept": "ccss_6_rp_a_2",
+      "text": {
+        "en": "In a mix, the ratio of juice to water is 3 : 4. How many litres of juice are there for each 1 litre of water?",
+        "de": "In einer Mischung ist das Verhältnis von Saft zu Wasser 3 : 4. Wie viele Liter Saft gibt es für jeden 1 Liter Wasser?",
+        "tr": "Bir karışımda meyve suyunun suya oranı 3 : 4'tür. Her 1 litre su için kaç litre meyve suyu vardır?"
+      },
+      "answer": "0.75",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "ratio",
+          "text": {
+            "en": "ratio",
+            "de": "Verhältnis",
+            "tr": "oranı"
+          }
+        },
+        {
+          "id": "juice",
+          "text": {
+            "en": "juice",
+            "de": "Saft",
+            "tr": "meyve suyu"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

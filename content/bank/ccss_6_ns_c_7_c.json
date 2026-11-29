@@ -1,0 +1,237 @@
+{
+  "concept": "ccss_6_ns_c_7_c",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_6_ns_c_7_c__g1",
+      "concept": "ccss_6_ns_c_7_c",
+      "text": {
+        "en": "The temperature is -6 degrees. How many degrees is it away from 0 degrees?",
+        "de": "Die Temperatur beträgt -6 Grad. Wie viele Grad ist sie von 0 Grad entfernt?",
+        "tr": "Sıcaklık -6 derecedir. Bu, 0 dereceden kaç derece uzaktadır?",
+        "es": "La temperatura es de -6 grados. ¿A cuántos grados está de 0 grados?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "degrees",
+          "text": {
+            "en": "degrees",
+            "de": "Grad",
+            "tr": "derece",
+            "es": "grados"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_7_c__g2",
+      "concept": "ccss_6_ns_c_7_c",
+      "text": {
+        "en": "Find $|-4| + |9|$.",
+        "de": "Berechne $|-4| + |9|$.",
+        "tr": "$|-4| + |9|$ değerini bulun.",
+        "es": "Halla $|-4| + |9|$."
+      },
+      "answer": "13",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_7_c__g3",
+      "concept": "ccss_6_ns_c_7_c",
+      "text": {
+        "en": "An account balance is -30 euros. What is the size of this amount in euros, ignoring the sign?",
+        "de": "Ein Kontostand beträgt -30 Euro. Wie groß ist dieser Betrag in Euro, wenn man das Vorzeichen weglässt?",
+        "tr": "Bir hesabın bakiyesi -30 eurodur. İşaretini dikkate almadan, bu miktarın büyüklüğü kaç eurodur?",
+        "es": "El saldo de una cuenta es de -30 euros. ¿Cuál es el valor de esta cantidad en euros, sin tener en cuenta el signo?"
+      },
+      "answer": "30",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "balance",
+          "text": {
+            "en": "balance",
+            "de": "Kontostand",
+            "tr": "bakiye",
+            "es": "saldo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_7_c__g4",
+      "concept": "ccss_6_ns_c_7_c",
+      "text": {
+        "en": "An account balance is -45 euros. What is the size of this amount in euros, ignoring the sign?",
+        "de": "Ein Kontostand beträgt -45 Euro. Wie groß ist dieser Betrag in Euro, wenn man das Vorzeichen weglässt?",
+        "tr": "Bir hesabın bakiyesi -45 eurodur. İşaretini dikkate almadan, bu miktarın büyüklüğü kaç eurodur?",
+        "es": "El saldo de una cuenta es de -45 euros. ¿Cuál es el valor de esta cantidad en euros, sin tener en cuenta el signo?"
+      },
+      "answer": "45",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "balance",
+          "text": {
+            "en": "balance",
+            "de": "Kontostand",
+            "tr": "bakiye",
+            "es": "saldo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_7_c__g5",
+      "concept": "ccss_6_ns_c_7_c",
+      "text": {
+        "en": "Find $|-8|$.",
+        "de": "Berechne $|-8|$.",
+        "tr": "$|-8|$ değerini bulun.",
+        "es": "Halla $|-8|$."
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_7_c__g6",
+      "concept": "ccss_6_ns_c_7_c",
+      "text": {
+        "en": "How far is 5 from 0 on the number line?",
+        "de": "Wie weit ist 5 von 0 auf dem Zahlenstrahl entfernt?",
+        "tr": "Sayı doğrusunda 5, 0'dan ne kadar uzaktadır?",
+        "es": "¿A qué distancia está el 5 del 0 en la recta numérica?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "number_line",
+          "text": {
+            "en": "number line",
+            "de": "Zahlenstrahl",
+            "tr": "sayı doğrusu",
+            "es": "recta numérica"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_7_c__g7",
+      "concept": "ccss_6_ns_c_7_c",
+      "text": {
+        "en": "How far is -7 from 0 on the number line?",
+        "de": "Wie weit ist -7 von 0 auf dem Zahlenstrahl entfernt?",
+        "tr": "Sayı doğrusunda -7, 0'dan ne kadar uzaktadır?",
+        "es": "¿A qué distancia está el -7 del 0 en la recta numérica?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "number_line",
+          "text": {
+            "en": "number line",
+            "de": "Zahlenstrahl",
+            "tr": "sayı doğrusu",
+            "es": "recta numérica"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_7_c__g8",
+      "concept": "ccss_6_ns_c_7_c",
+      "text": {
+        "en": "Find $|-15|$.",
+        "de": "Berechne $|-15|$.",
+        "tr": "$|-15|$ değerini bulun.",
+        "es": "Halla $|-15|$."
+      },
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "concept": "ccss_2_md_d_10",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 3,
+    "accepted_by_check": 6
+  },
+  "questions": [
+    {
+      "id": "ccss_2_md_d_10__g1",
+      "concept": "ccss_2_md_d_10",
+      "text": {
+        "en": "A club has 10 members who like football, 4 who like tennis, 7 who like swimming and 6 who like running. How many more members like football than swimming?",
+        "de": "Ein Verein hat 10 Mitglieder, die Fußball mögen, 4, die Tennis mögen, 7, die Schwimmen mögen, und 6, die Laufen mögen. Wie viele Mitglieder mehr mögen Fußball als Schwimmen?",
+        "tr": "Bir kulübün futbolu seven 10 üyesi, tenisi seven 4 üyesi, yüzmeyi seven 7 üyesi ve koşuyu seven 6 üyesi var. Futbolu sevenler yüzmeyi sevenlerden kaç fazla?",
+        "es": "Un club tiene 10 miembros a los que les gusta el fútbol, 4 a los que les gusta el tenis, 7 a los que les gusta nadar y 6 a los que les gusta correr. ¿Cuántos miembros más les gusta el fútbol que nadar?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "member",
+          "text": {
+            "en": "members",
+            "de": "Mitglieder",
+            "tr": "üyesi",
+            "es": "miembros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_md_d_10__g2",
+      "concept": "ccss_2_md_d_10",
+      "text": {
+        "en": "A club has 12 members who like football, 8 who like tennis, 5 who like swimming and 3 who like running. How many more members like football than swimming?",
+        "de": "Ein Verein hat 12 Mitglieder, die Fußball mögen, 8, die Tennis mögen, 5, die Schwimmen mögen, und 3, die Laufen mögen. Wie viele Mitglieder mehr mögen Fußball als Schwimmen?",
+        "tr": "Bir kulübün futbolu seven 12 üyesi, tenisi seven 8 üyesi, yüzmeyi seven 5 üyesi ve koşuyu seven 3 üyesi var. Futbolu sevenler yüzmeyi sevenlerden kaç fazla?",
+        "es": "Un club tiene 12 miembros a los que les gusta el fútbol, 8 a los que les gusta el tenis, 5 a los que les gusta nadar y 3 a los que les gusta correr. ¿Cuántos miembros más les gusta el fútbol que nadar?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "member",
+          "text": {
+            "en": "members",
+            "de": "Mitglieder",
+            "tr": "üyesi",
+            "es": "miembros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_md_d_10__g3",
+      "concept": "ccss_2_md_d_10",
+      "text": {
+        "en": "A shop sold 10 red balloons and 3 blue balloons on Monday. How many more red balloons than blue balloons were sold?",
+        "de": "Ein Geschäft verkaufte am Montag 10 rote Luftballons und 3 blaue Luftballons. Wie viele rote Luftballons mehr als blaue Luftballons wurden verkauft?",
+        "tr": "Bir mağaza pazartesi günü 10 kırmızı balon ve 3 mavi balon sattı. Mavi balonlardan kaç fazla kırmızı balon satıldı?",
+        "es": "Una tienda vendió 10 globos rojos y 3 globos azules el lunes. ¿Cuántos globos rojos más que globos azules se vendieron?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "balloon",
+          "text": {
+            "en": "balloons",
+            "de": "Luftballons",
+            "tr": "balon",
+            "es": "globos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_md_d_10__g4",
+      "concept": "ccss_2_md_d_10",
+      "text": {
+        "en": "A club has 9 members who like football, 6 who like tennis, 4 who like swimming and 7 who like running. How many more members like football than swimming?",
+        "de": "Ein Verein hat 9 Mitglieder, die Fußball mögen, 6, die Tennis mögen, 4, die Schwimmen mögen, und 7, die Laufen mögen. Wie viele Mitglieder mehr mögen Fußball als Schwimmen?",
+        "tr": "Bir kulübün futbolu seven 9 üyesi, tenisi seven 6 üyesi, yüzmeyi seven 4 üyesi ve koşuyu seven 7 üyesi var. Futbolu sevenler yüzmeyi sevenlerden kaç fazla?",
+        "es": "Un club tiene 9 miembros a los que les gusta el fútbol, 6 a los que les gusta el tenis, 4 a los que les gusta nadar y 7 a los que les gusta correr. ¿Cuántos miembros más les gusta el fútbol que nadar?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "member",
+          "text": {
+            "en": "members",
+            "de": "Mitglieder",
+            "tr": "üyesi",
+            "es": "miembros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_md_d_10__g5",
+      "concept": "ccss_2_md_d_10",
+      "text": {
+        "en": "A shop sold 15 red balloons and 9 blue balloons on Monday. How many more red balloons than blue balloons were sold?",
+        "de": "Ein Geschäft verkaufte am Montag 15 rote Luftballons und 9 blaue Luftballons. Wie viele rote Luftballons mehr als blaue Luftballons wurden verkauft?",
+        "tr": "Bir mağaza pazartesi günü 15 kırmızı balon ve 9 mavi balon sattı. Mavi balonlardan kaç fazla kırmızı balon satıldı?",
+        "es": "Una tienda vendió 15 globos rojos y 9 globos azules el lunes. ¿Cuántos globos rojos más que globos azules se vendieron?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "balloon",
+          "text": {
+            "en": "balloons",
+            "de": "Luftballons",
+            "tr": "balon",
+            "es": "globos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_md_d_10__g6",
+      "concept": "ccss_2_md_d_10",
+      "text": {
+        "en": "A shop sold 12 red balloons and 7 blue balloons on Monday. How many more red balloons than blue balloons were sold?",
+        "de": "Ein Geschäft verkaufte am Montag 12 rote Luftballons und 7 blaue Luftballons. Wie viele rote Luftballons mehr als blaue Luftballons wurden verkauft?",
+        "tr": "Bir mağaza pazartesi günü 12 kırmızı balon ve 7 mavi balon sattı. Mavi balonlardan kaç fazla kırmızı balon satıldı?",
+        "es": "Una tienda vendió 12 globos rojos y 7 globos azules el lunes. ¿Cuántos globos rojos más que globos azules se vendieron?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "balloon",
+          "text": {
+            "en": "balloons",
+            "de": "Luftballons",
+            "tr": "balon",
+            "es": "globos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

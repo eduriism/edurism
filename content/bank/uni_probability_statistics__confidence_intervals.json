@@ -1,0 +1,339 @@
+{
+  "concept": "uni_probability_statistics__confidence_intervals",
+  "assessable": true,
+  "stats": {
+    "candidates": 9,
+    "rejected_by_code": 6,
+    "accepted_by_check": 8
+  },
+  "questions": [
+    {
+      "id": "uni_probability_statistics__confidence_intervals__g1",
+      "concept": "uni_probability_statistics__confidence_intervals",
+      "text": {
+        "en": "A sample of 36 bags has mean weight 500 grams. The population standard deviation is 6 grams. For a 95% confidence interval, the critical value is 1.96. What is the margin of error in grams?",
+        "de": "Eine Stichprobe von 36 Tüten hat ein mittleres Gewicht von 500 Gramm. Die Standardabweichung der Grundgesamtheit beträgt 6 Gramm. Für ein 95%-Konfidenzintervall ist der kritische Wert 1,96. Wie groß ist die Fehlerspanne in Gramm?",
+        "tr": "36 torbadan oluşan bir örneklemin ortalama ağırlığı 500 gramdır. Anakütle standart sapması 6 gramdır. %95 güven aralığı için kritik değer 1,96'dır. Hata payı kaç gramdır?",
+        "es": "Una muestra de 36 bolsas tiene un peso medio de 500 gramos. La desviación estándar poblacional es de 6 gramos. Para un intervalo de confianza del 95%, el valor crítico es 1,96. ¿Cuál es el margen de error en gramos?"
+      },
+      "answer": "1.96",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "margin_of_error",
+          "text": {
+            "en": "margin",
+            "de": "Fehlerspanne",
+            "tr": "hata payı",
+            "es": "margen"
+          }
+        },
+        {
+          "id": "sample",
+          "text": {
+            "en": "sample",
+            "de": "Stichprobe",
+            "tr": "örneklem",
+            "es": "muestra"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__confidence_intervals__g2",
+      "concept": "uni_probability_statistics__confidence_intervals",
+      "text": {
+        "en": "A sample of 49 bags has mean weight 120 grams. The population standard deviation is 14 grams. For a 95% confidence interval, the critical value is 1.96. What is the margin of error in grams?",
+        "de": "Eine Stichprobe von 49 Tüten hat ein mittleres Gewicht von 120 Gramm. Die Standardabweichung der Grundgesamtheit beträgt 14 Gramm. Für ein 95%-Konfidenzintervall ist der kritische Wert 1,96. Wie groß ist die Fehlerspanne in Gramm?",
+        "tr": "49 torbadan oluşan bir örneklemin ortalama ağırlığı 120 gramdır. Anakütle standart sapması 14 gramdır. %95 güven aralığı için kritik değer 1,96'dır. Hata payı kaç gramdır?",
+        "es": "Una muestra de 49 bolsas tiene un peso medio de 120 gramos. La desviación estándar poblacional es de 14 gramos. Para un intervalo de confianza del 95%, el valor crítico es 1,96. ¿Cuál es el margen de error en gramos?"
+      },
+      "answer": "3.92",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "margin_of_error",
+          "text": {
+            "en": "margin",
+            "de": "Fehlerspanne",
+            "tr": "hata payı",
+            "es": "margen"
+          }
+        },
+        {
+          "id": "sample",
+          "text": {
+            "en": "sample",
+            "de": "Stichprobe",
+            "tr": "örneklem",
+            "es": "muestra"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__confidence_intervals__g3",
+      "concept": "uni_probability_statistics__confidence_intervals",
+      "text": {
+        "en": "In a random survey of 200 people, 50 said they use public transport. Find the sample proportion as a decimal.",
+        "de": "In einer zufälligen Umfrage mit 200 Personen gaben 50 an, dass sie öffentliche Verkehrsmittel nutzen. Berechne den Anteil der Stichprobe als Dezimalzahl.",
+        "tr": "Rastgele yapılan 200 kişilik bir ankette 50 kişi toplu taşıma kullandığını söylemiştir. Örneklem oranını ondalık sayı olarak bulunuz.",
+        "es": "En una encuesta aleatoria de 200 personas, 50 dijeron que usan el transporte público. Calcula la proporción muestral como decimal."
+      },
+      "answer": "0.25",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "sample_proportion",
+          "text": {
+            "en": "proportion",
+            "de": "Anteil",
+            "tr": "oran",
+            "es": "proporción"
+          }
+        },
+        {
+          "id": "survey",
+          "text": {
+            "en": "survey",
+            "de": "Umfrage",
+            "tr": "anket",
+            "es": "encuesta"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__confidence_intervals__g4",
+      "concept": "uni_probability_statistics__confidence_intervals",
+      "text": {
+        "en": "In a random survey of 250 people, 125 said they use public transport. Find the sample proportion as a decimal.",
+        "de": "In einer zufälligen Umfrage mit 250 Personen gaben 125 an, dass sie öffentliche Verkehrsmittel nutzen. Berechne den Anteil der Stichprobe als Dezimalzahl.",
+        "tr": "Rastgele yapılan 250 kişilik bir ankette 125 kişi toplu taşıma kullandığını söylemiştir. Örneklem oranını ondalık sayı olarak bulunuz.",
+        "es": "En una encuesta aleatoria de 250 personas, 125 dijeron que usan el transporte público. Calcula la proporción muestral como decimal."
+      },
+      "answer": "0.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "sample_proportion",
+          "text": {
+            "en": "proportion",
+            "de": "Anteil",
+            "tr": "oran",
+            "es": "proporción"
+          }
+        },
+        {
+          "id": "survey",
+          "text": {
+            "en": "survey",
+            "de": "Umfrage",
+            "tr": "anket",
+            "es": "encuesta"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__confidence_intervals__g5",
+      "concept": "uni_probability_statistics__confidence_intervals",
+      "text": {
+        "en": "A sample of 64 bags has mean weight 250 grams. The population standard deviation is 8 grams. For a 95% confidence interval, the critical value is 1.96. What is the margin of error in grams?",
+        "de": "Eine Stichprobe von 64 Tüten hat ein mittleres Gewicht von 250 Gramm. Die Standardabweichung der Grundgesamtheit beträgt 8 Gramm. Für ein 95%-Konfidenzintervall ist der kritische Wert 1,96. Wie groß ist die Fehlerspanne in Gramm?",
+        "tr": "64 torbadan oluşan bir örneklemin ortalama ağırlığı 250 gramdır. Popülasyon standart sapması 8 gramdır. %95 güven aralığı için kritik değer 1,96'dır. Hata payı kaç gramdır?",
+        "es": "Una muestra de 64 bolsas tiene un peso medio de 250 gramos. La desviación estándar poblacional es de 8 gramos. Para un intervalo de confianza del 95%, el valor crítico es 1,96. ¿Cuál es el margen de error en gramos?"
+      },
+      "answer": "1.96",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "margin_of_error",
+          "text": {
+            "en": "margin",
+            "de": "Fehlerspanne",
+            "tr": "hata payı",
+            "es": "margen"
+          }
+        },
+        {
+          "id": "sample",
+          "text": {
+            "en": "sample",
+            "de": "Stichprobe",
+            "tr": "örneklem",
+            "es": "muestra"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__confidence_intervals__g6",
+      "concept": "uni_probability_statistics__confidence_intervals",
+      "text": {
+        "en": "A sample of 16 phones has mean battery life 20 hours. The population standard deviation is 2 hours. Find the upper limit of a 95% confidence interval for the population mean, using 1.96 as the critical value.",
+        "de": "Eine Stichprobe von 16 Telefonen hat eine mittlere Akkulaufzeit von 20 Stunden. Die Standardabweichung der Grundgesamtheit beträgt 2 Stunden. Berechne die obere Grenze eines 95%-Konfidenzintervalls für den Mittelwert der Grundgesamtheit und verwende 1,96 als kritischen Wert.",
+        "tr": "16 telefonun ortalama pil ömrü 20 saattir. Anakütle standart sapması 2 saattir. Kritik değer olarak 1,96 kullanarak anakütle ortalaması için %95 güven aralığının üst sınırını bulunuz.",
+        "es": "Una muestra de 16 teléfonos tiene una duración media de la batería de 20 horas. La desviación estándar poblacional es de 2 horas. Calcula el límite superior de un intervalo de confianza del 95% para la media poblacional, usando 1,96 como valor crítico."
+      },
+      "answer": "20.98",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "upper_limit",
+          "text": {
+            "en": "upper",
+            "de": "obere Grenze",
+            "tr": "üst sınır",
+            "es": "límite superior"
+          }
+        },
+        {
+          "id": "population_mean",
+          "text": {
+            "en": "population",
+            "de": "Mittelwert der Grundgesamtheit",
+            "tr": "anakütle ortalaması",
+            "es": "media poblacional"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__confidence_intervals__g7",
+      "concept": "uni_probability_statistics__confidence_intervals",
+      "text": {
+        "en": "A sample of 25 phones has mean battery life 30 hours. The population standard deviation is 5 hours. Find the upper limit of a 95% confidence interval for the population mean, using 1.96 as the critical value.",
+        "de": "Eine Stichprobe von 25 Telefonen hat eine mittlere Akkulaufzeit von 30 Stunden. Die Standardabweichung der Grundgesamtheit beträgt 5 Stunden. Berechne die obere Grenze eines 95%-Konfidenzintervalls für den Mittelwert der Grundgesamtheit und verwende 1,96 als kritischen Wert.",
+        "tr": "25 telefonun ortalama pil ömrü 30 saattir. Anakütle standart sapması 5 saattir. Kritik değer olarak 1,96 kullanarak anakütle ortalaması için %95 güven aralığının üst sınırını bulunuz.",
+        "es": "Una muestra de 25 teléfonos tiene una duración media de la batería de 30 horas. La desviación estándar poblacional es de 5 horas. Calcula el límite superior de un intervalo de confianza del 95% para la media poblacional, usando 1,96 como valor crítico."
+      },
+      "answer": "31.96",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "upper_limit",
+          "text": {
+            "en": "upper",
+            "de": "obere Grenze",
+            "tr": "üst sınır",
+            "es": "límite superior"
+          }
+        },
+        {
+          "id": "population_mean",
+          "text": {
+            "en": "population",
+            "de": "Mittelwert der Grundgesamtheit",
+            "tr": "anakütle ortalaması",
+            "es": "media poblacional"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__confidence_intervals__g8",
+      "concept": "uni_probability_statistics__confidence_intervals",
+      "text": {
+        "en": "In a random survey of 80 people, 20 said they use public transport. Find the sample proportion as a decimal.",
+        "de": "In einer zufälligen Umfrage mit 80 Personen gaben 20 an, dass sie öffentliche Verkehrsmittel nutzen. Berechne den Anteil der Stichprobe als Dezimalzahl.",
+        "tr": "Rastgele yapılan 80 kişilik bir ankette 20 kişi toplu taşıma kullandığını söylemiştir. Örneklem oranını ondalık sayı olarak bulunuz.",
+        "es": "En una encuesta aleatoria de 80 personas, 20 dijeron que usan el transporte público. Calcula la proporción muestral como decimal."
+      },
+      "answer": "0.25",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "sample_proportion",
+          "text": {
+            "en": "proportion",
+            "de": "Anteil",
+            "tr": "oran",
+            "es": "proporción"
+          }
+        },
+        {
+          "id": "survey",
+          "text": {
+            "en": "survey",
+            "de": "Umfrage",
+            "tr": "anket",
+            "es": "encuesta"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

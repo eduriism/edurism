@@ -1,0 +1,99 @@
+{
+  "concept": "ccss_k_oa_a_5",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_k_oa_a_5__g4",
+      "concept": "ccss_k_oa_a_5",
+      "text": {
+        "en": "There are 5 birds on a fence. 2 birds fly away. How many birds are left on the fence?",
+        "de": "Auf einem Zaun sitzen 5 Vögel. 2 Vögel fliegen weg. Wie viele Vögel sind noch auf dem Zaun?",
+        "tr": "Bir çitin üzerinde 5 kuş var. 2 kuş uçup gidiyor. Çitin üzerinde kaç kuş kaldı?",
+        "es": "Hay 5 pájaros en una valla. 2 pájaros se van volando. ¿Cuántos pájaros quedan en la valla?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_oa_a_5__g5",
+      "concept": "ccss_k_oa_a_5",
+      "text": {
+        "en": "What is $ 4 - 1 $?",
+        "de": "Was ist $ 4 - 1 $?",
+        "tr": "$ 4 - 1 $ nedir?",
+        "es": "¿Cuánto es $ 4 - 1 $?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_oa_a_5__g6",
+      "concept": "ccss_k_oa_a_5",
+      "text": {
+        "en": "A box holds 2 red pens and 2 blue pens. How many pens are in the box altogether?",
+        "de": "Eine Schachtel enthält 2 rote Stifte und 2 blaue Stifte. Wie viele Stifte sind insgesamt in der Schachtel?",
+        "tr": "Bir kutuda 2 kırmızı kalem ve 2 mavi kalem var. Kutuda toplam kaç kalem var?",
+        "es": "Una caja tiene 2 bolígrafos rojos y 2 bolígrafos azules. ¿Cuántos bolígrafos hay en la caja en total?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_oa_a_5__g8",
+      "concept": "ccss_k_oa_a_5",
+      "text": {
+        "en": "Sam has 2 apples. He gets 3 more. How many apples does he have now?",
+        "de": "Sam hat 2 Äpfel. Er bekommt 3 weitere. Wie viele Äpfel hat er jetzt?",
+        "tr": "Sam'in 2 elması var. 3 tane daha alıyor. Şimdi kaç elması var?",
+        "es": "Sam tiene 2 manzanas. Le dan 3 más. ¿Cuántas manzanas tiene ahora?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

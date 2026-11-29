@@ -1,0 +1,6 @@
+{
+  "concept": "uni_discrete_math__propositions_and_connectives",
+  "assessable": false,
+  "reason": "The concept of identifying propositions and writing compound statements in symbolic form is about translating and symbolising statements, which is not checked by a single numeric answer. The rules require one numeric answer per question, so no valid numeric templates can be written for this concept. Any questions would need to ask for a symbolic formula or truth value description, which the format does not allow.",
+  "questions": []
+}

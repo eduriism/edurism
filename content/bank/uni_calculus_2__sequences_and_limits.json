@@ -1,0 +1,285 @@
+{
+  "concept": "uni_calculus_2__sequences_and_limits",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 3,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "uni_calculus_2__sequences_and_limits__g1",
+      "concept": "uni_calculus_2__sequences_and_limits",
+      "text": {
+        "en": "Find the limit of the sequence $a_n = \\frac{7n + 1}{2n - 2}$ as $n$ tends to infinity.",
+        "de": "Bestimme den Grenzwert der Folge $a_n = \\frac{7n + 1}{2n - 2}$ für $n$ gegen unendlich.",
+        "tr": "$a_n = \\frac{7n + 1}{2n - 2}$ dizisinin $n$ sonsuza giderken limitini bulunuz.",
+        "es": "Halla el límite de la sucesión $a_n = \\frac{7n + 1}{2n - 2}$ cuando $n$ tiende a infinito."
+      },
+      "answer": "3.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "sequence",
+          "text": {
+            "en": "sequence",
+            "de": "Folge",
+            "tr": "dizisinin",
+            "es": "sucesión"
+          }
+        },
+        {
+          "id": "limit",
+          "text": {
+            "en": "limit",
+            "de": "Grenzwert",
+            "tr": "limitini",
+            "es": "límite"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_2__sequences_and_limits__g2",
+      "concept": "uni_calculus_2__sequences_and_limits",
+      "text": {
+        "en": "Let $a_n = \\frac{n^{2}}{2^n}$ for $n \\ge 1$. What is the limit of $a_n$ as $n$ tends to infinity?",
+        "de": "Sei $a_n = \\frac{n^{2}}{2^n}$ für $n \\ge 1$. Was ist der Grenzwert von $a_n$ für $n$ gegen unendlich?",
+        "tr": "$n \\ge 1$ için $a_n = \\frac{n^{2}}{2^n}$ olsun. $n$ sonsuza giderken $a_n$'in limiti nedir?",
+        "es": "Sea $a_n = \\frac{n^{2}}{2^n}$ para $n \\ge 1$. ¿Cuál es el límite de $a_n$ cuando $n$ tiende a infinito?"
+      },
+      "answer": "0",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "limit",
+          "text": {
+            "en": "limit",
+            "de": "Grenzwert",
+            "tr": "limiti",
+            "es": "límite"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_2__sequences_and_limits__g3",
+      "concept": "uni_calculus_2__sequences_and_limits",
+      "text": {
+        "en": "Find the limit of the sequence $a_n = \\frac{3n + 1}{5n - 2}$ as $n$ tends to infinity.",
+        "de": "Bestimme den Grenzwert der Folge $a_n = \\frac{3n + 1}{5n - 2}$ für $n$ gegen unendlich.",
+        "tr": "$a_n = \\frac{3n + 1}{5n - 2}$ dizisinin $n$ sonsuza giderken limitini bulunuz.",
+        "es": "Halla el límite de la sucesión $a_n = \\frac{3n + 1}{5n - 2}$ cuando $n$ tiende a infinito."
+      },
+      "answer": "0.6",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "sequence",
+          "text": {
+            "en": "sequence",
+            "de": "Folge",
+            "tr": "dizisinin",
+            "es": "sucesión"
+          }
+        },
+        {
+          "id": "limit",
+          "text": {
+            "en": "limit",
+            "de": "Grenzwert",
+            "tr": "limitini",
+            "es": "límite"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_2__sequences_and_limits__g4",
+      "concept": "uni_calculus_2__sequences_and_limits",
+      "text": {
+        "en": "Let $a_n = \\frac{3^n}{n!}$ for $n \\ge 1$. What is the limit of $a_n$ as $n$ tends to infinity?",
+        "de": "Sei $a_n = \\frac{3^n}{n!}$ für $n \\ge 1$. Was ist der Grenzwert von $a_n$ für $n$ gegen unendlich?",
+        "tr": "$n \\ge 1$ için $a_n = \\frac{3^n}{n!}$ olsun. $n$ sonsuza giderken $a_n$'in limiti nedir?",
+        "es": "Sea $a_n = \\frac{3^n}{n!}$ para $n \\ge 1$. ¿Cuál es el límite de $a_n$ cuando $n$ tiende a infinito?"
+      },
+      "answer": "0",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "limit",
+          "text": {
+            "en": "limit",
+            "de": "Grenzwert",
+            "tr": "limiti",
+            "es": "límite"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_2__sequences_and_limits__g5",
+      "concept": "uni_calculus_2__sequences_and_limits",
+      "text": {
+        "en": "Let $a_n = \\frac{2^n}{n!}$ for $n \\ge 1$. What is the limit of $a_n$ as $n$ tends to infinity?",
+        "de": "Sei $a_n = \\frac{2^n}{n!}$ für $n \\ge 1$. Was ist der Grenzwert von $a_n$ für $n$ gegen unendlich?",
+        "tr": "$n \\ge 1$ için $a_n = \\frac{2^n}{n!}$ olsun. $n$ sonsuza giderken $a_n$'in limiti nedir?",
+        "es": "Sea $a_n = \\frac{2^n}{n!}$ para $n \\ge 1$. ¿Cuál es el límite de $a_n$ cuando $n$ tiende a infinito?"
+      },
+      "answer": "0",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "limit",
+          "text": {
+            "en": "limit",
+            "de": "Grenzwert",
+            "tr": "limiti",
+            "es": "límite"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_2__sequences_and_limits__g6",
+      "concept": "uni_calculus_2__sequences_and_limits",
+      "text": {
+        "en": "Let $a_n = \\frac{n^{3}}{2^n}$ for $n \\ge 1$. What is the limit of $a_n$ as $n$ tends to infinity?",
+        "de": "Sei $a_n = \\frac{n^{3}}{2^n}$ für $n \\ge 1$. Was ist der Grenzwert von $a_n$ für $n$ gegen unendlich?",
+        "tr": "$n \\ge 1$ için $a_n = \\frac{n^{3}}{2^n}$ olsun. $n$ sonsuza giderken $a_n$'in limiti nedir?",
+        "es": "Sea $a_n = \\frac{n^{3}}{2^n}$ para $n \\ge 1$. ¿Cuál es el límite de $a_n$ cuando $n$ tiende a infinito?"
+      },
+      "answer": "0",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "limit",
+          "text": {
+            "en": "limit",
+            "de": "Grenzwert",
+            "tr": "limiti",
+            "es": "límite"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_2__sequences_and_limits__g7",
+      "concept": "uni_calculus_2__sequences_and_limits",
+      "text": {
+        "en": "Let $a_n = \\frac{3}{n} + \\frac{8}{n^2}$ for $n \\ge 1$. What is the limit of $a_n$ as $n$ tends to infinity?",
+        "de": "Sei $a_n = \\frac{3}{n} + \\frac{8}{n^2}$ für $n \\ge 1$. Was ist der Grenzwert von $a_n$ für $n$ gegen unendlich?",
+        "tr": "$n \\ge 1$ için $a_n = \\frac{3}{n} + \\frac{8}{n^2}$ olsun. $n$ sonsuza giderken $a_n$'in limiti nedir?",
+        "es": "Sea $a_n = \\frac{3}{n} + \\frac{8}{n^2}$ para $n \\ge 1$. ¿Cuál es el límite de $a_n$ cuando $n$ tiende a infinito?"
+      },
+      "answer": "0",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "limit",
+          "text": {
+            "en": "limit",
+            "de": "Grenzwert",
+            "tr": "limiti",
+            "es": "límite"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_2__sequences_and_limits__g8",
+      "concept": "uni_calculus_2__sequences_and_limits",
+      "text": {
+        "en": "Let $a_n = \\frac{6}{n} + \\frac{5}{n^2}$ for $n \\ge 1$. What is the limit of $a_n$ as $n$ tends to infinity?",
+        "de": "Sei $a_n = \\frac{6}{n} + \\frac{5}{n^2}$ für $n \\ge 1$. Was ist der Grenzwert von $a_n$ für $n$ gegen unendlich?",
+        "tr": "$n \\ge 1$ için $a_n = \\frac{6}{n} + \\frac{5}{n^2}$ olsun. $n$ sonsuza giderken $a_n$'in limiti nedir?",
+        "es": "Sea $a_n = \\frac{6}{n} + \\frac{5}{n^2}$ para $n \\ge 1$. ¿Cuál es el límite de $a_n$ cuando $n$ tiende a infinito?"
+      },
+      "answer": "0",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "limit",
+          "text": {
+            "en": "limit",
+            "de": "Grenzwert",
+            "tr": "limiti",
+            "es": "límite"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

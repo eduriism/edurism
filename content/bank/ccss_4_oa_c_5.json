@@ -1,0 +1,285 @@
+{
+  "concept": "ccss_4_oa_c_5",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_4_oa_c_5__g1",
+      "concept": "ccss_4_oa_c_5",
+      "text": {
+        "en": "A pattern starts at 1 and adds 3 each time. What is the 5th number in the pattern?",
+        "de": "Ein Muster beginnt bei 1 und wird jedes Mal um 3 größer. Was ist die 5. Zahl im Muster?",
+        "tr": "Bir örüntü 1 ile başlar ve her seferinde 3 ekler. Örüntünün 5. sayısı nedir?",
+        "es": "Un patrón empieza en 1 y suma 3 cada vez. ¿Cuál es el 5.º número del patrón?"
+      },
+      "answer": "13",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "pattern",
+          "text": {
+            "en": "pattern",
+            "de": "Muster",
+            "tr": "örüntü",
+            "es": "patrón"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_oa_c_5__g2",
+      "concept": "ccss_4_oa_c_5",
+      "text": {
+        "en": "Start with 1 and multiply by 4 each step. What is the number after 3 steps?",
+        "de": "Beginne mit 1 und multipliziere in jedem Schritt mit 4. Was ist die Zahl nach 3 Schritten?",
+        "tr": "1 ile başla ve her adımda 4 ile çarp. 3 adımdan sonraki sayı nedir?",
+        "es": "Empieza con 1 y multiplica por 4 en cada paso. ¿Cuál es el número después de 3 pasos?"
+      },
+      "answer": "64",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "step",
+          "text": {
+            "en": "step",
+            "de": "Schritt",
+            "tr": "adım",
+            "es": "paso"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_oa_c_5__g3",
+      "concept": "ccss_4_oa_c_5",
+      "text": {
+        "en": "Start with 2 and multiply by 5 each step. What is the number after 3 steps?",
+        "de": "Beginne mit 2 und multipliziere in jedem Schritt mit 5. Was ist die Zahl nach 3 Schritten?",
+        "tr": "2 ile başla ve her adımda 5 ile çarp. 3 adımdan sonraki sayı nedir?",
+        "es": "Empieza con 2 y multiplica por 5 en cada paso. ¿Cuál es el número después de 3 pasos?"
+      },
+      "answer": "250",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "step",
+          "text": {
+            "en": "step",
+            "de": "Schritt",
+            "tr": "adım",
+            "es": "paso"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_oa_c_5__g4",
+      "concept": "ccss_4_oa_c_5",
+      "text": {
+        "en": "A pattern starts at 2 and adds 5 each time. What is the 5th number in the pattern?",
+        "de": "Ein Muster beginnt bei 2 und wird jedes Mal um 5 größer. Was ist die 5. Zahl im Muster?",
+        "tr": "Bir örüntü 2 ile başlar ve her seferinde 5 ekler. Örüntünün 5. sayısı nedir?",
+        "es": "Un patrón empieza en 2 y suma 5 cada vez. ¿Cuál es el 5.º número del patrón?"
+      },
+      "answer": "22",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "pattern",
+          "text": {
+            "en": "pattern",
+            "de": "Muster",
+            "tr": "örüntü",
+            "es": "patrón"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_oa_c_5__g5",
+      "concept": "ccss_4_oa_c_5",
+      "text": {
+        "en": "A sequence starts at 3 and each term is found by adding 4 to the term before. What is the 6th term?",
+        "de": "Eine Folge beginnt bei 3, und jedes Glied wird berechnet, indem man 4 zum vorherigen Glied addiert. Was ist das 6. Glied?",
+        "tr": "Bir dizi 3 ile başlar ve her terim, kendinden önceki terime 4 eklenerek bulunur. 6. terim nedir?",
+        "es": "Una sucesión empieza en 3 y cada término se obtiene sumando 4 al término anterior. ¿Cuál es el 6.º término?"
+      },
+      "answer": "23",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sequence",
+          "text": {
+            "en": "sequence",
+            "de": "Folge",
+            "tr": "dizi",
+            "es": "sucesión"
+          }
+        },
+        {
+          "id": "term",
+          "text": {
+            "en": "term",
+            "de": "Glied",
+            "tr": "terim",
+            "es": "término"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_oa_c_5__g6",
+      "concept": "ccss_4_oa_c_5",
+      "text": {
+        "en": "A pattern starts at 1 and doubles each time. What is the 5th number in the pattern?",
+        "de": "Ein Muster beginnt bei 1 und verdoppelt sich jedes Mal. Was ist die 5. Zahl im Muster?",
+        "tr": "Bir örüntü 1 ile başlar ve her seferinde iki katına çıkar. Örüntünün 5. sayısı nedir?",
+        "es": "Un patrón empieza en 1 y se duplica cada vez. ¿Cuál es el 5.º número del patrón?"
+      },
+      "answer": "16",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "double",
+          "text": {
+            "en": "doubles",
+            "de": "verdoppelt",
+            "tr": "iki katına çıkar",
+            "es": "duplica"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_oa_c_5__g7",
+      "concept": "ccss_4_oa_c_5",
+      "text": {
+        "en": "A pattern starts at 3 and doubles each time. What is the 5th number in the pattern?",
+        "de": "Ein Muster beginnt bei 3 und verdoppelt sich jedes Mal. Was ist die 5. Zahl im Muster?",
+        "tr": "Bir örüntü 3 ile başlar ve her seferinde iki katına çıkar. Örüntünün 5. sayısı nedir?",
+        "es": "Un patrón empieza en 3 y se duplica cada vez. ¿Cuál es el 5.º número del patrón?"
+      },
+      "answer": "48",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "double",
+          "text": {
+            "en": "doubles",
+            "de": "verdoppelt",
+            "tr": "iki katına çıkar",
+            "es": "duplica"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_oa_c_5__g8",
+      "concept": "ccss_4_oa_c_5",
+      "text": {
+        "en": "A sequence starts at 1 and each term is found by adding 6 to the term before. What is the 6th term?",
+        "de": "Eine Folge beginnt bei 1, und jedes Glied wird berechnet, indem man 6 zum vorherigen Glied addiert. Was ist das 6. Glied?",
+        "tr": "Bir dizi 1 ile başlar ve her terim, kendinden önceki terime 6 eklenerek bulunur. 6. terim nedir?",
+        "es": "Una sucesión empieza en 1 y cada término se obtiene sumando 6 al término anterior. ¿Cuál es el 6.º término?"
+      },
+      "answer": "31",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sequence",
+          "text": {
+            "en": "sequence",
+            "de": "Folge",
+            "tr": "dizi",
+            "es": "sucesión"
+          }
+        },
+        {
+          "id": "term",
+          "text": {
+            "en": "term",
+            "de": "Glied",
+            "tr": "terim",
+            "es": "término"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

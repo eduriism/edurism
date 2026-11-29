@@ -1,0 +1,303 @@
+{
+  "concept": "ccss_6_g_a_1",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_6_g_a_1__g1",
+      "concept": "ccss_6_g_a_1",
+      "text": {
+        "en": "A triangle has a base of 10 cm and a height of 3 cm. What is its area in square centimetres?",
+        "de": "Ein Dreieck hat eine Grundseite von 10 cm und eine Höhe von 3 cm. Wie groß ist sein Flächeninhalt in Quadratzentimetern?",
+        "tr": "Bir üçgenin tabanı 10 cm ve yüksekliği 3 cm'dir. Alanı kaç santimetrekaredir?",
+        "es": "Un triángulo tiene una base de 10 cm y una altura de 3 cm. ¿Cuál es su área en centímetros cuadrados?"
+      },
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "base",
+          "text": {
+            "en": "base",
+            "de": "Grundseite",
+            "tr": "taban",
+            "es": "base"
+          }
+        },
+        {
+          "id": "height",
+          "text": {
+            "en": "height",
+            "de": "Höhe",
+            "tr": "yükseklik",
+            "es": "altura"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_g_a_1__g2",
+      "concept": "ccss_6_g_a_1",
+      "text": {
+        "en": "A parallelogram has a base of 12 cm and a perpendicular height of 5 cm. What is its area in square centimetres?",
+        "de": "Ein Parallelogramm hat eine Grundseite von 12 cm und eine senkrechte Höhe von 5 cm. Wie groß ist sein Flächeninhalt in Quadratzentimetern?",
+        "tr": "Bir paralelkenarın tabanı 12 cm ve dik yüksekliği 5 cm'dir. Alanı kaç santimetrekaredir?",
+        "es": "Un paralelogramo tiene una base de 12 cm y una altura perpendicular de 5 cm. ¿Cuál es su área en centímetros cuadrados?"
+      },
+      "answer": "60",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "parallelogram",
+          "text": {
+            "en": "parallelogram",
+            "de": "Parallelogramm",
+            "tr": "paralelkenar",
+            "es": "paralelogramo"
+          }
+        },
+        {
+          "id": "perpendicular",
+          "text": {
+            "en": "perpendicular",
+            "de": "senkrechte",
+            "tr": "dik",
+            "es": "perpendicular"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_g_a_1__g3",
+      "concept": "ccss_6_g_a_1",
+      "text": {
+        "en": "A triangle has a base of 6 cm and a height of 4 cm. What is its area in square centimetres?",
+        "de": "Ein Dreieck hat eine Grundseite von 6 cm und eine Höhe von 4 cm. Wie groß ist sein Flächeninhalt in Quadratzentimetern?",
+        "tr": "Bir üçgenin tabanı 6 cm ve yüksekliği 4 cm'dir. Alanı kaç santimetrekaredir?",
+        "es": "Un triángulo tiene una base de 6 cm y una altura de 4 cm. ¿Cuál es su área en centímetros cuadrados?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "base",
+          "text": {
+            "en": "base",
+            "de": "Grundseite",
+            "tr": "taban",
+            "es": "base"
+          }
+        },
+        {
+          "id": "height",
+          "text": {
+            "en": "height",
+            "de": "Höhe",
+            "tr": "yükseklik",
+            "es": "altura"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_g_a_1__g4",
+      "concept": "ccss_6_g_a_1",
+      "text": {
+        "en": "A garden is an L-shape made of a rectangle 6 m by 5 m and a rectangle 2 m by 3 m joined together. What is its total area in square metres?",
+        "de": "Ein Garten hat die Form eines L, der aus einem Rechteck mit 6 m mal 5 m und einem Rechteck mit 2 m mal 3 m besteht, die aneinandergesetzt sind. Wie groß ist seine gesamte Fläche in Quadratmetern?",
+        "tr": "Bir bahçe, 6 m x 5 m boyutlarında bir dikdörtgen ile 2 m x 3 m boyutlarında bir dikdörtgenin birleştirilmesiyle oluşan L şeklindedir. Toplam alanı kaç metrekaredir?",
+        "es": "Un jardín tiene forma de L y está formado por un rectángulo de 6 m por 5 m y un rectángulo de 2 m por 3 m unidos entre sí. ¿Cuál es su área total en metros cuadrados?"
+      },
+      "answer": "36",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rectangle",
+          "text": {
+            "en": "rectangle",
+            "de": "Rechteck",
+            "tr": "dikdörtgen",
+            "es": "rectángulo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_g_a_1__g5",
+      "concept": "ccss_6_g_a_1",
+      "text": {
+        "en": "A kite has diagonals of 6 cm and 8 cm that cross at right angles. What is its area in square centimetres?",
+        "de": "Ein Drachenviereck hat Diagonalen von 6 cm und 8 cm, die sich rechtwinklig schneiden. Wie groß ist sein Flächeninhalt in Quadratzentimetern?",
+        "tr": "Bir deltoidin köşegenleri birbirini dik açılarla kesen 6 cm ve 8 cm uzunluğundadır. Alanı kaç santimetrekaredir?",
+        "es": "Una cometa tiene diagonales de 6 cm y 8 cm que se cruzan en ángulos rectos. ¿Cuál es su área en centímetros cuadrados?"
+      },
+      "answer": "24",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "diagonal",
+          "text": {
+            "en": "diagonals",
+            "de": "Diagonalen",
+            "tr": "köşegen",
+            "es": "diagonales"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_g_a_1__g6",
+      "concept": "ccss_6_g_a_1",
+      "text": {
+        "en": "A right triangle has two shorter sides of 5 m and 12 m. What is its area in square metres?",
+        "de": "Ein rechtwinkliges Dreieck hat zwei kürzere Seiten von 5 m und 12 m. Wie groß ist sein Flächeninhalt in Quadratmetern?",
+        "tr": "Bir dik üçgenin kısa kenarları 5 m ve 12 m'dir. Alanı kaç metrekaredir?",
+        "es": "Un triángulo rectángulo tiene dos lados más cortos de 5 m y 12 m. ¿Cuál es su área en metros cuadrados?"
+      },
+      "answer": "30",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "right_triangle",
+          "text": {
+            "en": "right triangle",
+            "de": "rechtwinkliges Dreieck",
+            "tr": "dik üçgen",
+            "es": "triángulo rectángulo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_g_a_1__g7",
+      "concept": "ccss_6_g_a_1",
+      "text": {
+        "en": "A parallelogram has a base of 9 cm and a perpendicular height of 4 cm. What is its area in square centimetres?",
+        "de": "Ein Parallelogramm hat eine Grundseite von 9 cm und eine senkrechte Höhe von 4 cm. Wie groß ist sein Flächeninhalt in Quadratzentimetern?",
+        "tr": "Bir paralelkenarın tabanı 9 cm ve dik yüksekliği 4 cm'dir. Alanı kaç santimetrekaredir?",
+        "es": "Un paralelogramo tiene una base de 9 cm y una altura perpendicular de 4 cm. ¿Cuál es su área en centímetros cuadrados?"
+      },
+      "answer": "36",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "parallelogram",
+          "text": {
+            "en": "parallelogram",
+            "de": "Parallelogramm",
+            "tr": "paralelkenar",
+            "es": "paralelogramo"
+          }
+        },
+        {
+          "id": "perpendicular",
+          "text": {
+            "en": "perpendicular",
+            "de": "senkrechte",
+            "tr": "dik",
+            "es": "perpendicular"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_g_a_1__g8",
+      "concept": "ccss_6_g_a_1",
+      "text": {
+        "en": "A right triangle has two shorter sides of 8 m and 9 m. What is its area in square metres?",
+        "de": "Ein rechtwinkliges Dreieck hat zwei kürzere Seiten von 8 m und 9 m. Wie groß ist sein Flächeninhalt in Quadratmetern?",
+        "tr": "Bir dik üçgenin kısa kenarları 8 m ve 9 m'dir. Alanı kaç metrekaredir?",
+        "es": "Un triángulo rectángulo tiene dos lados más cortos de 8 m y 9 m. ¿Cuál es su área en metros cuadrados?"
+      },
+      "answer": "36",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "right_triangle",
+          "text": {
+            "en": "right triangle",
+            "de": "rechtwinkliges Dreieck",
+            "tr": "dik üçgen",
+            "es": "triángulo rectángulo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

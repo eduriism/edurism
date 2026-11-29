@@ -1,0 +1,321 @@
+{
+  "concept": "uni_linear_algebra__rank_and_nullity",
+  "assessable": true,
+  "stats": {
+    "candidates": 28,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "uni_linear_algebra__rank_and_nullity__g1",
+      "concept": "uni_linear_algebra__rank_and_nullity",
+      "text": {
+        "en": "A matrix $A$ has 4 rows and 6 columns and is row reduced to an echelon form with 4 pivot positions. What is the nullity of $A$?",
+        "de": "Eine Matrix $A$ hat 4 Zeilen und 6 Spalten und wird auf eine Zeilenstufenform mit 4 Pivotpositionen reduziert. Wie groß ist die Nullität von $A$?",
+        "tr": "4 satır ve 6 sütunu olan bir $A$ matrisi, 4 öncü konumu olan bir eşelon forma satır indirgeniyor. $A$ matrisinin boşluğu (nullity) nedir?",
+        "es": "Una matriz $A$ tiene 4 filas y 6 columnas y se reduce por filas a una forma escalonada con 4 posiciones pivote. ¿Cuál es la nulidad de $A$?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "pivot",
+          "text": {
+            "en": "pivot",
+            "de": "Pivotpositionen",
+            "tr": "öncü",
+            "es": "pivote"
+          }
+        },
+        {
+          "id": "nullity",
+          "text": {
+            "en": "nullity",
+            "de": "Nullität",
+            "tr": "boşluk",
+            "es": "nulidad"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__rank_and_nullity__g2",
+      "concept": "uni_linear_algebra__rank_and_nullity",
+      "text": {
+        "en": "A linear map from $\\mathbb{R}^{6}$ to $\\mathbb{R}^{4}$ has a matrix with rank 4. What is the dimension of the kernel of the map?",
+        "de": "Eine lineare Abbildung von $\\mathbb{R}^{6}$ nach $\\mathbb{R}^{4}$ hat eine Matrix mit Rang 4. Welche Dimension hat der Kern der Abbildung?",
+        "tr": "$\\mathbb{R}^{6}$ uzayından $\\mathbb{R}^{4}$ uzayına bir lineer dönüşümün matrisinin rankı 4'tür. Dönüşümün çekirdeğinin boyutu nedir?",
+        "es": "Una aplicación lineal de $\\mathbb{R}^{6}$ a $\\mathbb{R}^{4}$ tiene una matriz de rango 4. ¿Cuál es la dimensión del núcleo de la aplicación?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "kernel",
+          "text": {
+            "en": "kernel",
+            "de": "Kern",
+            "tr": "çekirdek",
+            "es": "núcleo"
+          }
+        },
+        {
+          "id": "dimension",
+          "text": {
+            "en": "dimension",
+            "de": "Dimension",
+            "tr": "boyut",
+            "es": "dimensión"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__rank_and_nullity__g3",
+      "concept": "uni_linear_algebra__rank_and_nullity",
+      "text": {
+        "en": "A $4 \\times 5$ matrix $A$ has 2 columns that are linearly independent and the other columns are combinations of them. What is the rank of $A$?",
+        "de": "Eine $4 \\times 5$ Matrix $A$ hat 2 Spalten, die linear unabhängig sind, und die anderen Spalten sind Kombinationen von ihnen. Wie groß ist der Rang von $A$?",
+        "tr": "Bir $4 \\times 5$ matrisi $A$'nın lineer bağımsız olan 2 sütunu vardır ve diğer sütunlar bunların kombinasyonlarıdır. $A$'nın rankı nedir?",
+        "es": "Una matriz $A$ de $4 \\times 5$ tiene 2 columnas linealmente independientes y las demás columnas son combinaciones de ellas. ¿Cuál es el rango de $A$?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "independent",
+          "text": {
+            "en": "independent",
+            "de": "unabhängig",
+            "tr": "bağımsız",
+            "es": "independientes"
+          }
+        },
+        {
+          "id": "combinations",
+          "text": {
+            "en": "combinations",
+            "de": "Kombinationen",
+            "tr": "kombinasyonlar",
+            "es": "combinaciones"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__rank_and_nullity__g4",
+      "concept": "uni_linear_algebra__rank_and_nullity",
+      "text": {
+        "en": "A $3 \\times 5$ matrix has its first row $(1, 2, 0, 1, 4)$, second row $(0, 1, 1, 0, 2)$, and third row $(0, 0, 0, 1, 1)$. What is the rank of this matrix?",
+        "de": "Eine $3 \\times 5$ Matrix hat in der ersten Zeile $(1, 2, 0, 1, 4)$, in der zweiten Zeile $(0, 1, 1, 0, 2)$ und in der dritten Zeile $(0, 0, 0, 1, 1)$. Wie groß ist der Rang dieser Matrix?",
+        "tr": "Bir $3 \\times 5$ matrisinin birinci satırı $(1, 2, 0, 1, 4)$, ikinci satırı $(0, 1, 1, 0, 2)$ ve üçüncü satırı $(0, 0, 0, 1, 1)$'dir. Bu matrisin rankı nedir?",
+        "es": "Una matriz de $3 \\times 5$ tiene como primera fila $(1, 2, 0, 1, 4)$, como segunda fila $(0, 1, 1, 0, 2)$ y como tercera fila $(0, 0, 0, 1, 1)$. ¿Cuál es el rango de esta matriz?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rank",
+          "text": {
+            "en": "rank",
+            "de": "Rang",
+            "tr": "rank",
+            "es": "rango"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__rank_and_nullity__g5",
+      "concept": "uni_linear_algebra__rank_and_nullity",
+      "text": {
+        "en": "A matrix $A$ has 3 rows and 7 columns and is row reduced to an echelon form with 2 pivot positions. What is the nullity of $A$?",
+        "de": "Eine Matrix $A$ hat 3 Zeilen und 7 Spalten und wird auf eine Zeilenstufenform mit 2 Pivotpositionen reduziert. Wie groß ist die Nullität von $A$?",
+        "tr": "3 satır ve 7 sütunu olan bir $A$ matrisi, 2 öncü konumu olan bir eşelon forma satır indirgeniyor. $A$ matrisinin boşluğu (nullity) nedir?",
+        "es": "Una matriz $A$ tiene 3 filas y 7 columnas y se reduce por filas a una forma escalonada con 2 posiciones pivote. ¿Cuál es la nulidad de $A$?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "pivot",
+          "text": {
+            "en": "pivot",
+            "de": "Pivotpositionen",
+            "tr": "öncü",
+            "es": "pivote"
+          }
+        },
+        {
+          "id": "nullity",
+          "text": {
+            "en": "nullity",
+            "de": "Nullität",
+            "tr": "boşluk",
+            "es": "nulidad"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__rank_and_nullity__g6",
+      "concept": "uni_linear_algebra__rank_and_nullity",
+      "text": {
+        "en": "A linear map from $\\mathbb{R}^{9}$ to $\\mathbb{R}^{5}$ has a matrix with rank 3. What is the dimension of the kernel of the map?",
+        "de": "Eine lineare Abbildung von $\\mathbb{R}^{9}$ nach $\\mathbb{R}^{5}$ hat eine Matrix mit Rang 3. Welche Dimension hat der Kern der Abbildung?",
+        "tr": "$\\mathbb{R}^{9}$ uzayından $\\mathbb{R}^{5}$ uzayına bir lineer dönüşümün matrisinin rankı 3'tür. Dönüşümün çekirdeğinin boyutu nedir?",
+        "es": "Una aplicación lineal de $\\mathbb{R}^{9}$ a $\\mathbb{R}^{5}$ tiene una matriz de rango 3. ¿Cuál es la dimensión del núcleo de la aplicación?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "kernel",
+          "text": {
+            "en": "kernel",
+            "de": "Kern",
+            "tr": "çekirdek",
+            "es": "núcleo"
+          }
+        },
+        {
+          "id": "dimension",
+          "text": {
+            "en": "dimension",
+            "de": "Dimension",
+            "tr": "boyut",
+            "es": "dimensión"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__rank_and_nullity__g7",
+      "concept": "uni_linear_algebra__rank_and_nullity",
+      "text": {
+        "en": "A $3 \\times 5$ matrix has its first row $(1, 2, 0, 1, 0)$, second row $(0, 1, 1, 0, 3)$, and third row $(0, 0, 0, 1, 5)$. What is the rank of this matrix?",
+        "de": "Eine $3 \\times 5$ Matrix hat in der ersten Zeile $(1, 2, 0, 1, 0)$, in der zweiten Zeile $(0, 1, 1, 0, 3)$ und in der dritten Zeile $(0, 0, 0, 1, 5)$. Wie groß ist der Rang dieser Matrix?",
+        "tr": "Bir $3 \\times 5$ matrisinin birinci satırı $(1, 2, 0, 1, 0)$, ikinci satırı $(0, 1, 1, 0, 3)$ ve üçüncü satırı $(0, 0, 0, 1, 5)$'tir. Bu matrisin rankı nedir?",
+        "es": "Una matriz de $3 \\times 5$ tiene como primera fila $(1, 2, 0, 1, 0)$, como segunda fila $(0, 1, 1, 0, 3)$ y como tercera fila $(0, 0, 0, 1, 5)$. ¿Cuál es el rango de esta matriz?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rank",
+          "text": {
+            "en": "rank",
+            "de": "Rang",
+            "tr": "rank",
+            "es": "rango"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__rank_and_nullity__g8",
+      "concept": "uni_linear_algebra__rank_and_nullity",
+      "text": {
+        "en": "Let $A$ be a matrix with 8 columns whose null space has dimension 3. What is the rank of $A$?",
+        "de": "Sei $A$ eine Matrix mit 8 Spalten, deren Nullraum die Dimension 3 hat. Wie groß ist der Rang von $A$?",
+        "tr": "8 sütunu olan bir $A$ matrisinin boş uzayının (null space) boyutu 3'tür. $A$'nın rankı nedir?",
+        "es": "Sea $A$ una matriz con 8 columnas cuyo espacio nulo tiene dimensión 3. ¿Cuál es el rango de $A$?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "null_space",
+          "text": {
+            "en": "null space",
+            "de": "Nullraum",
+            "tr": "boş uzay",
+            "es": "espacio nulo"
+          }
+        },
+        {
+          "id": "dimension",
+          "text": {
+            "en": "dimension",
+            "de": "Dimension",
+            "tr": "boyut",
+            "es": "dimensión"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "concept": "ccss_1_oa_a_1",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 13
+  },
+  "questions": [
+    {
+      "id": "ccss_1_oa_a_1__g1",
+      "concept": "ccss_1_oa_a_1",
+      "text": {
+        "en": "A jar has 17 marbles. Ben takes out 8 marbles. How many marbles are left in the jar?",
+        "de": "Ein Glas hat 17 Murmeln. Ben nimmt 8 Murmeln heraus. Wie viele Murmeln sind noch im Glas?",
+        "tr": "Bir kavanozda 17 bilye var. Ben 8 bilye çıkarıyor. Kavanozda kaç bilye kaldı?",
+        "es": "Un frasco tiene 17 canicas. Ben saca 8 canicas. ¿Cuántas canicas quedan en el frasco?"
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "marble",
+          "text": {
+            "en": "marbles",
+            "de": "Murmeln",
+            "tr": "bilye",
+            "es": "canicas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_a_1__g2",
+      "concept": "ccss_1_oa_a_1",
+      "text": {
+        "en": "Maya has 9 stickers. She gets 6 more from a friend. How many stickers does she have now?",
+        "de": "Maya hat 9 Sticker. Sie bekommt 6 weitere von einer Freundin. Wie viele Sticker hat sie jetzt?",
+        "tr": "Maya'nın 9 çıkartması var. Bir arkadaşından 6 tane daha alıyor. Şimdi kaç çıkartması var?",
+        "es": "Maya tiene 9 calcomanías. Recibe 6 más de una amiga. ¿Cuántas calcomanías tiene ahora?"
+      },
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sticker",
+          "text": {
+            "en": "stickers",
+            "de": "Sticker",
+            "tr": "çıkartması",
+            "es": "calcomanías"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_a_1__g3",
+      "concept": "ccss_1_oa_a_1",
+      "text": {
+        "en": "A box has 6 red apples and 9 green apples. How many apples are in the box altogether?",
+        "de": "In einer Schachtel liegen 6 rote Äpfel und 9 grüne Äpfel. Wie viele Äpfel sind insgesamt in der Schachtel?",
+        "tr": "Bir kutuda 6 kırmızı elma ve 9 yeşil elma var. Kutuda toplam kaç elma var?",
+        "es": "Una caja tiene 6 manzanas rojas y 9 manzanas verdes. ¿Cuántas manzanas hay en la caja en total?"
+      },
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "altogether",
+          "text": {
+            "en": "altogether",
+            "de": "insgesamt",
+            "tr": "toplam",
+            "es": "en total"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_a_1__g4",
+      "concept": "ccss_1_oa_a_1",
+      "text": {
+        "en": "Liam has 12 toy cars. Noah has 7 toy cars. How many more toy cars does Liam have than Noah?",
+        "de": "Liam hat 12 Spielzeugautos. Noah hat 7 Spielzeugautos. Wie viele Spielzeugautos mehr hat Liam als Noah?",
+        "tr": "Liam'ın 12 oyuncak arabası var. Noah'ın 7 oyuncak arabası var. Liam'ın Noah'tan kaç oyuncak arabası fazla?",
+        "es": "Liam tiene 12 carros de juguete. Noah tiene 7 carros de juguete. ¿Cuántos carros de juguete más tiene Liam que Noah?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "more",
+          "text": {
+            "en": "more",
+            "de": "mehr",
+            "tr": "fazla",
+            "es": "más"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_a_1__g5",
+      "concept": "ccss_1_oa_a_1",
+      "text": {
+        "en": "A box has 8 red apples and 7 green apples. How many apples are in the box altogether?",
+        "de": "In einer Schachtel liegen 8 rote Äpfel und 7 grüne Äpfel. Wie viele Äpfel sind insgesamt in der Schachtel?",
+        "tr": "Bir kutuda 8 kırmızı elma ve 7 yeşil elma var. Kutuda toplam kaç elma var?",
+        "es": "Una caja tiene 8 manzanas rojas y 7 manzanas verdes. ¿Cuántas manzanas hay en la caja en total?"
+      },
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "altogether",
+          "text": {
+            "en": "altogether",
+            "de": "insgesamt",
+            "tr": "toplam",
+            "es": "en total"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_a_1__g6",
+      "concept": "ccss_1_oa_a_1",
+      "text": {
+        "en": "Sara has 5 pencils. Some of them are in a pot and 3 are in her bag. The total is 9. How many pencils are in the pot?",
+        "de": "Sara hat 5 Bleistifte. Einige davon liegen in einer Dose und 3 sind in ihrer Tasche. Insgesamt sind es 9. Wie viele Bleistifte liegen in der Dose?",
+        "tr": "Sara'nın 5 kalemi var. Bunların bazıları bir kavanozda, 3 tanesi ise çantasında. Toplam 9. Kavanozda kaç kalem var?",
+        "es": "Sara tiene 5 lápices. Algunos están en un bote y 3 están en su mochila. El total es 9. ¿Cuántos lápices hay en el bote?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "pot",
+          "text": {
+            "en": "pot",
+            "de": "Dose",
+            "tr": "kavanozda",
+            "es": "bote"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_a_1__g7",
+      "concept": "ccss_1_oa_a_1",
+      "text": {
+        "en": "A jar has 14 marbles. Ben takes out 6 marbles. How many marbles are left in the jar?",
+        "de": "Ein Glas hat 14 Murmeln. Ben nimmt 6 Murmeln heraus. Wie viele Murmeln sind noch im Glas?",
+        "tr": "Bir kavanozda 14 bilye var. Ben 6 bilye çıkarıyor. Kavanozda kaç bilye kaldı?",
+        "es": "Un frasco tiene 14 canicas. Ben saca 6 canicas. ¿Cuántas canicas quedan en el frasco?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "marble",
+          "text": {
+            "en": "marbles",
+            "de": "Murmeln",
+            "tr": "bilye",
+            "es": "canicas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_a_1__g8",
+      "concept": "ccss_1_oa_a_1",
+      "text": {
+        "en": "Maya has 7 stickers. She gets 5 more from a friend. How many stickers does she have now?",
+        "de": "Maya hat 7 Sticker. Sie bekommt 5 weitere von einer Freundin. Wie viele Sticker hat sie jetzt?",
+        "tr": "Maya'nın 7 çıkartması var. Bir arkadaşından 5 tane daha alıyor. Şimdi kaç çıkartması var?",
+        "es": "Maya tiene 7 calcomanías. Recibe 5 más de una amiga. ¿Cuántas calcomanías tiene ahora?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sticker",
+          "text": {
+            "en": "stickers",
+            "de": "Sticker",
+            "tr": "çıkartması",
+            "es": "calcomanías"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

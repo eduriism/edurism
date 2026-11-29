@@ -1,0 +1,267 @@
+{
+  "concept": "ccss_4_md_c_5",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 11
+  },
+  "questions": [
+    {
+      "id": "ccss_4_md_c_5__g1",
+      "concept": "ccss_4_md_c_5",
+      "text": {
+        "en": "A clock hand moves from the 12 to the 4 in a straight sweep around the face. How many degrees does it turn?",
+        "de": "Ein Uhrzeiger bewegt sich in einem geraden Schwung rund um das Zifferblatt von der 12 zur 4. Wie viele Grad dreht er sich?",
+        "tr": "Bir saat yelkovanı yüzün etrafında düz bir \"sweep\" hareketiyle 12'den 4'e hareket ediyor. Kaç derece döner?",
+        "es": "Una aguja del reloj se mueve del 12 al 4 en un barrido recto alrededor de la esfera. ¿Cuántos grados gira?"
+      },
+      "answer": "120",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sweep",
+          "text": {
+            "en": "sweep",
+            "de": "Schwung",
+            "tr": "sweep",
+            "es": "barrido"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_md_c_5__g2",
+      "concept": "ccss_4_md_c_5",
+      "text": {
+        "en": "A spinning wheel makes 1/3 of a full turn. How many degrees is that turn?",
+        "de": "Ein sich drehendes Rad macht 1/3 einer vollen Umdrehung. Wie viele Grad sind diese Drehung?",
+        "tr": "Dönen bir tekerlek tam bir turun 1/3'ünü yapıyor. Bu dönüş kaç derecedir?",
+        "es": "Una rueda que gira da 1/3 de una vuelta completa. ¿Cuántos grados son esa vuelta?"
+      },
+      "answer": "120",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "full_turn",
+          "text": {
+            "en": "full turn",
+            "de": "vollen Umdrehung",
+            "tr": "tam tur",
+            "es": "vuelta completa"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_md_c_5__g3",
+      "concept": "ccss_4_md_c_5",
+      "text": {
+        "en": "A door opens by turning through 1/5 of a full turn. Then it turns a further 1/10 of a full turn. How many degrees has it turned in total?",
+        "de": "Eine Tür öffnet sich, indem sie sich um 1/5 einer vollen Umdrehung dreht. Dann dreht sie sich noch weitere 1/10 einer vollen Umdrehung. Wie viele Grad hat sie sich insgesamt gedreht?",
+        "tr": "Bir kapı tam turun 1/5'i kadar dönerek açılıyor. Sonra tam turun bir 1/10'u kadar daha dönüyor. Toplamda kaç derece dönmüştür?",
+        "es": "Una puerta se abre girando 1/5 de una vuelta completa. Luego gira otro 1/10 de una vuelta completa. ¿Cuántos grados ha girado en total?"
+      },
+      "answer": "108",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "total",
+          "text": {
+            "en": "total",
+            "de": "insgesamt",
+            "tr": "toplam",
+            "es": "total"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_md_c_5__g4",
+      "concept": "ccss_4_md_c_5",
+      "text": {
+        "en": "A person turns on the spot from facing north to facing 90 degrees clockwise from north. How many degrees did the person turn?",
+        "de": "Eine Person dreht sich an Ort und Stelle von Blickrichtung Norden zu Blickrichtung 90 Grad im Uhrzeigersinn ab Norden. Wie viele Grad hat sich die Person gedreht?",
+        "tr": "Bir kişi yerinde dönerek kuzeye bakmaktan, kuzeyden saat yönünde 90 derece ileriye bakmaya geçiyor. Kişi kaç derece dönmüştür?",
+        "es": "Una persona gira en el sitio desde mirar al norte hasta mirar 90 grados en sentido horario desde el norte. ¿Cuántos grados giró la persona?"
+      },
+      "answer": "90",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "clockwise",
+          "text": {
+            "en": "clockwise",
+            "de": "Uhrzeigersinn",
+            "tr": "saat yönünde",
+            "es": "sentido horario"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_md_c_5__g5",
+      "concept": "ccss_4_md_c_5",
+      "text": {
+        "en": "A door opens by turning through 1/6 of a full turn. Then it turns a further 1/4 of a full turn. How many degrees has it turned in total?",
+        "de": "Eine Tür öffnet sich, indem sie sich um 1/6 einer vollen Umdrehung dreht. Dann dreht sie sich noch weitere 1/4 einer vollen Umdrehung. Wie viele Grad hat sie sich insgesamt gedreht?",
+        "tr": "Bir kapı tam turun 1/6'sı kadar dönerek açılıyor. Sonra tam turun bir 1/4'ü kadar daha dönüyor. Toplamda kaç derece dönmüştür?",
+        "es": "Una puerta se abre girando 1/6 de una vuelta completa. Luego gira otro 1/4 de una vuelta completa. ¿Cuántos grados ha girado en total?"
+      },
+      "answer": "150",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "total",
+          "text": {
+            "en": "total",
+            "de": "insgesamt",
+            "tr": "toplam",
+            "es": "total"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_md_c_5__g6",
+      "concept": "ccss_4_md_c_5",
+      "text": {
+        "en": "A person turns on the spot from facing north to facing 120 degrees clockwise from north. How many degrees did the person turn?",
+        "de": "Eine Person dreht sich an Ort und Stelle von Blickrichtung Norden zu Blickrichtung 120 Grad im Uhrzeigersinn ab Norden. Wie viele Grad hat sich die Person gedreht?",
+        "tr": "Bir kişi yerinde dönerek kuzeye bakmaktan, kuzeyden saat yönünde 120 derece ileriye bakmaya geçiyor. Kişi kaç derece dönmüştür?",
+        "es": "Una persona gira en el sitio desde mirar al norte hasta mirar 120 grados en sentido horario desde el norte. ¿Cuántos grados giró la persona?"
+      },
+      "answer": "120",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "clockwise",
+          "text": {
+            "en": "clockwise",
+            "de": "Uhrzeigersinn",
+            "tr": "saat yönünde",
+            "es": "sentido horario"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_md_c_5__g7",
+      "concept": "ccss_4_md_c_5",
+      "text": {
+        "en": "A spinning wheel makes 1/4 of a full turn. How many degrees is that turn?",
+        "de": "Ein sich drehendes Rad macht 1/4 einer vollen Umdrehung. Wie viele Grad sind diese Drehung?",
+        "tr": "Dönen bir tekerlek tam turun 1/4'ünü yapıyor. Bu dönüş kaç derecedir?",
+        "es": "Una rueda que gira da 1/4 de una vuelta completa. ¿Cuántos grados son esa vuelta?"
+      },
+      "answer": "90",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "full_turn",
+          "text": {
+            "en": "full turn",
+            "de": "vollen Umdrehung",
+            "tr": "tam tur",
+            "es": "vuelta completa"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_md_c_5__g8",
+      "concept": "ccss_4_md_c_5",
+      "text": {
+        "en": "A clock hand moves from the 12 to the 3 in a straight sweep around the face. How many degrees does it turn?",
+        "de": "Ein Uhrzeiger bewegt sich in einem geraden Schwung rund um das Zifferblatt von der 12 zur 3. Wie viele Grad dreht er sich?",
+        "tr": "Bir saat yelkovanı yüzün etrafında düz bir \"sweep\" hareketiyle 12'den 3'e hareket ediyor. Kaç derece döner?",
+        "es": "Una aguja del reloj se mueve del 12 al 3 en un barrido recto alrededor de la esfera. ¿Cuántos grados gira?"
+      },
+      "answer": "90",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sweep",
+          "text": {
+            "en": "sweep",
+            "de": "Schwung",
+            "tr": "sweep",
+            "es": "barrido"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

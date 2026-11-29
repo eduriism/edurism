@@ -1,0 +1,209 @@
+{
+  "concept": "uni_discrete_math__equivalence_relations",
+  "assessable": true,
+  "stats": {
+    "candidates": 9,
+    "rejected_by_code": 3,
+    "accepted_by_check": 7
+  },
+  "questions": [
+    {
+      "id": "uni_discrete_math__equivalence_relations__g1",
+      "concept": "uni_discrete_math__equivalence_relations",
+      "text": {
+        "en": "Two whole numbers from 1 to 15 are related if their sum is even. How many numbers are in the equivalence class of the odd numbers?",
+        "de": "Zwei ganze Zahlen von 1 bis 15 stehen in Relation, wenn ihre Summe gerade ist. Wie viele Zahlen gehören zur Äquivalenzklasse der ungeraden Zahlen?",
+        "tr": "1 ile 15 arasındaki iki tam sayı, toplamları çift ise birbiriyle ilişkilidir. Tek sayılar denklik sınıfında kaç sayı vardır?",
+        "es": "Dos números enteros del 1 al 15 están relacionados si su suma es par. ¿Cuántos números hay en la clase de equivalencia de los números impares?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "even",
+          "text": {
+            "en": "even",
+            "de": "gerade",
+            "tr": "çift",
+            "es": "par"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_discrete_math__equivalence_relations__g2",
+      "concept": "uni_discrete_math__equivalence_relations",
+      "text": {
+        "en": "Two whole numbers from 1 to 21 are related if their sum is even. How many numbers are in the equivalence class of the odd numbers?",
+        "de": "Zwei ganze Zahlen von 1 bis 21 stehen in Relation, wenn ihre Summe gerade ist. Wie viele Zahlen gehören zur Äquivalenzklasse der ungeraden Zahlen?",
+        "tr": "1 ile 21 arasındaki iki tam sayı, toplamları çift ise birbiriyle ilişkilidir. Tek sayılar denklik sınıfında kaç sayı vardır?",
+        "es": "Dos números enteros del 1 al 21 están relacionados si su suma es par. ¿Cuántos números hay en la clase de equivalencia de los números impares?"
+      },
+      "answer": "11",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "even",
+          "text": {
+            "en": "even",
+            "de": "gerade",
+            "tr": "çift",
+            "es": "par"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_discrete_math__equivalence_relations__g3",
+      "concept": "uni_discrete_math__equivalence_relations",
+      "text": {
+        "en": "On the set $\\{1, 2, \\dots, 28\\}$, a is related to b when $a - b$ is divisible by 7. How many elements are in the equivalence class of 1?",
+        "de": "Auf der Menge $\\{1, 2, \\dots, 28\\}$ steht a in Relation zu b, wenn $a - b$ durch 7 teilbar ist. Wie viele Elemente gehören zur Äquivalenzklasse von 1?",
+        "es": "En el conjunto $\\{1, 2, \\dots, 28\\}$, a está relacionado con b cuando $a - b$ es divisible entre 7. ¿Cuántos elementos hay en la clase de equivalencia de 1?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "divisible",
+          "text": {
+            "en": "divisible",
+            "de": "teilbar",
+            "es": "divisible"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_discrete_math__equivalence_relations__g5",
+      "concept": "uni_discrete_math__equivalence_relations",
+      "text": {
+        "en": "On the set $\\{1, 2, \\dots, 30\\}$, a is related to b when $a - b$ is divisible by 5. How many elements are in the equivalence class of 1?",
+        "de": "Auf der Menge $\\{1, 2, \\dots, 30\\}$ steht a in Relation zu b, wenn $a - b$ durch 5 teilbar ist. Wie viele Elemente gehören zur Äquivalenzklasse von 1?",
+        "tr": "$\\{1, 2, \\dots, 30\\}$ kümesinde, $a - b$ sayısı 5 ile bölünebildiğinde a, b ile ilişkilidir. 1'in denklik sınıfında kaç eleman vardır?",
+        "es": "En el conjunto $\\{1, 2, \\dots, 30\\}$, a está relacionado con b cuando $a - b$ es divisible entre 5. ¿Cuántos elementos hay en la clase de equivalencia de 1?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "divisible",
+          "text": {
+            "en": "divisible",
+            "de": "teilbar",
+            "tr": "bölünebildiğinde",
+            "es": "divisible"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_discrete_math__equivalence_relations__g6",
+      "concept": "uni_discrete_math__equivalence_relations",
+      "text": {
+        "en": "On the set $\\{1, 2, \\dots, 24\\}$, a is related to b when $a - b$ is divisible by 6. How many elements are in the equivalence class of 1?",
+        "de": "Auf der Menge $\\{1, 2, \\dots, 24\\}$ steht a in Relation zu b, wenn $a - b$ durch 6 teilbar ist. Wie viele Elemente gehören zur Äquivalenzklasse von 1?",
+        "tr": "$\\{1, 2, \\dots, 24\\}$ kümesinde, a ile b, $a - b$ sayısı 6 ile tam bölünebildiğinde ilişkilidir. 1'in denklik sınıfında kaç eleman vardır?",
+        "es": "En el conjunto $\\{1, 2, \\dots, 24\\}$, a está relacionado con b cuando $a - b$ es divisible entre 6. ¿Cuántos elementos hay en la clase de equivalencia de 1?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "divisible",
+          "text": {
+            "en": "divisible",
+            "de": "teilbar",
+            "tr": "tam bölünebildiğinde",
+            "es": "divisible"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_discrete_math__equivalence_relations__g7",
+      "concept": "uni_discrete_math__equivalence_relations",
+      "text": {
+        "en": "A relation on the set of people in a group of 30 people says two people are related if they were born in the same month. A partition has how many blocks if 7 different birth months occur?",
+        "de": "Eine Relation auf der Menge der Personen in einer Gruppe von 30 Personen besagt, dass zwei Personen in Relation stehen, wenn sie im selben Monat geboren sind. Wie viele Blöcke hat eine Partition, wenn 7 verschiedene Geburtsmonate vorkommen?",
+        "es": "Una relación sobre el conjunto de personas de un grupo de 30 personas dice que dos personas están relacionadas si nacieron en el mismo mes. ¿Cuántos bloques tiene una partición si ocurren 7 meses de nacimiento diferentes?",
+        "tr": "Bir grupta 30 kişi var. Bu kişiler kümesi üzerinde bir bağıntı şöyle tanımlanıyor: iki kişi aynı ayda doğmuşsa birbiriyle ilişkilidir. 7 farklı doğum ayı ortaya çıkarsa, bir bölümlemenin kaç bloğu olur?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "partition",
+          "text": {
+            "en": "partition",
+            "de": "Partition",
+            "es": "partición",
+            "tr": "bölümleme"
+          }
+        },
+        {
+          "id": "block",
+          "text": {
+            "en": "blocks",
+            "de": "Blöcke",
+            "es": "bloques",
+            "tr": "blok"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "es": "machine",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

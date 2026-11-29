@@ -1,0 +1,255 @@
+{
+  "concept": "ccss_4_nf_b_4_a",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_4_nf_b_4_a__g1",
+      "concept": "ccss_4_nf_b_4_a",
+      "text": {
+        "en": "A jug holds 7 equal parts of water, each part is $\\frac{1}{6}$ of a litre. How many litres of water are in the jug in total? Give the answer as a fraction.",
+        "de": "Ein Krug enthält 7 gleich große Teile Wasser, jeder Teil ist $\\frac{1}{6}$ Liter. Wie viele Liter Wasser sind insgesamt im Krug? Gib die Antwort als Bruch an.",
+        "tr": "Bir sürahide 7 eşit parça su vardır; her parça $\\frac{1}{6}$ litredir. Sürahide toplam kaç litre su vardır? Cevabı kesir olarak yazın.",
+        "es": "Una jarra contiene 7 partes iguales de agua, cada parte es $\\frac{1}{6}$ de un litro. ¿Cuántos litros de agua hay en la jarra en total? Da la respuesta como fracción."
+      },
+      "answer": "7/6",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "litre",
+          "text": {
+            "en": "litre",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_b_4_a__g2",
+      "concept": "ccss_4_nf_b_4_a",
+      "text": {
+        "en": "Find the number $n$ so that $\\frac{8}{3} = n \\times \\frac{1}{3}$.",
+        "de": "Finde die Zahl $n$, sodass $\\frac{8}{3} = n \\times \\frac{1}{3}$ gilt.",
+        "tr": "$\\frac{8}{3} = n \\times \\frac{1}{3}$ olacak şekilde $n$ sayısını bulun.",
+        "es": "Halla el número $n$ para que $\\frac{8}{3} = n \\times \\frac{1}{3}$."
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_b_4_a__g3",
+      "concept": "ccss_4_nf_b_4_a",
+      "text": {
+        "en": "A ribbon is 6 pieces long, and each piece is $\\frac{1}{5}$ of a metre. What is the total length in metres?",
+        "de": "Ein Band besteht aus 6 Stücken, und jedes Stück ist $\\frac{1}{5}$ Meter lang. Wie lang ist das Band insgesamt in Metern?",
+        "tr": "Bir şerit 6 parça uzunluğundadır ve her parça $\\frac{1}{5}$ metredir. Toplam uzunluk kaç metredir?",
+        "es": "Una cinta tiene 6 trozos de largo, y cada trozo es $\\frac{1}{5}$ de un metro. ¿Cuál es la longitud total en metros?"
+      },
+      "answer": "1.2",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "metre",
+          "text": {
+            "en": "metre",
+            "de": "Meter",
+            "tr": "metre",
+            "es": "metro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_b_4_a__g4",
+      "concept": "ccss_4_nf_b_4_a",
+      "text": {
+        "en": "Write $\\frac{7}{3}$ as a whole number times a unit fraction. What is the whole number?",
+        "de": "Schreibe $\\frac{7}{3}$ als ganze Zahl mal Stammbruch. Wie lautet die ganze Zahl?",
+        "tr": "$\\frac{7}{3}$ kesrini bir tam sayı ile bir birim kesrin çarpımı olarak yazın. Tam sayı kaçtır?",
+        "es": "Escribe $\\frac{7}{3}$ como un número entero por una fracción unitaria. ¿Cuál es el número entero?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "whole_number",
+          "text": {
+            "en": "whole number",
+            "de": "ganze Zahl",
+            "tr": "tam sayı",
+            "es": "número entero"
+          }
+        },
+        {
+          "id": "unit_fraction",
+          "text": {
+            "en": "unit fraction",
+            "de": "Stammbruch",
+            "tr": "birim kesir",
+            "es": "fracción unitaria"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_b_4_a__g5",
+      "concept": "ccss_4_nf_b_4_a",
+      "text": {
+        "en": "Find $\\frac{4}{7}$ as $n \\times \\frac{1}{7}$. What is the value of $n$?",
+        "de": "Schreibe $\\frac{4}{7}$ als $n \\times \\frac{1}{7}$. Wie groß ist der Wert von $n$?",
+        "tr": "$\\frac{4}{7}$ kesrini $n \\times \\frac{1}{7}$ biçiminde yazın. $n$ değeri kaçtır?",
+        "es": "Halla $\\frac{4}{7}$ como $n \\times \\frac{1}{7}$. ¿Cuál es el valor de $n$?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_b_4_a__g6",
+      "concept": "ccss_4_nf_b_4_a",
+      "text": {
+        "en": "Write $\\frac{5}{4}$ as a whole number times a unit fraction. What is the whole number?",
+        "de": "Schreibe $\\frac{5}{4}$ als ganze Zahl mal Stammbruch. Wie lautet die ganze Zahl?",
+        "tr": "$\\frac{5}{4}$ kesrini bir tam sayı ile bir birim kesrin çarpımı olarak yazın. Tam sayı kaçtır?",
+        "es": "Escribe $\\frac{5}{4}$ como un número entero por una fracción unitaria. ¿Cuál es el número entero?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "whole_number",
+          "text": {
+            "en": "whole number",
+            "de": "ganze Zahl",
+            "tr": "tam sayı",
+            "es": "número entero"
+          }
+        },
+        {
+          "id": "unit_fraction",
+          "text": {
+            "en": "unit fraction",
+            "de": "Stammbruch",
+            "tr": "birim kesir",
+            "es": "fracción unitaria"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_b_4_a__g7",
+      "concept": "ccss_4_nf_b_4_a",
+      "text": {
+        "en": "Find $\\frac{9}{5}$ as $n \\times \\frac{1}{5}$. What is the value of $n$?",
+        "de": "Schreibe $\\frac{9}{5}$ als $n \\times \\frac{1}{5}$. Wie groß ist der Wert von $n$?",
+        "tr": "$\\frac{9}{5}$ kesrini $n \\times \\frac{1}{5}$ biçiminde yazın. $n$ değeri kaçtır?",
+        "es": "Halla $\\frac{9}{5}$ como $n \\times \\frac{1}{5}$. ¿Cuál es el valor de $n$?"
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_b_4_a__g8",
+      "concept": "ccss_4_nf_b_4_a",
+      "text": {
+        "en": "A jug holds 5 equal parts of water, each part is $\\frac{1}{4}$ of a litre. How many litres of water are in the jug in total?",
+        "de": "Ein Krug enthält 5 gleich große Teile Wasser, jeder Teil ist $\\frac{1}{4}$ Liter. Wie viele Liter Wasser sind insgesamt im Krug?",
+        "tr": "Bir sürahide 5 eşit parça su vardır; her parça $\\frac{1}{4}$ litredir. Sürahide toplam kaç litre su vardır?",
+        "es": "Una jarra contiene 5 partes iguales de agua, cada parte es $\\frac{1}{4}$ de un litro. ¿Cuántos litros de agua hay en la jarra en total?"
+      },
+      "answer": "1.25",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "litre",
+          "text": {
+            "en": "litre",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

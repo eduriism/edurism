@@ -1,0 +1,207 @@
+{
+  "concept": "ccss_1_oa_d_8",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_1_oa_d_8__g1",
+      "concept": "ccss_1_oa_d_8",
+      "text": {
+        "en": "Find the missing whole number: $ 5 + ? = 14$. What is the missing number?",
+        "de": "Finde die fehlende ganze Zahl: $ 5 + ? = 14$. Welche Zahl fehlt?",
+        "tr": "$ 5 + ? = 14$ eşitliğini doğru yapan eksik tam sayıyı bulun. Eksik sayı kaçtır?",
+        "es": "Encuentra el número entero que falta: $ 5 + ? = 14$. ¿Cuál es el número que falta?"
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "whole_number",
+          "text": {
+            "en": "whole number",
+            "de": "ganze Zahl",
+            "tr": "tam sayı",
+            "es": "número entero"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_d_8__g2",
+      "concept": "ccss_1_oa_d_8",
+      "text": {
+        "en": "Find the box number that makes this true: $ 15 - \\Box = 9$.",
+        "de": "Finde die Zahl im Kästchen, die das wahr macht: $ 15 - \\Box = 9$.",
+        "tr": "$ 15 - \\Box = 9$ eşitliğini doğru yapan kutudaki sayıyı bulun.",
+        "es": "Encuentra el número de la casilla que hace que esto sea verdadero: $ 15 - \\Box = 9$."
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_d_8__g3",
+      "concept": "ccss_1_oa_d_8",
+      "text": {
+        "en": "Find the box number that makes this equation true: $ 6 + 6 = \\Box$.",
+        "de": "Finde die Zahl im Kästchen, die diese Gleichung wahr macht: $ 6 + 6 = \\Box$.",
+        "tr": "$ 6 + 6 = \\Box$ eşitliğini doğru yapan kutudaki sayıyı bulun.",
+        "es": "Encuentra el número de la casilla que hace que esta ecuación sea verdadera: $ 6 + 6 = \\Box$."
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_d_8__g4",
+      "concept": "ccss_1_oa_d_8",
+      "text": {
+        "en": "Find the box number that makes this true: $ 12 - \\Box = 5$.",
+        "de": "Finde die Zahl im Kästchen, die das wahr macht: $ 12 - \\Box = 5$.",
+        "tr": "$ 12 - \\Box = 5$ eşitliğini doğru yapan kutudaki sayıyı bulun.",
+        "es": "Encuentra el número de la casilla que hace que esto sea verdadero: $ 12 - \\Box = 5$."
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_d_8__g5",
+      "concept": "ccss_1_oa_d_8",
+      "text": {
+        "en": "Find the missing whole number in $ 5 = \\Box - 3$. What number goes in the box?",
+        "de": "Finde die fehlende ganze Zahl in $ 5 = \\Box - 3$. Welche Zahl gehört in das Kästchen?",
+        "tr": "$ 5 = \\Box - 3$ eşitliğindeki eksik tam sayıyı bulun. Kutuya hangi sayı gelir?",
+        "es": "Encuentra el número entero que falta en $ 5 = \\Box - 3$. ¿Qué número va en la casilla?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_d_8__g6",
+      "concept": "ccss_1_oa_d_8",
+      "text": {
+        "en": "Find the box number that makes this equation true: $ 7 + 5 = \\Box$.",
+        "de": "Finde die Zahl im Kästchen, die diese Gleichung wahr macht: $ 7 + 5 = \\Box$.",
+        "tr": "$ 7 + 5 = \\Box$ eşitliğini doğru yapan kutudaki sayıyı bulun.",
+        "es": "Encuentra el número de la casilla que hace que esta ecuación sea verdadera: $ 7 + 5 = \\Box$."
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_d_8__g7",
+      "concept": "ccss_1_oa_d_8",
+      "text": {
+        "en": "Find the missing whole number in $ 10 = \\Box - 4$. What number goes in the box?",
+        "de": "Finde die fehlende ganze Zahl in $ 10 = \\Box - 4$. Welche Zahl gehört in das Kästchen?",
+        "tr": "$ 10 = \\Box - 4$ eşitliğindeki eksik tam sayıyı bulun. Kutuya hangi sayı gelir?",
+        "es": "Encuentra el número entero que falta en $ 10 = \\Box - 4$. ¿Qué número va en la casilla?"
+      },
+      "answer": "14",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_d_8__g8",
+      "concept": "ccss_1_oa_d_8",
+      "text": {
+        "en": "Find the missing whole number: $ 8 + ? = 11$. What is the missing number?",
+        "de": "Finde die fehlende ganze Zahl: $ 8 + ? = 11$. Welche Zahl fehlt?",
+        "tr": "$ 8 + ? = 11$ eşitliğini doğru yapan eksik tam sayıyı bulun. Eksik sayı kaçtır?",
+        "es": "Encuentra el número entero que falta: $ 8 + ? = 11$. ¿Cuál es el número que falta?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "whole_number",
+          "text": {
+            "en": "whole number",
+            "de": "ganze Zahl",
+            "tr": "tam sayı",
+            "es": "número entero"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

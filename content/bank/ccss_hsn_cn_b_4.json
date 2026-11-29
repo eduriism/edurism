@@ -1,0 +1,230 @@
+{
+  "concept": "ccss_hsn_cn_b_4",
+  "assessable": true,
+  "stats": {
+    "candidates": 10,
+    "rejected_by_code": 3,
+    "accepted_by_check": 9
+  },
+  "questions": [
+    {
+      "id": "ccss_hsn_cn_b_4__g1",
+      "concept": "ccss_hsn_cn_b_4",
+      "text": {
+        "en": "Find the modulus of the complex number $z = 5 + 12i$.",
+        "de": "Bestimme den Betrag der komplexen Zahl $z = 5 + 12i$.",
+        "tr": "Karmaşık $z = 5 + 12i$ sayısının modülünü bulun.",
+        "es": "Halla el módulo del número complejo $z = 5 + 12i$."
+      },
+      "answer": "13",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "modulus",
+          "text": {
+            "en": "modulus",
+            "de": "Betrag",
+            "tr": "modülü",
+            "es": "módulo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_b_4__g2",
+      "concept": "ccss_hsn_cn_b_4",
+      "text": {
+        "en": "Find the modulus of the complex number $z = 3 + 4i$.",
+        "de": "Bestimme den Betrag der komplexen Zahl $z = 3 + 4i$.",
+        "tr": "Karmaşık sayı $z = 3 + 4i$ için modülü bulun.",
+        "es": "Halla el módulo del número complejo $z = 3 + 4i$."
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "modulus",
+          "text": {
+            "en": "modulus",
+            "de": "Betrag",
+            "tr": "modülü",
+            "es": "módulo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_b_4__g3",
+      "concept": "ccss_hsn_cn_b_4",
+      "text": {
+        "en": "Find the modulus of the complex number $z = 6 + 8i$.",
+        "de": "Bestimme den Betrag der komplexen Zahl $z = 6 + 8i$.",
+        "tr": "Karmaşık $z = 6 + 8i$ sayısının modülünü bulun.",
+        "es": "Halla el módulo del número complejo $z = 6 + 8i$."
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "modulus",
+          "text": {
+            "en": "modulus",
+            "de": "Betrag",
+            "tr": "modülünü",
+            "es": "módulo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_b_4__g5",
+      "concept": "ccss_hsn_cn_b_4",
+      "text": {
+        "en": "A complex number has real part -3 and imaginary part 4. What is the modulus of this number?",
+        "de": "Eine komplexe Zahl hat den Realteil -3 und den Imaginärteil 4. Was ist der Betrag dieser Zahl?",
+        "tr": "Bir karmaşık sayının gerçel kısmı -3 ve sanal kısmı 4'tür. Bu sayının mutlak değeri (modülü) nedir?",
+        "es": "Un número complejo tiene parte real -3 y parte imaginaria 4. ¿Cuál es el módulo de este número?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "modulus",
+          "text": {
+            "en": "modulus",
+            "de": "Betrag",
+            "tr": "mutlak değeri (modülü)",
+            "es": "módulo"
+          }
+        },
+        {
+          "id": "imaginary_part",
+          "text": {
+            "en": "imaginary part",
+            "de": "Imaginärteil",
+            "tr": "sanal kısmı",
+            "es": "parte imaginaria"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_b_4__g7",
+      "concept": "ccss_hsn_cn_b_4",
+      "text": {
+        "en": "A complex number has real part -7 and imaginary part -24. What is the modulus of this number?",
+        "de": "Eine komplexe Zahl hat den Realteil -7 und den Imaginärteil -24. Was ist der Betrag dieser Zahl?",
+        "tr": "Bir karmaşık sayının gerçel kısmı -7 ve sanal kısmı -24'tür. Bu sayının mutlak değeri (modülü) nedir?",
+        "es": "Un número complejo tiene parte real -7 y parte imaginaria -24. ¿Cuál es el módulo de este número?"
+      },
+      "answer": "25",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "modulus",
+          "text": {
+            "en": "modulus",
+            "de": "Betrag",
+            "tr": "mutlak değeri (modülü)",
+            "es": "módulo"
+          }
+        },
+        {
+          "id": "imaginary_part",
+          "text": {
+            "en": "imaginary part",
+            "de": "Imaginärteil",
+            "tr": "sanal kısmı",
+            "es": "parte imaginaria"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_b_4__g8",
+      "concept": "ccss_hsn_cn_b_4",
+      "text": {
+        "en": "A complex number has real part 8 and imaginary part -15. What is the modulus of this number?",
+        "de": "Eine komplexe Zahl hat den Realteil 8 und den Imaginärteil -15. Was ist der Betrag dieser Zahl?",
+        "tr": "Bir karmaşık sayının gerçel kısmı 8 ve sanal kısmı -15'tir. Bu sayının modülü nedir?",
+        "es": "Un número complejo tiene parte real 8 y parte imaginaria -15. ¿Cuál es el módulo de este número?"
+      },
+      "answer": "17",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "modulus",
+          "text": {
+            "en": "modulus",
+            "de": "Betrag",
+            "tr": "modülü",
+            "es": "módulo"
+          }
+        },
+        {
+          "id": "imaginary_part",
+          "text": {
+            "en": "imaginary part",
+            "de": "Imaginärteil",
+            "tr": "sanal kısmı",
+            "es": "parte imaginaria"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

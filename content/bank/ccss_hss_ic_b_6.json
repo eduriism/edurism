@@ -1,0 +1,6 @@
+{
+  "concept": "ccss_hss_ic_b_6",
+  "assessable": false,
+  "reason": "The concept \"Evaluate reports based on data\" asks the learner to judge whether a claim in a report is supported by the data, which involves explaining and justifying a judgement rather than producing a single numeric answer. It cannot be checked with a short question that has one correct number. Numeric sub-skills (such as computing a mean or a sample proportion) are covered by the prerequisites, so no templates are provided.",
+  "questions": []
+}

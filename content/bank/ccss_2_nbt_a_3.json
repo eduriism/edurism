@@ -1,0 +1,289 @@
+{
+  "concept": "ccss_2_nbt_a_3",
+  "assessable": true,
+  "stats": {
+    "candidates": 10,
+    "rejected_by_code": 0,
+    "accepted_by_check": 7
+  },
+  "questions": [
+    {
+      "id": "ccss_2_nbt_a_3__g1",
+      "concept": "ccss_2_nbt_a_3",
+      "text": {
+        "en": "A box holds 2 hundred, 5 tens and 6 ones. How many items are in the box?",
+        "de": "Eine Kiste enthält 2 Hunderter, 5 Zehner und 6 Einer. Wie viele Gegenstände sind in der Kiste?",
+        "tr": "Bir kutuda 2 yüz, 5 on ve 6 birlik vardır. Kutuda kaç tane öğe vardır?",
+        "es": "Una caja tiene 2 centenas, 5 decenas y 6 unidades. ¿Cuántos objetos hay en la caja?"
+      },
+      "answer": "256",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "items",
+          "text": {
+            "en": "items",
+            "de": "Gegenstände",
+            "tr": "öğe",
+            "es": "objetos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_nbt_a_3__g2",
+      "concept": "ccss_2_nbt_a_3",
+      "text": {
+        "en": "What is the number in expanded form $100a + 10b + c$ when $a = 8$, $b = 8$ and $c = 1$? Write the number.",
+        "de": "Welche Zahl in der Stellenwertschreibweise $100a + 10b + c$ ergibt sich, wenn $a = 8$, $b = 8$ und $c = 1$ ist? Schreibe die Zahl auf.",
+        "tr": "$a = 8$, $b = 8$ ve $c = 1$ olduğunda, $100a + 10b + c$ açık yazılışındaki sayı nedir? Sayıyı yazın.",
+        "es": "¿Cuál es el número en forma desarrollada $100a + 10b + c$ cuando $a = 8$, $b = 8$ y $c = 1$? Escribe el número."
+      },
+      "answer": "881",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "expanded_form",
+          "text": {
+            "en": "expanded form",
+            "de": "Stellenwertschreibweise",
+            "tr": "açık yazılış",
+            "es": "forma desarrollada"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_nbt_a_3__g3",
+      "concept": "ccss_2_nbt_a_3",
+      "text": {
+        "en": "What is the number in expanded form $100a + 10b + c$ when $a = 4$, $b = 1$ and $c = 7$? Write the number.",
+        "de": "Welche Zahl in der Stellenwertschreibweise $100a + 10b + c$ ergibt sich, wenn $a = 4$, $b = 1$ und $c = 7$ ist? Schreibe die Zahl auf.",
+        "tr": "$a = 4$, $b = 1$ ve $c = 7$ olduğunda, $100a + 10b + c$ açık yazılışındaki sayı nedir? Sayıyı yazın.",
+        "es": "¿Cuál es el número en forma desarrollada $100a + 10b + c$ cuando $a = 4$, $b = 1$ y $c = 7$? Escribe el número."
+      },
+      "answer": "417",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "expanded_form",
+          "text": {
+            "en": "expanded form",
+            "de": "Stellenwertschreibweise",
+            "tr": "açık yazılış",
+            "es": "forma desarrollada"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_nbt_a_3__g4",
+      "concept": "ccss_2_nbt_a_3",
+      "text": {
+        "en": "Write the number that has 5 hundreds, 9 tens and 8 ones.",
+        "de": "Schreibe die Zahl auf, die 5 Hunderter, 9 Zehner und 8 Einer hat.",
+        "tr": "5 yüzlük, 9 onluk ve 8 birlikten oluşan sayıyı yazın.",
+        "es": "Escribe el número que tiene 5 centenas, 9 decenas y 8 unidades."
+      },
+      "answer": "598",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "hundreds",
+          "text": {
+            "en": "hundreds",
+            "de": "Hunderter",
+            "tr": "yüzlük",
+            "es": "centenas"
+          }
+        },
+        {
+          "id": "tens",
+          "text": {
+            "en": "tens",
+            "de": "Zehner",
+            "tr": "onluk",
+            "es": "decenas"
+          }
+        },
+        {
+          "id": "ones",
+          "text": {
+            "en": "ones",
+            "de": "Einer",
+            "tr": "birlik",
+            "es": "unidades"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_nbt_a_3__g5",
+      "concept": "ccss_2_nbt_a_3",
+      "text": {
+        "en": "What is the number in expanded form $100a + 10b + c$ when $a = 6$, $b = 3$ and $c = 0$? Write the number.",
+        "de": "Welche Zahl in der Stellenwertschreibweise $100a + 10b + c$ ergibt sich, wenn $a = 6$, $b = 3$ und $c = 0$ ist? Schreibe die Zahl auf.",
+        "tr": "$a = 6$, $b = 3$ ve $c = 0$ olduğunda, $100a + 10b + c$ açık yazılışındaki sayı nedir? Sayıyı yazın.",
+        "es": "¿Cuál es el número en forma desarrollada $100a + 10b + c$ cuando $a = 6$, $b = 3$ y $c = 0$? Escribe el número."
+      },
+      "answer": "630",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "expanded_form",
+          "text": {
+            "en": "expanded form",
+            "de": "Stellenwertschreibweise",
+            "tr": "açık yazılış",
+            "es": "forma desarrollada"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_nbt_a_3__g6",
+      "concept": "ccss_2_nbt_a_3",
+      "text": {
+        "en": "Write the number that has 7 hundreds, 0 tens and 2 ones.",
+        "de": "Schreibe die Zahl auf, die 7 Hunderter, 0 Zehner und 2 Einer hat.",
+        "tr": "7 yüzlük, 0 onluk ve 2 birlikten oluşan sayıyı yazın.",
+        "es": "Escribe el número que tiene 7 centenas, 0 decenas y 2 unidades."
+      },
+      "answer": "702",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "hundreds",
+          "text": {
+            "en": "hundreds",
+            "de": "Hunderter",
+            "tr": "yüzlük",
+            "es": "centenas"
+          }
+        },
+        {
+          "id": "tens",
+          "text": {
+            "en": "tens",
+            "de": "Zehner",
+            "tr": "onluk",
+            "es": "decenas"
+          }
+        },
+        {
+          "id": "ones",
+          "text": {
+            "en": "ones",
+            "de": "Einer",
+            "tr": "birlik",
+            "es": "unidades"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_nbt_a_3__g7",
+      "concept": "ccss_2_nbt_a_3",
+      "text": {
+        "en": "Write the number that has 3 hundreds, 4 tens and 5 ones.",
+        "de": "Schreibe die Zahl auf, die 3 Hunderter, 4 Zehner und 5 Einer hat.",
+        "tr": "3 yüzlük, 4 onluk ve 5 birlikten oluşan sayıyı yazın.",
+        "es": "Escribe el número que tiene 3 centenas, 4 decenas y 5 unidades."
+      },
+      "answer": "345",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "hundreds",
+          "text": {
+            "en": "hundreds",
+            "de": "Hunderter",
+            "tr": "yüzlük",
+            "es": "centenas"
+          }
+        },
+        {
+          "id": "tens",
+          "text": {
+            "en": "tens",
+            "de": "Zehner",
+            "tr": "onluk",
+            "es": "decenas"
+          }
+        },
+        {
+          "id": "ones",
+          "text": {
+            "en": "ones",
+            "de": "Einer",
+            "tr": "birlik",
+            "es": "unidades"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

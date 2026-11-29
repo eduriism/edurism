@@ -1,0 +1,237 @@
+{
+  "concept": "ccss_5_nf_b_4",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_5_nf_b_4__g1",
+      "concept": "ccss_5_nf_b_4",
+      "text": {
+        "en": "A rectangle is 3/4 metres long and 2/3 metres wide. What is its area in square metres?",
+        "de": "Ein Rechteck ist 3/4 Meter lang und 2/3 Meter breit. Wie groß ist sein Flächeninhalt in Quadratmetern?",
+        "tr": "Bir dikdörtgenin uzunluğu 3/4 metre, genişliği 2/3 metredir. Alanı kaç metrekaredir?",
+        "es": "Un rectángulo mide 3/4 metros de largo y 2/3 metros de ancho. ¿Cuál es su área en metros cuadrados?"
+      },
+      "answer": "0.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "area",
+          "text": {
+            "en": "area",
+            "de": "Flächeninhalt",
+            "tr": "alan",
+            "es": "área"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nf_b_4__g2",
+      "concept": "ccss_5_nf_b_4",
+      "text": {
+        "en": "A recipe uses 2/3 of a cup of milk. You make 5 batches. What is the total amount of milk in cups? Give the answer as a fraction.",
+        "de": "Ein Rezept verwendet 2/3 Tasse Milch. Du machst 5 Ansätze. Wie viel Milch brauchst du insgesamt in Tassen? Gib die Antwort als Bruch an.",
+        "tr": "Bir tarif 2/3 bardak süt kullanır. 5 parti yaparsın. Toplam süt miktarı kaç bardaktır? Cevabı kesir olarak yaz.",
+        "es": "Una receta usa 2/3 de taza de leche. Haces 5 tandas. ¿Cuál es la cantidad total de leche en tazas? Da la respuesta como fracción."
+      },
+      "answer": "10/3",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "batch",
+          "text": {
+            "en": "batches",
+            "de": "Ansätze",
+            "tr": "parti",
+            "es": "tandas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nf_b_4__g3",
+      "concept": "ccss_5_nf_b_4",
+      "text": {
+        "en": "A recipe uses 1/4 of a cup of milk. You make 6 batches. What is the total amount of milk in cups?",
+        "de": "Ein Rezept verwendet 1/4 Tasse Milch. Du machst 6 Ansätze. Wie viel Milch brauchst du insgesamt in Tassen?",
+        "tr": "Bir tarif 1/4 bardak süt kullanır. 6 parti yaparsın. Toplam süt miktarı kaç bardaktır?",
+        "es": "Una receta usa 1/4 de taza de leche. Haces 6 tandas. ¿Cuál es la cantidad total de leche en tazas?"
+      },
+      "answer": "1.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "batch",
+          "text": {
+            "en": "batches",
+            "de": "Ansätze",
+            "tr": "parti",
+            "es": "tandas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nf_b_4__g4",
+      "concept": "ccss_5_nf_b_4",
+      "text": {
+        "en": "Lena walks 3/4 of a kilometre each day. How far does she walk in 2 days?",
+        "de": "Lena geht jeden Tag 3/4 Kilometer. Wie weit geht sie in 2 Tagen?",
+        "tr": "Lena her gün 3/4 kilometre yürür. 2 günde ne kadar yol yürür?",
+        "es": "Lena camina 3/4 de kilómetro cada día. ¿Cuánto camina en 2 días?"
+      },
+      "answer": "1.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "kilometre",
+          "text": {
+            "en": "kilometre",
+            "de": "Kilometer",
+            "tr": "kilometre",
+            "es": "kilómetro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nf_b_4__g5",
+      "concept": "ccss_5_nf_b_4",
+      "text": {
+        "en": "What is $\\frac{2}{7} \\times 5$? Give the answer as a fraction.",
+        "de": "Was ist $\\frac{2}{7} \\times 5$? Gib die Antwort als Bruch an.",
+        "tr": "$\\frac{2}{7} \\times 5$ kaçtır? Cevabı kesir olarak yaz.",
+        "es": "¿Cuánto es $\\frac{2}{7} \\times 5$? Da la respuesta como fracción."
+      },
+      "answer": "10/7",
+      "answer_type": "fraction",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nf_b_4__g6",
+      "concept": "ccss_5_nf_b_4",
+      "text": {
+        "en": "Find $\\frac{2}{3} \\times \\frac{3}{5}$.",
+        "de": "Berechne $\\frac{2}{3} \\times \\frac{3}{5}$.",
+        "tr": "$\\frac{2}{3} \\times \\frac{3}{5}$ işleminin sonucunu bul.",
+        "es": "Calcula $\\frac{2}{3} \\times \\frac{3}{5}$."
+      },
+      "answer": "0.4",
+      "answer_type": "decimal",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nf_b_4__g7",
+      "concept": "ccss_5_nf_b_4",
+      "text": {
+        "en": "Lena walks 2/5 of a kilometre each day. How far does she walk in 3 days?",
+        "de": "Lena geht jeden Tag 2/5 Kilometer. Wie weit geht sie in 3 Tagen?",
+        "tr": "Lena her gün 2/5 kilometre yürür. 3 günde ne kadar yol yürür?",
+        "es": "Lena camina 2/5 de kilómetro cada día. ¿Cuánto camina en 3 días?"
+      },
+      "answer": "1.2",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "kilometre",
+          "text": {
+            "en": "kilometre",
+            "de": "Kilometer",
+            "tr": "kilometre",
+            "es": "kilómetro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nf_b_4__g8",
+      "concept": "ccss_5_nf_b_4",
+      "text": {
+        "en": "What is $\\frac{3}{4} \\times 8$?",
+        "de": "Was ist $\\frac{3}{4} \\times 8$?",
+        "tr": "$\\frac{3}{4} \\times 8$ kaçtır?",
+        "es": "¿Cuánto es $\\frac{3}{4} \\times 8$?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

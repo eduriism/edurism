@@ -1,0 +1,420 @@
+{
+  "concept": "ccss_7_sp_c_7",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 9
+  },
+  "questions": [
+    {
+      "id": "ccss_7_sp_c_7_1",
+      "concept": "ccss_7_sp_c_7",
+      "answer": "1/4",
+      "answer_type": "fraction",
+      "text": {
+        "de": "Wie groß ist die Wahrscheinlichkeit, zufällig einen Monat des Jahres auszuwählen, dessen Name mit dem Buchstaben „J“ beginnt? Wenn du nicht weiterkommst, kannst du den Ergebnisraum aufschreiben.",
+        "en": "What is the probability of selecting a random month of the year and getting a month that starts with the letter “J?” If you get stuck, consider listing the sample space.",
+        "tr": "Yılın rastgele bir ayını seçtiğimizde, adı “J” harfiyle başlayan bir ay gelme olasılığı nedir? Takılırsan, örnek uzayı yazmayı düşün.",
+        "es": "¿Cuál es la probabilidad de elegir al azar un mes del año y que sea un mes que empieza con la letra “J”? Si te atascas, piensa en escribir el espacio muestral."
+      },
+      "key_terms": [
+        {
+          "id": "probability",
+          "text": {
+            "de": "Wahrscheinlichkeit",
+            "en": "probability",
+            "tr": "olasılık",
+            "es": "probabilidad"
+          }
+        },
+        {
+          "id": "sample_space",
+          "text": {
+            "de": "Ergebnisraum",
+            "en": "sample space",
+            "tr": "örnek uzay",
+            "es": "espacio muestral"
+          }
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "im_6_8",
+      "source_ref": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 8, Lesson 3, Practice Problem 3",
+        "url": "https://im.kendallhunt.com/MS/students/2/8/3/practice.html"
+      },
+      "origin": "imported",
+      "review": "human"
+    },
+    {
+      "id": "ccss_7_sp_c_7_2",
+      "concept": "ccss_7_sp_c_7",
+      "answer": "1/428",
+      "answer_type": "fraction",
+      "text": {
+        "de": "Ein Lehrbuch hat 428 Seiten, die der Reihe nach ab 1 nummeriert sind. Du schlägst eine zufällige Seite im Buch auf, wobei jede Seite gleich wahrscheinlich ist. Wie groß ist die Wahrscheinlichkeit, dass du auf Seite 45 landest?",
+        "en": "A textbook has 428 pages numbered in order starting with 1. You flip to a random page in the book in a way that it is equally likely to stop at any of the pages. What is the probability that you turn to page 45?",
+        "tr": "Bir ders kitabında 1'den başlayarak sırayla numaralandırılmış 428 sayfa vardır. Kitabın içinde, her sayfada durma olasılığı eşit olacak şekilde rastgele bir sayfaya çeviriyorsun. 45. sayfaya gelme olasılığı nedir?",
+        "es": "Un libro de texto tiene 428 páginas numeradas en orden, empezando por 1. Abres el libro en una página al azar, de forma que es igual de probable que se detenga en cualquiera de las páginas. ¿Cuál es la probabilidad de que abras la página 45?"
+      },
+      "key_terms": [
+        {
+          "id": "probability",
+          "text": {
+            "de": "Wahrscheinlichkeit",
+            "en": "probability",
+            "tr": "olasılık",
+            "es": "probabilidad"
+          }
+        },
+        {
+          "id": "random",
+          "text": {
+            "de": "zufällig",
+            "en": "random",
+            "tr": "rastgele",
+            "es": "al azar"
+          }
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "im_6_8",
+      "source_ref": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 8, Lesson 5, Practice Problem 4, part 2 (From Unit 8, Lesson 3)",
+        "url": "https://im.kendallhunt.com/MS/students/2/8/5/practice.html"
+      },
+      "origin": "imported",
+      "review": "human"
+    },
+    {
+      "id": "ccss_7_sp_c_7_3",
+      "concept": "ccss_7_sp_c_7",
+      "answer": "26",
+      "answer_type": "integer",
+      "text": {
+        "de": "Ein Computer wählt zufällig einen Buchstaben des Alphabets aus. Wie viele verschiedene Ergebnisse gibt es im Ergebnisraum?",
+        "en": "A computer randomly selects a letter from the alphabet. How many different outcomes are in the sample space?",
+        "tr": "Bir bilgisayar alfabeden rastgele bir harf seçer. Örnek uzayda kaç farklı sonuç vardır?",
+        "es": "Una computadora elige al azar una letra del alfabeto. ¿Cuántos resultados diferentes hay en el espacio muestral?"
+      },
+      "key_terms": [
+        {
+          "id": "outcomes",
+          "text": {
+            "de": "Ergebnisse",
+            "en": "outcomes",
+            "tr": "sonuç",
+            "es": "resultados"
+          }
+        },
+        {
+          "id": "sample_space",
+          "text": {
+            "de": "Ergebnisraum",
+            "en": "sample space",
+            "tr": "örnek uzay",
+            "es": "espacio muestral"
+          }
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "im_6_8",
+      "source_ref": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 8, Lesson 3, Practice Problem 2, part 1",
+        "url": "https://im.kendallhunt.com/MS/students/2/8/3/practice.html"
+      },
+      "origin": "imported",
+      "review": "human"
+    },
+    {
+      "id": "ccss_7_sp_c_7__g1",
+      "concept": "ccss_7_sp_c_7",
+      "text": {
+        "en": "A fair coin is tossed 120 times. How many heads are expected in the long run according to the model?",
+        "de": "Eine faire Münze wird 120-mal geworfen. Wie viele Mal Kopf werden laut dem Modell auf lange Sicht erwartet?",
+        "tr": "Adil bir madeni para 120 kez atılıyor. Modele göre uzun vadede kaç tura gelmesi beklenir?",
+        "es": "Se lanza una moneda justa 120 veces. ¿Cuántas caras se esperan a largo plazo según el modelo?"
+      },
+      "answer": "60",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "expected",
+          "text": {
+            "en": "expected",
+            "de": "erwartet",
+            "tr": "beklenir",
+            "es": "esperan"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_sp_c_7__g2",
+      "concept": "ccss_7_sp_c_7",
+      "text": {
+        "en": "A spinner has 8 equal sections and 2 of them are green. Using the model, what is the expected number of green results in 200 spins?",
+        "de": "Ein Glücksrad hat 8 gleich große Felder, 2 davon sind grün. Wie viele grüne Ergebnisse werden bei 200 Drehungen laut dem Modell erwartet?",
+        "tr": "Bir çark 8 eşit bölüme ayrılmıştır ve bunların 2 tanesi yeşildir. Modeli kullanarak 200 çevirmede beklenen yeşil sonuç sayısı kaçtır?",
+        "es": "Una ruleta tiene 8 sectores iguales y 2 de ellos son verdes. Según el modelo, ¿cuál es el número esperado de resultados verdes en 200 giros?"
+      },
+      "answer": "50",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "section",
+          "text": {
+            "en": "sections",
+            "de": "Felder",
+            "tr": "bölüme",
+            "es": "sectores"
+          }
+        },
+        {
+          "id": "spin",
+          "text": {
+            "en": "spins",
+            "de": "Drehungen",
+            "tr": "çevirmede",
+            "es": "giros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_sp_c_7__g3",
+      "concept": "ccss_7_sp_c_7",
+      "text": {
+        "en": "A fair coin is tossed 40 times. How many heads are expected in the long run according to the model?",
+        "de": "Eine faire Münze wird 40-mal geworfen. Wie viele Mal Kopf werden laut dem Modell auf lange Sicht erwartet?",
+        "tr": "Adil bir madeni para 40 kez atılıyor. Modele göre uzun vadede kaç tura gelmesi beklenir?",
+        "es": "Se lanza una moneda justa 40 veces. ¿Cuántas caras se esperan a largo plazo según el modelo?"
+      },
+      "answer": "20",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "expected",
+          "text": {
+            "en": "expected",
+            "de": "erwartet",
+            "tr": "beklenir",
+            "es": "esperan"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_sp_c_7__g4",
+      "concept": "ccss_7_sp_c_7",
+      "text": {
+        "en": "A model predicts $\\frac{3}{10}$ of 200 customers buy a drink. The shop records 48 buyers. What is the model's expected number of buyers minus the observed number of buyers?",
+        "de": "Ein Modell sagt voraus, dass $\\frac{3}{10}$ von 200 Kunden ein Getränk kaufen. Der Laden zählt 48 Käufer. Wie groß ist die erwartete Anzahl der Käufer laut dem Modell minus die beobachtete Anzahl der Käufer?",
+        "tr": "Bir model, 200 müşterinin $\\frac{3}{10}$ kadarının içecek satın alacağını öngörüyor. Dükkân 48 alıcı kaydediyor. Modelin beklenen alıcı sayısından gözlenen alıcı sayısı çıkarılırsa sonuç kaç olur?",
+        "es": "Un modelo predice que $\\frac{3}{10}$ de 200 clientes compran una bebida. La tienda registra 48 compradores. ¿Cuál es el número esperado de compradores según el modelo menos el número observado de compradores?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "customers",
+          "text": {
+            "en": "customers",
+            "de": "Kunden",
+            "tr": "müşterinin",
+            "es": "clientes"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_sp_c_7__g5",
+      "concept": "ccss_7_sp_c_7",
+      "text": {
+        "en": "A fair coin is tossed 250 times. How many heads are expected in the long run according to the model?",
+        "de": "Eine faire Münze wird 250-mal geworfen. Wie viele Mal Kopf werden laut dem Modell auf lange Sicht erwartet?",
+        "tr": "Adil bir madeni para 250 kez atılıyor. Modele göre uzun vadede kaç tura gelmesi beklenir?",
+        "es": "Se lanza una moneda justa 250 veces. ¿Cuántas caras se esperan a largo plazo según el modelo?"
+      },
+      "answer": "125",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "expected",
+          "text": {
+            "en": "expected",
+            "de": "erwartet",
+            "tr": "beklenir",
+            "es": "esperan"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_sp_c_7__g6",
+      "concept": "ccss_7_sp_c_7",
+      "text": {
+        "en": "A model predicts $\\frac{3}{10}$ of 300 customers buy a drink. The shop records 85 buyers. What is the model's expected number of buyers minus the observed number of buyers?",
+        "de": "Ein Modell sagt voraus, dass $\\frac{3}{10}$ von 300 Kunden ein Getränk kaufen. Der Laden zählt 85 Käufer. Wie groß ist die erwartete Anzahl der Käufer laut dem Modell minus die beobachtete Anzahl der Käufer?",
+        "tr": "Bir model, 300 müşterinin $\\frac{3}{10}$ kadarının içecek satın alacağını öngörüyor. Dükkân 85 alıcı kaydediyor. Modelin beklenen alıcı sayısından gözlenen alıcı sayısı çıkarılırsa sonuç kaç olur?",
+        "es": "Un modelo predice que $\\frac{3}{10}$ de 300 clientes compran una bebida. La tienda registra 85 compradores. ¿Cuál es el número esperado de compradores según el modelo menos el número observado de compradores?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "customers",
+          "text": {
+            "en": "customers",
+            "de": "Kunden",
+            "tr": "müşterinin",
+            "es": "clientes"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_sp_c_7__g7",
+      "concept": "ccss_7_sp_c_7",
+      "text": {
+        "en": "A bag has 4 red and 7 blue marbles only. One marble is picked at random. What is the probability it is red? Give the answer as a fraction.",
+        "de": "Eine Tasche enthält nur 4 rote und 7 blaue Murmeln. Eine Murmel wird zufällig gezogen. Wie groß ist die Wahrscheinlichkeit, dass sie rot ist? Gib die Antwort als Bruch an.",
+        "tr": "Bir torbada yalnızca 4 kırmızı ve 7 mavi bilye vardır. Rastgele bir bilye çekiliyor. Bu bilyenin kırmızı olma olasılığı nedir? Cevabı kesir olarak veriniz.",
+        "es": "Una bolsa tiene solo 4 canicas rojas y 7 azules. Se saca una canica al azar. ¿Cuál es la probabilidad de que sea roja? Da la respuesta como fracción."
+      },
+      "answer": "4/11",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "marble",
+          "text": {
+            "en": "marbles",
+            "de": "Murmeln",
+            "tr": "bilye",
+            "es": "canicas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_sp_c_7__g8",
+      "concept": "ccss_7_sp_c_7",
+      "text": {
+        "en": "A spinner has 5 equal sections and 2 of them are green. Using the model, what is the expected number of green results in 300 spins?",
+        "de": "Ein Glücksrad hat 5 gleich große Felder, 2 davon sind grün. Wie viele grüne Ergebnisse werden bei 300 Drehungen laut dem Modell erwartet?",
+        "tr": "Bir çark 5 eşit bölüme ayrılmıştır ve bunların 2 tanesi yeşildir. Modeli kullanarak 300 çevirmede beklenen yeşil sonuç sayısı kaçtır?",
+        "es": "Una ruleta tiene 5 sectores iguales y 2 de ellos son verdes. Según el modelo, ¿cuál es el número esperado de resultados verdes en 300 giros?"
+      },
+      "answer": "120",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "section",
+          "text": {
+            "en": "sections",
+            "de": "Felder",
+            "tr": "bölüme",
+            "es": "sectores"
+          }
+        },
+        {
+          "id": "spin",
+          "text": {
+            "en": "spins",
+            "de": "Drehungen",
+            "tr": "çevirmede",
+            "es": "giros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

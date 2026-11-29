@@ -1,0 +1,6 @@
+{
+  "concept": "ccss_hss_id_c_8",
+  "assessable": false,
+  "reason": "Computing and interpreting a correlation coefficient normally requires a data set and technology (or a long calculation) and the interpretation part is a verbal explanation, so it cannot be checked with a short text question that has one numeric answer. Templates below were written for a narrower, numeric sub-skill only if the caller wants them; however, the concept as stated is not assessable in this format.",
+  "questions": []
+}

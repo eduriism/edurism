@@ -1,0 +1,375 @@
+{
+  "concept": "ccss_hsg_c_b_5",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_hsg_c_b_5__g1",
+      "concept": "ccss_hsg_c_b_5",
+      "text": {
+        "en": "A circle of radius 5 cm has an arc with length 10 cm. Find the central angle of the arc in radians.",
+        "de": "Ein Kreis mit dem Radius 5 cm hat einen Bogen mit der Länge 10 cm. Berechne den Mittelpunktswinkel des Bogens im Bogenmaß.",
+        "tr": "5 cm yarıçaplı bir çemberin 10 cm uzunluğunda bir yayı var. Yayın merkez açısını radyan cinsinden bulun.",
+        "es": "Un círculo de radio 5 cm tiene un arco con longitud 10 cm. Halla el ángulo central del arco en radianes."
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "arc",
+          "text": {
+            "en": "arc",
+            "de": "Bogen",
+            "tr": "yay",
+            "es": "arco"
+          }
+        },
+        {
+          "id": "radians",
+          "text": {
+            "en": "radians",
+            "de": "Bogenmaß",
+            "tr": "radyan",
+            "es": "radianes"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_c_b_5__g2",
+      "concept": "ccss_hsg_c_b_5",
+      "text": {
+        "en": "A circle has radius 6 units. A sector has central angle 1/3 radians. Find the area of the sector.",
+        "de": "Ein Kreis hat den Radius 6 Einheiten. Ein Sektor hat den Mittelpunktswinkel 1/3 im Bogenmaß. Berechne den Flächeninhalt des Sektors.",
+        "tr": "Yarıçapı 6 birim olan bir çember var. Bir daire diliminin merkez açısı 1/3 radyandır. Bu daire diliminin alanını bulun.",
+        "es": "Un círculo tiene radio 6 unidades. Un sector tiene ángulo central 1/3 radianes. Halla el área del sector."
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sector",
+          "text": {
+            "en": "sector",
+            "de": "Sektor",
+            "tr": "daire dilimi",
+            "es": "sector"
+          }
+        },
+        {
+          "id": "central_angle",
+          "text": {
+            "en": "central angle",
+            "de": "Mittelpunktswinkel",
+            "tr": "merkez açısı",
+            "es": "ángulo central"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_c_b_5__g3",
+      "concept": "ccss_hsg_c_b_5",
+      "text": {
+        "en": "A circle has radius 10 cm. A central angle of 3/2 radians cuts off an arc. What is the arc length in centimetres?",
+        "de": "Ein Kreis hat den Radius 10 cm. Ein Mittelpunktswinkel von 3/2 Radiant schneidet einen Bogen aus. Wie lang ist der Bogen in Zentimetern?",
+        "tr": "Yarıçapı 10 cm olan bir çember var. 3/2 radyanlık bir merkez açısı bir yay keser. Yay uzunluğu santimetre cinsinden kaç olur?",
+        "es": "Un círculo tiene radio 10 cm. Un ángulo central de 3/2 radianes corta un arco. ¿Cuál es la longitud del arco en centímetros?"
+      },
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "radius",
+          "text": {
+            "en": "radius",
+            "de": "Radius",
+            "tr": "yarıçap",
+            "es": "radio"
+          }
+        },
+        {
+          "id": "central_angle",
+          "text": {
+            "en": "central angle",
+            "de": "Mittelpunktswinkel",
+            "tr": "merkez açısı",
+            "es": "ángulo central"
+          }
+        },
+        {
+          "id": "arc_length",
+          "text": {
+            "en": "arc length",
+            "de": "Bogen",
+            "tr": "yay uzunluğu",
+            "es": "longitud del arco"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_c_b_5__g4",
+      "concept": "ccss_hsg_c_b_5",
+      "text": {
+        "en": "A circle has radius 6 m. An angle of 1/2 radians at the centre makes a sector. What is the area of the sector in square metres?",
+        "de": "Ein Kreis hat den Radius 6 m. Ein Winkel von 1/2 im Bogenmaß am Mittelpunkt bildet einen Sektor. Wie groß ist der Flächeninhalt des Sektors in Quadratmetern?",
+        "tr": "Yarıçapı 6 m olan bir çember var. Merkezde 1/2 radyanlık bir açı bir daire dilimi oluşturur. Daire diliminin alanı metrekare cinsinden kaç olur?",
+        "es": "Un círculo tiene radio 6 m. Un ángulo de 1/2 radianes en el centro forma un sector. ¿Cuál es el área del sector en metros cuadrados?"
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sector",
+          "text": {
+            "en": "sector",
+            "de": "Sektor",
+            "tr": "daire dilimi",
+            "es": "sector"
+          }
+        },
+        {
+          "id": "radius",
+          "text": {
+            "en": "radius",
+            "de": "Radius",
+            "tr": "yarıçap",
+            "es": "radio"
+          }
+        },
+        {
+          "id": "centre",
+          "text": {
+            "en": "centre",
+            "de": "Mittelpunkt",
+            "tr": "merkez",
+            "es": "centro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_c_b_5__g5",
+      "concept": "ccss_hsg_c_b_5",
+      "text": {
+        "en": "A wheel of radius 8 cm turns through an angle of 5/4 radians. How far does a point on its rim travel, in centimetres?",
+        "de": "Ein Rad mit dem Radius 8 cm dreht sich um einen Winkel von 5/4 im Bogenmaß. Wie weit wandert ein Punkt auf seiner Felge in Zentimetern?",
+        "tr": "Yarıçapı 8 cm olan bir tekerlek 5/4 radyanlık bir açı kadar döner. Tekerleğin çevresindeki bir nokta kaç santimetre yol alır?",
+        "es": "Una rueda de radio 8 cm gira un ángulo de 5/4 radianes. ¿Qué distancia recorre un punto de su borde, en centímetros?"
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rim",
+          "text": {
+            "en": "rim",
+            "de": "Felge",
+            "tr": "çevre",
+            "es": "borde"
+          }
+        },
+        {
+          "id": "radians",
+          "text": {
+            "en": "radians",
+            "de": "Bogenmaß",
+            "tr": "radyan",
+            "es": "radianes"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_c_b_5__g6",
+      "concept": "ccss_hsg_c_b_5",
+      "text": {
+        "en": "A wheel of radius 3 cm turns through an angle of 4 radians. How far does a point on its rim travel, in centimetres?",
+        "de": "Ein Rad mit dem Radius 3 cm dreht sich um einen Winkel von 4 im Bogenmaß. Wie weit wandert ein Punkt auf seiner Felge in Zentimetern?",
+        "tr": "Yarıçapı 3 cm olan bir tekerlek 4 radyanlık bir açı kadar döner. Tekerleğin çevresindeki bir nokta kaç santimetre yol alır?",
+        "es": "Una rueda de radio 3 cm gira un ángulo de 4 radianes. ¿Qué distancia recorre un punto de su borde, en centímetros?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rim",
+          "text": {
+            "en": "rim",
+            "de": "Felge",
+            "tr": "çevre",
+            "es": "borde"
+          }
+        },
+        {
+          "id": "radians",
+          "text": {
+            "en": "radians",
+            "de": "Bogenmaß",
+            "tr": "radyan",
+            "es": "radianes"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_c_b_5__g7",
+      "concept": "ccss_hsg_c_b_5",
+      "text": {
+        "en": "A circle has radius 6 cm. A central angle of 2 radians cuts off an arc. What is the arc length in centimetres?",
+        "de": "Ein Kreis hat den Radius 6 cm. Ein Zentriwinkel von 2 Radiant schneidet einen Bogen ab. Wie lang ist der Bogen in Zentimetern?",
+        "tr": "Yarıçapı 6 cm olan bir çember var. 2 radyanlık bir merkez açısı bir yay keser. Yay uzunluğu santimetre cinsinden kaç olur?",
+        "es": "Un círculo tiene radio 6 cm. Un ángulo central de 2 radianes corta un arco. ¿Cuál es la longitud del arco en centímetros?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "radius",
+          "text": {
+            "en": "radius",
+            "de": "Radius",
+            "tr": "yarıçap",
+            "es": "radio"
+          }
+        },
+        {
+          "id": "central_angle",
+          "text": {
+            "en": "central angle",
+            "de": "Zentriwinkel",
+            "tr": "merkez açısı",
+            "es": "ángulo central"
+          }
+        },
+        {
+          "id": "arc_length",
+          "text": {
+            "en": "arc length",
+            "de": "Bogen",
+            "tr": "yay uzunluğu",
+            "es": "longitud del arco"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_c_b_5__g8",
+      "concept": "ccss_hsg_c_b_5",
+      "text": {
+        "en": "A circle has radius 4 m. An angle of 3 radians at the centre makes a sector. What is the area of the sector in square metres?",
+        "de": "Ein Kreis hat den Radius 4 m. Ein Winkel von 3 im Bogenmaß am Mittelpunkt bildet einen Sektor. Wie groß ist der Flächeninhalt des Sektors in Quadratmetern?",
+        "tr": "Yarıçapı 4 m olan bir çember var. Merkezde 3 radyanlık bir açı bir daire dilimi oluşturur. Daire diliminin alanı metrekare cinsinden kaç olur?",
+        "es": "Un círculo tiene radio 4 m. Un ángulo de 3 radianes en el centro forma un sector. ¿Cuál es el área del sector en metros cuadrados?"
+      },
+      "answer": "24",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sector",
+          "text": {
+            "en": "sector",
+            "de": "Sektor",
+            "tr": "daire dilimi",
+            "es": "sector"
+          }
+        },
+        {
+          "id": "radius",
+          "text": {
+            "en": "radius",
+            "de": "Radius",
+            "tr": "yarıçap",
+            "es": "radio"
+          }
+        },
+        {
+          "id": "centre",
+          "text": {
+            "en": "centre",
+            "de": "Mittelpunkt",
+            "tr": "merkez",
+            "es": "centro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

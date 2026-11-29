@@ -1,0 +1,267 @@
+{
+  "concept": "ccss_4_md_a_2",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 9
+  },
+  "questions": [
+    {
+      "id": "ccss_4_md_a_2__g1",
+      "concept": "ccss_4_md_a_2",
+      "text": {
+        "en": "A runner takes 1/2 hours to finish a race. Another runner takes 3/4 hours. How many minutes longer does the slower runner take?",
+        "de": "Ein Läufer braucht 1/2 Stunden, um ein Rennen zu beenden. Ein anderer Läufer braucht 3/4 Stunden. Wie viele Minuten länger braucht der langsamere Läufer?",
+        "tr": "Bir koşucu bir yarışı bitirmek için 1/2 saat alır. Başka bir koşucu 3/4 saat alır. Yavaş koşucu kaç dakika daha uzun süre alır?",
+        "es": "Un corredor tarda 1/2 horas en terminar una carrera. Otro corredor tarda 3/4 horas. ¿Cuántos minutos más tarda el corredor más lento?"
+      },
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "runner",
+          "text": {
+            "en": "runner",
+            "de": "Läufer",
+            "tr": "koşucu",
+            "es": "corredor"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_md_a_2__g2",
+      "concept": "ccss_4_md_a_2",
+      "text": {
+        "en": "A rope is 8 m long. Lia cuts off 3.6 m. How many metres of rope are left?",
+        "de": "Ein Seil ist 8 m lang. Lia schneidet 3,6 m ab. Wie viele Meter Seil sind übrig?",
+        "tr": "Bir ipin uzunluğu 8 m'dir. Lia 3,6 m kesiyor. Ipten kaç metre kalır?",
+        "es": "Una cuerda mide 8 m de largo. Lía corta 3,6 m. ¿Cuántos metros de cuerda quedan?"
+      },
+      "answer": "4.4",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "rope",
+          "text": {
+            "en": "rope",
+            "de": "Seil",
+            "tr": "ip",
+            "es": "cuerda"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_md_a_2__g3",
+      "concept": "ccss_4_md_a_2",
+      "text": {
+        "en": "A rope is 5 m long. Lia cuts off 2.4 m. How many metres of rope are left?",
+        "de": "Ein Seil ist 5 m lang. Lia schneidet 2,4 m ab. Wie viele Meter Seil sind übrig?",
+        "tr": "Bir ipin uzunluğu 5 m'dir. Lia 2,4 m kesiyor. Ipten kaç metre kalır?",
+        "es": "Una cuerda mide 5 m de largo. Lía corta 2,4 m. ¿Cuántos metros de cuerda quedan?"
+      },
+      "answer": "2.6",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "rope",
+          "text": {
+            "en": "rope",
+            "de": "Seil",
+            "tr": "ip",
+            "es": "cuerda"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_md_a_2__g4",
+      "concept": "ccss_4_md_a_2",
+      "text": {
+        "en": "A pencil costs 0.35 euros and a notebook costs 3.10 euros. What is the total cost in euros of 2 pencils and one notebook?",
+        "de": "Ein Bleistift kostet 0,35 Euro und ein Notizbuch kostet 3,10 Euro. Was kosten 2 Bleistifte und ein Notizbuch insgesamt in Euro?",
+        "tr": "Bir kurşun kalem 0,35 euro, bir defter ise 3,10 euro tutuyor. 2 kurşun kalem ve bir defterin toplam maliyeti kaç eurodur?",
+        "es": "Un lápiz cuesta 0,35 euros y una libreta cuesta 3,10 euros. ¿Cuál es el coste total en euros de 2 lápices y una libreta?"
+      },
+      "answer": "3.8",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "notebook",
+          "text": {
+            "en": "notebook",
+            "de": "Notizbuch",
+            "tr": "defter",
+            "es": "libreta"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_md_a_2__g5",
+      "concept": "ccss_4_md_a_2",
+      "text": {
+        "en": "A bag has a mass of 0.5 kg. Each apple in it has a mass of 0.12 kg. What is the total mass of 4 apples in the bag, in kilograms?",
+        "de": "Eine Tasche hat eine Masse von 0,5 kg. Jeder Apfel darin hat eine Masse von 0,12 kg. Wie groß ist die Gesamtmasse der 4 Äpfel in der Tasche in Kilogramm?",
+        "tr": "Bir çantanın kütlesi 0,5 kg'dır. Çantadaki her elmanın kütlesi 0,12 kg'dır. Çantadaki 4 elmanın toplam kütlesi kilogram cinsinden kaçtır?",
+        "es": "Una bolsa tiene una masa de 0,5 kg. Cada manzana que hay en ella tiene una masa de 0,12 kg. ¿Cuál es la masa total de 4 manzanas de la bolsa, en kilogramos?"
+      },
+      "answer": "0.48",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "mass",
+          "text": {
+            "en": "mass",
+            "de": "Masse",
+            "tr": "kütle",
+            "es": "masa"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_md_a_2__g6",
+      "concept": "ccss_4_md_a_2",
+      "text": {
+        "en": "A runner takes 1/4 hours to finish a race. Another runner takes 1/2 hours. How many minutes longer does the slower runner take?",
+        "de": "Ein Läufer braucht 1/4 Stunden, um ein Rennen zu beenden. Ein anderer Läufer braucht 1/2 Stunden. Wie viele Minuten länger braucht der langsamere Läufer?",
+        "tr": "Bir koşucu bir yarışı bitirmek için 1/4 saat alır. Başka bir koşucu 1/2 saat alır. Yavaş koşucu kaç dakika daha uzun süre alır?",
+        "es": "Un corredor tarda 1/4 horas en terminar una carrera. Otro corredor tarda 1/2 horas. ¿Cuántos minutos más tarda el corredor más lento?"
+      },
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "runner",
+          "text": {
+            "en": "runner",
+            "de": "Läufer",
+            "tr": "koşucu",
+            "es": "corredor"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_md_a_2__g7",
+      "concept": "ccss_4_md_a_2",
+      "text": {
+        "en": "A rope is 7 m long. Lia cuts off 1.75 m. How many metres of rope are left?",
+        "de": "Ein Seil ist 7 m lang. Lia schneidet 1,75 m ab. Wie viele Meter Seil sind übrig?",
+        "tr": "Bir ipin uzunluğu 7 m'dir. Lia 1,75 m kesiyor. Ipten kaç metre kalır?",
+        "es": "Una cuerda mide 7 m de largo. Lía corta 1,75 m. ¿Cuántos metros de cuerda quedan?"
+      },
+      "answer": "5.25",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "rope",
+          "text": {
+            "en": "rope",
+            "de": "Seil",
+            "tr": "ip",
+            "es": "cuerda"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_md_a_2__g8",
+      "concept": "ccss_4_md_a_2",
+      "text": {
+        "en": "A pencil costs 0.80 euros and a notebook costs 1.95 euros. What is the total cost in euros of 4 pencils and one notebook?",
+        "de": "Ein Bleistift kostet 0,80 Euro und ein Notizbuch kostet 1,95 Euro. Was kosten 4 Bleistifte und ein Notizbuch insgesamt in Euro?",
+        "tr": "Bir kurşun kalem 0,80 euro, bir defter ise 1,95 euro tutuyor. 4 kurşun kalem ve bir defterin toplam maliyeti kaç eurodur?",
+        "es": "Un lápiz cuesta 0,80 euros y una libreta cuesta 1,95 euros. ¿Cuál es el coste total en euros de 4 lápices y una libreta?"
+      },
+      "answer": "5.15",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "notebook",
+          "text": {
+            "en": "notebook",
+            "de": "Notizbuch",
+            "tr": "defter",
+            "es": "libreta"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

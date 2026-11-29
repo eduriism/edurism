@@ -1,0 +1,189 @@
+{
+  "concept": "ccss_hss_id_a_2",
+  "assessable": true,
+  "stats": {
+    "candidates": 26,
+    "rejected_by_code": 3,
+    "accepted_by_check": 6
+  },
+  "questions": [
+    {
+      "id": "ccss_hss_id_a_2__g1",
+      "concept": "ccss_hss_id_a_2",
+      "text": {
+        "en": "A shop records the daily sales of two products. Product X sold 3, 5, 7, 9 items over four days, and Product Y sold 2, 4, 6, 8 items. What is the mean of Product X minus the mean of Product Y?",
+        "de": "Ein Laden erfasst die täglichen Verkäufe von zwei Produkten. Produkt X verkaufte an vier Tagen 3, 5, 7, 9 Artikel, und Produkt Y verkaufte 2, 4, 6, 8 Artikel. Was ist der Mittelwert von Produkt X minus den Mittelwert von Produkt Y?",
+        "tr": "Bir dükkan iki ürünün günlük satışlarını kaydediyor. X ürünü dört günde 3, 5, 7, 9 adet sattı, Y ürünü ise 2, 4, 6, 8 adet sattı. X ürününün ortalaması eksi Y ürününün ortalaması kaçtır?",
+        "es": "Una tienda registra las ventas diarias de dos productos. El producto X vendió 3, 5, 7, 9 artículos en cuatro días, y el producto Y vendió 2, 4, 6, 8 artículos. ¿Cuál es la media del producto X menos la media del producto Y?"
+      },
+      "answer": "1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "mean",
+          "text": {
+            "en": "mean",
+            "de": "Mittelwert",
+            "tr": "ortalaması",
+            "es": "media"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_id_a_2__g2",
+      "concept": "ccss_hss_id_a_2",
+      "text": {
+        "en": "Team P scores are 2, 6, 7, 11, 13. Team Q scores are 5, 6, 9, 14, 20. What is the median of Team P minus the median of Team Q?",
+        "de": "Die Punktzahlen von Team P sind 2, 6, 7, 11, 13. Die Punktzahlen von Team Q sind 5, 6, 9, 14, 20. Was ist der Median von Team P minus den Median von Team Q?",
+        "tr": "P takımının puanları 2, 6, 7, 11, 13. Q takımının puanları 5, 6, 9, 14, 20. P takımının medyanı eksi Q takımının medyanı kaçtır?",
+        "es": "Las puntuaciones del equipo P son 2, 6, 7, 11, 13. Las puntuaciones del equipo Q son 5, 6, 9, 14, 20. ¿Cuál es la mediana del equipo P menos la mediana del equipo Q?"
+      },
+      "answer": "-2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "median",
+          "text": {
+            "en": "median",
+            "de": "Median",
+            "tr": "medyanı",
+            "es": "mediana"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_id_a_2__g4",
+      "concept": "ccss_hss_id_a_2",
+      "text": {
+        "en": "Two machines fill bottles. Machine P fills 20, 22, 24, 26, 28 bottles per minute in five trials. Machine S fills 21, 25, 27, 29, 31 in five trials. What is the median of Machine S minus the median of Machine P?",
+        "de": "Zwei Maschinen füllen Flaschen ab. Maschine P füllt in fünf Durchgängen 20, 22, 24, 26, 28 Flaschen pro Minute. Maschine S füllt in fünf Durchgängen 21, 25, 27, 29, 31. Was ist der Median von Maschine S minus den Median von Maschine P?",
+        "tr": "İki makine şişe doldurur. P makinesi beş denemede dakikada 20, 22, 24, 26, 28 şişe doldurur. S makinesi beş denemede 21, 25, 27, 29, 31 şişe doldurur. S makinesinin medyanı eksi P makinesinin medyanı kaçtır?",
+        "es": "Dos máquinas llenan botellas. La máquina P llena 20, 22, 24, 26, 28 botellas por minuto en cinco pruebas. La máquina S llena 21, 25, 27, 29, 31 en cinco pruebas. ¿Cuál es la mediana de la máquina S menos la mediana de la máquina P?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "median",
+          "text": {
+            "en": "median",
+            "de": "Median",
+            "tr": "medyanı",
+            "es": "mediana"
+          }
+        },
+        {
+          "id": "trial",
+          "text": {
+            "en": "trial",
+            "de": "Durchgang",
+            "tr": "denemede",
+            "es": "pruebas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_id_a_2__g5",
+      "concept": "ccss_hss_id_a_2",
+      "text": {
+        "en": "A shop records the daily sales of two products. Product X sold 4, 6, 8, 10 items over four days, and Product Y sold 5, 7, 9, 11 items. What is the mean of Product X minus the mean of Product Y?",
+        "de": "Ein Laden erfasst die täglichen Verkäufe von zwei Produkten. Produkt X verkaufte an vier Tagen 4, 6, 8, 10 Artikel, und Produkt Y verkaufte 5, 7, 9, 11 Artikel. Was ist der Mittelwert von Produkt X minus den Mittelwert von Produkt Y?",
+        "tr": "Bir dükkan iki ürünün günlük satışlarını kaydediyor. X ürünü dört günde 4, 6, 8, 10 adet sattı, Y ürünü ise 5, 7, 9, 11 adet sattı. X ürününün ortalaması eksi Y ürününün ortalaması kaçtır?",
+        "es": "Una tienda registra las ventas diarias de dos productos. El producto X vendió 4, 6, 8, 10 artículos en cuatro días, y el producto Y vendió 5, 7, 9, 11 artículos. ¿Cuál es la media del producto X menos la media del producto Y?"
+      },
+      "answer": "-1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "mean",
+          "text": {
+            "en": "mean",
+            "de": "Mittelwert",
+            "tr": "ortalaması",
+            "es": "media"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_id_a_2__g6",
+      "concept": "ccss_hss_id_a_2",
+      "text": {
+        "en": "Class A test marks are 1, 5, 7, 9, 13, 15. Class B test marks are 2, 4, 8, 10, 12, 14. What is the range of Class A divided by the range of Class B? Give the answer as a fraction.",
+        "de": "Die Prüfungsergebnisse der Klasse A sind 1, 5, 7, 9, 13, 15. Die Prüfungsergebnisse der Klasse B sind 2, 4, 8, 10, 12, 14. Was ist die Spannweite von Klasse A geteilt durch die Spannweite von Klasse B? Gib das Ergebnis als Bruch an.",
+        "tr": "A sınıfının test notları 1, 5, 7, 9, 13, 15. B sınıfının test notları 2, 4, 8, 10, 12, 14. A sınıfının açıklığı B sınıfının açıklığına bölününce kaç eder? Cevabı kesir olarak verin.",
+        "es": "Las notas del examen de la clase A son 1, 5, 7, 9, 13, 15. Las notas del examen de la clase B son 2, 4, 8, 10, 12, 14. ¿Cuál es el rango de la clase A dividido entre el rango de la clase B? Da la respuesta como una fracción."
+      },
+      "answer": "7/6",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "range",
+          "text": {
+            "en": "range",
+            "de": "Spannweite",
+            "tr": "açıklığı",
+            "es": "rango"
+          }
+        },
+        {
+          "id": "divided_by",
+          "text": {
+            "en": "divided by",
+            "de": "geteilt durch",
+            "tr": "bölününce",
+            "es": "dividido entre"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

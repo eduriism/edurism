@@ -1,0 +1,321 @@
+{
+  "concept": "uni_linear_algebra__linear_systems_meaning",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 9
+  },
+  "questions": [
+    {
+      "id": "uni_linear_algebra__linear_systems_meaning__g1",
+      "concept": "uni_linear_algebra__linear_systems_meaning",
+      "text": {
+        "en": "A system of 4 linear equations has 4 unknowns. The rank of its coefficient matrix is 4. How many free variables does the solution set have?",
+        "de": "Ein System aus 4 linearen Gleichungen hat 4 Unbekannte. Der Rang seiner Koeffizientenmatrix ist 4. Wie viele freie Variablen hat die Lösungsmenge?",
+        "tr": "4 bilinmeyenli 4 lineer denklemden oluşan bir sistemin var. Katsayı matrisinin rankı 4'tür. Çözüm kümesinin kaç serbest değişkeni vardır?",
+        "es": "Un sistema de 4 ecuaciones lineales tiene 4 incógnitas. El rango de su matriz de coeficientes es 4. ¿Cuántas variables libres tiene el conjunto solución?"
+      },
+      "answer": "0",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rank",
+          "text": {
+            "en": "rank",
+            "de": "Rang",
+            "tr": "rank",
+            "es": "rango"
+          }
+        },
+        {
+          "id": "free_variables",
+          "text": {
+            "en": "free variables",
+            "de": "freie Variablen",
+            "tr": "serbest değişken",
+            "es": "variables libres"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__linear_systems_meaning__g2",
+      "concept": "uni_linear_algebra__linear_systems_meaning",
+      "text": {
+        "en": "A system has 4 unknowns and its coefficient matrix has rank 1. What is the dimension of the solution set when the system is consistent?",
+        "de": "Ein System hat 4 Unbekannte und seine Koeffizientenmatrix hat den Rang 1. Wie groß ist die Dimension der Lösungsmenge, wenn das System lösbar ist?",
+        "tr": "Bir sistemde 4 bilinmeyen vardır ve katsayı matrisinin rankı 1'dir. Sistem tutarlı olduğunda çözüm kümesinin boyutu nedir?",
+        "es": "Un sistema tiene 4 incógnitas y su matriz de coeficientes tiene rango 1. ¿Cuál es la dimensión del conjunto solución cuando el sistema es compatible?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "dimension",
+          "text": {
+            "en": "dimension",
+            "de": "Dimension",
+            "tr": "boyut",
+            "es": "dimensión"
+          }
+        },
+        {
+          "id": "rank",
+          "text": {
+            "en": "rank",
+            "de": "Rang",
+            "tr": "rank",
+            "es": "rango"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__linear_systems_meaning__g3",
+      "concept": "uni_linear_algebra__linear_systems_meaning",
+      "text": {
+        "en": "A system has 5 unknowns and its coefficient matrix has rank 3. What is the dimension of the solution set when the system is consistent?",
+        "de": "Ein System hat 5 Unbekannte und seine Koeffizientenmatrix hat den Rang 3. Wie groß ist die Dimension der Lösungsmenge, wenn das System lösbar ist?",
+        "tr": "Bir sistemde 5 bilinmeyen vardır ve katsayı matrisinin rankı 3'tür. Sistem tutarlı olduğunda çözüm kümesinin boyutu nedir?",
+        "es": "Un sistema tiene 5 incógnitas y su matriz de coeficientes tiene rango 3. ¿Cuál es la dimensión del conjunto solución cuando el sistema es compatible?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "dimension",
+          "text": {
+            "en": "dimension",
+            "de": "Dimension",
+            "tr": "boyut",
+            "es": "dimensión"
+          }
+        },
+        {
+          "id": "rank",
+          "text": {
+            "en": "rank",
+            "de": "Rang",
+            "tr": "rank",
+            "es": "rango"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__linear_systems_meaning__g4",
+      "concept": "uni_linear_algebra__linear_systems_meaning",
+      "text": {
+        "en": "A system of 2 linear equations has 6 unknowns. The rank of its coefficient matrix is 1. How many free variables does the solution set have?",
+        "de": "Ein System aus 2 linearen Gleichungen hat 6 Unbekannte. Der Rang seiner Koeffizientenmatrix ist 1. Wie viele freie Variablen hat die Lösungsmenge?",
+        "tr": "6 bilinmeyenli 2 lineer denklemden oluşan bir sistemin var. Katsayı matrisinin rankı 1'dir. Çözüm kümesinin kaç serbest değişkeni vardır?",
+        "es": "Un sistema de 2 ecuaciones lineales tiene 6 incógnitas. El rango de su matriz de coeficientes es 1. ¿Cuántas variables libres tiene el conjunto solución?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rank",
+          "text": {
+            "en": "rank",
+            "de": "Rang",
+            "tr": "rank",
+            "es": "rango"
+          }
+        },
+        {
+          "id": "free_variables",
+          "text": {
+            "en": "free variables",
+            "de": "freie Variablen",
+            "tr": "serbest değişken",
+            "es": "variables libres"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__linear_systems_meaning__g5",
+      "concept": "uni_linear_algebra__linear_systems_meaning",
+      "text": {
+        "en": "In the system $x - y + z = 0$ with one equation and three unknowns, the solution set is a plane. What is its dimension?",
+        "de": "Im System $x - y + z = 0$ mit einer Gleichung und drei Unbekannten ist die Lösungsmenge eine Ebene. Wie groß ist ihre Dimension?",
+        "tr": "Bir denklemli ve üç bilinmeyenli $x - y + z = 0$ sisteminde çözüm kümesi bir düzlemdir. Boyutu nedir?",
+        "es": "En el sistema $x - y + z = 0$ con una ecuación y tres incógnitas, el conjunto solución es un plano. ¿Cuál es su dimensión?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "dimension",
+          "text": {
+            "en": "dimension",
+            "de": "Dimension",
+            "tr": "boyut",
+            "es": "dimensión"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__linear_systems_meaning__g6",
+      "concept": "uni_linear_algebra__linear_systems_meaning",
+      "text": {
+        "en": "A system has 7 unknowns and its coefficient matrix has rank 7. What is the dimension of the solution set when the system is consistent?",
+        "de": "Ein System hat 7 Unbekannte und seine Koeffizientenmatrix hat den Rang 7. Wie groß ist die Dimension der Lösungsmenge, wenn das System lösbar ist?",
+        "tr": "Bir sistemde 7 bilinmeyen vardır ve katsayı matrisinin rankı 7'dir. Sistem tutarlı olduğunda çözüm kümesinin boyutu nedir?",
+        "es": "Un sistema tiene 7 incógnitas y su matriz de coeficientes tiene rango 7. ¿Cuál es la dimensión del conjunto solución cuando el sistema es compatible?"
+      },
+      "answer": "0",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "dimension",
+          "text": {
+            "en": "dimension",
+            "de": "Dimension",
+            "tr": "boyut",
+            "es": "dimensión"
+          }
+        },
+        {
+          "id": "rank",
+          "text": {
+            "en": "rank",
+            "de": "Rang",
+            "tr": "rank",
+            "es": "rango"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__linear_systems_meaning__g7",
+      "concept": "uni_linear_algebra__linear_systems_meaning",
+      "text": {
+        "en": "A system of 3 linear equations has 5 unknowns. The rank of its coefficient matrix is 2. How many free variables does the solution set have?",
+        "de": "Ein System aus 3 linearen Gleichungen hat 5 Unbekannte. Der Rang seiner Koeffizientenmatrix ist 2. Wie viele freie Variablen hat die Lösungsmenge?",
+        "tr": "5 bilinmeyenli 3 lineer denklemden oluşan bir sistemin var. Katsayı matrisinin rankı 2'dir. Çözüm kümesinin kaç serbest değişkeni vardır?",
+        "es": "Un sistema de 3 ecuaciones lineales tiene 5 incógnitas. El rango de su matriz de coeficientes es 2. ¿Cuántas variables libres tiene el conjunto solución?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rank",
+          "text": {
+            "en": "rank",
+            "de": "Rang",
+            "tr": "rank",
+            "es": "rango"
+          }
+        },
+        {
+          "id": "free_variables",
+          "text": {
+            "en": "free variables",
+            "de": "freie Variablen",
+            "tr": "serbest değişken",
+            "es": "variables libres"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__linear_systems_meaning__g8",
+      "concept": "uni_linear_algebra__linear_systems_meaning",
+      "text": {
+        "en": "In the system $x + 2y + 3z = 4$ with one equation and three unknowns, the solution set is a plane. What is its dimension?",
+        "de": "Im System $x + 2y + 3z = 4$ mit einer Gleichung und drei Unbekannten ist die Lösungsmenge eine Ebene. Wie groß ist ihre Dimension?",
+        "tr": "Bir denklemli ve üç bilinmeyenli $x + 2y + 3z = 4$ sisteminde çözüm kümesi bir düzlemdir. Boyutu nedir?",
+        "es": "En el sistema $x + 2y + 3z = 4$ con una ecuación y tres incógnitas, el conjunto solución es un plano. ¿Cuál es su dimensión?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "dimension",
+          "text": {
+            "en": "dimension",
+            "de": "Dimension",
+            "tr": "boyut",
+            "es": "dimensión"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

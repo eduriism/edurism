@@ -1,0 +1,357 @@
+{
+  "concept": "ccss_7_sp_c_8",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 3,
+    "accepted_by_check": 10
+  },
+  "questions": [
+    {
+      "id": "ccss_7_sp_c_8_2",
+      "concept": "ccss_7_sp_c_8",
+      "answer": "3/50",
+      "answer_type": "fraction",
+      "text": {
+        "de": "Die Zahlen 1 bis 10 kommen in einen Beutel. Die Zahlen 5 bis 14 kommen in einen anderen Beutel. Wenn du aus jedem Beutel eine Zahl ziehst, wie groß ist die Wahrscheinlichkeit, dass du dieselbe Zahl erhältst?",
+        "en": "The numbers 1 through 10 are put in one bag. The numbers 5 through 14 are put in another bag. When you pick one number from each bag, what is the probability you get the same number?",
+        "tr": "1 ile 10 arasındaki sayılar bir torbaya konuluyor. 5 ile 14 arasındaki sayılar başka bir torbaya konuluyor. Her torbadan bir sayı seçtiğinizde, aynı sayıyı elde etme olasılığı nedir?",
+        "es": "Los números del 1 al 10 se meten en una bolsa. Los números del 5 al 14 se meten en otra bolsa. Si sacas un número de cada bolsa, ¿cuál es la probabilidad de que obtengas el mismo número?"
+      },
+      "key_terms": [
+        {
+          "id": "probability",
+          "text": {
+            "de": "Wahrscheinlichkeit",
+            "en": "probability",
+            "tr": "olasılık",
+            "es": "probabilidad"
+          }
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "im_6_8",
+      "source_ref": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 8, Lesson 9, Practice Problem 2",
+        "url": "https://im.kendallhunt.com/MS/students/2/8/9/practice.html"
+      },
+      "origin": "imported",
+      "review": "human"
+    },
+    {
+      "id": "ccss_7_sp_c_8_3",
+      "concept": "ccss_7_sp_c_8",
+      "answer": "35/36",
+      "answer_type": "fraction",
+      "text": {
+        "de": "Beim Werfen von 3 normalen Würfeln beträgt die Wahrscheinlichkeit, dass alle drei Zahlen gleich sind, $\\frac{6}{216}$. Wie groß ist die Wahrscheinlichkeit, dass die drei Zahlen nicht alle gleich sind?",
+        "en": "When rolling 3 standard number cubes, the probability of getting all three numbers to match is $\\frac{6}{216}$. What is the probability that the three numbers do not all match?",
+        "tr": "3 normal zar atıldığında üç sayının hepsinin aynı gelme olasılığı $\\frac{6}{216}$ tir. Üç sayının hepsinin aynı olmama olasılığı nedir?",
+        "es": "Al lanzar 3 dados normales, la probabilidad de que los tres números sean iguales es $\\frac{6}{216}$. ¿Cuál es la probabilidad de que los tres números no sean todos iguales?"
+      },
+      "key_terms": [
+        {
+          "id": "probability",
+          "text": {
+            "de": "Wahrscheinlichkeit",
+            "en": "probability",
+            "tr": "olasılık",
+            "es": "probabilidad"
+          }
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "im_6_8",
+      "source_ref": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 8, Lesson 9, Practice Problem 3",
+        "url": "https://im.kendallhunt.com/MS/students/2/8/9/practice.html"
+      },
+      "origin": "imported",
+      "review": "human"
+    },
+    {
+      "id": "ccss_7_sp_c_8__g1",
+      "concept": "ccss_7_sp_c_8",
+      "text": {
+        "en": "A bag has 5 red balls and 3 blue balls. You take out two balls one after another, without putting the first back. What is the probability that both are red? Give the answer as a fraction.",
+        "de": "Ein Beutel enthält 5 rote Kugeln und 3 blaue Kugeln. Du nimmst nacheinander zwei Kugeln heraus, ohne die erste zurückzulegen. Wie groß ist die Wahrscheinlichkeit, dass beide rot sind? Gib die Antwort als Bruch an.",
+        "tr": "Bir torbada 5 kırmızı top ve 3 mavi top var. Birinci topu geri koymadan, arka arkaya iki top çekiyorsunuz. İkisinin de kırmızı olma olasılığı nedir? Cevabı kesir olarak yazın.",
+        "es": "Una bolsa tiene 5 bolas rojas y 3 bolas azules. Sacas dos bolas una tras otra, sin volver a poner la primera. ¿Cuál es la probabilidad de que ambas sean rojas? Da la respuesta como fracción."
+      },
+      "answer": "5/14",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "without_putting_back",
+          "text": {
+            "en": "without putting the first back",
+            "de": "ohne die erste zurückzulegen",
+            "tr": "geri koymadan",
+            "es": "sin volver a poner la primera"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_sp_c_8__g2",
+      "concept": "ccss_7_sp_c_8",
+      "text": {
+        "en": "In a class, 50 percent of pupils walk to school. Two pupils are chosen at random, one after another, with replacement. What is the probability that both walk to school? Give the answer as a decimal.",
+        "de": "In einer Klasse gehen 50 Prozent der Schüler zu Fuß zur Schule. Es werden zwei Schüler nacheinander zufällig ausgewählt, mit Zurücklegen. Wie groß ist die Wahrscheinlichkeit, dass beide zu Fuß zur Schule gehen? Gib die Antwort als Dezimalzahl an.",
+        "tr": "Bir sınıfta öğrencilerin %50'si okula yürüyerek gidiyor. Rastgele, biri ardından diğeri olmak üzere, iki öğrenci geri koyarak seçiliyor. İkisinin de okula yürüyerek gitme olasılığı nedir? Cevabı ondalık sayı olarak yazın.",
+        "es": "En una clase, el 50 por ciento de los alumnos va caminando a la escuela. Se eligen al azar dos alumnos, uno tras otro, con reemplazo. ¿Cuál es la probabilidad de que ambos vayan caminando a la escuela? Da la respuesta como decimal."
+      },
+      "answer": "0.25",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "with_replacement",
+          "text": {
+            "en": "with replacement",
+            "de": "mit Zurücklegen",
+            "tr": "geri koyarak",
+            "es": "con reemplazo"
+          }
+        },
+        {
+          "id": "percent",
+          "text": {
+            "en": "percent",
+            "de": "Prozent",
+            "tr": "%",
+            "es": "por ciento"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_sp_c_8__g3",
+      "concept": "ccss_7_sp_c_8",
+      "text": {
+        "en": "A coin is tossed 3 times. How many different sequences of heads and tails are possible?",
+        "de": "Eine Münze wird 3-mal geworfen. Wie viele verschiedene Reihenfolgen aus Kopf und Zahl sind möglich?",
+        "tr": "Bir madeni para 3 kez atılıyor. Tura ve yazıdan oluşan kaç farklı dizilim mümkündür?",
+        "es": "Se lanza una moneda 3 veces. ¿Cuántas secuencias diferentes de caras y cruces son posibles?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sequences",
+          "text": {
+            "en": "sequences",
+            "de": "Reihenfolgen",
+            "tr": "dizilim",
+            "es": "secuencias"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_sp_c_8__g4",
+      "concept": "ccss_7_sp_c_8",
+      "text": {
+        "en": "A coin is tossed 4 times. How many different sequences of heads and tails are possible?",
+        "de": "Eine Münze wird 4-mal geworfen. Wie viele verschiedene Reihenfolgen aus Kopf und Zahl sind möglich?",
+        "tr": "Bir madeni para 4 kez atılıyor. Tura ve yazıdan oluşan kaç farklı dizilim mümkündür?",
+        "es": "Se lanza una moneda 4 veces. ¿Cuántas secuencias diferentes de caras y cruces son posibles?"
+      },
+      "answer": "16",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sequences",
+          "text": {
+            "en": "sequences",
+            "de": "Reihenfolgen",
+            "tr": "dizilim",
+            "es": "secuencias"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_sp_c_8__g5",
+      "concept": "ccss_7_sp_c_8",
+      "text": {
+        "en": "A coin is tossed 5 times. How many different sequences of heads and tails are possible?",
+        "de": "Eine Münze wird 5-mal geworfen. Wie viele verschiedene Reihenfolgen aus Kopf und Zahl sind möglich?",
+        "tr": "Bir madeni para 5 kez atılıyor. Tura ve yazıdan oluşan kaç farklı dizilim mümkündür?",
+        "es": "Se lanza una moneda 5 veces. ¿Cuántas secuencias diferentes de caras y cruces son posibles?"
+      },
+      "answer": "32",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sequences",
+          "text": {
+            "en": "sequences",
+            "de": "Reihenfolgen",
+            "tr": "dizilim",
+            "es": "secuencias"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_sp_c_8__g6",
+      "concept": "ccss_7_sp_c_8",
+      "text": {
+        "en": "In a class, 20 percent of pupils walk to school. Two pupils are chosen at random, one after another, with replacement. What is the probability that both walk to school? Give the answer as a decimal.",
+        "de": "In einer Klasse gehen 20 Prozent der Schüler zu Fuß zur Schule. Es werden zwei Schüler nacheinander zufällig ausgewählt, mit Zurücklegen. Wie groß ist die Wahrscheinlichkeit, dass beide zu Fuß zur Schule gehen? Gib die Antwort als Dezimalzahl an.",
+        "tr": "Bir sınıfta öğrencilerin %20'si okula yürüyerek gidiyor. Rastgele, biri ardından diğeri olmak üzere, iki öğrenci geri koyarak seçiliyor. İkisinin de okula yürüyerek gitme olasılığı nedir? Cevabı ondalık sayı olarak yazın.",
+        "es": "En una clase, el 20 por ciento de los alumnos va caminando a la escuela. Se eligen al azar dos alumnos, uno tras otro, con reemplazo. ¿Cuál es la probabilidad de que ambos vayan caminando a la escuela? Da la respuesta como decimal."
+      },
+      "answer": "0.04",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "with_replacement",
+          "text": {
+            "en": "with replacement",
+            "de": "mit Zurücklegen",
+            "tr": "geri koyarak",
+            "es": "con reemplazo"
+          }
+        },
+        {
+          "id": "percent",
+          "text": {
+            "en": "percent",
+            "de": "Prozent",
+            "tr": "%",
+            "es": "por ciento"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_sp_c_8__g7",
+      "concept": "ccss_7_sp_c_8",
+      "text": {
+        "en": "A shop sells shirts in 3 sizes and 4 colours, with one shirt of each size and colour. How many different shirts can a customer choose?",
+        "de": "Ein Geschäft verkauft Hemden in 3 Größen und 4 Farben, wobei es von jeder Größe und Farbe genau ein Hemd gibt. Wie viele verschiedene Hemden kann ein Kunde auswählen?",
+        "tr": "Bir mağaza gömlekleri 3 beden ve 4 renkte satıyor; her beden ve renkten birer gömlek bulunuyor. Bir müşteri kaç farklı gömlek seçebilir?",
+        "es": "Una tienda vende camisetas en 3 tallas y 4 colores, con una camiseta de cada talla y color. ¿Cuántas camisetas diferentes puede elegir un cliente?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "colours",
+          "text": {
+            "en": "colours",
+            "de": "Farben",
+            "tr": "renk",
+            "es": "colores"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_sp_c_8__g8",
+      "concept": "ccss_7_sp_c_8",
+      "text": {
+        "en": "A shop sells shirts in 5 sizes and 2 colours, with one shirt of each size and colour. How many different shirts can a customer choose?",
+        "de": "Ein Geschäft verkauft Hemden in 5 Größen und 2 Farben, wobei es von jeder Größe und Farbe genau ein Hemd gibt. Wie viele verschiedene Hemden kann ein Kunde auswählen?",
+        "tr": "Bir mağaza gömlekleri 5 beden ve 2 renkte satıyor; her beden ve renkten birer gömlek bulunuyor. Bir müşteri kaç farklı gömlek seçebilir?",
+        "es": "Una tienda vende camisetas en 5 tallas y 2 colores, con una camiseta de cada talla y color. ¿Cuántas camisetas diferentes puede elegir un cliente?"
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "colours",
+          "text": {
+            "en": "colours",
+            "de": "Farben",
+            "tr": "renk",
+            "es": "colores"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

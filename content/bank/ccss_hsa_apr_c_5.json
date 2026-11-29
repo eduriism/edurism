@@ -1,0 +1,257 @@
+{
+  "concept": "ccss_hsa_apr_c_5",
+  "assessable": true,
+  "stats": {
+    "candidates": 13,
+    "rejected_by_code": 0,
+    "accepted_by_check": 6
+  },
+  "questions": [
+    {
+      "id": "ccss_hsa_apr_c_5__g1",
+      "concept": "ccss_hsa_apr_c_5",
+      "text": {
+        "en": "Find the constant term in the expansion of $(x + \\frac{1}{x})^{2}$.",
+        "de": "Finde den konstanten Term in der Entwicklung von $(x + \\frac{1}{x})^{2}$.",
+        "tr": "$(x + \\frac{1}{x})^{2}$ açılımındaki sabit terimi bulun.",
+        "es": "Halla el término constante en el desarrollo de $(x + \\frac{1}{x})^{2}$."
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "constant_term",
+          "text": {
+            "en": "constant term",
+            "de": "konstanten Term",
+            "tr": "sabit terim",
+            "es": "término constante"
+          }
+        },
+        {
+          "id": "expansion",
+          "text": {
+            "en": "expansion",
+            "de": "Entwicklung",
+            "tr": "açılım",
+            "es": "desarrollo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_apr_c_5__g2",
+      "concept": "ccss_hsa_apr_c_5",
+      "text": {
+        "en": "Find the constant term in the expansion of $(x + \\frac{1}{x})^{4}$.",
+        "de": "Finde den konstanten Term in der Entwicklung von $(x + \\frac{1}{x})^{4}$.",
+        "tr": "$(x + \\frac{1}{x})^{4}$ açılımındaki sabit terimi bulun.",
+        "es": "Halla el término constante en el desarrollo de $(x + \\frac{1}{x})^{4}$."
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "constant_term",
+          "text": {
+            "en": "constant term",
+            "de": "konstanten Term",
+            "tr": "sabit terim",
+            "es": "término constante"
+          }
+        },
+        {
+          "id": "expansion",
+          "text": {
+            "en": "expansion",
+            "de": "Entwicklung",
+            "tr": "açılım",
+            "es": "desarrollo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_apr_c_5__g3",
+      "concept": "ccss_hsa_apr_c_5",
+      "text": {
+        "en": "Find the constant term in the expansion of $(x + \\frac{1}{x})^{6}$.",
+        "de": "Finde den konstanten Term in der Entwicklung von $(x + \\frac{1}{x})^{6}$.",
+        "tr": "$(x + \\frac{1}{x})^{6}$ açılımındaki sabit terimi bulun.",
+        "es": "Halla el término constante en el desarrollo de $(x + \\frac{1}{x})^{6}$."
+      },
+      "answer": "20",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "constant_term",
+          "text": {
+            "en": "constant term",
+            "de": "konstanten Term",
+            "tr": "sabit terim",
+            "es": "término constante"
+          }
+        },
+        {
+          "id": "expansion",
+          "text": {
+            "en": "expansion",
+            "de": "Entwicklung",
+            "tr": "açılım",
+            "es": "desarrollo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_apr_c_5__g4",
+      "concept": "ccss_hsa_apr_c_5",
+      "text": {
+        "en": "What is the coefficient of $x^{2}y^{3}$ in the expansion of $(x + y)^{5}$?",
+        "de": "Was ist der Koeffizient von $x^{2}y^{3}$ in der Entwicklung von $(x + y)^{5}$?",
+        "tr": "$(x + y)^{5}$ açılımında $x^{2}y^{3}$ teriminin katsayısı nedir?",
+        "es": "¿Cuál es el coeficiente de $x^{2}y^{3}$ en el desarrollo de $(x + y)^{5}$?"
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "coefficient",
+          "text": {
+            "en": "coefficient",
+            "de": "Koeffizient",
+            "tr": "katsayı",
+            "es": "coeficiente"
+          }
+        },
+        {
+          "id": "expansion",
+          "text": {
+            "en": "expansion",
+            "de": "Entwicklung",
+            "tr": "açılım",
+            "es": "desarrollo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_apr_c_5__g5",
+      "concept": "ccss_hsa_apr_c_5",
+      "text": {
+        "en": "What is the coefficient of $x^{2}$ in the expansion of $(x + 2)^{4}$?",
+        "de": "Was ist der Koeffizient von $x^{2}$ in der Entwicklung von $(x + 2)^{4}$?",
+        "tr": "$(x + 2)^{4}$ açılımında $x^{2}$ teriminin katsayısı nedir?",
+        "es": "¿Cuál es el coeficiente de $x^{2}$ en el desarrollo de $(x + 2)^{4}$?"
+      },
+      "answer": "24",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "coefficient",
+          "text": {
+            "en": "coefficient",
+            "de": "Koeffizient",
+            "tr": "katsayı",
+            "es": "coeficiente"
+          }
+        },
+        {
+          "id": "expansion",
+          "text": {
+            "en": "expansion",
+            "de": "Entwicklung",
+            "tr": "açılım",
+            "es": "desarrollo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_apr_c_5__g6",
+      "concept": "ccss_hsa_apr_c_5",
+      "text": {
+        "en": "What is the coefficient of $x^{1}$ in the expansion of $(x + 2)^{6}$?",
+        "de": "Was ist der Koeffizient von $x^{1}$ in der Entwicklung von $(x + 2)^{6}$?",
+        "tr": "$(x + 2)^{6}$ açılımında $x^{1}$ teriminin katsayısı nedir?",
+        "es": "¿Cuál es el coeficiente de $x^{1}$ en el desarrollo de $(x + 2)^{6}$?"
+      },
+      "answer": "192",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "coefficient",
+          "text": {
+            "en": "coefficient",
+            "de": "Koeffizient",
+            "tr": "katsayı",
+            "es": "coeficiente"
+          }
+        },
+        {
+          "id": "expansion",
+          "text": {
+            "en": "expansion",
+            "de": "Entwicklung",
+            "tr": "açılım",
+            "es": "desarrollo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

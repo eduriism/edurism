@@ -1,0 +1,207 @@
+{
+  "concept": "ccss_1_oa_b_3",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_1_oa_b_3__g1",
+      "concept": "ccss_1_oa_b_3",
+      "text": {
+        "en": "Find the value of 35 + 46 + 15 by adding the numbers in a helpful order.",
+        "de": "Finde den Wert von 35 + 46 + 15, indem du die Zahlen in einer günstigen Reihenfolge addierst.",
+        "tr": "35 + 46 + 15 işleminin değerini, sayıları kolay bir sırayla toplayarak bulun.",
+        "es": "Calcula el valor de 35 + 46 + 15 sumando los números en un orden que te ayude."
+      },
+      "answer": "96",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_b_3__g2",
+      "concept": "ccss_1_oa_b_3",
+      "text": {
+        "en": "A shop has 23 apples and 15 pears. Then 17 more apples arrive. What is the total number of apples and pears?",
+        "de": "Ein Laden hat 23 Äpfel und 15 Birnen. Dann kommen 17 weitere Äpfel dazu. Wie viele Äpfel und Birnen sind es insgesamt?",
+        "tr": "Bir dükkânda 23 elma ve 15 armut var. Sonra 17 elma daha geliyor. Elma ve armutların toplam sayısı kaçtır?",
+        "es": "Una tienda tiene 23 manzanas y 15 peras. Luego llegan 17 manzanas más. ¿Cuál es el número total de manzanas y peras?"
+      },
+      "answer": "55",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "pear",
+          "text": {
+            "en": "pears",
+            "de": "Birnen",
+            "tr": "armut",
+            "es": "peras"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_b_3__g3",
+      "concept": "ccss_1_oa_b_3",
+      "text": {
+        "en": "Find the value of 18 + 27 + 12 by adding the numbers in a helpful order.",
+        "de": "Finde den Wert von 18 + 27 + 12, indem du die Zahlen in einer günstigen Reihenfolge addierst.",
+        "tr": "18 + 27 + 12 işleminin değerini, sayıları kolay bir sırayla toplayarak bulun.",
+        "es": "Calcula el valor de 18 + 27 + 12 sumando los números en un orden que te ayude."
+      },
+      "answer": "57",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_b_3__g4",
+      "concept": "ccss_1_oa_b_3",
+      "text": {
+        "en": "Work out 83 - 38 by first subtracting 30 and then subtracting the rest. What is the result?",
+        "de": "Berechne 83 - 38, indem du zuerst 30 subtrahierst und dann den Rest subtrahierst. Was ist das Ergebnis?",
+        "tr": "83 - 38 işlemini önce 30 çıkararak, sonra kalanı çıkararak yapın. Sonuç nedir?",
+        "es": "Calcula 83 - 38 restando primero 30 y después restando el resto. ¿Cuál es el resultado?"
+      },
+      "answer": "45",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_b_3__g5",
+      "concept": "ccss_1_oa_b_3",
+      "text": {
+        "en": "Find 37 + 45 - 35 by changing the order so the easy numbers are added first. What is the answer?",
+        "de": "Finde 37 + 45 - 35, indem du die Reihenfolge so änderst, dass die einfachen Zahlen zuerst addiert werden. Was ist die Antwort?",
+        "tr": "37 + 45 - 35 işleminin sonucunu bulun. Kolay sayılar önce toplanacak şekilde işlem sırasını değiştirin. Cevap nedir?",
+        "es": "Calcula 37 + 45 - 35 cambiando el orden para sumar primero los números fáciles. ¿Cuál es la respuesta?"
+      },
+      "answer": "47",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_b_3__g6",
+      "concept": "ccss_1_oa_b_3",
+      "text": {
+        "en": "Work out 64 - 29 by first subtracting 20 and then subtracting the rest. What is the result?",
+        "de": "Berechne 64 - 29, indem du zuerst 20 subtrahierst und dann den Rest subtrahierst. Was ist das Ergebnis?",
+        "tr": "64 - 29 işlemini önce 20 çıkararak, sonra kalanı çıkararak yapın. Sonuç nedir?",
+        "es": "Calcula 64 - 29 restando primero 20 y después restando el resto. ¿Cuál es el resultado?"
+      },
+      "answer": "35",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_b_3__g7",
+      "concept": "ccss_1_oa_b_3",
+      "text": {
+        "en": "Find 58 + 26 - 18 by changing the order so the easy numbers are added first. What is the answer?",
+        "de": "Finde 58 + 26 - 18, indem du die Reihenfolge so änderst, dass die einfachen Zahlen zuerst addiert werden. Was ist die Antwort?",
+        "tr": "58 + 26 - 18 işleminin sonucunu bulun. Kolay sayılar önce toplanacak şekilde işlem sırasını değiştirin. Cevap nedir?",
+        "es": "Calcula 58 + 26 - 18 cambiando el orden para sumar primero los números fáciles. ¿Cuál es la respuesta?"
+      },
+      "answer": "66",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_b_3__g8",
+      "concept": "ccss_1_oa_b_3",
+      "text": {
+        "en": "A shop has 34 apples and 28 pears. Then 16 more apples arrive. What is the total number of apples and pears?",
+        "de": "Ein Laden hat 34 Äpfel und 28 Birnen. Dann kommen 16 weitere Äpfel dazu. Wie viele Äpfel und Birnen sind es insgesamt?",
+        "tr": "Bir dükkânda 34 elma ve 28 armut var. Sonra 16 elma daha geliyor. Elma ve armutların toplam sayısı kaçtır?",
+        "es": "Una tienda tiene 34 manzanas y 28 peras. Luego llegan 16 manzanas más. ¿Cuál es el número total de manzanas y peras?"
+      },
+      "answer": "78",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "pear",
+          "text": {
+            "en": "pears",
+            "de": "Birnen",
+            "tr": "armut",
+            "es": "peras"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

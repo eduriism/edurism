@@ -7,10 +7,10 @@ These are **final** unless the whole team agrees to change a line. Record every 
 |---|---|
 | P1 | **Web app**, mobile-first, that also looks good on a laptop. |
 | P2 | **Onboarding asks:** "Which language do you think in?" (searchable list of **any language in the world**) and "Which language is your class in?" |
-| P3 | **Covered topics (v2).** The learner brings a problem from one of three covered topics: **conditional probability**, **solving linear equations**, **area of rectangles (word problems)**. Each topic has one entry problem taken from an openly licensed source (`entry_cond_prob`, `entry_linear_eq`, `entry_area_rect`). **Topic search** is keyword and synonym matching (the `topics` aliases in `content.json`), with no AI call. It only **suggests** the closest covered topic and asks the learner to confirm ("Closest topic we cover: … — is this what you need?"); it never starts a topic by itself. All covered topics are always listed as buttons. *(v1 had two AI-written demo exercises, "Leo's derivative" and "the rectangle word problem"; both were removed on 2026-11-28.)* |
-| P4 | **One concept map from an expert graph.** Concepts and "builds towards" links come from the **Math Coherence Map** (Student Achievement Partners, via the Learning Commons Knowledge Graph v1.17.0). Only edges that exist in that data are used; a concept stays only if it has at least 2 sourced questions, and every concept lies on the route to some entry. **Honest coverage:** any topic outside the three gets a clear "We don't cover this topic yet" screen that lists the covered topics. Edurism never shows random or unrelated sums. |
+| P3 | **Open-ended start (v3).** The learner pastes the problem they got wrong (optionally with their answer), or says what they struggle with, in any language. `POST /intake` places it on the concept graph (A3) and the learner **confirms** the concept (or picks an alternative, or picks a step on the map themselves); it never starts by itself. If the problem belongs to a concept without exercises, or isn't maths, the app says so plainly. The start exercise is a bank question of that concept (the learner's own problem is shown as "What you wrote" and never graded). Example problems are only suggestions. *(v2's three fixed topics and local topic search are gone; a static v2 pack still runs for tests.)* |
+| P4 | **One merged concept graph (v3).** School and high school: the whole **Math Coherence Map** (396 Common Core standards, 757 `buildsTowards` links, Learning Commons Knowledge Graph v1.17.0), no links added. University: an Edurism concept map drafted with AI per area and checked in code (`review: ai_draft` until a tutor reviews it), with "bridge" links into high-school standards. Every concept stays in the graph; it is **offered** only with at least `min_questions` (2) bank questions. A diagnosis runs on a session pack of at most 12 concepts around the start (`engine/session.py`). |
 | P5 | **Answers:** typed numbers or simple fractions only. The parser accepts `0,5`, `0.5`, `1/2`, `2/4`, `−` and spaces. No algebraic expressions are graded. |
-| P6 | **Screens:** landing (`/`, one Start button) → start screen (`/start`: the two language questions first, "Which language do you think in?" and "Which language is your class in?" (the class language limited to the prepared content languages), then "What are you stuck on in maths?" with local topic search) → entry exercise of the chosen topic → diagnosis questions → reflection ("Where do you think it broke?") → result map → repair path *or* blocking words → **retry the original exercise** → teacher view. |
+| P6 | **Screens:** landing → `/start` (two language questions, then "What did you get wrong, or what are you struggling with?" + optional answer + level, example chips, placement card, and a map picker) → entry exercise (bank question + "What you wrote") → diagnosis → reflection → result map → repair *or* blocking words → retry → teacher view. Licences live on `/credits` only (one footer link; each question has a collapsed "Source" note). |
 | P7 | **Two outcomes.** *Concept root:* the official standard statement for that concept (in the learner's language where a translation exists, credited "Official standard (Common Core)", labelled "auto-translated" when machine-translated, with the English original one click away), then **one new practice question from that concept** (no worked examples in v2; if no unused question exists, straight to the retry), then the **retry of the original problem, graded against its answer**. *Language root:* the blocking words with translations, then a retry in the class language. *(v1's 3–5 step repair paths with worked examples were AI-written and were removed; `repairs` is `[]` in v2. Worked examples from curated, licensed sources are planned.)* |
 | P8 | **Teacher view:** minimal, built on a **simulated class** and labelled as sample data. |
 | P9 | **No accounts, no stored personal data**, and no "you're X years behind" labels. |
@@ -45,12 +45,12 @@ These are **final** unless the whole team agrees to change a line. Record every 
 ## AI (we're doing all Reply levels)
 | # | Decision |
 |---|---|
-| A1 | **Amazon Bedrock** (Reply keys, `eu-west-1`) **translates** curated text as **structured output**, and does nothing else. *(v2: AI no longer builds the map, questions, answers, explanations or repair paths. The map comes from the expert graph (P4) and every question from a cited, openly licensed source.)* |
+| A1 | **Amazon Bedrock** (`eu-west-1`) with structured output (forced tool) for: **translation**, **question writing** (offline, `pipeline/v3/generate_bank.py`), **university map drafting** (offline), **short concept labels** (offline) and **intake** (A3). AI never decides an answer: code computes every answer with sympy from the model's template, and a second AI pass must solve each question to the same value. |
 | A2 | **Every AI output is validated in code:** JSON schema, plus sympy to check that every language version has the same answer. |
-| A3 | **On-demand translation** (L3) is the only AI call a learner can trigger, and the result is cached. |
+| A3 | **Learner-triggered AI calls:** `POST /intake` (two calls, once, before the diagnosis; ids checked against the graph in code; the text is never logged or stored) and `POST /translate` for unprepared languages (cached). **No AI during the diagnosis.** |
 | A4 | **LLM baseline** for the lean-AI comparison: 50–100 simulated learners diagnosed by an LLM (OpenRouter/Bedrock) on the same questions. Compare accuracy, calls, tokens, latency and cost. |
 | A5 | **Adaptation:** every question depends on the previous answers (E3). Optional: tutors can set prior weights for common break points. |
-| A6 | ~~**Extra, only if the core is done by Sat 18:00:** generate a concept map live from any syllabus text.~~ *Cut, and superseded in v2: the map comes from the expert graph, never from AI.* |
+| A6 | ~~Generate a concept map live from any syllabus text.~~ *Superseded in v3: maps are built offline (expert graph + reviewed AI drafts), never live.* |
 
 ## Tech and repo
 | # | Decision |
@@ -151,6 +151,28 @@ An optional `source` object on concepts, questions and entries. Its shape:
 - **`mistakes`:** only when the source itself names a typical wrong answer; otherwise omitted.
 - **`repairs`** may be empty, and is `[]` in v2.
 
+## Data contract v3 (`content/graph.json` + `content/bank/`)
+
+v3 replaces `content.json` for the app (the v2 pack stays in the repo for the engine benchmark
+and the parity tests). Built by `backend/pipeline/v3/build.py`; see `content/README.md`.
+
+- **`graph.json`:** `version` "3.x", `languages` (prepared: de, en, tr, es), `min_questions`,
+  `sources` (the **source registry**: id, name, url, license, attribution, note: the only place
+  licence text lives), `levels`, `areas` (id, level, title), `concepts`, `examples`.
+- **Concept:** `id` (`ccss_<code>` for school, `uni_<area>__<key>` for university), `level`
+  (`school` | `high_school` | `university`), `area`, `layer`, `prereqs`, `name`, `statement`,
+  `translation_status`, `source_id`, `questions` (bank size), optional `code`, `review`.
+- **`bank/<concept id>.json`:** `{concept, questions: [...]}`. A question: `id`, `concept`,
+  `answer`, `answer_type`, `text`, `key_terms`, `translation_status`, `source_id`, optional
+  `source_ref` (imported items), `origin` (`generated` | `imported`), `review`
+  (`auto` | `human`).
+- **Question rules (code, `pipeline/v3/lint.py`):** text only (no figure, table or picture),
+  at most 240/280/300 characters (school/high school/university) and 4 sentences, one numeric
+  answer (integer, decimal, fraction; computed by code), key terms occur in the text.
+- **Session pack:** `engine/session.py` = `frontend/src/content/session.ts` (parity-tested)
+  turns graph + bank + start concept into the v2 content shape the engine runs on. Its entry id
+  is `entry__<question id>`; `POST /translate` accepts it.
+
 ## Claims we can defend in the pitch
 Only these, with these sources. The pitch teams keep their own checked lists in `pitches/IMC/edurism_imc_sources.md` and `pitches/Reply/edurism_reply_sources.md`.
 
@@ -186,3 +208,4 @@ Only these, with these sources. The pitch teams keep their own checked lists in 
 - 2026-11-28: **v2: curated content only** (decided by Aditya, the project owner). **No AI-generated maths content.** All 68 previous questions (60 seed + 8 generated `_g`) were AI-written and are removed, together with the previous entries, concept map and repair paths. Concepts now come from the expert graph (Math Coherence Map, Learning Commons Knowledge Graph v1.17.0); questions and entries come only from cited, openly licensed sources, each with a `source` object. AI is used only to translate curated text (status `machine`, checked in code). Covered topics: conditional probability, solving linear equations, area of rectangles; anything else gets an honest "We don't cover this topic yet" screen. Data contract v2.0: optional `source` object (required on all v2 content), at least 2 questions per concept, `repairs` may be empty. Updated P3, P4, P7, L2, A1, A6 and the claims list.
 - 2026-11-28: v2 amendments after review (contract §7b/§7c, decided by the coordinator for the project owner). Data contract: optional root `topics` field; `translation_status.en = "human"` for sourced text, `machine` = any AI translation, always labelled "auto-translated"; everything a learner reads is translated (entries, concept names and statements, topic titles); pruning drops a concept with < 2 questions together with ancestors that no longer reach the target (no rewired edges); no orphan concepts; entries require `answer` + `answer_type`; exact licence allow-list, https only. Concept labels are our shortening of the standard text (concept `source.adapted = false`, statement verbatim). P7: concept root = official standard statement → one new practice question → retry graded against the entry's answer. P3: topic search suggests and asks to confirm, never auto-starts. L2 reworded.
 - 2026-11-28: Frontend v2 (redesign UI on v2 content). `/start` uses **local topic search** (keywords and synonyms over `content.topics`, in the browser, no AI, no network); it only suggests a topic and asks to confirm, always lists all covered topics, and shows "We don't cover this topic yet" otherwise. The redesign's proposed `POST /intake` endpoint was **not adopted** (V2_CONTRACT 1.3: no new learner-triggered AI calls; no generated entries); its client stub and `VITE_INTAKE_ENABLED` were removed. P6 lists the landing page and `/start`.
+- 2026-11-29: **v3: open-ended start and an AI-curated question bank** (decided by the project owner). Reverses the v2 "curated only / no intake" decisions: AI may write questions (answers computed by code, a second AI pass must agree, sampled human review), draft the university map and write labels; `POST /intake` places the learner's own problem on the graph. One merged graph: the whole Math Coherence Map plus an AI-drafted university map with bridges. Data contract v3 (graph.json + bank/, source registry). Licence text moved to `/credits`. Updated P3, P4, P6, A1, A3, A6.

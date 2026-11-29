@@ -1,0 +1,215 @@
+{
+  "concept": "uni_calculus_1__average_vs_instantaneous_rate",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 15,
+    "accepted_by_check": 10
+  },
+  "questions": [
+    {
+      "id": "uni_calculus_1__average_vs_instantaneous_rate__g1",
+      "concept": "uni_calculus_1__average_vs_instantaneous_rate",
+      "text": {
+        "en": "A car's distance in km after t hours is $d(t) = 4t^2$. Find the average rate of change of $d$ from $t = 2$ to $t = 5$ in km per hour.",
+        "de": "Die Strecke eines Autos in km nach t Stunden ist $d(t) = 4t^2$. Bestimme die mittlere Änderungsrate von $d$ von $t = 2$ bis $t = 5$ in km pro Stunde.",
+        "tr": "Bir arabanın t saat sonra km cinsinden aldığı yol $d(t) = 4t^2$ şeklindedir. $t = 2$ ile $t = 5$ arasında $d$ fonksiyonunun ortalama değişim oranını km/saat cinsinden bulun.",
+        "es": "La distancia de un coche en km después de t horas es $d(t) = 4t^2$. Halla la tasa media de cambio de $d$ desde $t = 2$ hasta $t = 5$ en km por hora."
+      },
+      "answer": "28",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "average_rate_of_change",
+          "text": {
+            "en": "average rate of change",
+            "de": "mittlere Änderungsrate",
+            "tr": "ortalama değişim oranı",
+            "es": "tasa media de cambio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__average_vs_instantaneous_rate__g3",
+      "concept": "uni_calculus_1__average_vs_instantaneous_rate",
+      "text": {
+        "en": "A car's distance in km after t hours is $d(t) = 4t^2$. Find the average rate of change of $d$ from $t = 1$ to $t = 3$ in km per hour.",
+        "de": "Die Strecke eines Autos in km nach t Stunden ist $d(t) = 4t^2$. Bestimme die mittlere Änderungsrate von $d$ von $t = 1$ bis $t = 3$ in km pro Stunde.",
+        "tr": "Bir arabanın t saat sonra km cinsinden aldığı yol $d(t) = 4t^2$ şeklindedir. $t = 1$ ile $t = 3$ arasında $d$ fonksiyonunun ortalama değişim oranını km/saat cinsinden bulun.",
+        "es": "La distancia de un coche en km después de t horas es $d(t) = 4t^2$. Halla la tasa media de cambio de $d$ desde $t = 1$ hasta $t = 3$ en km por hora."
+      },
+      "answer": "16",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "average_rate_of_change",
+          "text": {
+            "en": "average rate of change",
+            "de": "mittlere Änderungsrate",
+            "tr": "ortalama değişim oranı",
+            "es": "tasa media de cambio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__average_vs_instantaneous_rate__g4",
+      "concept": "uni_calculus_1__average_vs_instantaneous_rate",
+      "text": {
+        "en": "A function is $f(x) = x^2 + 3x$. Find the slope of the secant line between $x = 0$ and $x = 0 + 2$.",
+        "de": "Eine Funktion ist $f(x) = x^2 + 3x$. Bestimme die Steigung der Sekante zwischen $x = 0$ und $x = 0 + 2$.",
+        "tr": "Bir fonksiyon $f(x) = x^2 + 3x$ şeklindedir. $x = 0$ ile $x = 0 + 2$ arasındaki kesenin eğimini bulun.",
+        "es": "Una función es $f(x) = x^2 + 3x$. Halla la pendiente de la recta secante entre $x = 0$ y $x = 0 + 2$."
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "secant",
+          "text": {
+            "en": "slope",
+            "de": "Sekante",
+            "tr": "kesen",
+            "es": "recta secante"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__average_vs_instantaneous_rate__g5",
+      "concept": "uni_calculus_1__average_vs_instantaneous_rate",
+      "text": {
+        "en": "A function is $f(x) = 2x^2 - x$. Find the average rate of change of $f$ from $x = -1$ to $x = 3$.",
+        "de": "Eine Funktion ist $f(x) = 2x^2 - x$. Bestimme die mittlere Änderungsrate von $f$ von $x = -1$ bis $x = 3$.",
+        "tr": "Bir fonksiyon $f(x) = 2x^2 - x$ şeklindedir. $x = -1$ ile $x = 3$ arasında $f$ fonksiyonunun ortalama değişim oranını bulun.",
+        "es": "Una función es $f(x) = 2x^2 - x$. Halla la tasa media de cambio de $f$ desde $x = -1$ hasta $x = 3$."
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__average_vs_instantaneous_rate__g6",
+      "concept": "uni_calculus_1__average_vs_instantaneous_rate",
+      "text": {
+        "en": "A tank holds $V(t) = t^3$ litres after $t$ minutes. Find the average rate of change of $V$ over the interval from $t = 0$ to $t = 3$, in litres per minute.",
+        "de": "Ein Tank enthält nach $t$ Minuten $V(t) = t^3$ Liter. Bestimme die mittlere Änderungsrate von $V$ im Intervall von $t = 0$ bis $t = 3$ in Liter pro Minute.",
+        "tr": "Bir tank $t$ dakikadan sonra $V(t) = t^3$ litre su tutar. $t = 0$ ile $t = 3$ arasındaki aralıkta $V$'nin ortalama değişim oranını bulun; birimi litre/dakika olsun.",
+        "es": "Un depósito contiene $V(t) = t^3$ litros después de $t$ minutos. Halla la tasa media de cambio de $V$ en el intervalo desde $t = 0$ hasta $t = 3$, en litros por minuto."
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "litres",
+          "text": {
+            "en": "litres",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__average_vs_instantaneous_rate__g7",
+      "concept": "uni_calculus_1__average_vs_instantaneous_rate",
+      "text": {
+        "en": "A function is $f(x) = 2x^2 - x$. Find the average rate of change of $f$ from $x = 0$ to $x = 2$.",
+        "de": "Eine Funktion ist $f(x) = 2x^2 - x$. Bestimme die mittlere Änderungsrate von $f$ von $x = 0$ bis $x = 2$.",
+        "tr": "Bir fonksiyon $f(x) = 2x^2 - x$ şeklindedir. $x = 0$ ile $x = 2$ arasında $f$ fonksiyonunun ortalama değişim oranını bulun.",
+        "es": "Una función es $f(x) = 2x^2 - x$. Halla la tasa media de cambio de $f$ desde $x = 0$ hasta $x = 2$."
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__average_vs_instantaneous_rate__g8",
+      "concept": "uni_calculus_1__average_vs_instantaneous_rate",
+      "text": {
+        "en": "A tank holds $V(t) = t^3$ litres after $t$ minutes. Find the average rate of change of $V$ over the interval from $t = 1$ to $t = 2$, in litres per minute.",
+        "de": "Ein Tank enthält nach $t$ Minuten $V(t) = t^3$ Liter. Bestimme die mittlere Änderungsrate von $V$ im Intervall von $t = 1$ bis $t = 2$ in Liter pro Minute.",
+        "tr": "Bir tank $t$ dakikadan sonra $V(t) = t^3$ litre su tutar. $t = 1$ ile $t = 2$ arasındaki aralıkta $V$'nin ortalama değişim oranını litre/dakika cinsinden bulun.",
+        "es": "Un depósito contiene $V(t) = t^3$ litros después de $t$ minutos. Halla la tasa media de cambio de $V$ en el intervalo desde $t = 1$ hasta $t = 2$, en litros por minuto."
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "litres",
+          "text": {
+            "en": "litres",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "concept": "ccss_hsg_srt_b_5",
+  "assessable": true,
+  "stats": {
+    "candidates": 30,
+    "rejected_by_code": 0,
+    "accepted_by_check": 11
+  },
+  "questions": [
+    {
+      "id": "ccss_hsg_srt_b_5__g1",
+      "concept": "ccss_hsg_srt_b_5",
+      "text": {
+        "en": "A tree casts a shadow of 24 m. At the same time, a 2 m tall post casts a shadow of 4 m. How tall is the tree in metres?",
+        "de": "Ein Baum wirft einen Schatten von 24 m. Zur gleichen Zeit wirft ein 2 m hoher Pfahl einen Schatten von 4 m. Wie hoch ist der Baum in Metern?",
+        "tr": "Bir ağacın gölgesi 24 m. Aynı anda, 2 m boyundaki bir direğin gölgesi 4 m. Ağaç kaç metre boyunda?",
+        "es": "Un árbol proyecta una sombra de 24 m. Al mismo tiempo, un poste de 2 m de altura proyecta una sombra de 4 m. ¿Cuánto mide de altura el árbol en metros?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "shadow",
+          "text": {
+            "en": "shadow",
+            "de": "Schatten",
+            "tr": "gölge",
+            "es": "sombra"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_srt_b_5__g2",
+      "concept": "ccss_hsg_srt_b_5",
+      "text": {
+        "en": "A tree casts a shadow of 18 m. At the same time, a 1.5 m tall post casts a shadow of 3 m. How tall is the tree in metres?",
+        "de": "Ein Baum wirft einen Schatten von 18 m. Zur gleichen Zeit wirft ein 1,5 m hoher Pfahl einen Schatten von 3 m. Wie hoch ist der Baum in Metern?",
+        "tr": "Bir ağacın gölgesi 18 m. Aynı anda, 1,5 m boyundaki bir direğin gölgesi 3 m. Ağaç kaç metre boyunda?",
+        "es": "Un árbol proyecta una sombra de 18 m. Al mismo tiempo, un poste de 1,5 m de altura proyecta una sombra de 3 m. ¿Cuánto mide de altura el árbol en metros?"
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "shadow",
+          "text": {
+            "en": "shadow",
+            "de": "Schatten",
+            "tr": "gölge",
+            "es": "sombra"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_srt_b_5__g4",
+      "concept": "ccss_hsg_srt_b_5",
+      "text": {
+        "en": "Triangle ABC is similar to triangle DEF. Side AB is 2 cm and the matching side DE is 7 cm. Side BC is 5 cm. What is the length of the matching side EF in centimetres?",
+        "de": "Das Dreieck ABC ist ähnlich zum Dreieck DEF. Die Seite AB ist 2 cm lang und die entsprechende Seite DE ist 7 cm lang. Die Seite BC ist 5 cm lang. Wie lang ist die entsprechende Seite EF in Zentimetern?",
+        "tr": "ABC üçgeni DEF üçgenine benzerdir. AB kenarı 2 cm ve karşılık gelen DE kenarı 7 cm. BC kenarı 5 cm. Karşılık gelen EF kenarının uzunluğu kaç santimetredir?",
+        "es": "El triángulo ABC es semejante al triángulo DEF. El lado AB mide 2 cm y el lado correspondiente DE mide 7 cm. El lado BC mide 5 cm. ¿Cuál es la longitud en centímetros del lado correspondiente EF?"
+      },
+      "answer": "17.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "similar",
+          "text": {
+            "en": "similar",
+            "de": "ähnlich",
+            "tr": "benzer",
+            "es": "semejante"
+          }
+        },
+        {
+          "id": "matching",
+          "text": {
+            "en": "matching",
+            "de": "entsprechende",
+            "tr": "karşılık gelen",
+            "es": "correspondiente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_srt_b_5__g6",
+      "concept": "ccss_hsg_srt_b_5",
+      "text": {
+        "en": "In triangle PQR, angle P is 58 degrees and angle Q is 47 degrees. What is the measure in degrees of angle R?",
+        "de": "Im Dreieck PQR ist der Winkel P 58 Grad und der Winkel Q 47 Grad. Wie groß ist der Winkel R in Grad?",
+        "tr": "PQR üçgeninde P açısı 58 derece ve Q açısı 47 derece. R açısının ölçüsü kaç derecedir?",
+        "es": "En el triángulo PQR, el ángulo P mide 58 grados y el ángulo Q mide 47 grados. ¿Cuánto mide en grados el ángulo R?"
+      },
+      "answer": "75",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "angle",
+          "text": {
+            "en": "angle",
+            "de": "Winkel",
+            "tr": "açı",
+            "es": "ángulo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_srt_b_5__g7",
+      "concept": "ccss_hsg_srt_b_5",
+      "text": {
+        "en": "Triangle ABC is similar to triangle DEF. Side AB is 5 cm and the matching side DE is 3 cm. Side BC is 4 cm. What is the length of the matching side EF in centimetres?",
+        "de": "Das Dreieck ABC ist ähnlich zum Dreieck DEF. Die Seite AB ist 5 cm lang und die entsprechende Seite DE ist 3 cm lang. Die Seite BC ist 4 cm lang. Wie lang ist die entsprechende Seite EF in Zentimetern?",
+        "tr": "ABC üçgeni DEF üçgenine benzerdir. AB kenarı 5 cm ve karşılık gelen DE kenarı 3 cm. BC kenarı 4 cm. Karşılık gelen EF kenarının uzunluğu kaç santimetredir?",
+        "es": "El triángulo ABC es semejante al triángulo DEF. El lado AB mide 5 cm y el lado correspondiente DE mide 3 cm. El lado BC mide 4 cm. ¿Cuál es la longitud en centímetros del lado correspondiente EF?"
+      },
+      "answer": "2.4",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "similar",
+          "text": {
+            "en": "similar",
+            "de": "ähnlich",
+            "tr": "benzer",
+            "es": "semejante"
+          }
+        },
+        {
+          "id": "matching",
+          "text": {
+            "en": "matching",
+            "de": "entsprechende",
+            "tr": "karşılık gelen",
+            "es": "correspondiente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_srt_b_5__g8",
+      "concept": "ccss_hsg_srt_b_5",
+      "text": {
+        "en": "In triangle PQR, angle P is 40 degrees and angle Q is 75 degrees. What is the measure in degrees of angle R?",
+        "de": "Im Dreieck PQR ist der Winkel P 40 Grad und der Winkel Q 75 Grad. Wie groß ist der Winkel R in Grad?",
+        "tr": "PQR üçgeninde P açısı 40 derece ve Q açısı 75 derece. R açısının ölçüsü kaç derecedir?",
+        "es": "En el triángulo PQR, el ángulo P mide 40 grados y el ángulo Q mide 75 grados. ¿Cuánto mide en grados el ángulo R?"
+      },
+      "answer": "65",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "angle",
+          "text": {
+            "en": "angle",
+            "de": "Winkel",
+            "tr": "açı",
+            "es": "ángulo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

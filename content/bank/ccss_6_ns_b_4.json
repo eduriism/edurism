@@ -1,0 +1,339 @@
+{
+  "concept": "ccss_6_ns_b_4",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_6_ns_b_4_2",
+      "concept": "ccss_6_ns_b_4",
+      "answer": "30",
+      "answer_type": "integer",
+      "text": {
+        "de": "Was ist das kleinste gemeinsame Vielfache von 10 und 15?",
+        "en": "What is the least common multiple of 10 and 15?",
+        "tr": "10 ve 15 sayılarının en küçük ortak katı nedir?",
+        "es": "¿Cuál es el mínimo común múltiplo de 10 y 15?"
+      },
+      "key_terms": [
+        {
+          "id": "least_common_multiple",
+          "text": {
+            "de": "kleinste gemeinsame Vielfache",
+            "en": "least common multiple",
+            "tr": "en küçük ortak kat",
+            "es": "mínimo común múltiplo"
+          }
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "im_6_8",
+      "source_ref": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 6, Unit 7, Lesson 17, Practice Problem 2, part 3",
+        "url": "https://im.kendallhunt.com/MS/students/1/7/17/practice.html"
+      },
+      "origin": "imported",
+      "review": "human"
+    },
+    {
+      "id": "ccss_6_ns_b_4_3",
+      "concept": "ccss_6_ns_b_4",
+      "answer": "3",
+      "answer_type": "integer",
+      "text": {
+        "de": "Was ist der größte gemeinsame Teiler von 42 und 15?",
+        "en": "What is the greatest common factor of 42 and 15?",
+        "tr": "42 ve 15 sayılarının en büyük ortak çarpanı nedir?",
+        "es": "¿Cuál es el máximo común divisor de 42 y 15?"
+      },
+      "key_terms": [
+        {
+          "id": "greatest_common_factor",
+          "text": {
+            "de": "größte gemeinsame Teiler",
+            "en": "greatest common factor",
+            "tr": "en büyük ortak çarpan",
+            "es": "máximo común divisor"
+          }
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "im_6_8",
+      "source_ref": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 6, Unit 7, Lesson 16, Practice Problem 2, part 2",
+        "url": "https://im.kendallhunt.com/MS/students/1/7/16/practice.html"
+      },
+      "origin": "imported",
+      "review": "human"
+    },
+    {
+      "id": "ccss_6_ns_b_4__g1",
+      "concept": "ccss_6_ns_b_4",
+      "text": {
+        "en": "What is the least common multiple of 8 and 12?",
+        "de": "Was ist das kleinste gemeinsame Vielfache von 8 und 12?",
+        "tr": "8 ve 12 sayılarının en küçük ortak katı nedir?",
+        "es": "¿Cuál es el mínimo común múltiplo de 8 y 12?"
+      },
+      "answer": "24",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "least_common_multiple",
+          "text": {
+            "en": "least common multiple",
+            "de": "kleinste gemeinsame Vielfache",
+            "tr": "en küçük ortak katı",
+            "es": "mínimo común múltiplo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_b_4__g2",
+      "concept": "ccss_6_ns_b_4",
+      "text": {
+        "en": "What is the greatest common factor of 54 and 81?",
+        "de": "Was ist der größte gemeinsame Teiler von 54 und 81?",
+        "tr": "54 ve 81 sayılarının en büyük ortak böleni nedir?",
+        "es": "¿Cuál es el máximo común divisor de 54 y 81?"
+      },
+      "answer": "27",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "greatest_common_factor",
+          "text": {
+            "en": "greatest common factor",
+            "de": "größte gemeinsame Teiler",
+            "tr": "en büyük ortak böleni",
+            "es": "máximo común divisor"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_b_4__g3",
+      "concept": "ccss_6_ns_b_4",
+      "text": {
+        "en": "The sum $ 45 + 30$ can be written as $k(m + n)$ where $m$ and $n$ have no common factor and $k$ is as large as possible. What is $k$?",
+        "de": "Die Summe $ 45 + 30$ kann als $k(m + n)$ geschrieben werden, wobei $m$ und $n$ keinen gemeinsamen Teiler haben und $k$ so groß wie möglich ist. Was ist $k$?",
+        "tr": "$ 45 + 30$ toplamı $k(m + n)$ biçiminde yazılabilir; burada $m$ ve $n$'nin ortak böleni yoktur ve $k$ mümkün olduğunca büyüktür. $k$ kaçtır?",
+        "es": "La suma $ 45 + 30$ se puede escribir como $k(m + n)$, donde $m$ y $n$ no tienen ningún factor común y $k$ es lo más grande posible. ¿Cuál es $k$?"
+      },
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "common_factor",
+          "text": {
+            "en": "common factor",
+            "de": "gemeinsamen Teiler",
+            "tr": "ortak böleni",
+            "es": "factor común"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_b_4__g4",
+      "concept": "ccss_6_ns_b_4",
+      "text": {
+        "en": "The sum $ 36 + 8$ can be written as $k(m + n)$ where $m$ and $n$ have no common factor and $k$ is as large as possible. What is $k$?",
+        "de": "Die Summe $ 36 + 8$ kann als $k(m + n)$ geschrieben werden, wobei $m$ und $n$ keinen gemeinsamen Teiler haben und $k$ so groß wie möglich ist. Was ist $k$?",
+        "tr": "$ 36 + 8$ toplamı $k(m + n)$ biçiminde yazılabilir; burada $m$ ve $n$'nin ortak böleni yoktur ve $k$ mümkün olduğunca büyüktür. $k$ kaçtır?",
+        "es": "La suma $ 36 + 8$ se puede escribir como $k(m + n)$, donde $m$ y $n$ no tienen ningún factor común y $k$ es lo más grande posible. ¿Cuál es $k$?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "common_factor",
+          "text": {
+            "en": "common factor",
+            "de": "gemeinsamen Teiler",
+            "tr": "ortak böleni",
+            "es": "factor común"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_b_4__g5",
+      "concept": "ccss_6_ns_b_4",
+      "text": {
+        "en": "Two bus routes stop every 5 minutes and every 7 minutes. After how many minutes will they both stop together again? Count from the start.",
+        "de": "Zwei Buslinien halten alle 5 Minuten bzw. alle 7 Minuten. Nach wie vielen Minuten halten sie wieder gemeinsam? Zähle ab dem Start.",
+        "tr": "İki otobüs hattı her 5 dakikada bir ve her 7 dakikada bir durak yapıyor. Başlangıçtan itibaren kaç dakika sonra ikisi yeniden birlikte durak yapacak? Başlangıçtan saymaya devam edin.",
+        "es": "Dos líneas de autobús paran cada 5 minutos y cada 7 minutos. ¿Después de cuántos minutos volverán a parar juntas? Cuenta desde el inicio."
+      },
+      "answer": "35",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "stop",
+          "text": {
+            "en": "stop",
+            "de": "halten",
+            "tr": "durak",
+            "es": "parar"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_b_4__g6",
+      "concept": "ccss_6_ns_b_4",
+      "text": {
+        "en": "Two bus routes stop every 6 minutes and every 8 minutes. After how many minutes will they both stop together again? Count from the start.",
+        "de": "Zwei Buslinien halten alle 6 Minuten bzw. alle 8 Minuten. Nach wie vielen Minuten halten sie wieder gemeinsam? Zähle ab dem Start.",
+        "tr": "İki otobüs hattı her 6 dakikada bir ve her 8 dakikada bir durak yapıyor. Başlangıçtan itibaren kaç dakika sonra ikisi yeniden birlikte durak yapacak? Başlangıçtan saymaya devam edin.",
+        "es": "Dos líneas de autobús paran cada 6 minutos y cada 8 minutos. ¿Después de cuántos minutos volverán a parar juntas? Cuenta desde el inicio."
+      },
+      "answer": "24",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "stop",
+          "text": {
+            "en": "stop",
+            "de": "halten",
+            "tr": "durak",
+            "es": "parar"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_b_4__g7",
+      "concept": "ccss_6_ns_b_4",
+      "text": {
+        "en": "What is the least common multiple of 4 and 6?",
+        "de": "Was ist das kleinste gemeinsame Vielfache von 4 und 6?",
+        "tr": "4 ve 6 sayılarının en küçük ortak katı nedir?",
+        "es": "¿Cuál es el mínimo común múltiplo de 4 y 6?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "least_common_multiple",
+          "text": {
+            "en": "least common multiple",
+            "de": "kleinste gemeinsame Vielfache",
+            "tr": "en küçük ortak katı",
+            "es": "mínimo común múltiplo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_b_4__g8",
+      "concept": "ccss_6_ns_b_4",
+      "text": {
+        "en": "What is the greatest common factor of 36 and 48?",
+        "de": "Was ist der größte gemeinsame Teiler von 36 und 48?",
+        "tr": "36 ve 48 sayılarının en büyük ortak böleni nedir?",
+        "es": "¿Cuál es el máximo común divisor de 36 y 48?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "greatest_common_factor",
+          "text": {
+            "en": "greatest common factor",
+            "de": "größte gemeinsame Teiler",
+            "tr": "en büyük ortak böleni",
+            "es": "máximo común divisor"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

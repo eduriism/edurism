@@ -1,0 +1,321 @@
+{
+  "concept": "ccss_8_ee_b_5",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 3,
+    "accepted_by_check": 9
+  },
+  "questions": [
+    {
+      "id": "ccss_8_ee_b_5__g1",
+      "concept": "ccss_8_ee_b_5",
+      "text": {
+        "en": "The line $y = 7x$ passes through the origin. What is the slope of this line?",
+        "de": "Die Gerade $y = 7x$ geht durch den Ursprung. Wie groß ist die Steigung dieser Geraden?",
+        "tr": "$y = 7x$ doğrusu orijinden geçmektedir. Bu doğrunun eğimi nedir?",
+        "es": "La recta $y = 7x$ pasa por el origen. ¿Cuál es la pendiente de esta recta?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "slope",
+          "text": {
+            "en": "slope",
+            "de": "Steigung",
+            "tr": "eğimi",
+            "es": "pendiente"
+          }
+        },
+        {
+          "id": "origin",
+          "text": {
+            "en": "origin",
+            "de": "Ursprung",
+            "tr": "orijin",
+            "es": "origen"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_b_5__g2",
+      "concept": "ccss_8_ee_b_5",
+      "text": {
+        "en": "A cyclist rides 45 km in 3 hours at a steady speed. What is the unit rate in kilometres per hour?",
+        "de": "Ein Radfahrer fährt 45 km in 3 Stunden mit gleichmäßiger Geschwindigkeit. Wie groß ist die Einheitsrate in Kilometern pro Stunde?",
+        "tr": "Bir bisikletçi 3 saatte sabit bir hızla 45 km yol gidiyor. Saatteki birim hız kaç kilometredir?",
+        "es": "Un ciclista recorre 45 km en 3 horas a una velocidad constante. ¿Cuál es la tasa unitaria en kilómetros por hora?"
+      },
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "unit_rate",
+          "text": {
+            "en": "unit rate",
+            "de": "Einheitsrate",
+            "tr": "birim hız",
+            "es": "tasa unitaria"
+          }
+        },
+        {
+          "id": "steady",
+          "text": {
+            "en": "steady",
+            "de": "gleichmäßiger",
+            "tr": "sabit",
+            "es": "constante"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_b_5__g3",
+      "concept": "ccss_8_ee_b_5",
+      "text": {
+        "en": "The line $y = 5x$ passes through the origin. What is the slope of this line?",
+        "de": "Die Gerade $y = 5x$ geht durch den Ursprung. Wie groß ist die Steigung dieser Geraden?",
+        "tr": "$y = 5x$ doğrusu orijinden geçmektedir. Bu doğrunun eğimi nedir?",
+        "es": "La recta $y = 5x$ pasa por el origen. ¿Cuál es la pendiente de esta recta?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "slope",
+          "text": {
+            "en": "slope",
+            "de": "Steigung",
+            "tr": "eğimi",
+            "es": "pendiente"
+          }
+        },
+        {
+          "id": "origin",
+          "text": {
+            "en": "origin",
+            "de": "Ursprung",
+            "tr": "orijin",
+            "es": "origen"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_b_5__g4",
+      "concept": "ccss_8_ee_b_5",
+      "text": {
+        "en": "The line $y = 3/2x$ passes through the origin. What is the slope of this line?",
+        "de": "Die Gerade $y = 3/2x$ geht durch den Ursprung. Wie groß ist die Steigung dieser Geraden?",
+        "tr": "$y = 3/2x$ doğrusu orijinden geçmektedir. Bu doğrunun eğimi nedir?",
+        "es": "La recta $y = 3/2x$ pasa por el origen. ¿Cuál es la pendiente de esta recta?"
+      },
+      "answer": "1.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "slope",
+          "text": {
+            "en": "slope",
+            "de": "Steigung",
+            "tr": "eğimi",
+            "es": "pendiente"
+          }
+        },
+        {
+          "id": "origin",
+          "text": {
+            "en": "origin",
+            "de": "Ursprung",
+            "tr": "orijin",
+            "es": "origen"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_b_5__g5",
+      "concept": "ccss_8_ee_b_5",
+      "text": {
+        "en": "A cyclist rides 21 km in 6 hours at a steady speed. What is the unit rate in kilometres per hour?",
+        "de": "Ein Radfahrer fährt 21 km in 6 Stunden mit gleichmäßiger Geschwindigkeit. Wie groß ist die Einheitsrate in Kilometern pro Stunde?",
+        "tr": "Bir bisikletçi 6 saatte sabit bir hızla 21 km yol gidiyor. Saatteki birim hız kaç kilometredir?",
+        "es": "Un ciclista recorre 21 km en 6 horas a una velocidad constante. ¿Cuál es la tasa unitaria en kilómetros por hora?"
+      },
+      "answer": "3.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "unit_rate",
+          "text": {
+            "en": "unit rate",
+            "de": "Einheitsrate",
+            "tr": "birim hız",
+            "es": "tasa unitaria"
+          }
+        },
+        {
+          "id": "steady",
+          "text": {
+            "en": "steady",
+            "de": "gleichmäßiger",
+            "tr": "sabit",
+            "es": "constante"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_b_5__g6",
+      "concept": "ccss_8_ee_b_5",
+      "text": {
+        "en": "A tap fills a tank so that the total water is $y = 8x$ litres after $x$ minutes. How many litres does it add per minute?",
+        "de": "Ein Wasserhahn füllt einen Tank so, dass die Gesamtmenge Wasser nach $x$ Minuten $y = 8x$ Liter beträgt. Wie viele Liter fließen pro Minute hinzu?",
+        "tr": "Bir musluk bir depoyu, $x$ dakika sonra toplam su miktarı $y = 8x$ litre olacak şekilde doldurmaktadır. Dakikada kaç litre su ekler?",
+        "es": "Un grifo llena un tanque de modo que el agua total es $y = 8x$ litros después de $x$ minutos. ¿Cuántos litros añade por minuto?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "litres",
+          "text": {
+            "en": "litres",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_b_5__g7",
+      "concept": "ccss_8_ee_b_5",
+      "text": {
+        "en": "A cyclist rides 60 km in 4 hours at a steady speed. What is the unit rate in kilometres per hour?",
+        "de": "Ein Radfahrer fährt 60 km in 4 Stunden mit gleichmäßiger Geschwindigkeit. Wie groß ist die Einheitsrate in Kilometern pro Stunde?",
+        "tr": "Bir bisikletçi 4 saatte sabit bir hızla 60 km yol gidiyor. Saatteki birim hız kaç kilometredir?",
+        "es": "Un ciclista recorre 60 km en 4 horas a una velocidad constante. ¿Cuál es la tasa unitaria en kilómetros por hora?"
+      },
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "unit_rate",
+          "text": {
+            "en": "unit rate",
+            "de": "Einheitsrate",
+            "tr": "birim hız",
+            "es": "tasa unitaria"
+          }
+        },
+        {
+          "id": "steady",
+          "text": {
+            "en": "steady",
+            "de": "gleichmäßiger",
+            "tr": "sabit",
+            "es": "constante"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_b_5__g8",
+      "concept": "ccss_8_ee_b_5",
+      "text": {
+        "en": "A tap fills a tank so that the total water is $y = 12x$ litres after $x$ minutes. How many litres does it add per minute?",
+        "de": "Ein Wasserhahn füllt einen Tank so, dass die Gesamtmenge Wasser nach $x$ Minuten $y = 12x$ Liter beträgt. Wie viele Liter fließen pro Minute hinzu?",
+        "tr": "Bir musluk bir depoyu, $x$ dakika sonra toplam su miktarı $y = 12x$ litre olacak şekilde doldurmaktadır. Dakikada kaç litre su ekler?",
+        "es": "Un grifo llena un tanque de modo que el agua total es $y = 12x$ litros después de $x$ minutos. ¿Cuántos litros añade por minuto?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "litres",
+          "text": {
+            "en": "litres",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

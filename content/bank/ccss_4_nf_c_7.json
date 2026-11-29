@@ -1,0 +1,247 @@
+{
+  "concept": "ccss_4_nf_c_7",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_4_nf_c_7__g1",
+      "concept": "ccss_4_nf_c_7",
+      "text": {
+        "en": "Write the decimal 0.6 as a number of hundredths. How many hundredths are in 0.6?",
+        "de": "Schreibe die Dezimalzahl 0,6 als Anzahl Hundertstel. Wie viele Hundertstel sind in 0,6 enthalten?",
+        "tr": "Ondalık sayı 0,6'yı yüzde kaç tane olarak yazın. 0,6 içinde kaç tane yüzde (yüzdelik) vardır?",
+        "es": "Escribe el decimal 0,6 como un número de centésimas. ¿Cuántas centésimas hay en 0,6?"
+      },
+      "answer": "60",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "hundredths",
+          "text": {
+            "en": "hundredths",
+            "de": "Hundertstel",
+            "tr": "yüzde",
+            "es": "centésimas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_c_7__g2",
+      "concept": "ccss_4_nf_c_7",
+      "text": {
+        "en": "Ali has 3.5 euros and Sam has 3.45 euros. How many euros more does the person with more money have?",
+        "de": "Ali hat 3,5 Euro und Sam hat 3,45 Euro. Wie viele Euro mehr hat die Person mit mehr Geld?",
+        "tr": "Ali'nin 3,5 euro, Sam'in ise 3,45 eurosu var. Daha çok parası olan kişinin kaç euro fazlası vardır?",
+        "es": "Ali tiene 3,5 euros y Sam tiene 3,45 euros. ¿Cuántos euros más tiene la persona que tiene más dinero?"
+      },
+      "answer": "0.05",
+      "answer_type": "decimal",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_c_7__g3",
+      "concept": "ccss_4_nf_c_7",
+      "text": {
+        "en": "Ali has 12.08 euros and Sam has 12.8 euros. How many euros more does the person with more money have?",
+        "de": "Ali hat 12,08 Euro und Sam hat 12,8 Euro. Wie viele Euro mehr hat die Person mit mehr Geld?",
+        "tr": "Ali'nin 12,08 euro, Sam'in ise 12,8 euro parası var. Daha çok parası olan kişinin kaç euro fazlası vardır?",
+        "es": "Ali tiene 12,08 euros y Sam tiene 12,8 euros. ¿Cuántos euros más tiene la persona que tiene más dinero?"
+      },
+      "answer": "0.72",
+      "answer_type": "decimal",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_c_7__g4",
+      "concept": "ccss_4_nf_c_7",
+      "text": {
+        "en": "Two rods are 2.05 metres and 2.5 metres long. How many hundredths of a metre longer is the longer rod than the shorter rod?",
+        "de": "Zwei Stäbe sind 2,05 Meter und 2,5 Meter lang. Wie viele Hundertstel Meter ist der längere Stab länger als der kürzere Stab?",
+        "tr": "İki çubuğun uzunluğu 2,05 metre ve 2,5 metredir. Uzun çubuk, kısa çubuktan kaç yüzde metre daha uzundur?",
+        "es": "Dos varillas miden 2,05 metros y 2,5 metros de largo. ¿Cuántas centésimas de metro más larga es la varilla más larga que la varilla más corta?"
+      },
+      "answer": "45",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "hundredths",
+          "text": {
+            "en": "hundredths",
+            "de": "Hundertstel",
+            "tr": "yüzde",
+            "es": "centésimas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_c_7__g5",
+      "concept": "ccss_4_nf_c_7",
+      "text": {
+        "en": "A runner's times are 10.25 seconds and 10.5 seconds. What is the difference between the two times, in seconds?",
+        "de": "Die Zeiten eines Läufers sind 10,25 Sekunden und 10,5 Sekunden. Wie groß ist der Unterschied zwischen den beiden Zeiten in Sekunden?",
+        "tr": "Bir koşucunun süreleri 10,25 saniye ve 10,5 saniyedir. İki süre arasındaki fark kaç saniyedir?",
+        "es": "Los tiempos de un corredor son 10,25 segundos y 10,5 segundos. ¿Cuál es la diferencia entre los dos tiempos, en segundos?"
+      },
+      "answer": "0.25",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "difference",
+          "text": {
+            "en": "difference",
+            "de": "Unterschied",
+            "tr": "fark",
+            "es": "diferencia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_c_7__g6",
+      "concept": "ccss_4_nf_c_7",
+      "text": {
+        "en": "Two rods are 1.4 metres and 1.31 metres long. How many hundredths of a metre longer is the longer rod than the shorter rod?",
+        "de": "Zwei Stäbe sind 1,4 Meter und 1,31 Meter lang. Wie viele Hundertstel Meter ist der längere Stab länger als der kürzere Stab?",
+        "tr": "İki çubuğun uzunluğu 1,4 metre ve 1,31 metredir. Uzun çubuk, kısa çubuktan kaç yüzde metre daha uzundur?",
+        "es": "Dos varillas miden 1,4 metros y 1,31 metros de largo. ¿Cuántas centésimas de metro más larga es la varilla más larga que la varilla más corta?"
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "hundredths",
+          "text": {
+            "en": "hundredths",
+            "de": "Hundertstel",
+            "tr": "yüzde",
+            "es": "centésimas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_c_7__g7",
+      "concept": "ccss_4_nf_c_7",
+      "text": {
+        "en": "Write the decimal 0.37 as a number of hundredths. How many hundredths are in 0.37?",
+        "de": "Schreibe die Dezimalzahl 0,37 als Anzahl Hundertstel. Wie viele Hundertstel sind in 0,37 enthalten?",
+        "tr": "Ondalık sayı 0,37'yi yüzde kaç tane olarak yazın. 0,37 içinde kaç tane yüzde (yüzdelik) vardır?",
+        "es": "Escribe el decimal 0,37 como un número de centésimas. ¿Cuántas centésimas hay en 0,37?"
+      },
+      "answer": "37",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "hundredths",
+          "text": {
+            "en": "hundredths",
+            "de": "Hundertstel",
+            "tr": "yüzde",
+            "es": "centésimas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_c_7__g8",
+      "concept": "ccss_4_nf_c_7",
+      "text": {
+        "en": "A runner's times are 21.07 seconds and 21.7 seconds. What is the difference between the two times, in seconds?",
+        "de": "Die Zeiten eines Läufers sind 21,07 Sekunden und 21,7 Sekunden. Wie groß ist der Unterschied zwischen den beiden Zeiten in Sekunden?",
+        "tr": "Bir koşucunun süreleri 21,07 saniye ve 21,7 saniyedir. İki süre arasındaki fark kaç saniyedir?",
+        "es": "Los tiempos de un corredor son 21,07 segundos y 21,7 segundos. ¿Cuál es la diferencia entre los dos tiempos, en segundos?"
+      },
+      "answer": "0.63",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "difference",
+          "text": {
+            "en": "difference",
+            "de": "Unterschied",
+            "tr": "fark",
+            "es": "diferencia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

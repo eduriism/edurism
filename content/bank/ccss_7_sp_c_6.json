@@ -1,0 +1,357 @@
+{
+  "concept": "ccss_7_sp_c_6",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_7_sp_c_6_1",
+      "concept": "ccss_7_sp_c_6",
+      "answer": "5",
+      "answer_type": "integer",
+      "text": {
+        "de": "Ein Glücksrad hat vier gleich große Felder. In jedem Feld steht ein Buchstabe aus dem Wort „MATH“. Du drehst das Glücksrad 20-mal. Ungefähr wie oft wird es auf A landen?",
+        "en": "A spinner has four equal sections, with one letter from the word “MATH” in each section. You spin the spinner 20 times. About how many times do you expect it will land on A?",
+        "tr": "Bir çarkın dört eşit bölümü vardır ve her bölümde “MATH” kelimesindeki harflerden biri yazmaktadır. Çarkı 20 kez çeviriyorsun. Çark kaç kez A üzerine duracak sence yaklaşık olarak?",
+        "es": "Una ruleta tiene cuatro sectores iguales, y en cada sector hay una letra de la palabra “MATH”. Haces girar la ruleta 20 veces. ¿Aproximadamente cuántas veces esperas que caiga en A?"
+      },
+      "key_terms": [
+        {
+          "id": "spinner",
+          "text": {
+            "de": "Glücksrad",
+            "en": "spinner",
+            "tr": "çark",
+            "es": "ruleta"
+          }
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "im_6_8",
+      "source_ref": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 8, Lesson 4, Practice Problem 3, part 1",
+        "url": "https://im.kendallhunt.com/MS/students/2/8/4/practice.html"
+      },
+      "origin": "imported",
+      "review": "human"
+    },
+    {
+      "id": "ccss_7_sp_c_6_2",
+      "concept": "ccss_7_sp_c_6",
+      "answer": "43/60",
+      "answer_type": "fraction",
+      "text": {
+        "de": "Andre nimmt 60-mal einen Block aus einer Tüte und stellt fest, dass 43 davon grün waren. Welche Wahrscheinlichkeit sollte Andre für das Ziehen eines grünen Blocks aus dieser Tüte schätzen?",
+        "en": "Andre picks a block out of a bag 60 times and notes that 43 of them were green. What should Andre estimate for the probability of picking out a green block from this bag?",
+        "tr": "Andre bir torbadan 60 kez bir blok çekiyor ve bunların 43 tanesinin yeşil olduğunu not ediyor. Andre, bu torbadan yeşil bir blok çekmenin olasılığını nasıl tahmin etmelidir?",
+        "es": "Andre saca un bloque de una bolsa 60 veces y anota que 43 de ellos eran verdes. ¿Qué debería estimar Andre como probabilidad de sacar un bloque verde de esta bolsa?"
+      },
+      "key_terms": [
+        {
+          "id": "probability",
+          "text": {
+            "de": "Wahrscheinlichkeit",
+            "en": "probability",
+            "tr": "olasılık",
+            "es": "probabilidad"
+          }
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "im_6_8",
+      "source_ref": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 8, Lesson 5, Practice Problem 2, part 1",
+        "url": "https://im.kendallhunt.com/MS/students/2/8/5/practice.html"
+      },
+      "origin": "imported",
+      "review": "human"
+    },
+    {
+      "id": "ccss_7_sp_c_6__g1",
+      "concept": "ccss_7_sp_c_6",
+      "text": {
+        "en": "A bag has marbles, and the chance of picking a red marble is 3/5. You pick one marble and put it back, 150 times. About how many red marbles do you expect to pick?",
+        "tr": "Bir torbada bilyeler var ve kırmızı bir bilye seçme olasılığı 3/5. Bir bilye seçip yerine geri koyuyorsunuz ve bunu 150 kez yapıyorsunuz. Yaklaşık kaç kırmızı bilye seçmeyi beklersiniz?",
+        "es": "Una bolsa tiene canicas, y la probabilidad de sacar una canica roja es 3/5. Sacas una canica y la devuelves a la bolsa, 150 veces. ¿Aproximadamente cuántas canicas rojas esperas sacar?"
+      },
+      "answer": "90",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "marble",
+          "text": {
+            "en": "marbles",
+            "tr": "bilye",
+            "es": "canicas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_sp_c_6__g2",
+      "concept": "ccss_7_sp_c_6",
+      "text": {
+        "en": "A coin is tossed 80 times. Heads has probability 1/2. Predict how many tosses will land on heads, as a whole number of tosses.",
+        "tr": "Bir madeni para 80 kez atılıyor. Tura gelme olasılığı 1/2'dir. Kaç atışın tura geleceğini tam sayı olarak tahmin edin.",
+        "es": "Se lanza una moneda 80 veces. La probabilidad de que salga cara es 1/2. Predice cuántos lanzamientos caerán en cara, como un número entero de lanzamientos."
+      },
+      "answer": "40",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "tosses",
+          "text": {
+            "en": "tosses",
+            "tr": "atış",
+            "es": "lanzamientos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_sp_c_6__g3",
+      "concept": "ccss_7_sp_c_6",
+      "text": {
+        "en": "A spinner lands on blue with probability 0.3. The spinner is spun 500 times. About how many spins will land on blue?",
+        "de": "Ein Spinner landet mit der Wahrscheinlichkeit 0,3 auf Blau. Der Spinner wird 500-mal gedreht. Ungefähr wie oft landet er auf Blau?",
+        "tr": "Bir çark mavi üzerinde durma olasılığı 0,3. Çark 500 kez çevriliyor. Yaklaşık kaç çevirmede mavi üzerinde durur?",
+        "es": "Una ruleta cae en azul con probabilidad 0,3. La ruleta se gira 500 veces. ¿Aproximadamente cuántas veces caerá en azul?"
+      },
+      "answer": "150",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "spinner",
+          "text": {
+            "en": "spinner",
+            "de": "Spinner",
+            "tr": "çark",
+            "es": "ruleta"
+          }
+        },
+        {
+          "id": "probability",
+          "text": {
+            "en": "probability",
+            "de": "Wahrscheinlichkeit",
+            "tr": "olasılık",
+            "es": "probabilidad"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_sp_c_6__g4",
+      "concept": "ccss_7_sp_c_6",
+      "text": {
+        "en": "A number cube is rolled 600 times. The chance of rolling a 3 or 6 is $\\frac{1}{3}$. About how many rolls should show a 3 or 6?",
+        "de": "Ein Würfel wird 600-mal geworfen. Die Chance, eine 3 oder eine 6 zu werfen, beträgt $\\frac{1}{3}$. Ungefähr wie viele Würfe sollten eine 3 oder eine 6 zeigen?",
+        "tr": "Bir zar 600 kez atılıyor. 3 veya 6 gelme olasılığı $\\frac{1}{3}$. Yaklaşık kaç atışta 3 veya 6 gelmesini beklersin?",
+        "es": "Se lanza un cubo numerado 600 veces. La probabilidad de sacar un 3 o un 6 es $\\frac{1}{3}$. ¿Aproximadamente cuántos lanzamientos deberían mostrar un 3 o un 6?"
+      },
+      "answer": "200",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "number_cube",
+          "text": {
+            "en": "number cube",
+            "de": "Würfel",
+            "tr": "zar",
+            "es": "cubo numerado"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_sp_c_6__g5",
+      "concept": "ccss_7_sp_c_6",
+      "text": {
+        "en": "A factory makes light bulbs. The chance that one bulb is faulty is 0.02. In a batch of 1500 bulbs, about how many bulbs would you expect to be faulty?",
+        "de": "Eine Fabrik stellt Glühbirnen her. Die Wahrscheinlichkeit, dass eine Glühbirne fehlerhaft ist, beträgt 0,02. Bei einer Charge von 1500 Glühbirnen, wie viele Glühbirnen würdest du ungefähr als fehlerhaft erwarten?",
+        "tr": "Bir fabrika ampul üretiyor. Bir ampulün arızalı olma olasılığı 0,02. 1500 ampullük bir partide yaklaşık kaç ampulün arızalı olmasını beklersin?",
+        "es": "Una fábrica fabrica bombillas. La probabilidad de que una bombilla sea defectuosa es 0,02. En un lote de 1500 bombillas, ¿cuántas bombillas esperarías que fueran defectuosas?"
+      },
+      "answer": "30",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "faulty",
+          "text": {
+            "en": "faulty",
+            "de": "fehlerhaft",
+            "tr": "arızalı",
+            "es": "defectuosa"
+          }
+        },
+        {
+          "id": "batch",
+          "text": {
+            "en": "batch",
+            "de": "Charge",
+            "tr": "parti",
+            "es": "lote"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_sp_c_6__g6",
+      "concept": "ccss_7_sp_c_6",
+      "text": {
+        "en": "A bag has marbles, and the chance of picking a red marble is 1/4. You pick one marble and put it back, 200 times. About how many red marbles do you expect to pick?",
+        "tr": "Bir torbada bilyeler var ve kırmızı bir bilye seçme olasılığı 1/4'tür. Bir bilye seçiyorsunuz, geri koyuyorsunuz ve bunu 200 kez yapıyorsunuz. Yaklaşık kaç kırmızı bilye seçmeyi beklersiniz?",
+        "es": "Una bolsa tiene canicas, y la probabilidad de sacar una canica roja es 1/4. Sacas una canica y la vuelves a meter en la bolsa, 200 veces. ¿Aproximadamente cuántas canicas rojas esperas sacar?"
+      },
+      "answer": "50",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "marble",
+          "text": {
+            "en": "marbles",
+            "tr": "bilye",
+            "es": "canicas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_sp_c_6__g7",
+      "concept": "ccss_7_sp_c_6",
+      "text": {
+        "en": "A spinner lands on blue with probability 0.45. The spinner is spun 300 times. About how many spins will land on blue?",
+        "tr": "Bir çark mavi üzerinde durma olasılığı 0,45. Çark 300 kez çevriliyor. Yaklaşık kaç çevirmede mavi üzerinde durur?",
+        "de": "Ein Spinner landet mit einer Wahrscheinlichkeit von 0,45 auf Blau. Der Spinner wird 300 Mal gedreht. Ungefähr wie oft landet der Spinner auf Blau?",
+        "es": "Una ruleta cae en azul con una probabilidad de 0,45. La ruleta se gira 300 veces. ¿Aproximadamente cuántos giros caerán en azul?"
+      },
+      "answer": "135",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "spinner",
+          "text": {
+            "en": "spinner",
+            "tr": "çark",
+            "de": "Spinner",
+            "es": "ruleta"
+          }
+        },
+        {
+          "id": "probability",
+          "text": {
+            "en": "probability",
+            "tr": "olasılık",
+            "de": "Wahrscheinlichkeit",
+            "es": "probabilidad"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "de": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_sp_c_6__g8",
+      "concept": "ccss_7_sp_c_6",
+      "text": {
+        "en": "A number cube is rolled 360 times. The chance of rolling a 3 or 6 is $\\frac{1}{3}$. About how many rolls should show a 3 or 6?",
+        "de": "Ein Würfel wird 360-mal geworfen. Die Chance, eine 3 oder eine 6 zu werfen, beträgt $\\frac{1}{3}$. Ungefähr wie viele Würfe sollten eine 3 oder eine 6 zeigen?",
+        "tr": "Bir zar 360 kez atılıyor. 3 veya 6 gelme olasılığı $\\frac{1}{3}$. Yaklaşık kaç atışta 3 veya 6 gelmesini beklersin?",
+        "es": "Se lanza un cubo numerado 360 veces. La probabilidad de sacar un 3 o un 6 es $\\frac{1}{3}$. ¿Aproximadamente cuántos lanzamientos deberían mostrar un 3 o un 6?"
+      },
+      "answer": "120",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "number_cube",
+          "text": {
+            "en": "number cube",
+            "de": "Würfel",
+            "tr": "zar",
+            "es": "cubo numerado"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

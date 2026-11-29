@@ -1,0 +1,257 @@
+{
+  "concept": "ccss_hsa_apr_a_1",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 10
+  },
+  "questions": [
+    {
+      "id": "ccss_hsa_apr_a_1__g1",
+      "concept": "ccss_hsa_apr_a_1",
+      "text": {
+        "en": "Let $p(x) = x^3 + 2x$ and $q(x) = x - 3$. Find the constant term of $p(x) \\cdot q(x)$.",
+        "de": "Seien $p(x) = x^3 + 2x$ und $q(x) = x - 3$. Finde das absolute Glied von $p(x) \\cdot q(x)$.",
+        "tr": "$p(x) = x^3 + 2x$ ve $q(x) = x - 3$ olsun. $p(x) \\cdot q(x)$ ifadesinin sabit terimini bulun.",
+        "es": "Sea $p(x) = x^3 + 2x$ y $q(x) = x - 3$. Halla el término independiente de $p(x) \\cdot q(x)$."
+      },
+      "answer": "0",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "constant_term",
+          "text": {
+            "en": "constant term",
+            "de": "absolute Glied",
+            "tr": "sabit terimini",
+            "es": "término independiente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_apr_a_1__g2",
+      "concept": "ccss_hsa_apr_a_1",
+      "text": {
+        "en": "Subtract $(5x^2 + 4x - 1)$ from $(3x^2 - x + 6)$. What is the coefficient of $x^2$ in the result?",
+        "de": "Subtrahiere $(5x^2 + 4x - 1)$ von $(3x^2 - x + 6)$. Wie groß ist der Koeffizient von $x^2$ im Ergebnis?",
+        "tr": "$(3x^2 - x + 6)$ ifadesinden $(5x^2 + 4x - 1)$ ifadesini çıkarın. Sonucun $x^2$ katsayısı nedir?",
+        "es": "Resta $(5x^2 + 4x - 1)$ de $(3x^2 - x + 6)$. ¿Cuál es el coeficiente de $x^2$ en el resultado?"
+      },
+      "answer": "-2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "coefficient",
+          "text": {
+            "en": "coefficient",
+            "de": "Koeffizient",
+            "tr": "katsayısı",
+            "es": "coeficiente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_apr_a_1__g3",
+      "concept": "ccss_hsa_apr_a_1",
+      "text": {
+        "en": "Expand $(x + 4)(x - 9)$ and find the coefficient of $x$.",
+        "de": "Multipliziere $(x + 4)(x - 9)$ aus und finde den Koeffizienten von $x$.",
+        "tr": "$(x + 4)(x - 9)$ ifadesini açın ve $x$ teriminin katsayısını bulun.",
+        "es": "Desarrolla $(x + 4)(x - 9)$ y halla el coeficiente de $x$."
+      },
+      "answer": "-5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "coefficient",
+          "text": {
+            "en": "coefficient",
+            "de": "Koeffizient",
+            "tr": "katsayısını",
+            "es": "coeficiente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_apr_a_1__g4",
+      "concept": "ccss_hsa_apr_a_1",
+      "text": {
+        "en": "Let $p(x) = 4x + 1$ and $q(x) = x^2 - 2$. Find the value of $p(x) \\cdot q(x)$ at $x = 1$.",
+        "de": "Seien $p(x) = 4x + 1$ und $q(x) = x^2 - 2$. Finde den Wert von $p(x) \\cdot q(x)$ bei $x = 1$.",
+        "tr": "$p(x) = 4x + 1$ ve $q(x) = x^2 - 2$ olsun. $x = 1$ için $p(x) \\cdot q(x)$ değerini bulun.",
+        "es": "Sea $p(x) = 4x + 1$ y $q(x) = x^2 - 2$. Halla el valor de $p(x) \\cdot q(x)$ cuando $x = 1$."
+      },
+      "answer": "-5",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_apr_a_1__g5",
+      "concept": "ccss_hsa_apr_a_1",
+      "text": {
+        "en": "Subtract $(2x^2 + 4x - 1)$ from $(7x^2 - x + 6)$. What is the coefficient of $x^2$ in the result?",
+        "de": "Subtrahiere $(2x^2 + 4x - 1)$ von $(7x^2 - x + 6)$. Wie groß ist der Koeffizient von $x^2$ im Ergebnis?",
+        "tr": "$(7x^2 - x + 6)$ ifadesinden $(2x^2 + 4x - 1)$ ifadesini çıkarın. Sonucun $x^2$ katsayısı nedir?",
+        "es": "Resta $(2x^2 + 4x - 1)$ de $(7x^2 - x + 6)$. ¿Cuál es el coeficiente de $x^2$ en el resultado?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "coefficient",
+          "text": {
+            "en": "coefficient",
+            "de": "Koeffizient",
+            "tr": "katsayısı",
+            "es": "coeficiente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_apr_a_1__g6",
+      "concept": "ccss_hsa_apr_a_1",
+      "text": {
+        "en": "Expand $(x + 3)(x - 5)$ and find the coefficient of $x$.",
+        "de": "Multipliziere $(x + 3)(x - 5)$ aus und finde den Koeffizienten von $x$.",
+        "tr": "$(x + 3)(x - 5)$ ifadesini açın ve $x$ teriminin katsayısını bulun.",
+        "es": "Desarrolla $(x + 3)(x - 5)$ y halla el coeficiente de $x$."
+      },
+      "answer": "-2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "coefficient",
+          "text": {
+            "en": "coefficient",
+            "de": "Koeffizient",
+            "tr": "katsayısını",
+            "es": "coeficiente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_apr_a_1__g7",
+      "concept": "ccss_hsa_apr_a_1",
+      "text": {
+        "en": "Let $p(x) = x^3 + 4x$ and $q(x) = x - 5$. Find the constant term of $p(x) \\cdot q(x)$.",
+        "de": "Seien $p(x) = x^3 + 4x$ und $q(x) = x - 5$. Finde das absolute Glied von $p(x) \\cdot q(x)$.",
+        "tr": "$p(x) = x^3 + 4x$ ve $q(x) = x - 5$ olsun. $p(x) \\cdot q(x)$ ifadesinin sabit terimini bulun.",
+        "es": "Sea $p(x) = x^3 + 4x$ y $q(x) = x - 5$. Halla el término independiente de $p(x) \\cdot q(x)$."
+      },
+      "answer": "0",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "constant_term",
+          "text": {
+            "en": "constant term",
+            "de": "absolute Glied",
+            "tr": "sabit terimini",
+            "es": "término independiente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_apr_a_1__g8",
+      "concept": "ccss_hsa_apr_a_1",
+      "text": {
+        "en": "Expand $(x + 7)(x - 2)$ and find the coefficient of $x$.",
+        "de": "Multipliziere $(x + 7)(x - 2)$ aus und finde den Koeffizienten von $x$.",
+        "tr": "$(x + 7)(x - 2)$ ifadesini açın ve $x$ teriminin katsayısını bulun.",
+        "es": "Desarrolla $(x + 7)(x - 2)$ y halla el coeficiente de $x$."
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "coefficient",
+          "text": {
+            "en": "coefficient",
+            "de": "Koeffizient",
+            "tr": "katsayısını",
+            "es": "coeficiente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

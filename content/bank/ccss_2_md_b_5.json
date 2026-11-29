@@ -1,0 +1,247 @@
+{
+  "concept": "ccss_2_md_b_5",
+  "assessable": true,
+  "stats": {
+    "candidates": 14,
+    "rejected_by_code": 0,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_2_md_b_5__g1",
+      "concept": "ccss_2_md_b_5",
+      "text": {
+        "en": "Ali walks 48 m along a path. Then he walks 39 m more. What is the total length he walks in metres?",
+        "de": "Ali geht 48 m entlang eines Weges. Dann geht er noch 39 m weiter. Wie lang ist die gesamte Strecke, die er in Metern geht?",
+        "tr": "Ali bir yol boyunca 48 m yürüyor. Sonra 39 m daha yürüyor. Yürüdüğü toplam uzunluk metre cinsinden kaçtır?",
+        "es": "Ali camina 48 m por un sendero. Luego camina 39 m más. ¿Cuál es la longitud total que camina en metros?"
+      },
+      "answer": "87",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_md_b_5__g2",
+      "concept": "ccss_2_md_b_5",
+      "text": {
+        "en": "Ali walks 34 m along a path. Then he walks 27 m more. What is the total length he walks in metres?",
+        "de": "Ali geht 34 m entlang eines Weges. Dann geht er noch 27 m weiter. Wie lang ist die gesamte Strecke, die er in Metern geht?",
+        "tr": "Ali bir yol boyunca 34 m yürüyor. Sonra 27 m daha yürüyor. Yürüdüğü toplam uzunluk metre cinsinden nedir?",
+        "es": "Ali camina 34 m por un sendero. Luego camina 27 m más. ¿Cuál es la longitud total que camina en metros?"
+      },
+      "answer": "61",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_md_b_5__g3",
+      "concept": "ccss_2_md_b_5",
+      "text": {
+        "en": "A rope is 80 m long. A second rope is 29 m shorter than the first rope. What is the length of the second rope in metres?",
+        "de": "Ein Seil ist 80 m lang. Ein zweites Seil ist 29 m kürzer als das erste Seil. Wie lang ist das zweite Seil in Metern?",
+        "tr": "Bir ip 80 m uzunluğundadır. İkinci ip, birinci ipten 29 m daha kısadır. İkinci ipin uzunluğu kaç metredir?",
+        "es": "Una cuerda mide 80 m de largo. Una segunda cuerda es 29 m más corta que la primera cuerda. ¿Cuál es la longitud de la segunda cuerda en metros?"
+      },
+      "answer": "51",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "shorter",
+          "text": {
+            "en": "shorter",
+            "de": "kürzer",
+            "tr": "daha kısadır",
+            "es": "más corta"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_md_b_5__g4",
+      "concept": "ccss_2_md_b_5",
+      "text": {
+        "en": "A ribbon is 90 cm long. Sam cuts off 37 cm. How many centimetres of ribbon are left?",
+        "de": "Ein Band ist 90 cm lang. Sam schneidet 37 cm ab. Wie viele Zentimeter Band sind noch übrig?",
+        "tr": "Bir kurdele 90 cm uzunluğundadır. Sam 37 cm kesip alır. Kurdeleden kaç santimetre kalır?",
+        "es": "Una cinta mide 90 cm de largo. Sam corta 37 cm. ¿Cuántos centímetros de cinta quedan?"
+      },
+      "answer": "53",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "centimetres",
+          "text": {
+            "en": "centimetres",
+            "de": "Zentimeter",
+            "tr": "santimetre",
+            "es": "centímetros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_md_b_5__g5",
+      "concept": "ccss_2_md_b_5",
+      "text": {
+        "en": "A pencil is 12 cm long. A pen is 7 cm longer than the pencil. How long is the pen in centimetres?",
+        "de": "Ein Bleistift ist 12 cm lang. Ein Stift ist 7 cm länger als der Bleistift. Wie lang ist der Stift in Zentimetern?",
+        "tr": "Bir kurşun kalem 12 cm uzunluğundadır. Bir kalem, kurşun kalemden 7 cm daha uzundur. Kalem santimetre cinsinden kaç cm uzunluğundadır?",
+        "es": "Un lápiz mide 12 cm de largo. Un bolígrafo es 7 cm más largo que el lápiz. ¿Cuánto mide el bolígrafo en centímetros?"
+      },
+      "answer": "19",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "longer",
+          "text": {
+            "en": "longer",
+            "de": "länger",
+            "tr": "daha uzun",
+            "es": "más largo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_md_b_5__g6",
+      "concept": "ccss_2_md_b_5",
+      "text": {
+        "en": "A ribbon is 58 cm long. Sam cuts off 23 cm. How many centimetres of ribbon are left?",
+        "de": "Ein Band ist 58 cm lang. Sam schneidet 23 cm ab. Wie viele Zentimeter Band sind noch übrig?",
+        "tr": "Bir kurdelenin uzunluğu 58 cm. Sam 23 cm kesip alıyor. Geriye kaç santimetre kurdele kalır?",
+        "es": "Una cinta mide 58 cm de largo. Sam corta 23 cm. ¿Cuántos centímetros de cinta quedan?"
+      },
+      "answer": "35",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "centimetres",
+          "text": {
+            "en": "centimetres",
+            "de": "Zentimeter",
+            "tr": "santimetre",
+            "es": "centímetros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_md_b_5__g7",
+      "concept": "ccss_2_md_b_5",
+      "text": {
+        "en": "A pencil is 8 cm long. A pen is 5 cm longer than the pencil. How long is the pen in centimetres?",
+        "de": "Ein Bleistift ist 8 cm lang. Ein Stift ist 5 cm länger als der Bleistift. Wie lang ist der Stift in Zentimetern?",
+        "tr": "Bir kurşun kalemin uzunluğu 8 cm. Bir kalem, kurşun kalemden 5 cm daha uzun. Kalem santimetre cinsinden kaç cm uzunluğunda?",
+        "es": "Un lápiz mide 8 cm de largo. Un bolígrafo es 5 cm más largo que el lápiz. ¿Cuánto mide el bolígrafo en centímetros?"
+      },
+      "answer": "13",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "longer",
+          "text": {
+            "en": "longer",
+            "de": "länger",
+            "tr": "daha uzun",
+            "es": "más largo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_md_b_5__g8",
+      "concept": "ccss_2_md_b_5",
+      "text": {
+        "en": "A rope is 64 m long. A second rope is 15 m shorter than the first rope. What is the length of the second rope in metres?",
+        "de": "Ein Seil ist 64 m lang. Ein zweites Seil ist 15 m kürzer als das erste Seil. Wie lang ist das zweite Seil in Metern?",
+        "tr": "Bir ip 64 m uzunluğundadır. İkinci ip, birinci iptten 15 m daha kısadır. İkinci ipin uzunluğu kaç metredir?",
+        "es": "Una cuerda mide 64 m de largo. Una segunda cuerda es 15 m más corta que la primera cuerda. ¿Cuál es la longitud de la segunda cuerda en metros?"
+      },
+      "answer": "49",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "shorter",
+          "text": {
+            "en": "shorter",
+            "de": "kürzer",
+            "tr": "kısadır",
+            "es": "más corta"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

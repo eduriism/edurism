@@ -1,0 +1,10 @@
+{
+  "concept": "uni_calculus_2__substitution_rule",
+  "assessable": true,
+  "stats": {
+    "candidates": 18,
+    "rejected_by_code": 12,
+    "accepted_by_check": 0
+  },
+  "questions": []
+}

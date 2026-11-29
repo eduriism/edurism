@@ -1,0 +1,256 @@
+{
+  "concept": "ccss_hsn_cn_a_3",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 3,
+    "accepted_by_check": 10
+  },
+  "questions": [
+    {
+      "id": "ccss_hsn_cn_a_3__g1",
+      "concept": "ccss_hsn_cn_a_3",
+      "text": {
+        "en": "Write $\\frac{1}{3 + 4i}$ in the form $x + yi$. What is the real part $x$?",
+        "de": "Schreibe $\\frac{1}{3 + 4i}$ in der Form $x + yi$. Was ist der Realteil $x$?",
+        "tr": "$\\frac{1}{3 + 4i}$ ifadesini $x + yi$ biçiminde yazın. Gerçek kısım $x$ nedir?",
+        "es": "Escribe $\\frac{1}{3 + 4i}$ en la forma $x + yi$. ¿Cuál es la parte real $x$?"
+      },
+      "answer": "0.12",
+      "answer_type": "decimal",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_a_3__g2",
+      "concept": "ccss_hsn_cn_a_3",
+      "text": {
+        "en": "Find the imaginary part of the quotient $\\frac{1 + 2i}{3 + 4i}$.",
+        "de": "Finde den Imaginärteil des Quotienten $\\frac{1 + 2i}{3 + 4i}$.",
+        "tr": "$\\frac{1 + 2i}{3 + 4i}$ bölümünün sanal kısmını bulun.",
+        "es": "Halla la parte imaginaria del cociente $\\frac{1 + 2i}{3 + 4i}$."
+      },
+      "answer": "0.08",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "quotient",
+          "text": {
+            "en": "quotient",
+            "de": "Quotienten",
+            "tr": "bölüm",
+            "es": "cociente"
+          }
+        },
+        {
+          "id": "imaginary_part",
+          "text": {
+            "en": "imaginary",
+            "de": "Imaginärteil",
+            "tr": "sanal",
+            "es": "imaginaria"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_a_3__g3",
+      "concept": "ccss_hsn_cn_a_3",
+      "text": {
+        "en": "Find the modulus of the complex number $z = 3 + 4i$. Use $|z| = \\sqrt{x^2 + y^2}$ for $z = x + yi$.",
+        "de": "Finde den Betrag der komplexen Zahl $z = 3 + 4i$. Verwende $|z| = \\sqrt{x^2 + y^2}$ für $z = x + yi$.",
+        "tr": "$z = 3 + 4i$ karmaşık sayısının modülünü bulun. $z = x + yi$ için $|z| = \\sqrt{x^2 + y^2}$ kullanın.",
+        "es": "Halla el módulo del número complejo $z = 3 + 4i$. Usa $|z| = \\sqrt{x^2 + y^2}$ para $z = x + yi$."
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "modulus",
+          "text": {
+            "en": "modulus",
+            "de": "Betrag",
+            "tr": "modülü",
+            "es": "módulo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_a_3__g4",
+      "concept": "ccss_hsn_cn_a_3",
+      "text": {
+        "en": "Let $z = -4 + i$. What is the product $z\\bar{z}$, where $\\bar{z}$ is the conjugate of $z$?",
+        "de": "Sei $z = -4 + i$. Was ist das Produkt $z\\bar{z}$, wobei $\\bar{z}$ die konjugierte Zahl von $z$ ist?",
+        "tr": "$z = -4 + i$ olsun. $\\bar{z}$, $z$'nin eşleniği olmak üzere $z\\bar{z}$ çarpımı nedir?",
+        "es": "Sea $z = -4 + i$. ¿Cuál es el producto $z\\bar{z}$, donde $\\bar{z}$ es el conjugado de $z$?"
+      },
+      "answer": "17",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "conjugate",
+          "text": {
+            "en": "conjugate",
+            "de": "konjugierte",
+            "tr": "eşleniği",
+            "es": "conjugado"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_a_3__g5",
+      "concept": "ccss_hsn_cn_a_3",
+      "text": {
+        "en": "Find the modulus of the complex number $z = 6 - 8i$. Use $|z| = \\sqrt{x^2 + y^2}$ for $z = x + yi$.",
+        "de": "Finde den Betrag der komplexen Zahl $z = 6 - 8i$. Verwende $|z| = \\sqrt{x^2 + y^2}$ für $z = x + yi$.",
+        "tr": "$z = 6 - 8i$ karmaşık sayısının modülünü bulun. $z = x + yi$ için $|z| = \\sqrt{x^2 + y^2}$ kullanın.",
+        "es": "Halla el módulo del número complejo $z = 6 - 8i$. Usa $|z| = \\sqrt{x^2 + y^2}$ para $z = x + yi$."
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "modulus",
+          "text": {
+            "en": "modulus",
+            "de": "Betrag",
+            "tr": "modülü",
+            "es": "módulo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_a_3__g6",
+      "concept": "ccss_hsn_cn_a_3",
+      "text": {
+        "en": "Write $\\frac{1}{1 + i}$ in the form $x + yi$. What is the real part $x$?",
+        "de": "Schreibe $\\frac{1}{1 + i}$ in der Form $x + yi$. Was ist der Realteil $x$?",
+        "tr": "$\\frac{1}{1 + i}$ ifadesini $x + yi$ biçiminde yazın. Gerçek kısım $x$ nedir?",
+        "es": "Escribe $\\frac{1}{1 + i}$ en la forma $x + yi$. ¿Cuál es la parte real $x$?"
+      },
+      "answer": "0.5",
+      "answer_type": "decimal",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_a_3__g7",
+      "concept": "ccss_hsn_cn_a_3",
+      "text": {
+        "en": "Let $z = 2 + 3i$. What is the product $z\\bar{z}$, where $\\bar{z}$ is the conjugate of $z$?",
+        "de": "Sei $z = 2 + 3i$. Was ist das Produkt $z\\bar{z}$, wobei $\\bar{z}$ die konjugierte Zahl von $z$ ist?",
+        "tr": "$z = 2 + 3i$ olsun. $\\bar{z}$, $z$'nin eşleniği olmak üzere $z\\bar{z}$ çarpımı nedir?",
+        "es": "Sea $z = 2 + 3i$. ¿Cuál es el producto $z\\bar{z}$, donde $\\bar{z}$ es el conjugado de $z$?"
+      },
+      "answer": "13",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "conjugate",
+          "text": {
+            "en": "conjugate",
+            "de": "konjugierte",
+            "tr": "eşleniği",
+            "es": "conjugado"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_a_3__g8",
+      "concept": "ccss_hsn_cn_a_3",
+      "text": {
+        "en": "Find the modulus of the complex number $z = 5 + 12i$. Use $|z| = \\sqrt{x^2 + y^2}$ for $z = x + yi$.",
+        "de": "Finde den Betrag der komplexen Zahl $z = 5 + 12i$. Verwende $|z| = \\sqrt{x^2 + y^2}$ für $z = x + yi$.",
+        "tr": "$z = 5 + 12i$ karmaşık sayısının modülünü bulun. $z = x + yi$ için $|z| = \\sqrt{x^2 + y^2}$ kullanın.",
+        "es": "Halla el módulo del número complejo $z = 5 + 12i$. Usa $|z| = \\sqrt{x^2 + y^2}$ para $z = x + yi$."
+      },
+      "answer": "13",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "modulus",
+          "text": {
+            "en": "modulus",
+            "de": "Betrag",
+            "tr": "modülü",
+            "es": "módulo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

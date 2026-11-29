@@ -1,0 +1,267 @@
+{
+  "concept": "uni_calculus_1__increasing_decreasing_test",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 14
+  },
+  "questions": [
+    {
+      "id": "uni_calculus_1__increasing_decreasing_test__g1",
+      "concept": "uni_calculus_1__increasing_decreasing_test",
+      "text": {
+        "en": "Let $f(x) = x^3 - 12x$. Find the value of $x$ in $(0, \\infty)$ where $f$ has a local minimum. Give your answer as a number.",
+        "de": "Sei $f(x) = x^3 - 12x$. Finde den Wert von $x$ in $(0, \\infty)$, an dem $f$ ein lokales Minimum hat. Gib deine Antwort als Zahl an.",
+        "tr": "$f(x) = x^3 - 12x$ olsun. $(0, \\infty)$ aralığında $f$ fonksiyonunun yerel minimum noktasına sahip olduğu $x$ değerini bulun. Cevabınızı bir sayı olarak verin.",
+        "es": "Sea $f(x) = x^3 - 12x$. Halla el valor de $x$ en $(0, \\infty)$ donde $f$ tiene un mínimo local. Da tu respuesta como un número."
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "local_minimum",
+          "text": {
+            "en": "local minimum",
+            "de": "lokales Minimum",
+            "tr": "yerel minimum",
+            "es": "mínimo local"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__increasing_decreasing_test__g2",
+      "concept": "uni_calculus_1__increasing_decreasing_test",
+      "text": {
+        "en": "Let $f(x) = x^2 - 6x + 5$. At what value of $x$ does $f$ have a local minimum?",
+        "de": "Sei $f(x) = x^2 - 6x + 5$. Bei welchem Wert von $x$ hat $f$ ein lokales Minimum?",
+        "tr": "$f(x) = x^2 - 6x + 5$ olsun. $f$ fonksiyonu hangi $x$ değerinde yerel minimuma sahiptir?",
+        "es": "Sea $f(x) = x^2 - 6x + 5$. ¿En qué valor de $x$ tiene $f$ un mínimo local?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "local_minimum",
+          "text": {
+            "en": "local minimum",
+            "de": "lokales Minimum",
+            "tr": "yerel minimum",
+            "es": "mínimo local"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__increasing_decreasing_test__g3",
+      "concept": "uni_calculus_1__increasing_decreasing_test",
+      "text": {
+        "en": "Let $f(x) = x^4 - 2x^2$. Find the value of $x > 0$ where $f$ has a local minimum.",
+        "de": "Sei $f(x) = x^4 - 2x^2$. Finde den Wert von $x > 0$, an dem $f$ ein lokales Minimum hat.",
+        "tr": "$f(x) = x^4 - 2x^2$ olsun. $f$ fonksiyonunun yerel minimuma sahip olduğu $x > 0$ değerini bulun.",
+        "es": "Sea $f(x) = x^4 - 2x^2$. Halla el valor de $x > 0$ donde $f$ tiene un mínimo local."
+      },
+      "answer": "1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "local_minimum",
+          "text": {
+            "en": "local minimum",
+            "de": "lokales Minimum",
+            "tr": "yerel minimum",
+            "es": "mínimo local"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__increasing_decreasing_test__g4",
+      "concept": "uni_calculus_1__increasing_decreasing_test",
+      "text": {
+        "en": "Let $f(x) = x^2 - 4x + 5$. At what value of $x$ does $f$ have a local minimum?",
+        "de": "Sei $f(x) = x^2 - 4x + 5$. Bei welchem Wert von $x$ hat $f$ ein lokales Minimum?",
+        "tr": "$f(x) = x^2 - 4x + 5$ olsun. $f$ fonksiyonu hangi $x$ değerinde yerel minimuma sahiptir?",
+        "es": "Sea $f(x) = x^2 - 4x + 5$. ¿En qué valor de $x$ tiene $f$ un mínimo local?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "local_minimum",
+          "text": {
+            "en": "local minimum",
+            "de": "lokales Minimum",
+            "tr": "yerel minimum",
+            "es": "mínimo local"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__increasing_decreasing_test__g5",
+      "concept": "uni_calculus_1__increasing_decreasing_test",
+      "text": {
+        "en": "Let $f(x) = \\ln(x) - 2x$ for $x > 0$. Find the value of $x$ where $f$ has a local maximum.",
+        "de": "Sei $f(x) = \\ln(x) - 2x$ für $x > 0$. Finde den Wert von $x$, an dem $f$ ein lokales Maximum hat.",
+        "tr": "$x > 0$ için $f(x) = \\ln(x) - 2x$ olsun. $f$ fonksiyonunun yerel maksimuma sahip olduğu $x$ değerini bulun.",
+        "es": "Sea $f(x) = \\ln(x) - 2x$ para $x > 0$. Halla el valor de $x$ donde $f$ tiene un máximo local."
+      },
+      "answer": "0.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "local_maximum",
+          "text": {
+            "en": "local maximum",
+            "de": "lokales Maximum",
+            "tr": "yerel maksimum",
+            "es": "máximo local"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__increasing_decreasing_test__g6",
+      "concept": "uni_calculus_1__increasing_decreasing_test",
+      "text": {
+        "en": "Let $f(x) = x e^{-2x}$. Find the value of $x$ where $f$ has a local maximum.",
+        "de": "Sei $f(x) = x e^{-2x}$. Finde den Wert von $x$, an dem $f$ ein lokales Maximum hat.",
+        "tr": "$f(x) = x e^{-2x}$ olsun. $f$ fonksiyonunun yerel maksimuma sahip olduğu $x$ değerini bulun.",
+        "es": "Sea $f(x) = x e^{-2x}$. Halla el valor de $x$ donde $f$ tiene un máximo local."
+      },
+      "answer": "0.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "local_maximum",
+          "text": {
+            "en": "local maximum",
+            "de": "lokales Maximum",
+            "tr": "yerel maksimum",
+            "es": "máximo local"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__increasing_decreasing_test__g7",
+      "concept": "uni_calculus_1__increasing_decreasing_test",
+      "text": {
+        "en": "Let $f(x) = x^3 - 27x$. Find the value of $x$ in $(0, \\infty)$ where $f$ has a local minimum. Give your answer as a number.",
+        "de": "Sei $f(x) = x^3 - 27x$. Finde den Wert von $x$ in $(0, \\infty)$, an dem $f$ ein lokales Minimum hat. Gib deine Antwort als Zahl an.",
+        "tr": "$f(x) = x^3 - 27x$ olsun. $(0, \\infty)$ aralığında $f$ fonksiyonunun yerel minimum noktasına sahip olduğu $x$ değerini bulun. Cevabınızı bir sayı olarak verin.",
+        "es": "Sea $f(x) = x^3 - 27x$. Halla el valor de $x$ en $(0, \\infty)$ donde $f$ tiene un mínimo local. Da tu respuesta como un número."
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "local_minimum",
+          "text": {
+            "en": "local minimum",
+            "de": "lokales Minimum",
+            "tr": "yerel minimum",
+            "es": "mínimo local"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__increasing_decreasing_test__g8",
+      "concept": "uni_calculus_1__increasing_decreasing_test",
+      "text": {
+        "en": "Let $f(x) = x e^{-x}$. Find the value of $x$ where $f$ has a local maximum.",
+        "de": "Sei $f(x) = x e^{-x}$. Finde den Wert von $x$, an dem $f$ ein lokales Maximum hat.",
+        "tr": "$f(x) = x e^{-x}$ olsun. $f$ fonksiyonunun yerel maksimuma sahip olduğu $x$ değerini bulun.",
+        "es": "Sea $f(x) = x e^{-x}$. Halla el valor de $x$ donde $f$ tiene un máximo local."
+      },
+      "answer": "1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "local_maximum",
+          "text": {
+            "en": "local maximum",
+            "de": "lokales Maximum",
+            "tr": "yerel maksimum",
+            "es": "máximo local"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

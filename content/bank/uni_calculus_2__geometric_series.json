@@ -1,0 +1,227 @@
+{
+  "concept": "uni_calculus_2__geometric_series",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 11
+  },
+  "questions": [
+    {
+      "id": "uni_calculus_2__geometric_series__g1",
+      "concept": "uni_calculus_2__geometric_series",
+      "text": {
+        "en": "Let $S = 8 + 8r + 8r^2 + \\cdots$ with $r = -1/2$. What is $S$? Give the answer as a fraction.",
+        "de": "Sei $S = 8 + 8r + 8r^2 + \\cdots$ mit $r = -1/2$. Was ist $S$? Gib die Antwort als Bruch an.",
+        "tr": "$S = 8 + 8r + 8r^2 + \\cdots$ ve $r = -1/2$ olsun. $S$ kaçtır? Cevabı kesir olarak verin.",
+        "es": "Sea $S = 8 + 8r + 8r^2 + \\cdots$ con $r = -1/2$. ¿Cuánto vale $S$? Da la respuesta como fracción."
+      },
+      "answer": "16/3",
+      "answer_type": "fraction",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_2__geometric_series__g2",
+      "concept": "uni_calculus_2__geometric_series",
+      "text": {
+        "en": "Find the sum of the series $\\sum_{n=1}^{\\infty} 7\\left(\\frac{1}{5}\\right)^{n-1}$.",
+        "de": "Berechne die Summe der Reihe $\\sum_{n=1}^{\\infty} 7\\left(\\frac{1}{5}\\right)^{n-1}$.",
+        "tr": "$\\sum_{n=1}^{\\infty} 7\\left(\\frac{1}{5}\\right)^{n-1}$ serisinin toplamını bulun.",
+        "es": "Halla la suma de la serie $\\sum_{n=1}^{\\infty} 7\\left(\\frac{1}{5}\\right)^{n-1}$."
+      },
+      "answer": "8.75",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "series",
+          "text": {
+            "en": "series",
+            "de": "Reihe",
+            "tr": "serisinin",
+            "es": "serie"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_2__geometric_series__g3",
+      "concept": "uni_calculus_2__geometric_series",
+      "text": {
+        "en": "Find the sum of the infinite series $\\sum_{n=0}^{\\infty} a\\, r^n$ with $a = 5$ and $r = 1/4$. Give the answer as a fraction.",
+        "de": "Berechne die Summe der unendlichen Reihe $\\sum_{n=0}^{\\infty} a\\, r^n$ mit $a = 5$ und $r = 1/4$. Gib das Ergebnis als Bruch an.",
+        "tr": "$a = 5$ ve $r = 1/4$ için $\\sum_{n=0}^{\\infty} a\\, r^n$ sonsuz serisinin toplamını bulun. Cevabı kesir olarak verin.",
+        "es": "Halla la suma de la serie infinita $\\sum_{n=0}^{\\infty} a\\, r^n$ con $a = 5$ y $r = 1/4$. Da la respuesta como fracción."
+      },
+      "answer": "20/3",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "infinite_series",
+          "text": {
+            "en": "infinite series",
+            "de": "unendlichen Reihe",
+            "tr": "sonsuz serisinin",
+            "es": "serie infinita"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_2__geometric_series__g4",
+      "concept": "uni_calculus_2__geometric_series",
+      "text": {
+        "en": "Find the sum of the series $\\sum_{n=1}^{\\infty} 9\\left(\\frac{1}{4}\\right)^{n-1}$.",
+        "de": "Berechne die Summe der Reihe $\\sum_{n=1}^{\\infty} 9\\left(\\frac{1}{4}\\right)^{n-1}$.",
+        "tr": "$\\sum_{n=1}^{\\infty} 9\\left(\\frac{1}{4}\\right)^{n-1}$ serisinin toplamını bulun.",
+        "es": "Halla la suma de la serie $\\sum_{n=1}^{\\infty} 9\\left(\\frac{1}{4}\\right)^{n-1}$."
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "series",
+          "text": {
+            "en": "series",
+            "de": "Reihe",
+            "tr": "serisinin",
+            "es": "serie"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_2__geometric_series__g5",
+      "concept": "uni_calculus_2__geometric_series",
+      "text": {
+        "en": "Let $S = 12 + 12r + 12r^2 + \\cdots$ with $r = 3/5$. What is $S$?",
+        "de": "Sei $S = 12 + 12r + 12r^2 + \\cdots$ mit $r = 3/5$. Was ist $S$?",
+        "tr": "$S = 12 + 12r + 12r^2 + \\cdots$ ve $r = 3/5$ olsun. $S$ kaçtır?",
+        "es": "Sea $S = 12 + 12r + 12r^2 + \\cdots$ con $r = 3/5$. ¿Cuánto vale $S$?"
+      },
+      "answer": "30",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_2__geometric_series__g6",
+      "concept": "uni_calculus_2__geometric_series",
+      "text": {
+        "en": "Find the sum of the infinite series $\\sum_{n=0}^{\\infty} a\\, r^n$ with $a = 3$ and $r = 1/2$.",
+        "de": "Berechne die Summe der unendlichen Reihe $\\sum_{n=0}^{\\infty} a\\, r^n$ mit $a = 3$ und $r = 1/2$.",
+        "tr": "$a = 3$ ve $r = 1/2$ için $\\sum_{n=0}^{\\infty} a\\, r^n$ sonsuz serisinin toplamını bulun.",
+        "es": "Halla la suma de la serie infinita $\\sum_{n=0}^{\\infty} a\\, r^n$ con $a = 3$ y $r = 1/2$."
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "infinite_series",
+          "text": {
+            "en": "infinite series",
+            "de": "unendlichen Reihe",
+            "tr": "sonsuz serisinin",
+            "es": "serie infinita"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_2__geometric_series__g7",
+      "concept": "uni_calculus_2__geometric_series",
+      "text": {
+        "en": "A saving plan puts 15 euros in the first month, and each later month puts 2/3 times the amount of the month before. Over infinitely many months, what is the total amount saved in euros?",
+        "de": "Ein Sparplan legt im ersten Monat 15 Euro an, und jeder weitere Monat legt das 2/3-Fache des Betrags des Vormonats an. Wie hoch ist der gesamte Betrag in Euro, der über unendlich viele Monate gespart wird?",
+        "tr": "Bir birikim planında ilk ay 15 euro konur ve her sonraki ay, bir önceki ayda konan miktarın 2/3 katı kadar konur. Sonsuz sayıda ay boyunca toplam kaç euro biriktirilir?",
+        "es": "Un plan de ahorro aporta 15 euros en el primer mes, y cada mes posterior aporta 2/3 veces la cantidad del mes anterior. Si se continúa indefinidamente, ¿cuál es el total ahorrado en euros?"
+      },
+      "answer": "45",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_2__geometric_series__g8",
+      "concept": "uni_calculus_2__geometric_series",
+      "text": {
+        "en": "A saving plan puts 20 euros in the first month, and each later month puts 1/4 times the amount of the month before. Over infinitely many months, what is the total amount saved in euros? Give the answer as a fraction.",
+        "de": "Ein Sparplan legt im ersten Monat 20 Euro an, und jeder weitere Monat legt das 1/4-Fache des Betrags des Vormonats an. Wie hoch ist der gesamte Betrag in Euro, der über unendlich viele Monate gespart wird? Gib die Antwort als Bruch an.",
+        "tr": "Bir birikim planında ilk ay 20 euro konur ve her sonraki ay, bir önceki ayda konan miktarın 1/4 katı kadar konur. Sonsuz sayıda ay boyunca toplam kaç euro biriktirilir? Cevabı kesir olarak verin.",
+        "es": "Un plan de ahorro aporta 20 euros en el primer mes, y cada mes posterior aporta 1/4 veces la cantidad del mes anterior. Si se continúa indefinidamente, ¿cuál es el total ahorrado en euros? Da la respuesta como fracción."
+      },
+      "answer": "80/3",
+      "answer_type": "fraction",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

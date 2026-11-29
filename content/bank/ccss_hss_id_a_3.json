@@ -1,0 +1,6 @@
+{
+  "concept": "ccss_hss_id_a_3",
+  "assessable": false,
+  "reason": "The concept is interpretive: it asks learners to compare shape, center and spread of data sets and judge the effect of outliers in context. That is a written explanation, not a single numeric answer, so a short question with one number cannot check it. Only computational sub-skills (such as computing a range or a mean) could be checked, and those are not the concept itself.",
+  "questions": []
+}

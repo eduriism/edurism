@@ -1,0 +1,267 @@
+{
+  "concept": "ccss_7_ee_b_4_b",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 15,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_7_ee_b_4_b__g1",
+      "concept": "ccss_7_ee_b_4_b",
+      "text": {
+        "en": "A baker has 6 kilograms of flour already. She adds 2 kilograms of flour per batch. Find the number of batches that makes her total flour exactly 16 kilograms.",
+        "de": "Eine Bäckerin hat schon 6 Kilogramm Mehl. Sie gibt pro Charge 2 Kilogramm Mehl hinzu. Finde die Anzahl der Chargen, bei der ihr Mehl insgesamt genau 16 Kilogramm ergibt.",
+        "tr": "Bir fırıncının zaten 6 kilogram unu var. Her parti için 2 kilogram un ekliyor. Toplam unun tam olarak 16 kilogram olmasını sağlayan parti sayısını bulun.",
+        "es": "Una panadera ya tiene 6 kilogramos de harina. Ella añade 2 kilogramos de harina por cada tanda. Halla el número de tandas que hace que su total de harina sea exactamente 16 kilogramos."
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "batch",
+          "text": {
+            "en": "batch",
+            "de": "Charge",
+            "tr": "parti",
+            "es": "tanda"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ee_b_4_b__g2",
+      "concept": "ccss_7_ee_b_4_b",
+      "text": {
+        "en": "A gym card costs 25 euros to join, then 12 euros per month. Find the number of months at which the total cost would be exactly 109 euros.",
+        "de": "Eine Fitnesskarte kostet 25 Euro für den Beitritt, danach 12 Euro pro Monat. Finde die Anzahl der Monate, bei der die Gesamtkosten genau 109 Euro betragen.",
+        "tr": "Bir spor salonu kartının üyeliği için 25 euro ödenir, sonrasında ayda 12 euro ödenir. Toplam maliyetin tam olarak 109 euro olacağı ay sayısını bulun.",
+        "es": "Una tarjeta de gimnasio cuesta 25 euros para darse de alta, y luego 12 euros al mes. Halla el número de meses en el que el coste total sería exactamente 109 euros."
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "joining",
+          "text": {
+            "en": "join",
+            "de": "Beitritt",
+            "tr": "üyelik",
+            "es": "darse de alta"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ee_b_4_b__g3",
+      "concept": "ccss_7_ee_b_4_b",
+      "text": {
+        "en": "A phone plan has a fixed fee of 10 euros each month plus 3 euros for each gigabyte used. Find the number of gigabytes at which the bill is exactly 31 euros.",
+        "de": "Ein Handytarif hat eine feste Gebühr von 10 Euro pro Monat plus 3 Euro für jedes verbrauchte Gigabyte. Finde die Anzahl der Gigabyte, bei der die Rechnung genau 31 Euro beträgt.",
+        "tr": "Bir telefon paketinin her ay için sabit ücreti 10 euro, ayrıca kullanılan her gigabayt için 3 euro'dur. Faturanın tam olarak 31 euro olduğu gigabayt sayısını bulun.",
+        "es": "Un plan de teléfono tiene una cuota fija de 10 euros al mes más 3 euros por cada gigabyte usado. Halla el número de gigabytes en el que la factura es exactamente 31 euros."
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "gigabyte",
+          "text": {
+            "en": "gigabyte",
+            "de": "Gigabyte",
+            "tr": "gigabayt",
+            "es": "gigabyte"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ee_b_4_b__g4",
+      "concept": "ccss_7_ee_b_4_b",
+      "text": {
+        "en": "A taxi charges 3 euros to start plus 2 euros per kilometre. Find the distance in kilometres where the fare would exactly equal 15 euros.",
+        "de": "Ein Taxi verlangt 3 Euro Grundgebühr plus 2 Euro pro Kilometer. Finde die Entfernung in Kilometern, bei der der Fahrpreis genau 15 Euro beträgt.",
+        "tr": "Bir taksinin açılış ücreti 3 euro, ayrıca her kilometre için 2 euro'dur. Ücretin tam olarak 15 euro olacağı mesafeyi kilometre cinsinden bulun.",
+        "es": "Un taxi cobra 3 euros por el inicio más 2 euros por kilómetro. Halla la distancia en kilómetros a la que la tarifa sería exactamente 15 euros."
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "kilometre",
+          "text": {
+            "en": "kilometre",
+            "de": "Kilometer",
+            "tr": "kilometre",
+            "es": "kilómetro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ee_b_4_b__g5",
+      "concept": "ccss_7_ee_b_4_b",
+      "text": {
+        "en": "A phone plan has a fixed fee of 8 euros each month plus 2 euros for each gigabyte used. Find the number of gigabytes at which the bill is exactly 20 euros.",
+        "de": "Ein Handytarif hat eine feste Gebühr von 8 Euro pro Monat plus 2 Euro für jedes verbrauchte Gigabyte. Finde die Anzahl der Gigabyte, bei der die Rechnung genau 20 Euro beträgt.",
+        "tr": "Bir telefon paketinin her ay için sabit ücreti 8 euro, ayrıca kullanılan her gigabayt için 2 euro'dur. Faturanın tam olarak 20 euro olduğu gigabayt sayısını bulun.",
+        "es": "Un plan de teléfono tiene una cuota fija de 8 euros al mes más 2 euros por cada gigabyte usado. Halla el número de gigabytes en el que la factura es exactamente 20 euros."
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "gigabyte",
+          "text": {
+            "en": "gigabyte",
+            "de": "Gigabyte",
+            "tr": "gigabayt",
+            "es": "gigabyte"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ee_b_4_b__g6",
+      "concept": "ccss_7_ee_b_4_b",
+      "text": {
+        "en": "A taxi charges 4 euros to start plus 3 euros per kilometre. Find the distance in kilometres where the fare would exactly equal 19 euros.",
+        "de": "Ein Taxi verlangt 4 Euro Grundgebühr plus 3 Euro pro Kilometer. Finde die Entfernung in Kilometern, bei der der Fahrpreis genau 19 Euro beträgt.",
+        "tr": "Bir taksinin açılış ücreti 4 euro, ayrıca her kilometre için 3 euro'dur. Ücretin tam olarak 19 euro olacağı mesafeyi kilometre cinsinden bulun.",
+        "es": "Un taxi cobra 4 euros por el inicio más 3 euros por kilómetro. Halla la distancia en kilómetros a la que la tarifa sería exactamente 19 euros."
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "kilometre",
+          "text": {
+            "en": "kilometre",
+            "de": "Kilometer",
+            "tr": "kilometre",
+            "es": "kilómetro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ee_b_4_b__g7",
+      "concept": "ccss_7_ee_b_4_b",
+      "text": {
+        "en": "A baker has 4 kilograms of flour already. She adds 3 kilograms of flour per batch. Find the number of batches that makes her total flour exactly 19 kilograms.",
+        "de": "Eine Bäckerin hat schon 4 Kilogramm Mehl. Sie gibt pro Charge 3 Kilogramm Mehl hinzu. Finde die Anzahl der Chargen, bei der ihr Mehl insgesamt genau 19 Kilogramm ergibt.",
+        "tr": "Bir fırıncının zaten 4 kilogram unu var. Her parti için 3 kilogram un ekliyor. Toplam unun tam olarak 19 kilogram olmasını sağlayan parti sayısını bulun.",
+        "es": "Una panadera ya tiene 4 kilogramos de harina. Ella añade 3 kilogramos de harina por cada tanda. Halla el número de tandas que hace que su total de harina sea exactamente 19 kilogramos."
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "batch",
+          "text": {
+            "en": "batch",
+            "de": "Charge",
+            "tr": "parti",
+            "es": "tanda"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ee_b_4_b__g8",
+      "concept": "ccss_7_ee_b_4_b",
+      "text": {
+        "en": "A gym card costs 20 euros to join, then 15 euros per month. Find the number of months at which the total cost would be exactly 95 euros.",
+        "de": "Eine Fitnesskarte kostet 20 Euro für den Beitritt, danach 15 Euro pro Monat. Finde die Anzahl der Monate, bei der die Gesamtkosten genau 95 Euro betragen.",
+        "tr": "Bir spor salonu kartının üyeliği için 20 euro ödenir, sonrasında ayda 15 euro ödenir. Toplam maliyetin tam olarak 95 euro olacağı ay sayısını bulun.",
+        "es": "Una tarjeta de gimnasio cuesta 20 euros para darse de alta, y luego 15 euros al mes. Halla el número de meses en el que el coste total sería exactamente 95 euros."
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "joining",
+          "text": {
+            "en": "join",
+            "de": "Beitritt",
+            "tr": "üyelik",
+            "es": "darse de alta"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

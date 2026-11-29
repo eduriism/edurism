@@ -1,0 +1,247 @@
+{
+  "concept": "ccss_hsa_rei_d_11",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 11
+  },
+  "questions": [
+    {
+      "id": "ccss_hsa_rei_d_11__g1",
+      "concept": "ccss_hsa_rei_d_11",
+      "text": {
+        "en": "The line $y = 4x + 5$ and the line $y = -2x - 1$ meet at one point. What is the x-coordinate of that point?",
+        "de": "Die Gerade $y = 4x + 5$ und die Gerade $y = -2x - 1$ schneiden sich in einem Punkt. Wie lautet die x-Koordinate dieses Punktes?",
+        "tr": "$y = 4x + 5$ doğrusu ile $y = -2x - 1$ doğrusu bir noktada kesişiyor. Bu noktanın x-koordinatı nedir?",
+        "es": "La recta $y = 4x + 5$ y la recta $y = -2x - 1$ se cortan en un punto. ¿Cuál es la coordenada x de ese punto?"
+      },
+      "answer": "-1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "x_coordinate",
+          "text": {
+            "en": "x-coordinate",
+            "de": "x-Koordinate",
+            "tr": "x-koordinatı",
+            "es": "coordenada x"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_rei_d_11__g2",
+      "concept": "ccss_hsa_rei_d_11",
+      "text": {
+        "en": "The graphs of $y = \\frac{1}{x}$ and $y = 2$ meet at one point. What is the x-coordinate of that point?",
+        "de": "Die Graphen von $y = \\frac{1}{x}$ und $y = 2$ schneiden sich in einem Punkt. Wie lautet die x-Koordinate dieses Punktes?",
+        "tr": "$y = \\frac{1}{x}$ ve $y = 2$ grafikleri bir noktada kesişiyor. Bu noktanın x-koordinatı nedir?",
+        "es": "Las gráficas de $y = \\frac{1}{x}$ y $y = 2$ se cortan en un punto. ¿Cuál es la coordenada x de ese punto?"
+      },
+      "answer": "0.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "x_coordinate",
+          "text": {
+            "en": "x-coordinate",
+            "de": "x-Koordinate",
+            "tr": "x-koordinatı",
+            "es": "coordenada x"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_rei_d_11__g3",
+      "concept": "ccss_hsa_rei_d_11",
+      "text": {
+        "en": "The line $y = 2x + 1$ and the line $y = -x + 7$ meet at one point. What is the x-coordinate of that point?",
+        "de": "Die Gerade $y = 2x + 1$ und die Gerade $y = -x + 7$ schneiden sich in einem Punkt. Wie lautet die x-Koordinate dieses Punktes?",
+        "tr": "$y = 2x + 1$ doğrusu ile $y = -x + 7$ doğrusu bir noktada kesişiyor. Bu noktanın x-koordinatı nedir?",
+        "es": "La recta $y = 2x + 1$ y la recta $y = -x + 7$ se cortan en un punto. ¿Cuál es la coordenada x de ese punto?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "x_coordinate",
+          "text": {
+            "en": "x-coordinate",
+            "de": "x-Koordinate",
+            "tr": "x-koordinatı",
+            "es": "coordenada x"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_rei_d_11__g4",
+      "concept": "ccss_hsa_rei_d_11",
+      "text": {
+        "en": "The graphs of $y = |x - 2|$ and $y = 3$ meet at two points. Find the larger x-coordinate of these points.",
+        "de": "Die Graphen von $y = |x - 2|$ und $y = 3$ schneiden sich in zwei Punkten. Bestimme die größere x-Koordinate dieser Punkte.",
+        "tr": "$y = |x - 2|$ ve $y = 3$ grafikleri iki noktada kesişiyor. Bu noktaların en büyük x-koordinatını bulun.",
+        "es": "Las gráficas de $y = |x - 2|$ y $y = 3$ se cortan en dos puntos. Halla la mayor coordenada x de estos puntos."
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "x_coordinate",
+          "text": {
+            "en": "x-coordinate",
+            "de": "x-Koordinate",
+            "tr": "x-koordinatı",
+            "es": "coordenada x"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_rei_d_11__g5",
+      "concept": "ccss_hsa_rei_d_11",
+      "text": {
+        "en": "The graphs of $y = \\frac{1}{x}$ and $y = 4$ meet at one point. What is the x-coordinate of that point?",
+        "de": "Die Graphen von $y = \\frac{1}{x}$ und $y = 4$ schneiden sich in einem Punkt. Wie lautet die x-Koordinate dieses Punktes?",
+        "tr": "$y = \\frac{1}{x}$ ve $y = 4$ grafikleri bir noktada kesişiyor. Bu noktanın x-koordinatı nedir?",
+        "es": "Las gráficas de $y = \\frac{1}{x}$ y $y = 4$ se cortan en un punto. ¿Cuál es la coordenada x de ese punto?"
+      },
+      "answer": "0.25",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "x_coordinate",
+          "text": {
+            "en": "x-coordinate",
+            "de": "x-Koordinate",
+            "tr": "x-koordinatı",
+            "es": "coordenada x"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_rei_d_11__g6",
+      "concept": "ccss_hsa_rei_d_11",
+      "text": {
+        "en": "The graphs of $y = |x - 5|$ and $y = 4$ meet at two points. Find the larger x-coordinate of these points.",
+        "de": "Die Graphen von $y = |x - 5|$ und $y = 4$ schneiden sich in zwei Punkten. Bestimme die größere x-Koordinate dieser Punkte.",
+        "tr": "$y = |x - 5|$ ve $y = 4$ grafikleri iki noktada kesişiyor. Bu noktaların en büyük x-koordinatını bulun.",
+        "es": "Las gráficas de $y = |x - 5|$ y $y = 4$ se cortan en dos puntos. Halla la mayor coordenada x de estos puntos."
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "x_coordinate",
+          "text": {
+            "en": "x-coordinate",
+            "de": "x-Koordinate",
+            "tr": "x-koordinatı",
+            "es": "coordenada x"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_rei_d_11__g7",
+      "concept": "ccss_hsa_rei_d_11",
+      "text": {
+        "en": "The graphs of $y = x^2$ and $y = 2x + 3$ cross at a point with $x > 0$. Find the x-coordinate of this point.",
+        "de": "Die Graphen von $y = x^2$ und $y = 2x + 3$ schneiden sich in einem Punkt mit $x > 0$. Bestimme die x-Koordinate dieses Punktes.",
+        "tr": "$y = x^2$ ve $y = 2x + 3$ grafikleri, $x > 0$ olan bir noktada kesişiyor. Bu noktanın x-koordinatını bulun.",
+        "es": "Las gráficas de $y = x^2$ y $y = 2x + 3$ se cortan en un punto con $x > 0$. Halla la coordenada x de este punto."
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_rei_d_11__g8",
+      "concept": "ccss_hsa_rei_d_11",
+      "text": {
+        "en": "The graphs of $y = x^2$ and $y = 2x + 8$ cross at a point with $x > 0$. Find the x-coordinate of this point.",
+        "de": "Die Graphen von $y = x^2$ und $y = 2x + 8$ schneiden sich in einem Punkt mit $x > 0$. Bestimme die x-Koordinate dieses Punktes.",
+        "tr": "$y = x^2$ ve $y = 2x + 8$ grafikleri, $x > 0$ olan bir noktada kesişiyor. Bu noktanın x-koordinatını bulun.",
+        "es": "Las gráficas de $y = x^2$ y $y = 2x + 8$ se cortan en un punto con $x > 0$. Halla la coordenada x de este punto."
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

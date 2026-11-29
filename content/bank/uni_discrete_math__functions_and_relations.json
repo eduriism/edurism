@@ -1,0 +1,75 @@
+{
+  "concept": "uni_discrete_math__functions_and_relations",
+  "assessable": true,
+  "stats": {
+    "candidates": 23,
+    "rejected_by_code": 6,
+    "accepted_by_check": 2
+  },
+  "questions": [
+    {
+      "id": "uni_discrete_math__functions_and_relations__g1",
+      "concept": "uni_discrete_math__functions_and_relations",
+      "text": {
+        "en": "Let $f(x) = x^2 + 1$ on the set of all real numbers. How many distinct real numbers $x$ satisfy $f(x) = 10$?",
+        "de": "Es sei $f(x) = x^2 + 1$ auf der Menge aller reellen Zahlen. Wie viele verschiedene reelle Zahlen $x$ erfüllen $f(x) = 10$?",
+        "tr": "Tüm reel sayılar kümesinde $f(x) = x^2 + 1$ olsun. $f(x) = 10$ eşitliğini sağlayan kaç farklı reel $x$ sayısı vardır?",
+        "es": "Sea $f(x) = x^2 + 1$ en el conjunto de todos los números reales. ¿Cuántos números reales distintos $x$ cumplen $f(x) = 10$?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "distinct",
+          "text": {
+            "en": "distinct",
+            "de": "verschiedene",
+            "tr": "farklı",
+            "es": "distintos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_discrete_math__functions_and_relations__g2",
+      "concept": "uni_discrete_math__functions_and_relations",
+      "text": {
+        "en": "Let $f(x) = x^2 + 4$ on the set of all real numbers. How many distinct real numbers $x$ satisfy $f(x) = 13$?",
+        "de": "Es sei $f(x) = x^2 + 4$ auf der Menge aller reellen Zahlen. Wie viele verschiedene reelle Zahlen $x$ erfüllen $f(x) = 13$?",
+        "tr": "Tüm reel sayılar kümesinde $f(x) = x^2 + 4$ olsun. $f(x) = 13$ eşitliğini sağlayan kaç farklı reel $x$ sayısı vardır?",
+        "es": "Sea $f(x) = x^2 + 4$ en el conjunto de todos los números reales. ¿Cuántos números reales distintos $x$ cumplen $f(x) = 13$?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "distinct",
+          "text": {
+            "en": "distinct",
+            "de": "verschiedene",
+            "tr": "farklı",
+            "es": "distintos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

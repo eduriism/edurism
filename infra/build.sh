@@ -54,6 +54,13 @@ fi
 mkdir -p "$CONTENT_DST_DIR"
 cp "$CONTENT_SRC" "$CONTENT_DST_DIR/content.json"
 log "copied content/content.json -> backend/app/_content/content.json"
+# Contract v3: the concept graph (POST /intake) and the question bank (POST /translate).
+if [ -f "$ROOT_DIR/content/graph.json" ]; then
+  cp "$ROOT_DIR/content/graph.json" "$CONTENT_DST_DIR/graph.json"
+  rm -rf "$CONTENT_DST_DIR/bank"
+  cp -R "$ROOT_DIR/content/bank" "$CONTENT_DST_DIR/bank"
+  log "copied content/graph.json and content/bank/ -> backend/app/_content/"
+fi
 
 # 3. Git SHA (shown by GET /health) -------------------------------------------------------------
 if GIT_SHA="$(git -C "$ROOT_DIR" rev-parse --short=12 HEAD 2>/dev/null)"; then

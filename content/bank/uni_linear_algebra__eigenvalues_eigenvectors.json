@@ -1,0 +1,139 @@
+{
+  "concept": "uni_linear_algebra__eigenvalues_eigenvectors",
+  "assessable": true,
+  "stats": {
+    "candidates": 11,
+    "rejected_by_code": 1,
+    "accepted_by_check": 5
+  },
+  "questions": [
+    {
+      "id": "uni_linear_algebra__eigenvalues_eigenvectors__g1",
+      "concept": "uni_linear_algebra__eigenvalues_eigenvectors",
+      "text": {
+        "en": "A matrix has characteristic polynomial $\\lambda^2 - 5\\lambda + 6 = 0$. What is the sum of its two eigenvalues, counting repeats?",
+        "de": "Eine Matrix hat das charakteristische Polynom $\\lambda^2 - 5\\lambda + 6 = 0$. Was ist die Summe ihrer beiden Eigenwerte, wobei Mehrfachnennungen mitgezählt werden?",
+        "tr": "Bir matrisin karakteristik polinomu $\\lambda^2 - 5\\lambda + 6 = 0$ şeklindedir. Tekrarlananları da sayarak, iki özdeğerinin toplamı nedir?",
+        "es": "Una matriz tiene el polinomio característico $\\lambda^2 - 5\\lambda + 6 = 0$. ¿Cuál es la suma de sus dos valores propios, contando los repetidos?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "characteristic_polynomial",
+          "text": {
+            "en": "characteristic",
+            "de": "charakteristische",
+            "tr": "karakteristik",
+            "es": "característico"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__eigenvalues_eigenvectors__g2",
+      "concept": "uni_linear_algebra__eigenvalues_eigenvectors",
+      "text": {
+        "en": "Let $A = \\begin{pmatrix} 4 & 1 \\\\ 2 & 3 \\end{pmatrix}$. Find the eigenvalue of $A$ that is larger than the other one.",
+        "de": "Sei $A = \\begin{pmatrix} 4 & 1 \\\\ 2 & 3 \\end{pmatrix}$. Finde den Eigenwert von $A$, der größer ist als der andere.",
+        "tr": "$A = \\begin{pmatrix} 4 & 1 \\\\ 2 & 3 \\end{pmatrix}$ olsun. Diğerinden büyük olan $A$ özdeğerini bulun.",
+        "es": "Sea $A = \\begin{pmatrix} 4 & 1 \\\\ 2 & 3 \\end{pmatrix}$. Halla el valor propio de $A$ que es mayor que el otro."
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "eigenvalue",
+          "text": {
+            "en": "eigenvalue",
+            "de": "Eigenwert",
+            "tr": "özdeğer",
+            "es": "valor propio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__eigenvalues_eigenvectors__g4",
+      "concept": "uni_linear_algebra__eigenvalues_eigenvectors",
+      "text": {
+        "en": "A matrix has characteristic polynomial $\\lambda^2 - 6\\lambda + 8 = 0$. What is the sum of its two eigenvalues, counting repeats?",
+        "de": "Eine Matrix hat das charakteristische Polynom $\\lambda^2 - 6\\lambda + 8 = 0$. Was ist die Summe ihrer beiden Eigenwerte, wobei Mehrfachnennungen mitgezählt werden?",
+        "tr": "Bir matrisin karakteristik polinomu $\\lambda^2 - 6\\lambda + 8 = 0$ şeklindedir. Tekrarlananları da sayarak, iki özdeğerinin toplamı nedir?",
+        "es": "Una matriz tiene el polinomio característico $\\lambda^2 - 6\\lambda + 8 = 0$. ¿Cuál es la suma de sus dos valores propios, contando los repetidos?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "characteristic_polynomial",
+          "text": {
+            "en": "characteristic",
+            "de": "charakteristische",
+            "tr": "karakteristik",
+            "es": "característico"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__eigenvalues_eigenvectors__g5",
+      "concept": "uni_linear_algebra__eigenvalues_eigenvectors",
+      "text": {
+        "en": "Let $A = \\begin{pmatrix} 3 & -2 \\\\ 1 & 0 \\end{pmatrix}$. Find the eigenvalue of $A$ that is larger than the other one.",
+        "de": "Sei $A = \\begin{pmatrix} 3 & -2 \\\\ 1 & 0 \\end{pmatrix}$. Finde den Eigenwert von $A$, der größer ist als der andere.",
+        "tr": "$A = \\begin{pmatrix} 3 & -2 \\\\ 1 & 0 \\end{pmatrix}$ olsun. Diğerinden büyük olan $A$ özdeğerini bulun.",
+        "es": "Sea $A = \\begin{pmatrix} 3 & -2 \\\\ 1 & 0 \\end{pmatrix}$. Halla el valor propio de $A$ que es mayor que el otro."
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "eigenvalue",
+          "text": {
+            "en": "eigenvalue",
+            "de": "Eigenwert",
+            "tr": "özdeğer",
+            "es": "valor propio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

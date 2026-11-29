@@ -1,0 +1,185 @@
+{
+  "concept": "ccss_hss_cp_a_2",
+  "assessable": true,
+  "stats": {
+    "candidates": 8,
+    "rejected_by_code": 4,
+    "accepted_by_check": 7
+  },
+  "questions": [
+    {
+      "id": "ccss_hss_cp_a_2__g1",
+      "concept": "ccss_hss_cp_a_2",
+      "text": {
+        "en": "Events A and B are independent. $P(A)=\\frac{2}{3}$ and $P(B)=\\frac{3}{4}$. What is $P(A \\text{ and } B)$?",
+        "de": "Die Ereignisse A und B sind unabhängig. $P(A)=\\frac{2}{3}$ und $P(B)=\\frac{3}{4}$. Wie groß ist $P(A \\text{ und } B)$?"
+      },
+      "answer": "0.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "independent",
+          "text": {
+            "en": "independent",
+            "de": "unabhängig"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_cp_a_2__g2",
+      "concept": "ccss_hss_cp_a_2",
+      "text": {
+        "en": "Events A and B are independent. $P(A)=\\frac{1}{2}$ and $P(B)=\\frac{1}{3}$. What is $P(A \\text{ and } B)$? Give the answer as a fraction.",
+        "de": "Die Ereignisse A und B sind unabhängig. $P(A)=\\frac{1}{2}$ und $P(B)=\\frac{1}{3}$. Wie groß ist $P(A \\text{ und } B)$? Gib die Antwort als Bruch an."
+      },
+      "answer": "1/6",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "independent",
+          "text": {
+            "en": "independent",
+            "de": "unabhängig"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_cp_a_2__g3",
+      "concept": "ccss_hss_cp_a_2",
+      "text": {
+        "en": "Events A and B are independent. $P(A)=4/10$ and $P(B)=5/10$. Find $P(A \\text{ and } B)$.",
+        "de": "Die Ereignisse A und B sind unabhängig. $P(A)=4/10$ und $P(B)=5/10$. Berechne $P(A \\text{ und } B)$."
+      },
+      "answer": "0.2",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "independent",
+          "text": {
+            "en": "independent",
+            "de": "unabhängig"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_cp_a_2__g4",
+      "concept": "ccss_hss_cp_a_2",
+      "text": {
+        "en": "A spinner has $P(A)=3/4$ and $P(B)=1/6$. If A and B are independent, what must $P(A \\text{ and } B)$ equal?",
+        "de": "Ein Glücksrad hat $P(A)=3/4$ und $P(B)=1/6$. Wenn A und B unabhängig sind, was muss $P(A \\text{ und } B)$ gleich sein?"
+      },
+      "answer": "0.125",
+      "answer_type": "decimal",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_cp_a_2__g5",
+      "concept": "ccss_hss_cp_a_2",
+      "text": {
+        "en": "Events A and B are independent. $P(A)=3/10$ and $P(B)=6/10$. Find $P(A \\text{ and } B)$.",
+        "de": "Die Ereignisse A und B sind unabhängig. $P(A)=3/10$ und $P(B)=6/10$. Berechne $P(A \\text{ und } B)$."
+      },
+      "answer": "0.18",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "independent",
+          "text": {
+            "en": "independent",
+            "de": "unabhängig"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_cp_a_2__g6",
+      "concept": "ccss_hss_cp_a_2",
+      "text": {
+        "en": "Events A and B are independent. $P(A)=2/10$ and $P(B)=5/10$. Find $P(A \\text{ and } B)$.",
+        "de": "Die Ereignisse A und B sind unabhängig. $P(A)=2/10$ und $P(B)=5/10$. Berechne $P(A \\text{ und } B)$."
+      },
+      "answer": "0.1",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "independent",
+          "text": {
+            "en": "independent",
+            "de": "unabhängig"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_cp_a_2__g7",
+      "concept": "ccss_hss_cp_a_2",
+      "text": {
+        "en": "Events A and B are independent. $P(A)=\\frac{3}{5}$ and $P(B)=\\frac{2}{7}$. What is $P(A \\text{ and } B)$? Give the answer as a fraction.",
+        "de": "Die Ereignisse A und B sind unabhängig. $P(A)=\\frac{3}{5}$ und $P(B)=\\frac{2}{7}$. Wie groß ist $P(A \\text{ und } B)$? Gib die Antwort als Bruch an."
+      },
+      "answer": "6/35",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "independent",
+          "text": {
+            "en": "independent",
+            "de": "unabhängig"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

@@ -1,0 +1,308 @@
+{
+  "concept": "ccss_7_ns_a_1_c",
+  "assessable": true,
+  "stats": {
+    "candidates": 9,
+    "rejected_by_code": 6,
+    "accepted_by_check": 9
+  },
+  "questions": [
+    {
+      "id": "ccss_7_ns_a_1_c__g1",
+      "concept": "ccss_7_ns_a_1_c",
+      "text": {
+        "en": "What is $-7 - 2$?",
+        "de": "Was ist $-7 - 2$?",
+        "tr": "$-7 - 2$ nedir?",
+        "es": "¿Cuánto es $-7 - 2$?"
+      },
+      "answer": "-9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "subtract",
+          "text": {
+            "en": "What is",
+            "de": "Was ist",
+            "tr": "nedir",
+            "es": "¿Cuánto es"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ns_a_1_c__g2",
+      "concept": "ccss_7_ns_a_1_c",
+      "text": {
+        "en": "What is $-4 - 9$?",
+        "de": "Was ist $-4 - 9$?",
+        "tr": "$-4 - 9$ nedir?",
+        "es": "¿Cuánto es $-4 - 9$?"
+      },
+      "answer": "-13",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "subtract",
+          "text": {
+            "en": "What is",
+            "de": "Was ist",
+            "tr": "nedir",
+            "es": "¿Cuánto es"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ns_a_1_c__g3",
+      "concept": "ccss_7_ns_a_1_c",
+      "text": {
+        "en": "The temperature was 3.5 degrees at noon and $-2$ degrees at midnight. What is the change in temperature from midnight to noon? Find $3.5 - (-2)$.",
+        "es": "La temperatura fue de 3,5 grados al mediodía y de $-2$ grados a medianoche. ¿Cuál es el cambio de temperatura desde medianoche hasta el mediodía? Halla $3.5 - (-2)$.",
+        "de": "Die Temperatur betrug mittags 3,5 Grad und um Mitternacht $-2$ Grad. Wie groß ist die Änderung der Temperatur von Mitternacht bis mittags? Berechne $3.5 - (-2)$.",
+        "tr": "Öğlen sıcaklık 3,5 derece, gece yarısı ise $-2$ derecedi. Gece yarısından öğlene sıcaklıktaki değişim nedir? $3.5 - (-2)$ değerini bulun."
+      },
+      "answer": "5.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "change",
+          "text": {
+            "en": "change",
+            "es": "cambio",
+            "de": "Änderung",
+            "tr": "değişim"
+          }
+        },
+        {
+          "id": "temperature",
+          "text": {
+            "en": "temperature",
+            "es": "temperatura",
+            "de": "Temperatur",
+            "tr": "sıcaklık"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "es": "machine",
+        "de": "machine",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ns_a_1_c__g4",
+      "concept": "ccss_7_ns_a_1_c",
+      "text": {
+        "en": "On a number line, what is the distance between $-2$ and $9$? Find $|9 - (-2)|$.",
+        "de": "Wie groß ist auf einem Zahlenstrahl der Abstand zwischen $-2$ und $9$? Berechne $|9 - (-2)|$.",
+        "tr": "Bir sayı doğrusunda $-2$ ile $9$ arasındaki uzaklık nedir? $|9 - (-2)|$ işlemini bulun.",
+        "es": "En una recta numérica, ¿cuál es la distancia entre $-2$ y $9$? Halla $|9 - (-2)|$."
+      },
+      "answer": "11",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "distance",
+          "text": {
+            "en": "distance",
+            "de": "Abstand",
+            "tr": "uzaklık",
+            "es": "distancia"
+          }
+        },
+        {
+          "id": "number_line",
+          "text": {
+            "en": "number line",
+            "de": "Zahlenstrahl",
+            "tr": "sayı doğrusunda",
+            "es": "recta numérica"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ns_a_1_c__g5",
+      "concept": "ccss_7_ns_a_1_c",
+      "text": {
+        "en": "The temperature was 2.5 degrees at noon and $-1.5$ degrees at midnight. What is the change in temperature from midnight to noon? Find $2.5 - (-1.5)$.",
+        "es": "La temperatura fue de 2,5 grados al mediodía y $-1.5$ grados a medianoche. ¿Cuál es el cambio de temperatura desde medianoche hasta el mediodía? Calcula $2.5 - (-1.5)$.",
+        "tr": "Öğlen sıcaklık 2,5 derece, gece yarısı ise $-1.5$ dereceydi. Gece yarısından öğlene sıcaklıktaki değişim nedir? $2.5 - (-1.5)$ değerini bulun."
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "change",
+          "text": {
+            "en": "change",
+            "es": "cambio",
+            "tr": "değişim"
+          }
+        },
+        {
+          "id": "temperature",
+          "text": {
+            "en": "temperature",
+            "es": "temperatura",
+            "tr": "sıcaklık"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "es": "machine",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ns_a_1_c__g6",
+      "concept": "ccss_7_ns_a_1_c",
+      "text": {
+        "en": "On a number line, what is the distance between $-4$ and $6$? Find $|6 - (-4)|$.",
+        "de": "Wie groß ist auf einem Zahlenstrahl der Abstand zwischen $-4$ und $6$? Berechne $|6 - (-4)|$.",
+        "tr": "Bir sayı doğrusunda $-4$ ile $6$ arasındaki uzaklık nedir? $|6 - (-4)|$ işlemini bulun.",
+        "es": "En una recta numérica, ¿cuál es la distancia entre $-4$ y $6$? Halla $|6 - (-4)|$."
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "distance",
+          "text": {
+            "en": "distance",
+            "de": "Abstand",
+            "tr": "uzaklık",
+            "es": "distancia"
+          }
+        },
+        {
+          "id": "number_line",
+          "text": {
+            "en": "number line",
+            "de": "Zahlenstrahl",
+            "tr": "sayı doğrusunda",
+            "es": "recta numérica"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ns_a_1_c__g7",
+      "concept": "ccss_7_ns_a_1_c",
+      "text": {
+        "en": "What is $-3 - 5$?",
+        "de": "Was ist $-3 - 5$?",
+        "tr": "$-3 - 5$ nedir?",
+        "es": "¿Cuánto es $-3 - 5$?"
+      },
+      "answer": "-8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "subtract",
+          "text": {
+            "en": "What is",
+            "de": "Was ist",
+            "tr": "nedir",
+            "es": "¿Cuánto es"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ns_a_1_c__g8",
+      "concept": "ccss_7_ns_a_1_c",
+      "text": {
+        "en": "On a number line, what is the distance between $-7$ and $3$? Find $|3 - (-7)|$.",
+        "de": "Wie groß ist auf einem Zahlenstrahl der Abstand zwischen $-7$ und $3$? Berechne $|3 - (-7)|$.",
+        "tr": "Bir sayı doğrusunda $-7$ ile $3$ arasındaki uzaklık nedir? $|3 - (-7)|$ işlemini bulun.",
+        "es": "En una recta numérica, ¿cuál es la distancia entre $-7$ y $3$? Halla $|3 - (-7)|$."
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "distance",
+          "text": {
+            "en": "distance",
+            "de": "Abstand",
+            "tr": "uzaklık",
+            "es": "distancia"
+          }
+        },
+        {
+          "id": "number_line",
+          "text": {
+            "en": "number line",
+            "de": "Zahlenstrahl",
+            "tr": "sayı doğrusunda",
+            "es": "recta numérica"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

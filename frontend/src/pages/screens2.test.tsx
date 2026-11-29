@@ -107,9 +107,10 @@ describe('screens part 2 (real v2 content)', () => {
     expect(srList).toHaveTextContent('Asked: at least one answer not right yet');
     expect(srList).toHaveTextContent('Your next step');
     // Full names and the official description are one click away.
-    expect(screen.getByTestId('concept-details').querySelectorAll('details').length).toBe(
-      svg.querySelectorAll('[data-concept]').length,
-    );
+    expect(
+      screen.getByTestId('concept-details').querySelectorAll('details:not([data-source-details])')
+        .length,
+    ).toBe(svg.querySelectorAll('[data-concept]').length);
 
     fireEvent.click(screen.getByRole('link', { name: 'Go to your next step' }));
     expect(screen.getByTestId('path')).toHaveTextContent('/repair');

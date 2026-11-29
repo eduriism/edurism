@@ -1,0 +1,201 @@
+{
+  "concept": "ccss_1_nbt_b_3",
+  "assessable": true,
+  "stats": {
+    "candidates": 18,
+    "rejected_by_code": 2,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_1_nbt_b_3__g1",
+      "concept": "ccss_1_nbt_b_3",
+      "text": {
+        "en": "Find the smaller of the two numbers 47 and 74.",
+        "de": "Finde die kleinere von den beiden Zahlen 47 und 74.",
+        "tr": "47 ve 74 sayılarından küçük olanı bulun.",
+        "es": "Encuentra el menor de los dos números 47 y 74."
+      },
+      "answer": "47",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_nbt_b_3__g3",
+      "concept": "ccss_1_nbt_b_3",
+      "text": {
+        "en": "A box has 52 red pens and 25 blue pens. Which colour has more pens? Give the number of pens in that colour.",
+        "de": "Eine Schachtel hat 52 rote Stifte und 25 blaue Stifte. Welche Farbe hat mehr Stifte? Gib die Anzahl der Stifte in dieser Farbe an.",
+        "tr": "Bir kutuda 52 kırmızı kalem ve 25 mavi kalem var. Hangi renkte daha çok kalem var? O renkteki kalem sayısını yazın.",
+        "es": "Una caja tiene 52 bolígrafos rojos y 25 bolígrafos azules. ¿Qué color tiene más bolígrafos? Escribe el número de bolígrafos de ese color."
+      },
+      "answer": "52",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "pens",
+          "text": {
+            "en": "pens",
+            "de": "Stifte",
+            "tr": "kalem",
+            "es": "bolígrafos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_nbt_b_3__g4",
+      "concept": "ccss_1_nbt_b_3",
+      "text": {
+        "en": "A bus has 79 seats and a train has 97 seats. What is the difference between the greater and the smaller number of seats?",
+        "de": "Ein Bus hat 79 Sitze und ein Zug hat 97 Sitze. Wie groß ist der Unterschied zwischen der größeren und der kleineren Anzahl an Sitzen?",
+        "tr": "Bir otobüste 79 koltuk, bir trende 97 koltuk var. Koltuk sayılarından büyük olanı ile küçük olanı arasındaki fark nedir?",
+        "es": "Un autobús tiene 79 asientos y un tren tiene 97 asientos. ¿Cuál es la diferencia entre el número mayor y el número menor de asientos?"
+      },
+      "answer": "18",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "seats",
+          "text": {
+            "en": "seats",
+            "de": "Sitze",
+            "tr": "koltuk",
+            "es": "asientos"
+          }
+        },
+        {
+          "id": "difference",
+          "text": {
+            "en": "difference",
+            "de": "Unterschied",
+            "tr": "fark",
+            "es": "diferencia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_nbt_b_3__g5",
+      "concept": "ccss_1_nbt_b_3",
+      "text": {
+        "en": "A box has 34 red pens and 43 blue pens. Which colour has more pens? Give the number of pens in that colour.",
+        "de": "Eine Schachtel hat 34 rote Stifte und 43 blaue Stifte. Welche Farbe hat mehr Stifte? Gib die Anzahl der Stifte in dieser Farbe an.",
+        "tr": "Bir kutuda 34 kırmızı kalem ve 43 mavi kalem var. Hangi renkte daha çok kalem var? O renkteki kalem sayısını yazın.",
+        "es": "Una caja tiene 34 bolígrafos rojos y 43 bolígrafos azules. ¿Qué color tiene más bolígrafos? Escribe el número de bolígrafos de ese color."
+      },
+      "answer": "43",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "pens",
+          "text": {
+            "en": "pens",
+            "de": "Stifte",
+            "tr": "kalem",
+            "es": "bolígrafos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_nbt_b_3__g7",
+      "concept": "ccss_1_nbt_b_3",
+      "text": {
+        "en": "A bus has 60 seats and a train has 38 seats. What is the difference between the greater and the smaller number of seats?",
+        "de": "Ein Bus hat 60 Sitze und ein Zug hat 38 Sitze. Wie groß ist der Unterschied zwischen der größeren und der kleineren Anzahl an Sitzen?",
+        "tr": "Bir otobüste 60 koltuk, bir trende 38 koltuk var. Koltuk sayılarından büyük olanı ile küçük olanı arasındaki fark nedir?",
+        "es": "Un autobús tiene 60 asientos y un tren tiene 38 asientos. ¿Cuál es la diferencia entre el número mayor y el número menor de asientos?"
+      },
+      "answer": "22",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "seats",
+          "text": {
+            "en": "seats",
+            "de": "Sitze",
+            "tr": "koltuk",
+            "es": "asientos"
+          }
+        },
+        {
+          "id": "difference",
+          "text": {
+            "en": "difference",
+            "de": "Unterschied",
+            "tr": "fark",
+            "es": "diferencia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_nbt_b_3__g8",
+      "concept": "ccss_1_nbt_b_3",
+      "text": {
+        "en": "Find the smaller of the two numbers 63 and 36.",
+        "de": "Finde die kleinere von den beiden Zahlen 63 und 36.",
+        "tr": "63 ve 36 sayılarından küçük olanı bulun.",
+        "es": "Encuentra el menor de los dos números 63 y 36."
+      },
+      "answer": "36",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

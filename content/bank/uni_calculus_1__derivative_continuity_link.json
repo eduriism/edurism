@@ -1,0 +1,6 @@
+{
+  "concept": "uni_calculus_1__derivative_continuity_link",
+  "assessable": false,
+  "reason": "The concept is an explanation: why differentiability implies continuity, and recognising corners or cusps where a function is continuous but not differentiable. Checking this properly needs a written justification or a classification of points, not a single numeric answer. Templates that ask for a number (for example, a derivative value) test computation, not this concept, so no assessable templates were written.",
+  "questions": []
+}

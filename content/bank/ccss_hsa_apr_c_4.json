@@ -1,0 +1,235 @@
+{
+  "concept": "ccss_hsa_apr_c_4",
+  "assessable": true,
+  "stats": {
+    "candidates": 24,
+    "rejected_by_code": 3,
+    "accepted_by_check": 7
+  },
+  "questions": [
+    {
+      "id": "ccss_hsa_apr_c_4__g1",
+      "concept": "ccss_hsa_apr_c_4",
+      "text": {
+        "en": "Find $(6 + 1)^{2} + (6 - 1)^{2}$ without multiplying out the brackets.",
+        "de": "Berechne $(6 + 1)^{2} + (6 - 1)^{2}$ ohne die Klammern auszumultiplizieren.",
+        "tr": "$(6 + 1)^{2} + (6 - 1)^{2}$ ifadesini parantezleri açmadan bulun.",
+        "es": "Calcula $(6 + 1)^{2} + (6 - 1)^{2}$ sin desarrollar los paréntesis."
+      },
+      "answer": "74",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "brackets",
+          "text": {
+            "en": "brackets",
+            "de": "Klammern",
+            "tr": "parantez",
+            "es": "paréntesis"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_apr_c_4__g2",
+      "concept": "ccss_hsa_apr_c_4",
+      "text": {
+        "en": "Find the value of $\\frac{a^{2} - b^{2}}{a - b}$ when $a = 9$ and $b = 4$, without first finding each square.",
+        "de": "Berechne den Wert von $\\frac{a^{2} - b^{2}}{a - b}$ für $a = 9$ und $b = 4$, ohne zuerst jedes Quadrat zu berechnen.",
+        "tr": "$a = 9$ ve $b = 4$ iken $\\frac{a^{2} - b^{2}}{a - b}$ ifadesinin değerini, önce her karesini bulmadan bulun.",
+        "es": "Calcula el valor de $\\frac{a^{2} - b^{2}}{a - b}$ cuando $a = 9$ y $b = 4$, sin calcular primero cada cuadrado."
+      },
+      "answer": "13",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "square",
+          "text": {
+            "en": "square",
+            "de": "Quadrat",
+            "tr": "kare",
+            "es": "cuadrado"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_apr_c_4__g3",
+      "concept": "ccss_hsa_apr_c_4",
+      "text": {
+        "en": "Find the value of $\\frac{a^{2} - b^{2}}{a - b}$ when $a = 12$ and $b = 5$, without first finding each square.",
+        "de": "Berechne den Wert von $\\frac{a^{2} - b^{2}}{a - b}$ für $a = 12$ und $b = 5$, ohne zuerst jedes Quadrat zu berechnen.",
+        "tr": "$a = 12$ ve $b = 5$ iken $\\frac{a^{2} - b^{2}}{a - b}$ ifadesinin değerini, önce her karesini bulmadan bulun.",
+        "es": "Calcula el valor de $\\frac{a^{2} - b^{2}}{a - b}$ cuando $a = 12$ y $b = 5$, sin calcular primero cada cuadrado."
+      },
+      "answer": "17",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "square",
+          "text": {
+            "en": "square",
+            "de": "Quadrat",
+            "tr": "kare",
+            "es": "cuadrado"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_apr_c_4__g4",
+      "concept": "ccss_hsa_apr_c_4",
+      "text": {
+        "en": "Find $(11 + 4)^{2} + (11 - 4)^{2}$ without multiplying out the brackets.",
+        "de": "Berechne $(11 + 4)^{2} + (11 - 4)^{2}$ ohne die Klammern auszumultiplizieren.",
+        "tr": "$(11 + 4)^{2} + (11 - 4)^{2}$ ifadesini parantezleri açmadan bulun.",
+        "es": "Calcula $(11 + 4)^{2} + (11 - 4)^{2}$ sin desarrollar los paréntesis."
+      },
+      "answer": "274",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "brackets",
+          "text": {
+            "en": "brackets",
+            "de": "Klammern",
+            "tr": "parantez",
+            "es": "paréntesis"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_apr_c_4__g5",
+      "concept": "ccss_hsa_apr_c_4",
+      "text": {
+        "en": "Find the value of $\\frac{a^{2} - b^{2}}{a - b}$ when $a = 7$ and $b = 2$, without first finding each square.",
+        "de": "Berechne den Wert von $\\frac{a^{2} - b^{2}}{a - b}$ für $a = 7$ und $b = 2$, ohne zuerst jedes Quadrat zu berechnen.",
+        "tr": "$a = 7$ ve $b = 2$ iken $\\frac{a^{2} - b^{2}}{a - b}$ ifadesinin değerini, önce her karesini bulmadan bulun.",
+        "es": "Calcula el valor de $\\frac{a^{2} - b^{2}}{a - b}$ cuando $a = 7$ y $b = 2$, sin calcular primero cada cuadrado."
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "square",
+          "text": {
+            "en": "square",
+            "de": "Quadrat",
+            "tr": "kare",
+            "es": "cuadrado"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_apr_c_4__g6",
+      "concept": "ccss_hsa_apr_c_4",
+      "text": {
+        "en": "Without multiplying out, find $(12 + 5)^{2} - (12 - 5)^{2}$.",
+        "de": "Berechne ohne Ausmultiplizieren: $(12 + 5)^{2} - (12 - 5)^{2}$.",
+        "tr": "Parantezleri açmadan $(12 + 5)^{2} - (12 - 5)^{2}$ ifadesini bulun.",
+        "es": "Sin desarrollar, calcula $(12 + 5)^{2} - (12 - 5)^{2}$."
+      },
+      "answer": "240",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "multiplying_out",
+          "text": {
+            "en": "multiplying out",
+            "de": "Ausmultiplizieren",
+            "tr": "parantezleri açmadan",
+            "es": "desarrollar"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_apr_c_4__g7",
+      "concept": "ccss_hsa_apr_c_4",
+      "text": {
+        "en": "Find $(5 + 3)^{2} + (5 - 3)^{2}$ without multiplying out the brackets.",
+        "de": "Berechne $(5 + 3)^{2} + (5 - 3)^{2}$ ohne die Klammern auszumultiplizieren.",
+        "tr": "$(5 + 3)^{2} + (5 - 3)^{2}$ ifadesini parantezleri açmadan bulun.",
+        "es": "Calcula $(5 + 3)^{2} + (5 - 3)^{2}$ sin desarrollar los paréntesis."
+      },
+      "answer": "68",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "brackets",
+          "text": {
+            "en": "brackets",
+            "de": "Klammern",
+            "tr": "parantez",
+            "es": "paréntesis"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

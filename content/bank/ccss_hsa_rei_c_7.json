@@ -1,0 +1,339 @@
+{
+  "concept": "ccss_hsa_rei_c_7",
+  "assessable": true,
+  "stats": {
+    "candidates": 29,
+    "rejected_by_code": 1,
+    "accepted_by_check": 14
+  },
+  "questions": [
+    {
+      "id": "ccss_hsa_rei_c_7__g1",
+      "concept": "ccss_hsa_rei_c_7",
+      "text": {
+        "en": "A straight line $y = 3x$ crosses the curve $y = x^{2} - 4$. Find the sum of the $x$-values where they meet.",
+        "de": "Eine Gerade $y = 3x$ schneidet die Kurve $y = x^{2} - 4$. Finde die Summe der $x$-Werte, an denen sie sich treffen.",
+        "tr": "Düz bir $y = 3x$ doğrusu $y = x^{2} - 4$ eğrisini keser. Kesiştikleri noktaların $x$ değerlerinin toplamını bulun.",
+        "es": "Una recta $y = 3x$ corta a la curva $y = x^{2} - 4$. Calcula la suma de los valores de $x$ en los que se encuentran."
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "curve",
+          "text": {
+            "en": "curve",
+            "de": "Kurve",
+            "tr": "eğrisini",
+            "es": "curva"
+          }
+        },
+        {
+          "id": "sum",
+          "text": {
+            "en": "sum",
+            "de": "Summe",
+            "tr": "toplamını",
+            "es": "suma"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_rei_c_7__g2",
+      "concept": "ccss_hsa_rei_c_7",
+      "text": {
+        "en": "The line $y = x$ meets the circle $x^{2} + y^{2} = 2$ at two points. Find the sum of the two $x$-values of these points.",
+        "de": "Die Gerade $y = x$ trifft den Kreis $x^{2} + y^{2} = 2$ in zwei Punkten. Finde die Summe der beiden $x$-Werte dieser Punkte.",
+        "tr": "$y = x$ doğrusu $x^{2} + y^{2} = 2$ çemberini iki noktada keser. Bu noktaların iki $x$ değerinin toplamını bulun.",
+        "es": "La recta $y = x$ corta a la circunferencia $x^{2} + y^{2} = 2$ en dos puntos. Calcula la suma de los dos valores de $x$ de estos puntos."
+      },
+      "answer": "0",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sum",
+          "text": {
+            "en": "sum",
+            "de": "Summe",
+            "tr": "toplamını",
+            "es": "suma"
+          }
+        },
+        {
+          "id": "circle",
+          "text": {
+            "en": "circle",
+            "de": "Kreis",
+            "tr": "çemberini",
+            "es": "circunferencia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_rei_c_7__g3",
+      "concept": "ccss_hsa_rei_c_7",
+      "text": {
+        "en": "A straight line $x + y = 2$ meets the circle $x^{2} + y^{2} = 10$. Find the sum of the two $y$-values where they meet.",
+        "de": "Eine Gerade $x + y = 2$ trifft den Kreis $x^{2} + y^{2} = 10$. Finde die Summe der beiden $y$-Werte, an denen sie sich treffen.",
+        "tr": "Düz bir $x + y = 2$ doğrusu $x^{2} + y^{2} = 10$ çemberini keser. Kesiştikleri noktaların iki $y$ değerinin toplamını bulun.",
+        "es": "Una recta $x + y = 2$ corta a la circunferencia $x^{2} + y^{2} = 10$. Calcula la suma de los dos valores de $y$ en los que se encuentran."
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sum",
+          "text": {
+            "en": "sum",
+            "de": "Summe",
+            "tr": "toplamını",
+            "es": "suma"
+          }
+        },
+        {
+          "id": "circle",
+          "text": {
+            "en": "circle",
+            "de": "Kreis",
+            "tr": "çemberini",
+            "es": "circunferencia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_rei_c_7__g4",
+      "concept": "ccss_hsa_rei_c_7",
+      "text": {
+        "en": "The line $y = x + 2$ meets the parabola $y = x^{2}$. Find the product of the two $x$-values where they meet.",
+        "de": "Die Gerade $y = x + 2$ trifft die Parabel $y = x^{2}$. Finde das Produkt der beiden $x$-Werte, an denen sie sich treffen.",
+        "tr": "$y = x + 2$ doğrusu $y = x^{2}$ parabolünü keser. Kesiştikleri noktaların iki $x$ değerinin çarpımını bulun.",
+        "es": "La recta $y = x + 2$ corta a la parábola $y = x^{2}$. Calcula el producto de los dos valores de $x$ en los que se encuentran."
+      },
+      "answer": "-2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "parabola",
+          "text": {
+            "en": "parabola",
+            "de": "Parabel",
+            "tr": "parabolünü",
+            "es": "parábola"
+          }
+        },
+        {
+          "id": "product",
+          "text": {
+            "en": "product",
+            "de": "Produkt",
+            "tr": "çarpımını",
+            "es": "producto"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_rei_c_7__g5",
+      "concept": "ccss_hsa_rei_c_7",
+      "text": {
+        "en": "The line $y = x + 6$ meets the parabola $y = x^{2}$. Find the product of the two $x$-values where they meet.",
+        "de": "Die Gerade $y = x + 6$ trifft die Parabel $y = x^{2}$. Finde das Produkt der beiden $x$-Werte, an denen sie sich treffen.",
+        "tr": "$y = x + 6$ doğrusu $y = x^{2}$ parabolünü keser. Kesiştikleri noktaların iki $x$ değerinin çarpımını bulun.",
+        "es": "La recta $y = x + 6$ corta a la parábola $y = x^{2}$. Calcula el producto de los dos valores de $x$ en los que se encuentran."
+      },
+      "answer": "-6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "parabola",
+          "text": {
+            "en": "parabola",
+            "de": "Parabel",
+            "tr": "parabolünü",
+            "es": "parábola"
+          }
+        },
+        {
+          "id": "product",
+          "text": {
+            "en": "product",
+            "de": "Produkt",
+            "tr": "çarpımını",
+            "es": "producto"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_rei_c_7__g6",
+      "concept": "ccss_hsa_rei_c_7",
+      "text": {
+        "en": "The line $y = x$ meets the circle $x^{2} + y^{2} = 2$. Find the positive value of $x$ at a meeting point.",
+        "de": "Die Gerade $y = x$ trifft den Kreis $x^{2} + y^{2} = 2$. Finde den positiven Wert von $x$ an einem Treffpunkt.",
+        "tr": "$y = x$ doğrusu $x^{2} + y^{2} = 2$ çemberini keser. Kesişim noktalarından birinde $x$ değerinin pozitif olanını bulun.",
+        "es": "La recta $y = x$ corta a la circunferencia $x^{2} + y^{2} = 2$. Calcula el valor positivo de $x$ en un punto de corte."
+      },
+      "answer": "1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "circle",
+          "text": {
+            "en": "circle",
+            "de": "Kreis",
+            "tr": "çemberini",
+            "es": "circunferencia"
+          }
+        },
+        {
+          "id": "positive",
+          "text": {
+            "en": "positive",
+            "de": "positiven",
+            "tr": "pozitif",
+            "es": "positivo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_rei_c_7__g7",
+      "concept": "ccss_hsa_rei_c_7",
+      "text": {
+        "en": "A straight line $x + y = 4$ meets the circle $x^{2} + y^{2} = 10$. Find the sum of the two $y$-values where they meet.",
+        "de": "Eine Gerade $x + y = 4$ trifft den Kreis $x^{2} + y^{2} = 10$. Finde die Summe der beiden $y$-Werte, an denen sie sich treffen.",
+        "tr": "Düz bir $x + y = 4$ doğrusu $x^{2} + y^{2} = 10$ çemberini keser. Kesiştikleri noktaların iki $y$ değerinin toplamını bulun.",
+        "es": "Una recta $x + y = 4$ corta a la circunferencia $x^{2} + y^{2} = 10$. Calcula la suma de los dos valores de $y$ en los que se encuentran."
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sum",
+          "text": {
+            "en": "sum",
+            "de": "Summe",
+            "tr": "toplamını",
+            "es": "suma"
+          }
+        },
+        {
+          "id": "circle",
+          "text": {
+            "en": "circle",
+            "de": "Kreis",
+            "tr": "çemberini",
+            "es": "circunferencia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_rei_c_7__g8",
+      "concept": "ccss_hsa_rei_c_7",
+      "text": {
+        "en": "The line $y = 2x$ meets the circle $x^{2} + y^{2} = 20$. Find the positive value of $x$ at a meeting point.",
+        "de": "Die Gerade $y = 2x$ trifft den Kreis $x^{2} + y^{2} = 20$. Finde den positiven Wert von $x$ an einem Treffpunkt.",
+        "tr": "$y = 2x$ doğrusu $x^{2} + y^{2} = 20$ çemberini keser. Kesişim noktalarından birinde $x$ değerinin pozitif olanını bulun.",
+        "es": "La recta $y = 2x$ corta a la circunferencia $x^{2} + y^{2} = 20$. Calcula el valor positivo de $x$ en un punto de corte."
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "circle",
+          "text": {
+            "en": "circle",
+            "de": "Kreis",
+            "tr": "çemberini",
+            "es": "circunferencia"
+          }
+        },
+        {
+          "id": "positive",
+          "text": {
+            "en": "positive",
+            "de": "positiven",
+            "tr": "pozitif",
+            "es": "positivo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

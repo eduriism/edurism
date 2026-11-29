@@ -1,0 +1,267 @@
+{
+  "concept": "ccss_k_cc_b_4_b",
+  "assessable": true,
+  "stats": {
+    "candidates": 14,
+    "rejected_by_code": 0,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_k_cc_b_4_b__g1",
+      "concept": "ccss_k_cc_b_4_b",
+      "text": {
+        "en": "There are 13 eggs in a box. You count them in a circle, starting from any egg, and the last number you say is 13. How many eggs are there?",
+        "de": "In einer Schachtel liegen 13 Eier. Du zählst sie im Kreis, egal bei welchem Ei du anfängst, und die letzte Zahl, die du sagst, ist 13. Wie viele Eier gibt es?",
+        "tr": "Bir kutuda 13 yumurta var. Bunları bir çember şeklinde sayıyorsunuz, herhangi bir yumurtadan başlayarak, ve söylediğiniz son sayı 13. Kaç yumurta var?",
+        "es": "Hay 13 huevos en una caja. Los cuentas en círculo, empezando por cualquier huevo, y el último número que dices es 13. ¿Cuántos huevos hay?"
+      },
+      "answer": "13",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "eggs",
+          "text": {
+            "en": "eggs",
+            "de": "Eier",
+            "tr": "yumurta",
+            "es": "huevos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_cc_b_4_b__g2",
+      "concept": "ccss_k_cc_b_4_b",
+      "text": {
+        "en": "A bag holds 15 marbles. You count them in a different order and say the last number as 15. How many marbles are in the bag?",
+        "de": "In einem Beutel sind 15 Murmeln. Du zählst sie in einer anderen Reihenfolge und sagst die letzte Zahl als 15. Wie viele Murmeln sind im Beutel?",
+        "tr": "Bir torbada 15 bilye var. Bunları farklı bir sırayla sayıyorsunuz ve son söylediğiniz sayı 15. Torbada kaç bilye var?",
+        "es": "Una bolsa contiene 15 canicas. Las cuentas en un orden diferente y dices el último número como 15. ¿Cuántas canicas hay en la bolsa?"
+      },
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "marbles",
+          "text": {
+            "en": "marbles",
+            "de": "Murmeln",
+            "tr": "bilye",
+            "es": "canicas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_cc_b_4_b__g3",
+      "concept": "ccss_k_cc_b_4_b",
+      "text": {
+        "en": "Ali counts 10 chairs in a row, then counts them again from the other end. What total does the last number of the second count give?",
+        "de": "Ali zählt 10 Stühle in einer Reihe, dann zählt er sie noch einmal vom anderen Ende aus. Welche Gesamtzahl ergibt die letzte Zahl des zweiten Zählens?",
+        "tr": "Ali bir sırada 10 sandalye sayıyor, sonra onları diğer ucundan tekrar sayıyor. İkinci saymanın son sayısı toplam kaç verir?",
+        "es": "Ali cuenta 10 sillas en una fila, y luego las cuenta otra vez desde el otro extremo. ¿Qué total da el último número del segundo conteo?"
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "row",
+          "text": {
+            "en": "row",
+            "de": "Reihe",
+            "tr": "sıra",
+            "es": "fila"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_cc_b_4_b__g4",
+      "concept": "ccss_k_cc_b_4_b",
+      "text": {
+        "en": "There are 5 eggs in a box. You count them in a circle, starting from any egg, and the last number you say is 5. How many eggs are there?",
+        "de": "In einer Schachtel liegen 5 Eier. Du zählst sie im Kreis, egal bei welchem Ei du anfängst, und die letzte Zahl, die du sagst, ist 5. Wie viele Eier gibt es?",
+        "tr": "Bir kutuda 5 yumurta var. Bunları bir çember şeklinde sayıyorsunuz, herhangi bir yumurtadan başlayarak, ve söylediğiniz son sayı 5. Kaç yumurta var?",
+        "es": "Hay 5 huevos en una caja. Los cuentas en círculo, empezando por cualquier huevo, y el último número que dices es 5. ¿Cuántos huevos hay?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "eggs",
+          "text": {
+            "en": "eggs",
+            "de": "Eier",
+            "tr": "yumurta",
+            "es": "huevos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_cc_b_4_b__g5",
+      "concept": "ccss_k_cc_b_4_b",
+      "text": {
+        "en": "A basket has 7 apples. You count them one by one and say the last number as 7. How many apples are in the basket?",
+        "de": "Ein Korb hat 7 Äpfel. Du zählst sie einzeln und sagst die letzte Zahl als 7. Wie viele Äpfel sind im Korb?",
+        "tr": "Bir sepette 7 elma var. Bunları birer birer sayıyorsunuz ve son söylediğiniz sayı 7. Sepette kaç elma var?",
+        "es": "Una cesta tiene 7 manzanas. Las cuentas una por una y dices el último número como 7. ¿Cuántas manzanas hay en la cesta?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "basket",
+          "text": {
+            "en": "basket",
+            "de": "Korb",
+            "tr": "sepet",
+            "es": "cesta"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_cc_b_4_b__g6",
+      "concept": "ccss_k_cc_b_4_b",
+      "text": {
+        "en": "A basket has 12 apples. You count them one by one and say the last number as 12. How many apples are in the basket?",
+        "de": "Ein Korb hat 12 Äpfel. Du zählst sie einzeln und sagst die letzte Zahl als 12. Wie viele Äpfel sind im Korb?",
+        "tr": "Bir sepette 12 elma var. Bunları birer birer sayıyorsunuz ve son söylediğiniz sayı 12. Sepette kaç elma var?",
+        "es": "Una cesta tiene 12 manzanas. Las cuentas una por una y dices el último número como 12. ¿Cuántas manzanas hay en la cesta?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "basket",
+          "text": {
+            "en": "basket",
+            "de": "Korb",
+            "tr": "sepet",
+            "es": "cesta"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_cc_b_4_b__g7",
+      "concept": "ccss_k_cc_b_4_b",
+      "text": {
+        "en": "Ali counts 6 chairs in a row, then counts them again from the other end. What total does the last number of the second count give?",
+        "de": "Ali zählt 6 Stühle in einer Reihe, dann zählt er sie noch einmal vom anderen Ende aus. Welche Gesamtzahl ergibt die letzte Zahl des zweiten Zählens?",
+        "tr": "Ali bir sırada 6 sandalye sayıyor, sonra onları diğer ucundan tekrar sayıyor. İkinci saymanın son sayısı toplam kaç verir?",
+        "es": "Ali cuenta 6 sillas en una fila, y luego las cuenta otra vez desde el otro extremo. ¿Qué total da el último número del segundo conteo?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "row",
+          "text": {
+            "en": "row",
+            "de": "Reihe",
+            "tr": "sıra",
+            "es": "fila"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_cc_b_4_b__g8",
+      "concept": "ccss_k_cc_b_4_b",
+      "text": {
+        "en": "A bag holds 8 marbles. You count them in a different order and say the last number as 8. How many marbles are in the bag?",
+        "de": "In einem Beutel sind 8 Murmeln. Du zählst sie in einer anderen Reihenfolge und sagst die letzte Zahl als 8. Wie viele Murmeln sind im Beutel?",
+        "tr": "Bir torbada 8 bilye var. Bunları farklı bir sırayla sayıyorsunuz ve son söylediğiniz sayı 8. Torbada kaç bilye var?",
+        "es": "Una bolsa contiene 8 canicas. Las cuentas en un orden diferente y dices el último número como 8. ¿Cuántas canicas hay en la bolsa?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "marbles",
+          "text": {
+            "en": "marbles",
+            "de": "Murmeln",
+            "tr": "bilye",
+            "es": "canicas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

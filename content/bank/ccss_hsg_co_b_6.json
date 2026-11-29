@@ -1,0 +1,6 @@
+{
+  "concept": "ccss_hsg_co_b_6",
+  "assessable": false,
+  "reason": "The concept is to use rigid motions to decide congruence and predict the effect of motions on figures. Deciding congruence usually requires describing a sequence of moves or judging figures, which is a yes/no or explanation task rather than a single numeric answer. Predicting a single coordinate after a rigid motion could be checked numerically, but the concept as a whole (deciding congruence through rigid motions) is about reasoning and justification, so it is not assessable with single-number templates. The templates below are withheld.",
+  "questions": []
+}

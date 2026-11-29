@@ -123,4 +123,13 @@ def get_translator(settings: Annotated[Settings, Depends(get_settings)]) -> Tran
         return _live_translator(
             settings.translations_table, settings.bedrock_model_id, settings.aws_region
         )
+    if settings.bedrock_model_id and settings.local_translation_cache:
+        return _memory_translator(settings.bedrock_model_id, settings.aws_region)
     return UnavailableTranslator()
+
+
+@lru_cache(maxsize=4)
+def _memory_translator(model_id: str, region: str) -> Translator:
+    from app.live_translator import MemoryCachedBedrockTranslator
+
+    return MemoryCachedBedrockTranslator(model_id=model_id, region=region)

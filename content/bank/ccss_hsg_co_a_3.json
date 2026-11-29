@@ -1,0 +1,303 @@
+{
+  "concept": "ccss_hsg_co_a_3",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 14
+  },
+  "questions": [
+    {
+      "id": "ccss_hsg_co_a_3__g1",
+      "concept": "ccss_hsg_co_a_3",
+      "text": {
+        "en": "A regular polygon has 5 sides. How many rotations, including the one by 0 degrees, map the polygon onto itself?",
+        "de": "Ein regelmäßiges Vieleck hat 5 Seiten. Wie viele Drehungen, einschließlich der Drehung um 0 Grad, bilden das Vieleck auf sich selbst ab?",
+        "tr": "Düzgün bir çokgenin 5 kenarı vardır. 0 derecelik dönme dahil, çokgeni kendi üzerine eşleyen kaç dönme vardır?",
+        "es": "Un polígono regular tiene 5 lados. ¿Cuántas rotaciones, incluida la de 0 grados, llevan el polígono sobre sí mismo?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rotation",
+          "text": {
+            "en": "rotation",
+            "de": "Drehungen",
+            "tr": "dönme",
+            "es": "rotaciones"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_co_a_3__g2",
+      "concept": "ccss_hsg_co_a_3",
+      "text": {
+        "en": "A regular polygon has 6 equal sides. How many lines of reflection symmetry does it have?",
+        "de": "Ein regelmäßiges Vieleck hat 6 gleich lange Seiten. Wie viele Spiegelachsen hat es?",
+        "tr": "Düzgün bir çokgenin 6 eşit kenarı vardır. Kaç tane yansıma simetri doğrusu vardır?",
+        "es": "Un polígono regular tiene 6 lados iguales. ¿Cuántas rectas de simetría de reflexión tiene?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "reflection_symmetry",
+          "text": {
+            "en": "reflection symmetry",
+            "de": "Spiegelachsen",
+            "tr": "yansıma simetrisi",
+            "es": "simetría de reflexión"
+          }
+        },
+        {
+          "id": "regular_polygon",
+          "text": {
+            "en": "regular polygon",
+            "de": "regelmäßiges Vieleck",
+            "tr": "düzgün çokgen",
+            "es": "polígono regular"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_co_a_3__g3",
+      "concept": "ccss_hsg_co_a_3",
+      "text": {
+        "en": "A regular polygon has 6 equal sides. What is the smallest positive angle, in degrees, of a rotation that maps the polygon onto itself?",
+        "de": "Ein regelmäßiges Vieleck hat 6 gleich lange Seiten. Wie groß ist der kleinste positive Winkel in Grad einer Drehung, die das Vieleck auf sich selbst abbildet?",
+        "tr": "Düzgün bir çokgenin 6 eşit kenarı vardır. Çokgeni kendi üzerine eşleyen bir dönmenin derece cinsinden en küçük pozitif açısı nedir?",
+        "es": "Un polígono regular tiene 6 lados iguales. ¿Cuál es el menor ángulo positivo, en grados, de una rotación que lleva el polígono sobre sí mismo?"
+      },
+      "answer": "60",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rotation",
+          "text": {
+            "en": "rotation",
+            "de": "Drehung",
+            "tr": "dönme",
+            "es": "rotación"
+          }
+        },
+        {
+          "id": "regular_polygon",
+          "text": {
+            "en": "regular polygon",
+            "de": "regelmäßiges Vieleck",
+            "tr": "düzgün çokgen",
+            "es": "polígono regular"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_co_a_3__g4",
+      "concept": "ccss_hsg_co_a_3",
+      "text": {
+        "en": "A rectangle has a length of 5 cm and a width of 2 cm. How many rotations of 180 degrees or less, including 0 degrees, map the rectangle onto itself?",
+        "de": "Ein Rechteck hat eine Länge von 5 cm und eine Breite von 2 cm. Wie viele Drehungen um 180 Grad oder weniger, einschließlich der Drehung um 0 Grad, bilden das Rechteck auf sich selbst ab?",
+        "tr": "Bir dikdörtgenin uzunluğu 5 cm ve genişliği 2 cm'dir. 0 derece dahil, 180 derece veya daha küçük, dikdörtgeni kendi üzerine eşleyen kaç dönme vardır?",
+        "es": "Un rectángulo tiene una longitud de 5 cm y un ancho de 2 cm. ¿Cuántas rotaciones de 180 grados o menos, incluida la de 0 grados, llevan el rectángulo sobre sí mismo?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rectangle",
+          "text": {
+            "en": "rectangle",
+            "de": "Rechteck",
+            "tr": "dikdörtgen",
+            "es": "rectángulo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_co_a_3__g5",
+      "concept": "ccss_hsg_co_a_3",
+      "text": {
+        "en": "A regular polygon has 5 equal sides. How many lines of reflection symmetry does it have?",
+        "de": "Ein regelmäßiges Vieleck hat 5 gleich lange Seiten. Wie viele Spiegelachsen hat es?",
+        "tr": "Düzgün bir çokgenin 5 eşit kenarı vardır. Kaç tane yansıma simetri doğrusu vardır?",
+        "es": "Un polígono regular tiene 5 lados iguales. ¿Cuántas rectas de simetría de reflexión tiene?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "reflection_symmetry",
+          "text": {
+            "en": "reflection symmetry",
+            "de": "Spiegelachsen",
+            "tr": "yansıma simetrisi",
+            "es": "simetría de reflexión"
+          }
+        },
+        {
+          "id": "regular_polygon",
+          "text": {
+            "en": "regular polygon",
+            "de": "regelmäßiges Vieleck",
+            "tr": "düzgün çokgen",
+            "es": "polígono regular"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_co_a_3__g6",
+      "concept": "ccss_hsg_co_a_3",
+      "text": {
+        "en": "A regular polygon has 3 sides. How many rotations, including the one by 0 degrees, map the polygon onto itself?",
+        "de": "Ein regelmäßiges Vieleck hat 3 Seiten. Wie viele Drehungen, einschließlich der Drehung um 0 Grad, bilden das Vieleck auf sich selbst ab?",
+        "tr": "Düzgün bir çokgenin 3 kenarı vardır. 0 derecelik dönme dahil, çokgeni kendi üzerine eşleyen kaç dönme vardır?",
+        "es": "Un polígono regular tiene 3 lados. ¿Cuántas rotaciones, incluida la de 0 grados, llevan el polígono sobre sí mismo?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rotation",
+          "text": {
+            "en": "rotation",
+            "de": "Drehungen",
+            "tr": "dönme",
+            "es": "rotaciones"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_co_a_3__g7",
+      "concept": "ccss_hsg_co_a_3",
+      "text": {
+        "en": "A regular polygon has 5 sides. Find the sum of its interior angles in degrees, using $(n-2) \\times 180$.",
+        "de": "Ein regelmäßiges Vieleck hat 5 Seiten. Berechne die Summe seiner Innenwinkel in Grad mit $(n-2) \\times 180$.",
+        "tr": "Düzgün bir çokgenin 5 kenarı vardır. $(n-2) \\times 180$ kullanarak iç açılarının derece cinsinden toplamını bulun.",
+        "es": "Un polígono regular tiene 5 lados. Calcula la suma de sus ángulos interiores en grados, usando $(n-2) \\times 180$."
+      },
+      "answer": "540",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "interior_angle",
+          "text": {
+            "en": "interior angles",
+            "de": "Innenwinkel",
+            "tr": "iç açılar",
+            "es": "ángulos interiores"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_co_a_3__g8",
+      "concept": "ccss_hsg_co_a_3",
+      "text": {
+        "en": "A regular polygon has 4 equal sides. What is the smallest positive angle, in degrees, of a rotation that maps the polygon onto itself?",
+        "de": "Ein regelmäßiges Vieleck hat 4 gleich lange Seiten. Wie groß ist der kleinste positive Winkel in Grad einer Drehung, die das Vieleck auf sich selbst abbildet?",
+        "tr": "Düzgün bir çokgenin 4 eşit kenarı vardır. Çokgeni kendi üzerine eşleyen bir dönmenin derece cinsinden en küçük pozitif açısı nedir?",
+        "es": "Un polígono regular tiene 4 lados iguales. ¿Cuál es el menor ángulo positivo, en grados, de una rotación que lleva el polígono sobre sí mismo?"
+      },
+      "answer": "90",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rotation",
+          "text": {
+            "en": "rotation",
+            "de": "Drehung",
+            "tr": "dönme",
+            "es": "rotación"
+          }
+        },
+        {
+          "id": "regular_polygon",
+          "text": {
+            "en": "regular polygon",
+            "de": "regelmäßiges Vieleck",
+            "tr": "düzgün çokgen",
+            "es": "polígono regular"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

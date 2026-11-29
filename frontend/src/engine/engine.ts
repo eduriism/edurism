@@ -10,7 +10,8 @@
 //  2. Hypothesis order: for each root in [...C, "none"]: "<root>|0", then "<root>|1" (the
 //     "|1" only when thinkLang !== classLang). Every sum over hypotheses (normalisation,
 //     P(correct), entropy, pLanguageBarrier) runs in this order, left to right, starting at 0.
-//  3. Prior: uniform, 1 / |H| for each hypothesis.
+//  3. Prior: uniform, 1 / |H| for each hypothesis. With `opts.prior` (root -> weight, 1 for
+//     unlisted roots; both barrier bits share their root's weight): w / Σw, Σ left to right.
 //  4. Actions: questions in content order whose concept is in C. "class" requires
 //     hasText(q, classLang); "think" requires thinkLang !== classLang and hasText(q, thinkLang).
 //     Default hasText = question.text[lang] is a non-empty string. Repair exercises
@@ -168,7 +169,17 @@ export function createEngine(content: Content, opts: EngineOptions): Engine {
   const actionsByKey = new Map(actions.map((a) => [a.key, a]));
 
   const rng = mulberry32(opts.seed);
-  let post: number[] = hypotheses.map(() => 1 / hypotheses.length);
+  let post: number[];
+  if (opts.prior === undefined) {
+    post = hypotheses.map(() => 1 / hypotheses.length);
+  } else {
+    // Prior weights per root (intake's suspects), 1 for unlisted roots; same loop as Python.
+    const prior = opts.prior;
+    const weights = hypotheses.map((h) => prior[h.root] ?? 1);
+    let total = 0;
+    for (const w of weights) total += w;
+    post = weights.map((w) => w / total);
+  }
   const log: { ask: Ask; correct: boolean }[] = [];
   const asked = new Set<string>();
   let pending: Action | null = null;

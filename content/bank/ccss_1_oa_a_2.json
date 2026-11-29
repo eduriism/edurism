@@ -1,0 +1,247 @@
+{
+  "concept": "ccss_1_oa_a_2",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_1_oa_a_2__g1",
+      "concept": "ccss_1_oa_a_2",
+      "text": {
+        "en": "On Monday Ali read 5 pages, on Tuesday 8 pages and on Wednesday 4 pages. Let $n$ be the total number of pages. Find $n$.",
+        "de": "Am Montag las Ali 5 Seiten, am Dienstag 8 Seiten und am Mittwoch 4 Seiten. Sei $n$ die Gesamtzahl der Seiten. Finde $n$.",
+        "tr": "Pazartesi günü Ali 5 sayfa okudu, salı günü 8 sayfa ve çarşamba günü 4 sayfa. $n$ okunan toplam sayfa sayısı olsun. $n$'yi bulun.",
+        "es": "El lunes Ali leyó 5 páginas, el martes 8 páginas y el miércoles 4 páginas. Sea $n$ el número total de páginas. Halla $n$."
+      },
+      "answer": "17",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "total",
+          "text": {
+            "en": "total",
+            "de": "Gesamtzahl",
+            "tr": "toplam",
+            "es": "total"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_a_2__g2",
+      "concept": "ccss_1_oa_a_2",
+      "text": {
+        "en": "A bus stops at three places. It picks up 2 people at the first stop, 5 at the second and 9 at the third. How many people were picked up in all?",
+        "de": "Ein Bus hält an drei Orten. An der ersten Haltestelle steigen 2 Personen ein, an der zweiten 5 und an der dritten 9. Wie viele Personen wurden insgesamt eingesammelt?",
+        "tr": "Bir otobüs üç yerde durur. İlk durakta 2 kişi, ikinci durakta 5 kişi ve üçüncü durakta 9 kişi biner. Toplam kaç kişi bindi?",
+        "es": "Un autobús para en tres lugares. Recoge a 2 personas en la primera parada, a 5 en la segunda y a 9 en la tercera. ¿Cuántas personas recogió en total?"
+      },
+      "answer": "16",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "stop",
+          "text": {
+            "en": "stop",
+            "de": "Haltestelle",
+            "tr": "durakta",
+            "es": "parada"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_a_2__g3",
+      "concept": "ccss_1_oa_a_2",
+      "text": {
+        "en": "On Monday Ali read 9 pages, on Tuesday 3 pages and on Wednesday 2 pages. Let $n$ be the total number of pages. Find $n$.",
+        "de": "Am Montag las Ali 9 Seiten, am Dienstag 3 Seiten und am Mittwoch 2 Seiten. Sei $n$ die Gesamtzahl der Seiten. Finde $n$.",
+        "tr": "Pazartesi günü Ali 9 sayfa okudu, salı günü 3 sayfa ve çarşamba günü 2 sayfa. $n$ okunan toplam sayfa sayısı olsun. $n$'yi bulun.",
+        "es": "El lunes Ali leyó 9 páginas, el martes 3 páginas y el miércoles 2 páginas. Sea $n$ el número total de páginas. Halla $n$."
+      },
+      "answer": "14",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "total",
+          "text": {
+            "en": "total",
+            "de": "Gesamtzahl",
+            "tr": "toplam",
+            "es": "total"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_a_2__g4",
+      "concept": "ccss_1_oa_a_2",
+      "text": {
+        "en": "A box holds 4 pencils, a bag holds 6 pencils and a tin holds 3 pencils. How many pencils are there altogether?",
+        "de": "Eine Schachtel enthält 4 Bleistifte, eine Tasche enthält 6 Bleistifte und eine Dose enthält 3 Bleistifte. Wie viele Bleistifte sind es insgesamt?",
+        "tr": "Bir kutu 4 kalem, bir çanta 6 kalem ve bir kutucuk 3 kalem alır. Hepsi birlikte kaç kalem vardır?",
+        "es": "Una caja contiene 4 lápices, una bolsa contiene 6 lápices y un estuche contiene 3 lápices. ¿Cuántos lápices hay en total?"
+      },
+      "answer": "13",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "altogether",
+          "text": {
+            "en": "altogether",
+            "de": "insgesamt",
+            "tr": "hepsi birlikte",
+            "es": "en total"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_a_2__g5",
+      "concept": "ccss_1_oa_a_2",
+      "text": {
+        "en": "Maya has 2 red balls, 6 blue balls and 7 green balls. How many balls does she have in total?",
+        "de": "Maya hat 2 rote Bälle, 6 blaue Bälle und 7 grüne Bälle. Wie viele Bälle hat sie insgesamt?",
+        "tr": "Maya'nın 2 kırmızı topu, 6 mavi topu ve 7 yeşil topu var. Toplam kaç topu var?",
+        "es": "Maya tiene 2 pelotas rojas, 6 pelotas azules y 7 pelotas verdes. ¿Cuántas pelotas tiene en total?"
+      },
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_a_2__g6",
+      "concept": "ccss_1_oa_a_2",
+      "text": {
+        "en": "A box holds 7 pencils, a bag holds 2 pencils and a tin holds 5 pencils. How many pencils are there altogether?",
+        "de": "Eine Schachtel enthält 7 Bleistifte, eine Tasche enthält 2 Bleistifte und eine Dose enthält 5 Bleistifte. Wie viele Bleistifte sind es insgesamt?",
+        "tr": "Bir kutu 7 kalem, bir çanta 2 kalem ve bir kutucuk 5 kalem alır. Hepsi birlikte kaç kalem vardır?",
+        "es": "Una caja contiene 7 lápices, una bolsa contiene 2 lápices y un estuche contiene 5 lápices. ¿Cuántos lápices hay en total?"
+      },
+      "answer": "14",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "altogether",
+          "text": {
+            "en": "altogether",
+            "de": "insgesamt",
+            "tr": "hepsi birlikte",
+            "es": "en total"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_a_2__g7",
+      "concept": "ccss_1_oa_a_2",
+      "text": {
+        "en": "Maya has 3 red balls, 4 blue balls and 5 green balls. How many balls does she have in total?",
+        "de": "Maya hat 3 rote Bälle, 4 blaue Bälle und 5 grüne Bälle. Wie viele Bälle hat sie insgesamt?",
+        "tr": "Maya'nın 3 kırmızı topu, 4 mavi topu ve 5 yeşil topu var. Toplam kaç topu var?",
+        "es": "Maya tiene 3 pelotas rojas, 4 pelotas azules y 5 pelotas verdes. ¿Cuántas pelotas tiene en total?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_a_2__g8",
+      "concept": "ccss_1_oa_a_2",
+      "text": {
+        "en": "A farmer collects 3 eggs in the morning, 8 eggs at noon and 6 eggs in the evening. Write the sum of these three numbers. What is the total?",
+        "de": "Ein Bauer sammelt am Morgen 3 Eier, am Mittag 8 Eier und am Abend 6 Eier. Schreibe die Summe dieser drei Zahlen auf. Wie groß ist die Gesamtzahl?",
+        "tr": "Bir çiftçi sabah 3 yumurta, öğlen 8 yumurta ve akşam 6 yumurta toplar. Bu üç sayının toplamını yazın. Toplam kaçtır?",
+        "es": "Un granjero recoge 3 huevos por la mañana, 8 huevos al mediodía y 6 huevos por la tarde. Escribe la suma de estos tres números. ¿Cuál es el total?"
+      },
+      "answer": "17",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sum",
+          "text": {
+            "en": "sum",
+            "de": "Summe",
+            "tr": "toplamı",
+            "es": "suma"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

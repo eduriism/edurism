@@ -1,0 +1,55 @@
+{
+  "concept": "ccss_hsf_le_a_3",
+  "assessable": true,
+  "stats": {
+    "candidates": 13,
+    "rejected_by_code": 0,
+    "accepted_by_check": 5
+  },
+  "questions": [
+    {
+      "id": "ccss_hsf_le_a_3__g1",
+      "concept": "ccss_hsf_le_a_3",
+      "text": {
+        "en": "Let $f(x) = 2^x$ and $g(x) = x^3$. Compute $f(4) - g(4)$.",
+        "de": "Es sei $f(x) = 2^x$ und $g(x) = x^3$. Berechne $f(4) - g(4)$.",
+        "tr": "$f(x) = 2^x$ ve $g(x) = x^3$ olsun. $f(4) - g(4)$ değerini hesaplayın.",
+        "es": "Sea $f(x) = 2^x$ y $g(x) = x^3$. Calcula $f(4) - g(4)$."
+      },
+      "answer": "-48",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_le_a_3__g5",
+      "concept": "ccss_hsf_le_a_3",
+      "text": {
+        "en": "Find the value of $3^n - 4n^2$ when $n = 4$.",
+        "de": "Bestimme den Wert von $3^n - 4n^2$ für $n = 4$.",
+        "tr": "$n = 4$ iken $3^n - 4n^2$ ifadesinin değerini bulun.",
+        "es": "Halla el valor de $3^n - 4n^2$ cuando $n = 4$."
+      },
+      "answer": "17",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

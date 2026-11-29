@@ -1,0 +1,339 @@
+{
+  "concept": "uni_probability_statistics__central_limit_theorem",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "uni_probability_statistics__central_limit_theorem__g1",
+      "concept": "uni_probability_statistics__central_limit_theorem",
+      "text": {
+        "en": "A population has mean 120 and standard deviation 25. A random sample of 100 values is taken. Using the central limit theorem, what is the mean of the sample mean?",
+        "de": "Eine Grundgesamtheit hat den Mittelwert 120 und die Standardabweichung 25. Es wird eine Zufallsstichprobe von 100 Werten entnommen. Wie groß ist nach dem zentralen Grenzwertsatz der Mittelwert des Stichprobenmittelwerts?",
+        "tr": "Bir popülasyonun ortalaması 120 ve standart sapması 25'tir. 100 değerden oluşan rastgele bir örneklem alınıyor. Merkezi limit teoremini kullanarak, örneklem ortalamasının ortalaması nedir?",
+        "es": "Una población tiene media 120 y desviación típica 25. Se toma una muestra aleatoria de 100 valores. Usando el teorema central del límite, ¿cuál es la media de la media muestral?"
+      },
+      "answer": "120",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sample",
+          "text": {
+            "en": "sample",
+            "de": "Stichprobe",
+            "tr": "örneklem",
+            "es": "muestra"
+          }
+        },
+        {
+          "id": "central_limit_theorem",
+          "text": {
+            "en": "central limit theorem",
+            "de": "zentralen Grenzwertsatz",
+            "tr": "merkezi limit teoremi",
+            "es": "teorema central del límite"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__central_limit_theorem__g2",
+      "concept": "uni_probability_statistics__central_limit_theorem",
+      "text": {
+        "en": "A population has mean 7 and standard deviation 3. A random sample of 36 values is taken. Using the central limit theorem, what is the mean of the sample mean?",
+        "de": "Eine Grundgesamtheit hat den Mittelwert 7 und die Standardabweichung 3. Es wird eine Zufallsstichprobe von 36 Werten entnommen. Wie groß ist nach dem zentralen Grenzwertsatz der Mittelwert des Stichprobenmittelwerts?",
+        "tr": "Bir popülasyonun ortalaması 7 ve standart sapması 3'tür. 36 değerden oluşan rastgele bir örneklem alınıyor. Merkezi limit teoremini kullanarak, örneklem ortalamasının ortalaması nedir?",
+        "es": "Una población tiene media 7 y desviación típica 3. Se toma una muestra aleatoria de 36 valores. Usando el teorema central del límite, ¿cuál es la media de la media muestral?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sample",
+          "text": {
+            "en": "sample",
+            "de": "Stichprobe",
+            "tr": "örneklem",
+            "es": "muestra"
+          }
+        },
+        {
+          "id": "central_limit_theorem",
+          "text": {
+            "en": "central limit theorem",
+            "de": "zentralen Grenzwertsatz",
+            "tr": "merkezi limit teoremi",
+            "es": "teorema central del límite"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__central_limit_theorem__g3",
+      "concept": "uni_probability_statistics__central_limit_theorem",
+      "text": {
+        "en": "A fair coin is tossed 400 times. Let X be the number of heads. Using the normal approximation from the central limit theorem, find the mean of X.",
+        "de": "Eine faire Münze wird 400-mal geworfen. X sei die Anzahl der Köpfe. Finde mithilfe der Normalapproximation aus dem zentralen Grenzwertsatz den Mittelwert von X.",
+        "tr": "Adil bir madeni para 400 kez atılıyor. X, tura gelen sayısı olsun. Merkezi limit teoremindeki normal yaklaşımı kullanarak X'in ortalamasını bulun.",
+        "es": "Una moneda justa se lanza 400 veces. Sea X el número de caras. Usando la aproximación normal del teorema central del límite, halla la media de X."
+      },
+      "answer": "200",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "fair",
+          "text": {
+            "en": "fair",
+            "de": "faire",
+            "tr": "adil",
+            "es": "justa"
+          }
+        },
+        {
+          "id": "normal_approximation",
+          "text": {
+            "en": "normal approximation",
+            "de": "Normalapproximation",
+            "tr": "normal yaklaşım",
+            "es": "aproximación normal"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__central_limit_theorem__g4",
+      "concept": "uni_probability_statistics__central_limit_theorem",
+      "text": {
+        "en": "A machine fills bags with mean 250 grams and standard deviation 10 grams. A sample of 25 bags is taken. What is the variance of the sample mean, in grams squared?",
+        "de": "Eine Maschine füllt Beutel mit einem Mittelwert von 250 Gramm und einer Standardabweichung von 10 Gramm. Es wird eine Stichprobe von 25 Beuteln entnommen. Wie groß ist die Varianz des Stichprobenmittelwerts in Gramm hoch zwei?",
+        "tr": "Bir makine ortalaması 250 gram ve standart sapması 10 gram olan torbalar dolduruyor. 25 torbadan oluşan bir örneklem alınıyor. Örneklem ortalamasının varyansı nedir? Birim gram karedir.",
+        "es": "Una máquina llena bolsas con media 250 gramos y desviación típica 10 gramos. Se toma una muestra de 25 bolsas. ¿Cuál es la varianza de la media muestral, en gramos al cuadrado?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "variance",
+          "text": {
+            "en": "variance",
+            "de": "Varianz",
+            "tr": "varyans",
+            "es": "varianza"
+          }
+        },
+        {
+          "id": "machine",
+          "text": {
+            "en": "machine",
+            "de": "Maschine",
+            "tr": "makine",
+            "es": "máquina"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__central_limit_theorem__g5",
+      "concept": "uni_probability_statistics__central_limit_theorem",
+      "text": {
+        "en": "A population has mean 50 and standard deviation 12. Samples of size 16 are taken. What is the standard deviation of the sample mean?",
+        "de": "Eine Grundgesamtheit hat den Mittelwert 50 und die Standardabweichung 12. Es werden Stichproben vom Umfang 16 entnommen. Wie groß ist die Standardabweichung des Stichprobenmittelwerts?",
+        "tr": "Bir popülasyonun ortalaması 50 ve standart sapması 12'dir. Büyüklüğü 16 olan örneklemler alınıyor. Örneklem ortalamasının standart sapması nedir?",
+        "es": "Una población tiene media 50 y desviación típica 12. Se toman muestras de tamaño 16. ¿Cuál es la desviación típica de la media muestral?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "population",
+          "text": {
+            "en": "population",
+            "de": "Grundgesamtheit",
+            "tr": "popülasyon",
+            "es": "población"
+          }
+        },
+        {
+          "id": "standard_deviation",
+          "text": {
+            "en": "standard deviation",
+            "de": "Standardabweichung",
+            "tr": "standart sapma",
+            "es": "desviación típica"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__central_limit_theorem__g6",
+      "concept": "uni_probability_statistics__central_limit_theorem",
+      "text": {
+        "en": "A machine fills bags with mean 500 grams and standard deviation 20 grams. A sample of 100 bags is taken. What is the variance of the sample mean, in grams squared?",
+        "de": "Eine Maschine füllt Beutel mit einem Mittelwert von 500 Gramm und einer Standardabweichung von 20 Gramm. Es wird eine Stichprobe von 100 Beuteln entnommen. Wie groß ist die Varianz des Stichprobenmittelwerts in Gramm hoch zwei?",
+        "tr": "Bir makine ortalaması 500 gram ve standart sapması 20 gram olan torbalar dolduruyor. 100 torbadan oluşan bir örneklem alınıyor. Örneklem ortalamasının varyansı nedir? Birim gram karedir.",
+        "es": "Una máquina llena bolsas con media 500 gramos y desviación típica 20 gramos. Se toma una muestra de 100 bolsas. ¿Cuál es la varianza de la media muestral, en gramos al cuadrado?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "variance",
+          "text": {
+            "en": "variance",
+            "de": "Varianz",
+            "tr": "varyans",
+            "es": "varianza"
+          }
+        },
+        {
+          "id": "machine",
+          "text": {
+            "en": "machine",
+            "de": "Maschine",
+            "tr": "makine",
+            "es": "máquina"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__central_limit_theorem__g7",
+      "concept": "uni_probability_statistics__central_limit_theorem",
+      "text": {
+        "en": "A fair coin is tossed 100 times. Let X be the number of heads. Using the normal approximation from the central limit theorem, find the mean of X.",
+        "de": "Eine faire Münze wird 100-mal geworfen. X sei die Anzahl der Köpfe. Finde mithilfe der Normalapproximation aus dem zentralen Grenzwertsatz den Mittelwert von X.",
+        "tr": "Adil bir madeni para 100 kez atılıyor. X, tura gelen sayısı olsun. Merkezi limit teoremindeki normal yaklaşımı kullanarak X'in ortalamasını bulun.",
+        "es": "Una moneda justa se lanza 100 veces. Sea X el número de caras. Usando la aproximación normal del teorema central del límite, halla la media de X."
+      },
+      "answer": "50",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "fair",
+          "text": {
+            "en": "fair",
+            "de": "faire",
+            "tr": "adil",
+            "es": "justa"
+          }
+        },
+        {
+          "id": "normal_approximation",
+          "text": {
+            "en": "normal approximation",
+            "de": "Normalapproximation",
+            "tr": "normal yaklaşım",
+            "es": "aproximación normal"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__central_limit_theorem__g8",
+      "concept": "uni_probability_statistics__central_limit_theorem",
+      "text": {
+        "en": "A population has mean 10 and standard deviation 6. Samples of size 9 are taken. What is the standard deviation of the sample mean?",
+        "de": "Eine Grundgesamtheit hat den Mittelwert 10 und die Standardabweichung 6. Es werden Stichproben vom Umfang 9 entnommen. Wie groß ist die Standardabweichung des Stichprobenmittelwerts?",
+        "tr": "Bir popülasyonun ortalaması 10 ve standart sapması 6'dır. Büyüklüğü 9 olan örneklemler alınıyor. Örneklem ortalamasının standart sapması nedir?",
+        "es": "Una población tiene media 10 y desviación típica 6. Se toman muestras de tamaño 9. ¿Cuál es la desviación típica de la media muestral?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "population",
+          "text": {
+            "en": "population",
+            "de": "Grundgesamtheit",
+            "tr": "popülasyon",
+            "es": "población"
+          }
+        },
+        {
+          "id": "standard_deviation",
+          "text": {
+            "en": "standard deviation",
+            "de": "Standardabweichung",
+            "tr": "standart sapma",
+            "es": "desviación típica"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

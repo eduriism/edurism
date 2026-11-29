@@ -1,0 +1,221 @@
+{
+  "concept": "ccss_hsf_if_b_5",
+  "assessable": true,
+  "stats": {
+    "candidates": 10,
+    "rejected_by_code": 3,
+    "accepted_by_check": 7
+  },
+  "questions": [
+    {
+      "id": "ccss_hsf_if_b_5__g2",
+      "concept": "ccss_hsf_if_b_5",
+      "text": {
+        "en": "The function $f(x) = \\frac{1}{x - 7}$ is used to model a situation. Which input value is not allowed in its domain? Give the answer as a whole number.",
+        "de": "Die Funktion $f(x) = \\frac{1}{x - 7}$ wird verwendet, um eine Situation zu modellieren. Welcher Eingabewert ist in ihrem Definitionsbereich nicht erlaubt? Gib die Antwort als ganze Zahl an.",
+        "tr": "$f(x) = \\frac{1}{x - 7}$ fonksiyonu bir durumu modellemek için kullanılıyor. Tanım kümesinde hangi girdi değeri izin verilmez? Cevabı tam sayı olarak verin.",
+        "es": "La función $f(x) = \\frac{1}{x - 7}$ se usa para modelar una situación. ¿Qué valor de entrada no está permitido en su dominio? Da la respuesta como un número entero."
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "input",
+          "text": {
+            "en": "input",
+            "de": "Eingabewert",
+            "tr": "girdi",
+            "es": "entrada"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_b_5__g3",
+      "concept": "ccss_hsf_if_b_5",
+      "text": {
+        "en": "A function $h(n)$ gives the number of hours needed to assemble $n$ engines, where $n$ must be a positive whole number. What is the smallest value of $n$ in the domain of $h$?",
+        "tr": "$h(n)$ fonksiyonu, $n$ motoru monte etmek için gereken saat sayısını verir; $n$ pozitif bir tam sayı olmalıdır. $h$ fonksiyonunun tanım kümesindeki en küçük $n$ değeri nedir?",
+        "es": "Una función $h(n)$ indica el número de horas necesarias para armar $n$ motores, donde $n$ debe ser un número entero positivo. ¿Cuál es el menor valor de $n$ en el dominio de $h$?",
+        "de": "Eine Funktion $h(n)$ gibt die Anzahl der Stunden an, die benötigt werden, um $n$ Motoren zusammenzubauen, wobei $n$ eine positive ganze Zahl sein muss. Was ist der kleinste Wert von $n$ im Definitionsbereich von $h$?"
+      },
+      "answer": "1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "assemble",
+          "text": {
+            "en": "assemble",
+            "tr": "monte etmek",
+            "es": "armar",
+            "de": "zusammenzubauen"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_b_5__g4",
+      "concept": "ccss_hsf_if_b_5",
+      "text": {
+        "en": "The function $f(x) = \\frac{1}{x - 9}$ is used to model a situation. Which input value is not allowed in its domain? Give the answer as a whole number.",
+        "de": "Die Funktion $f(x) = \\frac{1}{x - 9}$ wird verwendet, um eine Situation zu modellieren. Welcher Eingabewert ist in ihrem Definitionsbereich nicht erlaubt? Gib die Antwort als ganze Zahl an.",
+        "tr": "$f(x) = \\frac{1}{x - 9}$ fonksiyonu bir durumu modellemek için kullanılıyor. Tanım kümesinde hangi girdi değeri izin verilmez? Cevabı tam sayı olarak verin.",
+        "es": "La función $f(x) = \\frac{1}{x - 9}$ se usa para modelar una situación. ¿Qué valor de entrada no está permitido en su dominio? Da la respuesta como un número entero."
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "input",
+          "text": {
+            "en": "input",
+            "de": "Eingabewert",
+            "tr": "girdi",
+            "es": "entrada"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_b_5__g5",
+      "concept": "ccss_hsf_if_b_5",
+      "text": {
+        "en": "A rectangle has a fixed perimeter of 18 cm. Let $A(w)$ be its area when its width is $w$ cm. The width must be greater than 0 and less than half the perimeter. What is the largest whole-number width allowed?",
+        "de": "Ein Rechteck hat einen festen Umfang von 18 cm. Sei $A(w)$ sein Flächeninhalt, wenn seine Breite $w$ cm beträgt. Die Breite muss größer als 0 und kleiner als die Hälfte des Umfangs sein. Was ist die größte ganze Zahl als Breite, die erlaubt ist?",
+        "tr": "Bir dikdörtgenin çevresi sabit ve 18 cm'dir. $A(w)$, genişliği $w$ cm olduğunda alanı olsun. Genişlik 0'dan büyük ve çevrenin yarısından küçük olmalıdır. İzin verilen en büyük tam sayı genişlik nedir?",
+        "es": "Un rectángulo tiene un perímetro fijo de 18 cm. Sea $A(w)$ su área cuando su ancho es $w$ cm. El ancho debe ser mayor que 0 y menor que la mitad del perímetro. ¿Cuál es el ancho entero más grande permitido?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "perimeter",
+          "text": {
+            "en": "perimeter",
+            "de": "Umfang",
+            "tr": "çevre",
+            "es": "perímetro"
+          }
+        },
+        {
+          "id": "width",
+          "text": {
+            "en": "width",
+            "de": "Breite",
+            "tr": "genişlik",
+            "es": "ancho"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_b_5__g6",
+      "concept": "ccss_hsf_if_b_5",
+      "text": {
+        "en": "A rectangle has a fixed perimeter of 20 cm. Let $A(w)$ be its area when its width is $w$ cm. The width must be greater than 0 and less than half the perimeter. What is the largest whole-number width allowed?",
+        "de": "Ein Rechteck hat einen festen Umfang von 20 cm. Sei $A(w)$ sein Flächeninhalt, wenn seine Breite $w$ cm beträgt. Die Breite muss größer als 0 und kleiner als die Hälfte des Umfangs sein. Was ist die größte ganze Zahl als Breite, die erlaubt ist?",
+        "tr": "Bir dikdörtgenin çevresi sabit ve 20 cm'dir. $A(w)$, genişliği $w$ cm olduğunda alanı olsun. Genişlik 0'dan büyük ve çevrenin yarısından küçük olmalıdır. İzin verilen en büyük tam sayı genişlik nedir?",
+        "es": "Un rectángulo tiene un perímetro fijo de 20 cm. Sea $A(w)$ su área cuando su ancho es $w$ cm. El ancho debe ser mayor que 0 y menor que la mitad del perímetro. ¿Cuál es el ancho entero más grande permitido?"
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "perimeter",
+          "text": {
+            "en": "perimeter",
+            "de": "Umfang",
+            "tr": "çevre",
+            "es": "perímetro"
+          }
+        },
+        {
+          "id": "width",
+          "text": {
+            "en": "width",
+            "de": "Breite",
+            "tr": "genişlik",
+            "es": "ancho"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_b_5__g7",
+      "concept": "ccss_hsf_if_b_5",
+      "text": {
+        "en": "The function $f(x) = \\frac{1}{x - 4}$ is used to model a situation. Which input value is not allowed in its domain? Give the answer as a whole number.",
+        "de": "Die Funktion $f(x) = \\frac{1}{x - 4}$ wird verwendet, um eine Situation zu modellieren. Welcher Eingabewert ist in ihrem Definitionsbereich nicht erlaubt? Gib die Antwort als ganze Zahl an.",
+        "tr": "$f(x) = \\frac{1}{x - 4}$ fonksiyonu bir durumu modellemek için kullanılıyor. Tanım kümesinde hangi girdi değeri izin verilmez? Cevabı tam sayı olarak verin.",
+        "es": "La función $f(x) = \\frac{1}{x - 4}$ se usa para modelar una situación. ¿Qué valor de entrada no está permitido en su dominio? Da la respuesta como un número entero."
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "input",
+          "text": {
+            "en": "input",
+            "de": "Eingabewert",
+            "tr": "girdi",
+            "es": "entrada"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

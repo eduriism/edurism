@@ -1,0 +1,257 @@
+{
+  "concept": "ccss_2_nbt_b_6",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_2_nbt_b_6__g1",
+      "concept": "ccss_2_nbt_b_6",
+      "text": {
+        "en": "Work out 31 + 24 + 46 + 19. Use place value to add the tens and the ones separately.",
+        "de": "Berechne 31 + 24 + 46 + 19. Nutze den Stellenwert, um die Zehner und die Einer getrennt zu addieren.",
+        "tr": "31 + 24 + 46 + 19 işlemini yap. Onlukları ve birlikleri ayrı ayrı toplamak için basamak değerini kullan.",
+        "es": "Calcula 31 + 24 + 46 + 19. Usa el valor posicional para sumar las decenas y las unidades por separado."
+      },
+      "answer": "120",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "place_value",
+          "text": {
+            "en": "place value",
+            "de": "Stellenwert",
+            "tr": "basamak değerini",
+            "es": "valor posicional"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_nbt_b_6__g2",
+      "concept": "ccss_2_nbt_b_6",
+      "text": {
+        "en": "Tom has 16 marbles, 27 cards, 38 stickers and 49 pencils. How many items does he have altogether?",
+        "de": "Tom hat 16 Murmeln, 27 Karten, 38 Sticker und 49 Bleistifte. Wie viele Gegenstände hat er insgesamt?",
+        "tr": "Tom'un 16 bilyesi, 27 kartı, 38 çıkartması ve 49 kalemi var. Toplam kaç eşyası var?",
+        "es": "Tom tiene 16 canicas, 27 cartas, 38 pegatinas y 49 lápices. ¿Cuántos objetos tiene en total?"
+      },
+      "answer": "130",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "altogether",
+          "text": {
+            "en": "altogether",
+            "de": "insgesamt",
+            "tr": "Toplam",
+            "es": "en total"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_nbt_b_6__g3",
+      "concept": "ccss_2_nbt_b_6",
+      "text": {
+        "en": "Find the sum of 18, 46, 29 and 31.",
+        "de": "Finde die Summe von 18, 46, 29 und 31.",
+        "tr": "18, 46, 29 ve 31 sayılarının toplamını bul.",
+        "es": "Halla la suma de 18, 46, 29 y 31."
+      },
+      "answer": "124",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sum",
+          "text": {
+            "en": "sum",
+            "de": "Summe",
+            "tr": "toplamını",
+            "es": "suma"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_nbt_b_6__g4",
+      "concept": "ccss_2_nbt_b_6",
+      "text": {
+        "en": "What is 34 plus 56 plus 21 plus 19?",
+        "de": "Was ist 34 plus 56 plus 21 plus 19?",
+        "tr": "34 artı 56 artı 21 artı 19 kaça eşittir?",
+        "es": "¿Cuánto es 34 más 56 más 21 más 19?"
+      },
+      "answer": "130",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_nbt_b_6__g5",
+      "concept": "ccss_2_nbt_b_6",
+      "text": {
+        "en": "Work out 57 + 28 + 13 + 36. Use place value to add the tens and the ones separately.",
+        "de": "Berechne 57 + 28 + 13 + 36. Nutze den Stellenwert, um die Zehner und die Einer getrennt zu addieren.",
+        "tr": "57 + 28 + 13 + 36 işlemini yap. Onlukları ve birlikleri ayrı ayrı toplamak için basamak değerini kullan.",
+        "es": "Calcula 57 + 28 + 13 + 36. Usa el valor posicional para sumar las decenas y las unidades por separado."
+      },
+      "answer": "134",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "place_value",
+          "text": {
+            "en": "place value",
+            "de": "Stellenwert",
+            "tr": "basamak değerini",
+            "es": "valor posicional"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_nbt_b_6__g6",
+      "concept": "ccss_2_nbt_b_6",
+      "text": {
+        "en": "A shop sold 63 apples on Monday, 19 on Tuesday, 27 on Wednesday and 15 on Thursday. How many apples were sold in total?",
+        "de": "Ein Laden verkaufte am Montag 63 Äpfel, am Dienstag 19, am Mittwoch 27 und am Donnerstag 15. Wie viele Äpfel wurden insgesamt verkauft?",
+        "tr": "Bir dükkan Pazartesi 63, Salı 19, Çarşamba 27 ve Perşembe 15 elma sattı. Toplamda kaç elma satıldı?",
+        "es": "Una tienda vendió 63 manzanas el lunes, 19 el martes, 27 el miércoles y 15 el jueves. ¿Cuántas manzanas se vendieron en total?"
+      },
+      "answer": "124",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "total",
+          "text": {
+            "en": "total",
+            "de": "insgesamt",
+            "tr": "Toplamda",
+            "es": "total"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_nbt_b_6__g7",
+      "concept": "ccss_2_nbt_b_6",
+      "text": {
+        "en": "Find the sum of 23, 17, 35 and 42.",
+        "de": "Finde die Summe von 23, 17, 35 und 42.",
+        "tr": "23, 17, 35 ve 42 sayılarının toplamını bul.",
+        "es": "Halla la suma de 23, 17, 35 y 42."
+      },
+      "answer": "117",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sum",
+          "text": {
+            "en": "sum",
+            "de": "Summe",
+            "tr": "toplamını",
+            "es": "suma"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_nbt_b_6__g8",
+      "concept": "ccss_2_nbt_b_6",
+      "text": {
+        "en": "A shop sold 25 apples on Monday, 38 on Tuesday, 14 on Wednesday and 41 on Thursday. How many apples were sold in total?",
+        "de": "Ein Laden verkaufte am Montag 25 Äpfel, am Dienstag 38, am Mittwoch 14 und am Donnerstag 41. Wie viele Äpfel wurden insgesamt verkauft?",
+        "tr": "Bir dükkan Pazartesi 25, Salı 38, Çarşamba 14 ve Perşembe 41 elma sattı. Toplamda kaç elma satıldı?",
+        "es": "Una tienda vendió 25 manzanas el lunes, 38 el martes, 14 el miércoles y 41 el jueves. ¿Cuántas manzanas se vendieron en total?"
+      },
+      "answer": "118",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "total",
+          "text": {
+            "en": "total",
+            "de": "insgesamt",
+            "tr": "Toplamda",
+            "es": "total"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

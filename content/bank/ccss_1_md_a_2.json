@@ -1,0 +1,267 @@
+{
+  "concept": "ccss_1_md_a_2",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 3,
+    "accepted_by_check": 9
+  },
+  "questions": [
+    {
+      "id": "ccss_1_md_a_2__g1",
+      "concept": "ccss_1_md_a_2",
+      "text": {
+        "en": "A garden path is 30 m long. A child walks it using steps that are each 5 m long, placed end to end. How many steps does the path need?",
+        "de": "Ein Gartenweg ist 30 m lang. Ein Kind geht ihn mit Schritten, die jeweils 5 m lang sind und Ende an Ende gelegt werden. Wie viele Schritte braucht der Weg?",
+        "tr": "Bir bahçe yolu 30 m uzunluğundadır. Bir çocuk, uçtan uca yerleştirilmiş, her biri 5 m uzunluğunda adımlar atarak bu yolda yürür. Yol için kaç adım gerekir?",
+        "es": "Un camino del jardín mide 30 m de largo. Un niño lo recorre con pasos de 5 m de largo cada uno, colocados uno a continuación del otro. ¿Cuántos pasos necesita el camino?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "garden",
+          "text": {
+            "en": "garden",
+            "de": "Garten",
+            "tr": "bahçe",
+            "es": "jardín"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_md_a_2__g2",
+      "concept": "ccss_1_md_a_2",
+      "text": {
+        "en": "A pencil is laid end to end with paper clips, with no gaps. Each paper clip is 3 cm long. The pencil needs 5 paper clips. How long is the pencil in cm?",
+        "tr": "Bir kurşun kalem, boşluk olmadan uçtan uca ataçlarla dizilmiştir. Her ataç 3 cm uzunluğundadır. Kurşun kalem 5 ataç gerektirir. Kurşun kalemin uzunluğu kaç cm'dir?",
+        "es": "Un lápiz se coloca de extremo a extremo con clips, sin espacios. Cada clip mide 3 cm de largo. El lápiz necesita 5 clips. ¿Cuánto mide el lápiz en cm?",
+        "de": "Ein Bleistift wird lückenlos Ende an Ende mit Büroklammern gelegt. Jede Büroklammer ist 3 cm lang. Der Bleistift braucht 5 Büroklammern. Wie lang ist der Bleistift in cm?"
+      },
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "paper_clip",
+          "text": {
+            "en": "paper clips",
+            "tr": "ataç",
+            "es": "clips",
+            "de": "Büroklammern"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_md_a_2__g3",
+      "concept": "ccss_1_md_a_2",
+      "text": {
+        "en": "A pencil is laid end to end with paper clips, with no gaps. Each paper clip is 4 cm long. The pencil needs 6 paper clips. How long is the pencil in cm?",
+        "tr": "Bir kurşun kalem, boşluk olmadan uçtan uca ataçlarla dizilmiştir. Her ataç 4 cm uzunluğundadır. Kurşun kalem 6 ataç gerektirir. Kurşun kalemin uzunluğu kaç cm'dir?",
+        "es": "Un lápiz se coloca de extremo a extremo con clips, sin espacios. Cada clip mide 4 cm de largo. El lápiz necesita 6 clips. ¿Cuánto mide el lápiz en cm?",
+        "de": "Ein Bleistift wird lückenlos Ende an Ende mit Büroklammern gelegt. Jede Büroklammer ist 4 cm lang. Der Bleistift braucht 6 Büroklammern. Wie lang ist der Bleistift in cm?"
+      },
+      "answer": "24",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "paper_clip",
+          "text": {
+            "en": "paper clips",
+            "tr": "ataç",
+            "es": "clips",
+            "de": "Büroklammern"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_md_a_2__g4",
+      "concept": "ccss_1_md_a_2",
+      "text": {
+        "en": "A pencil is laid end to end with paper clips, with no gaps. Each paper clip is 2 cm long. The pencil needs 7 paper clips. How long is the pencil in cm?",
+        "de": "Ein Bleistift wird lückenlos Ende an Ende mit Büroklammern gelegt. Jede Büroklammer ist 2 cm lang. Der Bleistift braucht 7 Büroklammern. Wie lang ist der Bleistift in cm?",
+        "tr": "Bir kurşun kalem, boşluk olmadan uçtan uca ataçlarla dizilmiştir. Her ataç 2 cm uzunluğundadır. Kurşun kalem 7 ataç gerektirir. Kurşun kalemin uzunluğu kaç cm'dir?",
+        "es": "Un lápiz se coloca de extremo a extremo con clips, sin espacios. Cada clip mide 2 cm de largo. El lápiz necesita 7 clips. ¿Cuánto mide el lápiz en cm?"
+      },
+      "answer": "14",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "paper_clip",
+          "text": {
+            "en": "paper clips",
+            "de": "Büroklammern",
+            "tr": "ataç",
+            "es": "clips"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_md_a_2__g5",
+      "concept": "ccss_1_md_a_2",
+      "text": {
+        "en": "A ribbon is measured with blocks placed end to end with no gaps. Each block is 6 cm long, and 4 blocks fit along the ribbon. What is the length of the ribbon in cm?",
+        "tr": "Bir şerit, boşluk olmadan uçtan uca yerleştirilmiş bloklarla ölçülmüştür. Her blok 6 cm uzunluğundadır ve şerit boyunca 4 blok sığar. Şeridin uzunluğu kaç cm'dir?",
+        "es": "Una cinta se mide con bloques colocados de extremo a extremo, sin espacios. Cada bloque mide 6 cm de largo, y caben 4 bloques a lo largo de la cinta. ¿Cuánto mide la cinta en cm?",
+        "de": "Ein Band wird mit Bausteinen gemessen, die lückenlos Ende an Ende gelegt werden. Jeder Baustein ist 6 cm lang, und 4 Bausteine passen entlang des Bandes. Wie lang ist das Band in cm?"
+      },
+      "answer": "24",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "ribbon",
+          "text": {
+            "en": "ribbon",
+            "tr": "şerit",
+            "es": "cinta",
+            "de": "Band"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_md_a_2__g6",
+      "concept": "ccss_1_md_a_2",
+      "text": {
+        "en": "A garden path is 24 m long. A child walks it using steps that are each 3 m long, placed end to end. How many steps does the path need?",
+        "de": "Ein Gartenweg ist 24 m lang. Ein Kind geht ihn mit Schritten, die jeweils 3 m lang sind und Ende an Ende gelegt werden. Wie viele Schritte braucht der Weg?",
+        "tr": "Bir bahçe yolu 24 m uzunluğundadır. Bir çocuk, uçtan uca yerleştirilmiş, her biri 3 m uzunluğunda adımlar atarak bu yolda yürür. Yol için kaç adım gerekir?",
+        "es": "Un camino del jardín mide 24 m de largo. Un niño lo recorre con pasos de 3 m de largo cada uno, colocados uno a continuación del otro. ¿Cuántos pasos necesita el camino?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "garden",
+          "text": {
+            "en": "garden",
+            "de": "Garten",
+            "tr": "bahçe",
+            "es": "jardín"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_md_a_2__g7",
+      "concept": "ccss_1_md_a_2",
+      "text": {
+        "en": "A ribbon is measured with blocks placed end to end with no gaps. Each block is 3 cm long, and 9 blocks fit along the ribbon. What is the length of the ribbon in cm?",
+        "tr": "Bir şerit, boşluk olmadan uçtan uca yerleştirilmiş bloklarla ölçülmüştür. Her blok 3 cm uzunluğundadır ve şerit boyunca 9 blok sığar. Şeridin uzunluğu kaç cm'dir?",
+        "es": "Una cinta se mide con bloques colocados de extremo a extremo, sin espacios. Cada bloque mide 3 cm de largo, y caben 9 bloques a lo largo de la cinta. ¿Cuánto mide la cinta en cm?",
+        "de": "Ein Band wird mit Bausteinen gemessen, die lückenlos Ende an Ende gelegt werden. Jeder Baustein ist 3 cm lang, und 9 Bausteine passen entlang des Bandes. Wie lang ist das Band in cm?"
+      },
+      "answer": "27",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "ribbon",
+          "text": {
+            "en": "ribbon",
+            "tr": "şerit",
+            "es": "cinta",
+            "de": "Band"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_md_a_2__g8",
+      "concept": "ccss_1_md_a_2",
+      "text": {
+        "en": "A ribbon is measured with blocks placed end to end with no gaps. Each block is 5 cm long, and 8 blocks fit along the ribbon. What is the length of the ribbon in cm?",
+        "tr": "Bir şerit, boşluk olmadan uçtan uca yerleştirilmiş bloklarla ölçülmüştür. Her blok 5 cm uzunluğundadır ve şerit boyunca 8 blok sığar. Şeridin uzunluğu kaç cm'dir?",
+        "es": "Una cinta se mide con bloques colocados de extremo a extremo, sin espacios. Cada bloque mide 5 cm de largo, y caben 8 bloques a lo largo de la cinta. ¿Cuánto mide la cinta en cm?",
+        "de": "Ein Band wird mit Bausteinen gemessen, die lückenlos Ende an Ende gelegt werden. Jeder Baustein ist 5 cm lang, und 8 Bausteine passen entlang des Bandes. Wie lang ist das Band in cm?"
+      },
+      "answer": "40",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "ribbon",
+          "text": {
+            "en": "ribbon",
+            "tr": "şerit",
+            "es": "cinta",
+            "de": "Band"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "concept": "ccss_hss_ic_a_1",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 13
+  },
+  "questions": [
+    {
+      "id": "ccss_hss_ic_a_1__g1",
+      "concept": "ccss_hss_ic_a_1",
+      "text": {
+        "en": "A random sample of 50 students from a school of 400 students has 20 who walk to school. What is the sample proportion of students who walk to school?",
+        "de": "Eine Zufallsstichprobe von 50 Schülerinnen und Schülern aus einer Schule mit 400 Schülerinnen und Schülern hat 20, die zu Fuß zur Schule gehen. Wie groß ist der Stichprobenanteil der Schülerinnen und Schüler, die zu Fuß zur Schule gehen?",
+        "tr": "400 öğrencilik bir okuldan alınan 50 öğrencilik rastgele bir örneklemde 20 öğrenci okula yürüyerek gidiyor. Örneklemdeki yürüyerek okula giden öğrencilerin örnek oranı nedir?",
+        "es": "Una muestra aleatoria de 50 estudiantes de una escuela de 400 estudiantes tiene 20 que caminan a la escuela. ¿Cuál es la proporción muestral de estudiantes que caminan a la escuela?"
+      },
+      "answer": "0.4",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "sample_proportion",
+          "text": {
+            "en": "sample proportion",
+            "de": "Stichprobenanteil",
+            "tr": "örnek oranı",
+            "es": "proporción muestral"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_ic_a_1__g2",
+      "concept": "ccss_hss_ic_a_1",
+      "text": {
+        "en": "A random sample of 20 apples from a large crate has 5 that are red. Estimate the number of red apples in the crate of 500 apples. Give the estimate as a whole number.",
+        "de": "Eine Zufallsstichprobe von 20 Äpfeln aus einer großen Kiste hat 5, die rot sind. Schätze die Anzahl der roten Äpfel in der Kiste mit 500 Äpfeln. Gib die Schätzung als ganze Zahl an.",
+        "tr": "Büyük bir sandıktan alınan 20 elmalık rastgele bir örneklemde 5 tanesi kırmızı. 500 elmalık sandıktaki kırmızı elma sayısını tahmin edin. Tahmini tam sayı olarak verin.",
+        "es": "Una muestra aleatoria de 20 manzanas de un cajón grande tiene 5 que son rojas. Estima el número de manzanas rojas en el cajón de 500 manzanas. Da la estimación como un número entero."
+      },
+      "answer": "125",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "estimate",
+          "text": {
+            "en": "estimate",
+            "de": "Schätze",
+            "tr": "tahmin",
+            "es": "estima"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_ic_a_1__g3",
+      "concept": "ccss_hss_ic_a_1",
+      "text": {
+        "en": "A random sample of 50 fish from a lake has 5 tagged fish. The lake has 2000 fish in total. Using the sample proportion, estimate the number of tagged fish in the whole lake. Give the answer as a whole number.",
+        "de": "Eine Zufallsstichprobe von 50 Fischen aus einem See hat 5 markierte Fische. Der See hat insgesamt 2000 Fische. Schätze mithilfe des Stichprobenanteils die Anzahl der markierten Fische im ganzen See. Gib die Antwort als ganze Zahl an.",
+        "tr": "Bir gölden alınan 50 balıklık rastgele bir örneklemde 5 etiketli balık var. Gölde toplam 2000 balık bulunmaktadır. Örnek oranını kullanarak tüm gölde kaç etiketli balık olduğunu tahmin edin. Cevabı tam sayı olarak verin.",
+        "es": "Una muestra aleatoria de 50 peces de un lago tiene 5 peces marcados. El lago tiene 2000 peces en total. Usando la proporción muestral, estima el número de peces marcados en todo el lago. Da la respuesta como un número entero."
+      },
+      "answer": "200",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "tagged",
+          "text": {
+            "en": "tagged",
+            "de": "markierte",
+            "tr": "etiketli",
+            "es": "marcados"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_ic_a_1__g4",
+      "concept": "ccss_hss_ic_a_1",
+      "text": {
+        "en": "A random sample of 25 light bulbs from a factory has a mean life of 1200 hours. What is the best single estimate of the mean life of all bulbs made by the factory?",
+        "de": "Eine Zufallsstichprobe von 25 Glühbirnen aus einer Fabrik hat eine mittlere Lebensdauer von 1200 Stunden. Was ist die beste einzelne Schätzung für die mittlere Lebensdauer aller Glühbirnen, die die Fabrik herstellt?",
+        "tr": "Bir fabrikadan alınan 25 ampullük rastgele bir örneklemin ortalama ömrü 1200 saattir. Fabrikanın ürettiği tüm ampullerin ortalama ömrünün en iyi tek tahmini nedir?",
+        "es": "Una muestra aleatoria de 25 bombillas de una fábrica tiene una vida media de 1200 horas. ¿Cuál es la mejor estimación puntual de la vida media de todas las bombillas que fabrica la fábrica?"
+      },
+      "answer": "1200",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "mean",
+          "text": {
+            "en": "mean",
+            "de": "mittlere",
+            "tr": "ortalama",
+            "es": "media"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_ic_a_1__g5",
+      "concept": "ccss_hss_ic_a_1",
+      "text": {
+        "en": "A random sample of 40 apples from a large crate has 10 that are red. Estimate the number of red apples in the crate of 1000 apples. Give the estimate as a whole number.",
+        "de": "Eine Zufallsstichprobe von 40 Äpfeln aus einer großen Kiste hat 10, die rot sind. Schätze die Anzahl der roten Äpfel in der Kiste mit 1000 Äpfeln. Gib die Schätzung als ganze Zahl an.",
+        "tr": "Büyük bir sandıktan alınan 40 elmalık rastgele bir örneklemde 10 tanesi kırmızı. 1000 elmalık sandıktaki kırmızı elma sayısını tahmin edin. Tahmini tam sayı olarak verin.",
+        "es": "Una muestra aleatoria de 40 manzanas de un cajón grande tiene 10 que son rojas. Estima el número de manzanas rojas en el cajón de 1000 manzanas. Da la estimación como un número entero."
+      },
+      "answer": "250",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "estimate",
+          "text": {
+            "en": "estimate",
+            "de": "Schätze",
+            "tr": "tahmin",
+            "es": "estima"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_ic_a_1__g6",
+      "concept": "ccss_hss_ic_a_1",
+      "text": {
+        "en": "A random sample of 40 students from a school of 300 students has 10 who walk to school. What is the sample proportion of students who walk to school?",
+        "de": "Eine Zufallsstichprobe von 40 Schülerinnen und Schülern aus einer Schule mit 300 Schülerinnen und Schülern hat 10, die zu Fuß zur Schule gehen. Wie groß ist der Stichprobenanteil der Schülerinnen und Schüler, die zu Fuß zur Schule gehen?",
+        "tr": "300 öğrencilik bir okuldan alınan 40 öğrencilik rastgele bir örneklemde 10 öğrenci okula yürüyerek gidiyor. Örneklemdeki yürüyerek okula giden öğrencilerin örnek oranı nedir?",
+        "es": "Una muestra aleatoria de 40 estudiantes de una escuela de 300 estudiantes tiene 10 que caminan a la escuela. ¿Cuál es la proporción muestral de estudiantes que caminan a la escuela?"
+      },
+      "answer": "0.25",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "sample_proportion",
+          "text": {
+            "en": "sample proportion",
+            "de": "Stichprobenanteil",
+            "tr": "örnek oranı",
+            "es": "proporción muestral"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_ic_a_1__g7",
+      "concept": "ccss_hss_ic_a_1",
+      "text": {
+        "en": "A random sample of 30 light bulbs from a factory has a mean life of 900 hours. What is the best single estimate of the mean life of all bulbs made by the factory?",
+        "de": "Eine Zufallsstichprobe von 30 Glühbirnen aus einer Fabrik hat eine mittlere Lebensdauer von 900 Stunden. Was ist die beste einzelne Schätzung für die mittlere Lebensdauer aller Glühbirnen, die die Fabrik herstellt?",
+        "tr": "Bir fabrikadan alınan 30 ampullük rastgele bir örneklemin ortalama ömrü 900 saattir. Fabrikanın ürettiği tüm ampullerin ortalama ömrünün en iyi tek tahmini nedir?",
+        "es": "Una muestra aleatoria de 30 bombillas de una fábrica tiene una vida media de 900 horas. ¿Cuál es la mejor estimación puntual de la vida media de todas las bombillas que fabrica la fábrica?"
+      },
+      "answer": "900",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "mean",
+          "text": {
+            "en": "mean",
+            "de": "mittlere",
+            "tr": "ortalama",
+            "es": "media"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_ic_a_1__g8",
+      "concept": "ccss_hss_ic_a_1",
+      "text": {
+        "en": "In a random sample of 40 voters, 10 said they prefer the blue bag. Based on this sample, what percentage of all 500 voters would you estimate prefer the blue bag?",
+        "de": "In einer Zufallsstichprobe von 40 Wählerinnen und Wählern sagen 10, dass sie die blaue Tasche bevorzugen. Welchen Prozentsatz aller 500 Wählerinnen und Wähler würdest du auf Grundlage dieser Stichprobe schätzungsweise als Anteil angeben, der die blaue Tasche bevorzugt?",
+        "tr": "Rastgele seçilen 40 seçmenlik bir örneklemde 10 seçmen mavi çantayı tercih ettiğini söyledi. Bu örnekten yola çıkarak, 500 seçmenin tamamının kaç yüzdesinin mavi çantayı tercih ettiğini tahmin edersiniz?",
+        "es": "En una muestra aleatoria de 40 votantes, 10 dijeron que prefieren la bolsa azul. Con base en esta muestra, ¿qué porcentaje de los 500 votantes estimarías que prefiere la bolsa azul?"
+      },
+      "answer": "25",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "percentage",
+          "text": {
+            "en": "percentage",
+            "de": "Prozentsatz",
+            "tr": "yüzde",
+            "es": "porcentaje"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

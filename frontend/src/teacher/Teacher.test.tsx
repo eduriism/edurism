@@ -3,11 +3,14 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 // The real v2 content pack.
 import fixtureJson from '../../../content/content.json';
 import { ContentProvider } from '../content/ContentProvider';
+import { GRAPH_URL } from '../content/graph';
 import { CONTENT_URL } from '../content/load';
 import { I18nProvider } from '../i18n/I18nProvider';
 import Teacher from '../pages/Teacher';
 
+// No graph.json here: the app falls back to the static v2 pack.
 const fetchMock = vi.fn((url: string) => {
+  if (url === GRAPH_URL) return Promise.resolve(new Response('', { status: 404 }));
   expect(url).toBe(CONTENT_URL);
   return Promise.resolve(new Response(JSON.stringify(fixtureJson)));
 });
@@ -53,10 +56,10 @@ describe('Teacher page', () => {
     expect(await screen.findByTestId('names-auto')).toHaveTextContent('automatisch übersetzt');
   });
 
-  it('only fetches the static content file (no other network calls)', async () => {
+  it('only fetches the content files (no other network calls)', async () => {
     renderTeacher();
     await screen.findByRole('table');
-    expect(fetchMock).toHaveBeenCalledTimes(1);
+    expect(fetchMock.mock.calls.map((c) => c[0])).toEqual([GRAPH_URL, CONTENT_URL]);
   });
 
   it('is translated', async () => {

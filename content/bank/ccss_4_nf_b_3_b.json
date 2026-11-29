@@ -1,0 +1,274 @@
+{
+  "concept": "ccss_4_nf_b_3_b",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 8
+  },
+  "questions": [
+    {
+      "id": "ccss_4_nf_b_3_b__g1",
+      "concept": "ccss_4_nf_b_3_b",
+      "text": {
+        "en": "Find the missing numerator: $\\frac{ 7 }{ 9 } = \\frac{ 3 }{ 9 } + \\frac{?}{ 9 }$. What number goes in place of the question mark?",
+        "de": "Finde den fehlenden Zähler: $\\frac{ 7 }{ 9 } = \\frac{ 3 }{ 9 } + \\frac{?}{ 9 }$. Welche Zahl steht anstelle des Fragezeichens?",
+        "tr": "$\\frac{ 7 }{ 9 } = \\frac{ 3 }{ 9 } + \\frac{?}{ 9 }$ eşitliğinde eksik pay'ı bulun. Soru işareti yerine hangi sayı gelir?",
+        "es": "Encuentra el numerador que falta: $\\frac{ 7 }{ 9 } = \\frac{ 3 }{ 9 } + \\frac{?}{ 9 }$. ¿Qué número va en lugar del signo de interrogación?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "numerator",
+          "text": {
+            "en": "numerator",
+            "de": "Zähler",
+            "tr": "pay",
+            "es": "numerador"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_b_3_b__g2",
+      "concept": "ccss_4_nf_b_3_b",
+      "text": {
+        "en": "Write $\\frac{ 9 }{ 10 }$ as a sum of two fractions with denominator 10. The first fraction has numerator 4. What is the numerator of the second fraction?",
+        "de": "Schreibe $\\frac{ 9 }{ 10 }$ als Summe von zwei Brüchen mit dem Nenner 10. Der erste Bruch hat den Zähler 4. Wie groß ist der Zähler des zweiten Bruchs?",
+        "tr": "$\\frac{ 9 }{ 10 }$ kesrini paydası 10 olan iki kesrin toplamı olarak yazın. Birinci kesrin payı 4'tür. İkinci kesrin payı kaçtır?",
+        "es": "Escribe $\\frac{ 9 }{ 10 }$ como una suma de dos fracciones con denominador 10. La primera fracción tiene numerador 4. ¿Cuál es el numerador de la segunda fracción?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "numerator",
+          "text": {
+            "en": "numerator",
+            "de": "Zähler",
+            "tr": "pay",
+            "es": "numerador"
+          }
+        },
+        {
+          "id": "denominator",
+          "text": {
+            "en": "denominator",
+            "de": "Nenner",
+            "tr": "payda",
+            "es": "denominador"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_b_3_b__g3",
+      "concept": "ccss_4_nf_b_3_b",
+      "text": {
+        "en": "What number makes this true? $\\frac{ 5 }{ 6 } = \\frac{1}{ 6 } + \\frac{ 4 }{ 6 }$",
+        "de": "Welche Zahl macht das wahr? $\\frac{ 5 }{ 6 } = \\frac{1}{ 6 } + \\frac{ 4 }{ 6 }$",
+        "tr": "Bu eşitliği doğru yapan sayı hangisidir? $\\frac{ 5 }{ 6 } = \\frac{1}{ 6 } + \\frac{ 4 }{ 6 }$",
+        "es": "¿Qué número hace que esto sea verdadero? $\\frac{ 5 }{ 6 } = \\frac{1}{ 6 } + \\frac{ 4 }{ 6 }$"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_b_3_b__g4",
+      "concept": "ccss_4_nf_b_3_b",
+      "text": {
+        "en": "Write $\\frac{ 7 }{ 8 }$ as a sum of two fractions with denominator 8. The first fraction has numerator 3. What is the numerator of the second fraction?",
+        "de": "Schreibe $\\frac{ 7 }{ 8 }$ als Summe von zwei Brüchen mit dem Nenner 8. Der erste Bruch hat den Zähler 3. Wie groß ist der Zähler des zweiten Bruchs?",
+        "tr": "$\\frac{ 7 }{ 8 }$ kesrini paydası 8 olan iki kesrin toplamı olarak yazın. Birinci kesrin payı 3'tür. İkinci kesrin payı kaçtır?",
+        "es": "Escribe $\\frac{ 7 }{ 8 }$ como una suma de dos fracciones con denominador 8. La primera fracción tiene numerador 3. ¿Cuál es el numerador de la segunda fracción?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "numerator",
+          "text": {
+            "en": "numerator",
+            "de": "Zähler",
+            "tr": "pay",
+            "es": "numerador"
+          }
+        },
+        {
+          "id": "denominator",
+          "text": {
+            "en": "denominator",
+            "de": "Nenner",
+            "tr": "payda",
+            "es": "denominador"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_b_3_b__g5",
+      "concept": "ccss_4_nf_b_3_b",
+      "text": {
+        "en": "What number makes this true? $\\frac{ 7 }{ 10 } = \\frac{1}{ 10 } + \\frac{ 5 }{ 10 }$",
+        "de": "Welche Zahl macht das wahr? $\\frac{ 7 }{ 10 } = \\frac{1}{ 10 } + \\frac{ 5 }{ 10 }$",
+        "tr": "Bu eşitliği doğru yapan sayı hangisidir? $\\frac{ 7 }{ 10 } = \\frac{1}{ 10 } + \\frac{ 5 }{ 10 }$",
+        "es": "¿Qué número hace que esto sea verdadero? $\\frac{ 7 }{ 10 } = \\frac{1}{ 10 } + \\frac{ 5 }{ 10 }$"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_b_3_b__g6",
+      "concept": "ccss_4_nf_b_3_b",
+      "text": {
+        "en": "Write $\\frac{ 5 }{ 6 }$ as a sum of two fractions with denominator 6. The first fraction has numerator 2. What is the numerator of the second fraction?",
+        "de": "Schreibe $\\frac{ 5 }{ 6 }$ als Summe von zwei Brüchen mit dem Nenner 6. Der erste Bruch hat den Zähler 2. Wie groß ist der Zähler des zweiten Bruchs?",
+        "tr": "$\\frac{ 5 }{ 6 }$ kesrini paydası 6 olan iki kesrin toplamı olarak yazın. Birinci kesrin payı 2'dir. İkinci kesrin payı kaçtır?",
+        "es": "Escribe $\\frac{ 5 }{ 6 }$ como una suma de dos fracciones con denominador 6. La primera fracción tiene numerador 2. ¿Cuál es el numerador de la segunda fracción?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "numerator",
+          "text": {
+            "en": "numerator",
+            "de": "Zähler",
+            "tr": "pay",
+            "es": "numerador"
+          }
+        },
+        {
+          "id": "denominator",
+          "text": {
+            "en": "denominator",
+            "de": "Nenner",
+            "tr": "payda",
+            "es": "denominador"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_b_3_b__g7",
+      "concept": "ccss_4_nf_b_3_b",
+      "text": {
+        "en": "Find the missing numerator: $\\frac{ 5 }{ 8 } = \\frac{ 2 }{ 8 } + \\frac{?}{ 8 }$. What number goes in place of the question mark?",
+        "de": "Finde den fehlenden Zähler: $\\frac{ 5 }{ 8 } = \\frac{ 2 }{ 8 } + \\frac{?}{ 8 }$. Welche Zahl steht anstelle des Fragezeichens?",
+        "tr": "Eksik payı bulun: $\\frac{ 5 }{ 8 } = \\frac{ 2 }{ 8 } + \\frac{?}{ 8 }$. Soru işareti yerine hangi sayı gelir?",
+        "es": "Encuentra el numerador que falta: $\\frac{ 5 }{ 8 } = \\frac{ 2 }{ 8 } + \\frac{?}{ 8 }$. ¿Qué número va en lugar del signo de interrogación?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "numerator",
+          "text": {
+            "en": "numerator",
+            "de": "Zähler",
+            "tr": "pay",
+            "es": "numerador"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_b_3_b__g8",
+      "concept": "ccss_4_nf_b_3_b",
+      "text": {
+        "en": "Find the missing numerator: $\\frac{ 6 }{ 7 } = \\frac{ 4 }{ 7 } + \\frac{?}{ 7 }$. What number goes in place of the question mark?",
+        "de": "Finde den fehlenden Zähler: $\\frac{ 6 }{ 7 } = \\frac{ 4 }{ 7 } + \\frac{?}{ 7 }$. Welche Zahl steht anstelle des Fragezeichens?",
+        "tr": "Eksik payı bulun: $\\frac{ 6 }{ 7 } = \\frac{ 4 }{ 7 } + \\frac{?}{ 7 }$. Soru işareti yerine hangi sayı gelir?",
+        "es": "Encuentra el numerador que falta: $\\frac{ 6 }{ 7 } = \\frac{ 4 }{ 7 } + \\frac{?}{ 7 }$. ¿Qué número va en lugar del signo de interrogación?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "numerator",
+          "text": {
+            "en": "numerator",
+            "de": "Zähler",
+            "tr": "pay",
+            "es": "numerador"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

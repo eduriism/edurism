@@ -1,0 +1,267 @@
+{
+  "concept": "ccss_2_oa_a_1",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_2_oa_a_1__g1",
+      "concept": "ccss_2_oa_a_1",
+      "text": {
+        "en": "Sara has 58 marbles. After she gives some away, she has 31 marbles left. How many marbles did she give away?",
+        "de": "Sara hat 58 Murmeln. Nachdem sie einige verschenkt hat, hat sie noch 31 Murmeln übrig. Wie viele Murmeln hat sie verschenkt?",
+        "tr": "Sara'nın 58 bilyesi var. Bazılarını verdikten sonra 31 bilyesi kalıyor. Sara kaç bilye verdi?",
+        "es": "Sara tiene 58 canicas. Después de regalar algunas, le quedan 31 canicas. ¿Cuántas canicas regaló?"
+      },
+      "answer": "27",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "marble",
+          "text": {
+            "en": "marbles",
+            "de": "Murmeln",
+            "tr": "bilye",
+            "es": "canicas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_oa_a_1__g2",
+      "concept": "ccss_2_oa_a_1",
+      "text": {
+        "en": "Maya has 23 stickers. She gets 15 more stickers from her friend. How many stickers does she have now?",
+        "de": "Maya hat 23 Sticker. Sie bekommt 15 weitere Sticker von ihrer Freundin. Wie viele Sticker hat sie jetzt?",
+        "tr": "Maya'nın 23 çıkartması var. Arkadaşından 15 çıkartma daha alıyor. Şimdi kaç çıkartması var?",
+        "es": "Maya tiene 23 pegatinas. Recibe 15 pegatinas más de su amiga. ¿Cuántas pegatinas tiene ahora?"
+      },
+      "answer": "38",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sticker",
+          "text": {
+            "en": "stickers",
+            "de": "Sticker",
+            "tr": "çıkartması",
+            "es": "pegatinas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_oa_a_1__g3",
+      "concept": "ccss_2_oa_a_1",
+      "text": {
+        "en": "A box has 80 apples. Tom takes 35 apples out of the box. How many apples are left in the box?",
+        "de": "In einer Schachtel liegen 80 Äpfel. Tom nimmt 35 Äpfel aus der Schachtel. Wie viele Äpfel sind noch in der Schachtel?",
+        "tr": "Bir kutuda 80 elma var. Tom kutudan 35 elma alıyor. Kutuda kaç elma kaldı?",
+        "es": "Una caja tiene 80 manzanas. Tom saca 35 manzanas de la caja. ¿Cuántas manzanas quedan en la caja?"
+      },
+      "answer": "45",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "box",
+          "text": {
+            "en": "box",
+            "de": "Schachtel",
+            "tr": "kutu",
+            "es": "caja"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_oa_a_1__g4",
+      "concept": "ccss_2_oa_a_1",
+      "text": {
+        "en": "A box has 64 apples. Tom takes 27 apples out of the box. How many apples are left in the box?",
+        "de": "In einer Schachtel liegen 64 Äpfel. Tom nimmt 27 Äpfel aus der Schachtel. Wie viele Äpfel sind noch in der Schachtel?",
+        "tr": "Bir kutuda 64 elma var. Tom kutudan 27 elma alıyor. Kutuda kaç elma kaldı?",
+        "es": "Una caja tiene 64 manzanas. Tom saca 27 manzanas de la caja. ¿Cuántas manzanas quedan en la caja?"
+      },
+      "answer": "37",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "box",
+          "text": {
+            "en": "box",
+            "de": "Schachtel",
+            "tr": "kutu",
+            "es": "caja"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_oa_a_1__g5",
+      "concept": "ccss_2_oa_a_1",
+      "text": {
+        "en": "Sara has 70 marbles. After she gives some away, she has 44 marbles left. How many marbles did she give away?",
+        "de": "Sara hat 70 Murmeln. Nachdem sie einige verschenkt hat, hat sie noch 44 Murmeln übrig. Wie viele Murmeln hat sie verschenkt?",
+        "tr": "Sara'nın 70 bilyesi var. Bazılarını verdikten sonra 44 bilyesi kalıyor. Sara kaç bilye verdi?",
+        "es": "Sara tiene 70 canicas. Después de regalar algunas, le quedan 44 canicas. ¿Cuántas canicas regaló?"
+      },
+      "answer": "26",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "marble",
+          "text": {
+            "en": "marbles",
+            "de": "Murmeln",
+            "tr": "bilye",
+            "es": "canicas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_oa_a_1__g6",
+      "concept": "ccss_2_oa_a_1",
+      "text": {
+        "en": "A bag has 18 red balls and 47 blue balls. How many balls are in the bag altogether?",
+        "de": "In einer Tasche liegen 18 rote Bälle und 47 blaue Bälle. Wie viele Bälle sind insgesamt in der Tasche?",
+        "tr": "Bir torbada 18 kırmızı top ve 47 mavi top var. Torbada toplam kaç top var?",
+        "es": "Una bolsa tiene 18 pelotas rojas y 47 pelotas azules. ¿Cuántas pelotas hay en la bolsa en total?"
+      },
+      "answer": "65",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "altogether",
+          "text": {
+            "en": "altogether",
+            "de": "insgesamt",
+            "tr": "toplam",
+            "es": "en total"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_oa_a_1__g7",
+      "concept": "ccss_2_oa_a_1",
+      "text": {
+        "en": "Maya has 41 stickers. She gets 38 more stickers from her friend. How many stickers does she have now?",
+        "de": "Maya hat 41 Sticker. Sie bekommt 38 weitere Sticker von ihrer Freundin. Wie viele Sticker hat sie jetzt?",
+        "tr": "Maya'nın 41 çıkartması var. Arkadaşından 38 çıkartma daha alıyor. Şimdi kaç çıkartması var?",
+        "es": "Maya tiene 41 pegatinas. Recibe 38 pegatinas más de su amiga. ¿Cuántas pegatinas tiene ahora?"
+      },
+      "answer": "79",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sticker",
+          "text": {
+            "en": "stickers",
+            "de": "Sticker",
+            "tr": "çıkartması",
+            "es": "pegatinas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_oa_a_1__g8",
+      "concept": "ccss_2_oa_a_1",
+      "text": {
+        "en": "A bag has 34 red balls and 29 blue balls. How many balls are in the bag altogether?",
+        "de": "In einer Tasche liegen 34 rote Bälle und 29 blaue Bälle. Wie viele Bälle sind insgesamt in der Tasche?",
+        "tr": "Bir torbada 34 kırmızı top ve 29 mavi top var. Torbada toplam kaç top var?",
+        "es": "Una bolsa tiene 34 pelotas rojas y 29 pelotas azules. ¿Cuántas pelotas hay en la bolsa en total?"
+      },
+      "answer": "63",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "altogether",
+          "text": {
+            "en": "altogether",
+            "de": "insgesamt",
+            "tr": "toplam",
+            "es": "en total"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "concept": "ccss_8_f_a_2",
+  "assessable": true,
+  "stats": {
+    "candidates": 27,
+    "rejected_by_code": 3,
+    "accepted_by_check": 10
+  },
+  "questions": [
+    {
+      "id": "ccss_8_f_a_2__g1",
+      "concept": "ccss_8_f_a_2",
+      "text": {
+        "en": "Line P is given by $y = 2x$. Line Q passes through the points $(0, 0)$ and $(2, 10)$. What is the slope of the steeper line?",
+        "de": "Die Gerade P ist gegeben durch $y = 2x$. Die Gerade Q verläuft durch die Punkte $(0, 0)$ und $(2, 10)$. Wie groß ist die Steigung der steileren Geraden?",
+        "tr": "Doğru P, $y = 2x$ ile verilmiştir. Doğru Q, $(0, 0)$ ve $(2, 10)$ noktalarından geçmektedir. Daha dik olan doğrunun eğimi nedir?",
+        "es": "La recta P viene dada por $y = 2x$. La recta Q pasa por los puntos $(0, 0)$ y $(2, 10)$. ¿Cuál es la pendiente de la recta más empinada?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "slope",
+          "text": {
+            "en": "slope",
+            "de": "Steigung",
+            "tr": "eğimi",
+            "es": "pendiente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_f_a_2__g2",
+      "concept": "ccss_8_f_a_2",
+      "text": {
+        "en": "A runner covers 20 metres every 4 seconds. Another runner's distance is $d = 4t$, where $t$ is time in seconds. What is the first runner's speed in metres per second minus the second runner's speed?",
+        "de": "Ein Läufer legt alle 4 Sekunden 20 Meter zurück. Die Strecke eines anderen Läufers ist $d = 4t$, wobei $t$ die Zeit in Sekunden ist. Wie groß ist die Geschwindigkeit des ersten Läufers in Metern pro Sekunde minus die Geschwindigkeit des zweiten Läufers?",
+        "tr": "Bir koşucu her 4 saniyede 20 metre yol alır. Diğer koşucunun mesafesi $d = 4t$ ile verilir; burada $t$ saniye cinsinden zamandır. İlk koşucunun saniyedeki hızı eksi diğer koşucunun saniyedeki hızı kaçtır?",
+        "es": "Un corredor recorre 20 metros cada 4 segundos. La distancia de otro corredor es $d = 4t$, donde $t$ es el tiempo en segundos. ¿Cuál es la velocidad del primer corredor en metros por segundo menos la velocidad del segundo corredor?"
+      },
+      "answer": "1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "metres_per_second",
+          "text": {
+            "en": "metres per second",
+            "de": "Meter pro Sekunde",
+            "tr": "saniyedeki",
+            "es": "metros por segundo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_f_a_2__g3",
+      "concept": "ccss_8_f_a_2",
+      "text": {
+        "en": "Function F has the rule $y = 3x + 7$. Function G has $y$-values $g(1) = 1$ and $g(3) = 7$. What is the rate of change of G minus the rate of change of F?",
+        "de": "Die Funktion F hat die Vorschrift $y = 3x + 7$. Die Funktion G hat die $y$-Werte $g(1) = 1$ und $g(3) = 7$. Wie groß ist die Änderungsrate von G minus die Änderungsrate von F?",
+        "tr": "F fonksiyonunun kuralı $y = 3x + 7$ şeklindedir. G fonksiyonunun $y$ değerleri $g(1) = 1$ ve $g(3) = 7$ şeklindedir. G'nin değişim oranından F'nin değişim oranını çıkarırsak sonuç nedir?",
+        "es": "La función F tiene la regla $y = 3x + 7$. La función G tiene los valores de $y$ $g(1) = 1$ y $g(3) = 7$. ¿Cuál es la tasa de cambio de G menos la tasa de cambio de F?"
+      },
+      "answer": "0",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rate_of_change",
+          "text": {
+            "en": "rate of change",
+            "de": "Änderungsrate",
+            "tr": "değişim oranı",
+            "es": "tasa de cambio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_f_a_2__g4",
+      "concept": "ccss_8_f_a_2",
+      "text": {
+        "en": "Line P is given by $y = 5x$. Line Q passes through $(0, 0)$ and $(2, 6)$. What is the slope of Q minus the slope of P?",
+        "de": "Die Gerade P ist gegeben durch $y = 5x$. Die Gerade Q verläuft durch $(0, 0)$ und $(2, 6)$. Wie groß ist die Steigung von Q minus die Steigung von P?",
+        "tr": "Doğru P, $y = 5x$ ile verilir. Doğru Q, $(0, 0)$ ve $(2, 6)$ noktalarından geçer. Q'nun eğiminden P'nin eğimini çıkarırsak sonuç nedir?",
+        "es": "La recta P viene dada por $y = 5x$. La recta Q pasa por $(0, 0)$ y $(2, 6)$. ¿Cuál es la pendiente de Q menos la pendiente de P?"
+      },
+      "answer": "-2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "slope",
+          "text": {
+            "en": "slope",
+            "de": "Steigung",
+            "tr": "eğim",
+            "es": "pendiente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_f_a_2__g5",
+      "concept": "ccss_8_f_a_2",
+      "text": {
+        "en": "A runner covers 12 metres every 3 seconds. Another runner's distance is $d = 3t$, where $t$ is time in seconds. What is the first runner's speed in metres per second minus the second runner's speed?",
+        "de": "Ein Läufer legt alle 3 Sekunden 12 Meter zurück. Die Strecke eines anderen Läufers ist $d = 3t$, wobei $t$ die Zeit in Sekunden ist. Wie groß ist die Geschwindigkeit des ersten Läufers in Metern pro Sekunde minus die Geschwindigkeit des zweiten Läufers?",
+        "tr": "Bir koşucu her 3 saniyede 12 metre yol alıyor. Diğer koşucunun mesafesi $d = 3t$ ile verilmiştir; burada $t$ saniye cinsinden zamandır. Birinci koşucunun saniyedeki hızı ile ikinci koşucunun saniyedeki hızı arasındaki fark kaçtır?",
+        "es": "Un corredor recorre 12 metros cada 3 segundos. La distancia de otro corredor es $d = 3t$, donde $t$ es el tiempo en segundos. ¿Cuál es la velocidad del primer corredor en metros por segundo menos la velocidad del segundo corredor?"
+      },
+      "answer": "1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "metres_per_second",
+          "text": {
+            "en": "metres per second",
+            "de": "Meter pro Sekunde",
+            "tr": "saniyede metre",
+            "es": "metros por segundo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_f_a_2__g6",
+      "concept": "ccss_8_f_a_2",
+      "text": {
+        "en": "Table A: when $x$ goes up by 1, $y$ goes up by 6. Function B is $h(x) = 4x + 1$. What is the rate of change of Table A minus the rate of change of B? Give the answer as a whole number.",
+        "de": "Tabelle A: Wenn $x$ um 1 steigt, steigt $y$ um 6. Die Funktion B ist $h(x) = 4x + 1$. Wie groß ist die Änderungsrate von Tabelle A minus die Änderungsrate von B? Gib die Antwort als ganze Zahl an.",
+        "tr": "Tablo A'da $x$ 1 arttığında $y$ 6 artar. B fonksiyonu $h(x) = 4x + 1$ şeklindedir. Tablo A'nın değişim oranından B'nin değişim oranını çıkarırsak sonuç nedir? Cevabı tam sayı olarak veriniz.",
+        "es": "Tabla A: cuando $x$ aumenta 1, $y$ aumenta 6. La función B es $h(x) = 4x + 1$. ¿Cuál es la tasa de cambio de la Tabla A menos la tasa de cambio de B? Da la respuesta como número entero."
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rate_of_change",
+          "text": {
+            "en": "rate of change",
+            "de": "Änderungsrate",
+            "tr": "değişim oranı",
+            "es": "tasa de cambio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_f_a_2__g7",
+      "concept": "ccss_8_f_a_2",
+      "text": {
+        "en": "Table A: when $x$ goes up by 1, $y$ goes up by 2. Function B is $h(x) = 7x + 5$. What is the rate of change of Table A minus the rate of change of B? Give the answer as a whole number.",
+        "de": "Tabelle A: Wenn $x$ um 1 steigt, steigt $y$ um 2. Die Funktion B ist $h(x) = 7x + 5$. Wie groß ist die Änderungsrate von Tabelle A minus die Änderungsrate von B? Gib die Antwort als ganze Zahl an.",
+        "tr": "Tablo A'da $x$ 1 arttığında $y$ 2 artar. B fonksiyonu $h(x) = 7x + 5$ şeklindedir. Tablo A'nın değişim oranından B'nin değişim oranını çıkarırsak sonuç nedir? Cevabı tam sayı olarak veriniz.",
+        "es": "Tabla A: cuando $x$ aumenta 1, $y$ aumenta 2. La función B es $h(x) = 7x + 5$. ¿Cuál es la tasa de cambio de la Tabla A menos la tasa de cambio de B? Da la respuesta como número entero."
+      },
+      "answer": "-5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rate_of_change",
+          "text": {
+            "en": "rate of change",
+            "de": "Änderungsrate",
+            "tr": "değişim oranı",
+            "es": "tasa de cambio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_f_a_2__g8",
+      "concept": "ccss_8_f_a_2",
+      "text": {
+        "en": "Line P is given by $y = 3x$. Line Q passes through $(0, 0)$ and $(2, 8)$. What is the slope of Q minus the slope of P?",
+        "de": "Die Gerade P ist gegeben durch $y = 3x$. Die Gerade Q verläuft durch $(0, 0)$ und $(2, 8)$. Wie groß ist die Steigung von Q minus die Steigung von P?",
+        "tr": "Doğru P, $y = 3x$ ile verilir. Doğru Q, $(0, 0)$ ve $(2, 8)$ noktalarından geçer. Q'nun eğiminden P'nin eğimini çıkarırsak sonuç nedir?",
+        "es": "La recta P viene dada por $y = 3x$. La recta Q pasa por $(0, 0)$ y $(2, 8)$. ¿Cuál es la pendiente de Q menos la pendiente de P?"
+      },
+      "answer": "1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "slope",
+          "text": {
+            "en": "slope",
+            "de": "Steigung",
+            "tr": "eğim",
+            "es": "pendiente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

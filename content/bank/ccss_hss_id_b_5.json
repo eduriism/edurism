@@ -1,0 +1,267 @@
+{
+  "concept": "ccss_hss_id_b_5",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 10
+  },
+  "questions": [
+    {
+      "id": "ccss_hss_id_b_5__g1",
+      "concept": "ccss_hss_id_b_5",
+      "text": {
+        "en": "A club has 64 members. 16 of them are girls, and 6 of the girls play chess. What fraction of the girls play chess?",
+        "de": "Ein Verein hat 64 Mitglieder. 16 davon sind Mädchen, und 6 der Mädchen spielen Schach. Welcher Bruchteil der Mädchen spielt Schach?",
+        "tr": "Bir kulübün 64 üyesi var. Bunların 16'sı kız, kızlardan 6'sı satranç oynuyor. Kızların kaçta kaçı satranç oynuyor?",
+        "es": "Un club tiene 64 miembros. 16 de ellos son chicas, y 6 de las chicas juegan al ajedrez. ¿Qué fracción de las chicas juega al ajedrez?"
+      },
+      "answer": "0.375",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "fraction",
+          "text": {
+            "en": "fraction",
+            "de": "Bruchteil",
+            "tr": "kaçta kaçı",
+            "es": "fracción"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_id_b_5__g2",
+      "concept": "ccss_hss_id_b_5",
+      "text": {
+        "en": "A survey of 200 people asked whether they own a bike and whether they own a car. 50 people own both. What is the relative frequency of people who own both, as a decimal?",
+        "de": "Bei einer Umfrage mit 200 Personen wurde gefragt, ob sie ein Fahrrad und ob sie ein Auto besitzen. 50 Personen besitzen beides. Wie groß ist die relative Häufigkeit der Personen, die beides besitzen, als Dezimalzahl?",
+        "tr": "200 kişiye bisiklet ve araba sahip olup olmadıkları soruluyor. 50 kişinin hem bisikleti hem arabası var. Hem bisikleti hem arabası olanların bağıl sıklığı nedir? Ondalık sayı olarak yazın.",
+        "es": "Una encuesta a 200 personas preguntó si tienen bicicleta y si tienen coche. 50 personas tienen ambas cosas. ¿Cuál es la frecuencia relativa de las personas que tienen ambas cosas, como decimal?"
+      },
+      "answer": "0.25",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "relative_frequency",
+          "text": {
+            "en": "relative frequency",
+            "de": "relative Häufigkeit",
+            "tr": "bağıl sıklık",
+            "es": "frecuencia relativa"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_id_b_5__g3",
+      "concept": "ccss_hss_id_b_5",
+      "text": {
+        "en": "In a group of 100 shoppers, 60 paid by card. Of the shoppers who paid by card, 45 bought a drink. What is the relative frequency of card payers who bought a drink?",
+        "de": "In einer Gruppe von 100 Käufern haben 60 mit Karte bezahlt. Von den Käufern, die mit Karte bezahlt haben, haben 45 ein Getränk gekauft. Wie groß ist die relative Häufigkeit der Kartenzahler, die ein Getränk gekauft haben?",
+        "tr": "100 alışverişçilik yapan kişilik bir grupta 60 kişi kartla ödeme yaptı. Kartla ödeme yapanlardan 45 kişi içecek aldı. Kartla ödeme yapanlardan içecek alanların bağıl sıklığı nedir?",
+        "es": "En un grupo de 100 compradores, 60 pagaron con tarjeta. De los compradores que pagaron con tarjeta, 45 compraron una bebida. ¿Cuál es la frecuencia relativa de los que pagaron con tarjeta y compraron una bebida?"
+      },
+      "answer": "0.75",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "relative_frequency",
+          "text": {
+            "en": "relative frequency",
+            "de": "relative Häufigkeit",
+            "tr": "bağıl sıklık",
+            "es": "frecuencia relativa"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_id_b_5__g4",
+      "concept": "ccss_hss_id_b_5",
+      "text": {
+        "en": "Of 80 pupils, 25 chose art and 15 chose music, with no pupil choosing both. What is the relative frequency of pupils who chose neither subject?",
+        "de": "Von 80 Schülerinnen und Schülern haben 25 Kunst und 15 Musik gewählt, wobei kein Schüler beides gewählt hat. Wie groß ist die relative Häufigkeit der Schülerinnen und Schüler, die keines der beiden Fächer gewählt haben?",
+        "tr": "80 öğrenciden 25 tanesi resmi, 15 tanesi müziği seçti; hiçbir öğrenci ikisini birden seçmedi. Hiçbir dersi seçmeyen öğrencilerin bağıl sıklığı nedir?",
+        "es": "De 80 alumnos, 25 eligieron arte y 15 eligieron música, y ningún alumno eligió ambas. ¿Cuál es la frecuencia relativa de los alumnos que no eligieron ninguna de las dos asignaturas?"
+      },
+      "answer": "0.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "relative_frequency",
+          "text": {
+            "en": "relative frequency",
+            "de": "relative Häufigkeit",
+            "tr": "bağıl sıklık",
+            "es": "frecuencia relativa"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_id_b_5__g5",
+      "concept": "ccss_hss_id_b_5",
+      "text": {
+        "en": "In a group of 80 shoppers, 40 paid by card. Of the shoppers who paid by card, 10 bought a drink. What is the relative frequency of card payers who bought a drink?",
+        "de": "In einer Gruppe von 80 Käufern haben 40 mit Karte bezahlt. Von den Käufern, die mit Karte bezahlt haben, haben 10 ein Getränk gekauft. Wie groß ist die relative Häufigkeit der Kartenzahler, die ein Getränk gekauft haben?",
+        "tr": "80 alışverişçilik yapan kişilik bir grupta 40 kişi kartla ödeme yaptı. Kartla ödeme yapanlardan 10 kişi içecek aldı. Kartla ödeme yapanlardan içecek alanların bağıl sıklığı nedir?",
+        "es": "En un grupo de 80 compradores, 40 pagaron con tarjeta. De los compradores que pagaron con tarjeta, 10 compraron una bebida. ¿Cuál es la frecuencia relativa de los que pagaron con tarjeta y compraron una bebida?"
+      },
+      "answer": "0.25",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "relative_frequency",
+          "text": {
+            "en": "relative frequency",
+            "de": "relative Häufigkeit",
+            "tr": "bağıl sıklık",
+            "es": "frecuencia relativa"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_id_b_5__g6",
+      "concept": "ccss_hss_id_b_5",
+      "text": {
+        "en": "A club has 90 members. 30 of them are girls, and 12 of the girls play chess. What fraction of the girls play chess?",
+        "de": "Ein Verein hat 90 Mitglieder. 30 davon sind Mädchen, und 12 der Mädchen spielen Schach. Welcher Bruchteil der Mädchen spielt Schach?",
+        "tr": "Bir kulübün 90 üyesi var. Bunların 30 tanesi kız, ve kızların 12 tanesi satranç oynuyor. Kızların kaçta kaçı satranç oynuyor?",
+        "es": "Un club tiene 90 miembros. 30 de ellos son chicas, y 12 de las chicas juegan al ajedrez. ¿Qué fracción de las chicas juega al ajedrez?"
+      },
+      "answer": "0.4",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "fraction",
+          "text": {
+            "en": "fraction",
+            "de": "Bruchteil",
+            "tr": "kaçta kaçı",
+            "es": "fracción"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_id_b_5__g7",
+      "concept": "ccss_hss_id_b_5",
+      "text": {
+        "en": "Of 40 pupils, 10 chose art and 6 chose music, with no pupil choosing both. What is the relative frequency of pupils who chose neither subject?",
+        "de": "Von 40 Schülerinnen und Schülern haben 10 Kunst und 6 Musik gewählt, wobei kein Schüler beides gewählt hat. Wie groß ist die relative Häufigkeit der Schülerinnen und Schüler, die keines der beiden Fächer gewählt haben?",
+        "tr": "40 öğrenciden 10 tanesi resmi, 6 tanesi müziği seçti; hiçbir öğrenci ikisini birden seçmedi. Hiçbir dersi seçmeyen öğrencilerin bağıl sıklığı nedir?",
+        "es": "De 40 alumnos, 10 eligieron arte y 6 eligieron música, y ningún alumno eligió ambas. ¿Cuál es la frecuencia relativa de los alumnos que no eligieron ninguna de las dos asignaturas?"
+      },
+      "answer": "0.6",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "relative_frequency",
+          "text": {
+            "en": "relative frequency",
+            "de": "relative Häufigkeit",
+            "tr": "bağıl sıklık",
+            "es": "frecuencia relativa"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_id_b_5__g8",
+      "concept": "ccss_hss_id_b_5",
+      "text": {
+        "en": "A survey of 120 people asked whether they own a bike and whether they own a car. 30 people own both. What is the relative frequency of people who own both, as a decimal?",
+        "de": "Bei einer Umfrage mit 120 Personen wurde gefragt, ob sie ein Fahrrad und ob sie ein Auto besitzen. 30 Personen besitzen beides. Wie groß ist die relative Häufigkeit der Personen, die beides besitzen, als Dezimalzahl?",
+        "tr": "120 kişiye bisiklet ve araba sahip olup olmadıkları soruluyor. 30 kişinin hem bisikleti hem arabası var. Hem bisikleti hem arabası olanların bağıl sıklığı nedir? Ondalık sayı olarak yazın.",
+        "es": "Una encuesta a 120 personas preguntó si tienen bicicleta y si tienen coche. 30 personas tienen ambas cosas. ¿Cuál es la frecuencia relativa de las personas que tienen ambas cosas, como decimal?"
+      },
+      "answer": "0.25",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "relative_frequency",
+          "text": {
+            "en": "relative frequency",
+            "de": "relative Häufigkeit",
+            "tr": "bağıl sıklık",
+            "es": "frecuencia relativa"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

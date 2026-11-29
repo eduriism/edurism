@@ -1,0 +1,6 @@
+{
+  "concept": "ccss_hsa_rei_a_1",
+  "assessable": false,
+  "reason": "The concept is about justifying each step of an equation-solving method (explaining why each step follows from the previous one). Justification and argument are explanations, which cannot be checked with a short question that has a single numeric answer. Templates below are therefore not offered as assessable items.",
+  "questions": []
+}

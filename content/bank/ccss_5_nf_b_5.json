@@ -1,0 +1,285 @@
+{
+  "concept": "ccss_5_nf_b_5",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_5_nf_b_5__g1",
+      "concept": "ccss_5_nf_b_5",
+      "text": {
+        "en": "A model boat is 15 cm long. The real boat is 40 times as long as the model. How long is the real boat in centimetres?",
+        "de": "Ein Modellboot ist 15 cm lang. Das echte Boot ist 40-mal so lang wie das Modell. Wie lang ist das echte Boot in Zentimetern?",
+        "tr": "Bir model tekne 15 cm uzunluğunda. Gerçek tekne modelin 40 katı uzunluğunda. Gerçek tekne kaç santimetre uzunluğunda?",
+        "es": "Un barco modelo mide 15 cm de largo. El barco real es 40 veces más largo que el modelo. ¿Cuánto mide el barco real en centímetros?"
+      },
+      "answer": "600",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "model",
+          "text": {
+            "en": "model",
+            "de": "Modell",
+            "tr": "model",
+            "es": "modelo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nf_b_5__g2",
+      "concept": "ccss_5_nf_b_5",
+      "text": {
+        "en": "A photo is 6 cm wide. It is scaled by a factor of 2.5. What is its new width in centimetres?",
+        "de": "Ein Foto ist 6 cm breit. Es wird mit dem Faktor 2,5 skaliert. Wie breit ist es danach in Zentimetern?",
+        "es": "Una foto mide 6 cm de ancho. Se escala con un factor de 2,5. ¿Cuál es su nuevo ancho en centímetros?",
+        "tr": "Bir fotoğrafın genişliği 6 cm. Fotoğraf 2,5 çarpanıyla ölçeklendiriliyor. Yeni genişliği santimetre cinsinden kaç olur?"
+      },
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "scaled",
+          "text": {
+            "en": "scaled",
+            "de": "skaliert",
+            "es": "escala",
+            "tr": "ölçeklendiriliyor"
+          }
+        },
+        {
+          "id": "factor",
+          "text": {
+            "en": "factor",
+            "de": "Faktor",
+            "es": "factor",
+            "tr": "çarpanıyla"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "es": "machine",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nf_b_5__g3",
+      "concept": "ccss_5_nf_b_5",
+      "text": {
+        "en": "A map has a scale where every length is multiplied by $\\frac{1}{2}$. A path is 6 km long on the map. What is the real length in kilometres after scaling?",
+        "de": "Eine Karte hat einen Maßstab, bei dem jede Länge mit $\\frac{1}{2}$ multipliziert wird. Ein Weg ist auf der Karte 6 km lang. Wie lang ist er in Kilometern in Wirklichkeit nach der Skalierung?",
+        "tr": "Bir haritada her uzunluk $\\frac{1}{2}$ ile çarpılarak ölçeklendiriliyor. Bir yol haritada 6 km uzunluğunda. Ölçeklendirmeden sonra gerçek uzunluğu kaç kilometre?",
+        "es": "Un mapa tiene una escala en la que cada longitud se multiplica por $\\frac{1}{2}$. Un camino mide 6 km de largo en el mapa. ¿Cuál es la longitud real en kilómetros después de escalar?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "scaling",
+          "text": {
+            "en": "scaling",
+            "de": "Skalierung",
+            "tr": "ölçeklendirme",
+            "es": "escalar"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nf_b_5__g4",
+      "concept": "ccss_5_nf_b_5",
+      "text": {
+        "en": "A recipe uses 120 grams of flour. You make the recipe with 4 times as much of every ingredient. How many grams of flour do you use?",
+        "de": "Ein Rezept verwendet 120 Gramm Mehl. Du machst das Rezept mit der 4-fachen Menge von jeder Zutat. Wie viele Gramm Mehl brauchst du?",
+        "tr": "Bir tarifte 120 gram un kullanılıyor. Tarifi her malzemeden 4 kat kullanarak yapıyorsun. Kaç gram un kullanıyorsun?",
+        "es": "Una receta usa 120 gramos de harina. Haces la receta con 4 veces más de cada ingrediente. ¿Cuántos gramos de harina usas?"
+      },
+      "answer": "480",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "ingredient",
+          "text": {
+            "en": "ingredient",
+            "de": "Zutat",
+            "tr": "malzeme",
+            "es": "ingrediente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nf_b_5__g5",
+      "concept": "ccss_5_nf_b_5",
+      "text": {
+        "en": "A ribbon is 12 cm long. It is resized to 3 times as long. What is its new length in centimetres?",
+        "de": "Ein Band ist 12 cm lang. Es wird auf die 3-fache Länge verändert. Wie lang ist es danach in Zentimetern?",
+        "tr": "Bir şeridin uzunluğu 12 cm. Şerit 3 kat uzunluğa getiriliyor. Yeni uzunluğu kaç santimetre?",
+        "es": "Una cinta mide 12 cm de largo. Se redimensiona a 3 veces su longitud. ¿Cuál es su nueva longitud en centímetros?"
+      },
+      "answer": "36",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "resize",
+          "text": {
+            "en": "resized",
+            "de": "verändert",
+            "tr": "getiriliyor",
+            "es": "redimensiona"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nf_b_5__g6",
+      "concept": "ccss_5_nf_b_5",
+      "text": {
+        "en": "A ribbon is 8 cm long. It is resized to 5 times as long. What is its new length in centimetres?",
+        "de": "Ein Band ist 8 cm lang. Es wird auf die 5-fache Länge verändert. Wie lang ist es danach in Zentimetern?",
+        "tr": "Bir şeridin uzunluğu 8 cm. Şerit 5 kat uzunluğa getiriliyor. Yeni uzunluğu kaç santimetre?",
+        "es": "Una cinta mide 8 cm de largo. Se redimensiona a 5 veces su longitud. ¿Cuál es su nueva longitud en centímetros?"
+      },
+      "answer": "40",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "resize",
+          "text": {
+            "en": "resized",
+            "de": "verändert",
+            "tr": "getiriliyor",
+            "es": "redimensiona"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nf_b_5__g7",
+      "concept": "ccss_5_nf_b_5",
+      "text": {
+        "en": "A photo is 10 cm wide. It is scaled by a factor of 1.5. What is its new width in centimetres?",
+        "de": "Ein Foto ist 10 cm breit. Es wird mit dem Faktor 1,5 skaliert. Wie breit ist es danach in Zentimetern?",
+        "es": "Una foto mide 10 cm de ancho. Se escala con un factor de 1,5. ¿Cuál es su nuevo ancho en centímetros?",
+        "tr": "Bir fotoğrafın genişliği 10 cm. Fotoğraf 1,5 çarpanıyla ölçeklendiriliyor. Yeni genişliği santimetre cinsinden kaç olur?"
+      },
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "scaled",
+          "text": {
+            "en": "scaled",
+            "de": "skaliert",
+            "es": "escala",
+            "tr": "ölçeklendiriliyor"
+          }
+        },
+        {
+          "id": "factor",
+          "text": {
+            "en": "factor",
+            "de": "Faktor",
+            "es": "factor",
+            "tr": "çarpanıyla"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "es": "machine",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nf_b_5__g8",
+      "concept": "ccss_5_nf_b_5",
+      "text": {
+        "en": "A recipe uses 250 grams of flour. You make the recipe with 3 times as much of every ingredient. How many grams of flour do you use?",
+        "de": "Ein Rezept verwendet 250 Gramm Mehl. Du machst das Rezept mit der 3-fachen Menge von jeder Zutat. Wie viele Gramm Mehl brauchst du?",
+        "tr": "Bir tarifte 250 gram un kullanılıyor. Tarifi her malzemeden 3 kat kullanarak yapıyorsun. Kaç gram un kullanıyorsun?",
+        "es": "Una receta usa 250 gramos de harina. Haces la receta con 3 veces más de cada ingrediente. ¿Cuántos gramos de harina usas?"
+      },
+      "answer": "750",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "ingredient",
+          "text": {
+            "en": "ingredient",
+            "de": "Zutat",
+            "tr": "malzeme",
+            "es": "ingrediente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

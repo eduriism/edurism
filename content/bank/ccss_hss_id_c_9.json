@@ -1,0 +1,6 @@
+{
+  "concept": "ccss_hss_id_c_9",
+  "assessable": false,
+  "reason": "Distinguishing correlation from causation is a conceptual judgement about whether a link can be concluded to be causal. It requires explaining or choosing a reason, not computing a single numeric answer, so it cannot be checked with a short question that has one numeric answer.",
+  "questions": []
+}

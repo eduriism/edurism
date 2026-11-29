@@ -1,0 +1,294 @@
+{
+  "concept": "ccss_hsa_sse_b_3_b",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 14
+  },
+  "questions": [
+    {
+      "id": "ccss_hsa_sse_b_3_b__g1",
+      "concept": "ccss_hsa_sse_b_3_b",
+      "text": {
+        "en": "Find the maximum value of $g(x) = -x^2 + 6x + 5$.",
+        "de": "Finde den maximalen Wert von $g(x) = -x^2 + 6x + 5$.",
+        "tr": "$g(x) = -x^2 + 6x + 5$ fonksiyonunun maksimum değerini bulun.",
+        "es": "Encuentra el valor máximo de $g(x) = -x^2 + 6x + 5$."
+      },
+      "answer": "14",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "maximum_value",
+          "text": {
+            "en": "maximum value",
+            "de": "maximalen Wert",
+            "tr": "maksimum değerini",
+            "es": "valor máximo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_sse_b_3_b__g2",
+      "concept": "ccss_hsa_sse_b_3_b",
+      "text": {
+        "en": "A ball thrown upward has height $h(t) = -t^2 + 10t + 4$ metres after $t$ seconds. What is the greatest height it reaches, in metres?",
+        "de": "Ein nach oben geworfener Ball hat nach $t$ Sekunden die Höhe $h(t) = -t^2 + 10t + 4$ Meter. Welche größte Höhe erreicht er in Metern?",
+        "tr": "Yukarı doğru atılan bir top, $t$ saniye sonra $h(t) = -t^2 + 10t + 4$ metre yüksekliktedir. Ulaştığı en büyük yükseklik kaç metredir?",
+        "es": "Una pelota lanzada hacia arriba tiene una altura $h(t) = -t^2 + 10t + 4$ metros después de $t$ segundos. ¿Cuál es la mayor altura que alcanza, en metros?"
+      },
+      "answer": "29",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "height",
+          "text": {
+            "en": "height",
+            "de": "Höhe",
+            "tr": "yükseklik",
+            "es": "altura"
+          }
+        },
+        {
+          "id": "greatest",
+          "text": {
+            "en": "greatest",
+            "de": "größte",
+            "tr": "en büyük",
+            "es": "mayor"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_sse_b_3_b__g3",
+      "concept": "ccss_hsa_sse_b_3_b",
+      "text": {
+        "en": "Find the minimum value of $p(x) = 2x^2 - 8x$.",
+        "de": "Finde den minimalen Wert von $p(x) = 2x^2 - 8x$.",
+        "tr": "$p(x) = 2x^2 - 8x$ fonksiyonunun minimum değerini bulun.",
+        "es": "Encuentra el valor mínimo de $p(x) = 2x^2 - 8x$."
+      },
+      "answer": "-8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "minimum_value",
+          "text": {
+            "en": "minimum value",
+            "de": "minimalen Wert",
+            "tr": "minimum değerini",
+            "es": "valor mínimo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_sse_b_3_b__g4",
+      "concept": "ccss_hsa_sse_b_3_b",
+      "text": {
+        "en": "Find the minimum value of $f(x) = x^2 - 6x + 10$.",
+        "de": "Finde den minimalen Wert von $f(x) = x^2 - 6x + 10$.",
+        "tr": "$f(x) = x^2 - 6x + 10$ fonksiyonunun minimum değerini bulun.",
+        "es": "Encuentra el valor mínimo de $f(x) = x^2 - 6x + 10$."
+      },
+      "answer": "1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "minimum_value",
+          "text": {
+            "en": "minimum value",
+            "de": "minimalen Wert",
+            "tr": "minimum değerini",
+            "es": "valor mínimo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_sse_b_3_b__g5",
+      "concept": "ccss_hsa_sse_b_3_b",
+      "text": {
+        "en": "Find the minimum value of $f(x) = x^2 - 4x + 7$.",
+        "de": "Finde den minimalen Wert von $f(x) = x^2 - 4x + 7$.",
+        "tr": "$f(x) = x^2 - 4x + 7$ fonksiyonunun minimum değerini bulun.",
+        "es": "Encuentra el valor mínimo de $f(x) = x^2 - 4x + 7$."
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "minimum_value",
+          "text": {
+            "en": "minimum value",
+            "de": "minimalen Wert",
+            "tr": "minimum değerini",
+            "es": "valor mínimo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_sse_b_3_b__g6",
+      "concept": "ccss_hsa_sse_b_3_b",
+      "text": {
+        "en": "Find the maximum value of $g(x) = -x^2 + 2x + 3$.",
+        "de": "Finde den maximalen Wert von $g(x) = -x^2 + 2x + 3$.",
+        "tr": "$g(x) = -x^2 + 2x + 3$ fonksiyonunun maksimum değerini bulun.",
+        "es": "Encuentra el valor máximo de $g(x) = -x^2 + 2x + 3$."
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "maximum_value",
+          "text": {
+            "en": "maximum value",
+            "de": "maximalen Wert",
+            "tr": "maksimum değerini",
+            "es": "valor máximo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_sse_b_3_b__g7",
+      "concept": "ccss_hsa_sse_b_3_b",
+      "text": {
+        "en": "A ball thrown upward has height $h(t) = -t^2 + 6t + 2$ metres after $t$ seconds. What is the greatest height it reaches, in metres?",
+        "de": "Ein nach oben geworfener Ball hat nach $t$ Sekunden die Höhe $h(t) = -t^2 + 6t + 2$ Meter. Welche größte Höhe erreicht er in Metern?",
+        "tr": "Yukarı doğru atılan bir top, $t$ saniye sonra $h(t) = -t^2 + 6t + 2$ metre yüksekliktedir. Ulaştığı en büyük yükseklik kaç metredir?",
+        "es": "Una pelota lanzada hacia arriba tiene una altura $h(t) = -t^2 + 6t + 2$ metros después de $t$ segundos. ¿Cuál es la mayor altura que alcanza, en metros?"
+      },
+      "answer": "11",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "height",
+          "text": {
+            "en": "height",
+            "de": "Höhe",
+            "tr": "yükseklik",
+            "es": "altura"
+          }
+        },
+        {
+          "id": "greatest",
+          "text": {
+            "en": "greatest",
+            "de": "größte",
+            "tr": "en büyük",
+            "es": "mayor"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_sse_b_3_b__g8",
+      "concept": "ccss_hsa_sse_b_3_b",
+      "text": {
+        "en": "A shop's daily profit in euros is $P(x) = -2x^2 + 12x - 20$, where $x$ is the price increase in euros. What is the greatest profit in euros?",
+        "de": "Der tägliche Gewinn eines Ladens in Euro ist $P(x) = -2x^2 + 12x - 20$, wobei $x$ die Preiserhöhung in Euro ist. Wie groß ist der größte Gewinn in Euro?",
+        "tr": "Bir dükkânın günlük kârı euro cinsinden $P(x) = -2x^2 + 12x - 20$ ile verilmektedir; burada $x$, euro cinsinden fiyat artışıdır. En büyük kâr kaç euro'dur?",
+        "es": "La ganancia diaria de una tienda en euros es $P(x) = -2x^2 + 12x - 20$, donde $x$ es el aumento de precio en euros. ¿Cuál es la mayor ganancia en euros?"
+      },
+      "answer": "-2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "profit",
+          "text": {
+            "en": "profit",
+            "de": "Gewinn",
+            "tr": "kâr",
+            "es": "ganancia"
+          }
+        },
+        {
+          "id": "greatest",
+          "text": {
+            "en": "greatest",
+            "de": "größte",
+            "tr": "en büyük",
+            "es": "mayor"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "concept": "ccss_k_md_b_3",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 14
+  },
+  "questions": [
+    {
+      "id": "ccss_k_md_b_3__g1",
+      "concept": "ccss_k_md_b_3",
+      "text": {
+        "en": "A class has 10 students who walk to school, 6 who take the bus and 4 who cycle. How many students take the bus or cycle?",
+        "de": "Eine Klasse hat 10 Schüler, die zu Fuß zur Schule gehen, 6, die den Bus nehmen, und 4, die mit dem Fahrrad fahren. Wie viele Schüler nehmen den Bus oder fahren mit dem Rad?",
+        "tr": "Bir sınıfta okula yürüyerek gelen 10 öğrenci, otobüsle gelen 6 öğrenci ve bisikletle gelen 4 öğrenci var. Otobüsle ya da bisikletle gelen kaç öğrenci var?",
+        "es": "Una clase tiene 10 estudiantes que caminan a la escuela, 6 que van en autobús y 4 que van en bicicleta. ¿Cuántos estudiantes van en autobús o en bicicleta?"
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "cycle",
+          "text": {
+            "en": "cycle",
+            "de": "Rad",
+            "tr": "bisikletle",
+            "es": "bicicleta"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_md_b_3__g2",
+      "concept": "ccss_k_md_b_3",
+      "text": {
+        "en": "A bag holds 7 red balls and 5 blue balls. How many balls are there in total?",
+        "de": "In einer Tasche liegen 7 rote Bälle und 5 blaue Bälle. Wie viele Bälle sind insgesamt darin?",
+        "tr": "Bir torbada 7 kırmızı top ve 5 mavi top var. Toplam kaç top var?",
+        "es": "Una bolsa tiene 7 pelotas rojas y 5 pelotas azules. ¿Cuántas pelotas hay en total?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "total",
+          "text": {
+            "en": "total",
+            "de": "insgesamt",
+            "tr": "Toplam",
+            "es": "total"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_md_b_3__g3",
+      "concept": "ccss_k_md_b_3",
+      "text": {
+        "en": "A box has 6 apples, 4 pears and 7 plums. How many fruits are not apples?",
+        "de": "In einer Kiste liegen 6 Äpfel, 4 Birnen und 7 Pflaumen. Wie viele Früchte sind keine Äpfel?",
+        "tr": "Bir kutuda 6 elma, 4 armut ve 7 erik var. Elma olmayan kaç meyve var?",
+        "es": "Una caja tiene 6 manzanas, 4 peras y 7 ciruelas. ¿Cuántas frutas no son manzanas?"
+      },
+      "answer": "11",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_md_b_3__g4",
+      "concept": "ccss_k_md_b_3",
+      "text": {
+        "en": "A class has 12 students who walk to school, 5 who take the bus and 8 who cycle. How many students take the bus or cycle?",
+        "de": "Eine Klasse hat 12 Schüler, die zu Fuß zur Schule gehen, 5, die den Bus nehmen, und 8, die mit dem Fahrrad fahren. Wie viele Schüler nehmen den Bus oder fahren mit dem Rad?",
+        "tr": "Bir sınıfta okula yürüyerek gelen 12 öğrenci, otobüsle gelen 5 öğrenci ve bisikletle gelen 8 öğrenci var. Otobüsle ya da bisikletle gelen kaç öğrenci var?",
+        "es": "Una clase tiene 12 estudiantes que caminan a la escuela, 5 que van en autobús y 8 que van en bicicleta. ¿Cuántos estudiantes van en autobús o en bicicleta?"
+      },
+      "answer": "13",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "cycle",
+          "text": {
+            "en": "cycle",
+            "de": "Rad",
+            "tr": "bisikletle",
+            "es": "bicicleta"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_md_b_3__g5",
+      "concept": "ccss_k_md_b_3",
+      "text": {
+        "en": "A shop has 8 shirts, 5 hats and 3 scarves. How many more shirts than hats are there?",
+        "de": "In einem Laden gibt es 8 Hemden, 5 Hüte und 3 Schals. Wie viele Hemden mehr als Hüte gibt es?",
+        "tr": "Bir dükkanda 8 gömlek, 5 şapka ve 3 atkı var. Şapkalardan kaç tane daha fazla gömlek var?",
+        "es": "Una tienda tiene 8 camisas, 5 sombreros y 3 bufandas. ¿Cuántas camisas más que sombreros hay?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "more",
+          "text": {
+            "en": "more",
+            "de": "mehr",
+            "tr": "daha fazla",
+            "es": "más"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_md_b_3__g6",
+      "concept": "ccss_k_md_b_3",
+      "text": {
+        "en": "A box has 5 apples, 3 pears and 2 plums. How many fruits are not apples?",
+        "de": "In einer Kiste liegen 5 Äpfel, 3 Birnen und 2 Pflaumen. Wie viele Früchte sind keine Äpfel?",
+        "tr": "Bir kutuda 5 elma, 3 armut ve 2 erik var. Elma olmayan kaç meyve var?",
+        "es": "Una caja tiene 5 manzanas, 3 peras y 2 ciruelas. ¿Cuántas frutas no son manzanas?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_md_b_3__g7",
+      "concept": "ccss_k_md_b_3",
+      "text": {
+        "en": "A bag holds 4 red balls and 3 blue balls. How many balls are there in total?",
+        "de": "In einer Tasche liegen 4 rote Bälle und 3 blaue Bälle. Wie viele Bälle sind insgesamt darin?",
+        "tr": "Bir torbada 4 kırmızı top ve 3 mavi top var. Toplam kaç top var?",
+        "es": "Una bolsa tiene 4 pelotas rojas y 3 pelotas azules. ¿Cuántas pelotas hay en total?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "total",
+          "text": {
+            "en": "total",
+            "de": "insgesamt",
+            "tr": "Toplam",
+            "es": "total"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

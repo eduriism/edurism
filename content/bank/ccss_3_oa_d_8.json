@@ -1,0 +1,237 @@
+{
+  "concept": "ccss_3_oa_d_8",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_3_oa_d_8__g1",
+      "concept": "ccss_3_oa_d_8",
+      "text": {
+        "en": "A bag of rice has 20 kilograms. Tom uses 2 kilograms each day for 6 days. How many kilograms are left?",
+        "de": "Ein Sack Reis hat 20 Kilogramm. Tom verbraucht jeden Tag 2 Kilogramm an 6 Tagen. Wie viele Kilogramm bleiben übrig?",
+        "tr": "Bir torba pirinçte 20 kilogram var. Tom her gün 6 gün boyunca 2 kilogram kullanıyor. Kaç kilogram kaldı?",
+        "es": "Una bolsa de arroz tiene 20 kilogramos. Tom usa 2 kilogramos cada día durante 6 días. ¿Cuántos kilogramos quedan?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "kilogram",
+          "text": {
+            "en": "kilograms",
+            "de": "Kilogramm",
+            "tr": "kilogram",
+            "es": "kilogramos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_d_8__g2",
+      "concept": "ccss_3_oa_d_8",
+      "text": {
+        "en": "A box holds 6 apples. Lena has 4 boxes and gives away 5 apples. How many apples does she have left?",
+        "de": "Eine Kiste enthält 6 Äpfel. Lena hat 4 Kisten und verschenkt 5 Äpfel. Wie viele Äpfel hat sie noch übrig?",
+        "tr": "Bir kutuda 6 elma var. Lena'nın 4 kutusu var ve 5 elma veriyor. Kaç elması kaldı?",
+        "es": "Una caja tiene 6 manzanas. Lena tiene 4 cajas y regala 5 manzanas. ¿Cuántas manzanas le quedan?"
+      },
+      "answer": "19",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_d_8__g3",
+      "concept": "ccss_3_oa_d_8",
+      "text": {
+        "en": "A baker shares 24 cookies equally among 4 plates. Then 2 more cookies are added to each plate. How many cookies are on each plate?",
+        "de": "Ein Bäcker verteilt 24 Kekse gleichmäßig auf 4 Teller. Dann kommen auf jeden Teller noch 2 Kekse dazu. Wie viele Kekse liegen auf jedem Teller?",
+        "tr": "Bir pastacı 24 kurabiyeyi 4 tabağa eşit olarak paylaştırıyor. Sonra her tabağa 2 kurabiye daha ekleniyor. Her tabakta kaç kurabiye var?",
+        "es": "Un panadero reparte 24 galletas por igual en 4 platos. Luego se añaden 2 galletas más a cada plato. ¿Cuántas galletas hay en cada plato?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "plate",
+          "text": {
+            "en": "plates",
+            "de": "Teller",
+            "tr": "tabağa",
+            "es": "platos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_d_8__g4",
+      "concept": "ccss_3_oa_d_8",
+      "text": {
+        "en": "A baker shares 30 cookies equally among 5 plates. Then 3 more cookies are added to each plate. How many cookies are on each plate?",
+        "de": "Ein Bäcker verteilt 30 Kekse gleichmäßig auf 5 Teller. Dann kommen auf jeden Teller noch 3 Kekse dazu. Wie viele Kekse liegen auf jedem Teller?",
+        "tr": "Bir pastacı 30 kurabiyeyi 5 tabağa eşit olarak paylaştırıyor. Sonra her tabağa 3 kurabiye daha ekleniyor. Her tabakta kaç kurabiye var?",
+        "es": "Un panadero reparte 30 galletas por igual en 5 platos. Luego se añaden 3 galletas más a cada plato. ¿Cuántas galletas hay en cada plato?"
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "plate",
+          "text": {
+            "en": "plates",
+            "de": "Teller",
+            "tr": "tabağa",
+            "es": "platos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_d_8__g5",
+      "concept": "ccss_3_oa_d_8",
+      "text": {
+        "en": "Find the number $x$ if you multiply it by 3, then add 4, and get 19. Give the value of $x$ as a whole number.",
+        "de": "Finde die Zahl $x$, wenn du sie mit 3 multiplizierst, dann 4 addierst und 19 erhältst. Gib den Wert von $x$ als ganze Zahl an.",
+        "tr": "Sayıyı $x$ bulun: Bu sayıyı 3 ile çarpıp 4 ekleyince 19 sonucunu elde ediyoruz. $x$ değerini tam sayı olarak yazın.",
+        "es": "Encuentra el número $x$ si lo multiplicas por 3, luego le sumas 4, y obtienes 19. Escribe el valor de $x$ como número entero."
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_d_8__g6",
+      "concept": "ccss_3_oa_d_8",
+      "text": {
+        "en": "Sam buys 3 pencils at 15 cents each and pays 20 cents more for a ruler. How many cents does Sam pay in total?",
+        "de": "Sam kauft 3 Bleistifte zu je 15 Cent und zahlt für ein Lineal 20 Cent mehr. Wie viele Cent zahlt Sam insgesamt?",
+        "tr": "Sam 3 kalemi her biri 15 sent olmak üzere alıyor ve bir cetvel için 20 sent daha fazla ödüyor. Sam toplamda kaç sent öder?",
+        "es": "Sam compra 3 lápices a 15 céntimos cada uno y paga 20 céntimos más por una regla. ¿Cuántos céntimos paga Sam en total?"
+      },
+      "answer": "65",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "cents",
+          "text": {
+            "en": "cents",
+            "de": "Cent",
+            "tr": "sent",
+            "es": "céntimos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_d_8__g7",
+      "concept": "ccss_3_oa_d_8",
+      "text": {
+        "en": "Sam buys 4 pencils at 25 cents each and pays 30 cents more for a ruler. How many cents does Sam pay in total?",
+        "de": "Sam kauft 4 Bleistifte zu je 25 Cent und zahlt für ein Lineal 30 Cent mehr. Wie viele Cent zahlt Sam insgesamt?",
+        "tr": "Sam 4 kalemi her biri 25 sent olmak üzere alıyor ve bir cetvel için 30 sent daha fazla ödüyor. Sam toplamda kaç sent öder?",
+        "es": "Sam compra 4 lápices a 25 céntimos cada uno y paga 30 céntimos más por una regla. ¿Cuántos céntimos paga Sam en total?"
+      },
+      "answer": "130",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "cents",
+          "text": {
+            "en": "cents",
+            "de": "Cent",
+            "tr": "sent",
+            "es": "céntimos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_d_8__g8",
+      "concept": "ccss_3_oa_d_8",
+      "text": {
+        "en": "A box holds 8 apples. Lena has 3 boxes and gives away 7 apples. How many apples does she have left?",
+        "de": "Eine Kiste enthält 8 Äpfel. Lena hat 3 Kisten und verschenkt 7 Äpfel. Wie viele Äpfel hat sie noch übrig?",
+        "tr": "Bir kutuda 8 elma var. Lena'nın 3 kutusu var ve 7 elma veriyor. Kaç elması kaldı?",
+        "es": "Una caja tiene 8 manzanas. Lena tiene 3 cajas y regala 7 manzanas. ¿Cuántas manzanas le quedan?"
+      },
+      "answer": "17",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "concept": "ccss_hsg_gpe_a_1",
+  "assessable": true,
+  "stats": {
+    "candidates": 18,
+    "rejected_by_code": 0,
+    "accepted_by_check": 17
+  },
+  "questions": [
+    {
+      "id": "ccss_hsg_gpe_a_1__g1",
+      "concept": "ccss_hsg_gpe_a_1",
+      "text": {
+        "en": "A circle has equation $x^2 + y^2 - 4x + 6y + 4 = 0$. Complete the square to find the radius of the circle.",
+        "de": "Ein Kreis hat die Gleichung $x^2 + y^2 - 4x + 6y + 4 = 0$. Ergänze quadratisch, um den Radius des Kreises zu finden.",
+        "tr": "Bir çemberin denklemi $x^2 + y^2 - 4x + 6y + 4 = 0$ şeklindedir. Tam kareye tamamlayarak çemberin yarıçapını bulun.",
+        "es": "Una circunferencia tiene la ecuación $x^2 + y^2 - 4x + 6y + 4 = 0$. Completa el cuadrado para hallar el radio de la circunferencia."
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "radius",
+          "text": {
+            "en": "radius",
+            "de": "Radius",
+            "tr": "yarıçapını",
+            "es": "radio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_gpe_a_1__g2",
+      "concept": "ccss_hsg_gpe_a_1",
+      "text": {
+        "en": "A circle has center $(0, 0)$ and passes through the point $(3, 4)$. What is the value of $r^2$ in its equation $x^2 + y^2 = r^2$?",
+        "de": "Ein Kreis hat den Mittelpunkt $(0, 0)$ und verläuft durch den Punkt $(3, 4)$. Wie groß ist der Wert von $r^2$ in seiner Gleichung $x^2 + y^2 = r^2$?",
+        "tr": "Bir çemberin merkezi $(0, 0)$ noktasındadır ve $(3, 4)$ noktasından geçer. $x^2 + y^2 = r^2$ denkleminde $r^2$ değeri nedir?",
+        "es": "Una circunferencia tiene centro $(0, 0)$ y pasa por el punto $(3, 4)$. ¿Cuál es el valor de $r^2$ en su ecuación $x^2 + y^2 = r^2$?"
+      },
+      "answer": "25",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "passes_through",
+          "text": {
+            "en": "passes through",
+            "de": "verläuft durch",
+            "tr": "geçer",
+            "es": "pasa por"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_gpe_a_1__g3",
+      "concept": "ccss_hsg_gpe_a_1",
+      "text": {
+        "en": "The equation of a circle is $x^2 + y^2 + 6x + 2y + 6 = 0$. Complete the square to find the x-coordinate of its center.",
+        "de": "Die Gleichung eines Kreises lautet $x^2 + y^2 + 6x + 2y + 6 = 0$. Ergänze quadratisch, um die x-Koordinate seines Mittelpunkts zu finden.",
+        "tr": "Bir çemberin denklemi $x^2 + y^2 + 6x + 2y + 6 = 0$ şeklindedir. Tam kareye tamamlayarak merkezinin x koordinatını bulun.",
+        "es": "La ecuación de una circunferencia es $x^2 + y^2 + 6x + 2y + 6 = 0$. Completa el cuadrado para hallar la coordenada x de su centro."
+      },
+      "answer": "-3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "center",
+          "text": {
+            "en": "center",
+            "de": "Mittelpunkt",
+            "tr": "merkezinin",
+            "es": "centro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_gpe_a_1__g4",
+      "concept": "ccss_hsg_gpe_a_1",
+      "text": {
+        "en": "The equation of a circle is $x^2 + y^2 - 4x + 6y + 4 = 0$. Complete the square to find the y-coordinate of its center.",
+        "de": "Die Gleichung eines Kreises lautet $x^2 + y^2 - 4x + 6y + 4 = 0$. Ergänze quadratisch, um die y-Koordinate seines Mittelpunkts zu finden.",
+        "tr": "Bir çemberin denklemi $x^2 + y^2 - 4x + 6y + 4 = 0$ şeklindedir. Tam kareye tamamlayarak merkezinin y koordinatını bulun.",
+        "es": "La ecuación de una circunferencia es $x^2 + y^2 - 4x + 6y + 4 = 0$. Completa el cuadrado para hallar la coordenada y de su centro."
+      },
+      "answer": "-3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "center",
+          "text": {
+            "en": "center",
+            "de": "Mittelpunkt",
+            "tr": "merkezinin",
+            "es": "centro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_gpe_a_1__g5",
+      "concept": "ccss_hsg_gpe_a_1",
+      "text": {
+        "en": "The equation of a circle is $x^2 + y^2 - 4x + 6y + 4 = 0$. Complete the square to find the x-coordinate of its center.",
+        "de": "Die Gleichung eines Kreises lautet $x^2 + y^2 - 4x + 6y + 4 = 0$. Ergänze quadratisch, um die x-Koordinate seines Mittelpunkts zu finden.",
+        "tr": "Bir çemberin denklemi $x^2 + y^2 - 4x + 6y + 4 = 0$ şeklindedir. Tam kareye tamamlayarak merkezinin x koordinatını bulun.",
+        "es": "La ecuación de una circunferencia es $x^2 + y^2 - 4x + 6y + 4 = 0$. Completa el cuadrado para hallar la coordenada x de su centro."
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "center",
+          "text": {
+            "en": "center",
+            "de": "Mittelpunkt",
+            "tr": "merkezinin",
+            "es": "centro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_gpe_a_1__g6",
+      "concept": "ccss_hsg_gpe_a_1",
+      "text": {
+        "en": "A circle has center $(2, -1)$ and radius 3. Write its equation in the form $(x - h)^2 + (y - k)^2 = r^2$. What is the value of $r^2$?",
+        "de": "Ein Kreis hat den Mittelpunkt $(2, -1)$ und den Radius 3. Schreibe seine Gleichung in der Form $(x - h)^2 + (y - k)^2 = r^2$. Wie groß ist der Wert von $r^2$?",
+        "tr": "Bir çemberin merkezi $(2, -1)$ ve yarıçapı 3'tür. Denklemini $(x - h)^2 + (y - k)^2 = r^2$ biçiminde yazın. $r^2$ değeri nedir?",
+        "es": "Una circunferencia tiene centro $(2, -1)$ y radio 3. Escribe su ecuación en la forma $(x - h)^2 + (y - k)^2 = r^2$. ¿Cuál es el valor de $r^2$?"
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "radius",
+          "text": {
+            "en": "radius",
+            "de": "Radius",
+            "tr": "yarıçapı",
+            "es": "radio"
+          }
+        },
+        {
+          "id": "center",
+          "text": {
+            "en": "center",
+            "de": "Mittelpunkt",
+            "tr": "merkezi",
+            "es": "centro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_gpe_a_1__g7",
+      "concept": "ccss_hsg_gpe_a_1",
+      "text": {
+        "en": "A circle has equation $(x + 1)^2 + (y - 4)^2 = 7^2$. What is its radius?",
+        "de": "Ein Kreis hat die Gleichung $(x + 1)^2 + (y - 4)^2 = 7^2$. Wie groß ist sein Radius?",
+        "tr": "Bir çemberin denklemi $(x + 1)^2 + (y - 4)^2 = 7^2$ şeklindedir. Yarıçapı nedir?",
+        "es": "Una circunferencia tiene la ecuación $(x + 1)^2 + (y - 4)^2 = 7^2$. ¿Cuál es su radio?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "radius",
+          "text": {
+            "en": "radius",
+            "de": "Radius",
+            "tr": "Yarıçapı",
+            "es": "radio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_gpe_a_1__g8",
+      "concept": "ccss_hsg_gpe_a_1",
+      "text": {
+        "en": "A circle has equation $(x - 2)^2 + (y + 3)^2 = 5^2$. What is its radius?",
+        "de": "Ein Kreis hat die Gleichung $(x - 2)^2 + (y + 3)^2 = 5^2$. Wie groß ist sein Radius?",
+        "tr": "Bir çemberin denklemi $(x - 2)^2 + (y + 3)^2 = 5^2$ şeklindedir. Yarıçapı nedir?",
+        "es": "Una circunferencia tiene la ecuación $(x - 2)^2 + (y + 3)^2 = 5^2$. ¿Cuál es su radio?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "radius",
+          "text": {
+            "en": "radius",
+            "de": "Radius",
+            "tr": "Yarıçapı",
+            "es": "radio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

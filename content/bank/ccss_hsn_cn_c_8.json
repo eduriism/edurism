@@ -1,0 +1,153 @@
+{
+  "concept": "ccss_hsn_cn_c_8",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_hsn_cn_c_8__g1",
+      "concept": "ccss_hsn_cn_c_8",
+      "text": {
+        "en": "Find the value of $(a + bi)(a - bi)$ when $a = 3$ and $b = 4$.",
+        "de": "Berechne den Wert von $(a + bi)(a - bi)$ für $a = 3$ und $b = 4$.",
+        "tr": "$(a + bi)(a - bi)$ ifadesinin değerini, $a = 3$ ve $b = 4$ iken bulun.",
+        "es": "Calcula el valor de $(a + bi)(a - bi)$ cuando $a = 3$ y $b = 4$."
+      },
+      "answer": "25",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_c_8__g3",
+      "concept": "ccss_hsn_cn_c_8",
+      "text": {
+        "en": "Let $x = 3$. Find the value of $x^2 + 2^2$.",
+        "de": "Es sei $x = 3$. Berechne den Wert von $x^2 + 2^2$.",
+        "tr": "$x = 3$ olsun. $x^2 + 2^2$ ifadesinin değerini bulun.",
+        "es": "Sea $x = 3$. Calcula el valor de $x^2 + 2^2$."
+      },
+      "answer": "13",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_c_8__g5",
+      "concept": "ccss_hsn_cn_c_8",
+      "text": {
+        "en": "The expression $x^2 + 4$ equals $(x + i\\sqrt{4})(x - i\\sqrt{4})$. What is the value of $(i\\sqrt{4})^2$?",
+        "de": "Der Term $x^2 + 4$ ist gleich $(x + i\\sqrt{4})(x - i\\sqrt{4})$. Was ist der Wert von $(i\\sqrt{4})^2$?",
+        "tr": "$x^2 + 4$ ifadesi $(x + i\\sqrt{4})(x - i\\sqrt{4})$ değerine eşittir. $(i\\sqrt{4})^2$ değeri nedir?",
+        "es": "La expresión $x^2 + 4$ es igual a $(x + i\\sqrt{4})(x - i\\sqrt{4})$. ¿Cuál es el valor de $(i\\sqrt{4})^2$?"
+      },
+      "answer": "-4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "expression",
+          "text": {
+            "en": "expression",
+            "de": "Term",
+            "tr": "ifadesi",
+            "es": "expresión"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_c_8__g6",
+      "concept": "ccss_hsn_cn_c_8",
+      "text": {
+        "en": "Find the value of $(x + 2i)(x - 2i) - x^2$ when $x = 3$. Give the answer as a whole number.",
+        "de": "Berechne den Wert von $(x + 2i)(x - 2i) - x^2$ für $x = 3$. Gib die Antwort als ganze Zahl an.",
+        "tr": "$x = 3$ iken $(x + 2i)(x - 2i) - x^2$ ifadesinin değerini bulun. Cevabı tam sayı olarak verin.",
+        "es": "Calcula el valor de $(x + 2i)(x - 2i) - x^2$ cuando $x = 3$. Da la respuesta como un número entero."
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_c_8__g7",
+      "concept": "ccss_hsn_cn_c_8",
+      "text": {
+        "en": "Find the value of $(a + bi)(a - bi)$ when $a = 1$ and $b = 2$.",
+        "de": "Berechne den Wert von $(a + bi)(a - bi)$ für $a = 1$ und $b = 2$.",
+        "tr": "$(a + bi)(a - bi)$ ifadesinin değerini, $a = 1$ ve $b = 2$ iken bulun.",
+        "es": "Calcula el valor de $(a + bi)(a - bi)$ cuando $a = 1$ y $b = 2$."
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_c_8__g8",
+      "concept": "ccss_hsn_cn_c_8",
+      "text": {
+        "en": "Let $x = 4$. Find the value of $x^2 + 5^2$.",
+        "de": "Es sei $x = 4$. Berechne den Wert von $x^2 + 5^2$.",
+        "tr": "$x = 4$ olsun. $x^2 + 5^2$ ifadesinin değerini bulun.",
+        "es": "Sea $x = 4$. Calcula el valor de $x^2 + 5^2$."
+      },
+      "answer": "41",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

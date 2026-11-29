@@ -1,0 +1,10 @@
+{
+  "concept": "uni_probability_statistics__hypothesis_tests",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 3,
+    "accepted_by_check": 0
+  },
+  "questions": []
+}

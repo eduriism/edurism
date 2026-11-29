@@ -1,0 +1,267 @@
+{
+  "concept": "ccss_7_ns_a_2_a",
+  "assessable": true,
+  "stats": {
+    "candidates": 14,
+    "rejected_by_code": 1,
+    "accepted_by_check": 11
+  },
+  "questions": [
+    {
+      "id": "ccss_7_ns_a_2_a__g1",
+      "concept": "ccss_7_ns_a_2_a",
+      "text": {
+        "en": "Find the value of $\\left(-\\frac{3}{5}\\right) \\times \\left(-\\frac{2}{7}\\right)$. Give the answer as a fraction.",
+        "de": "Berechne den Wert von $\\left(-\\frac{3}{5}\\right) \\times \\left(-\\frac{2}{7}\\right)$. Gib die Antwort als Bruch an.",
+        "tr": "$\\left(-\\frac{3}{5}\\right) \\times \\left(-\\frac{2}{7}\\right)$ ifadesinin değerini bulun. Cevabı kesir olarak verin.",
+        "es": "Calcula el valor de $\\left(-\\frac{3}{5}\\right) \\times \\left(-\\frac{2}{7}\\right)$. Da la respuesta como una fracción."
+      },
+      "answer": "6/35",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "fraction",
+          "text": {
+            "en": "fraction",
+            "de": "Bruch",
+            "tr": "kesir",
+            "es": "fracción"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ns_a_2_a__g2",
+      "concept": "ccss_7_ns_a_2_a",
+      "text": {
+        "en": "A diver goes down 3 metres every minute. What is the total change in height after 4 minutes, written as a signed number? Going down is negative.",
+        "de": "Ein Taucher sinkt jede Minute 3 Meter. Wie groß ist die gesamte Höhenänderung nach 4 Minuten, als Vorzeichenzahl geschrieben? Nach unten ist negativ.",
+        "tr": "Bir dalgıç her dakika 3 metre aşağı iner. 4 dakika sonunda toplam yükseklik değişimi nedir? Bunu işaretli bir sayı olarak yazın. Aşağı inmek negatiftir.",
+        "es": "Un buceador desciende 3 metros cada minuto. ¿Cuál es el cambio total de altura después de 4 minutos, escrito como un número con signo? Bajar es negativo."
+      },
+      "answer": "-12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "signed_number",
+          "text": {
+            "en": "signed number",
+            "de": "Vorzeichenzahl",
+            "tr": "işaretli sayı",
+            "es": "número con signo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ns_a_2_a__g3",
+      "concept": "ccss_7_ns_a_2_a",
+      "text": {
+        "en": "Find the product: $(-3) \\times (-4)$.",
+        "de": "Berechne das Produkt: $(-3) \\times (-4)$.",
+        "tr": "Çarpımı bulun: $(-3) \\times (-4)$.",
+        "es": "Calcula el producto: $(-3) \\times (-4)$."
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "product",
+          "text": {
+            "en": "product",
+            "de": "Produkt",
+            "tr": "çarpım",
+            "es": "producto"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ns_a_2_a__g4",
+      "concept": "ccss_7_ns_a_2_a",
+      "text": {
+        "en": "A diver goes down 5 metres every minute. What is the total change in height after 2 minutes, written as a signed number? Going down is negative.",
+        "de": "Ein Taucher sinkt jede Minute 5 Meter. Wie groß ist die gesamte Höhenänderung nach 2 Minuten, als Vorzeichenzahl geschrieben? Nach unten ist negativ.",
+        "tr": "Bir dalgıç her dakika 5 metre aşağı iner. 2 dakika sonra toplam yükseklik değişimi nedir? Bu değişimi işaretli bir sayı olarak yazın. Aşağı inmek negatiftir.",
+        "es": "Un buceador desciende 5 metros cada minuto. ¿Cuál es el cambio total de altura después de 2 minutos, escrito como un número con signo? Bajar es negativo."
+      },
+      "answer": "-10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "signed_number",
+          "text": {
+            "en": "signed number",
+            "de": "Vorzeichenzahl",
+            "tr": "işaretli sayı",
+            "es": "número con signo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ns_a_2_a__g5",
+      "concept": "ccss_7_ns_a_2_a",
+      "text": {
+        "en": "Find the product: $(-5) \\times (-6)$.",
+        "de": "Berechne das Produkt: $(-5) \\times (-6)$.",
+        "tr": "Çarpımı bulun: $(-5) \\times (-6)$.",
+        "es": "Calcula el producto: $(-5) \\times (-6)$."
+      },
+      "answer": "30",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "product",
+          "text": {
+            "en": "product",
+            "de": "Produkt",
+            "tr": "çarpım",
+            "es": "producto"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ns_a_2_a__g6",
+      "concept": "ccss_7_ns_a_2_a",
+      "text": {
+        "en": "Find the value of $(-4) \\times 7 + 4 \\times 7$.",
+        "de": "Berechne den Wert von $(-4) \\times 7 + 4 \\times 7$.",
+        "tr": "$(-4) \\times 7 + 4 \\times 7$ ifadesinin değerini bulun.",
+        "es": "Calcula el valor de $(-4) \\times 7 + 4 \\times 7$."
+      },
+      "answer": "0",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "value",
+          "text": {
+            "en": "value",
+            "de": "Wert",
+            "tr": "değer",
+            "es": "valor"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ns_a_2_a__g7",
+      "concept": "ccss_7_ns_a_2_a",
+      "text": {
+        "en": "Find the value of $\\left(-\\frac{2}{3}\\right) \\times \\left(-\\frac{1}{4}\\right)$. Give the answer as a fraction.",
+        "de": "Berechne den Wert von $\\left(-\\frac{2}{3}\\right) \\times \\left(-\\frac{1}{4}\\right)$. Gib die Antwort als Bruch an.",
+        "tr": "$\\left(-\\frac{2}{3}\\right) \\times \\left(-\\frac{1}{4}\\right)$ ifadesinin değerini bulun. Cevabı kesir olarak verin.",
+        "es": "Calcula el valor de $\\left(-\\frac{2}{3}\\right) \\times \\left(-\\frac{1}{4}\\right)$. Da la respuesta como una fracción."
+      },
+      "answer": "1/6",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "fraction",
+          "text": {
+            "en": "fraction",
+            "de": "Bruch",
+            "tr": "kesir",
+            "es": "fracción"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ns_a_2_a__g8",
+      "concept": "ccss_7_ns_a_2_a",
+      "text": {
+        "en": "Find the value of $(-3) \\times 5 + 3 \\times 5$.",
+        "de": "Berechne den Wert von $(-3) \\times 5 + 3 \\times 5$.",
+        "tr": "$(-3) \\times 5 + 3 \\times 5$ ifadesinin değerini bulun.",
+        "es": "Calcula el valor de $(-3) \\times 5 + 3 \\times 5$."
+      },
+      "answer": "0",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "value",
+          "text": {
+            "en": "value",
+            "de": "Wert",
+            "tr": "değer",
+            "es": "valor"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

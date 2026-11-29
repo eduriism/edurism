@@ -1,0 +1,171 @@
+{
+  "concept": "uni_calculus_1__chain_rule",
+  "assessable": true,
+  "stats": {
+    "candidates": 7,
+    "rejected_by_code": 6,
+    "accepted_by_check": 5
+  },
+  "questions": [
+    {
+      "id": "uni_calculus_1__chain_rule__g1",
+      "concept": "uni_calculus_1__chain_rule",
+      "text": {
+        "en": "Let $k(x) = \\sqrt{x^2 + 5}$. What is $k'(2)$? Give the answer as a fraction.",
+        "tr": "$k(x) = \\sqrt{x^2 + 5}$ olsun. $k'(2)$ kaçtır? Cevabı kesir olarak veriniz.",
+        "es": "Sea $k(x) = \\sqrt{x^2 + 5}$. ¿Cuánto vale $k'(2)$? Dé la respuesta como fracción.",
+        "de": "Sei $k(x) = \\sqrt{x^2 + 5}$. Was ist $k'(2)$? Gib die Antwort als Bruch an."
+      },
+      "answer": "2/3",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "square_root",
+          "text": {
+            "en": "sqrt",
+            "tr": "\\sqrt",
+            "es": "\\sqrt",
+            "de": "sqrt"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__chain_rule__g2",
+      "concept": "uni_calculus_1__chain_rule",
+      "text": {
+        "en": "Let $m(x) = \\ln(x^2 + 1)$. What is $m'(1)$?",
+        "de": "Sei $m(x) = \\ln(x^2 + 1)$. Was ist $m'(1)$?",
+        "tr": "$m(x) = \\ln(x^2 + 1)$ olsun. $m'(1)$ kaçtır?",
+        "es": "Sea $m(x) = \\ln(x^2 + 1)$. ¿Cuánto vale $m'(1)$?"
+      },
+      "answer": "1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "logarithm",
+          "text": {
+            "en": "ln",
+            "de": "ln",
+            "tr": "ln",
+            "es": "ln"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__chain_rule__g3",
+      "concept": "uni_calculus_1__chain_rule",
+      "text": {
+        "en": "Let $f(x) = (3x + 1)^4$. What is $f'(0)$?",
+        "de": "Sei $f(x) = (3x + 1)^4$. Was ist $f'(0)$?",
+        "tr": "$f(x) = (3x + 1)^4$ olsun. $f'(0)$ kaçtır?",
+        "es": "Sea $f(x) = (3x + 1)^4$. ¿Cuánto vale $f'(0)$?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "derivative",
+          "text": {
+            "en": "f'(0)",
+            "de": "f'(0)",
+            "tr": "f'(0)",
+            "es": "f'(0)"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__chain_rule__g4",
+      "concept": "uni_calculus_1__chain_rule",
+      "text": {
+        "en": "Let $m(x) = \\ln(x^2 + 8)$. What is $m'(1)$? Give the answer as a fraction.",
+        "de": "Sei $m(x) = \\ln(x^2 + 8)$. Was ist $m'(1)$? Gib die Antwort als Bruch an.",
+        "tr": "$m(x) = \\ln(x^2 + 8)$ olsun. $m'(1)$ kaçtır? Cevabı kesir olarak veriniz.",
+        "es": "Sea $m(x) = \\ln(x^2 + 8)$. ¿Cuánto vale $m'(1)$? Da la respuesta como fracción."
+      },
+      "answer": "2/9",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "logarithm",
+          "text": {
+            "en": "ln",
+            "de": "ln",
+            "tr": "ln",
+            "es": "ln"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__chain_rule__g5",
+      "concept": "uni_calculus_1__chain_rule",
+      "text": {
+        "en": "Let $k(x) = \\sqrt{x^2 + 21}$. What is $k'(2)$?",
+        "tr": "$k(x) = \\sqrt{x^2 + 21}$ olsun. $k'(2)$ kaçtır?",
+        "de": "Sei $k(x) = \\sqrt{x^2 + 21}$. Was ist $k'(2)$?",
+        "es": "Sea $k(x) = \\sqrt{x^2 + 21}$. ¿Cuánto vale $k'(2)$?"
+      },
+      "answer": "0.4",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "square_root",
+          "text": {
+            "en": "sqrt",
+            "tr": "\\sqrt{x^2 + 21}",
+            "de": "sqrt",
+            "es": "sqrt"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "de": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

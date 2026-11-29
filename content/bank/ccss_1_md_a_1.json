@@ -1,0 +1,267 @@
+{
+  "concept": "ccss_1_md_a_1",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 3,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_1_md_a_1__g1",
+      "concept": "ccss_1_md_a_1",
+      "text": {
+        "en": "Pen X is 2 cm longer than pen Y. Pen Y is 6 cm shorter than pen Z. How many centimetres longer is pen Z than pen X?",
+        "de": "Stift X ist 2 cm länger als Stift Y. Stift Y ist 6 cm kürzer als Stift Z. Wie viele Zentimeter länger ist Stift Z als Stift X?",
+        "tr": "Kalem X, kalem Y'den 2 cm daha uzun. Kalem Y, kalem Z'den 6 cm daha kısa. Kalem Z, kalem X'ten kaç santimetre daha uzun?",
+        "es": "El lápiz X es 2 cm más largo que el lápiz Y. El lápiz Y es 6 cm más corto que el lápiz Z. ¿Cuántos centímetros más largo es el lápiz Z que el lápiz X?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "shorter",
+          "text": {
+            "en": "shorter",
+            "de": "kürzer",
+            "tr": "daha kısa",
+            "es": "más corto"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_md_a_1__g2",
+      "concept": "ccss_1_md_a_1",
+      "text": {
+        "en": "Ali's bag is 4 cm longer than Ben's bag. Ben's bag is 3 cm shorter than Cara's bag. Cara's bag is 20 cm long. How many centimetres long is Ali's bag?",
+        "de": "Alis Tasche ist 4 cm länger als Bens Tasche. Bens Tasche ist 3 cm kürzer als Caras Tasche. Caras Tasche ist 20 cm lang. Wie viele Zentimeter lang ist Alis Tasche?",
+        "tr": "Ali'nin çantası, Ben'in çantasından 4 cm daha uzun. Ben'in çantası, Cara'nın çantasından 3 cm daha kısa. Cara'nın çantası 20 cm uzunluğunda. Ali'nin çantası kaç santimetre uzunluğunda?",
+        "es": "La bolsa de Ali es 4 cm más larga que la bolsa de Ben. La bolsa de Ben es 3 cm más corta que la bolsa de Cara. La bolsa de Cara tiene 20 cm de largo. ¿Cuántos centímetros de largo tiene la bolsa de Ali?"
+      },
+      "answer": "21",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "bag",
+          "text": {
+            "en": "bag",
+            "de": "Tasche",
+            "tr": "çantası",
+            "es": "bolsa"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_md_a_1__g3",
+      "concept": "ccss_1_md_a_1",
+      "text": {
+        "en": "Stick P is 20 cm long. Stick Q is 5 cm shorter than stick P. Stick R is 3 cm longer than stick Q. How many centimetres long is stick R?",
+        "de": "Stab P ist 20 cm lang. Stab Q ist 5 cm kürzer als Stab P. Stab R ist 3 cm länger als Stab Q. Wie viele Zentimeter lang ist Stab R?",
+        "tr": "Çubuk P 20 cm uzunluğunda. Çubuk Q, çubuk P'den 5 cm daha kısa. Çubuk R, çubuk Q'dan 3 cm daha uzun. Çubuk R kaç santimetre uzunluğunda?",
+        "es": "El palo P mide 20 cm de largo. El palo Q es 5 cm más corto que el palo P. El palo R es 3 cm más largo que el palo Q. ¿Cuántos centímetros de largo mide el palo R?"
+      },
+      "answer": "18",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "stick",
+          "text": {
+            "en": "stick",
+            "de": "Stab",
+            "tr": "Çubuk",
+            "es": "palo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_md_a_1__g4",
+      "concept": "ccss_1_md_a_1",
+      "text": {
+        "en": "Rope A is 5 cm longer than rope B. Rope B is 3 cm longer than rope C. How many centimetres longer is rope A than rope C?",
+        "de": "Seil A ist 5 cm länger als Seil B. Seil B ist 3 cm länger als Seil C. Wie viele Zentimeter länger ist Seil A als Seil C?",
+        "tr": "İp A, ip B'den 5 cm daha uzun. İp B, ip C'den 3 cm daha uzun. İp A, ip C'den kaç santimetre daha uzun?",
+        "es": "La cuerda A es 5 cm más larga que la cuerda B. La cuerda B es 3 cm más larga que la cuerda C. ¿Cuántos centímetros más larga es la cuerda A que la cuerda C?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "centimetres",
+          "text": {
+            "en": "centimetres",
+            "de": "Zentimeter",
+            "tr": "santimetre",
+            "es": "centímetros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_md_a_1__g5",
+      "concept": "ccss_1_md_a_1",
+      "text": {
+        "en": "Pen X is 4 cm longer than pen Y. Pen Y is 9 cm shorter than pen Z. How many centimetres longer is pen Z than pen X?",
+        "de": "Stift X ist 4 cm länger als Stift Y. Stift Y ist 9 cm kürzer als Stift Z. Wie viele Zentimeter länger ist Stift Z als Stift X?",
+        "tr": "Kalem X, kalem Y'den 4 cm daha uzun. Kalem Y, kalem Z'den 9 cm daha kısa. Kalem Z, kalem X'ten kaç santimetre daha uzun?",
+        "es": "El lápiz X es 4 cm más largo que el lápiz Y. El lápiz Y es 9 cm más corto que el lápiz Z. ¿Cuántos centímetros más largo es el lápiz Z que el lápiz X?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "shorter",
+          "text": {
+            "en": "shorter",
+            "de": "kürzer",
+            "tr": "daha kısa",
+            "es": "más corto"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_md_a_1__g6",
+      "concept": "ccss_1_md_a_1",
+      "text": {
+        "en": "Ali's bag is 6 cm longer than Ben's bag. Ben's bag is 5 cm shorter than Cara's bag. Cara's bag is 18 cm long. How many centimetres long is Ali's bag?",
+        "de": "Alis Tasche ist 6 cm länger als Bens Tasche. Bens Tasche ist 5 cm kürzer als Caras Tasche. Caras Tasche ist 18 cm lang. Wie viele Zentimeter lang ist Alis Tasche?",
+        "tr": "Ali'nin çantası, Ben'in çantasından 6 cm daha uzun. Ben'in çantası, Cara'nın çantasından 5 cm daha kısa. Cara'nın çantası 18 cm uzunluğunda. Ali'nin çantası kaç santimetre uzunluğunda?",
+        "es": "La bolsa de Ali es 6 cm más larga que la bolsa de Ben. La bolsa de Ben es 5 cm más corta que la bolsa de Cara. La bolsa de Cara tiene 18 cm de largo. ¿Cuántos centímetros de largo tiene la bolsa de Ali?"
+      },
+      "answer": "19",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "bag",
+          "text": {
+            "en": "bag",
+            "de": "Tasche",
+            "tr": "çantası",
+            "es": "bolsa"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_md_a_1__g7",
+      "concept": "ccss_1_md_a_1",
+      "text": {
+        "en": "Rope A is 8 cm longer than rope B. Rope B is 4 cm longer than rope C. How many centimetres longer is rope A than rope C?",
+        "de": "Seil A ist 8 cm länger als Seil B. Seil B ist 4 cm länger als Seil C. Wie viele Zentimeter länger ist Seil A als Seil C?",
+        "tr": "İp A, ip B'den 8 cm daha uzun. İp B, ip C'den 4 cm daha uzun. İp A, ip C'den kaç santimetre daha uzun?",
+        "es": "La cuerda A es 8 cm más larga que la cuerda B. La cuerda B es 4 cm más larga que la cuerda C. ¿Cuántos centímetros más larga es la cuerda A que la cuerda C?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "centimetres",
+          "text": {
+            "en": "centimetres",
+            "de": "Zentimeter",
+            "tr": "santimetre",
+            "es": "centímetros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_md_a_1__g8",
+      "concept": "ccss_1_md_a_1",
+      "text": {
+        "en": "Stick P is 15 cm long. Stick Q is 6 cm shorter than stick P. Stick R is 4 cm longer than stick Q. How many centimetres long is stick R?",
+        "de": "Stab P ist 15 cm lang. Stab Q ist 6 cm kürzer als Stab P. Stab R ist 4 cm länger als Stab Q. Wie viele Zentimeter lang ist Stab R?",
+        "tr": "Çubuk P 15 cm uzunluğunda. Çubuk Q, çubuk P'den 6 cm daha kısa. Çubuk R, çubuk Q'dan 4 cm daha uzun. Çubuk R kaç santimetre uzunluğunda?",
+        "es": "El palo P mide 15 cm de largo. El palo Q es 6 cm más corto que el palo P. El palo R es 4 cm más largo que el palo Q. ¿Cuántos centímetros de largo mide el palo R?"
+      },
+      "answer": "13",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "stick",
+          "text": {
+            "en": "stick",
+            "de": "Stab",
+            "tr": "Çubuk",
+            "es": "palo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

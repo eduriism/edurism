@@ -1,0 +1,244 @@
+{
+  "concept": "ccss_3_oa_d_9",
+  "assessable": true,
+  "stats": {
+    "candidates": 22,
+    "rejected_by_code": 3,
+    "accepted_by_check": 13
+  },
+  "questions": [
+    {
+      "id": "ccss_3_oa_d_9__g1",
+      "concept": "ccss_3_oa_d_9",
+      "text": {
+        "en": "A number is 3 times an even number. Is the result odd or even? Answer with the number 1 for odd or 0 for even.",
+        "de": "Eine Zahl ist das 3-Fache einer geraden Zahl. Ist das Ergebnis ungerade oder gerade? Antworte mit der Zahl 1 für ungerade oder 0 für gerade.",
+        "tr": "Bir sayı çift bir sayının 3 katıdır. Sonuç tek mi çift mi? Tek için 1, çift için 0 sayısıyla cevap verin.",
+        "es": "Un número es 3 veces un número par. ¿El resultado es impar o par? Responde con el número 1 para impar o 0 para par."
+      },
+      "answer": "0",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "even",
+          "text": {
+            "en": "even",
+            "de": "gerade",
+            "tr": "çift",
+            "es": "par"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_d_9__g2",
+      "concept": "ccss_3_oa_d_9",
+      "text": {
+        "en": "A number is 2 times an even number. Is the result odd or even? Answer with the number 1 for odd or 0 for even.",
+        "de": "Eine Zahl ist das 2-Fache einer geraden Zahl. Ist das Ergebnis ungerade oder gerade? Antworte mit der Zahl 1 für ungerade oder 0 für gerade.",
+        "tr": "Bir sayı çift bir sayının 2 katıdır. Sonuç tek mi çift mi? Tek için 1, çift için 0 sayısıyla cevap verin.",
+        "es": "Un número es 2 veces un número par. ¿El resultado es impar o par? Responde con el número 1 para impar o 0 para par."
+      },
+      "answer": "0",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "even",
+          "text": {
+            "en": "even",
+            "de": "gerade",
+            "tr": "çift",
+            "es": "par"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_d_9__g3",
+      "concept": "ccss_3_oa_d_9",
+      "text": {
+        "en": "Find the next number after 32 in the pattern 8, 16, 24, 32, and so on, where each number is 8 more than the one before.",
+        "de": "Finde die nächste Zahl nach 32 in der Reihe 8, 16, 24, 32 und so weiter, wobei jede Zahl um 8 größer ist als die vorherige.",
+        "tr": "8, 16, 24, 32 gibi devam eden örüntüde 32'den sonraki sayıyı bulun. Her sayı kendinden önceki sayıdan 8 fazladır.",
+        "es": "Encuentra el siguiente número después de 32 en el patrón 8, 16, 24, 32, y así sucesivamente, donde cada número es 8 más que el anterior."
+      },
+      "answer": "40",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "pattern",
+          "text": {
+            "en": "pattern",
+            "de": "Reihe",
+            "tr": "örüntü",
+            "es": "patrón"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_d_9__g4",
+      "concept": "ccss_3_oa_d_9",
+      "text": {
+        "en": "A number table has rows built by adding 3 each time. The first row starts at 2. What is the number in the tenth position of this row?",
+        "de": "In einer Zahlentabelle entstehen die Zeilen, indem jedes Mal 3 addiert wird. Die erste Zeile beginnt mit 2. Welche Zahl steht an der zehnten Position dieser Zeile?",
+        "tr": "Bir sayı tablosunun satırları her seferinde 3 eklenerek oluşturulur. İlk satır 2 ile başlar. Bu satırın onuncu konumundaki sayı nedir?",
+        "es": "Una tabla de números tiene filas que se forman sumando 3 cada vez. La primera fila empieza en 2. ¿Cuál es el número en la décima posición de esta fila?"
+      },
+      "answer": "29",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "position",
+          "text": {
+            "en": "position",
+            "de": "Position",
+            "tr": "konum",
+            "es": "posición"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_d_9__g5",
+      "concept": "ccss_3_oa_d_9",
+      "text": {
+        "en": "A number table has rows built by adding 5 each time. The first row starts at 1. What is the number in the tenth position of this row?",
+        "de": "In einer Zahlentabelle entstehen die Zeilen, indem jedes Mal 5 addiert wird. Die erste Zeile beginnt mit 1. Welche Zahl steht an der zehnten Position dieser Zeile?",
+        "tr": "Bir sayı tablosunun satırları her seferinde 5 eklenerek oluşturulur. İlk satır 1 ile başlar. Bu satırın onuncu konumundaki sayı nedir?",
+        "es": "Una tabla de números tiene filas que se forman sumando 5 cada vez. La primera fila empieza en 1. ¿Cuál es el número en la décima posición de esta fila?"
+      },
+      "answer": "46",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "position",
+          "text": {
+            "en": "position",
+            "de": "Position",
+            "tr": "konum",
+            "es": "posición"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_d_9__g6",
+      "concept": "ccss_3_oa_d_9",
+      "text": {
+        "en": "Find the next number after 40 in the pattern 8, 16, 24, 32, and so on, where each number is 8 more than the one before.",
+        "de": "Finde die nächste Zahl nach 40 in der Reihe 8, 16, 24, 32 und so weiter, wobei jede Zahl um 8 größer ist als die vorherige.",
+        "tr": "8, 16, 24, 32 gibi devam eden örüntüde 40'tan sonraki sayıyı bulun. Her sayı kendinden önceki sayıdan 8 fazladır.",
+        "es": "Encuentra el siguiente número después de 40 en el patrón 8, 16, 24, 32, y así sucesivamente, donde cada número es 8 más que el anterior."
+      },
+      "answer": "48",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "pattern",
+          "text": {
+            "en": "pattern",
+            "de": "Reihe",
+            "tr": "örüntü",
+            "es": "patrón"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_d_9__g8",
+      "concept": "ccss_3_oa_d_9",
+      "text": {
+        "en": "A row of a multiplication table for 5 shows 5, 10, and 15 as its first three entries. What is the fourth entry in this row?",
+        "de": "Eine Zeile einer Multiplikationstabelle für 5 zeigt als erste drei Einträge 5, 10 und 15. Was ist der vierte Eintrag in dieser Zeile?",
+        "tr": "5'in çarpım tablosundaki bir satır, ilk üç girişi olarak 5, 10 ve 15'i gösterir. Bu satırın dördüncü girişi nedir?",
+        "es": "Una fila de la tabla de multiplicar del 5 muestra 5, 10 y 15 como sus tres primeras entradas. ¿Cuál es la cuarta entrada de esta fila?"
+      },
+      "answer": "20",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "multiplication_table",
+          "text": {
+            "en": "multiplication table",
+            "de": "Multiplikationstabelle",
+            "tr": "çarpım tablosu",
+            "es": "tabla de multiplicar"
+          }
+        },
+        {
+          "id": "entry",
+          "text": {
+            "en": "entry",
+            "de": "Eintrag",
+            "tr": "giriş",
+            "es": "entrada"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

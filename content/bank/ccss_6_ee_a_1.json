@@ -1,0 +1,75 @@
+{
+  "concept": "ccss_6_ee_a_1",
+  "assessable": true,
+  "stats": {
+    "candidates": 9,
+    "rejected_by_code": 1,
+    "accepted_by_check": 5
+  },
+  "questions": [
+    {
+      "id": "ccss_6_ee_a_1__g3",
+      "concept": "ccss_6_ee_a_1",
+      "text": {
+        "en": "Find the value of $\\left(\\frac47\\right)^{2}$. Give the answer as a fraction.",
+        "de": "Berechne den Wert von $\\left(\\frac47\\right)^{2}$. Gib die Antwort als Bruch an.",
+        "tr": "$\\left(\\frac47\\right)^{2}$ değerini bulun. Cevabı kesir olarak verin.",
+        "es": "Calcula el valor de $\\left(\\frac47\\right)^{2}$. Da la respuesta como una fracción."
+      },
+      "answer": "16/49",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "fraction",
+          "text": {
+            "en": "fraction",
+            "de": "Bruch",
+            "tr": "kesir",
+            "es": "fracción"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ee_a_1__g5",
+      "concept": "ccss_6_ee_a_1",
+      "text": {
+        "en": "Find the value of $\\left(\\frac23\\right)^{2}$. Give the answer as a fraction.",
+        "de": "Berechne den Wert von $\\left(\\frac23\\right)^{2}$. Gib die Antwort als Bruch an.",
+        "tr": "$\\left(\\frac23\\right)^{2}$ değerini bulun. Cevabı kesir olarak verin.",
+        "es": "Calcula el valor de $\\left(\\frac23\\right)^{2}$. Da la respuesta como una fracción."
+      },
+      "answer": "4/9",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "fraction",
+          "text": {
+            "en": "fraction",
+            "de": "Bruch",
+            "tr": "kesir",
+            "es": "fracción"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

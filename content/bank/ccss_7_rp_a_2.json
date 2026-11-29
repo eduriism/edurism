@@ -1,0 +1,355 @@
+{
+  "concept": "ccss_7_rp_a_2",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 14
+  },
+  "questions": [
+    {
+      "id": "ccss_7_rp_a_2_1",
+      "concept": "ccss_7_rp_a_2",
+      "answer": "3/7",
+      "answer_type": "fraction",
+      "text": {
+        "de": "Ein bestimmter Rosaton entsteht, wenn man 3 Tassen rote Farbe zu 7 Tassen weiße Farbe gibt. Wie viele Tassen rote Farbe sollte man zu 1 Tasse weiße Farbe geben?",
+        "en": "A certain shade of pink is created by adding 3 cups of red paint to 7 cups of white paint. How many cups of red paint should be added to 1 cup of white paint?",
+        "tr": "Belirli bir pembe tonu, 7 bardak beyaz boyaya 3 bardak kırmızı boya eklenerek elde edilir. 1 bardak beyaz boyaya kaç bardak kırmızı boya eklenmelidir?",
+        "es": "Un determinado tono de rosa se consigue añadiendo 3 tazas de pintura roja a 7 tazas de pintura blanca. ¿Cuántas tazas de pintura roja se deben añadir a 1 taza de pintura blanca?"
+      },
+      "key_terms": [],
+      "translation_status": {
+        "de": "machine",
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "im_6_8",
+      "source_ref": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 2, Lesson 2, Practice Problem 2, part 1",
+        "url": "https://im.kendallhunt.com/MS/students/2/2/2/practice.html"
+      },
+      "origin": "imported",
+      "review": "human"
+    },
+    {
+      "id": "ccss_7_rp_a_2_2",
+      "concept": "ccss_7_rp_a_2",
+      "answer": "97.5",
+      "answer_type": "decimal",
+      "text": {
+        "de": "Ein Auto fährt mit konstanter Geschwindigkeit auf einer Autobahn. Diese Geschwindigkeit wird durch die Gleichung $d = 65t$ beschrieben. Dabei ist $d$ die Strecke in Meilen, die das Auto mit dieser Geschwindigkeit in $t$ Stunden zurücklegt. Wie viele Meilen legt das Auto in 1,5 Stunden zurück?",
+        "en": "A car is traveling down a highway at a constant speed, described by the equation $d = 65t$, where $d$ represents the distance, in miles, that the car travels at this speed in $t$ hours. How many miles does the car travel in 1.5 hours?",
+        "tr": "Bir araba otoyolda sabit bir hızla ilerliyor. Bu hız $d = 65t$ denklemiyle gösteriliyor. Burada $d$, arabanın bu hızla $t$ saatte aldığı mesafeyi mil cinsinden gösterir. Araba 1,5 saatte kaç mil yol alır?",
+        "es": "Un coche viaja por una autopista a una velocidad constante, descrita por la ecuación $d = 65t$, donde $d$ es la distancia, en millas, que recorre el coche a esta velocidad en $t$ horas. ¿Cuántas millas recorre el coche en 1,5 horas?"
+      },
+      "key_terms": [
+        {
+          "id": "equation",
+          "text": {
+            "de": "Gleichung",
+            "en": "equation",
+            "tr": "denklem",
+            "es": "ecuación"
+          }
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "im_6_8",
+      "source_ref": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 2, Lesson 6, Practice Problem 1, part 2",
+        "url": "https://im.kendallhunt.com/MS/students/2/2/6/practice.html"
+      },
+      "origin": "imported",
+      "review": "human"
+    },
+    {
+      "id": "ccss_7_rp_a_2_3",
+      "concept": "ccss_7_rp_a_2",
+      "answer": "867",
+      "answer_type": "integer",
+      "text": {
+        "de": "Elena hat einige Wasserflaschen. Jede Flasche fasst 17 fluid ounces. Wie viel Wasser ist in 51 Flaschen?",
+        "en": "Elena has some bottles of water that each holds 17 fluid ounces. How much water is in 51 bottles?",
+        "tr": "Elena'nın her biri 17 fluid ounce alan birkaç su şişesi var. 51 şişede ne kadar su var?",
+        "es": "Elena tiene algunas botellas de agua. Cada botella contiene 17 fluid ounces. ¿Cuánta agua hay en 51 botellas?"
+      },
+      "key_terms": [],
+      "translation_status": {
+        "de": "machine",
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "im_6_8",
+      "source_ref": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 2, Lesson 6, Practice Problem 2, part 2",
+        "url": "https://im.kendallhunt.com/MS/students/2/2/6/practice.html"
+      },
+      "origin": "imported",
+      "review": "human"
+    },
+    {
+      "id": "ccss_7_rp_a_2__g1",
+      "concept": "ccss_7_rp_a_2",
+      "text": {
+        "en": "A car travels 90 km in 3 hours at a constant speed. How many km does it travel in 7 hours at this speed?",
+        "de": "Ein Auto fährt 90 km in 3 Stunden mit einer konstanten Geschwindigkeit. Wie viele km fährt es in 7 Stunden mit dieser Geschwindigkeit?",
+        "tr": "Bir araba sabit bir hızla 3 saatte 90 km yol alıyor. Bu hızla 7 saatte kaç km yol alır?",
+        "es": "Un coche recorre 90 km en 3 horas a una velocidad constante. ¿Cuántos km recorre en 7 horas a esta velocidad?"
+      },
+      "answer": "210",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "constant_speed",
+          "text": {
+            "en": "constant speed",
+            "de": "konstanten Geschwindigkeit",
+            "tr": "sabit hızla",
+            "es": "velocidad constante"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_rp_a_2__g2",
+      "concept": "ccss_7_rp_a_2",
+      "text": {
+        "en": "A car travels 120 km in 2 hours at a constant speed. How many km does it travel in 5 hours at this speed?",
+        "de": "Ein Auto fährt 120 km in 2 Stunden mit einer konstanten Geschwindigkeit. Wie viele km fährt es in 5 Stunden mit dieser Geschwindigkeit?",
+        "tr": "Bir araba sabit bir hızla 2 saatte 120 km yol alıyor. Bu hızla 5 saatte kaç km yol alır?",
+        "es": "Un coche recorre 120 km en 2 horas a una velocidad constante. ¿Cuántos km recorre en 5 horas a esta velocidad?"
+      },
+      "answer": "300",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "constant_speed",
+          "text": {
+            "en": "constant speed",
+            "de": "konstanten Geschwindigkeit",
+            "tr": "sabit hızla",
+            "es": "velocidad constante"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_rp_a_2__g3",
+      "concept": "ccss_7_rp_a_2",
+      "text": {
+        "en": "A bag holds 5 apples and weighs 3 kg. At the same rate, how many kg would 15 apples weigh?",
+        "de": "Ein Beutel enthält 5 Äpfel und wiegt 3 kg. Wie viele kg würden 15 Äpfel bei demselben Verhältnis wiegen?",
+        "tr": "Bir torbada 5 elma var ve ağırlığı 3 kg. Aynı oranla 15 elma kaç kg gelir?",
+        "es": "Una bolsa contiene 5 manzanas y pesa 3 kg. A la misma razón, ¿cuántos kg pesarían 15 manzanas?"
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rate",
+          "text": {
+            "en": "rate",
+            "de": "Verhältnis",
+            "tr": "oran",
+            "es": "razón"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_rp_a_2__g4",
+      "concept": "ccss_7_rp_a_2",
+      "text": {
+        "en": "In a table, $y$ is always $\\frac{3}{4}$ of $x$. If $x = 8$, what is $y$?",
+        "de": "In einer Tabelle ist $y$ immer $\\frac{3}{4}$ von $x$. Wenn $x = 8$ ist, was ist $y$?",
+        "tr": "Bir tabloda $y$ her zaman $x$'in $\\frac{3}{4}$ katıdır. $x = 8$ ise $y$ kaçtır?",
+        "es": "En una tabla, $y$ es siempre $\\frac{3}{4}$ de $x$. Si $x = 8$, ¿cuánto vale $y$?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "proportional",
+          "text": {
+            "en": "$y$ is always",
+            "de": "immer",
+            "tr": "$y$ her zaman",
+            "es": "y es siempre"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_rp_a_2__g5",
+      "concept": "ccss_7_rp_a_2",
+      "text": {
+        "en": "A recipe uses 2 cups of flour for 5 muffins. How many cups of flour are needed for 3 muffins?",
+        "de": "Ein Rezept verwendet 2 Tassen Mehl für 5 Muffins. Wie viele Tassen Mehl werden für 3 Muffins benötigt?",
+        "tr": "Bir tarif 5 muffin için 2 bardak un kullanır. 3 muffin için kaç bardak un gerekir?",
+        "es": "Una receta usa 2 tazas de harina para 5 magdalenas. ¿Cuántas tazas de harina se necesitan para 3 magdalenas?"
+      },
+      "answer": "1.2",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "muffin",
+          "text": {
+            "en": "muffins",
+            "de": "Muffins",
+            "tr": "muffin",
+            "es": "magdalenas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_rp_a_2__g6",
+      "concept": "ccss_7_rp_a_2",
+      "text": {
+        "en": "A bag holds 6 apples and weighs 9 kg. At the same rate, how many kg would 8 apples weigh?",
+        "de": "Ein Beutel enthält 6 Äpfel und wiegt 9 kg. Wie viele kg würden 8 Äpfel bei demselben Verhältnis wiegen?",
+        "tr": "Bir torbada 6 elma var ve ağırlığı 9 kg. Aynı oranla 8 elma kaç kg gelir?",
+        "es": "Una bolsa contiene 6 manzanas y pesa 9 kg. A la misma razón, ¿cuántos kg pesarían 8 manzanas?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rate",
+          "text": {
+            "en": "rate",
+            "de": "Verhältnis",
+            "tr": "oran",
+            "es": "razón"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_rp_a_2__g7",
+      "concept": "ccss_7_rp_a_2",
+      "text": {
+        "en": "A recipe uses 3 cups of flour for 4 muffins. How many cups of flour are needed for 5 muffins?",
+        "de": "Ein Rezept verwendet 3 Tassen Mehl für 4 Muffins. Wie viele Tassen Mehl werden für 5 Muffins benötigt?",
+        "tr": "Bir tarif 4 muffin için 3 bardak un kullanır. 5 muffin için kaç bardak un gerekir?",
+        "es": "Una receta usa 3 tazas de harina para 4 magdalenas. ¿Cuántas tazas de harina se necesitan para 5 magdalenas?"
+      },
+      "answer": "3.75",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "muffin",
+          "text": {
+            "en": "muffins",
+            "de": "Muffins",
+            "tr": "muffin",
+            "es": "magdalenas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_rp_a_2__g8",
+      "concept": "ccss_7_rp_a_2",
+      "text": {
+        "en": "Ten pens cost 15 euros. At the same price per pen, what do 4 pens cost in euros?",
+        "de": "Zehn Stifte kosten 15 Euro. Was kosten 4 Stifte in Euro bei demselben Preis pro Stift?",
+        "tr": "On kalem 15 euroya mal oluyor. Kalem başına fiyat aynı olduğuna göre 4 kalem kaç euro tutar?",
+        "es": "Diez bolígrafos cuestan 15 euros. Al mismo precio por bolígrafo, ¿cuánto cuestan 4 bolígrafos en euros?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "price",
+          "text": {
+            "en": "price",
+            "de": "Preis",
+            "tr": "fiyat",
+            "es": "precio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

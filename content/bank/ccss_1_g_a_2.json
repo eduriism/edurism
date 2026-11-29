@@ -1,0 +1,257 @@
+{
+  "concept": "ccss_1_g_a_2",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 2,
+    "accepted_by_check": 7
+  },
+  "questions": [
+    {
+      "id": "ccss_1_g_a_2__g1",
+      "concept": "ccss_1_g_a_2",
+      "text": {
+        "en": "A rectangle is 10 cm long and 4 cm wide. A square with side 4 cm is joined to one short side. What is the total area in square centimetres?",
+        "de": "Ein Rechteck ist 10 cm lang und 4 cm breit. Ein Quadrat mit der Seite 4 cm wird an eine kurze Seite angesetzt. Wie groß ist die gesamte Fläche in Quadratzentimetern?",
+        "tr": "Bir dikdörtgenin uzunluğu 10 cm, genişliği 4 cm'dir. Kenarı 4 cm olan bir kare, kısa kenarlardan birine eklenmiştir. Toplam alan kaç santimetrekaredir?",
+        "es": "Un rectángulo mide 10 cm de largo y 4 cm de ancho. Un cuadrado de lado 4 cm se une a un lado corto. ¿Cuál es el área total en centímetros cuadrados?"
+      },
+      "answer": "56",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "square",
+          "text": {
+            "en": "square",
+            "de": "Quadrat",
+            "tr": "kare",
+            "es": "cuadrado"
+          }
+        },
+        {
+          "id": "area",
+          "text": {
+            "en": "area",
+            "de": "Fläche",
+            "tr": "alan",
+            "es": "área"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_g_a_2__g2",
+      "concept": "ccss_1_g_a_2",
+      "text": {
+        "en": "A rectangle is 6 cm long and 2 cm wide. A square with side 2 cm is joined to one short side. What is the total area in square centimetres?",
+        "de": "Ein Rechteck ist 6 cm lang und 2 cm breit. Ein Quadrat mit der Seite 2 cm wird an eine kurze Seite angesetzt. Wie groß ist die gesamte Fläche in Quadratzentimetern?",
+        "tr": "Bir dikdörtgenin uzunluğu 6 cm, genişliği 2 cm'dir. Kenarı 2 cm olan bir kare, kısa kenarlardan birine eklenmiştir. Toplam alan kaç santimetrekaredir?",
+        "es": "Un rectángulo mide 6 cm de largo y 2 cm de ancho. Un cuadrado de lado 2 cm se une a un lado corto. ¿Cuál es el área total en centímetros cuadrados?"
+      },
+      "answer": "16",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "square",
+          "text": {
+            "en": "square",
+            "de": "Quadrat",
+            "tr": "kare",
+            "es": "cuadrado"
+          }
+        },
+        {
+          "id": "area",
+          "text": {
+            "en": "area",
+            "de": "Fläche",
+            "tr": "alan",
+            "es": "área"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_g_a_2__g3",
+      "concept": "ccss_1_g_a_2",
+      "text": {
+        "en": "A small cube has edges of 4 cm. Two such cubes are joined face to face to make one solid. What is the total volume in cubic centimetres?",
+        "de": "Ein kleiner Würfel hat Kanten von 4 cm. Zwei solche Würfel werden Fläche an Fläche zusammengesetzt, sodass ein Körper entsteht. Wie groß ist das gesamte Volumen in Kubikzentimetern?",
+        "tr": "Küçük bir küpün kenarları 4 cm'dir. Bu tür iki küp yüz yüze birleştirilerek tek bir katı cisim oluşturuluyor. Toplam hacim kaç santimetreküptür?",
+        "es": "Un cubo pequeño tiene aristas de 4 cm. Dos cubos así se unen cara con cara para formar un solo sólido. ¿Cuál es el volumen total en centímetros cúbicos?"
+      },
+      "answer": "128",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "cube",
+          "text": {
+            "en": "cube",
+            "de": "Würfel",
+            "tr": "küp",
+            "es": "cubo"
+          }
+        },
+        {
+          "id": "volume",
+          "text": {
+            "en": "volume",
+            "de": "Volumen",
+            "tr": "hacim",
+            "es": "volumen"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_g_a_2__g4",
+      "concept": "ccss_1_g_a_2",
+      "text": {
+        "en": "A rectangle is 8 cm long and 3 cm wide. A square with side 3 cm is joined to one short side. What is the total area in square centimetres?",
+        "de": "Ein Rechteck ist 8 cm lang und 3 cm breit. Ein Quadrat mit der Seite 3 cm wird an eine kurze Seite angesetzt. Wie groß ist die gesamte Fläche in Quadratzentimetern?",
+        "tr": "Bir dikdörtgenin uzunluğu 8 cm, genişliği 3 cm'dir. Kenarı 3 cm olan bir kare, kısa kenarlardan birine eklenmiştir. Toplam alan kaç santimetrekaredir?",
+        "es": "Un rectángulo mide 8 cm de largo y 3 cm de ancho. Un cuadrado de lado 3 cm se une a un lado corto. ¿Cuál es el área total en centímetros cuadrados?"
+      },
+      "answer": "33",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "square",
+          "text": {
+            "en": "square",
+            "de": "Quadrat",
+            "tr": "kare",
+            "es": "cuadrado"
+          }
+        },
+        {
+          "id": "area",
+          "text": {
+            "en": "area",
+            "de": "Fläche",
+            "tr": "alan",
+            "es": "área"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_g_a_2__g5",
+      "concept": "ccss_1_g_a_2",
+      "text": {
+        "en": "A small cube has edges of 3 cm. Two such cubes are joined face to face to make one solid. What is the total volume in cubic centimetres?",
+        "de": "Ein kleiner Würfel hat Kanten von 3 cm. Zwei solche Würfel werden Fläche an Fläche zusammengesetzt, sodass ein Körper entsteht. Wie groß ist das gesamte Volumen in Kubikzentimetern?",
+        "tr": "Küçük bir küpün kenarları 3 cm'dir. Bu tür iki küp yüz yüze birleştirilerek tek bir katı cisim oluşturuluyor. Toplam hacim kaç santimetreküptür?",
+        "es": "Un cubo pequeño tiene aristas de 3 cm. Dos cubos así se unen cara con cara para formar un solo sólido. ¿Cuál es el volumen total en centímetros cúbicos?"
+      },
+      "answer": "54",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "cube",
+          "text": {
+            "en": "cube",
+            "de": "Würfel",
+            "tr": "küp",
+            "es": "cubo"
+          }
+        },
+        {
+          "id": "volume",
+          "text": {
+            "en": "volume",
+            "de": "Volumen",
+            "tr": "hacim",
+            "es": "volumen"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_g_a_2__g7",
+      "concept": "ccss_1_g_a_2",
+      "text": {
+        "en": "A small cube has edges of 2 cm. Two such cubes are joined face to face to make one solid. What is the total volume in cubic centimetres?",
+        "de": "Ein kleiner Würfel hat Kanten von 2 cm. Zwei solche Würfel werden Fläche an Fläche zusammengesetzt, sodass ein Körper entsteht. Wie groß ist das gesamte Volumen in Kubikzentimetern?",
+        "tr": "Küçük bir küpün kenarları 2 cm'dir. Bu tür iki küp yüz yüze birleştirilerek tek bir katı cisim oluşturuluyor. Toplam hacim kaç santimetreküptür?",
+        "es": "Un cubo pequeño tiene aristas de 2 cm. Dos cubos así se unen cara con cara para formar un solo sólido. ¿Cuál es el volumen total en centímetros cúbicos?"
+      },
+      "answer": "16",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "cube",
+          "text": {
+            "en": "cube",
+            "de": "Würfel",
+            "tr": "küp",
+            "es": "cubo"
+          }
+        },
+        {
+          "id": "volume",
+          "text": {
+            "en": "volume",
+            "de": "Volumen",
+            "tr": "hacim",
+            "es": "volumen"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

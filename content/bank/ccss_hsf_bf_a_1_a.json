@@ -1,0 +1,247 @@
+{
+  "concept": "ccss_hsf_bf_a_1_a",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_hsf_bf_a_1_a__g1",
+      "concept": "ccss_hsf_bf_a_1_a",
+      "text": {
+        "en": "A runner starts at 10 km from home and walks towards home at 2 km per hour. How far in km is the runner from home after 3 hours? Stop when the runner arrives.",
+        "de": "Ein Läufer startet 10 km von zu Hause entfernt und geht mit 2 km pro Stunde in Richtung Zuhause. Wie weit in km ist der Läufer nach 3 Stunden von zu Hause entfernt? Hör auf, wenn der Läufer ankommt.",
+        "tr": "Bir koşucu evinden 10 km uzaklıktan başlar ve saatte 2 km hızla eve doğru yürür. 3 saat sonra koşucu evden kaç km uzaktadır? Koşucu vardığında dur.",
+        "es": "Un corredor comienza a 10 km de su casa y camina hacia casa a 2 km por hora. ¿A qué distancia en km está el corredor de su casa después de 3 horas? Para cuando el corredor llegue."
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "runner",
+          "text": {
+            "en": "runner",
+            "de": "Läufer",
+            "tr": "koşucu",
+            "es": "corredor"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_bf_a_1_a__g2",
+      "concept": "ccss_hsf_bf_a_1_a",
+      "text": {
+        "en": "A plant is 12 cm tall. It grows 3 cm each week. What is its height in centimetres after 5 weeks?",
+        "de": "Eine Pflanze ist 12 cm hoch. Sie wächst jede Woche 3 cm. Wie hoch ist sie in Zentimetern nach 5 Wochen?",
+        "tr": "Bir bitki 12 cm boyundadır. Her hafta 3 cm büyür. 5 hafta sonra boyu santimetre cinsinden ne kadar olur?",
+        "es": "Una planta mide 12 cm de altura. Crece 3 cm cada semana. ¿Cuál es su altura en centímetros después de 5 semanas?"
+      },
+      "answer": "27",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "height",
+          "text": {
+            "en": "height",
+            "de": "hoch",
+            "tr": "boy",
+            "es": "altura"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_bf_a_1_a__g3",
+      "concept": "ccss_hsf_bf_a_1_a",
+      "text": {
+        "en": "A savings box has 10 euros. Each week you add 5 euros. How many euros are in the box after 8 weeks?",
+        "de": "In einer Sparbüchse sind 10 Euro. Jede Woche legst du 5 Euro hinein. Wie viele Euro sind nach 8 Wochen in der Büchse?",
+        "tr": "Bir tasarruf kutusunda 10 euro vardır. Her hafta 5 euro eklersin. 8 hafta sonra kutuda kaç euro olur?",
+        "es": "Una hucha tiene 10 euros. Cada semana añades 5 euros. ¿Cuántos euros hay en la hucha después de 8 semanas?"
+      },
+      "answer": "50",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_bf_a_1_a__g4",
+      "concept": "ccss_hsf_bf_a_1_a",
+      "text": {
+        "en": "A savings box has 25 euros. Each week you add 6 euros. How many euros are in the box after 4 weeks?",
+        "de": "In einer Sparbüchse sind 25 Euro. Jede Woche legst du 6 Euro hinein. Wie viele Euro sind nach 4 Wochen in der Büchse?",
+        "tr": "Bir tasarruf kutusunda 25 euro vardır. Her hafta 6 euro eklersin. 4 hafta sonra kutuda kaç euro olur?",
+        "es": "Una hucha tiene 25 euros. Cada semana añades 6 euros. ¿Cuántos euros hay en la hucha después de 4 semanas?"
+      },
+      "answer": "49",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_bf_a_1_a__g5",
+      "concept": "ccss_hsf_bf_a_1_a",
+      "text": {
+        "en": "A runner starts at 9 km from home and walks towards home at 3 km per hour. How far in km is the runner from home after 2 hours? Stop when the runner arrives.",
+        "de": "Ein Läufer startet 9 km von zu Hause entfernt und geht mit 3 km pro Stunde in Richtung Zuhause. Wie weit in km ist der Läufer nach 2 Stunden von zu Hause entfernt? Hör auf, wenn der Läufer ankommt.",
+        "tr": "Bir koşucu evinden 9 km uzaklıktan başlar ve saatte 3 km hızla eve doğru yürür. 2 saat sonra koşucu evden kaç km uzaktadır? Koşucu vardığında dur.",
+        "es": "Un corredor comienza a 9 km de su casa y camina hacia casa a 3 km por hora. ¿A qué distancia en km está el corredor de su casa después de 2 horas? Para cuando el corredor llegue."
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "runner",
+          "text": {
+            "en": "runner",
+            "de": "Läufer",
+            "tr": "koşucu",
+            "es": "corredor"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_bf_a_1_a__g6",
+      "concept": "ccss_hsf_bf_a_1_a",
+      "text": {
+        "en": "A plant is 8 cm tall. It grows 2 cm each week. What is its height in centimetres after 9 weeks?",
+        "de": "Eine Pflanze ist 8 cm hoch. Sie wächst jede Woche 2 cm. Wie hoch ist sie in Zentimetern nach 9 Wochen?",
+        "tr": "Bir bitki 8 cm boyundadır. Her hafta 2 cm büyür. 9 hafta sonra boyu santimetre cinsinden ne kadar olur?",
+        "es": "Una planta mide 8 cm de altura. Crece 2 cm cada semana. ¿Cuál es su altura en centímetros después de 9 semanas?"
+      },
+      "answer": "26",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "height",
+          "text": {
+            "en": "height",
+            "de": "hoch",
+            "tr": "boy",
+            "es": "altura"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_bf_a_1_a__g7",
+      "concept": "ccss_hsf_bf_a_1_a",
+      "text": {
+        "en": "A tank holds 150 litres of water. It loses 4 litres every minute. How many litres are left after 10 minutes?",
+        "de": "Ein Tank enthält 150 Liter Wasser. Er verliert jede Minute 4 Liter. Wie viele Liter sind nach 10 Minuten noch übrig?",
+        "tr": "Bir tankta 150 litre su vardır. Her dakika 4 litre kaybeder. 10 dakika sonra kaç litre kalır?",
+        "es": "Un depósito contiene 150 litros de agua. Pierde 4 litros cada minuto. ¿Cuántos litros quedan después de 10 minutos?"
+      },
+      "answer": "110",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "litre",
+          "text": {
+            "en": "litres",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_bf_a_1_a__g8",
+      "concept": "ccss_hsf_bf_a_1_a",
+      "text": {
+        "en": "A tank holds 200 litres of water. It loses 5 litres every minute. How many litres are left after 12 minutes?",
+        "de": "Ein Tank enthält 200 Liter Wasser. Er verliert jede Minute 5 Liter. Wie viele Liter sind nach 12 Minuten noch übrig?",
+        "tr": "Bir tankta 200 litre su vardır. Her dakika 5 litre kaybeder. 12 dakika sonra kaç litre kalır?",
+        "es": "Un depósito contiene 200 litros de agua. Pierde 5 litros cada minuto. ¿Cuántos litros quedan después de 12 minutos?"
+      },
+      "answer": "140",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "litre",
+          "text": {
+            "en": "litres",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

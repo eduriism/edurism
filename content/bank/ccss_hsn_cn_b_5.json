@@ -1,0 +1,189 @@
+{
+  "concept": "ccss_hsn_cn_b_5",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 11
+  },
+  "questions": [
+    {
+      "id": "ccss_hsn_cn_b_5__g1",
+      "concept": "ccss_hsn_cn_b_5",
+      "text": {
+        "en": "The complex number $z$ has modulus 3 and argument 50 degrees. What is the modulus of $z^{2}$?",
+        "de": "Die komplexe Zahl $z$ hat den Betrag 3 und das Argument 50 Grad. Wie groß ist der Betrag von $z^{2}$?",
+        "tr": "$z$ karmaşık sayısının modülü 3 ve argümanı 50 derecedir. $z^{2}$ sayısının modülü nedir?",
+        "es": "El número complejo $z$ tiene módulo 3 y argumento 50 grados. ¿Cuál es el módulo de $z^{2}$?"
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "modulus",
+          "text": {
+            "en": "modulus",
+            "de": "Betrag",
+            "tr": "modülü",
+            "es": "módulo"
+          }
+        },
+        {
+          "id": "argument",
+          "text": {
+            "en": "argument",
+            "de": "Argument",
+            "tr": "argümanı",
+            "es": "argumento"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_b_5__g3",
+      "concept": "ccss_hsn_cn_b_5",
+      "text": {
+        "en": "The complex number $z$ has modulus 3 and argument 40 degrees. What is the argument of $z^{2}$ in degrees?",
+        "de": "Die komplexe Zahl $z$ hat den Betrag 3 und das Argument 40 Grad. Wie groß ist das Argument von $z^{2}$ in Grad?",
+        "tr": "$z$ karmaşık sayısının modülü 3 ve argümanı 40 derecedir. $z^{2}$ sayısının argümanı kaç derecedir?",
+        "es": "El número complejo $z$ tiene módulo 3 y argumento 40 grados. ¿Cuál es el argumento de $z^{2}$ en grados?"
+      },
+      "answer": "80",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "argument",
+          "text": {
+            "en": "argument",
+            "de": "Argument",
+            "tr": "argümanı",
+            "es": "argumento"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_b_5__g5",
+      "concept": "ccss_hsn_cn_b_5",
+      "text": {
+        "en": "The complex number $z$ has modulus 5 and argument 80 degrees. What is the modulus of $z^{2}$?",
+        "de": "Die komplexe Zahl $z$ hat den Betrag 5 und das Argument 80 Grad. Wie groß ist der Betrag von $z^{2}$?",
+        "tr": "$z$ karmaşık sayısının modülü 5 ve argümanı 80 derecedir. $z^{2}$ sayısının modülü nedir?",
+        "es": "El número complejo $z$ tiene módulo 5 y argumento 80 grados. ¿Cuál es el módulo de $z^{2}$?"
+      },
+      "answer": "25",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "modulus",
+          "text": {
+            "en": "modulus",
+            "de": "Betrag",
+            "tr": "modülü",
+            "es": "módulo"
+          }
+        },
+        {
+          "id": "argument",
+          "text": {
+            "en": "argument",
+            "de": "Argument",
+            "tr": "argümanı",
+            "es": "argumento"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_b_5__g6",
+      "concept": "ccss_hsn_cn_b_5",
+      "text": {
+        "en": "The complex number $z$ has modulus 2 and argument 30 degrees. What is the argument of $z^{2}$ in degrees?",
+        "de": "Die komplexe Zahl $z$ hat den Betrag 2 und das Argument 30 Grad. Wie groß ist das Argument von $z^{2}$ in Grad?",
+        "tr": "$z$ karmaşık sayısının modülü 2 ve argümanı 30 derecedir. $z^{2}$ sayısının argümanı kaç derecedir?",
+        "es": "El número complejo $z$ tiene módulo 2 y argumento 30 grados. ¿Cuál es el argumento de $z^{2}$ en grados?"
+      },
+      "answer": "60",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "argument",
+          "text": {
+            "en": "argument",
+            "de": "Argument",
+            "tr": "argümanı",
+            "es": "argumento"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_b_5__g8",
+      "concept": "ccss_hsn_cn_b_5",
+      "text": {
+        "en": "Let $z = -5 + 2i$. The point for $\\overline{z}$ is the reflection of the point for $z$ in a line. What is the imaginary part of $\\overline{z}$?",
+        "de": "Sei $z = -5 + 2i$. Der Punkt für $\\overline{z}$ ist die Spiegelung des Punktes für $z$ an einer Geraden. Wie groß ist der Imaginärteil von $\\overline{z}$?",
+        "tr": "$z = -5 + 2i$ olsun. $\\overline{z}$ noktası, $z$ noktasının bir doğruya göre simetriğidir. $\\overline{z}$ sayısının sanal kısmı nedir?",
+        "es": "Sea $z = -5 + 2i$. El punto de $\\overline{z}$ es el reflejo del punto de $z$ en una recta. ¿Cuál es la parte imaginaria de $\\overline{z}$?"
+      },
+      "answer": "-2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "reflection",
+          "text": {
+            "en": "reflection",
+            "de": "Spiegelung",
+            "tr": "simetriğidir",
+            "es": "reflejo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

@@ -14,6 +14,7 @@ const Repair = lazy(() => import('./pages/Repair'));
 const Words = lazy(() => import('./pages/Words'));
 const Retry = lazy(() => import('./pages/Retry'));
 const Teacher = lazy(() => import('./pages/Teacher'));
+const Credits = lazy(() => import('./pages/Credits'));
 
 function Loading() {
   const t = useT();
@@ -41,6 +42,7 @@ export function AppRoutes() {
         <Route path="/words" element={<Words />} />
         <Route path="/retry" element={<Retry />} />
         <Route path="/teacher" element={<Teacher />} />
+        <Route path="/credits" element={<Credits />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
     </Suspense>

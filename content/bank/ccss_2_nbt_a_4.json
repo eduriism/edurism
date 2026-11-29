@@ -1,0 +1,303 @@
+{
+  "concept": "ccss_2_nbt_a_4",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 11
+  },
+  "questions": [
+    {
+      "id": "ccss_2_nbt_a_4__g1",
+      "concept": "ccss_2_nbt_a_4",
+      "text": {
+        "en": "A number has 4 hundreds, 2 tens and 9 ones. Another number has 4 hundreds, 6 tens and 1 ones. Which number is larger? Give its value.",
+        "de": "Eine Zahl hat 4 Hunderter, 2 Zehner und 9 Einer. Eine andere Zahl hat 4 Hunderter, 6 Zehner und 1 Einer. Welche Zahl ist größer? Gib ihren Wert an.",
+        "tr": "Bir sayıda 4 yüzlük, 2 onluk ve 9 birlik var. Başka bir sayıda 4 yüzlük, 6 onluk ve 1 birlik var. Hangi sayı daha büyük? Değerini yazın.",
+        "es": "Un número tiene 4 centenas, 2 decenas y 9 unidades. Otro número tiene 4 centenas, 6 decenas y 1 unidades. ¿Cuál número es mayor? Da su valor."
+      },
+      "answer": "461",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "hundreds",
+          "text": {
+            "en": "hundreds",
+            "de": "Hunderter",
+            "tr": "yüzlük",
+            "es": "centenas"
+          }
+        },
+        {
+          "id": "tens",
+          "text": {
+            "en": "tens",
+            "de": "Zehner",
+            "tr": "onluk",
+            "es": "decenas"
+          }
+        },
+        {
+          "id": "ones",
+          "text": {
+            "en": "ones",
+            "de": "Einer",
+            "tr": "birlik",
+            "es": "unidades"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_nbt_a_4__g2",
+      "concept": "ccss_2_nbt_a_4",
+      "text": {
+        "en": "A shop has 527 apples in one box and 572 apples in another box. Which box has more apples? Answer with the number of apples in that box.",
+        "de": "Ein Laden hat 527 Äpfel in einer Kiste und 572 Äpfel in einer anderen Kiste. Welche Kiste hat mehr Äpfel? Antworte mit der Anzahl der Äpfel in dieser Kiste.",
+        "tr": "Bir mağazanın bir kutusunda 527 elma, başka bir kutusunda 572 elma var. Hangi kutuda daha fazla elma var? Cevap olarak o kutudaki elma sayısını yazın.",
+        "es": "Una tienda tiene 527 manzanas en una caja y 572 manzanas en otra caja. ¿Qué caja tiene más manzanas? Responde con el número de manzanas de esa caja."
+      },
+      "answer": "572",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "box",
+          "text": {
+            "en": "box",
+            "de": "Kiste",
+            "tr": "kutu",
+            "es": "caja"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_nbt_a_4__g3",
+      "concept": "ccss_2_nbt_a_4",
+      "text": {
+        "en": "Two bags hold 642 and 619 marbles. How many more marbles does the bigger bag hold than the smaller bag?",
+        "de": "Zwei Beutel enthalten 642 und 619 Murmeln. Wie viele Murmeln mehr enthält der größere Beutel als der kleinere Beutel?",
+        "tr": "İki torbada sırasıyla 642 ve 619 bilye var. Büyük torba, küçük torbadan kaç bilye daha fazla tutuyor?",
+        "es": "Dos bolsas contienen 642 y 619 canicas. ¿Cuántas canicas más tiene la bolsa más grande que la bolsa más pequeña?"
+      },
+      "answer": "23",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "marbles",
+          "text": {
+            "en": "marbles",
+            "de": "Murmeln",
+            "tr": "bilye",
+            "es": "canicas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_nbt_a_4__g4",
+      "concept": "ccss_2_nbt_a_4",
+      "text": {
+        "en": "Which number is smaller: 730 or 703? Give the smaller number.",
+        "de": "Welche Zahl ist kleiner: 730 oder 703? Gib die kleinere Zahl an.",
+        "tr": "Hangisi daha küçük: 730 mu yoksa 703 mü? Daha küçük sayıyı yazın.",
+        "es": "¿Cuál número es menor: 730 o 703? Da el número menor."
+      },
+      "answer": "703",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "smaller",
+          "text": {
+            "en": "smaller",
+            "de": "kleinere",
+            "tr": "daha küçük",
+            "es": "menor"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_nbt_a_4__g5",
+      "concept": "ccss_2_nbt_a_4",
+      "text": {
+        "en": "Two bags hold 870 and 807 marbles. How many more marbles does the bigger bag hold than the smaller bag?",
+        "de": "Zwei Beutel enthalten 870 und 807 Murmeln. Wie viele Murmeln mehr enthält der größere Beutel als der kleinere Beutel?",
+        "tr": "İki torbada sırasıyla 870 ve 807 bilye var. Büyük torba, küçük torbadan kaç bilye daha fazla tutuyor?",
+        "es": "Dos bolsas contienen 870 y 807 canicas. ¿Cuántas canicas más tiene la bolsa más grande que la bolsa más pequeña?"
+      },
+      "answer": "63",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "marbles",
+          "text": {
+            "en": "marbles",
+            "de": "Murmeln",
+            "tr": "bilye",
+            "es": "canicas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_nbt_a_4__g6",
+      "concept": "ccss_2_nbt_a_4",
+      "text": {
+        "en": "Which number is smaller: 418 or 481? Give the smaller number.",
+        "de": "Welche Zahl ist kleiner: 418 oder 481? Gib die kleinere Zahl an.",
+        "tr": "418 ile 481 sayılarından hangisi daha küçük? Daha küçük sayıyı yazın.",
+        "es": "¿Cuál número es menor: 418 o 481? Da el número menor."
+      },
+      "answer": "418",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "smaller",
+          "text": {
+            "en": "smaller",
+            "de": "kleinere",
+            "tr": "küçük",
+            "es": "menor"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_nbt_a_4__g7",
+      "concept": "ccss_2_nbt_a_4",
+      "text": {
+        "en": "A number has 3 hundreds, 5 tens and 5 ones. Another number has 3 hundreds, 5 tens and 2 ones. Which number is larger? Give its value.",
+        "de": "Eine Zahl hat 3 Hunderter, 5 Zehner und 5 Einer. Eine andere Zahl hat 3 Hunderter, 5 Zehner und 2 Einer. Welche Zahl ist größer? Gib ihren Wert an.",
+        "tr": "Bir sayıda 3 yüzlük, 5 onluk ve 5 birlik var. Başka bir sayıda 3 yüzlük, 5 onluk ve 2 birlik var. Hangi sayı daha büyük? Değerini yazın.",
+        "es": "Un número tiene 3 centenas, 5 decenas y 5 unidades. Otro número tiene 3 centenas, 5 decenas y 2 unidades. ¿Cuál número es mayor? Da su valor."
+      },
+      "answer": "355",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "hundreds",
+          "text": {
+            "en": "hundreds",
+            "de": "Hunderter",
+            "tr": "yüzlük",
+            "es": "centenas"
+          }
+        },
+        {
+          "id": "tens",
+          "text": {
+            "en": "tens",
+            "de": "Zehner",
+            "tr": "onluk",
+            "es": "decenas"
+          }
+        },
+        {
+          "id": "ones",
+          "text": {
+            "en": "ones",
+            "de": "Einer",
+            "tr": "birlik",
+            "es": "unidades"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_nbt_a_4__g8",
+      "concept": "ccss_2_nbt_a_4",
+      "text": {
+        "en": "A shop has 305 apples in one box and 350 apples in another box. Which box has more apples? Answer with the number of apples in that box.",
+        "de": "Ein Laden hat 305 Äpfel in einer Kiste und 350 Äpfel in einer anderen Kiste. Welche Kiste hat mehr Äpfel? Antworte mit der Anzahl der Äpfel in dieser Kiste.",
+        "tr": "Bir mağazanın bir kutusunda 305 elma, başka bir kutusunda 350 elma var. Hangi kutuda daha fazla elma var? Cevap olarak o kutudaki elma sayısını yazın.",
+        "es": "Una tienda tiene 305 manzanas en una caja y 350 manzanas en otra caja. ¿Qué caja tiene más manzanas? Responde con el número de manzanas de esa caja."
+      },
+      "answer": "350",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "box",
+          "text": {
+            "en": "box",
+            "de": "Kiste",
+            "tr": "kutu",
+            "es": "caja"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

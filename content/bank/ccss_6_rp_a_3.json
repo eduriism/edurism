@@ -1,0 +1,335 @@
+{
+  "concept": "ccss_6_rp_a_3",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_6_rp_a_3_1",
+      "concept": "ccss_6_rp_a_3",
+      "answer": "11",
+      "answer_type": "integer",
+      "text": {
+        "de": "Diego kann 140 Wörter in 4 Minuten tippen. Wie lange braucht er bei diesem Tempo, um 385 Wörter zu tippen?",
+        "en": "Diego can type 140 words in 4 minutes. At this rate, how long will it take him to type 385 words?",
+        "tr": "Diego 4 dakikada 140 kelimeyi yazabiliyor. Bu hızla 385 kelimeyi yazmak ona ne kadar sürer?",
+        "es": "Diego puede escribir 140 palabras en 4 minutos. A este ritmo, ¿cuánto tiempo tardará en escribir 385 palabras?"
+      },
+      "key_terms": [
+        {
+          "id": "rate",
+          "text": {
+            "de": "Tempo",
+            "en": "rate",
+            "tr": "hız",
+            "es": "ritmo"
+          }
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "im_6_8",
+      "source_ref": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 6, Unit 2, Lesson 14, Practice Problem 4, part 1",
+        "url": "https://im.kendallhunt.com/MS/students/1/2/14/practice.html"
+      },
+      "origin": "imported",
+      "review": "human"
+    },
+    {
+      "id": "ccss_6_rp_a_3_2",
+      "concept": "ccss_6_rp_a_3",
+      "answer": "52",
+      "answer_type": "integer",
+      "text": {
+        "de": "Andre hat \\$13 für 3 Bücher bezahlt. Diego kaufte 12 Bücher zum gleichen Preis pro Buch. Wie viel hat Diego für die 12 Bücher bezahlt?",
+        "en": "Andre paid \\$13 for 3 books. Diego bought 12 books priced at the same rate. How much did Diego pay for the 12 books?",
+        "tr": "Andre 3 kitap için \\$13 ödedi. Diego, aynı birim fiyattan 12 kitap aldı. Diego 12 kitap için ne kadar ödedi?",
+        "es": "Andrés pagó \\$13 por 3 libros. Diego compró 12 libros al mismo precio por libro. ¿Cuánto pagó Diego por los 12 libros?"
+      },
+      "key_terms": [],
+      "translation_status": {
+        "de": "machine",
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "im_6_8",
+      "source_ref": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 6, Unit 2, Lesson 16, Practice Problem 4 (From Unit 2, Lesson 10)",
+        "url": "https://im.kendallhunt.com/MS/students/1/2/16/practice.html"
+      },
+      "origin": "imported",
+      "review": "human"
+    },
+    {
+      "id": "ccss_6_rp_a_3_3",
+      "concept": "ccss_6_rp_a_3",
+      "answer": "1200",
+      "answer_type": "integer",
+      "text": {
+        "de": "Ein Kopierer kann alle 4 Minuten 480 Kopien drucken. Wie viele Kopien kann er in 10 Minuten drucken?",
+        "en": "A copy machine can print 480 copies every 4 minutes. How many copies can it print in 10 minutes?",
+        "tr": "Bir fotokopi makinesi her 4 dakikada 480 kopya yazdırabiliyor. 10 dakikada kaç kopya yazdırabilir?",
+        "es": "Una fotocopiadora puede imprimir 480 copias cada 4 minutos. ¿Cuántas copias puede imprimir en 10 minutos?"
+      },
+      "key_terms": [],
+      "translation_status": {
+        "de": "machine",
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "im_6_8",
+      "source_ref": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 6, Unit 3, Lesson 9, Practice Problem 2, part 1",
+        "url": "https://im.kendallhunt.com/MS/students/1/3/9/practice.html"
+      },
+      "origin": "imported",
+      "review": "human"
+    },
+    {
+      "id": "ccss_6_rp_a_3__g1",
+      "concept": "ccss_6_rp_a_3",
+      "text": {
+        "en": "A shop sells 5 pens for 8 euros. At this rate, how many euros do 15 pens cost?",
+        "de": "Ein Laden verkauft 5 Stifte für 8 Euro. Wie viel Euro kosten 15 Stifte bei diesem Preis?",
+        "tr": "Bir dükkan 5 kalemi 8 euroya satıyor. Bu orana göre 15 kalem kaç euroya mal olur?",
+        "es": "Una tienda vende 5 bolígrafos por 8 euros. A este precio, ¿cuántos euros cuestan 15 bolígrafos?"
+      },
+      "answer": "24",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_rp_a_3__g2",
+      "concept": "ccss_6_rp_a_3",
+      "text": {
+        "en": "Paint is mixed from blue and white in the ratio 2 : 3. If 8 litres of blue paint are used, how many litres of white paint are needed?",
+        "de": "Farbe wird aus Blau und Weiß im Verhältnis 2 : 3 gemischt. Wenn 8 Liter blaue Farbe verwendet werden, wie viele Liter weiße Farbe werden benötigt?",
+        "tr": "Boya, mavi ve beyaz boyanın 2 : 3 oranında karıştırılmasıyla yapılıyor. 8 litre mavi boya kullanılırsa, kaç litre beyaz boya gerekir?",
+        "es": "La pintura se mezcla con azul y blanco en la razón 2 : 3. Si se usan 8 litros de pintura azul, ¿cuántos litros de pintura blanca se necesitan?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "litres",
+          "text": {
+            "en": "litres",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_rp_a_3__g3",
+      "concept": "ccss_6_rp_a_3",
+      "text": {
+        "en": "A car travels 150 kilometres in 3 hours at a steady speed. How many kilometres does it travel in 1 hour?",
+        "de": "Ein Auto fährt 150 Kilometer in 3 Stunden mit gleichbleibender Geschwindigkeit. Wie viele Kilometer fährt es in 1 Stunde?",
+        "tr": "Bir araba sabit bir hızla 3 saatte 150 kilometre yol alıyor. 1 saatte kaç kilometre yol alır?",
+        "es": "Un coche recorre 150 kilómetros en 3 horas a una velocidad constante. ¿Cuántos kilómetros recorre en 1 hora?"
+      },
+      "answer": "50",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "steady_speed",
+          "text": {
+            "en": "steady speed",
+            "de": "gleichbleibender Geschwindigkeit",
+            "tr": "sabit hız",
+            "es": "velocidad constante"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_rp_a_3__g4",
+      "concept": "ccss_6_rp_a_3",
+      "text": {
+        "en": "A recipe uses flour and sugar in the ratio 3 : 2. If there are 6 grams of flour, how many grams of sugar are needed for the same recipe?",
+        "de": "Ein Rezept verwendet Mehl und Zucker im Verhältnis 3 : 2. Wenn es 6 Gramm Mehl gibt, wie viele Gramm Zucker werden für dasselbe Rezept benötigt?",
+        "tr": "Bir tarifte un ve şeker 3 : 2 oranında kullanılıyor. 6 gram un varsa, aynı tarif için kaç gram şeker gerekir?",
+        "es": "Una receta usa harina y azúcar en la razón 3 : 2. Si hay 6 gramos de harina, ¿cuántos gramos de azúcar se necesitan para la misma receta?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "ratio",
+          "text": {
+            "en": "ratio",
+            "de": "Verhältnis",
+            "tr": "oran",
+            "es": "razón"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_rp_a_3__g5",
+      "concept": "ccss_6_rp_a_3",
+      "text": {
+        "en": "In a class, the ratio of boys to girls is 4 : 5. If there are 15 girls, how many students are in the class altogether?",
+        "de": "In einer Klasse ist das Verhältnis von Jungen zu Mädchen 4 : 5. Wenn es 15 Mädchen gibt, wie viele Schüler sind insgesamt in der Klasse?",
+        "tr": "Bir sınıfta erkek sayısının kız sayısına oranı 4 : 5'tir. 15 kız varsa, sınıfta toplam kaç öğrenci vardır?",
+        "es": "En una clase, la razón de chicos a chicas es 4 : 5. Si hay 15 chicas, ¿cuántos estudiantes hay en la clase en total?"
+      },
+      "answer": "27",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "altogether",
+          "text": {
+            "en": "altogether",
+            "de": "insgesamt",
+            "tr": "toplam",
+            "es": "en total"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_rp_a_3__g6",
+      "concept": "ccss_6_rp_a_3",
+      "text": {
+        "en": "A car travels 240 kilometres in 4 hours at a steady speed. How many kilometres does it travel in 1 hour?",
+        "de": "Ein Auto fährt 240 Kilometer in 4 Stunden mit gleichbleibender Geschwindigkeit. Wie viele Kilometer fährt es in 1 Stunde?",
+        "tr": "Bir araba sabit bir hızla 4 saatte 240 kilometre yol alıyor. 1 saatte kaç kilometre yol alır?",
+        "es": "Un coche recorre 240 kilómetros en 4 horas a una velocidad constante. ¿Cuántos kilómetros recorre en 1 hora?"
+      },
+      "answer": "60",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "steady_speed",
+          "text": {
+            "en": "steady speed",
+            "de": "gleichbleibender Geschwindigkeit",
+            "tr": "sabit hız",
+            "es": "velocidad constante"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_rp_a_3__g7",
+      "concept": "ccss_6_rp_a_3",
+      "text": {
+        "en": "A shop sells 4 pens for 6 euros. At this rate, how many euros do 10 pens cost?",
+        "de": "Ein Laden verkauft 4 Stifte für 6 Euro. Wie viel Euro kosten 10 Stifte bei diesem Preis?",
+        "tr": "Bir dükkan 4 kalemi 6 euroya satıyor. Bu orana göre 10 kalem kaç euroya mal olur?",
+        "es": "Una tienda vende 4 bolígrafos por 6 euros. A este precio, ¿cuántos euros cuestan 10 bolígrafos?"
+      },
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_rp_a_3__g8",
+      "concept": "ccss_6_rp_a_3",
+      "text": {
+        "en": "A recipe uses flour and sugar in the ratio 3 : 2. If there are 9 grams of flour, how many grams of sugar are needed for the same recipe?",
+        "de": "Ein Rezept verwendet Mehl und Zucker im Verhältnis 3 : 2. Wenn es 9 Gramm Mehl gibt, wie viele Gramm Zucker werden für dasselbe Rezept benötigt?",
+        "tr": "Bir tarifte un ve şeker 3 : 2 oranında kullanılıyor. 9 gram un varsa, aynı tarif için kaç gram şeker gerekir?",
+        "es": "Una receta usa harina y azúcar en la razón 3 : 2. Si hay 9 gramos de harina, ¿cuántos gramos de azúcar se necesitan para la misma receta?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "ratio",
+          "text": {
+            "en": "ratio",
+            "de": "Verhältnis",
+            "tr": "oran",
+            "es": "razón"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "concept": "uni_discrete_math__truth_tables",
+  "assessable": true,
+  "stats": {
+    "candidates": 7,
+    "rejected_by_code": 2,
+    "accepted_by_check": 5
+  },
+  "questions": [
+    {
+      "id": "uni_discrete_math__truth_tables__g1",
+      "concept": "uni_discrete_math__truth_tables",
+      "text": {
+        "en": "A statement has 4 propositional variables. How many rows does its truth table have?",
+        "de": "Eine Aussage hat 4 Aussagenvariablen. Wie viele Zeilen hat ihre Wahrheitstafel?",
+        "tr": "Bir önermenin 4 önermesel değişkeni var. Doğruluk tablosunun kaç satırı vardır?",
+        "es": "Un enunciado tiene 4 variables proposicionales. ¿Cuántas filas tiene su tabla de verdad?"
+      },
+      "answer": "16",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "variables",
+          "text": {
+            "en": "variables",
+            "de": "Variablen",
+            "tr": "değişkeni",
+            "es": "variables"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_discrete_math__truth_tables__g2",
+      "concept": "uni_discrete_math__truth_tables",
+      "text": {
+        "en": "A statement has 3 propositional variables. How many rows does its truth table have?",
+        "de": "Eine Aussage hat 3 Aussagenvariablen. Wie viele Zeilen hat ihre Wahrheitstafel?",
+        "tr": "Bir önermenin 3 önermesel değişkeni var. Doğruluk tablosunun kaç satırı vardır?",
+        "es": "Un enunciado tiene 3 variables proposicionales. ¿Cuántas filas tiene su tabla de verdad?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "variables",
+          "text": {
+            "en": "variables",
+            "de": "Variablen",
+            "tr": "değişkeni",
+            "es": "variables"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_discrete_math__truth_tables__g3",
+      "concept": "uni_discrete_math__truth_tables",
+      "text": {
+        "en": "A statement has 2 propositional variables. How many rows does its truth table have?",
+        "de": "Eine Aussage hat 2 Aussagenvariablen. Wie viele Zeilen hat ihre Wahrheitstafel?",
+        "tr": "Bir önermenin 2 önermesel değişkeni var. Doğruluk tablosunun kaç satırı vardır?",
+        "es": "Un enunciado tiene 2 variables proposicionales. ¿Cuántas filas tiene su tabla de verdad?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "variables",
+          "text": {
+            "en": "variables",
+            "de": "Variablen",
+            "tr": "değişkeni",
+            "es": "variables"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_discrete_math__truth_tables__g4",
+      "concept": "uni_discrete_math__truth_tables",
+      "text": {
+        "en": "Let $p$ and $q$ be propositions. How many rows of the truth table for $(p \\wedge q) \\wedge \\neg p$ give the value true?",
+        "de": "Seien $p$ und $q$ Aussagen. Wie viele Zeilen der Wahrheitstafel für $(p \\wedge q) \\wedge \\neg p$ ergeben den Wert wahr?",
+        "tr": "$p$ ve $q$ önermeler olsun. $(p \\wedge q) \\wedge \\neg p$ önermesinin doğruluk tablosunun kaç satırında değer doğru çıkar?",
+        "es": "Sean $p$ y $q$ proposiciones. ¿Cuántas filas de la tabla de verdad de $(p \\wedge q) \\wedge \\neg p$ dan el valor verdadero?"
+      },
+      "answer": "0",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "truth_table",
+          "text": {
+            "en": "truth table",
+            "de": "Wahrheitstafel",
+            "tr": "doğruluk tablosunun",
+            "es": "tabla de verdad"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_discrete_math__truth_tables__g5",
+      "concept": "uni_discrete_math__truth_tables",
+      "text": {
+        "en": "How many rows of the truth table for $p \\vee \\neg p$ give the value true? Write your answer as a whole number.",
+        "de": "Wie viele Zeilen der Wahrheitstafel für $p \\vee \\neg p$ ergeben den Wert wahr? Schreibe deine Antwort als ganze Zahl.",
+        "tr": "$p \\vee \\neg p$ önermesinin doğruluk tablosunun kaç satırında değer doğru çıkar? Cevabınızı tam sayı olarak yazın.",
+        "es": "¿Cuántas filas de la tabla de verdad de $p \\vee \\neg p$ dan el valor verdadero? Escriba su respuesta como un número entero."
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "truth_table",
+          "text": {
+            "en": "truth table",
+            "de": "Wahrheitstafel",
+            "tr": "doğruluk tablosunun",
+            "es": "tabla de verdad"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

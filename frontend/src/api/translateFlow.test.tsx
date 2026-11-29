@@ -71,9 +71,21 @@ function gates() {
 
 const RECT_IDS = ['entry_rectangle', 'area_rect_1', 'area_rect_word_1', 'area_rect_word_2'];
 
-vi.mock('../content/ContentProvider', () => ({
-  useContent: () => ({ status: 'ready', index }),
-}));
+vi.mock('../content/ContentProvider', async (importOriginal) => {
+  const actual = await importOriginal<typeof import('../content/ContentProvider')>();
+  const useContent = () => ({ status: 'ready', index });
+  return {
+    ...actual,
+    useContent,
+    // A static (v2) pack: no graph, no session packs.
+    useContentApi: () => ({
+      graph: { status: 'none' },
+      pack: useContent(),
+      key: null,
+      openSession: () => Promise.resolve(null),
+    }),
+  };
+});
 
 beforeEach(() => {
   window.sessionStorage.clear();

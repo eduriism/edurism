@@ -1,0 +1,40 @@
+{
+  "concept": "uni_probability_statistics__bayes_theorem",
+  "assessable": true,
+  "stats": {
+    "candidates": 18,
+    "rejected_by_code": 10,
+    "accepted_by_check": 1
+  },
+  "questions": [
+    {
+      "id": "uni_probability_statistics__bayes_theorem__g1",
+      "concept": "uni_probability_statistics__bayes_theorem",
+      "text": {
+        "en": "A machine part is made by factory A with probability 1/2 and by factory B with probability 1/2. Factory A makes defective parts with probability 1/10, and factory B with probability 3/10. Given that a part is defective, find the probability it was made by factory A.",
+        "tr": "Bir makine parçası, 1/2 olasılıkla A fabrikası tarafından, 1/2 olasılıkla B fabrikası tarafından üretiliyor. A fabrikası kusurlu parçaları 1/10 olasılıkla, B fabrikası ise 3/10 olasılıkla üretiyor. Bir parçanın kusurlu olduğu bilindiğine göre, bu parçanın A fabrikası tarafından üretilmiş olma olasılığını bulun.",
+        "es": "Una pieza de una máquina es fabricada por la fábrica A con probabilidad 1/2 y por la fábrica B con probabilidad 1/2. La fábrica A fabrica piezas defectuosas con probabilidad 1/10, y la fábrica B con probabilidad 3/10. Sabiendo que una pieza es defectuosa, halla la probabilidad de que haya sido fabricada por la fábrica A."
+      },
+      "answer": "0.25",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "defective",
+          "text": {
+            "en": "defective",
+            "tr": "kusurlu",
+            "es": "defectuosa"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

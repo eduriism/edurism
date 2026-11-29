@@ -1,0 +1,294 @@
+{
+  "concept": "ccss_8_sp_a_3",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_8_sp_a_3__g1",
+      "concept": "ccss_8_sp_a_3",
+      "text": {
+        "en": "A candle burns down over time. Its length in cm is modelled by $L = 20 - 2t$, where $t$ is hours. How many cm does the candle lose each hour?",
+        "de": "Eine Kerze brennt mit der Zeit ab. Ihre Länge in cm wird durch $L = 20 - 2t$ modelliert, wobei $t$ Stunden sind. Wie viele cm verliert die Kerze jede Stunde?",
+        "tr": "Bir mum zamanla erir. Uzunluğu cm cinsinden $L = 20 - 2t$ ile modellenir, burada $t$ saattir. Mum her saat kaç cm yanar?",
+        "es": "Una vela se consume con el tiempo. Su longitud en cm se modela con $L = 20 - 2t$, donde $t$ es horas. ¿Cuántos cm pierde la vela cada hora?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "burn",
+          "text": {
+            "en": "burns",
+            "de": "brennt",
+            "tr": "yanar",
+            "es": "consume"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_sp_a_3__g2",
+      "concept": "ccss_8_sp_a_3",
+      "text": {
+        "en": "A plant grows by a fixed amount each day. The model is $h = 2t + 5$, where $h$ is height in cm and $t$ is days. What is the height in cm at the start, when $t = 0$?",
+        "de": "Eine Pflanze wächst jeden Tag um einen festen Betrag. Das Modell lautet $h = 2t + 5$, wobei $h$ die Höhe in cm und $t$ die Tage sind. Wie groß ist die Höhe in cm am Anfang, also bei $t = 0$?",
+        "tr": "Bir bitki her gün sabit bir miktar büyür. Model $h = 2t + 5$ şeklindedir, burada $h$ cm cinsinden boydur ve $t$ gündür. $t = 0$ iken, başlangıçtaki boy kaç cm'dir?",
+        "es": "Una planta crece una cantidad fija cada día. El modelo es $h = 2t + 5$, donde $h$ es la altura en cm y $t$ son días. ¿Cuál es la altura en cm al principio, cuando $t = 0$?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "height",
+          "text": {
+            "en": "height",
+            "de": "Höhe",
+            "tr": "boy",
+            "es": "altura"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_sp_a_3__g3",
+      "concept": "ccss_8_sp_a_3",
+      "text": {
+        "en": "A swimming pool starts with 100 litres of water. It gains 5 litres each minute. The model is $V = 5m + 100$, where $m$ is minutes. What does the model predict for $V$ when $m = 10$?",
+        "de": "Ein Schwimmbecken enthält am Anfang 100 Liter Wasser. Jede Minute kommen 5 Liter hinzu. Das Modell lautet $V = 5m + 100$, wobei $m$ Minuten sind. Was sagt das Modell für $V$ bei $m = 10$ voraus?",
+        "tr": "Bir yüzme havuzunda başlangıçta 100 litre su vardır. Her dakika 5 litre su eklenir. Model $V = 5m + 100$ şeklindedir, burada $m$ dakikadır. $m = 10$ iken model $V$ için ne tahmin eder?",
+        "es": "Una piscina comienza con 100 litros de agua. Gana 5 litros cada minuto. El modelo es $V = 5m + 100$, donde $m$ es minutos. ¿Qué predice el modelo para $V$ cuando $m = 10$?"
+      },
+      "answer": "150",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "minutes",
+          "text": {
+            "en": "minutes",
+            "de": "Minuten",
+            "tr": "dakika",
+            "es": "minutos"
+          }
+        },
+        {
+          "id": "predict",
+          "text": {
+            "en": "predict",
+            "de": "voraus",
+            "tr": "tahmin eder",
+            "es": "predice"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_sp_a_3__g4",
+      "concept": "ccss_8_sp_a_3",
+      "text": {
+        "en": "The cost of a taxi ride in euros is modelled by $C = 2k + 3$, where $k$ is the number of kilometres. By how many euros does the cost increase for each extra kilometre?",
+        "de": "Die Kosten einer Taxifahrt in Euro werden durch $C = 2k + 3$ modelliert, wobei $k$ die Anzahl der Kilometer ist. Um wie viele Euro steigen die Kosten für jeden zusätzlichen Kilometer?",
+        "tr": "Bir taksi yolculuğunun ücreti euro cinsinden $C = 2k + 3$ ile modellenir, burada $k$ kilometre sayısıdır. Her ek kilometrede ücret kaç euro artar?",
+        "es": "El costo de un viaje en taxi en euros se modela con $C = 2k + 3$, donde $k$ es el número de kilómetros. ¿En cuántos euros aumenta el costo por cada kilómetro adicional?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "increase",
+          "text": {
+            "en": "increase",
+            "de": "steigen",
+            "tr": "artar",
+            "es": "aumenta"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_sp_a_3__g5",
+      "concept": "ccss_8_sp_a_3",
+      "text": {
+        "en": "A plant grows by a fixed amount each day. The model is $h = 3t + 10$, where $h$ is height in cm and $t$ is days. What is the height in cm at the start, when $t = 0$?",
+        "de": "Eine Pflanze wächst jeden Tag um einen festen Betrag. Das Modell lautet $h = 3t + 10$, wobei $h$ die Höhe in cm und $t$ die Tage sind. Wie groß ist die Höhe in cm am Anfang, also bei $t = 0$?",
+        "tr": "Bir bitki her gün sabit bir miktar büyür. Model $h = 3t + 10$ şeklindedir, burada $h$ cm cinsinden boydur ve $t$ gündür. $t = 0$ iken, başlangıçtaki boy kaç cm'dir?",
+        "es": "Una planta crece una cantidad fija cada día. El modelo es $h = 3t + 10$, donde $h$ es la altura en cm y $t$ son días. ¿Cuál es la altura en cm al principio, cuando $t = 0$?"
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "height",
+          "text": {
+            "en": "height",
+            "de": "Höhe",
+            "tr": "boy",
+            "es": "altura"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_sp_a_3__g6",
+      "concept": "ccss_8_sp_a_3",
+      "text": {
+        "en": "The cost of a taxi ride in euros is modelled by $C = 1.5k + 4$, where $k$ is the number of kilometres. By how many euros does the cost increase for each extra kilometre?",
+        "de": "Die Kosten einer Taxifahrt in Euro werden durch $C = 1.5k + 4$ modelliert, wobei $k$ die Anzahl der Kilometer ist. Um wie viele Euro steigen die Kosten für jeden zusätzlichen Kilometer?",
+        "tr": "Bir taksi yolculuğunun ücreti euro cinsinden $C = 1.5k + 4$ ile modellenir, burada $k$ kilometre sayısıdır. Her ek kilometrede ücret kaç euro artar?",
+        "es": "El costo de un viaje en taxi en euros se modela con $C = 1.5k + 4$, donde $k$ es el número de kilómetros. ¿En cuántos euros aumenta el costo por cada kilómetro adicional?"
+      },
+      "answer": "1.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "increase",
+          "text": {
+            "en": "increase",
+            "de": "steigen",
+            "tr": "artar",
+            "es": "aumenta"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_sp_a_3__g7",
+      "concept": "ccss_8_sp_a_3",
+      "text": {
+        "en": "A car company models the fuel used, $F = 0.07d + 2$, where $F$ is litres and $d$ is kilometres driven. How many litres does the model predict for $d = 0$?",
+        "de": "Ein Autohersteller modelliert den Kraftstoffverbrauch, $F = 0.07d + 2$, wobei $F$ Liter und $d$ die gefahrenen Kilometer sind. Wie viele Liter sagt das Modell für $d = 0$ voraus?",
+        "tr": "Bir otomobil şirketi harcanan yakıtı $F = 0.07d + 2$ ile modeller, burada $F$ litre ve $d$ sürülen kilometredir. $d = 0$ için model kaç litre tahmin eder?",
+        "es": "Una empresa automotriz modela el combustible usado, $F = 0.07d + 2$, donde $F$ son litros y $d$ son kilómetros recorridos. ¿Cuántos litros predice el modelo para $d = 0$?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "litres",
+          "text": {
+            "en": "litres",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litros"
+          }
+        },
+        {
+          "id": "predict",
+          "text": {
+            "en": "predicts",
+            "de": "voraus",
+            "tr": "tahmin eder",
+            "es": "predice"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_sp_a_3__g8",
+      "concept": "ccss_8_sp_a_3",
+      "text": {
+        "en": "A car company models the fuel used, $F = 0.05d + 3$, where $F$ is litres and $d$ is kilometres driven. How many litres does the model predict for $d = 0$?",
+        "de": "Ein Autohersteller modelliert den Kraftstoffverbrauch, $F = 0.05d + 3$, wobei $F$ Liter und $d$ die gefahrenen Kilometer sind. Wie viele Liter sagt das Modell für $d = 0$ voraus?",
+        "tr": "Bir otomobil şirketi harcanan yakıtı $F = 0.05d + 3$ ile modeller, burada $F$ litre ve $d$ sürülen kilometredir. $d = 0$ için model kaç litre tahmin eder?",
+        "es": "Una empresa automotriz modela el combustible usado, $F = 0.05d + 3$, donde $F$ son litros y $d$ son kilómetros recorridos. ¿Cuántos litros predice el modelo para $d = 0$?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "litres",
+          "text": {
+            "en": "litres",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litros"
+          }
+        },
+        {
+          "id": "predict",
+          "text": {
+            "en": "predicts",
+            "de": "voraus",
+            "tr": "tahmin eder",
+            "es": "predice"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

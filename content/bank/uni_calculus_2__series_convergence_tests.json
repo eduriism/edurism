@@ -1,0 +1,6 @@
+{
+  "concept": "uni_calculus_2__series_convergence_tests",
+  "assessable": false,
+  "reason": "Convergence tests for series are a decision about whether a series converges; with only a single numeric answer, a learner could guess or compute a limit or a sum, not check that the right test was chosen and applied. Questions that ask for the exact convergence verdict would have a yes/no answer rather than a single number. Where a numeric answer exists (such as the value of a limit or a ratio inside a test), it tests a computation step, not the concept of choosing and applying a convergence test. Therefore the concept is not cleanly checkable with a short single-number question, so no templates are given.",
+  "questions": []
+}

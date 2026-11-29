@@ -1,0 +1,280 @@
+{
+  "concept": "ccss_8_g_a_5",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_8_g_a_5__g1",
+      "concept": "ccss_8_g_a_5",
+      "text": {
+        "en": "In a triangle, two angles are 52 degrees and 48 degrees. What is the size of the third angle in degrees?",
+        "de": "In einem Dreieck sind zwei Winkel 52 Grad und 48 Grad groß. Wie groß ist der dritte Winkel in Grad?",
+        "tr": "Bir üçgende iki açı 52 derece ve 48 derecedir. Üçüncü açının büyüklüğü kaç derecedir?",
+        "es": "En un triángulo, dos ángulos miden 52 grados y 48 grados. ¿Cuánto mide el tercer ángulo en grados?"
+      },
+      "answer": "80",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "triangle",
+          "text": {
+            "en": "triangle",
+            "de": "Dreieck",
+            "tr": "üçgende",
+            "es": "triángulo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_g_a_5__g2",
+      "concept": "ccss_8_g_a_5",
+      "text": {
+        "en": "In a triangle, two angles are 35 degrees and 70 degrees. What is the size of the third angle in degrees?",
+        "de": "In einem Dreieck sind zwei Winkel 35 Grad und 70 Grad groß. Wie groß ist der dritte Winkel in Grad?",
+        "tr": "Bir üçgende iki açı 35 derece ve 70 derecedir. Üçüncü açının büyüklüğü kaç derecedir?",
+        "es": "En un triángulo, dos ángulos miden 35 grados y 70 grados. ¿Cuánto mide el tercer ángulo en grados?"
+      },
+      "answer": "75",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "triangle",
+          "text": {
+            "en": "triangle",
+            "de": "Dreieck",
+            "tr": "üçgende",
+            "es": "triángulo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_g_a_5__g3",
+      "concept": "ccss_8_g_a_5",
+      "text": {
+        "en": "Two parallel lines are cut by a transversal. One angle is 115 degrees. What is the size, in degrees, of the alternate angle on the other parallel line?",
+        "de": "Zwei parallele Geraden werden von einer Transversalen geschnitten. Ein Winkel ist 115 Grad groß. Wie groß ist in Grad der Wechselwinkel an der anderen Parallelen?",
+        "tr": "İki paralel doğru bir kesen doğru ile kesiliyor. Bir açı 115 derecedir. Diğer paralel doğru üzerindeki iç ters açının büyüklüğü kaç derecedir?",
+        "es": "Dos rectas paralelas son cortadas por una transversal. Un ángulo mide 115 grados. ¿Cuánto mide, en grados, el ángulo alterno en la otra recta paralela?"
+      },
+      "answer": "115",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "transversal",
+          "text": {
+            "en": "transversal",
+            "de": "Transversalen",
+            "tr": "kesen doğru",
+            "es": "transversal"
+          }
+        },
+        {
+          "id": "alternate",
+          "text": {
+            "en": "alternate",
+            "de": "Wechselwinkel",
+            "tr": "iç ters",
+            "es": "alterno"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_g_a_5__g4",
+      "concept": "ccss_8_g_a_5",
+      "text": {
+        "en": "Two parallel lines are cut by a transversal. One angle is 62 degrees. What is the size, in degrees, of the alternate angle on the other parallel line?",
+        "de": "Zwei parallele Geraden werden von einer Transversalen geschnitten. Ein Winkel ist 62 Grad groß. Wie groß ist in Grad der Wechselwinkel an der anderen Parallelen?",
+        "tr": "İki paralel doğru bir kesen doğru ile kesiliyor. Bir açı 62 derecedir. Diğer paralel doğru üzerindeki iç ters açının büyüklüğü kaç derecedir?",
+        "es": "Dos rectas paralelas son cortadas por una transversal. Un ángulo mide 62 grados. ¿Cuánto mide, en grados, el ángulo alterno en la otra recta paralela?"
+      },
+      "answer": "62",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "transversal",
+          "text": {
+            "en": "transversal",
+            "de": "Transversalen",
+            "tr": "kesen doğru",
+            "es": "transversal"
+          }
+        },
+        {
+          "id": "alternate",
+          "text": {
+            "en": "alternate",
+            "de": "Wechselwinkel",
+            "tr": "iç ters",
+            "es": "alterno"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_g_a_5__g5",
+      "concept": "ccss_8_g_a_5",
+      "text": {
+        "en": "A triangle has angles of 25 degrees and 80 degrees. What is the exterior angle at the third vertex, in degrees?",
+        "de": "Ein Dreieck hat die Winkel 25 Grad und 80 Grad. Wie groß ist der Außenwinkel an der dritten Ecke in Grad?",
+        "tr": "Bir üçgenin açıları 25 derece ve 80 derecedir. Üçüncü köşedeki dış açı kaç derecedir?",
+        "es": "Un triángulo tiene ángulos de 25 grados y 80 grados. ¿Cuánto mide el ángulo exterior en el tercer vértice, en grados?"
+      },
+      "answer": "105",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "exterior_angle",
+          "text": {
+            "en": "exterior angle",
+            "de": "Außenwinkel",
+            "tr": "dış açı",
+            "es": "ángulo exterior"
+          }
+        },
+        {
+          "id": "vertex",
+          "text": {
+            "en": "vertex",
+            "de": "Ecke",
+            "tr": "köşedeki",
+            "es": "vértice"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_g_a_5__g6",
+      "concept": "ccss_8_g_a_5",
+      "text": {
+        "en": "Two parallel lines are cut by a transversal. One of the angles on the same side inside the lines is 70 degrees. What is the other angle on that same side, in degrees?",
+        "de": "Zwei parallele Geraden werden von einer Transversalen geschnitten. Einer der Winkel auf derselben Seite innerhalb der Geraden ist 70 Grad groß. Wie groß ist in Grad der andere Winkel auf derselben Seite?",
+        "tr": "İki paralel doğru bir kesen doğru ile kesiliyor. Paralel doğrular arasında, aynı taraftaki açılardan biri 70 derecedir. Aynı taraftaki diğer açı kaç derecedir?",
+        "es": "Dos rectas paralelas son cortadas por una transversal. Uno de los ángulos del mismo lado, en el interior de las rectas, mide 70 grados. ¿Cuánto mide, en grados, el otro ángulo de ese mismo lado?"
+      },
+      "answer": "110",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "transversal",
+          "text": {
+            "en": "transversal",
+            "de": "Transversalen",
+            "tr": "kesen doğru",
+            "es": "transversal"
+          }
+        },
+        {
+          "id": "parallel",
+          "text": {
+            "en": "parallel",
+            "de": "parallele",
+            "tr": "paralel",
+            "es": "paralelas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_g_a_5__g7",
+      "concept": "ccss_8_g_a_5",
+      "text": {
+        "en": "A triangle has angles of 40 degrees and 65 degrees. What is the exterior angle at the third vertex, in degrees?",
+        "de": "Ein Dreieck hat die Winkel 40 Grad und 65 Grad. Wie groß ist der Außenwinkel an der dritten Ecke in Grad?",
+        "tr": "Bir üçgenin açıları 40 derece ve 65 derecedir. Üçüncü köşedeki dış açı kaç derecedir?",
+        "es": "Un triángulo tiene ángulos de 40 grados y 65 grados. ¿Cuánto mide el ángulo exterior en el tercer vértice, en grados?"
+      },
+      "answer": "105",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "exterior_angle",
+          "text": {
+            "en": "exterior angle",
+            "de": "Außenwinkel",
+            "tr": "dış açı",
+            "es": "ángulo exterior"
+          }
+        },
+        {
+          "id": "vertex",
+          "text": {
+            "en": "vertex",
+            "de": "Ecke",
+            "tr": "köşedeki",
+            "es": "vértice"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

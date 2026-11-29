@@ -1,0 +1,225 @@
+{
+  "concept": "ccss_7_ee_b_3",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 3,
+    "accepted_by_check": 7
+  },
+  "questions": [
+    {
+      "id": "ccss_7_ee_b_3__g1",
+      "concept": "ccss_7_ee_b_3",
+      "text": {
+        "en": "A rope is 9 metres long. You cut off 2/3 of its length. How many metres of rope are left?",
+        "de": "Ein Seil ist 9 Meter lang. Du schneidest 2/3 seiner Länge ab. Wie viele Meter Seil bleiben übrig?",
+        "tr": "Bir ip 9 metre uzunluğundadır. Uzunluğunun 2/3'ünü kesip atıyorsunuz. Ipten kaç metre kalır?",
+        "es": "Una cuerda mide 9 metros de largo. Cortas 2/3 de su longitud. ¿Cuántos metros de cuerda quedan?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "metre",
+          "text": {
+            "en": "metres",
+            "de": "Meter",
+            "tr": "metre",
+            "es": "metros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ee_b_3__g2",
+      "concept": "ccss_7_ee_b_3",
+      "text": {
+        "en": "A rope is 8 metres long. You cut off 5/8 of its length. How many metres of rope are left?",
+        "de": "Ein Seil ist 8 Meter lang. Du schneidest 5/8 seiner Länge ab. Wie viele Meter Seil bleiben übrig?",
+        "tr": "Bir ip 8 metre uzunluğundadır. Uzunluğunun 5/8'ini kesip atıyorsunuz. Ipten kaç metre kalır?",
+        "es": "Una cuerda mide 8 metros de largo. Cortas 5/8 de su longitud. ¿Cuántos metros de cuerda quedan?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "metre",
+          "text": {
+            "en": "metres",
+            "de": "Meter",
+            "tr": "metre",
+            "es": "metros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ee_b_3__g3",
+      "concept": "ccss_7_ee_b_3",
+      "text": {
+        "en": "A tank holds 50 litres. Sam pours out 12.5 litres, then adds 7.25 litres. How many litres are in the tank now?",
+        "de": "Ein Tank fasst 50 Liter. Sam gießt 12,5 Liter aus und gießt dann 7,25 Liter hinzu. Wie viele Liter sind jetzt im Tank?",
+        "tr": "Bir tank 50 litre alabilir. Sam 12,5 litre boşaltır, sonra 7,25 litre ekler. Tankta şimdi kaç litre var?",
+        "es": "Un tanque contiene 50 litros. Sam vierte 12,5 litros y luego añade 7,25 litros. ¿Cuántos litros hay ahora en el tanque?"
+      },
+      "answer": "44.75",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "litre",
+          "text": {
+            "en": "litres",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ee_b_3__g4",
+      "concept": "ccss_7_ee_b_3",
+      "text": {
+        "en": "Find $\\frac{1}{2} + \\frac{1}{3} \\times \\frac{3}{4}$.",
+        "de": "Berechne $\\frac{1}{2} + \\frac{1}{3} \\times \\frac{3}{4}$.",
+        "tr": "$\\frac{1}{2} + \\frac{1}{3} \\times \\frac{3}{4}$ ifadesini hesaplayın.",
+        "es": "Calcula $\\frac{1}{2} + \\frac{1}{3} \\times \\frac{3}{4}$."
+      },
+      "answer": "0.75",
+      "answer_type": "decimal",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ee_b_3__g5",
+      "concept": "ccss_7_ee_b_3",
+      "text": {
+        "en": "A tank holds 20 litres. Sam pours out 4.5 litres, then adds 3.75 litres. How many litres are in the tank now?",
+        "de": "Ein Tank fasst 20 Liter. Sam gießt 4,5 Liter aus und gießt dann 3,75 Liter hinzu. Wie viele Liter sind jetzt im Tank?",
+        "tr": "Bir tank 20 litre alabilir. Sam 4,5 litre boşaltır, sonra 3,75 litre ekler. Tankta şimdi kaç litre var?",
+        "es": "Un tanque contiene 20 litros. Sam vierte 4,5 litros y luego añade 3,75 litros. ¿Cuántos litros hay ahora en el tanque?"
+      },
+      "answer": "19.25",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "litre",
+          "text": {
+            "en": "litres",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ee_b_3__g6",
+      "concept": "ccss_7_ee_b_3",
+      "text": {
+        "en": "A rope is 12 metres long. You cut off 3/4 of its length. How many metres of rope are left?",
+        "de": "Ein Seil ist 12 Meter lang. Du schneidest 3/4 seiner Länge ab. Wie viele Meter Seil bleiben übrig?",
+        "tr": "Bir ip 12 metre uzunluğundadır. Uzunluğunun 3/4'ünü kesip atıyorsunuz. Ipten kaç metre kalır?",
+        "es": "Una cuerda mide 12 metros de largo. Cortas 3/4 de su longitud. ¿Cuántos metros de cuerda quedan?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "metre",
+          "text": {
+            "en": "metres",
+            "de": "Meter",
+            "tr": "metre",
+            "es": "metros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ee_b_3__g7",
+      "concept": "ccss_7_ee_b_3",
+      "text": {
+        "en": "A tank holds 30 litres. Sam pours out 8.2 litres, then adds 5.6 litres. How many litres are in the tank now?",
+        "de": "Ein Tank fasst 30 Liter. Sam gießt 8,2 Liter aus und gießt dann 5,6 Liter hinzu. Wie viele Liter sind jetzt im Tank?",
+        "tr": "Bir tank 30 litre alabilir. Sam 8,2 litre boşaltır, sonra 5,6 litre ekler. Tankta şimdi kaç litre var?",
+        "es": "Un tanque contiene 30 litros. Sam vierte 8,2 litros y luego añade 5,6 litros. ¿Cuántos litros hay ahora en el tanque?"
+      },
+      "answer": "27.4",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "litre",
+          "text": {
+            "en": "litres",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

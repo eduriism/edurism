@@ -1,0 +1,77 @@
+{
+  "concept": "uni_calculus_1__product_quotient_rules",
+  "assessable": true,
+  "stats": {
+    "candidates": 13,
+    "rejected_by_code": 2,
+    "accepted_by_check": 5
+  },
+  "questions": [
+    {
+      "id": "uni_calculus_1__product_quotient_rules__g1",
+      "concept": "uni_calculus_1__product_quotient_rules",
+      "text": {
+        "en": "Let $g(x) = \\frac{x + 3}{x - 1}$. Find $g'(2)$.",
+        "de": "Sei $g(x) = \\frac{x + 3}{x - 1}$. Berechne $g'(2)$.",
+        "tr": "$g(x) = \\frac{x + 3}{x - 1}$ olsun. $g'(2)$ değerini bulun.",
+        "es": "Sea $g(x) = \\frac{x + 3}{x - 1}$. Halla $g'(2)$."
+      },
+      "answer": "-4",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__product_quotient_rules__g3",
+      "concept": "uni_calculus_1__product_quotient_rules",
+      "text": {
+        "en": "Let $g(x) = \\frac{x + 2}{x - 3}$. Find $g'(2)$.",
+        "de": "Sei $g(x) = \\frac{x + 2}{x - 3}$. Berechne $g'(2)$.",
+        "tr": "$g(x) = \\frac{x + 2}{x - 3}$ olsun. $g'(2)$ değerini bulun.",
+        "es": "Sea $g(x) = \\frac{x + 2}{x - 3}$. Halla $g'(2)$."
+      },
+      "answer": "-5",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__product_quotient_rules__g4",
+      "concept": "uni_calculus_1__product_quotient_rules",
+      "text": {
+        "en": "Let $g(x) = \\frac{x + 1}{x - 1}$. Find $g'(2)$.",
+        "de": "Sei $g(x) = \\frac{x + 1}{x - 1}$. Berechne $g'(2)$.",
+        "tr": "$g(x) = \\frac{x + 1}{x - 1}$ olsun. $g'(2)$ değerini bulun.",
+        "es": "Sea $g(x) = \\frac{x + 1}{x - 1}$. Halla $g'(2)$."
+      },
+      "answer": "-2",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

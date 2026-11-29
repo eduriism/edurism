@@ -1,0 +1,267 @@
+{
+  "concept": "ccss_hss_cp_b_9",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 9
+  },
+  "questions": [
+    {
+      "id": "ccss_hss_cp_b_9__g1",
+      "concept": "ccss_hss_cp_b_9",
+      "text": {
+        "en": "A club has 7 members. Three of them are chosen at random to form a team. How many different teams are possible?",
+        "de": "Ein Club hat 7 Mitglieder. Drei von ihnen werden zufällig ausgewählt, um ein Team zu bilden. Wie viele verschiedene Teams sind möglich?",
+        "tr": "Bir kulübün 7 üyesi var. Bunlardan üçü rastgele seçilerek bir takım oluşturuluyor. Kaç farklı takım mümkündür?",
+        "es": "Un club tiene 7 miembros. Tres de ellos se eligen al azar para formar un equipo. ¿Cuántos equipos diferentes son posibles?"
+      },
+      "answer": "35",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "team",
+          "text": {
+            "en": "team",
+            "de": "Team",
+            "tr": "takım",
+            "es": "equipo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_cp_b_9__g2",
+      "concept": "ccss_hss_cp_b_9",
+      "text": {
+        "en": "A committee of 2 people is chosen at random from 6 people. What is the probability that a specific group of 2 people is chosen? Give the answer as a fraction.",
+        "de": "Ein Komitee aus 2 Personen wird zufällig aus 6 Personen ausgewählt. Wie groß ist die Wahrscheinlichkeit, dass eine bestimmte Gruppe aus 2 Personen ausgewählt wird? Gib die Antwort als Bruch an.",
+        "tr": "6 kişilik bir gruptan rastgele 2 kişilik bir komite seçiliyor. Belirli bir 2 kişilik grubun seçilme olasılığı nedir? Cevabı kesir olarak veriniz.",
+        "es": "Un comité de 2 personas se elige al azar de 6 personas. ¿Cuál es la probabilidad de que se elija un grupo específico de 2 personas? Dé la respuesta como una fracción."
+      },
+      "answer": "1/15",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "committee",
+          "text": {
+            "en": "committee",
+            "de": "Komitee",
+            "tr": "komite",
+            "es": "comité"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_cp_b_9__g3",
+      "concept": "ccss_hss_cp_b_9",
+      "text": {
+        "en": "A box has 4 red pens and 4 green pens. Three pens are picked at random at once. What is the probability that all three are green? Give the answer as a fraction.",
+        "de": "Eine Schachtel enthält 4 rote Stifte und 4 grüne Stifte. Drei Stifte werden zufällig auf einmal herausgenommen. Wie groß ist die Wahrscheinlichkeit, dass alle drei grün sind? Gib die Antwort als Bruch an.",
+        "tr": "Bir kutuda 4 kırmızı kalem ve 4 yeşil kalem var. Kutudan aynı anda rastgele üç kalem alınıyor. Üçünün de yeşil olma olasılığı nedir? Cevabı kesir olarak veriniz.",
+        "es": "Una caja tiene 4 bolígrafos rojos y 4 bolígrafos verdes. Se sacan tres bolígrafos al azar a la vez. ¿Cuál es la probabilidad de que los tres sean verdes? Dé la respuesta como una fracción."
+      },
+      "answer": "1/14",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "at_once",
+          "text": {
+            "en": "at once",
+            "de": "auf einmal",
+            "tr": "aynı anda",
+            "es": "a la vez"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_cp_b_9__g4",
+      "concept": "ccss_hss_cp_b_9",
+      "text": {
+        "en": "A bag has 6 red balls and 2 blue balls. Two balls are picked at random without replacement. What is the probability that both are red? Give the answer as a fraction.",
+        "de": "Ein Beutel enthält 6 rote Kugeln und 2 blaue Kugeln. Zwei Kugeln werden zufällig ohne Zurücklegen gezogen. Wie groß ist die Wahrscheinlichkeit, dass beide rot sind? Gib die Antwort als Bruch an.",
+        "tr": "Bir torbada 6 kırmızı top ve 2 mavi top var. Torbadan geri koymadan rastgele iki top alınıyor. İkisinin de kırmızı olma olasılığı nedir? Cevabı kesir olarak veriniz.",
+        "es": "Una bolsa tiene 6 pelotas rojas y 2 pelotas azules. Se sacan dos pelotas al azar sin reemplazo. ¿Cuál es la probabilidad de que ambas sean rojas? Dé la respuesta como una fracción."
+      },
+      "answer": "15/28",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "without_replacement",
+          "text": {
+            "en": "without replacement",
+            "de": "ohne Zurücklegen",
+            "tr": "geri koymadan",
+            "es": "sin reemplazo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_cp_b_9__g5",
+      "concept": "ccss_hss_cp_b_9",
+      "text": {
+        "en": "A bag has 4 red balls and 4 blue balls. Two balls are picked at random without replacement. What is the probability that both are red? Give the answer as a fraction.",
+        "de": "Ein Beutel enthält 4 rote Kugeln und 4 blaue Kugeln. Zwei Kugeln werden zufällig ohne Zurücklegen gezogen. Wie groß ist die Wahrscheinlichkeit, dass beide rot sind? Gib die Antwort als Bruch an.",
+        "tr": "Bir torbada 4 kırmızı top ve 4 mavi top var. Torbadan geri koymadan rastgele iki top alınıyor. İkisinin de kırmızı olma olasılığı nedir? Cevabı kesir olarak veriniz.",
+        "es": "Una bolsa tiene 4 pelotas rojas y 4 pelotas azules. Se sacan dos pelotas al azar sin reemplazo. ¿Cuál es la probabilidad de que ambas sean rojas? Dé la respuesta como una fracción."
+      },
+      "answer": "3/14",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "without_replacement",
+          "text": {
+            "en": "without replacement",
+            "de": "ohne Zurücklegen",
+            "tr": "geri koymadan",
+            "es": "sin reemplazo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_cp_b_9__g6",
+      "concept": "ccss_hss_cp_b_9",
+      "text": {
+        "en": "A bag has 5 red balls and 3 blue balls. Two balls are picked at random without replacement. What is the probability that both are red? Give the answer as a fraction.",
+        "de": "Ein Beutel enthält 5 rote Kugeln und 3 blaue Kugeln. Zwei Kugeln werden zufällig ohne Zurücklegen gezogen. Wie groß ist die Wahrscheinlichkeit, dass beide rot sind? Gib die Antwort als Bruch an.",
+        "tr": "Bir torbada 5 kırmızı top ve 3 mavi top var. Torbadan geri koymadan rastgele iki top alınıyor. İkisinin de kırmızı olma olasılığı nedir? Cevabı kesir olarak veriniz.",
+        "es": "Una bolsa tiene 5 pelotas rojas y 3 pelotas azules. Se sacan dos pelotas al azar sin reemplazo. ¿Cuál es la probabilidad de que ambas sean rojas? Dé la respuesta como una fracción."
+      },
+      "answer": "5/14",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "without_replacement",
+          "text": {
+            "en": "without replacement",
+            "de": "ohne Zurücklegen",
+            "tr": "geri koymadan",
+            "es": "sin reemplazo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_cp_b_9__g7",
+      "concept": "ccss_hss_cp_b_9",
+      "text": {
+        "en": "A club has 6 members. Three of them are chosen at random to form a team. How many different teams are possible?",
+        "de": "Ein Verein hat 6 Mitglieder. Drei von ihnen werden zufällig ausgewählt, um ein Team zu bilden. Wie viele verschiedene Teams sind möglich?",
+        "tr": "Bir kulübün 6 üyesi var. Bunlardan üçü rastgele seçilerek bir takım oluşturuluyor. Kaç farklı takım mümkündür?",
+        "es": "Un club tiene 6 miembros. Tres de ellos se eligen al azar para formar un equipo. ¿Cuántos equipos diferentes son posibles?"
+      },
+      "answer": "20",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "team",
+          "text": {
+            "en": "team",
+            "de": "Team",
+            "tr": "takım",
+            "es": "equipo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_cp_b_9__g8",
+      "concept": "ccss_hss_cp_b_9",
+      "text": {
+        "en": "A committee of 3 people is chosen at random from 7 people. What is the probability that a specific group of 3 people is chosen? Give the answer as a fraction.",
+        "de": "Ein Komitee aus 3 Personen wird zufällig aus 7 Personen ausgewählt. Wie groß ist die Wahrscheinlichkeit, dass eine bestimmte Gruppe aus 3 Personen ausgewählt wird? Gib die Antwort als Bruch an.",
+        "tr": "7 kişilik bir gruptan rastgele 3 kişilik bir komite seçiliyor. Belirli bir 3 kişilik grubun seçilme olasılığı nedir? Cevabı kesir olarak veriniz.",
+        "es": "Un comité de 3 personas se elige al azar de 7 personas. ¿Cuál es la probabilidad de que se elija un grupo específico de 3 personas? Dé la respuesta como una fracción."
+      },
+      "answer": "1/35",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "committee",
+          "text": {
+            "en": "committee",
+            "de": "Komitee",
+            "tr": "komite",
+            "es": "comité"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

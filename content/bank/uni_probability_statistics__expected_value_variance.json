@@ -1,0 +1,267 @@
+{
+  "concept": "uni_probability_statistics__expected_value_variance",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 2,
+    "accepted_by_check": 10
+  },
+  "questions": [
+    {
+      "id": "uni_probability_statistics__expected_value_variance__g1",
+      "concept": "uni_probability_statistics__expected_value_variance",
+      "text": {
+        "en": "A random variable X has E(X) = 4 and Var(X) = 5. What is E(3X - 2)?",
+        "de": "Eine Zufallsvariable X hat E(X) = 4 und Var(X) = 5. Was ist E(3X - 2)?",
+        "tr": "Bir X rassal değişkeni için E(X) = 4 ve Var(X) = 5. E(3X - 2) kaçtır?",
+        "es": "Una variable aleatoria X tiene E(X) = 4 y Var(X) = 5. ¿Cuál es E(3X - 2)?"
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "linearity",
+          "text": {
+            "en": "E",
+            "de": "E",
+            "tr": "E",
+            "es": "E"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__expected_value_variance__g2",
+      "concept": "uni_probability_statistics__expected_value_variance",
+      "text": {
+        "en": "A random variable X takes the value 0 with probability 1/2 and the value 8 with probability 1/2. What is the variance of X?",
+        "de": "Eine Zufallsvariable X nimmt den Wert 0 mit der Wahrscheinlichkeit 1/2 und den Wert 8 mit der Wahrscheinlichkeit 1/2 an. Was ist die Varianz von X?",
+        "tr": "X rassal değişkeni 1/2 olasılıkla 0 değerini, 1/2 olasılıkla 8 değerini alıyor. X'in varyansı nedir?",
+        "es": "Una variable aleatoria X toma el valor 0 con probabilidad 1/2 y el valor 8 con probabilidad 1/2. ¿Cuál es la varianza de X?"
+      },
+      "answer": "16",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "variance",
+          "text": {
+            "en": "variance",
+            "de": "Varianz",
+            "tr": "varyans",
+            "es": "varianza"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__expected_value_variance__g3",
+      "concept": "uni_probability_statistics__expected_value_variance",
+      "text": {
+        "en": "A random variable X takes the value 1 with probability 1/2 and the value 5 with probability 1/2. What is the variance of X?",
+        "de": "Eine Zufallsvariable X nimmt den Wert 1 mit der Wahrscheinlichkeit 1/2 und den Wert 5 mit der Wahrscheinlichkeit 1/2 an. Was ist die Varianz von X?",
+        "tr": "X rassal değişkeni 1/2 olasılıkla 1 değerini, 1/2 olasılıkla 5 değerini alıyor. X'in varyansı nedir?",
+        "es": "Una variable aleatoria X toma el valor 1 con probabilidad 1/2 y el valor 5 con probabilidad 1/2. ¿Cuál es la varianza de X?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "variance",
+          "text": {
+            "en": "variance",
+            "de": "Varianz",
+            "tr": "varyans",
+            "es": "varianza"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__expected_value_variance__g4",
+      "concept": "uni_probability_statistics__expected_value_variance",
+      "text": {
+        "en": "A random variable X has E(X) = 3 and Var(X) = 4. What is Var(2X + 5)?",
+        "de": "Eine Zufallsvariable X hat E(X) = 3 und Var(X) = 4. Was ist Var(2X + 5)?",
+        "tr": "Bir X rassal değişkeni için E(X) = 3 ve Var(X) = 4. Var(2X + 5) kaçtır?",
+        "es": "Una variable aleatoria X tiene E(X) = 3 y Var(X) = 4. ¿Cuál es Var(2X + 5)?"
+      },
+      "answer": "16",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "variance",
+          "text": {
+            "en": "Var",
+            "de": "Var",
+            "tr": "Var",
+            "es": "Var"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__expected_value_variance__g5",
+      "concept": "uni_probability_statistics__expected_value_variance",
+      "text": {
+        "en": "A random variable X has E(X) = 1 and Var(X) = 2. What is E(3X - 2)?",
+        "de": "Eine Zufallsvariable X hat E(X) = 1 und Var(X) = 2. Was ist E(3X - 2)?",
+        "tr": "Bir X rassal değişkeni için E(X) = 1 ve Var(X) = 2. E(3X - 2) kaçtır?",
+        "es": "Una variable aleatoria X tiene E(X) = 1 y Var(X) = 2. ¿Cuál es E(3X - 2)?"
+      },
+      "answer": "1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "linearity",
+          "text": {
+            "en": "E",
+            "de": "E",
+            "tr": "E",
+            "es": "E"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__expected_value_variance__g6",
+      "concept": "uni_probability_statistics__expected_value_variance",
+      "text": {
+        "en": "A random variable X has E(X) = 1 and Var(X) = 6. What is Var(2X + 5)?",
+        "de": "Eine Zufallsvariable X hat E(X) = 1 und Var(X) = 6. Was ist Var(2X + 5)?",
+        "tr": "Bir X rassal değişkeni için E(X) = 1 ve Var(X) = 6. Var(2X + 5) kaçtır?",
+        "es": "Una variable aleatoria X tiene E(X) = 1 y Var(X) = 6. ¿Cuál es Var(2X + 5)?"
+      },
+      "answer": "24",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "variance",
+          "text": {
+            "en": "Var",
+            "de": "Var",
+            "tr": "Var",
+            "es": "Var"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__expected_value_variance__g7",
+      "concept": "uni_probability_statistics__expected_value_variance",
+      "text": {
+        "en": "A random variable X takes the value 2 with probability 1/2 and the value 6 with probability 1/2. What is the variance of X?",
+        "de": "Eine Zufallsvariable X nimmt den Wert 2 mit der Wahrscheinlichkeit 1/2 und den Wert 6 mit der Wahrscheinlichkeit 1/2 an. Was ist die Varianz von X?",
+        "tr": "X rassal değişkeni 1/2 olasılıkla 2 değerini, 1/2 olasılıkla 6 değerini alıyor. X'in varyansı nedir?",
+        "es": "Una variable aleatoria X toma el valor 2 con probabilidad 1/2 y el valor 6 con probabilidad 1/2. ¿Cuál es la varianza de X?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "variance",
+          "text": {
+            "en": "variance",
+            "de": "Varianz",
+            "tr": "varyans",
+            "es": "varianza"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__expected_value_variance__g8",
+      "concept": "uni_probability_statistics__expected_value_variance",
+      "text": {
+        "en": "The pmf of X is P(X = 0) = 1/2, P(X = 1) = 1/3, P(X = 2) = 1/6. Find E(X). Give the answer as a fraction.",
+        "de": "Die Wahrscheinlichkeitsfunktion von X ist P(X = 0) = 1/2, P(X = 1) = 1/3, P(X = 2) = 1/6. Bestimme E(X). Gib die Antwort als Bruch an.",
+        "tr": "X'in olasılık kütle fonksiyonu P(X = 0) = 1/2, P(X = 1) = 1/3, P(X = 2) = 1/6 şeklindedir. E(X)'i bulunuz. Cevabı kesir olarak veriniz.",
+        "es": "La función de masa de X es P(X = 0) = 1/2, P(X = 1) = 1/3, P(X = 2) = 1/6. Calcula E(X). Da la respuesta como fracción."
+      },
+      "answer": "2/3",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "pmf",
+          "text": {
+            "en": "P(X = 0)",
+            "de": "P(X = 0)",
+            "tr": "P(X = 0)",
+            "es": "P(X = 0)"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "concept": "ccss_k_oa_a_2",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_k_oa_a_2__g1",
+      "concept": "ccss_k_oa_a_2",
+      "text": {
+        "en": "There are 4 birds on a fence. 3 more birds come and sit on the fence. How many birds are on the fence now?",
+        "de": "Auf einem Zaun sitzen 4 Vögel. 3 weitere Vögel kommen und setzen sich auf den Zaun. Wie viele Vögel sitzen jetzt auf dem Zaun?",
+        "tr": "Bir çitin üzerinde 4 kuş var. 3 kuş daha gelip çitin üzerine oturuyor. Şimdi çitin üzerinde kaç kuş var?",
+        "es": "Hay 4 pájaros en una cerca. Llegan 3 pájaros más y se sientan en la cerca. ¿Cuántos pájaros hay en la cerca ahora?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "fence",
+          "text": {
+            "en": "fence",
+            "de": "Zaun",
+            "tr": "çit",
+            "es": "cerca"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_oa_a_2__g2",
+      "concept": "ccss_k_oa_a_2",
+      "text": {
+        "en": "A jar has 9 marbles. 4 marbles are taken out. How many marbles are left in the jar?",
+        "de": "In einem Glas sind 9 Murmeln. 4 Murmeln werden herausgenommen. Wie viele Murmeln sind noch im Glas?",
+        "tr": "Bir kavanozda 9 bilye var. 4 bilye çıkarılıyor. Kavanozda kaç bilye kaldı?",
+        "es": "Un frasco tiene 9 canicas. Se sacan 4 canicas. ¿Cuántas canicas quedan en el frasco?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "marbles",
+          "text": {
+            "en": "marbles",
+            "de": "Murmeln",
+            "tr": "bilye",
+            "es": "canicas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_oa_a_2__g3",
+      "concept": "ccss_k_oa_a_2",
+      "text": {
+        "en": "Maya has 3 apples. She gets 4 more apples from her friend. How many apples does she have now?",
+        "de": "Maya hat 3 Äpfel. Sie bekommt 4 weitere Äpfel von ihrer Freundin. Wie viele Äpfel hat sie jetzt?",
+        "tr": "Maya'nın 3 elması var. Arkadaşından 4 elma daha alıyor. Şimdi kaç elması var?",
+        "es": "María tiene 3 manzanas. Su amiga le da 4 manzanas más. ¿Cuántas manzanas tiene ahora?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "apples",
+          "text": {
+            "en": "apples",
+            "de": "Äpfel",
+            "tr": "elma",
+            "es": "manzanas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_oa_a_2__g4",
+      "concept": "ccss_k_oa_a_2",
+      "text": {
+        "en": "Liam had 7 stickers. He gave 2 stickers to his sister. How many stickers does Liam have left?",
+        "de": "Liam hatte 7 Sticker. Er gab seiner Schwester 2 Sticker. Wie viele Sticker hat Liam noch übrig?",
+        "tr": "Liam'ın 7 çıkartması vardı. Kız kardeşine 2 çıkartma verdi. Liam'ın kaç çıkartması kaldı?",
+        "es": "Liam tenía 7 calcomanías. Le dio 2 calcomanías a su hermana. ¿Cuántas calcomanías le quedan a Liam?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "stickers",
+          "text": {
+            "en": "stickers",
+            "de": "Sticker",
+            "tr": "çıkartma",
+            "es": "calcomanías"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_oa_a_2__g5",
+      "concept": "ccss_k_oa_a_2",
+      "text": {
+        "en": "A bag has 4 red balls and 5 blue balls. How many balls are in the bag altogether?",
+        "de": "In einer Tasche sind 4 rote Bälle und 5 blaue Bälle. Wie viele Bälle sind insgesamt in der Tasche?",
+        "tr": "Bir çantada 4 kırmızı top ve 5 mavi top var. Çantada toplam kaç top var?",
+        "es": "Una bolsa tiene 4 pelotas rojas y 5 pelotas azules. ¿Cuántas pelotas hay en la bolsa en total?"
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "altogether",
+          "text": {
+            "en": "altogether",
+            "de": "insgesamt",
+            "tr": "toplam",
+            "es": "en total"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_oa_a_2__g6",
+      "concept": "ccss_k_oa_a_2",
+      "text": {
+        "en": "Maya has 5 apples. She gets 2 more apples from her friend. How many apples does she have now?",
+        "de": "Maya hat 5 Äpfel. Sie bekommt 2 weitere Äpfel von ihrer Freundin. Wie viele Äpfel hat sie jetzt?",
+        "tr": "Maya'nın 5 elması var. Arkadaşından 2 elma daha alıyor. Şimdi kaç elması var?",
+        "es": "María tiene 5 manzanas. Su amiga le da 2 manzanas más. ¿Cuántas manzanas tiene ahora?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "apples",
+          "text": {
+            "en": "apples",
+            "de": "Äpfel",
+            "tr": "elma",
+            "es": "manzanas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_oa_a_2__g7",
+      "concept": "ccss_k_oa_a_2",
+      "text": {
+        "en": "A jar has 8 marbles. 5 marbles are taken out. How many marbles are left in the jar?",
+        "de": "In einem Glas sind 8 Murmeln. 5 Murmeln werden herausgenommen. Wie viele Murmeln sind noch im Glas?",
+        "tr": "Bir kavanozda 8 bilye var. 5 bilye çıkarılıyor. Kavanozda kaç bilye kaldı?",
+        "es": "Un frasco tiene 8 canicas. Se sacan 5 canicas. ¿Cuántas canicas quedan en el frasco?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "marbles",
+          "text": {
+            "en": "marbles",
+            "de": "Murmeln",
+            "tr": "bilye",
+            "es": "canicas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_oa_a_2__g8",
+      "concept": "ccss_k_oa_a_2",
+      "text": {
+        "en": "There are 2 birds on a fence. 6 more birds come and sit on the fence. How many birds are on the fence now?",
+        "de": "Auf einem Zaun sitzen 2 Vögel. 6 weitere Vögel kommen und setzen sich auf den Zaun. Wie viele Vögel sitzen jetzt auf dem Zaun?",
+        "tr": "Bir çitin üzerinde 2 kuş var. 6 kuş daha gelip çitin üzerine oturuyor. Şimdi çitin üzerinde kaç kuş var?",
+        "es": "Hay 2 pájaros en una cerca. Llegan 6 pájaros más y se sientan en la cerca. ¿Cuántos pájaros hay en la cerca ahora?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "fence",
+          "text": {
+            "en": "fence",
+            "de": "Zaun",
+            "tr": "çit",
+            "es": "cerca"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "concept": "uni_probability_statistics__conditional_probability",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 9
+  },
+  "questions": [
+    {
+      "id": "uni_probability_statistics__conditional_probability__g1",
+      "concept": "uni_probability_statistics__conditional_probability",
+      "text": {
+        "en": "In a class, $P(A) = \\frac{5}{10}$ and $P(B \\mid A) = \\frac{2}{5}$. Find $P(A \\text{ and } B)$.",
+        "de": "In einer Klasse ist $P(A) = \\frac{5}{10}$ und $P(B \\mid A) = \\frac{2}{5}$. Berechne $P(A \\text{ und } B)$."
+      },
+      "answer": "0.2",
+      "answer_type": "decimal",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__conditional_probability__g2",
+      "concept": "uni_probability_statistics__conditional_probability",
+      "text": {
+        "en": "A survey of 50 people found 20 own a car and 5 of these car owners also own a bike. Find the probability that a randomly chosen person owns a bike, given they own a car.",
+        "de": "Eine Umfrage unter 50 Personen ergab, dass 20 ein Auto besitzen und 5 dieser Autobesitzer auch ein Fahrrad besitzen. Berechne die Wahrscheinlichkeit, dass eine zufällig ausgewählte Person ein Fahrrad besitzt, unter der Bedingung, dass sie ein Auto besitzt.",
+        "tr": "50 kişilik bir ankette 20 kişinin araba sahibi olduğu, bu araba sahiplerinden 5 kişinin ayrıca bisiklet sahibi olduğu bulunuyor. Rastgele seçilen bir kişinin araba sahibi olduğu bilindiğine göre bisiklet sahibi olma olasılığını bulun.",
+        "es": "Una encuesta a 50 personas encontró que 20 tienen coche y 5 de estas personas que tienen coche también tienen bicicleta. Halla la probabilidad de que una persona elegida al azar tenga bicicleta, dado que tiene coche."
+      },
+      "answer": "0.25",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "given",
+          "text": {
+            "en": "given",
+            "de": "Bedingung",
+            "tr": "bilindiğine göre",
+            "es": "dado que"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__conditional_probability__g3",
+      "concept": "uni_probability_statistics__conditional_probability",
+      "text": {
+        "en": "A survey of 100 people found 40 own a car and 30 of these car owners also own a bike. Find the probability that a randomly chosen person owns a bike, given they own a car.",
+        "de": "Eine Umfrage unter 100 Personen ergab, dass 40 ein Auto besitzen und 30 dieser Autobesitzer auch ein Fahrrad besitzen. Bestimme die Wahrscheinlichkeit, dass eine zufällig ausgewählte Person ein Fahrrad besitzt, unter der Bedingung, dass sie ein Auto besitzt.",
+        "tr": "100 kişilik bir ankette 40 kişinin arabası olduğu ve bu araba sahiplerinin 30 tanesinin ayrıca bisikletinin olduğu görüldü. Arabası olduğu bilindiğine göre, rastgele seçilen bir kişinin bisikletinin olma olasılığını bulun.",
+        "es": "Una encuesta a 100 personas encontró que 40 tienen coche y 30 de estos propietarios de coche también tienen bicicleta. Calcula la probabilidad de que una persona elegida al azar tenga bicicleta, dado que tiene coche."
+      },
+      "answer": "0.75",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "given",
+          "text": {
+            "en": "given",
+            "de": "unter der Bedingung",
+            "tr": "bilindiğine göre",
+            "es": "dado"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__conditional_probability__g4",
+      "concept": "uni_probability_statistics__conditional_probability",
+      "text": {
+        "en": "In a class, $P(A) = \\frac{4}{10}$ and $P(B \\mid A) = \\frac{3}{5}$. Find $P(A \\text{ and } B)$.",
+        "de": "In einer Klasse ist $P(A) = \\frac{4}{10}$ und $P(B \\mid A) = \\frac{3}{5}$. Berechne $P(A \\text{ und } B)$."
+      },
+      "answer": "0.24",
+      "answer_type": "decimal",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__conditional_probability__g5",
+      "concept": "uni_probability_statistics__conditional_probability",
+      "text": {
+        "en": "In a class, $P(A) = \\frac{6}{10}$ and $P(B \\mid A) = \\frac{1}{5}$. Find $P(A \\text{ and } B)$.",
+        "de": "In einer Klasse ist $P(A) = \\frac{6}{10}$ und $P(B \\mid A) = \\frac{1}{5}$. Berechne $P(A \\text{ und } B)$."
+      },
+      "answer": "0.12",
+      "answer_type": "decimal",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__conditional_probability__g6",
+      "concept": "uni_probability_statistics__conditional_probability",
+      "text": {
+        "en": "A survey of 60 people found 24 own a car and 6 of these car owners also own a bike. Find the probability that a randomly chosen person owns a bike, given they own a car.",
+        "de": "Eine Umfrage unter 60 Personen ergab, dass 24 ein Auto besitzen und 6 dieser Autobesitzer auch ein Fahrrad besitzen. Berechne die Wahrscheinlichkeit, dass eine zufällig gewählte Person ein Fahrrad besitzt, unter der Bedingung, dass sie ein Auto besitzt.",
+        "tr": "60 kişilik bir ankette 24 kişinin arabası olduğu ve bu araba sahiplerinden 6 kişinin ayrıca bisikletinin de olduğu bulundu. Arabası olduğu verildiğinde, rastgele seçilen bir kişinin bisikletinin olma olasılığını bulun.",
+        "es": "Una encuesta a 60 personas encontró que 24 tienen coche y 6 de estas personas con coche también tienen bicicleta. Calcula la probabilidad de que una persona elegida al azar tenga bicicleta, dado que tiene coche."
+      },
+      "answer": "0.25",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "given",
+          "text": {
+            "en": "given",
+            "de": "unter der Bedingung",
+            "tr": "verildiğinde",
+            "es": "dado"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__conditional_probability__g7",
+      "concept": "uni_probability_statistics__conditional_probability",
+      "text": {
+        "en": "The probability of event A is 5 out of 10 and the probability of event B given A is 2 out of 4. Find the probability that both A and B happen. Give the answer as a decimal.",
+        "de": "Die Wahrscheinlichkeit von Ereignis A beträgt 5 von 10 und die Wahrscheinlichkeit von Ereignis B unter der Bedingung A beträgt 2 von 4. Berechne die Wahrscheinlichkeit, dass sowohl A als auch B eintreten. Gib das Ergebnis als Dezimalzahl an.",
+        "tr": "A olayının olasılığı 10 üzerinden 5 ve A olduğu verildiğinde B olayının olasılığı 4 üzerinden 2'dir. Hem A hem de B olayının gerçekleşme olasılığını bulunuz. Cevabı ondalık sayı olarak veriniz.",
+        "es": "La probabilidad del suceso A es 5 de cada 10 y la probabilidad del suceso B dado A es 2 de cada 4. Halla la probabilidad de que ocurran A y B. Da la respuesta como decimal."
+      },
+      "answer": "0.25",
+      "answer_type": "decimal",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__conditional_probability__g8",
+      "concept": "uni_probability_statistics__conditional_probability",
+      "text": {
+        "en": "The probability of event A is 6 out of 10 and the probability of event B given A is 3 out of 4. Find the probability that both A and B happen. Give the answer as a decimal.",
+        "de": "Die Wahrscheinlichkeit von Ereignis A beträgt 6 von 10 und die Wahrscheinlichkeit von Ereignis B unter der Bedingung A beträgt 3 von 4. Berechne die Wahrscheinlichkeit, dass sowohl A als auch B eintreten. Gib das Ergebnis als Dezimalzahl an.",
+        "tr": "A olayının olasılığı 10 üzerinden 6 ve A olduğu verildiğinde B olayının olasılığı 4 üzerinden 3'tür. Hem A hem de B olayının gerçekleşme olasılığını bulunuz. Cevabı ondalık sayı olarak veriniz.",
+        "es": "La probabilidad del suceso A es 6 de cada 10 y la probabilidad del suceso B dado A es 3 de cada 4. Halla la probabilidad de que ocurran A y B. Da la respuesta como decimal."
+      },
+      "answer": "0.45",
+      "answer_type": "decimal",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

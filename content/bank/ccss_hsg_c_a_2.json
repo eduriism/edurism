@@ -1,0 +1,6 @@
+{
+  "concept": "ccss_hsg_c_a_2",
+  "assessable": false,
+  "reason": "The concept \"Relate inscribed angles, radii, and chords\" is about identifying and describing relationships (and proving theorems). Its core content is explanatory and relational rather than a computation with a single numeric answer, so it cannot be checked with a short question that has one number as the answer. Any numeric question would test a different concept (e.g., the inscribed angle theorem as a calculation), so no templates were written.",
+  "questions": []
+}

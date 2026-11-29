@@ -1,0 +1,303 @@
+{
+  "concept": "ccss_7_ns_a_2_d",
+  "assessable": true,
+  "stats": {
+    "candidates": 14,
+    "rejected_by_code": 1,
+    "accepted_by_check": 10
+  },
+  "questions": [
+    {
+      "id": "ccss_7_ns_a_2_d__g1",
+      "concept": "ccss_7_ns_a_2_d",
+      "text": {
+        "en": "Write $\\frac{5}{32}$ as a decimal using long division. What is the result?",
+        "de": "Schreibe $\\frac{5}{32}$ als Dezimalzahl mit schriftlicher Division. Was ist das Ergebnis?",
+        "tr": "$\\frac{5}{32}$ sayısını uzun bölme kullanarak ondalık sayı olarak yazın. Sonuç nedir?",
+        "es": "Escribe $\\frac{5}{32}$ como decimal usando la división larga. ¿Cuál es el resultado?"
+      },
+      "answer": "0.15625",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "long_division",
+          "text": {
+            "en": "long division",
+            "de": "schriftlicher Division",
+            "tr": "uzun bölme",
+            "es": "división larga"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ns_a_2_d__g2",
+      "concept": "ccss_7_ns_a_2_d",
+      "text": {
+        "en": "A bag holds 9 kilograms of flour. It is shared equally into 4 equal packs. How many kilograms is each pack as a decimal?",
+        "de": "Ein Sack enthält 9 Kilogramm Mehl. Er wird gleichmäßig in 4 gleich große Packungen aufgeteilt. Wie viele Kilogramm wiegt jede Packung als Dezimalzahl?",
+        "tr": "Bir torbada 9 kilogram un vardır. Eşit olarak 4 eşit pakete bölünüyor. Her paket kaç kilogram, ondalık sayı olarak?",
+        "es": "Una bolsa contiene 9 kilogramos de harina. Se reparte en partes iguales en 4 paquetes iguales. ¿Cuántos kilogramos tiene cada paquete? Escríbelo como decimal."
+      },
+      "answer": "2.25",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "kilogram",
+          "text": {
+            "en": "kilograms",
+            "de": "Kilogramm",
+            "tr": "kilogram",
+            "es": "kilogramos"
+          }
+        },
+        {
+          "id": "pack",
+          "text": {
+            "en": "packs",
+            "de": "Packungen",
+            "tr": "paket",
+            "es": "paquetes"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ns_a_2_d__g3",
+      "concept": "ccss_7_ns_a_2_d",
+      "text": {
+        "en": "A bag holds 7 kilograms of flour. It is shared equally into 5 equal packs. How many kilograms is each pack as a decimal?",
+        "de": "Ein Sack enthält 7 Kilogramm Mehl. Er wird gleichmäßig in 5 gleich große Packungen aufgeteilt. Wie viele Kilogramm wiegt jede Packung als Dezimalzahl?",
+        "tr": "Bir torbada 7 kilogram un vardır. Eşit olarak 5 eşit pakete bölünüyor. Her paket kaç kilogram, ondalık sayı olarak?",
+        "es": "Una bolsa contiene 7 kilogramos de harina. Se reparte en partes iguales en 5 paquetes iguales. ¿Cuántos kilogramos tiene cada paquete? Escríbelo como decimal."
+      },
+      "answer": "1.4",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "kilogram",
+          "text": {
+            "en": "kilograms",
+            "de": "Kilogramm",
+            "tr": "kilogram",
+            "es": "kilogramos"
+          }
+        },
+        {
+          "id": "pack",
+          "text": {
+            "en": "packs",
+            "de": "Packungen",
+            "tr": "paket",
+            "es": "paquetes"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ns_a_2_d__g4",
+      "concept": "ccss_7_ns_a_2_d",
+      "text": {
+        "en": "Write $\\frac{13}{25}$ as a decimal using long division. What is the result?",
+        "de": "Schreibe $\\frac{13}{25}$ als Dezimalzahl mit schriftlicher Division. Was ist das Ergebnis?",
+        "tr": "$\\frac{13}{25}$ sayısını uzun bölme kullanarak ondalık sayı olarak yazın. Sonuç nedir?",
+        "es": "Escribe $\\frac{13}{25}$ como decimal usando la división larga. ¿Cuál es el resultado?"
+      },
+      "answer": "0.52",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "long_division",
+          "text": {
+            "en": "long division",
+            "de": "schriftlicher Division",
+            "tr": "uzun bölme",
+            "es": "división larga"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ns_a_2_d__g5",
+      "concept": "ccss_7_ns_a_2_d",
+      "text": {
+        "en": "Write $\\frac{3}{8}$ as a decimal. What is the decimal?",
+        "de": "Schreibe $\\frac{3}{8}$ als Dezimalzahl. Wie lautet die Dezimalzahl?",
+        "tr": "$\\frac{3}{8}$ sayısını ondalık sayı olarak yazın. Ondalık sayı nedir?",
+        "es": "Escribe $\\frac{3}{8}$ como decimal. ¿Cuál es el decimal?"
+      },
+      "answer": "0.375",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "decimal",
+          "text": {
+            "en": "decimal",
+            "de": "Dezimalzahl",
+            "tr": "ondalık sayı",
+            "es": "decimal"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ns_a_2_d__g6",
+      "concept": "ccss_7_ns_a_2_d",
+      "text": {
+        "en": "Write $\\frac{7}{20}$ as a decimal. What is the decimal?",
+        "de": "Schreibe $\\frac{7}{20}$ als Dezimalzahl. Wie lautet die Dezimalzahl?",
+        "tr": "$\\frac{7}{20}$ sayısını ondalık sayı olarak yazın. Ondalık sayı nedir?",
+        "es": "Escribe $\\frac{7}{20}$ como decimal. ¿Cuál es el decimal?"
+      },
+      "answer": "0.35",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "decimal",
+          "text": {
+            "en": "decimal",
+            "de": "Dezimalzahl",
+            "tr": "ondalık sayı",
+            "es": "decimal"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ns_a_2_d__g7",
+      "concept": "ccss_7_ns_a_2_d",
+      "text": {
+        "en": "A jug holds 3 litres of water. Divide this equally among 4 glasses. What is the amount per glass as a decimal?",
+        "de": "Ein Krug enthält 3 Liter Wasser. Teile dies gleichmäßig auf 4 Gläser auf. Wie viel Wasser ist pro Glas als Dezimalzahl?",
+        "tr": "Bir sürahide 3 litre su vardır. Bu suyu 4 bardak arasında eşit olarak paylaştırın. Her bardaktaki miktar ondalık sayı olarak nedir?",
+        "es": "Una jarra contiene 3 litros de agua. Repártelos en partes iguales entre 4 vasos. ¿Cuál es la cantidad por vaso como decimal?"
+      },
+      "answer": "0.75",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "litre",
+          "text": {
+            "en": "litres",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litros"
+          }
+        },
+        {
+          "id": "glass",
+          "text": {
+            "en": "glasses",
+            "de": "Gläser",
+            "tr": "bardak",
+            "es": "vasos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ns_a_2_d__g8",
+      "concept": "ccss_7_ns_a_2_d",
+      "text": {
+        "en": "A jug holds 5 litres of water. Divide this equally among 8 glasses. What is the amount per glass as a decimal?",
+        "de": "Ein Krug enthält 5 Liter Wasser. Teile dies gleichmäßig auf 8 Gläser auf. Wie viel Wasser ist pro Glas als Dezimalzahl?",
+        "tr": "Bir sürahide 5 litre su vardır. Bu suyu 8 bardak arasında eşit olarak paylaştırın. Her bardaktaki miktar ondalık sayı olarak nedir?",
+        "es": "Una jarra contiene 5 litros de agua. Repártelos en partes iguales entre 8 vasos. ¿Cuál es la cantidad por vaso como decimal?"
+      },
+      "answer": "0.625",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "litre",
+          "text": {
+            "en": "litres",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litros"
+          }
+        },
+        {
+          "id": "glass",
+          "text": {
+            "en": "glasses",
+            "de": "Gläser",
+            "tr": "bardak",
+            "es": "vasos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

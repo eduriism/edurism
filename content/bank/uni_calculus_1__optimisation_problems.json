@@ -1,0 +1,10 @@
+{
+  "concept": "uni_calculus_1__optimisation_problems",
+  "assessable": true,
+  "stats": {
+    "candidates": 21,
+    "rejected_by_code": 6,
+    "accepted_by_check": 3
+  },
+  "questions": []
+}

@@ -1,0 +1,253 @@
+{
+  "concept": "ccss_hsf_if_b_6",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 3,
+    "accepted_by_check": 10
+  },
+  "questions": [
+    {
+      "id": "ccss_hsf_if_b_6__g1",
+      "concept": "ccss_hsf_if_b_6",
+      "text": {
+        "en": "A tank holds 100 litres of water at time 0 minutes. After 4 minutes it holds 60 litres. What is the average rate of change of the water volume, in litres per minute?",
+        "de": "Ein Tank enthält zum Zeitpunkt 0 Minuten 100 Liter Wasser. Nach 4 Minuten enthält er 60 Liter. Wie groß ist die durchschnittliche Änderungsrate des Wasservolumens in Litern pro Minute?",
+        "tr": "Bir tank 0 dakikada 100 litre su tutar. 4 dakika sonra 60 litre tutar. Su hacminin ortalama değişim oranı, dakika başına litre cinsinden nedir?",
+        "es": "Un tanque contiene 100 litros de agua en el tiempo 0 minutos. Después de 4 minutos contiene 60 litros. ¿Cuál es la tasa de cambio promedio del volumen de agua, en litros por minuto?"
+      },
+      "answer": "-10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "litres",
+          "text": {
+            "en": "litres",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litros"
+          }
+        },
+        {
+          "id": "average_rate_of_change",
+          "text": {
+            "en": "average rate of change",
+            "de": "durchschnittliche Änderungsrate",
+            "tr": "ortalama değişim oranı",
+            "es": "tasa de cambio promedio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_b_6__g2",
+      "concept": "ccss_hsf_if_b_6",
+      "text": {
+        "en": "A tank holds 20 litres of water at time 0 minutes. After 5 minutes it holds 45 litres. What is the average rate of change of the water volume, in litres per minute?",
+        "de": "Ein Tank enthält zum Zeitpunkt 0 Minuten 20 Liter Wasser. Nach 5 Minuten enthält er 45 Liter. Wie groß ist die durchschnittliche Änderungsrate des Wasservolumens in Litern pro Minute?",
+        "tr": "Bir tank 0 dakikada 20 litre su tutar. 5 dakika sonra 45 litre tutar. Su hacminin ortalama değişim oranı, dakika başına litre cinsinden nedir?",
+        "es": "Un tanque contiene 20 litros de agua en el tiempo 0 minutos. Después de 5 minutos contiene 45 litros. ¿Cuál es la tasa de cambio promedio del volumen de agua, en litros por minuto?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "litres",
+          "text": {
+            "en": "litres",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litros"
+          }
+        },
+        {
+          "id": "average_rate_of_change",
+          "text": {
+            "en": "average rate of change",
+            "de": "durchschnittliche Änderungsrate",
+            "tr": "ortalama değişim oranı",
+            "es": "tasa de cambio promedio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_b_6__g4",
+      "concept": "ccss_hsf_if_b_6",
+      "text": {
+        "en": "For $f(x) = x^2$, find the average rate of change of $f$ from $x = 1$ to $x = 3$.",
+        "de": "Für $f(x) = x^2$ bestimme die durchschnittliche Änderungsrate von $f$ von $x = 1$ bis $x = 3$.",
+        "tr": "$f(x) = x^2$ için, $x = 1$ ile $x = 3$ arasında $f$ fonksiyonunun ortalama değişim oranını bulun.",
+        "es": "Para $f(x) = x^2$, calcula la tasa de cambio promedio de $f$ desde $x = 1$ hasta $x = 3$."
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "average_rate_of_change",
+          "text": {
+            "en": "average rate of change",
+            "de": "durchschnittliche Änderungsrate",
+            "tr": "ortalama değişim oranı",
+            "es": "tasa de cambio promedio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_b_6__g5",
+      "concept": "ccss_hsf_if_b_6",
+      "text": {
+        "en": "For $f(x) = x^2$, find the average rate of change of $f$ from $x = 2$ to $x = 5$.",
+        "de": "Für $f(x) = x^2$ bestimme die durchschnittliche Änderungsrate von $f$ von $x = 2$ bis $x = 5$.",
+        "tr": "$f(x) = x^2$ için, $x = 2$ ile $x = 5$ arasında $f$ fonksiyonunun ortalama değişim oranını bulun.",
+        "es": "Para $f(x) = x^2$, calcula la tasa de cambio promedio de $f$ desde $x = 2$ hasta $x = 5$."
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "average_rate_of_change",
+          "text": {
+            "en": "average rate of change",
+            "de": "durchschnittliche Änderungsrate",
+            "tr": "ortalama değişim oranı",
+            "es": "tasa de cambio promedio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_b_6__g6",
+      "concept": "ccss_hsf_if_b_6",
+      "text": {
+        "en": "For $f(x) = x^2$, find the average rate of change of $f$ from $x = 0$ to $x = 4$.",
+        "de": "Für $f(x) = x^2$ bestimme die durchschnittliche Änderungsrate von $f$ von $x = 0$ bis $x = 4$.",
+        "tr": "$f(x) = x^2$ için, $x = 0$ ile $x = 4$ arasında $f$ fonksiyonunun ortalama değişim oranını bulun.",
+        "es": "Para $f(x) = x^2$, calcula la tasa de cambio promedio de $f$ desde $x = 0$ hasta $x = 4$."
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "average_rate_of_change",
+          "text": {
+            "en": "average rate of change",
+            "de": "durchschnittliche Änderungsrate",
+            "tr": "ortalama değişim oranı",
+            "es": "tasa de cambio promedio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_b_6__g7",
+      "concept": "ccss_hsf_if_b_6",
+      "text": {
+        "en": "Find the average rate of change of $h(x) = -2x + 7$ from $x = 0$ to $x = 6$.",
+        "de": "Bestimme die durchschnittliche Änderungsrate von $h(x) = -2x + 7$ von $x = 0$ bis $x = 6$.",
+        "tr": "$h(x) = -2x + 7$ fonksiyonunun $x = 0$ ile $x = 6$ arasındaki ortalama değişim oranını bulun.",
+        "es": "Calcula la tasa de cambio promedio de $h(x) = -2x + 7$ desde $x = 0$ hasta $x = 6$."
+      },
+      "answer": "-2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "average_rate_of_change",
+          "text": {
+            "en": "average rate of change",
+            "de": "durchschnittliche Änderungsrate",
+            "tr": "ortalama değişim oranı",
+            "es": "tasa de cambio promedio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_b_6__g8",
+      "concept": "ccss_hsf_if_b_6",
+      "text": {
+        "en": "Find the average rate of change of $h(x) = 3x + 5$ from $x = 1$ to $x = 4$.",
+        "de": "Bestimme die durchschnittliche Änderungsrate von $h(x) = 3x + 5$ von $x = 1$ bis $x = 4$.",
+        "tr": "$h(x) = 3x + 5$ fonksiyonunun $x = 1$ ile $x = 4$ arasındaki ortalama değişim oranını bulun.",
+        "es": "Calcula la tasa de cambio promedio de $h(x) = 3x + 5$ desde $x = 1$ hasta $x = 4$."
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "average_rate_of_change",
+          "text": {
+            "en": "average rate of change",
+            "de": "durchschnittliche Änderungsrate",
+            "tr": "ortalama değişim oranı",
+            "es": "tasa de cambio promedio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

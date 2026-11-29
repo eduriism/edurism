@@ -1,0 +1,244 @@
+{
+  "concept": "ccss_k_cc_b_4_c",
+  "assessable": true,
+  "stats": {
+    "candidates": 30,
+    "rejected_by_code": 0,
+    "accepted_by_check": 16
+  },
+  "questions": [
+    {
+      "id": "ccss_k_cc_b_4_c__g1",
+      "concept": "ccss_k_cc_b_4_c",
+      "text": {
+        "en": "Lena counts the coins in a jar. She counts 7, then the next number she says is what?",
+        "de": "Lena zählt die Münzen in einem Glas. Sie zählt 7, dann ist die nächste Zahl, die sie sagt, welche?",
+        "tr": "Lena kavanozdaki madeni paraları sayıyor. 7 sayıyor, sonra söylediği bir sonraki sayı nedir?",
+        "es": "Lena cuenta las monedas de un frasco. Cuenta 7, y el siguiente número que dice es ¿cuál?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "coin",
+          "text": {
+            "en": "coins",
+            "de": "Münzen",
+            "tr": "madeni para",
+            "es": "monedas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_cc_b_4_c__g2",
+      "concept": "ccss_k_cc_b_4_c",
+      "text": {
+        "en": "The number after 19 in counting order is what number?",
+        "de": "Die Zahl nach 19 in der Zählreihenfolge ist welche Zahl?",
+        "tr": "Sayma sırasında 19'dan sonra gelen sayı hangisidir?",
+        "es": "El número que va después del 19 en el orden de conteo es ¿qué número?"
+      },
+      "answer": "20",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "order",
+          "text": {
+            "en": "order",
+            "de": "Zählreihenfolge",
+            "tr": "sıra",
+            "es": "orden"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_cc_b_4_c__g3",
+      "concept": "ccss_k_cc_b_4_c",
+      "text": {
+        "en": "A jar has 10 marbles. Then 2 more marbles are added, one at a time, adding exactly one each time. How many marbles are in the jar after the last one is added?",
+        "de": "Ein Glas hat 10 Murmeln. Dann werden 2 weitere Murmeln hinzugefügt, eine nach der anderen, jedes Mal genau eine. Wie viele Murmeln sind im Glas, nachdem die letzte hinzugefügt wurde?",
+        "tr": "Bir kavanozda 10 bilye var. Sonra 2 bilye daha, her seferinde tam olarak bir tane olacak şekilde tek tek ekleniyor. Son bilye eklendikten sonra kavanozda kaç bilye vardır?",
+        "es": "Un frasco tiene 10 canicas. Luego se añaden 2 canicas más, una a la vez, añadiendo exactamente una cada vez. ¿Cuántas canicas hay en el frasco después de añadir la última?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "marbles",
+          "text": {
+            "en": "marbles",
+            "de": "Murmeln",
+            "tr": "bilye",
+            "es": "canicas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_cc_b_4_c__g4",
+      "concept": "ccss_k_cc_b_4_c",
+      "text": {
+        "en": "The number after 4 in counting order is what number?",
+        "de": "Die Zahl nach 4 in der Zählreihenfolge ist welche Zahl?",
+        "tr": "Sayma sırasında 4'ten sonra gelen sayı hangisidir?",
+        "es": "El número que va después del 4 en el orden de conteo es ¿qué número?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "order",
+          "text": {
+            "en": "order",
+            "de": "Zählreihenfolge",
+            "tr": "sıra",
+            "es": "orden"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_cc_b_4_c__g6",
+      "concept": "ccss_k_cc_b_4_c",
+      "text": {
+        "en": "A ribbon is 6 cm long. A second ribbon is exactly 1 cm longer. How long is the second ribbon in centimetres?",
+        "de": "Ein Band ist 6 cm lang. Ein zweites Band ist genau 1 cm länger. Wie lang ist das zweite Band in Zentimetern?",
+        "tr": "Bir kurdele 6 cm uzunluğundadır. İkinci kurdele tam olarak 1 cm daha uzundur. İkinci kurdelenin uzunluğu santimetre cinsinden kaçtır?",
+        "es": "Una cinta mide 6 cm de largo. Una segunda cinta es exactamente 1 cm más larga. ¿Cuánto mide de largo la segunda cinta, en centímetros?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "ribbon",
+          "text": {
+            "en": "ribbon",
+            "de": "Band",
+            "tr": "kurdele",
+            "es": "cinta"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_cc_b_4_c__g7",
+      "concept": "ccss_k_cc_b_4_c",
+      "text": {
+        "en": "A shelf holds 5 books. Ben puts one book on top of the pile on that shelf. The shelf then holds how many books?",
+        "de": "Ein Regal hat 5 Bücher. Ben legt ein Buch oben auf den Stapel in diesem Regal. Wie viele Bücher hat das Regal dann?",
+        "tr": "Bir rafta 5 kitap var. Ben, o raftaki yığının üstüne bir kitap koyuyor. Bu durumda rafta kaç kitap olur?",
+        "es": "Una estantería tiene 5 libros. Ben pone un libro encima de la pila de esa estantería. Entonces, ¿cuántos libros tiene la estantería?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "shelf",
+          "text": {
+            "en": "shelf",
+            "de": "Regal",
+            "tr": "raf",
+            "es": "estantería"
+          }
+        },
+        {
+          "id": "pile",
+          "text": {
+            "en": "pile",
+            "de": "Stapel",
+            "tr": "yığın",
+            "es": "pila"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_cc_b_4_c__g8",
+      "concept": "ccss_k_cc_b_4_c",
+      "text": {
+        "en": "Lena counts the coins in a jar. She counts 13, then the next number she says is what?",
+        "de": "Lena zählt die Münzen in einem Glas. Sie zählt 13, dann ist die nächste Zahl, die sie sagt, welche?",
+        "tr": "Lena kavanozdaki madeni paraları sayıyor. 13 sayıyor, sonra söylediği bir sonraki sayı nedir?",
+        "es": "Lena cuenta las monedas de un frasco. Cuenta 13, y el siguiente número que dice es ¿cuál?"
+      },
+      "answer": "14",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "coin",
+          "text": {
+            "en": "coins",
+            "de": "Münzen",
+            "tr": "madeni para",
+            "es": "monedas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

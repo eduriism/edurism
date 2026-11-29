@@ -1,0 +1,237 @@
+{
+  "concept": "ccss_4_oa_b_4",
+  "assessable": true,
+  "stats": {
+    "candidates": 18,
+    "rejected_by_code": 12,
+    "accepted_by_check": 8
+  },
+  "questions": [
+    {
+      "id": "ccss_4_oa_b_4__g1",
+      "concept": "ccss_4_oa_b_4",
+      "text": {
+        "en": "Find the number of multiples of 9 that are greater than 0 and less than or equal to 100.",
+        "de": "Finde die Anzahl der Vielfachen von 9, die größer als 0 und kleiner oder gleich 100 sind.",
+        "es": "Encuentra el número de múltiplos de 9 que sean mayores que 0 y menores o iguales que 100.",
+        "tr": "0'dan büyük ve 100'den küçük veya eşit olan, 9'un kaç tane katı olduğunu bulun."
+      },
+      "answer": "11",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "multiple",
+          "text": {
+            "en": "multiples",
+            "de": "Vielfachen",
+            "es": "múltiplos",
+            "tr": "katı"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "es": "machine",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_oa_b_4__g2",
+      "concept": "ccss_4_oa_b_4",
+      "text": {
+        "en": "Is 63 a multiple of 7? Answer 1 for yes and 0 for no.",
+        "de": "Ist 63 ein Vielfaches von 7? Antworte mit 1 für ja und 0 für nein.",
+        "tr": "63, 7'nin katı mı? Evet için 1, hayır için 0 yazın.",
+        "es": "¿Es 63 un múltiplo de 7? Responde 1 si es sí y 0 si es no."
+      },
+      "answer": "1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "multiple",
+          "text": {
+            "en": "multiple",
+            "de": "Vielfaches",
+            "tr": "katı",
+            "es": "múltiplo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_oa_b_4__g3",
+      "concept": "ccss_4_oa_b_4",
+      "text": {
+        "en": "Find the number of multiples of 6 that are greater than 0 and less than or equal to 100.",
+        "de": "Finde die Anzahl der Vielfachen von 6, die größer als 0 und kleiner oder gleich 100 sind.",
+        "es": "Encuentra el número de múltiplos de 6 que sean mayores que 0 y menores o iguales que 100.",
+        "tr": "0'dan büyük ve 100'den küçük veya eşit olan, 6'nın kaç tane katı olduğunu bulun."
+      },
+      "answer": "16",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "multiple",
+          "text": {
+            "en": "multiples",
+            "de": "Vielfachen",
+            "es": "múltiplos",
+            "tr": "katı"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "es": "machine",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_oa_b_4__g4",
+      "concept": "ccss_4_oa_b_4",
+      "text": {
+        "en": "A shop sells 45 pencils. It puts them in packs of 9 pencils with none left over. How many packs can it make?",
+        "de": "Ein Laden verkauft 45 Bleistifte. Er packt sie in Packungen zu je 9 Bleistiften, ohne dass etwas übrig bleibt. Wie viele Packungen kann er machen?",
+        "tr": "Bir dükkân 45 kalem satıyor. Kalemleri her biri 9 kalemlik paketlere koyuyor ve hiç kalem artmıyor. Dükkân kaç paket yapabilir?",
+        "es": "Una tienda vende 45 lápices. Los pone en paquetes de 9 lápices sin que sobre ninguno. ¿Cuántos paquetes puede hacer?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_oa_b_4__g5",
+      "concept": "ccss_4_oa_b_4",
+      "text": {
+        "en": "Find the number of multiples of 7 that are greater than 0 and less than or equal to 50.",
+        "de": "Finde die Anzahl der Vielfachen von 7, die größer als 0 und kleiner oder gleich 50 sind.",
+        "es": "Encuentra el número de múltiplos de 7 que sean mayores que 0 y menores o iguales que 50.",
+        "tr": "0'dan büyük ve 50'den küçük veya eşit olan, 7'nin kaç tane katı olduğunu bulun."
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "multiple",
+          "text": {
+            "en": "multiples",
+            "de": "Vielfachen",
+            "es": "múltiplos",
+            "tr": "katı"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "es": "machine",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_oa_b_4__g6",
+      "concept": "ccss_4_oa_b_4",
+      "text": {
+        "en": "Is 48 a multiple of 6? Answer 1 for yes and 0 for no.",
+        "de": "Ist 48 ein Vielfaches von 6? Antworte mit 1 für ja und 0 für nein.",
+        "tr": "48, 6'nın katı mı? Evet için 1, hayır için 0 yazın.",
+        "es": "¿Es 48 un múltiplo de 6? Responde 1 si es sí y 0 si es no."
+      },
+      "answer": "1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "multiple",
+          "text": {
+            "en": "multiple",
+            "de": "Vielfaches",
+            "tr": "katı",
+            "es": "múltiplo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_oa_b_4__g7",
+      "concept": "ccss_4_oa_b_4",
+      "text": {
+        "en": "A shop sells 48 pencils. It puts them in packs of 6 pencils with none left over. How many packs can it make?",
+        "de": "Ein Laden verkauft 48 Bleistifte. Er packt sie in Packungen zu je 6 Bleistiften, ohne dass etwas übrig bleibt. Wie viele Packungen kann er machen?",
+        "tr": "Bir dükkân 48 kalem satıyor. Kalemleri her biri 6 kalemlik paketlere koyuyor ve hiç kalem artmıyor. Dükkân kaç paket yapabilir?",
+        "es": "Una tienda vende 48 lápices. Los pone en paquetes de 6 lápices sin que sobre ninguno. ¿Cuántos paquetes puede hacer?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_oa_b_4__g8",
+      "concept": "ccss_4_oa_b_4",
+      "text": {
+        "en": "A shop sells 72 pencils. It puts them in packs of 8 pencils with none left over. How many packs can it make?",
+        "de": "Ein Laden verkauft 72 Bleistifte. Er packt sie in Packungen zu je 8 Bleistiften, ohne dass etwas übrig bleibt. Wie viele Packungen kann er machen?",
+        "tr": "Bir dükkân 72 kalem satıyor. Kalemleri her biri 8 kalemlik paketlere koyuyor ve hiç kalem artmıyor. Dükkân kaç paket yapabilir?",
+        "es": "Una tienda vende 72 lápices. Los pone en paquetes de 8 lápices sin que sobre ninguno. ¿Cuántos paquetes puede hacer?"
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

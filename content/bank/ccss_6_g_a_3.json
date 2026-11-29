@@ -1,0 +1,312 @@
+{
+  "concept": "ccss_6_g_a_3",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_6_g_a_3__g1",
+      "concept": "ccss_6_g_a_3",
+      "text": {
+        "en": "A polygon has vertices at $(2, 3)$ and $(2, 9)$. What is the length of the side joining these two points?",
+        "de": "Ein Vieleck hat Eckpunkte bei $(2, 3)$ und $(2, 9)$. Wie lang ist die Seite, die diese beiden Punkte verbindet?",
+        "tr": "Bir çokgenin köşeleri $(2, 3)$ ve $(2, 9)$ noktalarındadır. Bu iki noktayı birleştiren kenarın uzunluğu nedir?",
+        "es": "Un polígono tiene vértices en $(2, 3)$ y $(2, 9)$. ¿Cuál es la longitud del lado que une estos dos puntos?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "vertex",
+          "text": {
+            "en": "vertices",
+            "de": "Eckpunkte",
+            "tr": "köşeleri",
+            "es": "vértices"
+          }
+        },
+        {
+          "id": "side",
+          "text": {
+            "en": "side",
+            "de": "Seite",
+            "tr": "kenarın",
+            "es": "lado"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_g_a_3__g2",
+      "concept": "ccss_6_g_a_3",
+      "text": {
+        "en": "A triangle has corners at $(0, 0)$, $(3, 0)$ and $(0, 8)$. How many units long is the side from $(0, 0)$ to $(0, 8)$?",
+        "de": "Ein Dreieck hat Ecken bei $(0, 0)$, $(3, 0)$ und $(0, 8)$. Wie viele Einheiten lang ist die Seite von $(0, 0)$ bis $(0, 8)$?",
+        "tr": "Bir üçgenin köşeleri $(0, 0)$, $(3, 0)$ ve $(0, 8)$ noktalarındadır. $(0, 0)$ noktasından $(0, 8)$ noktasına kadar olan kenar kaç birim uzunluğundadır?",
+        "es": "Un triángulo tiene esquinas en $(0, 0)$, $(3, 0)$ y $(0, 8)$. ¿Cuántas unidades mide el lado desde $(0, 0)$ hasta $(0, 8)$?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "triangle",
+          "text": {
+            "en": "triangle",
+            "de": "Dreieck",
+            "tr": "üçgenin",
+            "es": "triángulo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_g_a_3__g3",
+      "concept": "ccss_6_g_a_3",
+      "text": {
+        "en": "Two corners of a rectangle on a grid are $(4, 1)$ and $(10, 1)$. What is the length of the side between these corners?",
+        "de": "Zwei Ecken eines Rechtecks auf einem Gitter sind $(4, 1)$ und $(10, 1)$. Wie lang ist die Seite zwischen diesen Ecken?",
+        "tr": "Bir ızgara üzerindeki bir dikdörtgenin iki köşesi $(4, 1)$ ve $(10, 1)$ noktalarındadır. Bu köşeler arasındaki kenarın uzunluğu nedir?",
+        "es": "Dos esquinas de un rectángulo en una cuadrícula son $(4, 1)$ y $(10, 1)$. ¿Cuál es la longitud del lado entre estas esquinas?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "corner",
+          "text": {
+            "en": "corners",
+            "de": "Ecken",
+            "tr": "köşesi",
+            "es": "esquinas"
+          }
+        },
+        {
+          "id": "grid",
+          "text": {
+            "en": "grid",
+            "de": "Gitter",
+            "tr": "ızgara",
+            "es": "cuadrícula"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_g_a_3__g4",
+      "concept": "ccss_6_g_a_3",
+      "text": {
+        "en": "A park map uses one unit for each metre. A path runs from the point $(4, 3)$ to the point $(4, 11)$. How many metres long is the path?",
+        "de": "Eine Parkkarte verwendet für jeden Meter eine Einheit. Ein Weg verläuft vom Punkt $(4, 3)$ zum Punkt $(4, 11)$. Wie viele Meter lang ist der Weg?",
+        "tr": "Bir park haritasında her metre için bir birim kullanılmaktadır. Bir yol $(4, 3)$ noktasından $(4, 11)$ noktasına kadar uzanmaktadır. Yol kaç metre uzunluğundadır?",
+        "es": "Un mapa de un parque usa una unidad por cada metro. Un sendero va desde el punto $(4, 3)$ hasta el punto $(4, 11)$. ¿Cuántos metros mide el sendero?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "path",
+          "text": {
+            "en": "path",
+            "de": "Weg",
+            "tr": "yol",
+            "es": "sendero"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_g_a_3__g5",
+      "concept": "ccss_6_g_a_3",
+      "text": {
+        "en": "A polygon has vertices at $(2, 1)$ and $(2, 7)$. What is the length of the side joining these two points?",
+        "de": "Ein Vieleck hat Eckpunkte bei $(2, 1)$ und $(2, 7)$. Wie lang ist die Seite, die diese beiden Punkte verbindet?",
+        "tr": "Bir çokgenin köşeleri $(2, 1)$ ve $(2, 7)$ noktalarındadır. Bu iki noktayı birleştiren kenarın uzunluğu nedir?",
+        "es": "Un polígono tiene vértices en $(2, 1)$ y $(2, 7)$. ¿Cuál es la longitud del lado que une estos dos puntos?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "vertex",
+          "text": {
+            "en": "vertices",
+            "de": "Eckpunkte",
+            "tr": "köşeleri",
+            "es": "vértices"
+          }
+        },
+        {
+          "id": "side",
+          "text": {
+            "en": "side",
+            "de": "Seite",
+            "tr": "kenarın",
+            "es": "lado"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_g_a_3__g6",
+      "concept": "ccss_6_g_a_3",
+      "text": {
+        "en": "A quadrilateral has vertices at $(2, 1)$, $(2, 6)$, $(5, 6)$ and $(5, 1)$. Find the length of the side from $(2, 1)$ to $(2, 6)$.",
+        "de": "Ein Viereck hat Eckpunkte bei $(2, 1)$, $(2, 6)$, $(5, 6)$ und $(5, 1)$. Berechne die Länge der Seite von $(2, 1)$ bis $(2, 6)$.",
+        "tr": "Bir dörtgenin köşeleri $(2, 1)$, $(2, 6)$, $(5, 6)$ ve $(5, 1)$ noktalarındadır. $(2, 1)$ noktasından $(2, 6)$ noktasına kadar olan kenarın uzunluğunu bulunuz.",
+        "es": "Un cuadrilátero tiene vértices en $(2, 1)$, $(2, 6)$, $(5, 6)$ y $(5, 1)$. Halla la longitud del lado desde $(2, 1)$ hasta $(2, 6)$."
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "quadrilateral",
+          "text": {
+            "en": "quadrilateral",
+            "de": "Viereck",
+            "tr": "dörtgenin",
+            "es": "cuadrilátero"
+          }
+        },
+        {
+          "id": "vertex",
+          "text": {
+            "en": "vertices",
+            "de": "Eckpunkte",
+            "tr": "köşeleri",
+            "es": "vértices"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_g_a_3__g7",
+      "concept": "ccss_6_g_a_3",
+      "text": {
+        "en": "Two corners of a rectangle on a grid are $(2, 1)$ and $(9, 1)$. What is the length of the side between these corners?",
+        "de": "Zwei Ecken eines Rechtecks auf einem Gitter sind $(2, 1)$ und $(9, 1)$. Wie lang ist die Seite zwischen diesen Ecken?",
+        "tr": "Bir ızgara üzerindeki bir dikdörtgenin iki köşesi $(2, 1)$ ve $(9, 1)$ noktalarındadır. Bu köşeler arasındaki kenarın uzunluğu nedir?",
+        "es": "Dos esquinas de un rectángulo en una cuadrícula son $(2, 1)$ y $(9, 1)$. ¿Cuál es la longitud del lado entre estas esquinas?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "corner",
+          "text": {
+            "en": "corners",
+            "de": "Ecken",
+            "tr": "köşesi",
+            "es": "esquinas"
+          }
+        },
+        {
+          "id": "grid",
+          "text": {
+            "en": "grid",
+            "de": "Gitter",
+            "tr": "ızgara",
+            "es": "cuadrícula"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_g_a_3__g8",
+      "concept": "ccss_6_g_a_3",
+      "text": {
+        "en": "A triangle has corners at $(0, 0)$, $(5, 0)$ and $(0, 12)$. How many units long is the side from $(0, 0)$ to $(0, 12)$?",
+        "de": "Ein Dreieck hat Ecken bei $(0, 0)$, $(5, 0)$ und $(0, 12)$. Wie viele Einheiten lang ist die Seite von $(0, 0)$ bis $(0, 12)$?",
+        "tr": "Bir üçgenin köşeleri $(0, 0)$, $(5, 0)$ ve $(0, 12)$ noktalarındadır. $(0, 0)$ noktasından $(0, 12)$ noktasına kadar olan kenar kaç birim uzunluğundadır?",
+        "es": "Un triángulo tiene esquinas en $(0, 0)$, $(5, 0)$ y $(0, 12)$. ¿Cuántas unidades mide el lado desde $(0, 0)$ hasta $(0, 12)$?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "triangle",
+          "text": {
+            "en": "triangle",
+            "de": "Dreieck",
+            "tr": "üçgenin",
+            "es": "triángulo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

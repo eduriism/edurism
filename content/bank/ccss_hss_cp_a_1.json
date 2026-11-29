@@ -1,0 +1,269 @@
+{
+  "concept": "ccss_hss_cp_a_1",
+  "assessable": true,
+  "stats": {
+    "candidates": 16,
+    "rejected_by_code": 12,
+    "accepted_by_check": 11
+  },
+  "questions": [
+    {
+      "id": "ccss_hss_cp_a_1_1",
+      "concept": "ccss_hss_cp_a_1",
+      "answer": "12",
+      "answer_type": "integer",
+      "text": {
+        "de": "Ein Schüler wählt einen zufälligen Buchstaben aus dem Wort „cat“ und einen zufälligen Buchstaben aus dem Wort „meow“. Wie viele Ergebnisse gibt es im Ergebnisraum?",
+        "en": "A student picks a random letter from the word ”cat” and a random letter from the word ”meow.” How many outcomes are in the sample space?",
+        "tr": "Bir öğrenci \"cat\" kelimesinden rastgele bir harf ve \"meow\" kelimesinden rastgele bir harf seçiyor. Örnek uzayda kaç sonuç vardır?",
+        "es": "Un estudiante elige una letra al azar de la palabra \"cat\" y una letra al azar de la palabra \"meow\". ¿Cuántos resultados hay en el espacio muestral?"
+      },
+      "key_terms": [
+        {
+          "id": "random",
+          "text": {
+            "de": "zufällig",
+            "en": "random",
+            "tr": "rastgele",
+            "es": "al azar"
+          }
+        },
+        {
+          "id": "outcomes",
+          "text": {
+            "de": "Ergebnisse",
+            "en": "outcomes",
+            "tr": "sonuç",
+            "es": "resultados"
+          }
+        },
+        {
+          "id": "sample_space",
+          "text": {
+            "de": "Ergebnisraum",
+            "en": "sample space",
+            "tr": "örnek uzay",
+            "es": "espacio muestral"
+          }
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "im_9_12",
+      "source_ref": {
+        "name": "Illustrative Mathematics, IM 9–12 Math, Geometry, Unit 8, Lesson 3, Practice Problem 2, part 1",
+        "url": "https://im.kendallhunt.com/HS/students/2/8/3/practice.html"
+      },
+      "origin": "imported",
+      "review": "human"
+    },
+    {
+      "id": "ccss_hss_cp_a_1__g1",
+      "concept": "ccss_hss_cp_a_1",
+      "text": {
+        "en": "A class of 30 students has 12 students who play football and 10 students who play chess, with 4 students doing both. How many students play football or chess?",
+        "de": "Eine Klasse hat 30 Schülerinnen und Schüler. 12 Schülerinnen und Schüler spielen Fußball und 10 Schülerinnen und Schüler spielen Schach. 4 Schülerinnen und Schüler machen beides. Wie viele Schülerinnen und Schüler spielen Fußball oder Schach?",
+        "tr": "30 öğrencisi olan bir sınıfta 12 öğrenci futbol oynuyor, 10 öğrenci satranç oynuyor ve 4 öğrenci ikisini de yapıyor. Futbol veya satranç oynayan kaç öğrenci vardır?",
+        "es": "Una clase de 30 estudiantes tiene 12 estudiantes que juegan al fútbol y 10 estudiantes que juegan al ajedrez, y 4 estudiantes hacen ambas cosas. ¿Cuántos estudiantes juegan al fútbol o al ajedrez?"
+      },
+      "answer": "18",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_cp_a_1__g2",
+      "concept": "ccss_hss_cp_a_1",
+      "text": {
+        "en": "A bag has 4 red balls and 6 blue balls. How many outcomes are in the event that the ball is not red?",
+        "de": "Eine Tasche enthält 4 rote Kugeln und 6 blaue Kugeln. Wie viele Ergebnisse gibt es beim Ereignis, dass die Kugel nicht rot ist?",
+        "tr": "Bir torbada 4 kırmızı top ve 6 mavi top var. Topun kırmızı olmadığı olayda kaç sonuç vardır?",
+        "es": "Una bolsa tiene 4 bolas rojas y 6 bolas azules. ¿Cuántos resultados hay en el suceso de que la bola no sea roja?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "outcome",
+          "text": {
+            "en": "outcomes",
+            "de": "Ergebnisse",
+            "tr": "sonuç",
+            "es": "resultados"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_cp_a_1__g3",
+      "concept": "ccss_hss_cp_a_1",
+      "text": {
+        "en": "A spinner has 8 equal sections numbered 1 to 8. What is the probability that the result is not an even number?",
+        "de": "Ein Glücksrad hat 8 gleich große Felder, nummeriert von 1 bis 8. Wie groß ist die Wahrscheinlichkeit, dass das Ergebnis keine gerade Zahl ist?",
+        "tr": "Bir çarkıfelek, 1'den 8'e kadar numaralandırılmış 8 eşit bölümden oluşuyor. Sonucun çift sayı olmaması olasılığı nedir?",
+        "es": "Una ruleta tiene 8 sectores iguales numerados del 1 al 8. ¿Cuál es la probabilidad de que el resultado no sea un número par?"
+      },
+      "answer": "0.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "even",
+          "text": {
+            "en": "even",
+            "de": "gerade",
+            "tr": "çift",
+            "es": "par"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_cp_a_1__g4",
+      "concept": "ccss_hss_cp_a_1",
+      "text": {
+        "en": "A spinner has 10 equal sections numbered 1 to 10. What is the probability that the result is not an even number?",
+        "de": "Ein Glücksrad hat 10 gleich große Felder, die von 1 bis 10 nummeriert sind. Wie groß ist die Wahrscheinlichkeit, dass das Ergebnis keine gerade Zahl ist?",
+        "tr": "Bir çarkıfelek, 1'den 10'a kadar numaralandırılmış 10 eşit bölümden oluşuyor. Sonucun çift sayı olmaması olasılığı nedir?",
+        "es": "Una ruleta tiene 10 sectores iguales numerados del 1 al 10. ¿Cuál es la probabilidad de que el resultado no sea un número par?"
+      },
+      "answer": "0.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "even",
+          "text": {
+            "en": "even",
+            "de": "gerade",
+            "tr": "çift",
+            "es": "par"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_cp_a_1__g5",
+      "concept": "ccss_hss_cp_a_1",
+      "text": {
+        "en": "Two fair coins are tossed. What is the probability that both coins show heads, given that the event 'at least one head' has happened? Give the answer as a fraction.",
+        "de": "Zwei faire Münzen werden geworfen. Wie groß ist die Wahrscheinlichkeit, dass beide Münzen Kopf zeigen, unter der Bedingung, dass das Ereignis „mindestens einmal Kopf“ eingetreten ist? Gib die Antwort als Bruch an.",
+        "tr": "İki adil madeni para atılıyor. 'En az bir yazı' olayının gerçekleştiği bilindiğine göre, iki paranın da yazı gelmesi olasılığı nedir? Cevabı kesir olarak veriniz.",
+        "es": "Se lanzan dos monedas equilibradas. ¿Cuál es la probabilidad de que ambas monedas muestren cara, sabiendo que ha ocurrido el suceso 'al menos una cara'? Da la respuesta como fracción."
+      },
+      "answer": "1/3",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "event",
+          "text": {
+            "en": "event",
+            "de": "Ereignis",
+            "tr": "olay",
+            "es": "suceso"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_cp_a_1__g6",
+      "concept": "ccss_hss_cp_a_1",
+      "text": {
+        "en": "A class of 40 students has 18 students who play football and 15 students who play chess, with 6 students doing both. How many students play football or chess?",
+        "de": "Eine Klasse hat 40 Schülerinnen und Schüler. 18 Schülerinnen und Schüler spielen Fußball und 15 Schülerinnen und Schüler spielen Schach. 6 Schülerinnen und Schüler machen beides. Wie viele Schülerinnen und Schüler spielen Fußball oder Schach?",
+        "tr": "40 öğrencisi olan bir sınıfta 18 öğrenci futbol oynuyor, 15 öğrenci satranç oynuyor ve 6 öğrenci ikisini de yapıyor. Futbol veya satranç oynayan kaç öğrenci vardır?",
+        "es": "Una clase de 40 estudiantes tiene 18 estudiantes que juegan al fútbol y 15 estudiantes que juegan al ajedrez, y 6 estudiantes hacen ambas cosas. ¿Cuántos estudiantes juegan al fútbol o al ajedrez?"
+      },
+      "answer": "27",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_cp_a_1__g7",
+      "concept": "ccss_hss_cp_a_1",
+      "text": {
+        "en": "A bag has 3 red balls and 5 blue balls. How many outcomes are in the event that the ball is not red?",
+        "de": "Eine Tasche enthält 3 rote Bälle und 5 blaue Bälle. Wie viele Ergebnisse gibt es im Ereignis, dass der Ball nicht rot ist?",
+        "tr": "Bir torbada 3 kırmızı top ve 5 mavi top var. Topun kırmızı olmadığı olayda kaç sonuç vardır?",
+        "es": "Una bolsa tiene 3 bolas rojas y 5 bolas azules. ¿Cuántos resultados hay en el suceso de que la bola no sea roja?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "outcome",
+          "text": {
+            "en": "outcomes",
+            "de": "Ergebnisse",
+            "tr": "sonuç",
+            "es": "resultados"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

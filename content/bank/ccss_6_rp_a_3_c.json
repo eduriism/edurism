@@ -1,0 +1,200 @@
+{
+  "concept": "ccss_6_rp_a_3_c",
+  "assessable": true,
+  "stats": {
+    "candidates": 13,
+    "rejected_by_code": 0,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_6_rp_a_3_c__g1",
+      "concept": "ccss_6_rp_a_3_c",
+      "text": {
+        "en": "What is 15% of 60?",
+        "tr": "60'ın %15'i nedir?",
+        "es": "¿Cuánto es el 15% de 60?"
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_rp_a_3_c__g2",
+      "concept": "ccss_6_rp_a_3_c",
+      "text": {
+        "en": "What is 30% of 200?",
+        "tr": "200'ün %30'u nedir?",
+        "es": "¿Cuánto es el 30% de 200?"
+      },
+      "answer": "60",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_rp_a_3_c__g3",
+      "concept": "ccss_6_rp_a_3_c",
+      "text": {
+        "en": "18 is 30% of a number. What is the number?",
+        "de": "18 ist 30 % einer Zahl. Wie lautet die Zahl?",
+        "tr": "18, bir sayinin %30'udur. Bu sayı nedir?",
+        "es": "18 es el 30% de un número. ¿Cuál es el número?"
+      },
+      "answer": "60",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_rp_a_3_c__g4",
+      "concept": "ccss_6_rp_a_3_c",
+      "text": {
+        "en": "24 is 40% of a number. What is the number?",
+        "de": "24 ist 40\\% einer Zahl. Wie lautet die Zahl?",
+        "tr": "24, bir sayinin %40'ıdır. Bu sayı nedir?",
+        "es": "24 es el 40% de un número. ¿Cuál es el número?"
+      },
+      "answer": "60",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_rp_a_3_c__g5",
+      "concept": "ccss_6_rp_a_3_c",
+      "text": {
+        "en": "A school has 150 pupils. 20% of the pupils walk to school. How many pupils walk to school?",
+        "de": "Eine Schule hat 150 Schüler. 20% der Schüler gehen zu Fuß zur Schule. Wie viele Schüler gehen zu Fuß zur Schule?",
+        "tr": "Bir okulda 150 öğrenci var. Öğrencilerin %20'si okula yürüyerek gider. Kaç öğrenci okula yürüyerek gider?",
+        "es": "Una escuela tiene 150 alumnos. El 20% de los alumnos va a la escuela caminando. ¿Cuántos alumnos van a la escuela caminando?"
+      },
+      "answer": "30",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "pupil",
+          "text": {
+            "en": "pupils",
+            "de": "Schüler",
+            "tr": "öğrenci",
+            "es": "alumnos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_rp_a_3_c__g6",
+      "concept": "ccss_6_rp_a_3_c",
+      "text": {
+        "en": "A shop has 45 items. 60% of them are on sale. How many items are on sale?",
+        "de": "Ein Laden hat 45 Artikel. 60% davon sind im Angebot. Wie viele Artikel sind im Angebot?",
+        "tr": "Bir dükânda 45 ürün var. Bunların %60'ı indirimde. Kaç ürün indirimdedir?",
+        "es": "Una tienda tiene 45 artículos. El 60% de ellos está en oferta. ¿Cuántos artículos están en oferta?"
+      },
+      "answer": "27",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_rp_a_3_c__g7",
+      "concept": "ccss_6_rp_a_3_c",
+      "text": {
+        "en": "A school has 260 pupils. 45% of the pupils walk to school. How many pupils walk to school?",
+        "tr": "Bir okulda 260 öğrenci var. Öğrencilerin %45'i okula yürüyerek gider. Kaç öğrenci okula yürüyerek gider?",
+        "es": "Una escuela tiene 260 alumnos. El 45% de los alumnos va a la escuela caminando. ¿Cuántos alumnos van a la escuela caminando?"
+      },
+      "answer": "117",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "pupil",
+          "text": {
+            "en": "pupils",
+            "tr": "öğrenci",
+            "es": "alumnos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_rp_a_3_c__g8",
+      "concept": "ccss_6_rp_a_3_c",
+      "text": {
+        "en": "A shop has 80 items. 25% of them are on sale. How many items are on sale?",
+        "de": "Ein Geschäft hat 80 Artikel. 25% davon sind im Angebot. Wie viele Artikel sind im Angebot?",
+        "tr": "Bir dükânda 80 ürün var. Bunların %25'i indirimde. Kaç ürün indirimdedir?",
+        "es": "Una tienda tiene 80 artículos. El 25% de ellos está en oferta. ¿Cuántos artículos están en oferta?"
+      },
+      "answer": "20",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

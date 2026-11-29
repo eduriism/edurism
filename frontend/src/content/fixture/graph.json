@@ -1,0 +1,137 @@
+{
+  "version": "3.0",
+  "languages": ["de", "en"],
+  "min_questions": 2,
+  "sources": [
+    {
+      "id": "edurism",
+      "name": "Edurism",
+      "url": "https://example.org/edurism",
+      "license": "CC BY 4.0",
+      "attribution": "Written for Edurism with AI assistance; answers computed and checked in code."
+    }
+  ],
+  "levels": [
+    {
+      "id": "school",
+      "title": {
+        "en": "School"
+      },
+      "translation_status": {
+        "en": "human"
+      }
+    }
+  ],
+  "areas": [
+    {
+      "id": "school_nf",
+      "level": "school",
+      "title": {
+        "en": "Fractions",
+        "de": "Brüche"
+      },
+      "translation_status": {
+        "en": "human",
+        "de": "machine"
+      }
+    }
+  ],
+  "concepts": [
+    {
+      "id": "nf_equiv",
+      "level": "school",
+      "area": "school_nf",
+      "layer": 0,
+      "prereqs": [],
+      "name": {
+        "en": "Find equivalent fractions",
+        "de": "Äquivalente Brüche finden"
+      },
+      "statement": {
+        "en": "Find equivalent fractions.",
+        "de": "Äquivalente Brüche finden."
+      },
+      "translation_status": {
+        "en": "human",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "questions": 3
+    },
+    {
+      "id": "nf_common",
+      "level": "school",
+      "area": "school_nf",
+      "layer": 1,
+      "prereqs": ["nf_equiv"],
+      "name": {
+        "en": "Find a common denominator",
+        "de": "Einen gemeinsamen Nenner finden"
+      },
+      "statement": {
+        "en": "Find a common denominator.",
+        "de": "Einen gemeinsamen Nenner finden."
+      },
+      "translation_status": {
+        "en": "human",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "questions": 3
+    },
+    {
+      "id": "nf_add",
+      "level": "school",
+      "area": "school_nf",
+      "layer": 2,
+      "prereqs": ["nf_common"],
+      "name": {
+        "en": "Add fractions with unlike denominators",
+        "de": "Brüche mit verschiedenen Nennern addieren"
+      },
+      "statement": {
+        "en": "Add fractions with unlike denominators.",
+        "de": "Brüche mit verschiedenen Nennern addieren."
+      },
+      "translation_status": {
+        "en": "human",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "questions": 3
+    },
+    {
+      "id": "nf_mixed",
+      "level": "school",
+      "area": "school_nf",
+      "layer": 3,
+      "prereqs": ["nf_add"],
+      "name": {
+        "en": "Add mixed numbers",
+        "de": "Gemischte Zahlen addieren"
+      },
+      "statement": {
+        "en": "Add mixed numbers.",
+        "de": "Gemischte Zahlen addieren."
+      },
+      "translation_status": {
+        "en": "human",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "questions": 0
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex_add",
+      "level": "school",
+      "text": {
+        "en": "What is $\\frac{2}{3} + \\frac{1}{4}$? I wrote $\\frac{3}{7}$."
+      },
+      "translation_status": {
+        "en": "human"
+      }
+    }
+  ]
+}

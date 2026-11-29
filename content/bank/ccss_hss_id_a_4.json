@@ -1,0 +1,303 @@
+{
+  "concept": "ccss_hss_id_a_4",
+  "assessable": true,
+  "stats": {
+    "candidates": 18,
+    "rejected_by_code": 11,
+    "accepted_by_check": 14
+  },
+  "questions": [
+    {
+      "id": "ccss_hss_id_a_4__g1",
+      "concept": "ccss_hss_id_a_4",
+      "text": {
+        "en": "The heights of students in a school are normally distributed with mean 160 cm and standard deviation 5 cm. About what percentage of students are within one standard deviation of the mean? Give the answer as a whole number.",
+        "de": "Die Körpergrößen der Schülerinnen und Schüler einer Schule sind normalverteilt mit einem Mittelwert von 160 cm und einer Standardabweichung von 5 cm. Wie viel Prozent der Schülerinnen und Schüler liegen ungefähr innerhalb einer Standardabweichung vom Mittelwert? Gib die Antwort als ganze Zahl an.",
+        "tr": "Bir okuldaki öğrencilerin boyları ortalaması 160 cm ve standart sapması 5 cm olan normal dağılım gösterir. Öğrencilerin yaklaşık yüzde kaçı ortalamanın bir standart sapma içindedir? Cevabı tam sayı olarak verin.",
+        "es": "Las alturas de los estudiantes de un colegio se distribuyen normalmente con media 160 cm y desviación típica 5 cm. ¿Aproximadamente qué porcentaje de estudiantes están a una desviación típica de la media? Dé la respuesta como número entero."
+      },
+      "answer": "68",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "standard_deviation",
+          "text": {
+            "en": "standard deviation",
+            "de": "Standardabweichung",
+            "tr": "standart sapması",
+            "es": "desviación típica"
+          }
+        },
+        {
+          "id": "normally_distributed",
+          "text": {
+            "en": "normally distributed",
+            "de": "normalverteilt",
+            "tr": "normal dağılım gösterir",
+            "es": "se distribuyen normalmente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_id_a_4__g2",
+      "concept": "ccss_hss_id_a_4",
+      "text": {
+        "en": "The heights of students in a school are normally distributed with mean 150 cm and standard deviation 8 cm. About what percentage of students are within one standard deviation of the mean? Give the answer as a whole number.",
+        "de": "Die Körpergrößen der Schülerinnen und Schüler einer Schule sind normalverteilt mit einem Mittelwert von 150 cm und einer Standardabweichung von 8 cm. Wie viel Prozent der Schülerinnen und Schüler liegen ungefähr innerhalb einer Standardabweichung vom Mittelwert? Gib die Antwort als ganze Zahl an.",
+        "tr": "Bir okuldaki öğrencilerin boyları ortalaması 150 cm ve standart sapması 8 cm olan normal dağılım gösterir. Öğrencilerin yaklaşık yüzde kaçı ortalamanın bir standart sapma içindedir? Cevabı tam sayı olarak verin.",
+        "es": "Las alturas de los estudiantes de un colegio se distribuyen normalmente con media 150 cm y desviación típica 8 cm. ¿Aproximadamente qué porcentaje de estudiantes están a una desviación típica de la media? Dé la respuesta como número entero."
+      },
+      "answer": "68",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "standard_deviation",
+          "text": {
+            "en": "standard deviation",
+            "de": "Standardabweichung",
+            "tr": "standart sapması",
+            "es": "desviación típica"
+          }
+        },
+        {
+          "id": "normally_distributed",
+          "text": {
+            "en": "normally distributed",
+            "de": "normalverteilt",
+            "tr": "normal dağılım gösterir",
+            "es": "se distribuyen normalmente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_id_a_4__g3",
+      "concept": "ccss_hss_id_a_4",
+      "text": {
+        "en": "Daily rainfall in a town is normally distributed with mean 20 mm and standard deviation 5 mm. What is the z-score of a day with 30 mm of rain? Use the formula $z = \\frac{x - \\mu}{\\sigma}$.",
+        "de": "Die tägliche Regenmenge in einer Stadt ist normalverteilt mit einem Mittelwert von 20 mm und einer Standardabweichung von 5 mm. Wie groß ist der z-Wert an einem Tag mit 30 mm Regen? Verwende die Formel $z = \\frac{x - \\mu}{\\sigma}$.",
+        "tr": "Bir kasabadaki günlük yağış miktarı ortalaması 20 mm ve standart sapması 5 mm olan normal dağılım gösterir. 30 mm yağış olan bir günün z-skoru nedir? $z = \\frac{x - \\mu}{\\sigma}$ formülünü kullanın.",
+        "es": "La lluvia diaria en una ciudad se distribuye normalmente con media 20 mm y desviación típica 5 mm. ¿Cuál es la puntuación z de un día con 30 mm de lluvia? Use la fórmula $z = \\frac{x - \\mu}{\\sigma}$."
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "z_score",
+          "text": {
+            "en": "z-score",
+            "de": "z-Wert",
+            "tr": "z-skoru",
+            "es": "puntuación z"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_id_a_4__g4",
+      "concept": "ccss_hss_id_a_4",
+      "text": {
+        "en": "Heights of plants in a field are normally distributed with mean 120 cm and standard deviation 10 cm. About what percentage of plants are between 100 cm and 140 cm? Give the answer as a whole number.",
+        "de": "Die Höhen der Pflanzen auf einem Feld sind normalverteilt mit einem Mittelwert von 120 cm und einer Standardabweichung von 10 cm. Wie viel Prozent der Pflanzen sind ungefähr zwischen 100 cm und 140 cm groß? Gib die Antwort als ganze Zahl an.",
+        "tr": "Bir tarladaki bitkilerin boyları ortalaması 120 cm ve standart sapması 10 cm olan normal dağılım gösterir. Bitkilerin yaklaşık yüzde kaçı 100 cm ile 140 cm arasındadır? Cevabı tam sayı olarak verin.",
+        "es": "Las alturas de las plantas de un campo se distribuyen normalmente con media 120 cm y desviación típica 10 cm. ¿Aproximadamente qué porcentaje de plantas miden entre 100 cm y 140 cm? Dé la respuesta como número entero."
+      },
+      "answer": "95",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "normally_distributed",
+          "text": {
+            "en": "normally distributed",
+            "de": "normalverteilt",
+            "tr": "normal dağılım gösterir",
+            "es": "se distribuyen normalmente"
+          }
+        },
+        {
+          "id": "standard_deviation",
+          "text": {
+            "en": "standard deviation",
+            "de": "Standardabweichung",
+            "tr": "standart sapması",
+            "es": "desviación típica"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_id_a_4__g5",
+      "concept": "ccss_hss_id_a_4",
+      "text": {
+        "en": "Heights of plants in a field are normally distributed with mean 50 cm and standard deviation 5 cm. About what percentage of plants are between 40 cm and 60 cm? Give the answer as a whole number.",
+        "de": "Die Höhen der Pflanzen auf einem Feld sind normalverteilt mit einem Mittelwert von 50 cm und einer Standardabweichung von 5 cm. Wie viel Prozent der Pflanzen sind ungefähr zwischen 40 cm und 60 cm groß? Gib die Antwort als ganze Zahl an.",
+        "tr": "Bir tarladaki bitkilerin boyları ortalaması 50 cm ve standart sapması 5 cm olan normal dağılım gösterir. Bitkilerin yaklaşık yüzde kaçı 40 cm ile 60 cm arasındadır? Cevabı tam sayı olarak verin.",
+        "es": "Las alturas de las plantas de un campo se distribuyen normalmente con media 50 cm y desviación típica 5 cm. ¿Aproximadamente qué porcentaje de plantas miden entre 40 cm y 60 cm? Dé la respuesta como número entero."
+      },
+      "answer": "95",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "normally_distributed",
+          "text": {
+            "en": "normally distributed",
+            "de": "normalverteilt",
+            "tr": "normal dağılım gösterir",
+            "es": "se distribuyen normalmente"
+          }
+        },
+        {
+          "id": "standard_deviation",
+          "text": {
+            "en": "standard deviation",
+            "de": "Standardabweichung",
+            "tr": "standart sapması",
+            "es": "desviación típica"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_id_a_4__g6",
+      "concept": "ccss_hss_id_a_4",
+      "text": {
+        "en": "Times to run a race are normally distributed with mean 300 seconds and standard deviation 20 seconds. What percentage of runners take between 280 and 320 seconds? Give the answer as a whole number.",
+        "de": "Die Laufzeiten bei einem Rennen sind normalverteilt mit einem Mittelwert von 300 Sekunden und einer Standardabweichung von 20 Sekunden. Wie viel Prozent der Läuferinnen und Läufer brauchen zwischen 280 und 320 Sekunden? Gib die Antwort als ganze Zahl an.",
+        "tr": "Bir koşuda yarışmacıların bitirme süreleri ortalaması 300 saniye ve standart sapması 20 saniye olan normal dağılım gösterir. Yarışmacıların yüzde kaçı 280 ile 320 saniye arasında süre alır? Cevabı tam sayı olarak verin.",
+        "es": "Los tiempos para correr una carrera se distribuyen normalmente con media 300 segundos y desviación típica 20 segundos. ¿Qué porcentaje de corredores tarda entre 280 y 320 segundos? Dé la respuesta como número entero."
+      },
+      "answer": "68",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "normally_distributed",
+          "text": {
+            "en": "normally distributed",
+            "de": "normalverteilt",
+            "tr": "normal dağılım gösterir",
+            "es": "se distribuyen normalmente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_id_a_4__g7",
+      "concept": "ccss_hss_id_a_4",
+      "text": {
+        "en": "The masses of apples are normally distributed with mean 90 g and standard deviation 6 g. About what percentage of apples have a mass less than 84 g? Give the answer as a whole number.",
+        "de": "Die Massen von Äpfeln sind normalverteilt mit einem Mittelwert von 90 g und einer Standardabweichung von 6 g. Wie viel Prozent der Äpfel haben ungefähr eine Masse von weniger als 84 g? Gib die Antwort als ganze Zahl an.",
+        "tr": "Elmaların kütleleri ortalaması 90 g ve standart sapması 6 g olan normal dağılım gösterir. Elmaların yaklaşık yüzde kaçının kütlesi 84 g'dan azdır? Cevabı tam sayı olarak verin.",
+        "es": "Las masas de las manzanas se distribuyen normalmente con media 90 g y desviación típica 6 g. ¿Aproximadamente qué porcentaje de manzanas tienen una masa menor que 84 g? Dé la respuesta como número entero."
+      },
+      "answer": "16",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "standard_deviation",
+          "text": {
+            "en": "standard deviation",
+            "de": "Standardabweichung",
+            "tr": "standart sapması",
+            "es": "desviación típica"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_id_a_4__g8",
+      "concept": "ccss_hss_id_a_4",
+      "text": {
+        "en": "The masses of apples are normally distributed with mean 200 g and standard deviation 20 g. About what percentage of apples have a mass less than 160 g? Give the answer as a whole number.",
+        "de": "Die Massen von Äpfeln sind normalverteilt mit einem Mittelwert von 200 g und einer Standardabweichung von 20 g. Wie viel Prozent der Äpfel haben ungefähr eine Masse von weniger als 160 g? Gib die Antwort als ganze Zahl an.",
+        "tr": "Elmaların kütleleri ortalaması 200 g ve standart sapması 20 g olan normal dağılım gösterir. Elmaların yaklaşık yüzde kaçının kütlesi 160 g'dan azdır? Cevabı tam sayı olarak verin.",
+        "es": "Las masas de las manzanas se distribuyen normalmente con media 200 g y desviación típica 20 g. ¿Aproximadamente qué porcentaje de manzanas tienen una masa menor que 160 g? Dé la respuesta como número entero."
+      },
+      "answer": "16",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "standard_deviation",
+          "text": {
+            "en": "standard deviation",
+            "de": "Standardabweichung",
+            "tr": "standart sapması",
+            "es": "desviación típica"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

@@ -1,0 +1,321 @@
+{
+  "concept": "ccss_7_g_b_4",
+  "assessable": true,
+  "stats": {
+    "candidates": 10,
+    "rejected_by_code": 18,
+    "accepted_by_check": 9
+  },
+  "questions": [
+    {
+      "id": "ccss_7_g_b_4__g1",
+      "concept": "ccss_7_g_b_4",
+      "text": {
+        "en": "A circle has circumference 10 pi cm. What is its radius in centimetres?",
+        "de": "Ein Kreis hat einen Umfang von 10 pi cm. Wie groß ist sein Radius in Zentimetern?",
+        "tr": "Bir çemberin çevresi 10 pi cm'dir. Yarıçapı santimetre cinsinden kaçtır?",
+        "es": "Un círculo tiene una circunferencia de 10 pi cm. ¿Cuál es su radio en centímetros?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "circumference",
+          "text": {
+            "en": "circumference",
+            "de": "Umfang",
+            "tr": "çevresi",
+            "es": "circunferencia"
+          }
+        },
+        {
+          "id": "radius",
+          "text": {
+            "en": "radius",
+            "de": "Radius",
+            "tr": "Yarıçapı",
+            "es": "radio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_g_b_4__g2",
+      "concept": "ccss_7_g_b_4",
+      "text": {
+        "en": "A circle has a radius of 5 cm. Find its area in square centimetres, giving your answer as a multiple of pi.",
+        "de": "Ein Kreis hat einen Radius von 5 cm. Berechne seinen Flächeninhalt in Quadratzentimetern und gib das Ergebnis als Vielfaches von pi an.",
+        "tr": "Bir çemberin yarıçapı 5 cm'dir. Alanını santimetrekare cinsinden bulun ve cevabı pi'nin katı olarak verin.",
+        "es": "Un círculo tiene un radio de 5 cm. Calcula su área en centímetros cuadrados, dando tu respuesta como un múltiplo de pi."
+      },
+      "answer": "25",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "radius",
+          "text": {
+            "en": "radius",
+            "de": "Radius",
+            "tr": "yarıçapı",
+            "es": "radio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_g_b_4__g3",
+      "concept": "ccss_7_g_b_4",
+      "text": {
+        "en": "A circle has area 81 pi square metres. What is its radius in metres?",
+        "de": "Ein Kreis hat einen Flächeninhalt von 81 pi Quadratmetern. Wie groß ist sein Radius in Metern?",
+        "tr": "Bir çemberin alanı 81 pi metrekaredir. Yarıçapı metre cinsinden kaçtır?",
+        "es": "Un círculo tiene un área de 81 pi metros cuadrados. ¿Cuál es su radio en metros?"
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "area",
+          "text": {
+            "en": "area",
+            "de": "Flächeninhalt",
+            "tr": "alanı",
+            "es": "área"
+          }
+        },
+        {
+          "id": "radius",
+          "text": {
+            "en": "radius",
+            "de": "Radius",
+            "tr": "Yarıçapı",
+            "es": "radio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_g_b_4__g4",
+      "concept": "ccss_7_g_b_4",
+      "text": {
+        "en": "A circle has area 16 pi square metres. What is its radius in metres?",
+        "de": "Ein Kreis hat einen Flächeninhalt von 16 pi Quadratmetern. Wie groß ist sein Radius in Metern?",
+        "tr": "Bir çemberin alanı 16 pi metrekaredir. Yarıçapı metre cinsinden kaçtır?",
+        "es": "Un círculo tiene un área de 16 pi metros cuadrados. ¿Cuál es su radio en metros?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "area",
+          "text": {
+            "en": "area",
+            "de": "Flächeninhalt",
+            "tr": "alanı",
+            "es": "área"
+          }
+        },
+        {
+          "id": "radius",
+          "text": {
+            "en": "radius",
+            "de": "Radius",
+            "tr": "Yarıçapı",
+            "es": "radio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_g_b_4__g5",
+      "concept": "ccss_7_g_b_4",
+      "text": {
+        "en": "A circle has circumference 20 pi cm. What is its radius in centimetres?",
+        "de": "Ein Kreis hat einen Umfang von 20 pi cm. Wie groß ist sein Radius in Zentimetern?",
+        "tr": "Bir çemberin çevresi 20 pi cm'dir. Yarıçapı santimetre cinsinden kaçtır?",
+        "es": "Un círculo tiene una circunferencia de 20 pi cm. ¿Cuál es su radio en centímetros?"
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "circumference",
+          "text": {
+            "en": "circumference",
+            "de": "Umfang",
+            "tr": "çevresi",
+            "es": "circunferencia"
+          }
+        },
+        {
+          "id": "radius",
+          "text": {
+            "en": "radius",
+            "de": "Radius",
+            "tr": "Yarıçapı",
+            "es": "radio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_g_b_4__g6",
+      "concept": "ccss_7_g_b_4",
+      "text": {
+        "en": "A circle has area 49 pi square metres. What is its radius in metres?",
+        "de": "Ein Kreis hat einen Flächeninhalt von 49 pi Quadratmetern. Wie groß ist sein Radius in Metern?",
+        "tr": "Bir çemberin alanı 49 pi metrekaredir. Yarıçapı metre cinsinden kaçtır?",
+        "es": "Un círculo tiene un área de 49 pi metros cuadrados. ¿Cuál es su radio en metros?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "area",
+          "text": {
+            "en": "area",
+            "de": "Flächeninhalt",
+            "tr": "alanı",
+            "es": "área"
+          }
+        },
+        {
+          "id": "radius",
+          "text": {
+            "en": "radius",
+            "de": "Radius",
+            "tr": "Yarıçapı",
+            "es": "radio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_g_b_4__g7",
+      "concept": "ccss_7_g_b_4",
+      "text": {
+        "en": "A circle has a radius of 3 cm. Find its area in square centimetres, giving your answer as a multiple of pi.",
+        "de": "Ein Kreis hat einen Radius von 3 cm. Berechne seinen Flächeninhalt in Quadratzentimetern und gib das Ergebnis als Vielfaches von pi an.",
+        "tr": "Bir çemberin yarıçapı 3 cm'dir. Alanını santimetrekare cinsinden bulun ve cevabı pi'nin katı olarak verin.",
+        "es": "Un círculo tiene un radio de 3 cm. Calcula su área en centímetros cuadrados, dando tu respuesta como un múltiplo de pi."
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "radius",
+          "text": {
+            "en": "radius",
+            "de": "Radius",
+            "tr": "yarıçapı",
+            "es": "radio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_g_b_4__g8",
+      "concept": "ccss_7_g_b_4",
+      "text": {
+        "en": "A circle has circumference 14 pi cm. What is its radius in centimetres?",
+        "de": "Ein Kreis hat einen Umfang von 14 pi cm. Wie groß ist sein Radius in Zentimetern?",
+        "tr": "Bir çemberin çevresi 14 pi cm'dir. Yarıçapı santimetre cinsinden kaçtır?",
+        "es": "Un círculo tiene una circunferencia de 14 pi cm. ¿Cuál es su radio en centímetros?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "circumference",
+          "text": {
+            "en": "circumference",
+            "de": "Umfang",
+            "tr": "çevresi",
+            "es": "circunferencia"
+          }
+        },
+        {
+          "id": "radius",
+          "text": {
+            "en": "radius",
+            "de": "Radius",
+            "tr": "Yarıçapı",
+            "es": "radio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

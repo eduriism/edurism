@@ -1,0 +1,217 @@
+{
+  "concept": "ccss_4_md_b_4",
+  "assessable": true,
+  "stats": {
+    "candidates": 11,
+    "rejected_by_code": 15,
+    "accepted_by_check": 7
+  },
+  "questions": [
+    {
+      "id": "ccss_4_md_b_4__g1",
+      "concept": "ccss_4_md_b_4",
+      "text": {
+        "en": "A bean plant grew 1/2 cm in one week and 3/4 cm in the next week. How many centimetres did it grow in total over the two weeks?",
+        "tr": "Bir fasulye bitkisi bir haftada 1/2 cm, bir sonraki haftada 3/4 cm büyüdü. İki haftada toplam kaç santimetre büyüdü?",
+        "es": "Una planta de judía creció 1/2 cm en una semana y 3/4 cm en la semana siguiente. ¿Cuántos centímetros creció en total en las dos semanas?"
+      },
+      "answer": "1.25",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "centimetres",
+          "text": {
+            "en": "centimetres",
+            "tr": "santimetre",
+            "es": "centímetros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_md_b_4__g2",
+      "concept": "ccss_4_md_b_4",
+      "text": {
+        "en": "A ribbon is 2 metres long. Then 1/2 metres is cut off. How many metres of ribbon are left?",
+        "tr": "Bir kurdelenin uzunluğu 2 metre. Sonra 1/2 metresi kesiliyor. Kurdeleden kaç metre kalır?",
+        "es": "Una cinta mide 2 metros de largo. Luego se cortan 1/2 metros. ¿Cuántos metros de cinta quedan?"
+      },
+      "answer": "1.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "metres",
+          "text": {
+            "en": "metres",
+            "tr": "metre",
+            "es": "metros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_md_b_4__g3",
+      "concept": "ccss_4_md_b_4",
+      "text": {
+        "en": "A jar holds 2 litres of juice. Sam pours out 1/2 litres and then 3/4 litres. How many litres are left in the jar?",
+        "tr": "Bir sürahi 2 litre meyve suyu alabiliyor. Sam 1/2 litre döküyor, sonra 3/4 litre daha döküyor. Sürahide kaç litre kalır?",
+        "es": "Un tarro contiene 2 litros de zumo. Sam vierte 1/2 litros y después 3/4 litros. ¿Cuántos litros quedan en el tarro?"
+      },
+      "answer": "0.75",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "litres",
+          "text": {
+            "en": "litres",
+            "tr": "litre",
+            "es": "litros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_md_b_4__g4",
+      "concept": "ccss_4_md_b_4",
+      "text": {
+        "en": "A bean plant grew 5/8 cm in one week and 1/4 cm in the next week. How many centimetres did it grow in total over the two weeks?",
+        "tr": "Bir fasulye bitkisi bir haftada 5/8 cm, bir sonraki haftada 1/4 cm büyüdü. İki haftada toplam kaç santimetre büyüdü?",
+        "es": "Una planta de judía creció 5/8 cm en una semana y 1/4 cm en la semana siguiente. ¿Cuántos centímetros creció en total en las dos semanas?"
+      },
+      "answer": "0.875",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "centimetres",
+          "text": {
+            "en": "centimetres",
+            "tr": "santimetre",
+            "es": "centímetros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_md_b_4__g5",
+      "concept": "ccss_4_md_b_4",
+      "text": {
+        "en": "A ribbon is 2 metres long. Then 3/4 metres is cut off. How many metres of ribbon are left?",
+        "tr": "Bir kurdelenin uzunluğu 2 metre. Sonra 3/4 metresi kesiliyor. Kurdeleden kaç metre kalır?",
+        "es": "Una cinta mide 2 metros de largo. Luego se cortan 3/4 metros. ¿Cuántos metros de cinta quedan?",
+        "de": "Ein Band ist 2 Meter lang. Dann werden 3/4 Meter abgeschnitten. Wie viele Meter Band bleiben übrig?"
+      },
+      "answer": "1.25",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "metres",
+          "text": {
+            "en": "metres",
+            "tr": "metre",
+            "es": "metros",
+            "de": "Meter"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_md_b_4__g6",
+      "concept": "ccss_4_md_b_4",
+      "text": {
+        "en": "A student records the lengths of 4 worms: 1/2 cm, 3/4 cm, 1/4 cm and 1 cm. What is the total length of the four worms in centimetres?",
+        "tr": "Bir öğrenci 4 solucanın uzunluklarını kaydediyor: 1/2 cm, 3/4 cm, 1/4 cm ve 1 cm. Dört solucanın santimetre cinsinden toplam uzunluğu nedir?",
+        "es": "Un estudiante registra las longitudes de 4 gusanos: 1/2 cm, 3/4 cm, 1/4 cm y 1 cm. ¿Cuál es la longitud total de los cuatro gusanos en centímetros?"
+      },
+      "answer": "2.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "total",
+          "text": {
+            "en": "total",
+            "tr": "toplam",
+            "es": "total"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_md_b_4__g7",
+      "concept": "ccss_4_md_b_4",
+      "text": {
+        "en": "A jar holds 1 litres of juice. Sam pours out 1/8 litres and then 1/4 litres. How many litres are left in the jar?",
+        "tr": "Bir sürahide 1 litre meyve suyu var. Sam 1/8 litre döküyor, sonra 1/4 litre daha döküyor. Sürahide kaç litre kalır?",
+        "es": "Un tarro contiene 1 litros de zumo. Sam vierte 1/8 litros y después 1/4 litros. ¿Cuántos litros quedan en el tarro?"
+      },
+      "answer": "0.625",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "litres",
+          "text": {
+            "en": "litres",
+            "tr": "litre",
+            "es": "litros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

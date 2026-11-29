@@ -1,0 +1,271 @@
+{
+  "concept": "uni_linear_algebra__linear_independence",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 8
+  },
+  "questions": [
+    {
+      "id": "uni_linear_algebra__linear_independence__g1",
+      "concept": "uni_linear_algebra__linear_independence",
+      "text": {
+        "en": "A homogeneous system has the coefficient matrix with rows $(1, 2, 1)$ and $(0, 1, 2)$ and $(0, 0, 0)$. How many free variables does the solution have? Give the number.",
+        "de": "Ein homogenes System hat die Koeffizientenmatrix mit den Zeilen $(1, 2, 1)$ und $(0, 1, 2)$ und $(0, 0, 0)$. Wie viele freie Variablen hat die Lösung? Gib die Anzahl an.",
+        "tr": "Bir homojen sistemin katsayı matrisinin satırları $(1, 2, 1)$, $(0, 1, 2)$ ve $(0, 0, 0)$'dır. Çözümün kaç serbest değişkeni vardır? Sayıyı yazın.",
+        "es": "Un sistema homogéneo tiene la matriz de coeficientes con filas $(1, 2, 1)$ y $(0, 1, 2)$ y $(0, 0, 0)$. ¿Cuántas variables libres tiene la solución? Indique el número."
+      },
+      "answer": "1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "free_variables",
+          "text": {
+            "en": "free variables",
+            "de": "freie Variablen",
+            "tr": "serbest değişken",
+            "es": "variables libres"
+          }
+        },
+        {
+          "id": "homogeneous",
+          "text": {
+            "en": "homogeneous",
+            "de": "homogenes",
+            "tr": "homojen",
+            "es": "homogéneo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__linear_independence__g2",
+      "concept": "uni_linear_algebra__linear_independence",
+      "text": {
+        "en": "Vectors $v_1 = (1, 1)$ and $v_2 = (2, 6)$ are given. Find the determinant of the matrix with these vectors as its columns.",
+        "de": "Gegeben sind die Vektoren $v_1 = (1, 1)$ und $v_2 = (2, 6)$. Berechne die Determinante der Matrix, deren Spalten diese Vektoren sind.",
+        "tr": "$v_1 = (1, 1)$ ve $v_2 = (2, 6)$ vektörleri veriliyor. Bu vektörleri sütun olarak alan matrisin determinantını bulun.",
+        "es": "Se dan los vectores $v_1 = (1, 1)$ y $v_2 = (2, 6)$. Calcule el determinante de la matriz que tiene estos vectores como sus columnas."
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "determinant",
+          "text": {
+            "en": "determinant",
+            "de": "Determinante",
+            "tr": "determinant",
+            "es": "determinante"
+          }
+        },
+        {
+          "id": "columns",
+          "text": {
+            "en": "columns",
+            "de": "Spalten",
+            "tr": "sütun",
+            "es": "columnas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__linear_independence__g3",
+      "concept": "uni_linear_algebra__linear_independence",
+      "text": {
+        "en": "Find the scalar $c$ with $c \\cdot (2, 4) = (6, 12)$ and check that the vectors $(2, 4)$ and $(6, 12)$ are linearly dependent. Give the value of $c$.",
+        "de": "Bestimme den Skalar $c$ mit $c \\cdot (2, 4) = (6, 12)$ und prüfe, dass die Vektoren $(2, 4)$ und $(6, 12)$ linear abhängig sind. Gib den Wert von $c$ an.",
+        "tr": "$c \\cdot (2, 4) = (6, 12)$ olacak şekilde $c$ skalerini bulun ve $(2, 4)$ ile $(6, 12)$ vektörlerinin lineer bağımlı olduğunu kontrol edin. $c$ değerini yazın.",
+        "es": "Halle el escalar $c$ con $c \\cdot (2, 4) = (6, 12)$ y compruebe que los vectores $(2, 4)$ y $(6, 12)$ son linealmente dependientes. Indique el valor de $c$."
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "scalar",
+          "text": {
+            "en": "scalar",
+            "de": "Skalar",
+            "tr": "skaler",
+            "es": "escalar"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__linear_independence__g5",
+      "concept": "uni_linear_algebra__linear_independence",
+      "text": {
+        "en": "Vectors $u = (1, 2, 2)$, $v = (2, 5, 4)$ and $w = (0, 1, 6)$ are given. What is the rank of the matrix whose columns are $u$, $v$, $w$?",
+        "de": "Gegeben sind die Vektoren $u = (1, 2, 2)$, $v = (2, 5, 4)$ und $w = (0, 1, 6)$. Welchen Rang hat die Matrix, deren Spalten $u$, $v$, $w$ sind?",
+        "tr": "$u = (1, 2, 2)$, $v = (2, 5, 4)$ ve $w = (0, 1, 6)$ vektörleri veriliyor. Sütunları $u$, $v$, $w$ olan matrisin rankı nedir?",
+        "es": "Se dan los vectores $u = (1, 2, 2)$, $v = (2, 5, 4)$ y $w = (0, 1, 6)$. ¿Cuál es el rango de la matriz cuyas columnas son $u$, $v$, $w$?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rank",
+          "text": {
+            "en": "rank",
+            "de": "Rang",
+            "tr": "rank",
+            "es": "rango"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__linear_independence__g6",
+      "concept": "uni_linear_algebra__linear_independence",
+      "text": {
+        "en": "Find the scalar $c$ with $c \\cdot (2, 1) = (6, 3)$ and check that the vectors $(2, 1)$ and $(6, 3)$ are linearly dependent. Give the value of $c$.",
+        "de": "Bestimme den Skalar $c$ mit $c \\cdot (2, 1) = (6, 3)$ und prüfe, dass die Vektoren $(2, 1)$ und $(6, 3)$ linear abhängig sind. Gib den Wert von $c$ an.",
+        "tr": "$c \\cdot (2, 1) = (6, 3)$ olacak şekilde $c$ skalerini bulun ve $(2, 1)$ ile $(6, 3)$ vektörlerinin lineer bağımlı olduğunu kontrol edin. $c$ değerini yazın.",
+        "es": "Halle el escalar $c$ con $c \\cdot (2, 1) = (6, 3)$ y compruebe que los vectores $(2, 1)$ y $(6, 3)$ son linealmente dependientes. Indique el valor de $c$."
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "scalar",
+          "text": {
+            "en": "scalar",
+            "de": "Skalar",
+            "tr": "skaler",
+            "es": "escalar"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__linear_independence__g7",
+      "concept": "uni_linear_algebra__linear_independence",
+      "text": {
+        "en": "Vectors $v_1 = (3, 1)$ and $v_2 = (2, 4)$ are given. Find the determinant of the matrix with these vectors as its columns.",
+        "de": "Gegeben sind die Vektoren $v_1 = (3, 1)$ und $v_2 = (2, 4)$. Berechne die Determinante der Matrix, deren Spalten diese Vektoren sind.",
+        "tr": "$v_1 = (3, 1)$ ve $v_2 = (2, 4)$ vektörleri veriliyor. Bu vektörleri sütun olarak alan matrisin determinantını bulun.",
+        "es": "Se dan los vectores $v_1 = (3, 1)$ y $v_2 = (2, 4)$. Calcule el determinante de la matriz que tiene estos vectores como sus columnas."
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "determinant",
+          "text": {
+            "en": "determinant",
+            "de": "Determinante",
+            "tr": "determinant",
+            "es": "determinante"
+          }
+        },
+        {
+          "id": "columns",
+          "text": {
+            "en": "columns",
+            "de": "Spalten",
+            "tr": "sütun",
+            "es": "columnas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__linear_independence__g8",
+      "concept": "uni_linear_algebra__linear_independence",
+      "text": {
+        "en": "A homogeneous system has the coefficient matrix with rows $(1, 2, 5)$ and $(0, 1, 7)$ and $(0, 0, 0)$. How many free variables does the solution have? Give the number.",
+        "de": "Ein homogenes System hat die Koeffizientenmatrix mit den Zeilen $(1, 2, 5)$ und $(0, 1, 7)$ und $(0, 0, 0)$. Wie viele freie Variablen hat die Lösung? Gib die Anzahl an.",
+        "tr": "Bir homojen sistemin katsayı matrisinin satırları $(1, 2, 5)$, $(0, 1, 7)$ ve $(0, 0, 0)$'dır. Çözümün kaç serbest değişkeni vardır? Sayıyı yazın.",
+        "es": "Un sistema homogéneo tiene la matriz de coeficientes con filas $(1, 2, 5)$ y $(0, 1, 7)$ y $(0, 0, 0)$. ¿Cuántas variables libres tiene la solución? Indique el número."
+      },
+      "answer": "1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "free_variables",
+          "text": {
+            "en": "free variables",
+            "de": "freie Variablen",
+            "tr": "serbest değişken",
+            "es": "variables libres"
+          }
+        },
+        {
+          "id": "homogeneous",
+          "text": {
+            "en": "homogeneous",
+            "de": "homogenes",
+            "tr": "homojen",
+            "es": "homogéneo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

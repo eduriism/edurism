@@ -38,6 +38,13 @@ class Settings(BaseSettings):
     content_path: str = ""
     # Reported by GET /health; the deploy sets it to the commit SHA.
     git_sha: str = "dev"
+    # Empty = graph.json next to the resolved content file (contract v3: content/graph.json).
+    graph_path: str = ""
+    # Local development: with BEDROCK_MODEL_ID but no TRANSLATIONS_TABLE, cache on-demand
+    # translations in memory instead of answering 503. Never set on Lambda (the table is).
+    local_translation_cache: bool = False
+    # "false" switches POST /intake off (503); the app then offers the manual concept picker.
+    intake_enabled: bool = True
     # "false" switches on-demand (Bedrock) translation off: unprepared languages answer 503,
     # prepared languages and /health keep working (docs/DEPLOY.md, "Translation off").
     translate_enabled: bool = True
@@ -61,6 +68,12 @@ class Settings(BaseSettings):
                 REPO_CONTENT,
             )
         return repo if repo.is_file() else packaged
+
+    @property
+    def resolved_graph_path(self) -> Path:
+        if self.graph_path:
+            return _resolve(Path(self.graph_path))
+        return self.resolved_content_path.parent / "graph.json"
 
 
 def _resolve(path: Path) -> Path:

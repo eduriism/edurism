@@ -1,0 +1,6 @@
+{
+  "concept": "ccss_k_g_a_3",
+  "assessable": false,
+  "reason": "The concept is to classify shapes as flat (2D) or solid (3D). This is a classification of named shapes, not a calculation with a single numeric answer. Any question whose answer is a number (such as counting faces or edges) tests a different concept, so no valid numeric-answer template can check this concept directly.",
+  "questions": []
+}

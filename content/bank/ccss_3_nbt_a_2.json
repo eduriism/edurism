@@ -1,0 +1,197 @@
+{
+  "concept": "ccss_3_nbt_a_2",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_3_nbt_a_2__g1",
+      "concept": "ccss_3_nbt_a_2",
+      "text": {
+        "en": "What is 587 + 246?",
+        "de": "Was ist 587 + 246?",
+        "tr": "587 + 246 kaç eder?",
+        "es": "¿Cuánto es 587 + 246?"
+      },
+      "answer": "833",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_nbt_a_2__g2",
+      "concept": "ccss_3_nbt_a_2",
+      "text": {
+        "en": "A shop had 642 apples. It sold 275 apples. How many apples are left?",
+        "de": "Ein Laden hatte 642 Äpfel. Er hat 275 Äpfel verkauft. Wie viele Äpfel sind übrig?",
+        "tr": "Bir dükkânda 642 elma vardı. 275 elma sattı. Kaç elma kaldı?",
+        "es": "Una tienda tenía 642 manzanas. Vendió 275 manzanas. ¿Cuántas manzanas quedan?"
+      },
+      "answer": "367",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_nbt_a_2__g3",
+      "concept": "ccss_3_nbt_a_2",
+      "text": {
+        "en": "What is 742 - 358?",
+        "de": "Was ist 742 - 358?",
+        "tr": "742 - 358 kaç eder?",
+        "es": "¿Cuánto es 742 - 358?"
+      },
+      "answer": "384",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_nbt_a_2__g4",
+      "concept": "ccss_3_nbt_a_2",
+      "text": {
+        "en": "A shop had 830 apples. It sold 457 apples. How many apples are left?",
+        "de": "Ein Laden hatte 830 Äpfel. Er hat 457 Äpfel verkauft. Wie viele Äpfel sind übrig?",
+        "tr": "Bir dükkânda 830 elma vardı. 457 elma sattı. Kaç elma kaldı?",
+        "es": "Una tienda tenía 830 manzanas. Vendió 457 manzanas. ¿Cuántas manzanas quedan?"
+      },
+      "answer": "373",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_nbt_a_2__g5",
+      "concept": "ccss_3_nbt_a_2",
+      "text": {
+        "en": "What is 468 + 325?",
+        "de": "Was ist 468 + 325?",
+        "tr": "468 + 325 kaç eder?",
+        "es": "¿Cuánto es 468 + 325?"
+      },
+      "answer": "793",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_nbt_a_2__g6",
+      "concept": "ccss_3_nbt_a_2",
+      "text": {
+        "en": "What is 911 - 476?",
+        "de": "Was ist 911 - 476?",
+        "tr": "911 - 476 kaç eder?",
+        "es": "¿Cuánto es 911 - 476?"
+      },
+      "answer": "435",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_nbt_a_2__g7",
+      "concept": "ccss_3_nbt_a_2",
+      "text": {
+        "en": "Find the missing number: 283 + ? = 741",
+        "de": "Finde die fehlende Zahl: 283 + ? = 741",
+        "tr": "Eksik sayıyı bulun: 283 + ? = 741",
+        "es": "Encuentra el número que falta: 283 + ? = 741"
+      },
+      "answer": "458",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "missing_number",
+          "text": {
+            "en": "missing number",
+            "de": "fehlende Zahl",
+            "tr": "eksik sayı",
+            "es": "número que falta"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_nbt_a_2__g8",
+      "concept": "ccss_3_nbt_a_2",
+      "text": {
+        "en": "A jar holds 375 marbles. Another 288 marbles are added. How many marbles are in the jar now?",
+        "de": "Ein Glas enthält 375 Murmeln. Es werden noch 288 Murmeln hinzugefügt. Wie viele Murmeln sind jetzt im Glas?",
+        "tr": "Bir kavanozda 375 bilye var. Buna 288 bilye daha ekleniyor. Kavanozda şimdi kaç bilye var?",
+        "es": "Un frasco contiene 375 canicas. Se añaden otras 288 canicas. ¿Cuántas canicas hay ahora en el frasco?"
+      },
+      "answer": "663",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

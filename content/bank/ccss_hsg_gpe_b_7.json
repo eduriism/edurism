@@ -1,0 +1,267 @@
+{
+  "concept": "ccss_hsg_gpe_b_7",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 2,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_hsg_gpe_b_7__g1",
+      "concept": "ccss_hsg_gpe_b_7",
+      "text": {
+        "en": "A triangle has corners at $(0, 0)$, $(6, 0)$ and $(0, 4)$. What is its area?",
+        "de": "Ein Dreieck hat die Ecken bei $(0, 0)$, $(6, 0)$ und $(0, 4)$. Wie groß ist sein Flächeninhalt?",
+        "tr": "Bir üçgenin köşeleri $(0, 0)$, $(6, 0)$ ve $(0, 4)$ noktalarındadır. Alanı kaçtır?",
+        "es": "Un triángulo tiene vértices en $(0, 0)$, $(6, 0)$ y $(0, 4)$. ¿Cuál es su área?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "area",
+          "text": {
+            "en": "area",
+            "de": "Flächeninhalt",
+            "tr": "alanı",
+            "es": "área"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_gpe_b_7__g2",
+      "concept": "ccss_hsg_gpe_b_7",
+      "text": {
+        "en": "A triangle has corners at $(0, 0)$, $(5, 0)$ and $(0, 8)$. What is its area?",
+        "de": "Ein Dreieck hat die Ecken bei $(0, 0)$, $(5, 0)$ und $(0, 8)$. Wie groß ist sein Flächeninhalt?",
+        "tr": "Bir üçgenin köşeleri $(0, 0)$, $(5, 0)$ ve $(0, 8)$ noktalarındadır. Alanı kaçtır?",
+        "es": "Un triángulo tiene vértices en $(0, 0)$, $(5, 0)$ y $(0, 8)$. ¿Cuál es su área?"
+      },
+      "answer": "20",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "area",
+          "text": {
+            "en": "area",
+            "de": "Flächeninhalt",
+            "tr": "alanı",
+            "es": "área"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_gpe_b_7__g3",
+      "concept": "ccss_hsg_gpe_b_7",
+      "text": {
+        "en": "Find the distance between the points $(0, 0)$ and $(3, 4)$.",
+        "de": "Bestimme den Abstand zwischen den Punkten $(0, 0)$ und $(3, 4)$.",
+        "tr": "$(0, 0)$ ve $(3, 4)$ noktaları arasındaki uzaklığı bulun.",
+        "es": "Halla la distancia entre los puntos $(0, 0)$ y $(3, 4)$."
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "distance",
+          "text": {
+            "en": "distance",
+            "de": "Abstand",
+            "tr": "uzaklığı",
+            "es": "distancia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_gpe_b_7__g4",
+      "concept": "ccss_hsg_gpe_b_7",
+      "text": {
+        "en": "A quadrilateral has corners at $(0, 0)$, $(5, 0)$, $(5, 2)$ and $(0, 2)$. Find the total length of its four sides.",
+        "de": "Ein Viereck hat die Ecken bei $(0, 0)$, $(5, 0)$, $(5, 2)$ und $(0, 2)$. Bestimme die Gesamtlänge seiner vier Seiten.",
+        "tr": "Bir dörtgenin köşeleri $(0, 0)$, $(5, 0)$, $(5, 2)$ ve $(0, 2)$ noktalarındadır. Dört kenarının toplam uzunluğunu bulun.",
+        "es": "Un cuadrilátero tiene vértices en $(0, 0)$, $(5, 0)$, $(5, 2)$ y $(0, 2)$. Halla la longitud total de sus cuatro lados."
+      },
+      "answer": "14",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sides",
+          "text": {
+            "en": "sides",
+            "de": "Seiten",
+            "tr": "kenarının",
+            "es": "lados"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_gpe_b_7__g5",
+      "concept": "ccss_hsg_gpe_b_7",
+      "text": {
+        "en": "A rectangle has corners at $(0, 0)$, $(7, 0)$, $(7, 3)$ and $(0, 3)$. What is its area?",
+        "de": "Ein Rechteck hat die Ecken bei $(0, 0)$, $(7, 0)$, $(7, 3)$ und $(0, 3)$. Wie groß ist sein Flächeninhalt?",
+        "tr": "Bir dikdörtgenin köşeleri $(0, 0)$, $(7, 0)$, $(7, 3)$ ve $(0, 3)$ noktalarındadır. Alanı kaçtır?",
+        "es": "Un rectángulo tiene vértices en $(0, 0)$, $(7, 0)$, $(7, 3)$ y $(0, 3)$. ¿Cuál es su área?"
+      },
+      "answer": "21",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "corner",
+          "text": {
+            "en": "corners",
+            "de": "Ecken",
+            "tr": "köşeleri",
+            "es": "vértices"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_gpe_b_7__g6",
+      "concept": "ccss_hsg_gpe_b_7",
+      "text": {
+        "en": "Find the distance between the points $(0, 0)$ and $(6, 8)$.",
+        "de": "Bestimme den Abstand zwischen den Punkten $(0, 0)$ und $(6, 8)$.",
+        "tr": "$(0, 0)$ ve $(6, 8)$ noktaları arasındaki uzaklığı bulun.",
+        "es": "Halla la distancia entre los puntos $(0, 0)$ y $(6, 8)$."
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "distance",
+          "text": {
+            "en": "distance",
+            "de": "Abstand",
+            "tr": "uzaklığı",
+            "es": "distancia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_gpe_b_7__g7",
+      "concept": "ccss_hsg_gpe_b_7",
+      "text": {
+        "en": "A quadrilateral has corners at $(0, 0)$, $(3, 0)$, $(3, 4)$ and $(0, 4)$. Find the total length of its four sides.",
+        "de": "Ein Viereck hat die Ecken bei $(0, 0)$, $(3, 0)$, $(3, 4)$ und $(0, 4)$. Bestimme die Gesamtlänge seiner vier Seiten.",
+        "tr": "Bir dörtgenin köşeleri $(0, 0)$, $(3, 0)$, $(3, 4)$ ve $(0, 4)$ noktalarındadır. Dört kenarının toplam uzunluğunu bulun.",
+        "es": "Un cuadrilátero tiene vértices en $(0, 0)$, $(3, 0)$, $(3, 4)$ y $(0, 4)$. Halla la longitud total de sus cuatro lados."
+      },
+      "answer": "14",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sides",
+          "text": {
+            "en": "sides",
+            "de": "Seiten",
+            "tr": "kenarının",
+            "es": "lados"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_gpe_b_7__g8",
+      "concept": "ccss_hsg_gpe_b_7",
+      "text": {
+        "en": "A rectangle has corners at $(0, 0)$, $(6, 0)$, $(6, 4)$ and $(0, 4)$. What is its area?",
+        "de": "Ein Rechteck hat die Ecken bei $(0, 0)$, $(6, 0)$, $(6, 4)$ und $(0, 4)$. Wie groß ist sein Flächeninhalt?",
+        "tr": "Bir dikdörtgenin köşeleri $(0, 0)$, $(6, 0)$, $(6, 4)$ ve $(0, 4)$ noktalarındadır. Alanı kaçtır?",
+        "es": "Un rectángulo tiene vértices en $(0, 0)$, $(6, 0)$, $(6, 4)$ y $(0, 4)$. ¿Cuál es su área?"
+      },
+      "answer": "24",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "corner",
+          "text": {
+            "en": "corners",
+            "de": "Ecken",
+            "tr": "köşeleri",
+            "es": "vértices"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

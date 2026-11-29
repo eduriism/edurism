@@ -1,0 +1,224 @@
+{
+  "concept": "ccss_hsg_co_a_2",
+  "assessable": true,
+  "stats": {
+    "candidates": 25,
+    "rejected_by_code": 3,
+    "accepted_by_check": 14
+  },
+  "questions": [
+    {
+      "id": "ccss_hsg_co_a_2__g1",
+      "concept": "ccss_hsg_co_a_2",
+      "text": {
+        "en": "A rule is $g(x, y) = (-x, y)$. Find the y-coordinate of $g(3, 8)$.",
+        "de": "Eine Regel ist $g(x, y) = (-x, y)$. Finde die y-Koordinate von $g(3, 8)$.",
+        "tr": "Bir kural $g(x, y) = (-x, y)$ veriliyor. $g(3, 8)$ noktasının y koordinatını bulun.",
+        "es": "Una regla es $g(x, y) = (-x, y)$. Halla la coordenada y de $g(3, 8)$."
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rule",
+          "text": {
+            "en": "rule",
+            "de": "Regel",
+            "tr": "kural",
+            "es": "regla"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_co_a_2__g2",
+      "concept": "ccss_hsg_co_a_2",
+      "text": {
+        "en": "A map sends each point $(x, y)$ to $k(x, y) = (3x, 4y)$. The point $P = (1, 1)$ is sent to $k(P)$. What is the squared distance from the origin to $k(P)$?",
+        "de": "Eine Abbildung sendet jeden Punkt $(x, y)$ auf $k(x, y) = (3x, 4y)$. Der Punkt $P = (1, 1)$ wird auf $k(P)$ abgebildet. Wie groß ist das quadrierte Abstandsquadrat vom Ursprung zu $k(P)$?",
+        "tr": "Bir dönüşüm her $(x, y)$ noktasını $k(x, y) = (3x, 4y)$ noktasına gönderir. $P = (1, 1)$ noktası $k(P)$ noktasına gönderiliyor. $k(P)$ noktasının orijine olan uzaklığının karesi nedir?",
+        "es": "Un mapa envía cada punto $(x, y)$ a $k(x, y) = (3x, 4y)$. El punto $P = (1, 1)$ se envía a $k(P)$. ¿Cuál es la distancia al cuadrado desde el origen hasta $k(P)$?"
+      },
+      "answer": "25",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "origin",
+          "text": {
+            "en": "origin",
+            "de": "Ursprung",
+            "tr": "orijine",
+            "es": "origen"
+          }
+        },
+        {
+          "id": "squared",
+          "text": {
+            "en": "squared",
+            "de": "quadrierte",
+            "tr": "karesi",
+            "es": "al cuadrado"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_co_a_2__g3",
+      "concept": "ccss_hsg_co_a_2",
+      "text": {
+        "en": "A map sends each point $(x, y)$ to $h(x, y) = (4x, 2y)$. What is the y-coordinate of $h(2, 5)$?",
+        "de": "Eine Abbildung sendet jeden Punkt $(x, y)$ auf $h(x, y) = (4x, 2y)$. Wie lautet die y-Koordinate von $h(2, 5)$?",
+        "tr": "Bir dönüşüm her $(x, y)$ noktasını $h(x, y) = (4x, 2y)$ noktasına gönderir. $h(2, 5)$ noktasının y-koordinatı nedir?",
+        "es": "Un mapa envía cada punto $(x, y)$ a $h(x, y) = (4x, 2y)$. ¿Cuál es la coordenada y de $h(2, 5)$?"
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_co_a_2__g5",
+      "concept": "ccss_hsg_co_a_2",
+      "text": {
+        "en": "A map sends each point $(x, y)$ to $f(x, y) = (2x, y)$. What is the x-coordinate of $f(4, 6)$?",
+        "de": "Eine Abbildung sendet jeden Punkt $(x, y)$ auf $f(x, y) = (2x, y)$. Wie lautet die x-Koordinate von $f(4, 6)$?",
+        "tr": "Bir harita her $(x, y)$ noktasını $f(x, y) = (2x, y)$ noktasına gönderir. $f(4, 6)$ noktasının x-koordinatı nedir?",
+        "es": "Un mapa envía cada punto $(x, y)$ a $f(x, y) = (2x, y)$. ¿Cuál es la coordenada x de $f(4, 6)$?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "map",
+          "text": {
+            "en": "map",
+            "de": "Abbildung",
+            "tr": "harita",
+            "es": "mapa"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_co_a_2__g6",
+      "concept": "ccss_hsg_co_a_2",
+      "text": {
+        "en": "A rule is $g(x, y) = (-x, y)$. Find the y-coordinate of $g(-5, 2)$.",
+        "de": "Eine Regel ist $g(x, y) = (-x, y)$. Finde die y-Koordinate von $g(-5, 2)$.",
+        "tr": "Bir kural $g(x, y) = (-x, y)$ şeklindedir. $g(-5, 2)$ noktasının y-koordinatını bulun.",
+        "es": "Una regla es $g(x, y) = (-x, y)$. Halla la coordenada y de $g(-5, 2)$."
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rule",
+          "text": {
+            "en": "rule",
+            "de": "Regel",
+            "tr": "kural",
+            "es": "regla"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_co_a_2__g7",
+      "concept": "ccss_hsg_co_a_2",
+      "text": {
+        "en": "A map sends each point $(x, y)$ to $h(x, y) = (2x, 3y)$. What is the y-coordinate of $h(2, 5)$?",
+        "de": "Eine Abbildung sendet jeden Punkt $(x, y)$ auf $h(x, y) = (2x, 3y)$. Wie lautet die y-Koordinate von $h(2, 5)$?",
+        "tr": "Bir dönüşüm her $(x, y)$ noktasını $h(x, y) = (2x, 3y)$ noktasına gönderir. $h(2, 5)$ noktasının y-koordinatı nedir?",
+        "es": "Un mapa envía cada punto $(x, y)$ a $h(x, y) = (2x, 3y)$. ¿Cuál es la coordenada y de $h(2, 5)$?"
+      },
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_co_a_2__g8",
+      "concept": "ccss_hsg_co_a_2",
+      "text": {
+        "en": "A map sends each point $(x, y)$ to $f(x, y) = (3x, y)$. What is the x-coordinate of $f(4, 6)$?",
+        "de": "Eine Abbildung sendet jeden Punkt $(x, y)$ auf $f(x, y) = (3x, y)$. Wie lautet die x-Koordinate von $f(4, 6)$?",
+        "tr": "Bir dönüşüm her $(x, y)$ noktasını $f(x, y) = (3x, y)$ noktasına gönderir. $f(4, 6)$ noktasının x koordinatı nedir?",
+        "es": "Un mapa envía cada punto $(x, y)$ a $f(x, y) = (3x, y)$. ¿Cuál es la coordenada x de $f(4, 6)$?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "map",
+          "text": {
+            "en": "map",
+            "de": "Abbildung",
+            "tr": "dönüşüm",
+            "es": "mapa"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

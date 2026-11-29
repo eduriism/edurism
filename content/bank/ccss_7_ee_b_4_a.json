@@ -1,0 +1,263 @@
+{
+  "concept": "ccss_7_ee_b_4_a",
+  "assessable": true,
+  "stats": {
+    "candidates": 14,
+    "rejected_by_code": 0,
+    "accepted_by_check": 7
+  },
+  "questions": [
+    {
+      "id": "ccss_7_ee_b_4_a_1",
+      "concept": "ccss_7_ee_b_4_a",
+      "answer": "58",
+      "answer_type": "integer",
+      "text": {
+        "de": "Das Giraffenbaby wog bei der Geburt 132 Pfund. Es nahm in den ersten 7 Monaten in einem gleichmäßigen Tempo zu, bis sein Gewicht 538 Pfund erreichte. Wie viel nahm er jeden Monat zu?",
+        "en": "The baby giraffe weighed 132 pounds at birth. He gained weight at a steady rate for the first 7 months until his weight reached 538 pounds. How much did he gain each month?",
+        "tr": "Bebek zürafa doğduğunda 132 pound ağırlığındaydı. İlk 7 ay boyunca sabit bir hızla kilo aldı ve ağırlığı 538 pound'a ulaştı. Her ay ne kadar kilo aldı?",
+        "es": "La jirafa bebé pesaba 132 libras al nacer. Ganó peso a un ritmo constante durante los primeros 7 meses, hasta que su peso llegó a 538 libras. ¿Cuánto peso ganó cada mes?"
+      },
+      "key_terms": [
+        {
+          "id": "rate",
+          "text": {
+            "de": "Tempo",
+            "en": "rate",
+            "tr": "hız",
+            "es": "ritmo"
+          }
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "im_6_8",
+      "source_ref": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 6, Lesson 11, Practice Problem 3",
+        "url": "https://im.kendallhunt.com/MS/students/2/6/11/practice.html"
+      },
+      "origin": "imported",
+      "review": "human"
+    },
+    {
+      "id": "ccss_7_ee_b_4_a_3",
+      "concept": "ccss_7_ee_b_4_a",
+      "answer": "-7",
+      "answer_type": "integer",
+      "text": {
+        "de": "Löse die Gleichung. $-5(x-1) = 40$",
+        "en": "Solve the equation. $-5(x-1) = 40$",
+        "tr": "Denklemi çöz. $-5(x-1) = 40$",
+        "es": "Resuelve la ecuación. $-5(x-1) = 40$"
+      },
+      "key_terms": [
+        {
+          "id": "equation",
+          "text": {
+            "de": "Gleichung",
+            "en": "equation",
+            "tr": "denklem",
+            "es": "ecuación"
+          }
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "im_6_8",
+      "source_ref": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 6, Lesson 10, Practice Problem 3",
+        "url": "https://im.kendallhunt.com/MS/students/2/6/10/practice.html"
+      },
+      "origin": "imported",
+      "review": "human"
+    },
+    {
+      "id": "ccss_7_ee_b_4_a__g2",
+      "concept": "ccss_7_ee_b_4_a",
+      "text": {
+        "en": "A number is multiplied by 3, then 7 is added, and the result is 22. What is the number?",
+        "de": "Eine Zahl wird mit 3 multipliziert, dann werden 7 addiert, und das Ergebnis ist 22. Wie lautet die Zahl?",
+        "tr": "Bir sayı 3 ile çarpılıyor, sonra 7 ekleniyor ve sonuç 22 oluyor. Sayı kaçtır?",
+        "es": "Un número se multiplica por 3, luego se suma 7 y el resultado es 22. ¿Cuál es el número?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ee_b_4_a__g3",
+      "concept": "ccss_7_ee_b_4_a",
+      "text": {
+        "en": "A number is multiplied by 6, then 2 is added, and the result is 38. What is the number?",
+        "de": "Eine Zahl wird mit 6 multipliziert, dann werden 2 addiert, und das Ergebnis ist 38. Wie lautet die Zahl?",
+        "tr": "Bir sayı 6 ile çarpılıyor, sonra 2 ekleniyor ve sonuç 38 oluyor. Sayı kaçtır?",
+        "es": "Un número se multiplica por 6, luego se suma 2 y el resultado es 38. ¿Cuál es el número?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ee_b_4_a__g4",
+      "concept": "ccss_7_ee_b_4_a",
+      "text": {
+        "en": "The perimeter of a rectangle is 40 cm. Its length is 8 cm. What is its width in cm?",
+        "de": "Der Umfang eines Rechtecks beträgt 40 cm. Seine Länge beträgt 8 cm. Wie groß ist seine Breite in cm?",
+        "tr": "Bir dikdörtgenin çevresi 40 cm. Uzun kenarı 8 cm. Genişliği kaç cm'dir?",
+        "es": "El perímetro de un rectángulo es 40 cm. Su largo es 8 cm. ¿Cuál es su ancho en cm?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "perimeter",
+          "text": {
+            "en": "perimeter",
+            "de": "Umfang",
+            "tr": "çevresi",
+            "es": "perímetro"
+          }
+        },
+        {
+          "id": "width",
+          "text": {
+            "en": "width",
+            "de": "Breite",
+            "tr": "genişliği",
+            "es": "ancho"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ee_b_4_a__g5",
+      "concept": "ccss_7_ee_b_4_a",
+      "text": {
+        "en": "The perimeter of a rectangle is 30 cm. Its length is 5 cm. What is its width in cm?",
+        "de": "Der Umfang eines Rechtecks beträgt 30 cm. Seine Länge beträgt 5 cm. Wie groß ist seine Breite in cm?",
+        "tr": "Bir dikdörtgenin çevresi 30 cm. Uzun kenarı 5 cm. Genişliği kaç cm'dir?",
+        "es": "El perímetro de un rectángulo es 30 cm. Su largo es 5 cm. ¿Cuál es su ancho en cm?"
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "perimeter",
+          "text": {
+            "en": "perimeter",
+            "de": "Umfang",
+            "tr": "çevresi",
+            "es": "perímetro"
+          }
+        },
+        {
+          "id": "width",
+          "text": {
+            "en": "width",
+            "de": "Breite",
+            "tr": "genişliği",
+            "es": "ancho"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ee_b_4_a__g6",
+      "concept": "ccss_7_ee_b_4_a",
+      "text": {
+        "en": "A number is multiplied by 4, then 5 is added, and the result is 25. What is the number?",
+        "de": "Eine Zahl wird mit 4 multipliziert, dann werden 5 addiert, und das Ergebnis ist 25. Wie lautet die Zahl?",
+        "tr": "Bir sayı 4 ile çarpılıyor, sonra 5 ekleniyor ve sonuç 25 oluyor. Sayı kaçtır?",
+        "es": "Un número se multiplica por 4, luego se suma 5 y el resultado es 25. ¿Cuál es el número?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ee_b_4_a__g7",
+      "concept": "ccss_7_ee_b_4_a",
+      "text": {
+        "en": "A taxi charges 3 euros as a fixed fee plus 2 euros for each kilometre. A trip costs 17 euros. How many kilometres was the trip?",
+        "de": "Ein Taxi verlangt 3 Euro Grundgebühr plus 2 Euro für jeden Kilometer. Eine Fahrt kostet 17 Euro. Wie viele Kilometer war die Fahrt lang?",
+        "tr": "Bir taksi, sabit ücret olarak 3 euro ve her kilometre için 2 euro alıyor. Bir yolculuğun ücreti 17 euro. Yolculuk kaç kilometreydi?",
+        "es": "Un taxi cobra 3 euros como tarifa fija más 2 euros por cada kilómetro. Un viaje cuesta 17 euros. ¿Cuántos kilómetros tuvo el viaje?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "fixed",
+          "text": {
+            "en": "fixed",
+            "de": "Grundgebühr",
+            "tr": "sabit",
+            "es": "fija"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

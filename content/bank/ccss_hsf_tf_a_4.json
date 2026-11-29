@@ -1,0 +1,187 @@
+{
+  "concept": "ccss_hsf_tf_a_4",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 3,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_hsf_tf_a_4__g1",
+      "concept": "ccss_hsf_tf_a_4",
+      "text": {
+        "en": "Let $\\sin(x) = 1/2$. What is $\\sin(x + 360^\\circ)$?",
+        "de": "Es sei $\\sin(x) = 1/2$. Was ist $\\sin(x + 360^\\circ)$?",
+        "tr": "$\\sin(x) = 1/2$ olsun. $\\sin(x + 360^\\circ)$ kaça eşittir?",
+        "es": "Sea $\\sin(x) = 1/2$. ¿Cuánto vale $\\sin(x + 360^\\circ)$?"
+      },
+      "answer": "0.5",
+      "answer_type": "decimal",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_tf_a_4__g2",
+      "concept": "ccss_hsf_tf_a_4",
+      "text": {
+        "en": "Find $\\cos(-20^\\circ)$ minus $\\cos(20^\\circ)$.",
+        "de": "Berechne $\\cos(-20^\\circ)$ minus $\\cos(20^\\circ)$.",
+        "tr": "$\\cos(-20^\\circ)$ eksi $\\cos(20^\\circ)$ değerini bulun.",
+        "es": "Calcula $\\cos(-20^\\circ)$ menos $\\cos(20^\\circ)$."
+      },
+      "answer": "0",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_tf_a_4__g3",
+      "concept": "ccss_hsf_tf_a_4",
+      "text": {
+        "en": "The value of $\\tan(\\theta)$ is 3/4. What is $\\tan(\\theta + 180^\\circ)$?",
+        "de": "Der Wert von $\\tan(\\theta)$ ist 3/4. Was ist $\\tan(\\theta + 180^\\circ)$?",
+        "tr": "$\\tan(\\theta)$ değeri 3/4'tür. $\\tan(\\theta + 180^\\circ)$ kaça eşittir?",
+        "es": "El valor de $\\tan(\\theta)$ es 3/4. ¿Cuánto vale $\\tan(\\theta + 180^\\circ)$?"
+      },
+      "answer": "0.75",
+      "answer_type": "decimal",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_tf_a_4__g4",
+      "concept": "ccss_hsf_tf_a_4",
+      "text": {
+        "en": "What is $\\sin(-30^\\circ) + \\sin(30^\\circ)$?",
+        "de": "Was ist $\\sin(-30^\\circ) + \\sin(30^\\circ)$?",
+        "tr": "$\\sin(-30^\\circ) + \\sin(30^\\circ)$ kaça eşittir?",
+        "es": "¿Cuánto vale $\\sin(-30^\\circ) + \\sin(30^\\circ)$?"
+      },
+      "answer": "0",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_tf_a_4__g5",
+      "concept": "ccss_hsf_tf_a_4",
+      "text": {
+        "en": "Find $\\cos(-50^\\circ)$ minus $\\cos(50^\\circ)$.",
+        "de": "Berechne $\\cos(-50^\\circ)$ minus $\\cos(50^\\circ)$.",
+        "tr": "$\\cos(-50^\\circ)$ eksi $\\cos(50^\\circ)$ değerini bulun.",
+        "es": "Calcula $\\cos(-50^\\circ)$ menos $\\cos(50^\\circ)$."
+      },
+      "answer": "0",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_tf_a_4__g6",
+      "concept": "ccss_hsf_tf_a_4",
+      "text": {
+        "en": "The value of $\\tan(\\theta)$ is 2. What is $\\tan(\\theta + 180^\\circ)$?",
+        "de": "Der Wert von $\\tan(\\theta)$ ist 2. Was ist $\\tan(\\theta + 180^\\circ)$?",
+        "tr": "$\\tan(\\theta)$ değeri 2'dir. $\\tan(\\theta + 180^\\circ)$ kaça eşittir?",
+        "es": "El valor de $\\tan(\\theta)$ es 2. ¿Cuánto vale $\\tan(\\theta + 180^\\circ)$?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_tf_a_4__g7",
+      "concept": "ccss_hsf_tf_a_4",
+      "text": {
+        "en": "Let $\\sin(x) = 3/5$. What is $\\sin(x + 360^\\circ)$?",
+        "de": "Es sei $\\sin(x) = 3/5$. Was ist $\\sin(x + 360^\\circ)$?",
+        "tr": "$\\sin(x) = 3/5$ olsun. $\\sin(x + 360^\\circ)$ kaça eşittir?",
+        "es": "Sea $\\sin(x) = 3/5$. ¿Cuánto vale $\\sin(x + 360^\\circ)$?"
+      },
+      "answer": "0.6",
+      "answer_type": "decimal",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_tf_a_4__g8",
+      "concept": "ccss_hsf_tf_a_4",
+      "text": {
+        "en": "What is $\\sin(-45^\\circ) + \\sin(45^\\circ)$?",
+        "de": "Was ist $\\sin(-45^\\circ) + \\sin(45^\\circ)$?",
+        "tr": "$\\sin(-45^\\circ) + \\sin(45^\\circ)$ kaça eşittir?",
+        "es": "¿Cuánto vale $\\sin(-45^\\circ) + \\sin(45^\\circ)$?"
+      },
+      "answer": "0",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

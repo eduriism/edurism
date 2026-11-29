@@ -1,0 +1,267 @@
+{
+  "concept": "ccss_hsa_apr_d_6",
+  "assessable": true,
+  "stats": {
+    "candidates": 21,
+    "rejected_by_code": 9,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_hsa_apr_d_6__g1",
+      "concept": "ccss_hsa_apr_d_6",
+      "text": {
+        "en": "Write $\\frac{2x + 7}{x + 3}$ in the form $k + \\frac{r}{x + 3}$, where $k$ and $r$ are constants. What is the value of $k$?",
+        "de": "Schreibe $\\frac{2x + 7}{x + 3}$ in der Form $k + \\frac{r}{x + 3}$, wobei $k$ und $r$ Konstanten sind. Was ist der Wert von $k$?",
+        "tr": "$\\frac{2x + 7}{x + 3}$ ifadesini $k + \\frac{r}{x + 3}$ biçiminde yazın; burada $k$ ve $r$ sabittir. $k$ değeri nedir?",
+        "es": "Escribe $\\frac{2x + 7}{x + 3}$ en la forma $k + \\frac{r}{x + 3}$, donde $k$ y $r$ son constantes. ¿Cuál es el valor de $k$?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "constant",
+          "text": {
+            "en": "constant",
+            "de": "Konstanten",
+            "tr": "sabit",
+            "es": "constantes"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_apr_d_6__g2",
+      "concept": "ccss_hsa_apr_d_6",
+      "text": {
+        "en": "Write $\\frac{x^2 + 3x}{x + 1}$ in the form $q(x) + \\frac{r}{x + 1}$, where $r$ is a constant. What is the value of $r$?",
+        "de": "Schreibe $\\frac{x^2 + 3x}{x + 1}$ in der Form $q(x) + \\frac{r}{x + 1}$, wobei $r$ eine Konstante ist. Was ist der Wert von $r$?",
+        "tr": "$\\frac{x^2 + 3x}{x + 1}$ ifadesini $q(x) + \\frac{r}{x + 1}$ biçiminde yazın; burada $r$ bir sabittir. $r$ değeri nedir?",
+        "es": "Escribe $\\frac{x^2 + 3x}{x + 1}$ en la forma $q(x) + \\frac{r}{x + 1}$, donde $r$ es una constante. ¿Cuál es el valor de $r$?"
+      },
+      "answer": "-1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "constant",
+          "text": {
+            "en": "constant",
+            "de": "Konstante",
+            "tr": "sabit",
+            "es": "constante"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_apr_d_6__g3",
+      "concept": "ccss_hsa_apr_d_6",
+      "text": {
+        "en": "Write $\\frac{x^2 + 4x + 6}{x + 3}$ in the form $q(x) + \\frac{r}{x + 3}$, where $q(x)$ is a polynomial of degree 1. What is the coefficient of $x$ in $q(x)$?",
+        "de": "Schreibe $\\frac{x^2 + 4x + 6}{x + 3}$ in der Form $q(x) + \\frac{r}{x + 3}$, wobei $q(x)$ ein Polynom vom Grad 1 ist. Was ist der Koeffizient von $x$ in $q(x)$?",
+        "tr": "$\\frac{x^2 + 4x + 6}{x + 3}$ ifadesini $q(x) + \\frac{r}{x + 3}$ biçiminde yazın; burada $q(x)$ derecesi 1 olan bir polinomdur. $q(x)$ içindeki $x$'in katsayısı nedir?",
+        "es": "Escribe $\\frac{x^2 + 4x + 6}{x + 3}$ en la forma $q(x) + \\frac{r}{x + 3}$, donde $q(x)$ es un polinomio de grado 1. ¿Cuál es el coeficiente de $x$ en $q(x)$?"
+      },
+      "answer": "1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "coefficient",
+          "text": {
+            "en": "coefficient",
+            "de": "Koeffizient",
+            "tr": "katsayı",
+            "es": "coeficiente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_apr_d_6__g4",
+      "concept": "ccss_hsa_apr_d_6",
+      "text": {
+        "en": "Write $\\frac{x^2 + 7}{x - 3}$ in the form $q(x) + \\frac{r}{x - 3}$, where $r$ is a constant. What is the value of $r$?",
+        "de": "Schreibe $\\frac{x^2 + 7}{x - 3}$ in der Form $q(x) + \\frac{r}{x - 3}$, wobei $r$ eine Konstante ist. Was ist der Wert von $r$?",
+        "tr": "$\\frac{x^2 + 7}{x - 3}$ ifadesini $q(x) + \\frac{r}{x - 3}$ biçiminde yazın; burada $r$ bir sabittir. $r$ değeri nedir?",
+        "es": "Escribe $\\frac{x^2 + 7}{x - 3}$ en la forma $q(x) + \\frac{r}{x - 3}$, donde $r$ es una constante. ¿Cuál es el valor de $r$?"
+      },
+      "answer": "16",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "constant",
+          "text": {
+            "en": "constant",
+            "de": "Konstante",
+            "tr": "sabit",
+            "es": "constante"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_apr_d_6__g5",
+      "concept": "ccss_hsa_apr_d_6",
+      "text": {
+        "en": "For $\\frac{x^3 - 3}{x + 1}$, write it as $q(x) + \\frac{r}{x + 1}$ with $q(x)$ a polynomial. What is $r$?",
+        "de": "Für $\\frac{x^3 - 3}{x + 1}$ schreibe es als $q(x) + \\frac{r}{x + 1}$, wobei $q(x)$ ein Polynom ist. Was ist $r$?",
+        "tr": "$\\frac{x^3 - 3}{x + 1}$ için, $q(x)$ bir polinom olmak üzere $q(x) + \\frac{r}{x + 1}$ biçiminde yazın. $r$ nedir?",
+        "es": "Para $\\frac{x^3 - 3}{x + 1}$, escríbela como $q(x) + \\frac{r}{x + 1}$ con $q(x)$ un polinomio. ¿Cuál es $r$?"
+      },
+      "answer": "-4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "polynomial",
+          "text": {
+            "en": "polynomial",
+            "de": "Polynom",
+            "tr": "polinom",
+            "es": "polinomio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_apr_d_6__g6",
+      "concept": "ccss_hsa_apr_d_6",
+      "text": {
+        "en": "Write $\\frac{x^2 + 3x + 2}{x + 1}$ in the form $q(x) + \\frac{r}{x + 1}$, where $r$ is a constant. What is the value of $r$?",
+        "de": "Schreibe $\\frac{x^2 + 3x + 2}{x + 1}$ in der Form $q(x) + \\frac{r}{x + 1}$, wobei $r$ eine Konstante ist. Was ist der Wert von $r$?",
+        "tr": "$\\frac{x^2 + 3x + 2}{x + 1}$ ifadesini $q(x) + \\frac{r}{x + 1}$ biçiminde yazın; burada $r$ bir sabittir. $r$ değeri nedir?",
+        "es": "Escribe $\\frac{x^2 + 3x + 2}{x + 1}$ en la forma $q(x) + \\frac{r}{x + 1}$, donde $r$ es una constante. ¿Cuál es el valor de $r$?"
+      },
+      "answer": "0",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "constant",
+          "text": {
+            "en": "constant",
+            "de": "Konstante",
+            "tr": "sabit",
+            "es": "constante"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_apr_d_6__g7",
+      "concept": "ccss_hsa_apr_d_6",
+      "text": {
+        "en": "For $\\frac{x^3 + 5}{x + 1}$, write it as $q(x) + \\frac{r}{x + 1}$ with $q(x)$ a polynomial. What is $r$?",
+        "de": "Für $\\frac{x^3 + 5}{x + 1}$ schreibe es als $q(x) + \\frac{r}{x + 1}$, wobei $q(x)$ ein Polynom ist. Was ist $r$?",
+        "tr": "$\\frac{x^3 + 5}{x + 1}$ için, $q(x)$ bir polinom olmak üzere $q(x) + \\frac{r}{x + 1}$ biçiminde yazın. $r$ nedir?",
+        "es": "Para $\\frac{x^3 + 5}{x + 1}$, escríbela como $q(x) + \\frac{r}{x + 1}$ con $q(x)$ un polinomio. ¿Cuál es $r$?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "polynomial",
+          "text": {
+            "en": "polynomial",
+            "de": "Polynom",
+            "tr": "polinom",
+            "es": "polinomio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_apr_d_6__g8",
+      "concept": "ccss_hsa_apr_d_6",
+      "text": {
+        "en": "Write $\\frac{x^2 + 10}{x - 1}$ in the form $q(x) + \\frac{r}{x - 1}$, where $r$ is a constant. What is the value of $r$?",
+        "de": "Schreibe $\\frac{x^2 + 10}{x - 1}$ in der Form $q(x) + \\frac{r}{x - 1}$, wobei $r$ eine Konstante ist. Was ist der Wert von $r$?",
+        "tr": "$\\frac{x^2 + 10}{x - 1}$ ifadesini $q(x) + \\frac{r}{x - 1}$ biçiminde yazın; burada $r$ bir sabittir. $r$ değeri nedir?",
+        "es": "Escribe $\\frac{x^2 + 10}{x - 1}$ en la forma $q(x) + \\frac{r}{x - 1}$, donde $r$ es una constante. ¿Cuál es el valor de $r$?"
+      },
+      "answer": "11",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "constant",
+          "text": {
+            "en": "constant",
+            "de": "Konstante",
+            "tr": "sabit",
+            "es": "constante"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

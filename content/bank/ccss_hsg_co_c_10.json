@@ -1,0 +1,6 @@
+{
+  "concept": "ccss_hsg_co_c_10",
+  "assessable": false,
+  "reason": "Proving theorems about triangles requires writing a logical argument (proof), which cannot be checked with a short question that has a single numeric answer. Any templates would only test computation of angles or sides, not the proof concept itself.",
+  "questions": []
+}

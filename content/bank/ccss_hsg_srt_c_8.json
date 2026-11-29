@@ -1,0 +1,175 @@
+{
+  "concept": "ccss_hsg_srt_c_8",
+  "assessable": true,
+  "stats": {
+    "candidates": 11,
+    "rejected_by_code": 2,
+    "accepted_by_check": 8
+  },
+  "questions": [
+    {
+      "id": "ccss_hsg_srt_c_8__g1",
+      "concept": "ccss_hsg_srt_c_8",
+      "text": {
+        "en": "A boat is 12 m from the foot of a cliff. The top of the cliff is 5 m high and the angle from the boat up to the top is measured. What is the tangent of this angle? Give the answer as a fraction.",
+        "de": "Ein Boot ist 12 m vom Fuß einer Klippe entfernt. Die Spitze der Klippe ist 5 m hoch, und der Winkel vom Boot zur Spitze wird gemessen. Was ist der Tangens dieses Winkels? Gib die Antwort als Bruch an.",
+        "tr": "Bir tekne uçurumun dibinden 12 m uzaklıktadır. Uçurumun tepesi 5 m yüksekliktedir ve tekneden tepeye çıkan açı ölçülür. Bu açının tanjantı nedir? Cevabı kesir olarak veriniz.",
+        "es": "Un barco está a 12 m del pie de un acantilado. La parte superior del acantilado tiene 5 m de altura y se mide el ángulo desde el barco hasta la parte superior. ¿Cuál es la tangente de este ángulo? Dé la respuesta como una fracción."
+      },
+      "answer": "5/12",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "cliff",
+          "text": {
+            "en": "cliff",
+            "de": "Klippe",
+            "tr": "uçurum",
+            "es": "acantilado"
+          }
+        },
+        {
+          "id": "tangent",
+          "text": {
+            "en": "tangent",
+            "de": "Tangens",
+            "tr": "tanjant",
+            "es": "tangente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_srt_c_8__g2",
+      "concept": "ccss_hsg_srt_c_8",
+      "text": {
+        "en": "A boat is 15 m from the foot of a cliff. The top of the cliff is 4 m high and the angle from the boat up to the top is measured. What is the tangent of this angle? Give the answer as a fraction.",
+        "de": "Ein Boot ist 15 m vom Fuß einer Klippe entfernt. Die Spitze der Klippe ist 4 m hoch, und der Winkel vom Boot zur Spitze wird gemessen. Was ist der Tangens dieses Winkels? Gib die Antwort als Bruch an.",
+        "tr": "Bir tekne uçurumun dibinden 15 m uzaklıktadır. Uçurumun tepesi 4 m yüksekliktedir ve tekneden tepeye çıkan açı ölçülür. Bu açının tanjantı nedir? Cevabı kesir olarak veriniz.",
+        "es": "Un barco está a 15 m del pie de un acantilado. La parte superior del acantilado tiene 4 m de altura y se mide el ángulo desde el barco hasta la parte superior. ¿Cuál es la tangente de este ángulo? Dé la respuesta como una fracción."
+      },
+      "answer": "4/15",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "cliff",
+          "text": {
+            "en": "cliff",
+            "de": "Klippe",
+            "tr": "uçurum",
+            "es": "acantilado"
+          }
+        },
+        {
+          "id": "tangent",
+          "text": {
+            "en": "tangent",
+            "de": "Tangens",
+            "tr": "tanjant",
+            "es": "tangente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_srt_c_8__g3",
+      "concept": "ccss_hsg_srt_c_8",
+      "text": {
+        "en": "A ladder 10 m long leans against a wall and reaches a height of 6 m. How far is the foot of the ladder from the wall, in metres?",
+        "de": "Eine 10 m lange Leiter lehnt an einer Wand und erreicht eine Höhe von 6 m. Wie weit ist der Fuß der Leiter von der Wand entfernt, in Metern?",
+        "tr": "Uzunluğu 10 m olan bir merdiven bir duvara yaslanıyor ve yerden 6 m yüksekliğe ulaşıyor. Merdivenin ayağı duvardan ne kadar uzakta, metre cinsinden?",
+        "es": "Una escalera de 10 m de largo está apoyada contra una pared y alcanza una altura de 6 m. ¿A qué distancia del pie de la escalera está la pared, en metros?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "foot",
+          "text": {
+            "en": "foot",
+            "de": "Fuß",
+            "tr": "ayağı",
+            "es": "pie"
+          }
+        },
+        {
+          "id": "wall",
+          "text": {
+            "en": "wall",
+            "de": "Wand",
+            "tr": "duvar",
+            "es": "pared"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_srt_c_8__g8",
+      "concept": "ccss_hsg_srt_c_8",
+      "text": {
+        "en": "A ladder 13 m long leans against a wall and reaches a height of 12 m. How far is the foot of the ladder from the wall, in metres?",
+        "de": "Eine 13 m lange Leiter lehnt an einer Wand und erreicht eine Höhe von 12 m. Wie weit ist der Fuß der Leiter von der Wand entfernt, in Metern?",
+        "tr": "Uzunluğu 13 m olan bir merdiven bir duvara dayanıyor ve yerden 12 m yüksekliğe ulaşıyor. Merdivenin ayağı duvardan ne kadar uzaktadır? Cevabı metre cinsinden bulunuz.",
+        "es": "Una escalera de 13 m de largo está apoyada contra una pared y alcanza una altura de 12 m. ¿A qué distancia del pie de la escalera está la pared, en metros?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "foot",
+          "text": {
+            "en": "foot",
+            "de": "Fuß",
+            "tr": "ayağı",
+            "es": "pie"
+          }
+        },
+        {
+          "id": "wall",
+          "text": {
+            "en": "wall",
+            "de": "Wand",
+            "tr": "duvar",
+            "es": "pared"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

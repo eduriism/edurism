@@ -19,7 +19,10 @@ Concept set C and hypothesis order (all float sums run in this order)
     3. Hypotheses are root-major: ``[r0|0, r0|1, r1|0, r1|1, ..., none|0, none|1]``.
        If ``think_lang == class_lang`` only the ``|0`` hypotheses exist:
        ``[r0|0, r1|0, ..., none|0]``.
-    4. Prior: every hypothesis gets ``1.0 / n`` (one division, same value for all).
+    4. Prior: every hypothesis gets ``1.0 / n`` (one division, same value for all). With prior
+       weights (``prior``: root concept id -> weight, default 1.0 for unlisted roots, both
+       barrier bits share their root's weight): ``w[i] / total`` with ``total`` the plain
+       left-to-right sum of ``w`` in hypothesis order starting from ``0.0``.
     ``posterior()`` returns a dict in exactly this order.
 
 Mastery
@@ -122,7 +125,7 @@ bit-exactly (max |top_p diff| 0.0) on the fixture and on content/content.json (2
 from __future__ import annotations
 
 import math
-from collections.abc import Callable, Iterable
+from collections.abc import Callable, Iterable, Mapping
 from dataclasses import dataclass, field
 from typing import Any, Literal
 
@@ -239,6 +242,7 @@ class Engine:
         class_lang: str,
         seed: int,
         has_text: Callable[[str, str], bool] | None = None,
+        prior: Mapping[str, float] | None = None,
     ) -> None:
         entry = next((e for e in content["entries"] if e["id"] == entry_id), None)
         if entry is None:
@@ -263,8 +267,17 @@ class Engine:
         self._hyps: list[tuple[str, bool]] = [(r, b) for r in roots for b in barriers]
         self._hyp_ids: list[str] = [hypothesis_id(r, b) for r, b in self._hyps]
         n = len(self._hyps)
-        prior = 1.0 / n
-        self._post: list[float] = [prior] * n
+        if prior is None:
+            uniform = 1.0 / n
+            self._post: list[float] = [uniform] * n
+        else:
+            # Prior weights per root (intake's suspects); 1.0 for roots not listed. Normalised by
+            # the left-to-right sum in hypothesis order (TS: same loop).
+            weights = [float(prior.get(r, 1.0)) for r, _ in self._hyps]
+            total = 0.0
+            for w in weights:
+                total += w
+            self._post = [w / total for w in weights]
 
         if has_text is None:
             texts = {q["id"]: q.get("text", {}) for q in content["questions"]}

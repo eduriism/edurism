@@ -1,0 +1,97 @@
+{
+  "concept": "ccss_5_g_b_3",
+  "assessable": true,
+  "stats": {
+    "candidates": 20,
+    "rejected_by_code": 0,
+    "accepted_by_check": 3
+  },
+  "questions": [
+    {
+      "id": "ccss_5_g_b_3__g1",
+      "concept": "ccss_5_g_b_3",
+      "text": {
+        "en": "A square is a special rectangle. What is the total of all the angles of one square, in degrees?",
+        "de": "Ein Quadrat ist ein besonderes Rechteck. Wie groß ist die Summe aller Winkel eines Quadrats in Grad?",
+        "tr": "Kare özel bir dikdörtgendir. Bir karenin tüm açılarının toplamı kaç derecedir?",
+        "es": "Un cuadrado es un rectángulo especial. ¿Cuál es el total de todos los ángulos de un cuadrado, en grados?"
+      },
+      "answer": "360",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rectangle",
+          "text": {
+            "en": "rectangle",
+            "de": "Rechteck",
+            "tr": "dikdörtgen",
+            "es": "rectángulo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_g_b_3__g2",
+      "concept": "ccss_5_g_b_3",
+      "text": {
+        "en": "Every rectangle has four right angles. A square is a kind of rectangle. What is the sum of all four angles of a square in degrees?",
+        "de": "Jedes Rechteck hat vier rechte Winkel. Ein Quadrat ist eine Art Rechteck. Wie groß ist die Summe aller vier Winkel eines Quadrats in Grad?",
+        "tr": "Her dikdörtgenin dört tane dik açısı vardır. Kare bir çeşit dikdörtgendir. Bir karenin dört açısının toplamı kaç derecedir?",
+        "es": "Todo rectángulo tiene cuatro ángulos rectos. Un cuadrado es un tipo de rectángulo. ¿Cuál es la suma de los cuatro ángulos de un cuadrado, en grados?"
+      },
+      "answer": "360",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "right_angle",
+          "text": {
+            "en": "right angles",
+            "de": "rechte Winkel",
+            "tr": "dik açı",
+            "es": "ángulos rectos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_g_b_3__g3",
+      "concept": "ccss_5_g_b_3",
+      "text": {
+        "en": "Every rectangle has four right angles. A square is a rectangle with all sides equal. What is the size, in degrees, of one angle of a square with 4 sides?",
+        "de": "Jedes Rechteck hat vier rechte Winkel. Ein Quadrat ist ein Rechteck, bei dem alle Seiten gleich lang sind. Wie groß ist in Grad ein Winkel eines Quadrats mit 4 Seiten?",
+        "tr": "Her dikdörtgenin dört tane dik açısı vardır. Kare, tüm kenarları eşit olan bir dikdörtgendir. 4 kenarlı bir karenin bir açısının ölçüsü kaç derecedir?",
+        "es": "Todo rectángulo tiene cuatro ángulos rectos. Un cuadrado es un rectángulo con todos los lados iguales. ¿Cuál es la medida, en grados, de un ángulo de un cuadrado con 4 lados?"
+      },
+      "answer": "90",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "concept": "ccss_hsg_co_a_1",
+  "assessable": false,
+  "reason": "The concept is about knowing precise definitions of angle, circle, perpendicular lines, parallel lines and line segments, built from undefined notions such as point, line, distance along a line and distance around a circular arc. Checking it would mean explaining or stating definitions in words, which cannot be captured by a short question with a single numeric answer. Numeric proxies (for example, the angle between perpendicular lines is 90) test a computed fact rather than the definition itself, so the concept is not assessable with the required format.",
+  "questions": []
+}

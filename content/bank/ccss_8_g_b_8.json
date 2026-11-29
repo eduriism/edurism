@@ -1,0 +1,267 @@
+{
+  "concept": "ccss_8_g_b_8",
+  "assessable": true,
+  "stats": {
+    "candidates": 9,
+    "rejected_by_code": 5,
+    "accepted_by_check": 9
+  },
+  "questions": [
+    {
+      "id": "ccss_8_g_b_8__g1",
+      "concept": "ccss_8_g_b_8",
+      "text": {
+        "en": "Point P is at $(2, 1)$ and point Q is at $(5, 5)$. Find the distance between P and Q.",
+        "de": "Punkt P liegt bei $(2, 1)$ und Punkt Q liegt bei $(5, 5)$. Berechne die Entfernung zwischen P und Q.",
+        "tr": "P noktası $(2, 1)$ noktasında ve Q noktası $(5, 5)$ noktasındadır. P ile Q arasındaki mesafeyi bulun.",
+        "es": "El punto P está en $(2, 1)$ y el punto Q está en $(5, 5)$. Halla la distancia entre P y Q."
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "distance",
+          "text": {
+            "en": "distance",
+            "de": "Entfernung",
+            "tr": "mesafe",
+            "es": "distancia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_g_b_8__g2",
+      "concept": "ccss_8_g_b_8",
+      "text": {
+        "en": "A walker goes from the point $(1, 1)$ to the point $(4, 5)$ in a straight line on a map with units in kilometres. How far is the walk in kilometres?",
+        "de": "Ein Wanderer geht auf einer Karte mit Einheiten in Kilometern in einer geraden Linie vom Punkt $(1, 1)$ zum Punkt $(4, 5)$. Wie weit ist der Weg in Kilometern?",
+        "es": "Un caminante va desde el punto $(1, 1)$ hasta el punto $(4, 5)$ en línea recta en un mapa con unidades en kilómetros. ¿Cuántos kilómetros mide el recorrido?",
+        "tr": "Bir yürüyüşçü, kilometre cinsinden birimleri olan bir haritada $(1, 1)$ noktasından $(4, 5)$ noktasına düz bir çizgi boyunca gidiyor. Yürüyüş kaç kilometre?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "kilometres",
+          "text": {
+            "en": "kilometres",
+            "de": "Kilometern",
+            "es": "kilómetros",
+            "tr": "kilometre"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "es": "machine",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_g_b_8__g3",
+      "concept": "ccss_8_g_b_8",
+      "text": {
+        "en": "The points $(-1, -2)$ and $(2, 2)$ are the corners of a rectangle's diagonal. Find the length of this diagonal.",
+        "de": "Die Punkte $(-1, -2)$ und $(2, 2)$ sind die Ecken der Diagonale eines Rechtecks. Berechne die Länge dieser Diagonale.",
+        "tr": "$(-1, -2)$ ve $(2, 2)$ noktaları bir dikdörtgenin köşegeninin uç noktalarıdır. Bu köşegenin uzunluğunu bulun.",
+        "es": "Los puntos $(-1, -2)$ y $(2, 2)$ son los extremos de la diagonal de un rectángulo. Halla la longitud de esta diagonal."
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "diagonal",
+          "text": {
+            "en": "diagonal",
+            "de": "Diagonale",
+            "tr": "köşegen",
+            "es": "diagonal"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_g_b_8__g4",
+      "concept": "ccss_8_g_b_8",
+      "text": {
+        "en": "A walker goes from the point $(0, 0)$ to the point $(9, 12)$ in a straight line on a map with units in kilometres. How far is the walk in kilometres?",
+        "de": "Ein Wanderer geht auf einer Karte mit Einheiten in Kilometern in einer geraden Linie vom Punkt $(0, 0)$ zum Punkt $(9, 12)$. Wie weit ist der Weg in Kilometern?",
+        "es": "Un caminante va desde el punto $(0, 0)$ hasta el punto $(9, 12)$ en línea recta en un mapa con unidades en kilómetros. ¿Cuántos kilómetros mide el recorrido?",
+        "tr": "Bir yürüyüşçü, kilometre cinsinden birimleri olan bir haritada $(0, 0)$ noktasından $(9, 12)$ noktasına düz bir çizgi boyunca gidiyor. Yürüyüş kaç kilometre?"
+      },
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "kilometres",
+          "text": {
+            "en": "kilometres",
+            "de": "Kilometern",
+            "es": "kilómetros",
+            "tr": "kilometre"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "es": "machine",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_g_b_8__g5",
+      "concept": "ccss_8_g_b_8",
+      "text": {
+        "en": "Point A is at $(0, 0)$ and point B is at $(6, 8)$. What is the distance between A and B?",
+        "de": "Punkt A liegt bei $(0, 0)$ und Punkt B liegt bei $(6, 8)$. Wie groß ist die Entfernung zwischen A und B?",
+        "tr": "A noktası $(0, 0)$ noktasında, B noktası ise $(6, 8)$ noktasındadır. A ile B arasındaki mesafe kaçtır?",
+        "es": "El punto A está en $(0, 0)$ y el punto B está en $(6, 8)$. ¿Cuál es la distancia entre A y B?"
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "distance",
+          "text": {
+            "en": "distance",
+            "de": "Entfernung",
+            "tr": "mesafe",
+            "es": "distancia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_g_b_8__g6",
+      "concept": "ccss_8_g_b_8",
+      "text": {
+        "en": "Point P is at $(1, 2)$ and point Q is at $(4, 6)$. Find the distance between P and Q.",
+        "de": "Punkt P liegt bei $(1, 2)$ und Punkt Q liegt bei $(4, 6)$. Berechne die Entfernung zwischen P und Q.",
+        "tr": "P noktası $(1, 2)$ noktasındadır ve Q noktası $(4, 6)$ noktasındadır. P ile Q arasındaki mesafeyi bulun.",
+        "es": "El punto P está en $(1, 2)$ y el punto Q está en $(4, 6)$. Halla la distancia entre P y Q."
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "distance",
+          "text": {
+            "en": "distance",
+            "de": "Entfernung",
+            "tr": "mesafe",
+            "es": "distancia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_g_b_8__g7",
+      "concept": "ccss_8_g_b_8",
+      "text": {
+        "en": "Point A is at $(0, 0)$ and point B is at $(3, 4)$. What is the distance between A and B?",
+        "de": "Punkt A liegt bei $(0, 0)$ und Punkt B liegt bei $(3, 4)$. Wie groß ist die Entfernung zwischen A und B?",
+        "tr": "A noktası $(0, 0)$ noktasında ve B noktası $(3, 4)$ noktasındadır. A ile B arasındaki uzaklık nedir?",
+        "es": "El punto A está en $(0, 0)$ y el punto B está en $(3, 4)$. ¿Cuál es la distancia entre A y B?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "distance",
+          "text": {
+            "en": "distance",
+            "de": "Entfernung",
+            "tr": "uzaklık",
+            "es": "distancia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_g_b_8__g8",
+      "concept": "ccss_8_g_b_8",
+      "text": {
+        "en": "Point A is at $(0, 0)$ and point B is at $(5, 12)$. What is the distance between A and B?",
+        "de": "Punkt A liegt bei $(0, 0)$ und Punkt B liegt bei $(5, 12)$. Wie groß ist die Entfernung zwischen A und B?",
+        "tr": "A noktası $(0, 0)$ noktasındadır ve B noktası $(5, 12)$ noktasındadır. A ile B arasındaki mesafe nedir?",
+        "es": "El punto A está en $(0, 0)$ y el punto B está en $(5, 12)$. ¿Cuál es la distancia entre A y B?"
+      },
+      "answer": "13",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "distance",
+          "text": {
+            "en": "distance",
+            "de": "Entfernung",
+            "tr": "mesafe",
+            "es": "distancia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

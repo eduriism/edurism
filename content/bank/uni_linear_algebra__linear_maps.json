@@ -1,0 +1,303 @@
+{
+  "concept": "uni_linear_algebra__linear_maps",
+  "assessable": true,
+  "stats": {
+    "candidates": 14,
+    "rejected_by_code": 0,
+    "accepted_by_check": 13
+  },
+  "questions": [
+    {
+      "id": "uni_linear_algebra__linear_maps__g1",
+      "concept": "uni_linear_algebra__linear_maps",
+      "text": {
+        "en": "Let $T:\\mathbb{R}^2\\to\\mathbb{R}^2$ be the linear map with matrix $\\begin{pmatrix} 2 & 5 \\\\ 1 & 3 \\end{pmatrix}$. What is $T(1,1)$ in its first coordinate?",
+        "de": "Sei $T:\\mathbb{R}^2\\to\\mathbb{R}^2$ die lineare Abbildung mit der Matrix $\\begin{pmatrix} 2 & 5 \\\\ 1 & 3 \\end{pmatrix}$. Was ist die erste Koordinate von $T(1,1)$?",
+        "tr": "$T:\\mathbb{R}^2\\to\\mathbb{R}^2$, matrisi $\\begin{pmatrix} 2 & 5 \\\\ 1 & 3 \\end{pmatrix}$ olan doğrusal dönüşüm olsun. $T(1,1)$ vektörünün birinci koordinatı nedir?",
+        "es": "Sea $T:\\mathbb{R}^2\\to\\mathbb{R}^2$ la aplicación lineal con matriz $\\begin{pmatrix} 2 & 5 \\\\ 1 & 3 \\end{pmatrix}$. ¿Cuál es la primera coordenada de $T(1,1)$?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "coordinate",
+          "text": {
+            "en": "coordinate",
+            "de": "Koordinate",
+            "tr": "koordinat",
+            "es": "coordenada"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__linear_maps__g2",
+      "concept": "uni_linear_algebra__linear_maps",
+      "text": {
+        "en": "Let $T:\\mathbb{R}^2\\to\\mathbb{R}^2$ be given by $T(x,y)=(2x+5y,\\ x+3y)$. What is the value of the entry in row 2, column 1 of the matrix of $T$?",
+        "de": "Sei $T:\\mathbb{R}^2\\to\\mathbb{R}^2$ gegeben durch $T(x,y)=(2x+5y,\\ x+3y)$. Was ist der Wert des Eintrags in Zeile 2, Spalte 1 der Matrix von $T$?",
+        "tr": "$T:\\mathbb{R}^2\\to\\mathbb{R}^2$, $T(x,y)=(2x+5y,\\ x+3y)$ ile verilen doğrusal dönüşüm olsun. $T$ dönüşümünün matrisinde 2. satır, 1. sütundaki elemanın değeri nedir?",
+        "es": "Sea $T:\\mathbb{R}^2\\to\\mathbb{R}^2$ dada por $T(x,y)=(2x+5y,\\ x+3y)$. ¿Cuál es el valor del elemento de la fila 2, columna 1 de la matriz de $T$?"
+      },
+      "answer": "1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "entry",
+          "text": {
+            "en": "entry",
+            "de": "Eintrag",
+            "tr": "eleman",
+            "es": "elemento"
+          }
+        },
+        {
+          "id": "matrix",
+          "text": {
+            "en": "matrix",
+            "de": "Matrix",
+            "tr": "matris",
+            "es": "matriz"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__linear_maps__g3",
+      "concept": "uni_linear_algebra__linear_maps",
+      "text": {
+        "en": "Let $T:\\mathbb{R}^2\\to\\mathbb{R}^2$ be given by $T(x,y)=(4x- y,\\ 0x+2y)$. What is the value of the entry in row 2, column 1 of the matrix of $T$?",
+        "de": "Sei $T:\\mathbb{R}^2\\to\\mathbb{R}^2$ gegeben durch $T(x,y)=(4x- y,\\ 0x+2y)$. Was ist der Wert des Eintrags in Zeile 2, Spalte 1 der Matrix von $T$?",
+        "tr": "$T:\\mathbb{R}^2\\to\\mathbb{R}^2$, $T(x,y)=(4x- y,\\ 0x+2y)$ ile verilen doğrusal dönüşüm olsun. $T$ dönüşümünün matrisinde 2. satır, 1. sütundaki elemanın değeri nedir?",
+        "es": "Sea $T:\\mathbb{R}^2\\to\\mathbb{R}^2$ dada por $T(x,y)=(4x- y,\\ 0x+2y)$. ¿Cuál es el valor del elemento de la fila 2, columna 1 de la matriz de $T$?"
+      },
+      "answer": "0",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "entry",
+          "text": {
+            "en": "entry",
+            "de": "Eintrag",
+            "tr": "eleman",
+            "es": "elemento"
+          }
+        },
+        {
+          "id": "matrix",
+          "text": {
+            "en": "matrix",
+            "de": "Matrix",
+            "tr": "matris",
+            "es": "matriz"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__linear_maps__g4",
+      "concept": "uni_linear_algebra__linear_maps",
+      "text": {
+        "en": "A linear map $T:\\mathbb{R}^3\\to\\mathbb{R}^2$ has matrix with rows $(1,2,0)$ and $(0,0,3)$. What is the rank of $T$?",
+        "de": "Eine lineare Abbildung $T:\\mathbb{R}^3\\to\\mathbb{R}^2$ hat eine Matrix mit den Zeilen $(1,2,0)$ und $(0,0,3)$. Was ist der Rang von $T$?",
+        "tr": "Bir $T:\\mathbb{R}^3\\to\\mathbb{R}^2$ doğrusal dönüşümünün matrisinin satırları $(1,2,0)$ ve $(0,0,3)$'tür. $T$'nin rankı nedir?",
+        "es": "Una aplicación lineal $T:\\mathbb{R}^3\\to\\mathbb{R}^2$ tiene una matriz con filas $(1,2,0)$ y $(0,0,3)$. ¿Cuál es el rango de $T$?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rank",
+          "text": {
+            "en": "rank",
+            "de": "Rang",
+            "tr": "rank",
+            "es": "rango"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__linear_maps__g5",
+      "concept": "uni_linear_algebra__linear_maps",
+      "text": {
+        "en": "Let $T:\\mathbb{R}^2\\to\\mathbb{R}^2$ be the linear map with matrix $\\begin{pmatrix} 4 & -1 \\\\ 0 & 2 \\end{pmatrix}$. What is $T(1,1)$ in its first coordinate?",
+        "de": "Sei $T:\\mathbb{R}^2\\to\\mathbb{R}^2$ die lineare Abbildung mit der Matrix $\\begin{pmatrix} 4 & -1 \\\\ 0 & 2 \\end{pmatrix}$. Was ist die erste Koordinate von $T(1,1)$?",
+        "tr": "Matrisi $\\begin{pmatrix} 4 & -1 \\\\ 0 & 2 \\end{pmatrix}$ olan doğrusal dönüşüm $T:\\mathbb{R}^2\\to\\mathbb{R}^2$ olsun. $T(1,1)$ vektörünün birinci koordinatı nedir?",
+        "es": "Sea $T:\\mathbb{R}^2\\to\\mathbb{R}^2$ la aplicación lineal con matriz $\\begin{pmatrix} 4 & -1 \\\\ 0 & 2 \\end{pmatrix}$. ¿Cuál es la primera coordenada de $T(1,1)$?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "coordinate",
+          "text": {
+            "en": "coordinate",
+            "de": "Koordinate",
+            "tr": "koordinat",
+            "es": "coordenada"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__linear_maps__g6",
+      "concept": "uni_linear_algebra__linear_maps",
+      "text": {
+        "en": "A linear map $T:\\mathbb{R}^3\\to\\mathbb{R}^3$ has matrix with rows $(1,1,2)$, $(2,3,4)$ and $(3,1,2)$. What is the nullity of $T$?",
+        "de": "Eine lineare Abbildung $T:\\mathbb{R}^3\\to\\mathbb{R}^3$ hat eine Matrix mit den Zeilen $(1,1,2)$, $(2,3,4)$ und $(3,1,2)$. Was ist die Nullität von $T$?",
+        "tr": "Bir $T:\\mathbb{R}^3\\to\\mathbb{R}^3$ doğrusal dönüşümünün matrisinin satırları $(1,1,2)$, $(2,3,4)$ ve $(3,1,2)$'dir. $T$'nin boşluğu (çekirdeğinin boyutu, nullity) nedir?",
+        "es": "Una aplicación lineal $T:\\mathbb{R}^3\\to\\mathbb{R}^3$ tiene una matriz con filas $(1,1,2)$, $(2,3,4)$ y $(3,1,2)$. ¿Cuál es la nulidad de $T$?"
+      },
+      "answer": "1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "nullity",
+          "text": {
+            "en": "nullity",
+            "de": "Nullität",
+            "tr": "boşluk",
+            "es": "nulidad"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__linear_maps__g7",
+      "concept": "uni_linear_algebra__linear_maps",
+      "text": {
+        "en": "Let $T:\\mathbb{R}^2\\to\\mathbb{R}^2$ be given by $T(x,y)=(4x- y,\\ 0x+2y)$. What is the entry in row 1, column 2 of the matrix of $T$ with respect to the standard basis?",
+        "de": "Sei $T:\\mathbb{R}^2\\to\\mathbb{R}^2$ gegeben durch $T(x,y)=(4x- y,\\ 0x+2y)$. Was ist der Eintrag in Zeile 1, Spalte 2 der Matrix von $T$ bezüglich der Standardbasis?",
+        "tr": "$T:\\mathbb{R}^2\\to\\mathbb{R}^2$, $T(x,y)=(4x- y,\\ 0x+2y)$ ile verilen doğrusal dönüşüm olsun. Standart taban ile $T$ dönüşümünün matrisinde 1. satır, 2. sütundaki elemanın değeri nedir?",
+        "es": "Sea $T:\\mathbb{R}^2\\to\\mathbb{R}^2$ dada por $T(x,y)=(4x- y,\\ 0x+2y)$. ¿Cuál es el elemento de la fila 1, columna 2 de la matriz de $T$ respecto de la base canónica?"
+      },
+      "answer": "-1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "standard_basis",
+          "text": {
+            "en": "standard basis",
+            "de": "Standardbasis",
+            "tr": "standart taban",
+            "es": "base canónica"
+          }
+        },
+        {
+          "id": "matrix",
+          "text": {
+            "en": "matrix",
+            "de": "Matrix",
+            "tr": "matris",
+            "es": "matriz"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__linear_maps__g8",
+      "concept": "uni_linear_algebra__linear_maps",
+      "text": {
+        "en": "Let $T:\\mathbb{R}^2\\to\\mathbb{R}^2$ be given by $T(x,y)=(2x+5y,\\ x+3y)$. What is the entry in row 1, column 2 of the matrix of $T$ with respect to the standard basis?",
+        "de": "Sei $T:\\mathbb{R}^2\\to\\mathbb{R}^2$ gegeben durch $T(x,y)=(2x+5y,\\ x+3y)$. Was ist der Eintrag in Zeile 1, Spalte 2 der Matrix von $T$ bezüglich der Standardbasis?",
+        "tr": "$T:\\mathbb{R}^2\\to\\mathbb{R}^2$, $T(x,y)=(2x+5y,\\ x+3y)$ ile verilen doğrusal dönüşüm olsun. Standart taban ile $T$ dönüşümünün matrisinde 1. satır, 2. sütundaki elemanın değeri nedir?",
+        "es": "Sea $T:\\mathbb{R}^2\\to\\mathbb{R}^2$ dada por $T(x,y)=(2x+5y,\\ x+3y)$. ¿Cuál es el elemento de la fila 1, columna 2 de la matriz de $T$ respecto de la base canónica?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "standard_basis",
+          "text": {
+            "en": "standard basis",
+            "de": "Standardbasis",
+            "tr": "standart taban",
+            "es": "base canónica"
+          }
+        },
+        {
+          "id": "matrix",
+          "text": {
+            "en": "matrix",
+            "de": "Matrix",
+            "tr": "matris",
+            "es": "matriz"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

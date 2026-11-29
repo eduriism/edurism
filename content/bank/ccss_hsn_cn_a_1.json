@@ -1,0 +1,235 @@
+{
+  "concept": "ccss_hsn_cn_a_1",
+  "assessable": true,
+  "stats": {
+    "candidates": 11,
+    "rejected_by_code": 0,
+    "accepted_by_check": 7
+  },
+  "questions": [
+    {
+      "id": "ccss_hsn_cn_a_1__g1",
+      "concept": "ccss_hsn_cn_a_1",
+      "text": {
+        "en": "Let $z = 5 + 2i$, where $i^2 = -1$. What is the real part of $z^2$?",
+        "de": "Sei $z = 5 + 2i$, wobei $i^2 = -1$. Was ist der Realteil von $z^2$?",
+        "tr": "$z = 5 + 2i$ olsun, burada $i^2 = -1$. $z^2$ sayısının reel kısmı nedir?",
+        "es": "Sea $z = 5 + 2i$, donde $i^2 = -1$. ¿Cuál es la parte real de $z^2$?"
+      },
+      "answer": "21",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "real_part",
+          "text": {
+            "en": "real part",
+            "de": "Realteil",
+            "tr": "reel kısmı",
+            "es": "parte real"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_a_1__g2",
+      "concept": "ccss_hsn_cn_a_1",
+      "text": {
+        "en": "Let $z = 5 + 2i$, where $i^2 = -1$. What is the imaginary part of $z^2$?",
+        "de": "Sei $z = 5 + 2i$, wobei $i^2 = -1$. Was ist der Imaginärteil von $z^2$?",
+        "tr": "$z = 5 + 2i$ olsun, burada $i^2 = -1$. $z^2$ sayısının sanal kısmı nedir?",
+        "es": "Sea $z = 5 + 2i$, donde $i^2 = -1$. ¿Cuál es la parte imaginaria de $z^2$?"
+      },
+      "answer": "20",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "imaginary_part",
+          "text": {
+            "en": "imaginary part",
+            "de": "Imaginärteil",
+            "tr": "sanal kısmı",
+            "es": "parte imaginaria"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_a_1__g3",
+      "concept": "ccss_hsn_cn_a_1",
+      "text": {
+        "en": "Let $z = 2 + 4i$, where $i^2 = -1$. What is the real part of $z^2$?",
+        "de": "Sei $z = 2 + 4i$, wobei $i^2 = -1$. Was ist der Realteil von $z^2$?",
+        "tr": "$z = 2 + 4i$ olsun, burada $i^2 = -1$. $z^2$ sayısının reel kısmı nedir?",
+        "es": "Sea $z = 2 + 4i$, donde $i^2 = -1$. ¿Cuál es la parte real de $z^2$?"
+      },
+      "answer": "-12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "real_part",
+          "text": {
+            "en": "real part",
+            "de": "Realteil",
+            "tr": "reel kısmı",
+            "es": "parte real"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_a_1__g4",
+      "concept": "ccss_hsn_cn_a_1",
+      "text": {
+        "en": "What is $i^2$, where $i$ is the imaginary unit?",
+        "de": "Was ist $i^2$, wobei $i$ die imaginäre Einheit ist?",
+        "tr": "$i$ sanal birim olmak üzere, $i^2$ nedir?",
+        "es": "¿Cuál es $i^2$, donde $i$ es la unidad imaginaria?"
+      },
+      "answer": "-1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "imaginary_unit",
+          "text": {
+            "en": "imaginary unit",
+            "de": "imaginäre Einheit",
+            "tr": "sanal birim",
+            "es": "unidad imaginaria"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_a_1__g5",
+      "concept": "ccss_hsn_cn_a_1",
+      "text": {
+        "en": "Let $z = 2 + 4i$, where $i^2 = -1$. What is the imaginary part of $z^2$?",
+        "de": "Sei $z = 2 + 4i$, wobei $i^2 = -1$. Was ist der Imaginärteil von $z^2$?",
+        "tr": "$z = 2 + 4i$ olsun, burada $i^2 = -1$. $z^2$ ifadesinin sanal kısmı nedir?",
+        "es": "Sea $z = 2 + 4i$, donde $i^2 = -1$. ¿Cuál es la parte imaginaria de $z^2$?"
+      },
+      "answer": "16",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "imaginary_part",
+          "text": {
+            "en": "imaginary part",
+            "de": "Imaginärteil",
+            "tr": "sanal kısmı",
+            "es": "parte imaginaria"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_a_1__g6",
+      "concept": "ccss_hsn_cn_a_1",
+      "text": {
+        "en": "Let $z = 3 + i$, where $i^2 = -1$. What is the real part of $z^2$?",
+        "de": "Sei $z = 3 + i$, wobei $i^2 = -1$. Was ist der Realteil von $z^2$?",
+        "tr": "$z = 3 + i$ olsun, burada $i^2 = -1$. $z^2$ karmaşık sayısının reel kısmı nedir?",
+        "es": "Sea $z = 3 + i$, donde $i^2 = -1$. ¿Cuál es la parte real de $z^2$?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "real_part",
+          "text": {
+            "en": "real part",
+            "de": "Realteil",
+            "tr": "reel kısmı",
+            "es": "parte real"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_a_1__g7",
+      "concept": "ccss_hsn_cn_a_1",
+      "text": {
+        "en": "Let $z = 3 + i$, where $i^2 = -1$. What is the imaginary part of $z^2$?",
+        "de": "Sei $z = 3 + i$, wobei $i^2 = -1$. Was ist der Imaginärteil von $z^2$?",
+        "tr": "$z = 3 + i$ olsun, burada $i^2 = -1$. $z^2$ sayısının sanal kısmı nedir?",
+        "es": "Sea $z = 3 + i$, donde $i^2 = -1$. ¿Cuál es la parte imaginaria de $z^2$?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "imaginary_part",
+          "text": {
+            "en": "imaginary part",
+            "de": "Imaginärteil",
+            "tr": "sanal kısmı",
+            "es": "parte imaginaria"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

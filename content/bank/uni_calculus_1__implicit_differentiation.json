@@ -1,0 +1,129 @@
+{
+  "concept": "uni_calculus_1__implicit_differentiation",
+  "assessable": true,
+  "stats": {
+    "candidates": 23,
+    "rejected_by_code": 6,
+    "accepted_by_check": 6
+  },
+  "questions": [
+    {
+      "id": "uni_calculus_1__implicit_differentiation__g1",
+      "concept": "uni_calculus_1__implicit_differentiation",
+      "text": {
+        "en": "The equation $x^3 + y^3 = 35$ defines $y$ implicitly in terms of $x$. Find $\\frac{dy}{dx}$ at the point $(2, 3)$ on this curve. Give the answer as a fraction.",
+        "de": "Die Gleichung $x^3 + y^3 = 35$ definiert $y$ implizit als Funktion von $x$. Bestimme $\\frac{dy}{dx}$ im Punkt $(2, 3)$ auf dieser Kurve. Gib das Ergebnis als Bruch an.",
+        "tr": "$x^3 + y^3 = 35$ denklemi $y$'yi $x$ cinsinden kapalı olarak tanımlar. Bu eğri üzerindeki $(2, 3)$ noktasında $\\frac{dy}{dx}$ değerini bulun. Cevabı kesir olarak verin.",
+        "es": "La ecuación $x^3 + y^3 = 35$ define $y$ de forma implícita en función de $x$. Halla $\\frac{dy}{dx}$ en el punto $(2, 3)$ de esta curva. Da la respuesta como fracción."
+      },
+      "answer": "-4/9",
+      "answer_type": "fraction",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__implicit_differentiation__g4",
+      "concept": "uni_calculus_1__implicit_differentiation",
+      "text": {
+        "en": "The equation $x y = 6$ defines $y$ implicitly in terms of $x$. Find $\\frac{dy}{dx}$ at the point where $x = 2$.",
+        "de": "Die Gleichung $x y = 6$ definiert $y$ implizit als Funktion von $x$. Bestimme $\\frac{dy}{dx}$ an der Stelle, an der $x = 2$ ist.",
+        "tr": "$x y = 6$ denklemi $y$'yi $x$ cinsinden kapalı olarak tanımlar. $x = 2$ olan noktadaki $\\frac{dy}{dx}$ değerini bulun.",
+        "es": "La ecuación $x y = 6$ define $y$ de forma implícita en función de $x$. Halla $\\frac{dy}{dx}$ en el punto donde $x = 2$."
+      },
+      "answer": "-1.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "implicitly",
+          "text": {
+            "en": "implicitly",
+            "de": "implizit",
+            "tr": "kapalı olarak",
+            "es": "implícita"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__implicit_differentiation__g5",
+      "concept": "uni_calculus_1__implicit_differentiation",
+      "text": {
+        "en": "A circle is given by $x^2 + y^2 = 13$. At the point $(5, 12)$ on the circle, with $y$ defined implicitly by $x$, find $\\frac{dy}{dx}$ at that point. Give the answer as a fraction.",
+        "de": "Ein Kreis ist durch $x^2 + y^2 = 13$ gegeben. Im Punkt $(5, 12)$ auf dem Kreis, wobei $y$ implizit durch $x$ definiert ist, bestimme $\\frac{dy}{dx}$ an dieser Stelle. Gib das Ergebnis als Bruch an.",
+        "tr": "Bir çember $x^2 + y^2 = 13$ ile verilmiştir. Çember üzerindeki $(5, 12)$ noktasında, $y$ değeri $x$ cinsinden kapalı olarak tanımlanmış şekilde, bu noktadaki $\\frac{dy}{dx}$ değerini bulun. Cevabı kesir olarak verin.",
+        "es": "Una circunferencia viene dada por $x^2 + y^2 = 13$. En el punto $(5, 12)$ de la circunferencia, con $y$ definida de forma implícita en función de $x$, halla $\\frac{dy}{dx}$ en ese punto. Da la respuesta como fracción."
+      },
+      "answer": "-5/12",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "circle",
+          "text": {
+            "en": "circle",
+            "de": "Kreis",
+            "tr": "çember",
+            "es": "circunferencia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__implicit_differentiation__g6",
+      "concept": "uni_calculus_1__implicit_differentiation",
+      "text": {
+        "en": "The equation $x y = 12$ defines $y$ implicitly in terms of $x$. Find $\\frac{dy}{dx}$ at the point where $x = 3$. Give the answer as a fraction.",
+        "de": "Die Gleichung $x y = 12$ definiert $y$ implizit als Funktion von $x$. Bestimme $\\frac{dy}{dx}$ an der Stelle, an der $x = 3$ ist. Gib das Ergebnis als Bruch an.",
+        "tr": "$x y = 12$ denklemi $y$'yi $x$ cinsinden kapalı olarak tanımlar. $x = 3$ olan noktadaki $\\frac{dy}{dx}$ değerini bulun. Cevabı kesir olarak verin.",
+        "es": "La ecuación $x y = 12$ define $y$ de forma implícita en función de $x$. Halla $\\frac{dy}{dx}$ en el punto donde $x = 3$. Da la respuesta como fracción."
+      },
+      "answer": "-4/3",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "implicitly",
+          "text": {
+            "en": "implicitly",
+            "de": "implizit",
+            "tr": "kapalı olarak",
+            "es": "implícita"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

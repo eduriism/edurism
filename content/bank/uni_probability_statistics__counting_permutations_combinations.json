@@ -1,0 +1,303 @@
+{
+  "concept": "uni_probability_statistics__counting_permutations_combinations",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 3,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "uni_probability_statistics__counting_permutations_combinations__g1",
+      "concept": "uni_probability_statistics__counting_permutations_combinations",
+      "text": {
+        "en": "A committee of 3 people is chosen from 10 people. How many different committees are possible?",
+        "de": "Ein Komitee aus 3 Personen wird aus 10 Personen gewählt. Wie viele verschiedene Komitees sind möglich?",
+        "tr": "10 kişilik bir gruptan 3 kişilik bir komite seçiliyor. Kaç farklı komite oluşturulabilir?",
+        "es": "Se elige un comité de 3 personas de entre 10 personas. ¿Cuántos comités diferentes son posibles?"
+      },
+      "answer": "120",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "committee",
+          "text": {
+            "en": "committee",
+            "de": "Komitee",
+            "tr": "komite",
+            "es": "comité"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__counting_permutations_combinations__g2",
+      "concept": "uni_probability_statistics__counting_permutations_combinations",
+      "text": {
+        "en": "A shop sells 9 different flavours of ice cream. A customer picks 3 different flavours, and the order of picking does not matter. How many choices are possible?",
+        "de": "Ein Laden verkauft 9 verschiedene Eissorten. Ein Kunde wählt 3 verschiedene Sorten aus, und die Reihenfolge der Auswahl spielt keine Rolle. Wie viele Auswahlmöglichkeiten gibt es?",
+        "tr": "Bir dükkan 9 farklı çeşit dondurma satıyor. Bir müşteri 3 farklı çeşit seçiyor ve seçim sırası önemli değil. Kaç farklı seçim yapılabilir?",
+        "es": "Una tienda vende 9 sabores diferentes de helado. Un cliente elige 3 sabores diferentes, y el orden en que los elige no importa. ¿Cuántas elecciones son posibles?"
+      },
+      "answer": "84",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "flavour",
+          "text": {
+            "en": "flavours",
+            "de": "Sorten",
+            "tr": "çeşit",
+            "es": "sabores"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__counting_permutations_combinations__g3",
+      "concept": "uni_probability_statistics__counting_permutations_combinations",
+      "text": {
+        "en": "A committee of 2 people is chosen from 8 people. How many different committees are possible?",
+        "de": "Ein Komitee aus 2 Personen wird aus 8 Personen gewählt. Wie viele verschiedene Komitees sind möglich?",
+        "tr": "8 kişilik bir gruptan 2 kişilik bir komite seçiliyor. Kaç farklı komite oluşturulabilir?",
+        "es": "Se elige un comité de 2 personas de un grupo de 8 personas. ¿Cuántos comités diferentes son posibles?"
+      },
+      "answer": "28",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "committee",
+          "text": {
+            "en": "committee",
+            "de": "Komitee",
+            "tr": "komite",
+            "es": "comité"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__counting_permutations_combinations__g4",
+      "concept": "uni_probability_statistics__counting_permutations_combinations",
+      "text": {
+        "en": "A bag holds 7 different marbles. Marbles are drawn one at a time and not replaced. How many ordered sequences of 3 marbles are possible?",
+        "de": "Eine Tasche enthält 7 verschiedene Murmeln. Die Murmeln werden nacheinander einzeln gezogen und nicht zurückgelegt. Wie viele geordnete Reihenfolgen aus 3 Murmeln sind möglich?",
+        "tr": "Bir torbada 7 farklı bilye var. Bilyeler birer birer çekiliyor ve geri konmuyor. Kaç farklı sıralı 3 bilye dizisi mümkündür?",
+        "es": "Una bolsa contiene 7 canicas diferentes. Las canicas se sacan una a una y no se devuelven. ¿Cuántas secuencias ordenadas de 3 canicas son posibles?"
+      },
+      "answer": "210",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sequence",
+          "text": {
+            "en": "sequences",
+            "de": "Reihenfolgen",
+            "tr": "dizisi",
+            "es": "secuencias"
+          }
+        },
+        {
+          "id": "replaced",
+          "text": {
+            "en": "replaced",
+            "de": "zurückgelegt",
+            "tr": "geri konmuyor",
+            "es": "devuelven"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__counting_permutations_combinations__g5",
+      "concept": "uni_probability_statistics__counting_permutations_combinations",
+      "text": {
+        "en": "In a race with 6 runners, how many different ways can the first 2 places be filled? Order matters.",
+        "de": "Bei einem Rennen mit 6 Läufern: Auf wie viele verschiedene Arten können die ersten 2 Plätze besetzt werden? Die Reihenfolge ist wichtig.",
+        "tr": "6 koşuculu bir yarışta ilk 2 dereceyi kaç farklı şekilde doldurabiliriz? Sıra önemlidir.",
+        "es": "En una carrera con 6 corredores, ¿de cuántas formas diferentes se pueden ocupar los primeros 2 puestos? El orden importa."
+      },
+      "answer": "30",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "runner",
+          "text": {
+            "en": "runners",
+            "de": "Läufern",
+            "tr": "koşucu",
+            "es": "corredores"
+          }
+        },
+        {
+          "id": "place",
+          "text": {
+            "en": "places",
+            "de": "Plätze",
+            "tr": "dereceyi",
+            "es": "puestos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__counting_permutations_combinations__g6",
+      "concept": "uni_probability_statistics__counting_permutations_combinations",
+      "text": {
+        "en": "In a race with 8 runners, how many different ways can the first 3 places be filled? Order matters.",
+        "de": "Bei einem Rennen mit 8 Läufern: Auf wie viele verschiedene Arten können die ersten 3 Plätze besetzt werden? Die Reihenfolge ist wichtig.",
+        "tr": "8 koşuculu bir yarışta ilk 3 dereceyi kaç farklı şekilde doldurabiliriz? Sıra önemlidir.",
+        "es": "En una carrera con 8 corredores, ¿de cuántas formas diferentes se pueden ocupar los primeros 3 puestos? El orden importa."
+      },
+      "answer": "336",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "runner",
+          "text": {
+            "en": "runners",
+            "de": "Läufern",
+            "tr": "koşucu",
+            "es": "corredores"
+          }
+        },
+        {
+          "id": "place",
+          "text": {
+            "en": "places",
+            "de": "Plätze",
+            "tr": "derece",
+            "es": "puestos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__counting_permutations_combinations__g7",
+      "concept": "uni_probability_statistics__counting_permutations_combinations",
+      "text": {
+        "en": "A shop sells 6 different flavours of ice cream. A customer picks 2 different flavours, and the order of picking does not matter. How many choices are possible?",
+        "de": "Ein Laden verkauft 6 verschiedene Eissorten. Ein Kunde wählt 2 verschiedene Sorten aus, und die Reihenfolge der Auswahl spielt keine Rolle. Wie viele Auswahlmöglichkeiten gibt es?",
+        "tr": "Bir dükkan 6 farklı çeşit dondurma satıyor. Bir müşteri 2 farklı çeşit seçiyor ve seçme sırası önemli değil. Kaç farklı seçim mümkündür?",
+        "es": "Una tienda vende 6 sabores diferentes de helado. Un cliente elige 2 sabores diferentes, y el orden en que los elige no importa. ¿Cuántas opciones son posibles?"
+      },
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "flavour",
+          "text": {
+            "en": "flavours",
+            "de": "Sorten",
+            "tr": "çeşit",
+            "es": "sabores"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__counting_permutations_combinations__g8",
+      "concept": "uni_probability_statistics__counting_permutations_combinations",
+      "text": {
+        "en": "A bag holds 5 different marbles. Marbles are drawn one at a time and not replaced. How many ordered sequences of 2 marbles are possible?",
+        "de": "Eine Tasche enthält 5 verschiedene Murmeln. Die Murmeln werden nacheinander einzeln gezogen und nicht zurückgelegt. Wie viele geordnete Reihenfolgen aus 2 Murmeln sind möglich?",
+        "tr": "Bir torbada 5 farklı bilye var. Bilyeler tek tek çekiliyor ve geri konulmuyor. 2 bilyelik kaç farklı sıralı dizilim mümkündür?",
+        "es": "Una bolsa contiene 5 canicas diferentes. Las canicas se sacan una a una y no se devuelven. ¿Cuántas secuencias ordenadas de 2 canicas son posibles?"
+      },
+      "answer": "20",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sequence",
+          "text": {
+            "en": "sequences",
+            "de": "Reihenfolgen",
+            "tr": "dizilim",
+            "es": "secuencias"
+          }
+        },
+        {
+          "id": "replaced",
+          "text": {
+            "en": "replaced",
+            "de": "zurückgelegt",
+            "tr": "geri konulmuyor",
+            "es": "devuelven"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

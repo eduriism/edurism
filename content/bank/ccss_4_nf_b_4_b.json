@@ -1,0 +1,247 @@
+{
+  "concept": "ccss_4_nf_b_4_b",
+  "assessable": true,
+  "stats": {
+    "candidates": 13,
+    "rejected_by_code": 2,
+    "accepted_by_check": 13
+  },
+  "questions": [
+    {
+      "id": "ccss_4_nf_b_4_b__g1",
+      "concept": "ccss_4_nf_b_4_b",
+      "text": {
+        "en": "Each step of a walk is $\\frac{4}{9}$ metre long. What is the total length of 2 steps in metres? Give the answer as a fraction.",
+        "de": "Jeder Schritt eines Spaziergangs ist $\\frac{4}{9}$ Meter lang. Wie groß ist die Gesamtlänge von 2 Schritten in Metern? Gib die Antwort als Bruch an.",
+        "tr": "Bir yürüyüşteki her adım $\\frac{4}{9}$ metre uzunluğundadır. 2 adımın toplam uzunluğu metre cinsinden nedir? Cevabı kesir olarak verin.",
+        "es": "Cada paso de una caminata mide $\\frac{4}{9}$ metro de largo. ¿Cuál es la longitud total de 2 pasos en metros? Da la respuesta como fracción."
+      },
+      "answer": "8/9",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "metre",
+          "text": {
+            "en": "metre",
+            "de": "Meter",
+            "tr": "metre",
+            "es": "metro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_b_4_b__g2",
+      "concept": "ccss_4_nf_b_4_b",
+      "text": {
+        "en": "Find $\\frac{1}{6} \\times 7$. Give the answer as a fraction.",
+        "de": "Berechne $\\frac{1}{6} \\times 7$. Gib die Antwort als Bruch an.",
+        "tr": "$\\frac{1}{6} \\times 7$ işlemini bulun. Cevabı kesir olarak verin.",
+        "es": "Halla $\\frac{1}{6} \\times 7$. Da la respuesta como fracción."
+      },
+      "answer": "7/6",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "fraction",
+          "text": {
+            "en": "fraction",
+            "de": "Bruch",
+            "tr": "kesir",
+            "es": "fracción"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_b_4_b__g3",
+      "concept": "ccss_4_nf_b_4_b",
+      "text": {
+        "en": "Each step of a walk is $\\frac{3}{4}$ metre long. What is the total length of 5 steps in metres?",
+        "de": "Jeder Schritt eines Spaziergangs ist $\\frac{3}{4}$ Meter lang. Wie groß ist die Gesamtlänge von 5 Schritten in Metern?",
+        "tr": "Bir yürüyüşteki her adım $\\frac{3}{4}$ metre uzunluğundadır. 5 adımın toplam uzunluğu metre cinsinden nedir?",
+        "es": "Cada paso de una caminata mide $\\frac{3}{4}$ metro de largo. ¿Cuál es la longitud total de 5 pasos en metros?"
+      },
+      "answer": "3.75",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "metre",
+          "text": {
+            "en": "metre",
+            "de": "Meter",
+            "tr": "metre",
+            "es": "metro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_b_4_b__g4",
+      "concept": "ccss_4_nf_b_4_b",
+      "text": {
+        "en": "Calculate $4 \\times \\frac{5}{6}$. Give the answer as a fraction.",
+        "de": "Berechne $4 \\times \\frac{5}{6}$. Gib die Antwort als Bruch an.",
+        "tr": "$4 \\times \\frac{5}{6}$ işlemini hesaplayın. Cevabı kesir olarak verin.",
+        "es": "Calcula $4 \\times \\frac{5}{6}$. Da la respuesta como fracción."
+      },
+      "answer": "10/3",
+      "answer_type": "fraction",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_b_4_b__g5",
+      "concept": "ccss_4_nf_b_4_b",
+      "text": {
+        "en": "A bottle holds 4 lots of $\\frac{3}{8}$ litre of juice. How many litres of juice are in the bottle?",
+        "de": "Eine Flasche enthält 4 Portionen zu je $\\frac{3}{8}$ Liter Saft. Wie viele Liter Saft sind in der Flasche?",
+        "tr": "Bir şişe $\\frac{3}{8}$ litrelik 4 parti meyve suyu alır. Şişede kaç litre meyve suyu vardır?",
+        "es": "Una botella contiene 4 porciones de $\\frac{3}{8}$ litro de jugo. ¿Cuántos litros de jugo hay en la botella?"
+      },
+      "answer": "1.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "litre",
+          "text": {
+            "en": "litre",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_b_4_b__g6",
+      "concept": "ccss_4_nf_b_4_b",
+      "text": {
+        "en": "A recipe uses $\\frac{3}{5}$ cup of flour for each batch. How many cups of flour are needed for 7 batches?",
+        "de": "Ein Rezept benötigt für jede Portion $\\frac{3}{5}$ Tasse Mehl. Wie viele Tassen Mehl braucht man für 7 Portionen?",
+        "tr": "Bir tarifte her parti için $\\frac{3}{5}$ fincan un kullanılır. 7 parti için kaç fincan un gerekir?",
+        "es": "Una receta usa $\\frac{3}{5}$ taza de harina por cada tanda. ¿Cuántas tazas de harina se necesitan para 7 tandas?"
+      },
+      "answer": "4.2",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "batch",
+          "text": {
+            "en": "batch",
+            "de": "Portion",
+            "tr": "parti",
+            "es": "tanda"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_b_4_b__g7",
+      "concept": "ccss_4_nf_b_4_b",
+      "text": {
+        "en": "A bottle holds 6 lots of $\\frac{2}{3}$ litre of juice. How many litres of juice are in the bottle?",
+        "de": "Eine Flasche enthält 6 Portionen zu je $\\frac{2}{3}$ Liter Saft. Wie viele Liter Saft sind in der Flasche?",
+        "tr": "Bir şişe $\\frac{2}{3}$ litrelik 6 parti meyve suyu alır. Şişede kaç litre meyve suyu vardır?",
+        "es": "Una botella contiene 6 porciones de $\\frac{2}{3}$ litro de jugo. ¿Cuántos litros de jugo hay en la botella?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "litre",
+          "text": {
+            "en": "litre",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_b_4_b__g8",
+      "concept": "ccss_4_nf_b_4_b",
+      "text": {
+        "en": "Calculate $9 \\times \\frac{2}{7}$. Give the answer as a fraction.",
+        "de": "Berechne $9 \\times \\frac{2}{7}$. Gib die Antwort als Bruch an.",
+        "tr": "$9 \\times \\frac{2}{7}$ işlemini hesaplayın. Cevabı kesir olarak verin.",
+        "es": "Calcula $9 \\times \\frac{2}{7}$. Da la respuesta como fracción."
+      },
+      "answer": "18/7",
+      "answer_type": "fraction",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

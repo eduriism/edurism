@@ -1,0 +1,267 @@
+{
+  "concept": "uni_calculus_1__lhopitals_rule",
+  "assessable": true,
+  "stats": {
+    "candidates": 13,
+    "rejected_by_code": 0,
+    "accepted_by_check": 9
+  },
+  "questions": [
+    {
+      "id": "uni_calculus_1__lhopitals_rule__g1",
+      "concept": "uni_calculus_1__lhopitals_rule",
+      "text": {
+        "en": "Find $\\lim_{x \\to \\infty} \\frac{\\ln(x)}{x^{1/2}}$.",
+        "de": "Berechne $\\lim_{x \\to \\infty} \\frac{\\ln(x)}{x^{1/2}}$.",
+        "tr": "$\\lim_{x \\to \\infty} \\frac{\\ln(x)}{x^{1/2}}$ limitini bulun.",
+        "es": "Halla $\\lim_{x \\to \\infty} \\frac{\\ln(x)}{x^{1/2}}$."
+      },
+      "answer": "0",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "limit",
+          "text": {
+            "en": "lim",
+            "de": "lim",
+            "tr": "limit",
+            "es": "lim"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__lhopitals_rule__g2",
+      "concept": "uni_calculus_1__lhopitals_rule",
+      "text": {
+        "en": "Find $\\lim_{x \\to \\infty} \\frac{4x^2 + 1}{x^2 + 3x}$.",
+        "de": "Berechne $\\lim_{x \\to \\infty} \\frac{4x^2 + 1}{x^2 + 3x}$.",
+        "tr": "$\\lim_{x \\to \\infty} \\frac{4x^2 + 1}{x^2 + 3x}$ limitini bulun.",
+        "es": "Halla $\\lim_{x \\to \\infty} \\frac{4x^2 + 1}{x^2 + 3x}$."
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "limit",
+          "text": {
+            "en": "lim",
+            "de": "lim",
+            "tr": "limit",
+            "es": "lim"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__lhopitals_rule__g3",
+      "concept": "uni_calculus_1__lhopitals_rule",
+      "text": {
+        "en": "Find $\\lim_{x \\to 0} \\frac{e^{3x} - 1}{x}$.",
+        "de": "Berechne $\\lim_{x \\to 0} \\frac{e^{3x} - 1}{x}$.",
+        "tr": "$\\lim_{x \\to 0} \\frac{e^{3x} - 1}{x}$ limitini bulun.",
+        "es": "Halla $\\lim_{x \\to 0} \\frac{e^{3x} - 1}{x}$."
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "limit",
+          "text": {
+            "en": "lim",
+            "de": "lim",
+            "tr": "limit",
+            "es": "lim"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__lhopitals_rule__g4",
+      "concept": "uni_calculus_1__lhopitals_rule",
+      "text": {
+        "en": "Find $\\lim_{x \\to 0} \\frac{e^{5x} - 1}{x}$.",
+        "de": "Berechne $\\lim_{x \\to 0} \\frac{e^{5x} - 1}{x}$.",
+        "tr": "$\\lim_{x \\to 0} \\frac{e^{5x} - 1}{x}$ limitini bulun.",
+        "es": "Calcula $\\lim_{x \\to 0} \\frac{e^{5x} - 1}{x}$."
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "limit",
+          "text": {
+            "en": "lim",
+            "de": "lim",
+            "tr": "limit",
+            "es": "lim"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__lhopitals_rule__g5",
+      "concept": "uni_calculus_1__lhopitals_rule",
+      "text": {
+        "en": "Find $\\lim_{x \\to \\infty} \\frac{\\ln(x)}{x^{1/3}}$.",
+        "de": "Berechne $\\lim_{x \\to \\infty} \\frac{\\ln(x)}{x^{1/3}}$.",
+        "tr": "$\\lim_{x \\to \\infty} \\frac{\\ln(x)}{x^{1/3}}$ limitini bulun.",
+        "es": "Halla $\\lim_{x \\to \\infty} \\frac{\\ln(x)}{x^{1/3}}$."
+      },
+      "answer": "0",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "limit",
+          "text": {
+            "en": "lim",
+            "de": "lim",
+            "tr": "limit",
+            "es": "lim"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__lhopitals_rule__g6",
+      "concept": "uni_calculus_1__lhopitals_rule",
+      "text": {
+        "en": "Find $\\lim_{x \\to \\infty} \\frac{9x^2 + 1}{x^2 + 3x}$.",
+        "de": "Berechne $\\lim_{x \\to \\infty} \\frac{9x^2 + 1}{x^2 + 3x}$.",
+        "tr": "$\\lim_{x \\to \\infty} \\frac{9x^2 + 1}{x^2 + 3x}$ limitini bulun.",
+        "es": "Halla $\\lim_{x \\to \\infty} \\frac{9x^2 + 1}{x^2 + 3x}$."
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "limit",
+          "text": {
+            "en": "lim",
+            "de": "lim",
+            "tr": "limit",
+            "es": "lim"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__lhopitals_rule__g7",
+      "concept": "uni_calculus_1__lhopitals_rule",
+      "text": {
+        "en": "Find $\\lim_{x \\to \\infty} \\frac{7x^2 + 1}{x^2 + 3x}$.",
+        "de": "Berechne $\\lim_{x \\to \\infty} \\frac{7x^2 + 1}{x^2 + 3x}$.",
+        "tr": "$\\lim_{x \\to \\infty} \\frac{7x^2 + 1}{x^2 + 3x}$ limitini bulun.",
+        "es": "Halla $\\lim_{x \\to \\infty} \\frac{7x^2 + 1}{x^2 + 3x}$."
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "limit",
+          "text": {
+            "en": "lim",
+            "de": "lim",
+            "tr": "limit",
+            "es": "lim"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__lhopitals_rule__g8",
+      "concept": "uni_calculus_1__lhopitals_rule",
+      "text": {
+        "en": "Find $\\lim_{x \\to 0} \\frac{e^{2x} - 1}{x}$.",
+        "de": "Berechne $\\lim_{x \\to 0} \\frac{e^{2x} - 1}{x}$.",
+        "tr": "$\\lim_{x \\to 0} \\frac{e^{2x} - 1}{x}$ limitini bulun.",
+        "es": "Calcula $\\lim_{x \\to 0} \\frac{e^{2x} - 1}{x}$."
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "limit",
+          "text": {
+            "en": "lim",
+            "de": "lim",
+            "tr": "limit",
+            "es": "lim"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

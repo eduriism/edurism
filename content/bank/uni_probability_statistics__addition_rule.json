@@ -1,0 +1,235 @@
+{
+  "concept": "uni_probability_statistics__addition_rule",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 2,
+    "accepted_by_check": 11
+  },
+  "questions": [
+    {
+      "id": "uni_probability_statistics__addition_rule__g2",
+      "concept": "uni_probability_statistics__addition_rule",
+      "text": {
+        "en": "The probability that event A happens is 0.5, and the probability that event B happens is 0.4. The probability that both happen is 0.2. Find the probability that A or B happens.",
+        "de": "Die Wahrscheinlichkeit, dass Ereignis A eintritt, beträgt 0,5, und die Wahrscheinlichkeit, dass Ereignis B eintritt, beträgt 0,4. Die Wahrscheinlichkeit, dass beide eintreten, beträgt 0,2. Berechne die Wahrscheinlichkeit, dass A oder B eintritt.",
+        "tr": "A olayının gerçekleşme olasılığı 0,5, B olayının gerçekleşme olasılığı 0,4'tür. İkisinin birlikte gerçekleşme olasılığı 0,2'dir. A veya B'nin gerçekleşme olasılığını bulun.",
+        "es": "La probabilidad de que ocurra el suceso A es 0,5, y la probabilidad de que ocurra el suceso B es 0,4. La probabilidad de que ocurran ambos es 0,2. Halla la probabilidad de que ocurra A o B."
+      },
+      "answer": "0.7",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "probability",
+          "text": {
+            "en": "probability",
+            "de": "Wahrscheinlichkeit",
+            "tr": "olasılığı",
+            "es": "probabilidad"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__addition_rule__g3",
+      "concept": "uni_probability_statistics__addition_rule",
+      "text": {
+        "en": "For a random integer from 1 to 30, let A be the event the number is even and B be the event the number is a multiple of 3. Find P(A or B) as a fraction, where P(A) is the chance of A and P(B) is the chance of B. Give the answer as a fraction.",
+        "de": "Für eine zufällige ganze Zahl von 1 bis 30 sei A das Ereignis, dass die Zahl gerade ist, und B das Ereignis, dass die Zahl ein Vielfaches von 3 ist. Berechne P(A oder B) als Bruch, wobei P(A) die Wahrscheinlichkeit von A und P(B) die Wahrscheinlichkeit von B ist. Gib die Antwort als Bruch an.",
+        "tr": "1 ile 30 arasında rastgele seçilen bir tam sayı için A, sayının çift olması olayı; B, sayının 3'ün bir katı olması olayı olsun. P(A), A'nın olasılığı ve P(B), B'nin olasılığı olmak üzere P(A veya B)'yi kesir olarak bulun. Cevabı kesir olarak verin.",
+        "es": "Para un entero aleatorio del 1 al 30, sea A el suceso de que el número sea par y B el suceso de que el número sea múltiplo de 3. Halla P(A o B) como fracción, donde P(A) es la probabilidad de A y P(B) es la probabilidad de B. Da la respuesta como fracción."
+      },
+      "answer": "2/3",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "multiple",
+          "text": {
+            "en": "multiple",
+            "de": "Vielfaches",
+            "tr": "katı",
+            "es": "múltiplo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__addition_rule__g4",
+      "concept": "uni_probability_statistics__addition_rule",
+      "text": {
+        "en": "For a random integer from 1 to 20, let A be the event the number is even and B be the event the number is a multiple of 5. Find P(A or B) as a fraction, where P(A) is the chance of A and P(B) is the chance of B.",
+        "de": "Für eine zufällige ganze Zahl von 1 bis 20 sei A das Ereignis, dass die Zahl gerade ist, und B das Ereignis, dass die Zahl ein Vielfaches von 5 ist. Berechne P(A oder B) als Bruch, wobei P(A) die Wahrscheinlichkeit von A und P(B) die Wahrscheinlichkeit von B ist.",
+        "tr": "1 ile 20 arasında rastgele seçilen bir tam sayı için A, sayının çift olması olayı; B, sayının 5'in bir katı olması olayı olsun. P(A), A'nın olasılığı ve P(B), B'nin olasılığı olmak üzere P(A veya B)'yi kesir olarak bulun.",
+        "es": "Para un entero aleatorio del 1 al 20, sea A el suceso de que el número sea par y B el suceso de que el número sea múltiplo de 5. Halla P(A o B) como fracción, donde P(A) es la probabilidad de A y P(B) es la probabilidad de B."
+      },
+      "answer": "0.6",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "multiple",
+          "text": {
+            "en": "multiple",
+            "de": "Vielfaches",
+            "tr": "katı",
+            "es": "múltiplo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__addition_rule__g5",
+      "concept": "uni_probability_statistics__addition_rule",
+      "text": {
+        "en": "The probability that event A happens is 0.6, and the probability that event B happens is 0.3. The probability that both happen is 0.1. Find the probability that A or B happens.",
+        "de": "Die Wahrscheinlichkeit, dass Ereignis A eintritt, beträgt 0,6, und die Wahrscheinlichkeit, dass Ereignis B eintritt, beträgt 0,3. Die Wahrscheinlichkeit, dass beide eintreten, beträgt 0,1. Berechne die Wahrscheinlichkeit, dass A oder B eintritt.",
+        "tr": "A olayının gerçekleşme olasılığı 0,6, B olayının gerçekleşme olasılığı 0,3'tür. İkisinin birlikte gerçekleşme olasılığı 0,1'dir. A veya B'nin gerçekleşme olasılığını bulun.",
+        "es": "La probabilidad de que ocurra el suceso A es 0,6, y la probabilidad de que ocurra el suceso B es 0,3. La probabilidad de que ocurran ambos es 0,1. Halla la probabilidad de que ocurra A o B."
+      },
+      "answer": "0.8",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "probability",
+          "text": {
+            "en": "probability",
+            "de": "Wahrscheinlichkeit",
+            "tr": "olasılığı",
+            "es": "probabilidad"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__addition_rule__g6",
+      "concept": "uni_probability_statistics__addition_rule",
+      "text": {
+        "en": "In a class of 40 students, 22 study French and 18 study German. Also 9 students study both languages. How many students study French or German?",
+        "de": "In einer Klasse mit 40 Schülerinnen und Schülern lernen 22 Französisch und 18 lernen Deutsch. Außerdem lernen 9 Schülerinnen und Schüler beide Sprachen. Wie viele Schülerinnen und Schüler lernen Französisch oder Deutsch?",
+        "tr": "40 öğrencilik bir sınıfta 22 öğrenci Fransızca, 18 öğrenci Almanca öğrenmektedir. Ayrıca 9 öğrenci her iki dili de öğrenmektedir. Fransızca veya Almanca öğrenen kaç öğrenci vardır?",
+        "es": "En una clase de 40 estudiantes, 22 estudian francés y 18 estudian alemán. Además, 9 estudiantes estudian ambos idiomas. ¿Cuántos estudiantes estudian francés o alemán?"
+      },
+      "answer": "31",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "study",
+          "text": {
+            "en": "study",
+            "de": "lernen",
+            "tr": "öğrenmektedir",
+            "es": "estudian"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__addition_rule__g7",
+      "concept": "uni_probability_statistics__addition_rule",
+      "text": {
+        "en": "In a class of 50 students, 30 study French and 25 study German. Also 12 students study both languages. How many students study French or German?",
+        "de": "In einer Klasse mit 50 Schülerinnen und Schülern lernen 30 Französisch und 25 lernen Deutsch. Außerdem lernen 12 Schülerinnen und Schüler beide Sprachen. Wie viele Schülerinnen und Schüler lernen Französisch oder Deutsch?",
+        "tr": "50 öğrencilik bir sınıfta 30 öğrenci Fransızca, 25 öğrenci Almanca öğrenmektedir. Ayrıca 12 öğrenci her iki dili de öğrenmektedir. Fransızca veya Almanca öğrenen kaç öğrenci vardır?",
+        "es": "En una clase de 50 estudiantes, 30 estudian francés y 25 estudian alemán. Además, 12 estudiantes estudian ambos idiomas. ¿Cuántos estudiantes estudian francés o alemán?"
+      },
+      "answer": "43",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "study",
+          "text": {
+            "en": "study",
+            "de": "lernen",
+            "tr": "öğrenmektedir",
+            "es": "estudian"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__addition_rule__g8",
+      "concept": "uni_probability_statistics__addition_rule",
+      "text": {
+        "en": "The probability that a machine part fails a test A is 0.15. The probability it fails test B is 0.10. The probability it fails neither test is 0.80. Find the probability that it fails at least one test.",
+        "de": "Die Wahrscheinlichkeit, dass ein Maschinenteil Test A nicht besteht, beträgt 0,15. Die Wahrscheinlichkeit, dass es Test B nicht besteht, beträgt 0,10. Die Wahrscheinlichkeit, dass es keinen der beiden Tests nicht besteht, beträgt 0,80. Berechne die Wahrscheinlichkeit, dass es mindestens einen Test nicht besteht.",
+        "tr": "Bir makine parçasının A testinde başarısız olma olasılığı 0,15'tir. B testinde başarısız olma olasılığı 0,10'dur. Hiçbir testte başarısız olmama olasılığı 0,80'dir. Parçanın en az bir testte başarısız olma olasılığını bulun.",
+        "es": "La probabilidad de que una pieza de máquina falle una prueba A es 0,15. La probabilidad de que falle la prueba B es 0,10. La probabilidad de que no falle ninguna prueba es 0,80. Halla la probabilidad de que falle al menos una prueba."
+      },
+      "answer": "0.2",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "fails",
+          "text": {
+            "en": "fails",
+            "de": "nicht besteht",
+            "tr": "başarısız",
+            "es": "falle"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

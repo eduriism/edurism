@@ -1,0 +1,203 @@
+{
+  "concept": "ccss_hsf_if_c_7_b",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 18,
+    "accepted_by_check": 6
+  },
+  "questions": [
+    {
+      "id": "ccss_hsf_if_c_7_b__g1",
+      "concept": "ccss_hsf_if_c_7_b",
+      "text": {
+        "en": "Let $f(x) = \\sqrt{x + 4}$. What is $f(5)$?",
+        "de": "Es sei $f(x) = \\sqrt{x + 4}$. Was ist $f(5)$?",
+        "tr": "$f(x) = \\sqrt{x + 4}$ olsun. $f(5)$ kaçtır?",
+        "es": "Sea $f(x) = \\sqrt{x + 4}$. ¿Cuánto es $f(5)$?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "function",
+          "text": {
+            "en": "f(x)",
+            "de": "f(x)",
+            "tr": "f(x)",
+            "es": "f(x)"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_c_7_b__g2",
+      "concept": "ccss_hsf_if_c_7_b",
+      "text": {
+        "en": "Let $h(x) = |x - 3| + 2$. What is $h(7)$?",
+        "de": "Es sei $h(x) = |x - 3| + 2$. Was ist $h(7)$?",
+        "tr": "$h(x) = |x - 3| + 2$ olsun. $h(7)$ kaçtır?",
+        "es": "Sea $h(x) = |x - 3| + 2$. ¿Cuánto es $h(7)$?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "absolute",
+          "text": {
+            "en": "|x",
+            "de": "|x",
+            "tr": "|x",
+            "es": "|x"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_c_7_b__g3",
+      "concept": "ccss_hsf_if_c_7_b",
+      "text": {
+        "en": "Let $f(x) = \\sqrt{x + 1}$. What is $f(3)$?",
+        "de": "Es sei $f(x) = \\sqrt{x + 1}$. Was ist $f(3)$?",
+        "tr": "$f(x) = \\sqrt{x + 1}$ olsun. $f(3)$ kaçtır?",
+        "es": "Sea $f(x) = \\sqrt{x + 1}$. ¿Cuánto es $f(3)$?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "function",
+          "text": {
+            "en": "f(x)",
+            "de": "f(x)",
+            "tr": "f(x)",
+            "es": "f(x)"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_c_7_b__g4",
+      "concept": "ccss_hsf_if_c_7_b",
+      "text": {
+        "en": "Let $h(x) = |x + 4| + 6$. What is $h(-10)$?",
+        "de": "Es sei $h(x) = |x + 4| + 6$. Was ist $h(-10)$?",
+        "tr": "$h(x) = |x + 4| + 6$ olsun. $h(-10)$ kaçtır?",
+        "es": "Sea $h(x) = |x + 4| + 6$. ¿Cuánto es $h(-10)$?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "absolute",
+          "text": {
+            "en": "|x",
+            "de": "|x",
+            "tr": "|x",
+            "es": "|x"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_c_7_b__g5",
+      "concept": "ccss_hsf_if_c_7_b",
+      "text": {
+        "en": "Let $f(x) = \\sqrt{x + 9}$. What is $f(16)$?",
+        "de": "Es sei $f(x) = \\sqrt{x + 9}$. Was ist $f(16)$?",
+        "tr": "$f(x) = \\sqrt{x + 9}$ olsun. $f(16)$ kaçtır?",
+        "es": "Sea $f(x) = \\sqrt{x + 9}$. ¿Cuánto es $f(16)$?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "function",
+          "text": {
+            "en": "f(x)",
+            "de": "f(x)",
+            "tr": "f(x)",
+            "es": "f(x)"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_c_7_b__g6",
+      "concept": "ccss_hsf_if_c_7_b",
+      "text": {
+        "en": "Let $h(x) = |x - 5| + 1$. What is $h(2)$?",
+        "de": "Es sei $h(x) = |x - 5| + 1$. Was ist $h(2)$?",
+        "tr": "$h(x) = |x - 5| + 1$ olsun. $h(2)$ kaçtır?",
+        "es": "Sea $h(x) = |x - 5| + 1$. ¿Cuánto es $h(2)$?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "absolute",
+          "text": {
+            "en": "|x",
+            "de": "|x",
+            "tr": "|x",
+            "es": "|x"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

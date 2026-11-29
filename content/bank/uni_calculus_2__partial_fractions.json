@@ -1,0 +1,55 @@
+{
+  "concept": "uni_calculus_2__partial_fractions",
+  "assessable": true,
+  "stats": {
+    "candidates": 24,
+    "rejected_by_code": 6,
+    "accepted_by_check": 2
+  },
+  "questions": [
+    {
+      "id": "uni_calculus_2__partial_fractions__g1",
+      "concept": "uni_calculus_2__partial_fractions",
+      "text": {
+        "en": "Find the coefficient $B$ in $\\frac{1}{x(x+4)} = \\frac{A}{x} + \\frac{B}{x+4}$.",
+        "de": "Bestimme den Koeffizienten $B$ in $\\frac{1}{x(x+4)} = \\frac{A}{x} + \\frac{B}{x+4}$.",
+        "tr": "$\\frac{1}{x(x+4)} = \\frac{A}{x} + \\frac{B}{x+4}$ ifadesinde $B$ katsayısını bulun.",
+        "es": "Encuentra el coeficiente $B$ en $\\frac{1}{x(x+4)} = \\frac{A}{x} + \\frac{B}{x+4}$."
+      },
+      "answer": "-0.25",
+      "answer_type": "decimal",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_2__partial_fractions__g2",
+      "concept": "uni_calculus_2__partial_fractions",
+      "text": {
+        "en": "Find the coefficient $B$ in $\\frac{1}{x(x+7)} = \\frac{A}{x} + \\frac{B}{x+7}$. Give the answer as a fraction.",
+        "de": "Bestimme den Koeffizienten $B$ in $\\frac{1}{x(x+7)} = \\frac{A}{x} + \\frac{B}{x+7}$. Gib die Antwort als Bruch an.",
+        "tr": "$\\frac{1}{x(x+7)} = \\frac{A}{x} + \\frac{B}{x+7}$ ifadesinde $B$ katsayısını bulun. Cevabı kesir olarak verin.",
+        "es": "Encuentra el coeficiente $B$ en $\\frac{1}{x(x+7)} = \\frac{A}{x} + \\frac{B}{x+7}$. Da la respuesta como una fracción."
+      },
+      "answer": "-1/7",
+      "answer_type": "fraction",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

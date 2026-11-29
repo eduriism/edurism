@@ -1,0 +1,285 @@
+{
+  "concept": "ccss_5_nbt_b_6",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 3,
+    "accepted_by_check": 11
+  },
+  "questions": [
+    {
+      "id": "ccss_5_nbt_b_6__g1",
+      "concept": "ccss_5_nbt_b_6",
+      "text": {
+        "en": "A runner covers 3150 metres in total at a steady pace. Each lap is 45 metres. How many complete laps does the runner finish?",
+        "de": "Ein Läufer legt insgesamt 3150 Meter in einem gleichmäßigen Tempo zurück. Jede Runde ist 45 Meter lang. Wie viele volle Runden läuft der Läufer?",
+        "tr": "Bir koşucu sabit bir hızla toplam 3150 metre koşar. Her tur 45 metredir. Koşucu kaç tam tur tamamlar?",
+        "es": "Un corredor recorre 3150 metros en total a un ritmo constante. Cada vuelta mide 45 metros. ¿Cuántas vueltas completas termina el corredor?"
+      },
+      "answer": "70",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "complete_laps",
+          "text": {
+            "en": "complete laps",
+            "de": "volle Runden",
+            "tr": "tam tur",
+            "es": "vueltas completas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nbt_b_6__g2",
+      "concept": "ccss_5_nbt_b_6",
+      "text": {
+        "en": "A school buys 1836 pencils in total. Each box holds 36 pencils. How many full boxes are needed?",
+        "de": "Eine Schule kauft insgesamt 1836 Bleistifte. Jede Schachtel enthält 36 Bleistifte. Wie viele volle Schachteln werden benötigt?",
+        "tr": "Bir okul toplam 1836 kalem satın alır. Her kutuda 36 kalem bulunur. Kaç tane dolu kutu gerekir?",
+        "es": "Un colegio compra 1836 lápices en total. Cada caja contiene 36 lápices. ¿Cuántas cajas llenas se necesitan?"
+      },
+      "answer": "51",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "full_box",
+          "text": {
+            "en": "full boxes",
+            "de": "volle Schachteln",
+            "tr": "dolu kutu",
+            "es": "cajas llenas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nbt_b_6__g3",
+      "concept": "ccss_5_nbt_b_6",
+      "text": {
+        "en": "A garden path is 1344 metres long and is divided into equal parts of 32 metres each. How many parts are there?",
+        "de": "Ein Gartenweg ist 1344 Meter lang und in gleich große Teile von jeweils 32 Meter unterteilt. Wie viele Teile gibt es?",
+        "tr": "Bir bahçe yolu 1344 metre uzunluğundadır ve her biri 32 metre olan eşit parçalara ayrılmıştır. Kaç parça vardır?",
+        "es": "Un camino del jardín mide 1344 metros de largo y está dividido en partes iguales de 32 metros cada una. ¿Cuántas partes hay?"
+      },
+      "answer": "42",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "equal_parts",
+          "text": {
+            "en": "equal parts",
+            "de": "gleich große Teile",
+            "tr": "eşit parçalara",
+            "es": "partes iguales"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nbt_b_6__g4",
+      "concept": "ccss_5_nbt_b_6",
+      "text": {
+        "en": "A garden path is 2268 metres long and is divided into equal parts of 63 metres each. How many parts are there?",
+        "de": "Ein Gartenweg ist 2268 Meter lang und in gleich große Teile von jeweils 63 Meter unterteilt. Wie viele Teile gibt es?",
+        "tr": "Bir bahçe yolu 2268 metre uzunluğundadır ve her biri 63 metre olan eşit parçalara ayrılmıştır. Kaç parça vardır?",
+        "es": "Un camino del jardín mide 2268 metros de largo y está dividido en partes iguales de 63 metros cada una. ¿Cuántas partes hay?"
+      },
+      "answer": "36",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "equal_parts",
+          "text": {
+            "en": "equal parts",
+            "de": "gleich große Teile",
+            "tr": "eşit parçalara",
+            "es": "partes iguales"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nbt_b_6__g5",
+      "concept": "ccss_5_nbt_b_6",
+      "text": {
+        "en": "A runner covers 2464 metres in total at a steady pace. Each lap is 77 metres. How many complete laps does the runner finish?",
+        "de": "Ein Läufer legt insgesamt 2464 Meter in einem gleichmäßigen Tempo zurück. Jede Runde ist 77 Meter lang. Wie viele volle Runden läuft der Läufer?",
+        "tr": "Bir koşucu sabit bir hızla toplam 2464 metre koşar. Her tur 77 metredir. Koşucu kaç tam tur tamamlar?",
+        "es": "Un corredor recorre 2464 metros en total a un ritmo constante. Cada vuelta mide 77 metros. ¿Cuántas vueltas completas termina el corredor?"
+      },
+      "answer": "32",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "complete_laps",
+          "text": {
+            "en": "complete laps",
+            "de": "volle Runden",
+            "tr": "tam tur",
+            "es": "vueltas completas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nbt_b_6__g6",
+      "concept": "ccss_5_nbt_b_6",
+      "text": {
+        "en": "A rectangle has area 3648 square centimetres and one side is 48 centimetres. What is the length of the other side in centimetres?",
+        "de": "Ein Rechteck hat einen Flächeninhalt von 3648 Quadratzentimetern, und eine Seite ist 48 Zentimeter lang. Wie lang ist die andere Seite in Zentimetern?",
+        "tr": "Bir dikdörtgenin alanı 3648 santimetre karedir ve bir kenarı 48 santimetredir. Diğer kenarının uzunluğu santimetre cinsinden kaçtır?",
+        "es": "Un rectángulo tiene un área de 3648 centímetros cuadrados y un lado mide 48 centímetros. ¿Cuál es la longitud del otro lado en centímetros?"
+      },
+      "answer": "76",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "area",
+          "text": {
+            "en": "area",
+            "de": "Flächeninhalt",
+            "tr": "alanı",
+            "es": "área"
+          }
+        },
+        {
+          "id": "side",
+          "text": {
+            "en": "side",
+            "de": "Seite",
+            "tr": "kenarı",
+            "es": "lado"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nbt_b_6__g7",
+      "concept": "ccss_5_nbt_b_6",
+      "text": {
+        "en": "A rectangle has area 2576 square centimetres and one side is 56 centimetres. What is the length of the other side in centimetres?",
+        "de": "Ein Rechteck hat einen Flächeninhalt von 2576 Quadratzentimetern, und eine Seite ist 56 Zentimeter lang. Wie lang ist die andere Seite in Zentimetern?",
+        "tr": "Bir dikdörtgenin alanı 2576 santimetre karedir ve bir kenarı 56 santimetredir. Diğer kenarının uzunluğu santimetre cinsinden kaçtır?",
+        "es": "Un rectángulo tiene un área de 2576 centímetros cuadrados y un lado mide 56 centímetros. ¿Cuál es la longitud del otro lado en centímetros?"
+      },
+      "answer": "46",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "area",
+          "text": {
+            "en": "area",
+            "de": "Flächeninhalt",
+            "tr": "alanı",
+            "es": "área"
+          }
+        },
+        {
+          "id": "side",
+          "text": {
+            "en": "side",
+            "de": "Seite",
+            "tr": "kenarı",
+            "es": "lado"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nbt_b_6__g8",
+      "concept": "ccss_5_nbt_b_6",
+      "text": {
+        "en": "A school buys 1248 pencils in total. Each box holds 24 pencils. How many full boxes are needed?",
+        "de": "Eine Schule kauft insgesamt 1248 Bleistifte. Jede Schachtel enthält 24 Bleistifte. Wie viele volle Schachteln werden benötigt?",
+        "tr": "Bir okul toplam 1248 kalem satın alır. Her kutuda 24 kalem bulunur. Kaç tane dolu kutu gerekir?",
+        "es": "Un colegio compra 1248 lápices en total. Cada caja contiene 24 lápices. ¿Cuántas cajas llenas se necesitan?"
+      },
+      "answer": "52",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "full_box",
+          "text": {
+            "en": "full boxes",
+            "de": "volle Schachteln",
+            "tr": "dolu kutu",
+            "es": "cajas llenas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

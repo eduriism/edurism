@@ -1,0 +1,6 @@
+{
+  "concept": "ccss_7_g_b_5",
+  "assessable": false,
+  "reason": "The concept is about using angle facts in a figure (identifying supplementary, complementary, vertical and adjacent angles from a diagram) to write and solve equations. The rules forbid referring to any figure, so a question cannot rely on a diagram to show which angles are involved. Text-only versions would need to name the angle relationships explicitly, which turns the concept into simple arithmetic and no longer checks the figure-based skill. Since the concept centres on reading a figure and writing equations from it, it cannot be checked fairly with a short text-only question with a single numeric answer.",
+  "questions": []
+}

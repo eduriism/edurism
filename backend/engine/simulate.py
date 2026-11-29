@@ -53,7 +53,13 @@ def run_diagnosis(
     seed = int(case["seed"])
     learner_spec = case["learner"]
     engine = Engine(
-        content, case["entry_id"], case["think_lang"], case["class_lang"], seed, has_text=has_text
+        content,
+        case["entry_id"],
+        case["think_lang"],
+        case["class_lang"],
+        seed,
+        has_text=has_text,
+        prior=case.get("prior"),
     )
     learner = SimulatedLearner(
         content, learner_spec["root"], bool(learner_spec["lang_barrier"]), seed

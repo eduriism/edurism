@@ -1,0 +1,247 @@
+{
+  "concept": "ccss_7_ee_b_4",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 3,
+    "accepted_by_check": 11
+  },
+  "questions": [
+    {
+      "id": "ccss_7_ee_b_4__g1",
+      "concept": "ccss_7_ee_b_4",
+      "text": {
+        "en": "A shop sells pens for 4 euros each. Sam pays 28 euros in total for some pens. How many pens did Sam buy?",
+        "de": "Ein Laden verkauft Stifte für 4 Euro das Stück. Sam bezahlt insgesamt 28 Euro für einige Stifte. Wie viele Stifte hat Sam gekauft?",
+        "tr": "Bir dükkan kalemleri her biri 4 euroya satıyor. Sam, bazı kalemler için toplam 28 euro ödüyor. Sam kaç kalem almış?",
+        "es": "Una tienda vende bolígrafos a 4 euros cada uno. Sam paga 28 euros en total por varios bolígrafos. ¿Cuántos bolígrafos compró Sam?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "total",
+          "text": {
+            "en": "total",
+            "de": "insgesamt",
+            "tr": "toplam",
+            "es": "total"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ee_b_4__g2",
+      "concept": "ccss_7_ee_b_4",
+      "text": {
+        "en": "A garden hose fills a tank at 6 litres per minute. After some minutes the tank has 42 litres. How many minutes did the hose run?",
+        "de": "Ein Gartenschlauch füllt einen Tank mit 6 Litern pro Minute. Nach einigen Minuten hat der Tank 42 Liter. Wie viele Minuten lief der Schlauch?",
+        "tr": "Bir bahçe hortumu bir depoyu dakikada 6 litre ile dolduruyor. Bazı dakikalar sonra depoda 42 litre var. Hortum kaç dakika çalışmış?",
+        "es": "Una manguera de jardín llena un tanque a razón de 6 litros por minuto. Después de algunos minutos, el tanque tiene 42 litros. ¿Cuántos minutos estuvo funcionando la manguera?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "litres",
+          "text": {
+            "en": "litres",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ee_b_4__g3",
+      "concept": "ccss_7_ee_b_4",
+      "text": {
+        "en": "A taxi charges 3 euros to start and 2 euros for each kilometre. A ride costs 17 euros. How many kilometres was the ride?",
+        "de": "Ein Taxi verlangt 3 Euro für den Start und 2 Euro für jeden Kilometer. Eine Fahrt kostet 17 Euro. Wie viele Kilometer war die Fahrt?",
+        "tr": "Bir taksi başlangıç ücreti olarak 3 euro, her kilometre için 2 euro alıyor. Bir yolculuk 17 euro tutuyor. Yolculuk kaç kilometreydi?",
+        "es": "Un taxi cobra 3 euros por el inicio y 2 euros por cada kilómetro. Un viaje cuesta 17 euros. ¿Cuántos kilómetros tuvo el viaje?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "kilometre",
+          "text": {
+            "en": "kilometre",
+            "de": "Kilometer",
+            "tr": "kilometre",
+            "es": "kilómetro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ee_b_4__g4",
+      "concept": "ccss_7_ee_b_4",
+      "text": {
+        "en": "A shop sells pens for 3 euros each. Sam pays 15 euros in total for some pens. How many pens did Sam buy?",
+        "de": "Ein Laden verkauft Stifte für 3 Euro das Stück. Sam bezahlt insgesamt 15 Euro für einige Stifte. Wie viele Stifte hat Sam gekauft?",
+        "tr": "Bir dükkan kalemleri her biri 3 euroya satıyor. Sam, bazı kalemler için toplam 15 euro ödüyor. Sam kaç kalem almış?",
+        "es": "Una tienda vende bolígrafos a 3 euros cada uno. Sam paga 15 euros en total por varios bolígrafos. ¿Cuántos bolígrafos compró Sam?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "total",
+          "text": {
+            "en": "total",
+            "de": "insgesamt",
+            "tr": "toplam",
+            "es": "total"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ee_b_4__g5",
+      "concept": "ccss_7_ee_b_4",
+      "text": {
+        "en": "A garden hose fills a tank at 5 litres per minute. After some minutes the tank has 35 litres. How many minutes did the hose run?",
+        "de": "Ein Gartenschlauch füllt einen Tank mit 5 Litern pro Minute. Nach einigen Minuten hat der Tank 35 Liter. Wie viele Minuten lief der Schlauch?",
+        "tr": "Bir bahçe hortumu bir depoyu dakikada 5 litre ile dolduruyor. Bazı dakikalar sonra depoda 35 litre var. Hortum kaç dakika çalışmış?",
+        "es": "Una manguera de jardín llena un tanque a 5 litros por minuto. Después de algunos minutos, el tanque tiene 35 litros. ¿Cuántos minutos estuvo funcionando la manguera?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "litres",
+          "text": {
+            "en": "litres",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ee_b_4__g6",
+      "concept": "ccss_7_ee_b_4",
+      "text": {
+        "en": "A number of marbles is added to a bag that already has 7 marbles. The bag then has 19 marbles. How many marbles were added? Let $x$ be the number added.",
+        "de": "In einen Beutel, in dem schon 7 Murmeln sind, wird eine Anzahl Murmeln gelegt. Danach sind 19 Murmeln im Beutel. Wie viele Murmeln wurden hinzugefügt? Es sei $x$ die hinzugefügte Anzahl.",
+        "tr": "Bir torbada zaten 7 bilye var. Torbaya bir miktar bilye ekleniyor. Torbada şimdi 19 bilye var. Kaç bilye eklenmiş? $x$, eklenen bilye sayısı olsun.",
+        "es": "Se añade un número de canicas a una bolsa que ya tiene 7 canicas. Entonces la bolsa tiene 19 canicas. ¿Cuántas canicas se añadieron? Sea $x$ el número añadido."
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ee_b_4__g7",
+      "concept": "ccss_7_ee_b_4",
+      "text": {
+        "en": "A number of marbles is added to a bag that already has 12 marbles. The bag then has 30 marbles. How many marbles were added? Let $x$ be the number added.",
+        "de": "In einen Beutel, in dem schon 12 Murmeln sind, wird eine Anzahl Murmeln gelegt. Danach sind 30 Murmeln im Beutel. Wie viele Murmeln wurden hinzugefügt? Es sei $x$ die hinzugefügte Anzahl.",
+        "tr": "Bir torbada zaten 12 bilye var. Torbaya bir miktar bilye ekleniyor. Torbada şimdi 30 bilye var. Kaç bilye eklenmiş? $x$, eklenen bilye sayısı olsun.",
+        "es": "Se añade un número de canicas a una bolsa que ya tiene 12 canicas. Entonces la bolsa tiene 30 canicas. ¿Cuántas canicas se añadieron? Sea $x$ el número añadido."
+      },
+      "answer": "18",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ee_b_4__g8",
+      "concept": "ccss_7_ee_b_4",
+      "text": {
+        "en": "A taxi charges 4 euros to start and 3 euros for each kilometre. A ride costs 25 euros. How many kilometres was the ride?",
+        "de": "Ein Taxi verlangt 4 Euro für den Start und 3 Euro für jeden Kilometer. Eine Fahrt kostet 25 Euro. Wie viele Kilometer war die Fahrt?",
+        "tr": "Bir taksi başlangıç ücreti olarak 4 euro, her kilometre için 3 euro alıyor. Bir yolculuk 25 euro tutuyor. Yolculuk kaç kilometreydi?",
+        "es": "Un taxi cobra 4 euros por el inicio y 3 euros por cada kilómetro. Un viaje cuesta 25 euros. ¿Cuántos kilómetros fue el viaje?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "kilometre",
+          "text": {
+            "en": "kilometre",
+            "de": "Kilometer",
+            "tr": "kilometre",
+            "es": "kilómetro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

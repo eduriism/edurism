@@ -1,0 +1,271 @@
+{
+  "concept": "ccss_4_nbt_a_2",
+  "assessable": true,
+  "stats": {
+    "candidates": 13,
+    "rejected_by_code": 0,
+    "accepted_by_check": 9
+  },
+  "questions": [
+    {
+      "id": "ccss_4_nbt_a_2__g1",
+      "concept": "ccss_4_nbt_a_2",
+      "text": {
+        "en": "Write the number that has 5 thousands, 2 hundreds, 0 tens and 9 ones. What is the number?",
+        "de": "Schreibe die Zahl, die 5 Tausender, 2 Hunderter, 0 Zehner und 9 Einer hat. Wie lautet die Zahl?",
+        "tr": "5 binler, 2 yüzler, 0 onlar ve 9 birler olan sayıyı yazın. Sayı nedir?",
+        "es": "Escribe el número que tiene 5 millares, 2 centenas, 0 decenas y 9 unidades. ¿Cuál es el número?"
+      },
+      "answer": "5209",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "thousands",
+          "text": {
+            "en": "thousands",
+            "de": "Tausender",
+            "tr": "binler",
+            "es": "millares"
+          }
+        },
+        {
+          "id": "hundreds",
+          "text": {
+            "en": "hundreds",
+            "de": "Hunderter",
+            "tr": "yüzler",
+            "es": "centenas"
+          }
+        },
+        {
+          "id": "tens",
+          "text": {
+            "en": "tens",
+            "de": "Zehner",
+            "tr": "onlar",
+            "es": "decenas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nbt_a_2__g2",
+      "concept": "ccss_4_nbt_a_2",
+      "text": {
+        "en": "Find the missing number so that 7 thousand, 0 hundreds and 4 ones equals the number in digits: what is the number?",
+        "de": "Finde die fehlende Zahl, sodass 7 Tausender, 0 Hunderter und 4 Einer der Zahl in Ziffern entsprechen: Wie lautet die Zahl?",
+        "tr": "7 binler, 0 yüzler ve 4 birler rakamlarla yazılan sayıya eşit olacak şekilde eksik sayıyı bulun: sayı nedir?",
+        "es": "Encuentra el número que falta para que 7 millares, 0 centenas y 4 unidades sean igual al número en cifras: ¿cuál es el número?"
+      },
+      "answer": "7004",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nbt_a_2__g3",
+      "concept": "ccss_4_nbt_a_2",
+      "text": {
+        "en": "Write the number that has 3 thousands, 0 hundreds, 4 tens and 7 ones. What is the number?",
+        "de": "Schreibe die Zahl, die 3 Tausender, 0 Hunderter, 4 Zehner und 7 Einer hat. Wie lautet die Zahl?",
+        "tr": "3 binler, 0 yüzler, 4 onlar ve 7 birler olan sayıyı yazın. Sayı nedir?",
+        "es": "Escribe el número que tiene 3 millares, 0 centenas, 4 decenas y 7 unidades. ¿Cuál es el número?"
+      },
+      "answer": "3047",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "thousands",
+          "text": {
+            "en": "thousands",
+            "de": "Tausender",
+            "tr": "binler",
+            "es": "millares"
+          }
+        },
+        {
+          "id": "hundreds",
+          "text": {
+            "en": "hundreds",
+            "de": "Hunderter",
+            "tr": "yüzler",
+            "es": "centenas"
+          }
+        },
+        {
+          "id": "tens",
+          "text": {
+            "en": "tens",
+            "de": "Zehner",
+            "tr": "onlar",
+            "es": "decenas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nbt_a_2__g4",
+      "concept": "ccss_4_nbt_a_2",
+      "text": {
+        "en": "A shop sold 6 boxes of 1000 pencils and 3 boxes of 100 pencils. How many pencils were sold in total?",
+        "de": "Ein Geschäft hat 6 Kisten mit je 1000 Bleistiften und 3 Kisten mit je 100 Bleistiften verkauft. Wie viele Bleistifte wurden insgesamt verkauft?",
+        "tr": "Bir mağaza 6 kutu 1000 kalem ve 3 kutu 100 kalem sattı. Toplam kaç kalem satıldı?",
+        "es": "Una tienda vendió 6 cajas de 1000 lápices y 3 cajas de 100 lápices. ¿Cuántos lápices se vendieron en total?"
+      },
+      "answer": "6300",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "pencils",
+          "text": {
+            "en": "pencils",
+            "de": "Bleistifte",
+            "tr": "kalem",
+            "es": "lápices"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nbt_a_2__g5",
+      "concept": "ccss_4_nbt_a_2",
+      "text": {
+        "en": "A shop sold 2 boxes of 1000 pencils and 9 boxes of 100 pencils. How many pencils were sold in total?",
+        "de": "Ein Geschäft hat 2 Kisten mit je 1000 Bleistiften und 9 Kisten mit je 100 Bleistiften verkauft. Wie viele Bleistifte wurden insgesamt verkauft?",
+        "tr": "Bir mağaza 2 kutu 1000 kalem ve 9 kutu 100 kalem sattı. Toplam kaç kalem satıldı?",
+        "es": "Una tienda vendió 2 cajas de 1000 lápices y 9 cajas de 100 lápices. ¿Cuántos lápices se vendieron en total?"
+      },
+      "answer": "2900",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "pencils",
+          "text": {
+            "en": "pencils",
+            "de": "Bleistifte",
+            "tr": "kalem",
+            "es": "lápices"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nbt_a_2__g6",
+      "concept": "ccss_4_nbt_a_2",
+      "text": {
+        "en": "A shop sold 4 boxes of 1000 pencils and 7 boxes of 100 pencils. How many pencils were sold in total?",
+        "de": "Ein Geschäft hat 4 Kisten mit je 1000 Bleistiften und 7 Kisten mit je 100 Bleistiften verkauft. Wie viele Bleistifte wurden insgesamt verkauft?",
+        "tr": "Bir mağaza 4 kutu 1000 kalem ve 7 kutu 100 kalem sattı. Toplam kaç kalem satıldı?",
+        "es": "Una tienda vendió 4 cajas de 1000 lápices y 7 cajas de 100 lápices. ¿Cuántos lápices se vendieron en total?"
+      },
+      "answer": "4700",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "pencils",
+          "text": {
+            "en": "pencils",
+            "de": "Bleistifte",
+            "tr": "kalem",
+            "es": "lápices"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nbt_a_2__g7",
+      "concept": "ccss_4_nbt_a_2",
+      "text": {
+        "en": "Which number is greater: 5310 or 5301? Give the greater number.",
+        "de": "Welche Zahl ist größer: 5310 oder 5301? Gib die größere Zahl an.",
+        "es": "¿Cuál número es mayor: 5310 o 5301? Indica el número mayor."
+      },
+      "answer": "5310",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nbt_a_2__g8",
+      "concept": "ccss_4_nbt_a_2",
+      "text": {
+        "en": "Which number is greater: 4826 or 4682? Give the greater number.",
+        "de": "Welche Zahl ist größer: 4826 oder 4682? Gib die größere Zahl an.",
+        "es": "¿Qué número es mayor: 4826 o 4682? Indica el número mayor.",
+        "tr": "4826 ile 4682 sayılarından hangisi daha büyük? Daha büyük sayıyı yazın."
+      },
+      "answer": "4826",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "es": "machine",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "concept": "uni_calculus_1__limit_laws_algebra",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 7
+  },
+  "questions": [
+    {
+      "id": "uni_calculus_1__limit_laws_algebra__g1",
+      "concept": "uni_calculus_1__limit_laws_algebra",
+      "text": {
+        "en": "Find $\\lim_{x \\to -1} (x^3 - 3x + 2)$.",
+        "de": "Berechne $\\lim_{x \\to -1} (x^3 - 3x + 2)$.",
+        "tr": "$\\lim_{x \\to -1} (x^3 - 3x + 2)$ limitini bulunuz.",
+        "es": "Calcula $\\lim_{x \\to -1} (x^3 - 3x + 2)$."
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__limit_laws_algebra__g2",
+      "concept": "uni_calculus_1__limit_laws_algebra",
+      "text": {
+        "en": "Find $\\lim_{x \\to 8} \\frac{\\sqrt{x + 1} - \\sqrt{8 + 1}}{x - 8}$. Give the answer as a fraction.",
+        "de": "Berechne $\\lim_{x \\to 8} \\frac{\\sqrt{x + 1} - \\sqrt{8 + 1}}{x - 8}$. Gib das Ergebnis als Bruch an.",
+        "tr": "$\\lim_{x \\to 8} \\frac{\\sqrt{x + 1} - \\sqrt{8 + 1}}{x - 8}$ limitini bulunuz. Cevabı kesir olarak veriniz.",
+        "es": "Calcula $\\lim_{x \\to 8} \\frac{\\sqrt{x + 1} - \\sqrt{8 + 1}}{x - 8}$. Da la respuesta como una fracción."
+      },
+      "answer": "1/6",
+      "answer_type": "fraction",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__limit_laws_algebra__g3",
+      "concept": "uni_calculus_1__limit_laws_algebra",
+      "text": {
+        "en": "Find $\\lim_{x \\to 3} (x^3 - 2x + 5)$.",
+        "de": "Berechne $\\lim_{x \\to 3} (x^3 - 2x + 5)$.",
+        "tr": "$\\lim_{x \\to 3} (x^3 - 2x + 5)$ limitini bulunuz.",
+        "es": "Calcula $\\lim_{x \\to 3} (x^3 - 2x + 5)$."
+      },
+      "answer": "26",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__limit_laws_algebra__g4",
+      "concept": "uni_calculus_1__limit_laws_algebra",
+      "text": {
+        "en": "Find $\\lim_{x \\to 1} \\frac{x^2 + 2x - 3}{x - 1}$, where $\\lim_{x \\to 1}$ is taken at $x = 1$.",
+        "de": "Berechne $\\lim_{x \\to 1} \\frac{x^2 + 2x - 3}{x - 1}$, wobei $\\lim_{x \\to 1}$ an der Stelle $x = 1$ gebildet wird.",
+        "tr": "$\\lim_{x \\to 1} \\frac{x^2 + 2x - 3}{x - 1}$ limitini bulunuz; burada $\\lim_{x \\to 1}$ işlemi $x = 1$ noktasında alınır.",
+        "es": "Calcula $\\lim_{x \\to 1} \\frac{x^2 + 2x - 3}{x - 1}$, donde $\\lim_{x \\to 1}$ se toma en $x = 1$."
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__limit_laws_algebra__g5",
+      "concept": "uni_calculus_1__limit_laws_algebra",
+      "text": {
+        "en": "Find $\\lim_{x \\to 5} \\frac{\\sqrt{x + 4} - \\sqrt{5 + 4}}{x - 5}$. Give the answer as a fraction.",
+        "de": "Berechne $\\lim_{x \\to 5} \\frac{\\sqrt{x + 4} - \\sqrt{5 + 4}}{x - 5}$. Gib das Ergebnis als Bruch an.",
+        "tr": "$\\lim_{x \\to 5} \\frac{\\sqrt{x + 4} - \\sqrt{5 + 4}}{x - 5}$ limitini bulunuz. Cevabı kesir olarak veriniz.",
+        "es": "Calcula $\\lim_{x \\to 5} \\frac{\\sqrt{x + 4} - \\sqrt{5 + 4}}{x - 5}$. Da la respuesta como una fracción."
+      },
+      "answer": "1/6",
+      "answer_type": "fraction",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__limit_laws_algebra__g6",
+      "concept": "uni_calculus_1__limit_laws_algebra",
+      "text": {
+        "en": "Find $\\lim_{x \\to 2} \\frac{x^2 + x - 6}{x - 2}$, where $\\lim_{x \\to 2}$ is taken at $x = 2$.",
+        "de": "Berechne $\\lim_{x \\to 2} \\frac{x^2 + x - 6}{x - 2}$, wobei $\\lim_{x \\to 2}$ an der Stelle $x = 2$ gebildet wird.",
+        "tr": "$\\lim_{x \\to 2} \\frac{x^2 + x - 6}{x - 2}$ limitini bulunuz; burada $\\lim_{x \\to 2}$ işlemi $x = 2$ noktasında alınır.",
+        "es": "Calcula $\\lim_{x \\to 2} \\frac{x^2 + x - 6}{x - 2}$, donde $\\lim_{x \\to 2}$ se toma en $x = 2$."
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__limit_laws_algebra__g7",
+      "concept": "uni_calculus_1__limit_laws_algebra",
+      "text": {
+        "en": "Find $\\lim_{x \\to 2} (x^3 - x + 4)$.",
+        "de": "Berechne $\\lim_{x \\to 2} (x^3 - x + 4)$.",
+        "tr": "$\\lim_{x \\to 2} (x^3 - x + 4)$ limitini bulunuz.",
+        "es": "Calcula $\\lim_{x \\to 2} (x^3 - x + 4)$."
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "concept": "ccss_6_sp_a_2",
+  "assessable": false,
+  "reason": "The concept asks learners to describe a distribution by center, spread and shape. Describing shape and choosing words for it is explanation, not a single numeric answer, so it cannot be checked with a short question that has one number as its answer. Center and spread can be computed, but the concept as stated is the qualitative description, so it is set as not assessable.",
+  "questions": []
+}

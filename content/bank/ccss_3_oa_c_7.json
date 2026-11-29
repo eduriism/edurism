@@ -1,0 +1,165 @@
+{
+  "concept": "ccss_3_oa_c_7",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_3_oa_c_7__g1",
+      "concept": "ccss_3_oa_c_7",
+      "text": {
+        "en": "Find the missing number: $\\frac{?}{ 5 } = 8$. Write the whole number that goes in place of the question mark.",
+        "de": "Finde die fehlende Zahl: $\\frac{?}{ 5 } = 8$. Schreibe die ganze Zahl auf, die an die Stelle des Fragezeichens kommt.",
+        "tr": "$\\frac{?}{ 5 } = 8$ denklemindeki eksik sayıyı bul. Soru işaretinin yerine gelecek tam sayıyı yaz.",
+        "es": "Encuentra el número que falta: $\\frac{?}{ 5 } = 8$. Escribe el número entero que va en lugar del signo de interrogación."
+      },
+      "answer": "40",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_c_7__g2",
+      "concept": "ccss_3_oa_c_7",
+      "text": {
+        "en": "A box holds 7 pencils. How many pencils are in 8 boxes?",
+        "de": "Eine Schachtel enthält 7 Bleistifte. Wie viele Bleistifte sind in 8 Schachteln?",
+        "tr": "Bir kutuda 7 kalem var. 8 kutuda kaç kalem vardır?",
+        "es": "Una caja contiene 7 lápices. ¿Cuántos lápices hay en 8 cajas?"
+      },
+      "answer": "56",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_c_7__g3",
+      "concept": "ccss_3_oa_c_7",
+      "text": {
+        "en": "Find the missing number: $\\frac{?}{ 4 } = 9$. Write the whole number that goes in place of the question mark.",
+        "de": "Finde die fehlende Zahl: $\\frac{?}{ 4 } = 9$. Schreibe die ganze Zahl auf, die an die Stelle des Fragezeichens kommt.",
+        "tr": "$\\frac{?}{ 4 } = 9$ denklemindeki eksik sayıyı bul. Soru işaretinin yerine gelecek tam sayıyı yaz.",
+        "es": "Encuentra el número que falta: $\\frac{?}{ 4 } = 9$. Escribe el número entero que va en lugar del signo de interrogación."
+      },
+      "answer": "36",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_c_7__g4",
+      "concept": "ccss_3_oa_c_7",
+      "text": {
+        "en": "A box holds 5 pencils. How many pencils are in 9 boxes?",
+        "de": "Eine Schachtel enthält 5 Bleistifte. Wie viele Bleistifte sind in 9 Schachteln?",
+        "tr": "Bir kutuda 5 kalem var. 9 kutuda kaç kalem vardır?",
+        "es": "Una caja contiene 5 lápices. ¿Cuántos lápices hay en 9 cajas?"
+      },
+      "answer": "45",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_c_7__g6",
+      "concept": "ccss_3_oa_c_7",
+      "text": {
+        "en": "What is 6 times 7?",
+        "de": "Was ist 6 mal 7?",
+        "tr": "6 çarpı 7 kaçtır?",
+        "es": "¿Cuánto es 6 por 7?"
+      },
+      "answer": "42",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_c_7__g7",
+      "concept": "ccss_3_oa_c_7",
+      "text": {
+        "en": "Find $ 5 \\times 9 \\times 2$.",
+        "de": "Berechne $ 5 \\times 9 \\times 2$.",
+        "tr": "$ 5 \\times 9 \\times 2$ işlemini hesapla.",
+        "es": "Calcula $ 5 \\times 9 \\times 2$."
+      },
+      "answer": "90",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_c_7__g8",
+      "concept": "ccss_3_oa_c_7",
+      "text": {
+        "en": "What is 8 times 5?",
+        "de": "Was ist 8 mal 5?",
+        "tr": "8 çarpı 5 kaçtır?",
+        "es": "¿Cuánto es 8 por 5?"
+      },
+      "answer": "40",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "concept": "uni_calculus_1__epsilon_delta_limits",
+  "assessable": false,
+  "reason": "The concept is the formal epsilon-delta definition, which is about stating a definition and proving that a limit holds. Verifying it means producing a proof or an explicit delta for each epsilon, which is not a short question with one numeric answer. Templates that ask only for a limit value would test the prerequisite 'Evaluating limits with algebraic laws', not this concept, so no assessable templates were written.",
+  "questions": []
+}

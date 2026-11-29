@@ -1,0 +1,267 @@
+{
+  "concept": "ccss_4_nf_c_6",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_4_nf_c_6__g1",
+      "concept": "ccss_4_nf_c_6",
+      "text": {
+        "en": "A ribbon is 7 tenths of a metre long. Write its length in metres as a decimal.",
+        "de": "Ein Band ist 7 Zehntel Meter lang. Schreibe seine Länge in Metern als Dezimalzahl.",
+        "tr": "Bir şeridin uzunluğu bir metrenin 7 onda biridir. Uzunluğunu metre cinsinden ondalık sayı olarak yazın.",
+        "es": "Una cinta mide 7 décimas de metro de largo. Escribe su longitud en metros como un decimal."
+      },
+      "answer": "0.7",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "tenths",
+          "text": {
+            "en": "tenths",
+            "de": "Zehntel",
+            "tr": "onda biri",
+            "es": "décimas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_c_6__g2",
+      "concept": "ccss_4_nf_c_6",
+      "text": {
+        "en": "Write $\\frac{25}{100} + \\frac{6}{10}$ as a decimal.",
+        "de": "Schreibe $\\frac{25}{100} + \\frac{6}{10}$ als Dezimalzahl.",
+        "tr": "$\\frac{25}{100} + \\frac{6}{10}$ ifadesini ondalık sayı olarak yazın.",
+        "es": "Escribe $\\frac{25}{100} + \\frac{6}{10}$ como un decimal."
+      },
+      "answer": "0.85",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "decimal",
+          "text": {
+            "en": "decimal",
+            "de": "Dezimalzahl",
+            "tr": "ondalık sayı",
+            "es": "decimal"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_c_6__g3",
+      "concept": "ccss_4_nf_c_6",
+      "text": {
+        "en": "Write $\\frac{5}{100} + \\frac{3}{10}$ as a decimal.",
+        "de": "Schreibe $\\frac{5}{100} + \\frac{3}{10}$ als Dezimalzahl.",
+        "tr": "$\\frac{5}{100} + \\frac{3}{10}$ ifadesini ondalık sayı olarak yazın.",
+        "es": "Escribe $\\frac{5}{100} + \\frac{3}{10}$ como un decimal."
+      },
+      "answer": "0.35",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "decimal",
+          "text": {
+            "en": "decimal",
+            "de": "Dezimalzahl",
+            "tr": "ondalık sayı",
+            "es": "decimal"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_c_6__g4",
+      "concept": "ccss_4_nf_c_6",
+      "text": {
+        "en": "Write $\\frac{9}{10}$ as a decimal.",
+        "de": "Schreibe $\\frac{9}{10}$ als Dezimalzahl.",
+        "tr": "$\\frac{9}{10}$ ifadesini ondalık sayı olarak yazın.",
+        "es": "Escribe $\\frac{9}{10}$ como un decimal."
+      },
+      "answer": "0.9",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "decimal",
+          "text": {
+            "en": "decimal",
+            "de": "Dezimalzahl",
+            "tr": "ondalık sayı",
+            "es": "decimal"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_c_6__g5",
+      "concept": "ccss_4_nf_c_6",
+      "text": {
+        "en": "A ribbon is 4 tenths of a metre long. Write its length in metres as a decimal.",
+        "de": "Ein Band ist 4 Zehntel Meter lang. Schreibe seine Länge in Metern als Dezimalzahl.",
+        "tr": "Bir şeridin uzunluğu bir metrenin 4 onda biridir. Uzunluğunu metre cinsinden ondalık sayı olarak yazın.",
+        "es": "Una cinta mide 4 décimas de metro de largo. Escribe su longitud en metros como un decimal."
+      },
+      "answer": "0.4",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "tenths",
+          "text": {
+            "en": "tenths",
+            "de": "Zehntel",
+            "tr": "onda biri",
+            "es": "décimas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_c_6__g6",
+      "concept": "ccss_4_nf_c_6",
+      "text": {
+        "en": "Write $\\frac{3}{10}$ as a decimal.",
+        "de": "Schreibe $\\frac{3}{10}$ als Dezimalzahl.",
+        "tr": "$\\frac{3}{10}$ ifadesini ondalık sayı olarak yazın.",
+        "es": "Escribe $\\frac{3}{10}$ como un decimal."
+      },
+      "answer": "0.3",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "decimal",
+          "text": {
+            "en": "decimal",
+            "de": "Dezimalzahl",
+            "tr": "ondalık sayı",
+            "es": "decimal"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_c_6__g7",
+      "concept": "ccss_4_nf_c_6",
+      "text": {
+        "en": "Write the fraction $\\frac{7}{100}$ as a decimal.",
+        "de": "Schreibe den Bruch $\\frac{7}{100}$ als Dezimalzahl.",
+        "tr": "$\\frac{7}{100}$ kesrini ondalık sayı olarak yazın.",
+        "es": "Escribe la fracción $\\frac{7}{100}$ como un decimal."
+      },
+      "answer": "0.07",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "decimal",
+          "text": {
+            "en": "decimal",
+            "de": "Dezimalzahl",
+            "tr": "ondalık sayı",
+            "es": "decimal"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_c_6__g8",
+      "concept": "ccss_4_nf_c_6",
+      "text": {
+        "en": "Write the fraction $\\frac{62}{100}$ as a decimal.",
+        "de": "Schreibe den Bruch $\\frac{62}{100}$ als Dezimalzahl.",
+        "tr": "$\\frac{62}{100}$ kesrini ondalık sayı olarak yazın.",
+        "es": "Escribe la fracción $\\frac{62}{100}$ como un decimal."
+      },
+      "answer": "0.62",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "decimal",
+          "text": {
+            "en": "decimal",
+            "de": "Dezimalzahl",
+            "tr": "ondalık sayı",
+            "es": "decimal"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

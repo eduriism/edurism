@@ -1,0 +1,285 @@
+{
+  "concept": "uni_linear_algebra__gaussian_elimination",
+  "assessable": true,
+  "stats": {
+    "candidates": 23,
+    "rejected_by_code": 3,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "uni_linear_algebra__gaussian_elimination__g1",
+      "concept": "uni_linear_algebra__gaussian_elimination",
+      "text": {
+        "en": "Solve the system $x + 3y = 10$, $y = 2$. What is the value of $x$?",
+        "de": "Löse das System $x + 3y = 10$, $y = 2$. Was ist der Wert von $x$?",
+        "tr": "Sistemi $x + 3y = 10$, $y = 2$ çözün. $x$ değeri nedir?",
+        "es": "Resuelve el sistema $x + 3y = 10$, $y = 2$. ¿Cuál es el valor de $x$?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "system",
+          "text": {
+            "en": "system",
+            "de": "System",
+            "tr": "sistemi",
+            "es": "sistema"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__gaussian_elimination__g2",
+      "concept": "uni_linear_algebra__gaussian_elimination",
+      "text": {
+        "en": "A system has 4 variables and its coefficient matrix has rank 2. How many free variables does the system have?",
+        "de": "Ein System hat 4 Variablen und seine Koeffizientenmatrix hat den Rang 2. Wie viele freie Variablen hat das System?",
+        "tr": "Bir sistemin 4 değişkeni vardır ve katsayılar matrisinin rankı 2'dir. Sistemin kaç serbest değişkeni vardır?",
+        "es": "Un sistema tiene 4 variables y su matriz de coeficientes tiene rango 2. ¿Cuántas variables libres tiene el sistema?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rank",
+          "text": {
+            "en": "rank",
+            "de": "Rang",
+            "tr": "rankı",
+            "es": "rango"
+          }
+        },
+        {
+          "id": "free_variables",
+          "text": {
+            "en": "free variables",
+            "de": "freie Variablen",
+            "tr": "serbest değişkeni",
+            "es": "variables libres"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__gaussian_elimination__g3",
+      "concept": "uni_linear_algebra__gaussian_elimination",
+      "text": {
+        "en": "Solve $2x + 3y = 10$ and $y = 2$ using row reduction. What is the value of $x$?",
+        "de": "Löse $2x + 3y = 10$ und $y = 2$ mit dem Gauß-Verfahren (Zeilenreduktion). Was ist der Wert von $x$?",
+        "tr": "$2x + 3y = 10$ ve $y = 2$ denklemlerini satır indirgeme yöntemiyle çözün. $x$ değeri nedir?",
+        "es": "Resuelve $2x + 3y = 10$ e $y = 2$ usando reducción por filas. ¿Cuál es el valor de $x$?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "row_reduction",
+          "text": {
+            "en": "row reduction",
+            "de": "Zeilenreduktion",
+            "tr": "satır indirgeme",
+            "es": "reducción por filas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__gaussian_elimination__g4",
+      "concept": "uni_linear_algebra__gaussian_elimination",
+      "text": {
+        "en": "A system has 4 variables and its coefficient matrix has rank 1. How many free variables does the system have?",
+        "de": "Ein System hat 4 Variablen und seine Koeffizientenmatrix hat den Rang 1. Wie viele freie Variablen hat das System?",
+        "tr": "Bir sistemin 4 değişkeni vardır ve katsayılar matrisinin rankı 1'dir. Sistemin kaç serbest değişkeni vardır?",
+        "es": "Un sistema tiene 4 variables y su matriz de coeficientes tiene rango 1. ¿Cuántas variables libres tiene el sistema?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rank",
+          "text": {
+            "en": "rank",
+            "de": "Rang",
+            "tr": "rankı",
+            "es": "rango"
+          }
+        },
+        {
+          "id": "free_variables",
+          "text": {
+            "en": "free variables",
+            "de": "freie Variablen",
+            "tr": "serbest değişkeni",
+            "es": "variables libres"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__gaussian_elimination__g5",
+      "concept": "uni_linear_algebra__gaussian_elimination",
+      "text": {
+        "en": "Find the value of $z$ in the system $x + y + z = 6$, $y + 2z = 5$, $z = 1$ after back substitution.",
+        "de": "Finde den Wert von $z$ im System $x + y + z = 6$, $y + 2z = 5$, $z = 1$ nach dem Rückwärtseinsetzen.",
+        "tr": "$x + y + z = 6$, $y + 2z = 5$, $z = 1$ sisteminde geri yerine koyma yöntemiyle $z$ değerini bulun.",
+        "es": "Halla el valor de $z$ en el sistema $x + y + z = 6$, $y + 2z = 5$, $z = 1$ después de la sustitución hacia atrás."
+      },
+      "answer": "1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "back_substitution",
+          "text": {
+            "en": "back",
+            "de": "Rückwärts",
+            "tr": "geri yerine koyma",
+            "es": "hacia atrás"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__gaussian_elimination__g6",
+      "concept": "uni_linear_algebra__gaussian_elimination",
+      "text": {
+        "en": "Solve $2x + y = 7$ and $y = 3$ using row reduction. What is the value of $x$?",
+        "de": "Löse $2x + y = 7$ und $y = 3$ mit dem Gauß-Verfahren (Zeilenreduktion). Was ist der Wert von $x$?",
+        "tr": "$2x + y = 7$ ve $y = 3$ denklemlerini satır indirgeme yöntemiyle çözün. $x$ değeri nedir?",
+        "es": "Resuelve $2x + y = 7$ e $y = 3$ usando reducción por filas. ¿Cuál es el valor de $x$?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "row_reduction",
+          "text": {
+            "en": "row reduction",
+            "de": "Zeilenreduktion",
+            "tr": "satır indirgeme",
+            "es": "reducción por filas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__gaussian_elimination__g7",
+      "concept": "uni_linear_algebra__gaussian_elimination",
+      "text": {
+        "en": "Solve the system $x + 2y = 11$, $y = 4$. What is the value of $x$?",
+        "de": "Löse das System $x + 2y = 11$, $y = 4$. Was ist der Wert von $x$?",
+        "tr": "Sistemi $x + 2y = 11$, $y = 4$ çözün. $x$ değeri nedir?",
+        "es": "Resuelve el sistema $x + 2y = 11$, $y = 4$. ¿Cuál es el valor de $x$?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "system",
+          "text": {
+            "en": "system",
+            "de": "System",
+            "tr": "sistemi",
+            "es": "sistema"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__gaussian_elimination__g8",
+      "concept": "uni_linear_algebra__gaussian_elimination",
+      "text": {
+        "en": "Find the value of $z$ in the system $x + y + z = 9$, $y + 3z = 10$, $z = 2$ after back substitution.",
+        "de": "Finde den Wert von $z$ im System $x + y + z = 9$, $y + 3z = 10$, $z = 2$ nach dem Rückwärtseinsetzen.",
+        "tr": "$x + y + z = 9$, $y + 3z = 10$, $z = 2$ sisteminde geri yerine koyma yöntemiyle $z$ değerini bulun.",
+        "es": "Halla el valor de $z$ en el sistema $x + y + z = 9$, $y + 3z = 10$, $z = 2$ después de la sustitución hacia atrás."
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "back_substitution",
+          "text": {
+            "en": "back",
+            "de": "Rückwärts",
+            "tr": "geri yerine koyma",
+            "es": "hacia atrás"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "concept": "uni_probability_statistics__sample_spaces_and_events",
+  "assessable": true,
+  "stats": {
+    "candidates": 6,
+    "rejected_by_code": 8,
+    "accepted_by_check": 6
+  },
+  "questions": [
+    {
+      "id": "uni_probability_statistics__sample_spaces_and_events__g1",
+      "concept": "uni_probability_statistics__sample_spaces_and_events",
+      "text": {
+        "en": "A fair coin is tossed 2 times. How many outcomes are in the sample space?",
+        "de": "Eine faire Münze wird 2-mal geworfen. Wie viele Ergebnisse gibt es im Ergebnisraum?",
+        "tr": "Adil bir madeni para 2 kez atılıyor. Örnek uzayda kaç tane sonuç vardır?",
+        "es": "Se lanza una moneda equilibrada 2 veces. ¿Cuántos resultados hay en el espacio muestral?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sample_space",
+          "text": {
+            "en": "sample space",
+            "de": "Ergebnisraum",
+            "tr": "örnek uzay",
+            "es": "espacio muestral"
+          }
+        },
+        {
+          "id": "outcomes",
+          "text": {
+            "en": "outcomes",
+            "de": "Ergebnisse",
+            "tr": "sonuç",
+            "es": "resultados"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__sample_spaces_and_events__g2",
+      "concept": "uni_probability_statistics__sample_spaces_and_events",
+      "text": {
+        "en": "A fair coin is tossed 3 times. How many outcomes are in the sample space?",
+        "de": "Eine faire Münze wird 3-mal geworfen. Wie viele Ergebnisse gibt es im Ergebnisraum?",
+        "tr": "Adil bir madeni para 3 kez atılıyor. Örnek uzayda kaç tane sonuç vardır?",
+        "es": "Se lanza una moneda equilibrada 3 veces. ¿Cuántos resultados hay en el espacio muestral?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sample_space",
+          "text": {
+            "en": "sample space",
+            "de": "Ergebnisraum",
+            "tr": "örnek uzay",
+            "es": "espacio muestral"
+          }
+        },
+        {
+          "id": "outcomes",
+          "text": {
+            "en": "outcomes",
+            "de": "Ergebnisse",
+            "tr": "sonuç",
+            "es": "resultados"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__sample_spaces_and_events__g3",
+      "concept": "uni_probability_statistics__sample_spaces_and_events",
+      "text": {
+        "en": "A bag holds 3 red balls and 4 blue balls. One ball is drawn. How many outcomes are in the sample space if each ball is a distinct outcome?",
+        "de": "In einer Tasche liegen 3 rote Bälle und 4 blaue Bälle. Es wird ein Ball gezogen. Wie viele Ergebnisse gibt es im Ergebnisraum, wenn jeder Ball ein eigenes, unterscheidbares Ergebnis ist?",
+        "tr": "Bir torbada 3 kırmızı top ve 4 mavi top var. Bir top çekiliyor. Her top ayrı bir sonuç olduğuna göre, örnek uzayda kaç tane sonuç vardır?",
+        "es": "Una bolsa contiene 3 bolas rojas y 4 bolas azules. Se saca una bola. ¿Cuántos resultados hay en el espacio muestral si cada bola es un resultado distinto?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "distinct",
+          "text": {
+            "en": "distinct",
+            "de": "unterscheidbares",
+            "tr": "ayrı",
+            "es": "distinto"
+          }
+        },
+        {
+          "id": "bag",
+          "text": {
+            "en": "bag",
+            "de": "Tasche",
+            "tr": "torba",
+            "es": "bolsa"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__sample_spaces_and_events__g4",
+      "concept": "uni_probability_statistics__sample_spaces_and_events",
+      "text": {
+        "en": "A fair coin is tossed 4 times. How many outcomes are in the sample space?",
+        "de": "Eine faire Münze wird 4-mal geworfen. Wie viele Ergebnisse gibt es im Ergebnisraum?",
+        "tr": "Adil bir madeni para 4 kez atılıyor. Örnek uzayda kaç tane sonuç vardır?",
+        "es": "Se lanza una moneda equilibrada 4 veces. ¿Cuántos resultados hay en el espacio muestral?"
+      },
+      "answer": "16",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sample_space",
+          "text": {
+            "en": "sample space",
+            "de": "Ergebnisraum",
+            "tr": "örnek uzay",
+            "es": "espacio muestral"
+          }
+        },
+        {
+          "id": "outcomes",
+          "text": {
+            "en": "outcomes",
+            "de": "Ergebnisse",
+            "tr": "sonuç",
+            "es": "resultados"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__sample_spaces_and_events__g5",
+      "concept": "uni_probability_statistics__sample_spaces_and_events",
+      "text": {
+        "en": "A bag holds 6 red balls and 6 blue balls. One ball is drawn. How many outcomes are in the sample space if each ball is a distinct outcome?",
+        "de": "In einer Tasche liegen 6 rote Bälle und 6 blaue Bälle. Es wird ein Ball gezogen. Wie viele Ergebnisse gibt es im Ergebnisraum, wenn jeder Ball ein eigenes, unterscheidbares Ergebnis ist?",
+        "tr": "Bir torbada 6 kırmızı top ve 6 mavi top var. Bir top çekiliyor. Her top ayrı bir sonuç olduğuna göre, örnek uzayda kaç tane sonuç vardır?",
+        "es": "Una bolsa contiene 6 bolas rojas y 6 bolas azules. Se saca una bola. ¿Cuántos resultados hay en el espacio muestral si cada bola es un resultado distinto?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "distinct",
+          "text": {
+            "en": "distinct",
+            "de": "unterscheidbares",
+            "tr": "ayrı",
+            "es": "distinto"
+          }
+        },
+        {
+          "id": "bag",
+          "text": {
+            "en": "bag",
+            "de": "Tasche",
+            "tr": "torba",
+            "es": "bolsa"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__sample_spaces_and_events__g6",
+      "concept": "uni_probability_statistics__sample_spaces_and_events",
+      "text": {
+        "en": "A bag holds 5 red balls and 2 blue balls. One ball is drawn. How many outcomes are in the sample space if each ball is a distinct outcome?",
+        "de": "In einer Tasche liegen 5 rote Bälle und 2 blaue Bälle. Es wird ein Ball gezogen. Wie viele Ergebnisse gibt es im Ergebnisraum, wenn jeder Ball ein eigenes, unterscheidbares Ergebnis ist?",
+        "tr": "Bir torbada 5 kırmızı top ve 2 mavi top var. Bir top çekiliyor. Her top ayrı bir sonuç olduğuna göre, örnek uzayda kaç tane sonuç vardır?",
+        "es": "Una bolsa contiene 5 bolas rojas y 2 bolas azules. Se saca una bola. ¿Cuántos resultados hay en el espacio muestral si cada bola es un resultado distinto?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "distinct",
+          "text": {
+            "en": "distinct",
+            "de": "unterscheidbares",
+            "tr": "ayrı",
+            "es": "distinto"
+          }
+        },
+        {
+          "id": "bag",
+          "text": {
+            "en": "bag",
+            "de": "Tasche",
+            "tr": "torba",
+            "es": "bolsa"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

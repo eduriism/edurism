@@ -1,0 +1,285 @@
+{
+  "concept": "ccss_hsg_srt_a_2",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 3,
+    "accepted_by_check": 11
+  },
+  "questions": [
+    {
+      "id": "ccss_hsg_srt_a_2__g1",
+      "concept": "ccss_hsg_srt_a_2",
+      "text": {
+        "en": "A triangle has sides 6 cm, 8 cm and 10 cm. A similar triangle is made by dilating it with scale factor 3. What is the length in centimetres of the new side that corresponds to the 6 cm side?",
+        "de": "Ein Dreieck hat die Seiten 6 cm, 8 cm und 10 cm. Ein ähnliches Dreieck entsteht, indem man es mit dem Streckungsfaktor 3 streckt. Wie lang in Zentimetern ist die neue Seite, die der 6-cm-Seite entspricht?",
+        "tr": "Bir üçgenin kenarları 6 cm, 8 cm ve 10 cm'dir. Bu üçgen, benzeme merkezi ölçek faktörü 3 olan bir genişletme (dilatasyon) ile çizilerek benzer bir üçgen oluşturuluyor. 6 cm'lik kenara karşılık gelen yeni kenarın uzunluğu kaç santimetredir?",
+        "es": "Un triángulo tiene lados de 6 cm, 8 cm y 10 cm. Se forma un triángulo semejante dilatándolo con factor de escala 3. ¿Cuál es la longitud en centímetros del nuevo lado que corresponde al lado de 6 cm?"
+      },
+      "answer": "18",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "scale_factor",
+          "text": {
+            "en": "scale factor",
+            "de": "Streckungsfaktor",
+            "tr": "ölçek faktörü",
+            "es": "factor de escala"
+          }
+        },
+        {
+          "id": "similar",
+          "text": {
+            "en": "similar",
+            "de": "ähnliches",
+            "tr": "benzer",
+            "es": "semejante"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_srt_a_2__g2",
+      "concept": "ccss_hsg_srt_a_2",
+      "text": {
+        "en": "A dilation with scale factor 4 sends a point at distance 2 cm from the centre to a new point. How far in centimetres is the new point from the centre?",
+        "de": "Eine Streckung mit dem Streckungsfaktor 4 bildet einen Punkt mit dem Abstand 2 cm vom Zentrum auf einen neuen Punkt ab. Wie weit in Zentimetern ist der neue Punkt vom Zentrum entfernt?",
+        "tr": "Ölçek faktörü 4 olan bir genişletme, merkezden 2 cm uzaklıktaki bir noktayı yeni bir noktaya taşıyor. Yeni nokta merkezden santimetre cinsinden kaç cm uzaklıktadır?",
+        "es": "Una dilatación con factor de escala 4 envía un punto que está a 2 cm del centro a un nuevo punto. ¿A qué distancia en centímetros está el nuevo punto del centro?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "centre",
+          "text": {
+            "en": "centre",
+            "de": "Zentrum",
+            "tr": "merkez",
+            "es": "centro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_srt_a_2__g3",
+      "concept": "ccss_hsg_srt_a_2",
+      "text": {
+        "en": "Two triangles are similar. The first has sides 2 cm and 3 cm, and the matching side of the second is 4 cm. Find the length of the second triangle's side matching the 3 cm side.",
+        "de": "Zwei Dreiecke sind ähnlich. Das erste hat die Seiten 2 cm und 3 cm, und die entsprechende Seite des zweiten ist 4 cm. Berechne die Länge der Seite des zweiten Dreiecks, die der 3-cm-Seite entspricht.",
+        "tr": "İki üçgen benzerdir. Birincisinin kenarları 2 cm ve 3 cm'dir; ikincinin karşılık gelen kenarı 4 cm'dir. İkinci üçgenin 3 cm'lik kenarına karşılık gelen kenarın uzunluğunu bulunuz.",
+        "es": "Dos triángulos son semejantes. El primero tiene lados de 2 cm y 3 cm, y el lado correspondiente del segundo mide 4 cm. Halla la longitud del lado del segundo triángulo que corresponde al lado de 3 cm."
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "proportional",
+          "text": {
+            "en": "similar",
+            "de": "ähnlich",
+            "tr": "benzer",
+            "es": "semejante"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_srt_a_2__g4",
+      "concept": "ccss_hsg_srt_a_2",
+      "text": {
+        "en": "Two triangles are similar. The first has sides 3 cm and 5 cm, and the matching side of the second is 6 cm. Find the length of the second triangle's side matching the 5 cm side.",
+        "de": "Zwei Dreiecke sind ähnlich. Das erste hat die Seiten 3 cm und 5 cm, und die entsprechende Seite des zweiten ist 6 cm. Berechne die Länge der Seite des zweiten Dreiecks, die der 5-cm-Seite entspricht.",
+        "tr": "İki üçgen benzerdir. Birincisinin kenarları 3 cm ve 5 cm'dir; ikincinin karşılık gelen kenarı 6 cm'dir. İkinci üçgenin 5 cm'lik kenarına karşılık gelen kenarın uzunluğunu bulunuz.",
+        "es": "Dos triángulos son semejantes. El primero tiene lados de 3 cm y 5 cm, y el lado correspondiente del segundo mide 6 cm. Halla la longitud del lado del segundo triángulo que corresponde al lado de 5 cm."
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "proportional",
+          "text": {
+            "en": "similar",
+            "de": "ähnlich",
+            "tr": "benzer",
+            "es": "semejante"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_srt_a_2__g5",
+      "concept": "ccss_hsg_srt_a_2",
+      "text": {
+        "en": "A dilation with scale factor 3 sends a point at distance 5 cm from the centre to a new point. How far in centimetres is the new point from the centre?",
+        "de": "Eine Streckung mit dem Streckungsfaktor 3 bildet einen Punkt mit dem Abstand 5 cm vom Zentrum auf einen neuen Punkt ab. Wie weit in Zentimetern ist der neue Punkt vom Zentrum entfernt?",
+        "tr": "Ölçek faktörü 3 olan bir genişletme, merkezden 5 cm uzaklıktaki bir noktayı yeni bir noktaya taşıyor. Yeni nokta merkezden santimetre cinsinden kaç cm uzaklıktadır?",
+        "es": "Una dilatación con factor de escala 3 envía un punto que está a 5 cm del centro a un nuevo punto. ¿A qué distancia en centímetros está el nuevo punto del centro?"
+      },
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "centre",
+          "text": {
+            "en": "centre",
+            "de": "Zentrum",
+            "tr": "merkez",
+            "es": "centro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_srt_a_2__g6",
+      "concept": "ccss_hsg_srt_a_2",
+      "text": {
+        "en": "A triangle has sides 3 cm, 4 cm and 5 cm. A similar triangle is made by dilating it with scale factor 2. What is the length in centimetres of the new side that corresponds to the 3 cm side?",
+        "de": "Ein Dreieck hat die Seiten 3 cm, 4 cm und 5 cm. Ein ähnliches Dreieck entsteht, indem man es mit dem Streckungsfaktor 2 streckt. Wie lang in Zentimetern ist die neue Seite, die der 3-cm-Seite entspricht?",
+        "tr": "Bir üçgenin kenarları 3 cm, 4 cm ve 5 cm'dir. Bu üçgen, ölçek faktörü 2 olan bir genişletme ile çizilerek benzer bir üçgen oluşturuluyor. 3 cm'lik kenara karşılık gelen yeni kenarın uzunluğu kaç santimetredir?",
+        "es": "Un triángulo tiene lados de 3 cm, 4 cm y 5 cm. Se forma un triángulo semejante dilatándolo con factor de escala 2. ¿Cuál es la longitud en centímetros del nuevo lado que corresponde al lado de 3 cm?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "scale_factor",
+          "text": {
+            "en": "scale factor",
+            "de": "Streckungsfaktor",
+            "tr": "ölçek faktörü",
+            "es": "factor de escala"
+          }
+        },
+        {
+          "id": "similar",
+          "text": {
+            "en": "similar",
+            "de": "ähnliches",
+            "tr": "benzer",
+            "es": "semejante"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_srt_a_2__g7",
+      "concept": "ccss_hsg_srt_a_2",
+      "text": {
+        "en": "Triangle P has sides 5 cm and 6 cm. Triangle Q is similar to P with each side multiplied by 5. What is the length in centimetres of the side of Q that matches the 6 cm side of P?",
+        "de": "Dreieck P hat die Seiten 5 cm und 6 cm. Dreieck Q ist ähnlich zu P, wobei jede Seite mit 5 multipliziert wird. Wie lang in Zentimetern ist die Seite von Q, die der 6-cm-Seite von P entspricht?",
+        "tr": "P üçgeninin kenarları 5 cm ve 6 cm'dir. Q üçgeni, P'ye benzer olup her kenarı 5 ile çarpılarak elde edilmiştir. Q üçgeninin, P'nin 6 cm'lik kenarına karşılık gelen kenarının uzunluğu kaç santimetredir?",
+        "es": "El triángulo P tiene lados de 5 cm y 6 cm. El triángulo Q es semejante a P con cada lado multiplicado por 5. ¿Cuál es la longitud en centímetros del lado de Q que se corresponde con el lado de 6 cm de P?"
+      },
+      "answer": "30",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "corresponding",
+          "text": {
+            "en": "matches",
+            "de": "entspricht",
+            "tr": "karşılık gelen",
+            "es": "corresponde"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_srt_a_2__g8",
+      "concept": "ccss_hsg_srt_a_2",
+      "text": {
+        "en": "Triangle P has sides 4 cm and 9 cm. Triangle Q is similar to P with each side multiplied by 2. What is the length in centimetres of the side of Q that matches the 9 cm side of P?",
+        "de": "Dreieck P hat die Seiten 4 cm und 9 cm. Dreieck Q ist ähnlich zu P, wobei jede Seite mit 2 multipliziert wird. Wie lang in Zentimetern ist die Seite von Q, die der 9-cm-Seite von P entspricht?",
+        "tr": "P üçgeninin kenarları 4 cm ve 9 cm'dir. Q üçgeni, P'ye benzer olup her kenarı 2 ile çarpılarak elde edilmiştir. Q üçgeninin, P'nin 9 cm'lik kenarına karşılık gelen kenarının uzunluğu kaç santimetredir?",
+        "es": "El triángulo P tiene lados de 4 cm y 9 cm. El triángulo Q es semejante a P con cada lado multiplicado por 2. ¿Cuál es la longitud en centímetros del lado de Q que se corresponde con el lado de 9 cm de P?"
+      },
+      "answer": "18",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "corresponding",
+          "text": {
+            "en": "matches",
+            "de": "entspricht",
+            "tr": "karşılık gelen",
+            "es": "corresponde"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

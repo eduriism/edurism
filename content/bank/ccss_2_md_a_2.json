@@ -1,0 +1,267 @@
+{
+  "concept": "ccss_2_md_a_2",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 3,
+    "accepted_by_check": 8
+  },
+  "questions": [
+    {
+      "id": "ccss_2_md_a_2__g1",
+      "concept": "ccss_2_md_a_2",
+      "text": {
+        "en": "A pencil is 15 cm long. A paper clip is 5 cm long. How many paper clips long is the pencil, if the clips are placed end to end without gaps?",
+        "de": "Ein Bleistift ist 15 cm lang. Eine Büroklammer ist 5 cm lang. Wie viele Büroklammern lang ist der Bleistift, wenn die Klammern ohne Lücken Ende an Ende gelegt werden?",
+        "tr": "Bir kalem 15 cm uzunluğundadır. Bir ataş 5 cm uzunluğundadır. Ataşlar aralarında boşluk olmadan uç uca yerleştirilirse, kalem kaç ataş uzunluğundadır?",
+        "es": "Un lápiz mide 15 cm de largo. Un clip mide 5 cm de largo. ¿Cuántos clips de largo mide el lápiz, si los clips se colocan uno tras otro sin espacios?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "paper_clip",
+          "text": {
+            "en": "paper clip",
+            "de": "Büroklammer",
+            "tr": "ataş",
+            "es": "clip"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_md_a_2__g2",
+      "concept": "ccss_2_md_a_2",
+      "text": {
+        "en": "A desk is 120 cm long when measured with a unit of 10 cm. If the same desk is measured with a unit of 20 cm, how many units long is it?",
+        "de": "Ein Schreibtisch ist 120 cm lang, wenn man mit einer Einheit von 10 cm misst. Wenn derselbe Schreibtisch mit einer Einheit von 20 cm gemessen wird, wie viele Einheiten lang ist er dann?",
+        "tr": "Bir masa 10 cm'lik birimle ölçüldüğünde 120 cm uzunluğundadır. Aynı masa 20 cm'lik birimle ölçülürse, kaç birim uzunluğundadır?",
+        "es": "Un escritorio mide 120 cm de largo cuando se mide con una unidad de 10 cm. Si el mismo escritorio se mide con una unidad de 20 cm, ¿cuántas unidades de largo mide?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "desk",
+          "text": {
+            "en": "desk",
+            "de": "Schreibtisch",
+            "tr": "masa",
+            "es": "escritorio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_md_a_2__g3",
+      "concept": "ccss_2_md_a_2",
+      "text": {
+        "en": "A ribbon measures 6 units when measured with a unit that is 5 cm long. How long is the ribbon in centimetres?",
+        "de": "Ein Band misst 6 Einheiten, wenn man mit einer Einheit misst, die 5 cm lang ist. Wie lang ist das Band in Zentimetern?",
+        "tr": "Bir şerit, 5 cm uzunluğundaki bir birimle ölçüldüğünde 6 birim ölçülüyor. Şerit santimetre cinsinden kaç cm uzunluğundadır?",
+        "es": "Una cinta mide 6 unidades cuando se mide con una unidad que mide 5 cm de largo. ¿Cuántos centímetros mide la cinta?"
+      },
+      "answer": "30",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "ribbon",
+          "text": {
+            "en": "ribbon",
+            "de": "Band",
+            "tr": "şerit",
+            "es": "cinta"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_md_a_2__g4",
+      "concept": "ccss_2_md_a_2",
+      "text": {
+        "en": "A pencil is 12 cm long. A paper clip is 3 cm long. How many paper clips long is the pencil, if the clips are placed end to end without gaps?",
+        "de": "Ein Bleistift ist 12 cm lang. Eine Büroklammer ist 3 cm lang. Wie viele Büroklammern lang ist der Bleistift, wenn die Klammern ohne Lücken Ende an Ende gelegt werden?",
+        "tr": "Bir kalem 12 cm uzunluğundadır. Bir ataş 3 cm uzunluğundadır. Ataşlar aralarında boşluk olmadan uç uca yerleştirilirse, kalem kaç ataş uzunluğundadır?",
+        "es": "Un lápiz mide 12 cm de largo. Un clip mide 3 cm de largo. ¿Cuántos clips de largo mide el lápiz, si los clips se colocan uno tras otro sin espacios?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "paper_clip",
+          "text": {
+            "en": "paper clip",
+            "de": "Büroklammer",
+            "tr": "ataş",
+            "es": "clip"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_md_a_2__g5",
+      "concept": "ccss_2_md_a_2",
+      "text": {
+        "en": "A pencil is 20 cm long. A paper clip is 4 cm long. How many paper clips long is the pencil, if the clips are placed end to end without gaps?",
+        "de": "Ein Bleistift ist 20 cm lang. Eine Büroklammer ist 4 cm lang. Wie viele Büroklammern lang ist der Bleistift, wenn die Klammern ohne Lücken Ende an Ende gelegt werden?",
+        "tr": "Bir kalem 20 cm uzunluğundadır. Bir ataş 4 cm uzunluğundadır. Ataşlar aralarında boşluk olmadan uç uca yerleştirilirse, kalem kaç ataş uzunluğundadır?",
+        "es": "Un lápiz mide 20 cm de largo. Un clip mide 4 cm de largo. ¿Cuántos clips de largo mide el lápiz, si los clips se colocan uno tras otro sin espacios?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "paper_clip",
+          "text": {
+            "en": "paper clip",
+            "de": "Büroklammer",
+            "tr": "ataş",
+            "es": "clip"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_md_a_2__g6",
+      "concept": "ccss_2_md_a_2",
+      "text": {
+        "en": "A desk is 160 cm long when measured with a unit of 8 cm. If the same desk is measured with a unit of 4 cm, how many units long is it?",
+        "de": "Ein Schreibtisch ist 160 cm lang, wenn man mit einer Einheit von 8 cm misst. Wenn derselbe Schreibtisch mit einer Einheit von 4 cm gemessen wird, wie viele Einheiten lang ist er dann?",
+        "tr": "Bir masa 8 cm'lik birimle ölçüldüğünde 160 cm uzunluğundadır. Aynı masa 4 cm'lik birimle ölçülürse, kaç birim uzunluğundadır?",
+        "es": "Un escritorio mide 160 cm de largo cuando se mide con una unidad de 8 cm. Si el mismo escritorio se mide con una unidad de 4 cm, ¿cuántas unidades de largo mide?"
+      },
+      "answer": "40",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "desk",
+          "text": {
+            "en": "desk",
+            "de": "Schreibtisch",
+            "tr": "masa",
+            "es": "escritorio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_md_a_2__g7",
+      "concept": "ccss_2_md_a_2",
+      "text": {
+        "en": "A ribbon measures 4 units when measured with a unit that is 7 cm long. How long is the ribbon in centimetres?",
+        "de": "Ein Band misst 4 Einheiten, wenn man mit einer Einheit misst, die 7 cm lang ist. Wie lang ist das Band in Zentimetern?",
+        "tr": "Bir şerit, 7 cm uzunluğundaki bir birimle ölçüldüğünde 4 birim ölçülüyor. Şerit santimetre cinsinden kaç cm uzunluğundadır?",
+        "es": "Una cinta mide 4 unidades cuando se mide con una unidad que mide 7 cm de largo. ¿Cuántos centímetros mide la cinta?"
+      },
+      "answer": "28",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "ribbon",
+          "text": {
+            "en": "ribbon",
+            "de": "Band",
+            "tr": "şerit",
+            "es": "cinta"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_md_a_2__g8",
+      "concept": "ccss_2_md_a_2",
+      "text": {
+        "en": "A ribbon measures 8 units when measured with a unit that is 3 cm long. How long is the ribbon in centimetres?",
+        "de": "Ein Band misst 8 Einheiten, wenn man mit einer Einheit misst, die 3 cm lang ist. Wie lang ist das Band in Zentimetern?",
+        "tr": "Bir şerit, 3 cm uzunluğundaki bir birimle ölçüldüğünde 8 birim ölçülüyor. Şerit santimetre cinsinden kaç cm uzunluğundadır?",
+        "es": "Una cinta mide 8 unidades cuando se mide con una unidad que mide 3 cm de largo. ¿Cuántos centímetros mide la cinta?"
+      },
+      "answer": "24",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "ribbon",
+          "text": {
+            "en": "ribbon",
+            "de": "Band",
+            "tr": "şerit",
+            "es": "cinta"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

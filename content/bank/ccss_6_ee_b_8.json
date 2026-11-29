@@ -1,0 +1,107 @@
+{
+  "concept": "ccss_6_ee_b_8",
+  "assessable": true,
+  "stats": {
+    "candidates": 21,
+    "rejected_by_code": 9,
+    "accepted_by_check": 3
+  },
+  "questions": [
+    {
+      "id": "ccss_6_ee_b_8__g1",
+      "concept": "ccss_6_ee_b_8",
+      "text": {
+        "en": "A plant needs water when the soil is drier than 20 percent. Which number goes in the inequality $x < c$ for the soil moisture $x$ that needs water?",
+        "de": "Eine Pflanze braucht Wasser, wenn die Erde trockener als 20 Prozent ist. Welche Zahl gehört in die Ungleichung $x < c$ für die Bodenfeuchtigkeit $x$, bei der die Pflanze Wasser braucht?",
+        "tr": "Bir bitki, toprak yüzde 20'den daha kuruysa suya ihtiyaç duyar. Suya ihtiyaç duyan toprak nemi $x$ için eşitsizlik $x < c$ içine hangi sayı yazılır?",
+        "es": "Una planta necesita agua cuando la tierra está más seca que 20 por ciento. ¿Qué número va en la desigualdad $x < c$ para la humedad $x$ del suelo que necesita agua?"
+      },
+      "answer": "20",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "moisture",
+          "text": {
+            "en": "moisture",
+            "de": "Bodenfeuchtigkeit",
+            "tr": "nem",
+            "es": "humedad"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ee_b_8__g2",
+      "concept": "ccss_6_ee_b_8",
+      "text": {
+        "en": "A plant needs water when the soil is drier than 12 percent. Which number goes in the inequality $x < c$ for the soil moisture $x$ that needs water?",
+        "de": "Eine Pflanze braucht Wasser, wenn die Erde trockener als 12 Prozent ist. Welche Zahl gehört in die Ungleichung $x < c$ für die Bodenfeuchtigkeit $x$, bei der die Pflanze Wasser braucht?",
+        "tr": "Bir bitki, toprak yüzde 12'den daha kuruysa suya ihtiyaç duyar. Suya ihtiyaç duyan toprak nemi $x$ için eşitsizlik $x < c$ içine hangi sayı yazılır?",
+        "es": "Una planta necesita agua cuando la tierra está más seca que 12 por ciento. ¿Qué número va en la desigualdad $x < c$ para la humedad $x$ del suelo que necesita agua?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "moisture",
+          "text": {
+            "en": "moisture",
+            "de": "Bodenfeuchtigkeit",
+            "tr": "nem",
+            "es": "humedad"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ee_b_8__g3",
+      "concept": "ccss_6_ee_b_8",
+      "text": {
+        "en": "A plant needs water when the soil is drier than 35 percent. Which number goes in the inequality $x < c$ for the soil moisture $x$ that needs water?",
+        "de": "Eine Pflanze braucht Wasser, wenn die Erde trockener als 35 Prozent ist. Welche Zahl gehört in die Ungleichung $x < c$ für die Bodenfeuchtigkeit $x$, bei der die Pflanze Wasser braucht?",
+        "tr": "Bir bitki, toprak yüzde 35'ten daha kuruysa suya ihtiyaç duyar. Suya ihtiyaç duyan toprak nemi $x$ için eşitsizlik $x < c$ içine hangi sayı yazılır?",
+        "es": "Una planta necesita agua cuando la tierra está más seca que 35 por ciento. ¿Qué número va en la desigualdad $x < c$ para la humedad $x$ del suelo que necesita agua?"
+      },
+      "answer": "35",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "moisture",
+          "text": {
+            "en": "moisture",
+            "de": "Bodenfeuchtigkeit",
+            "tr": "nem",
+            "es": "humedad"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

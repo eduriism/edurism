@@ -1,0 +1,267 @@
+{
+  "concept": "ccss_2_g_a_3",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 10
+  },
+  "questions": [
+    {
+      "id": "ccss_2_g_a_3__g1",
+      "concept": "ccss_2_g_a_3",
+      "text": {
+        "en": "A cake is cut into 3 equal pieces. What fraction of the cake is one piece? Give the answer as a fraction.",
+        "de": "Ein Kuchen wird in 3 gleich große Stücke geschnitten. Welcher Bruch des Kuchens ist ein Stück? Gib die Antwort als Bruch an.",
+        "tr": "Bir pasta 3 eşit parçaya kesiliyor. Bir parça pastanın hangi kesridir? Cevabı kesir olarak yazın.",
+        "es": "Un pastel se corta en 3 partes iguales. ¿Qué fracción del pastel es una parte? Da la respuesta como fracción."
+      },
+      "answer": "1/3",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "equal_pieces",
+          "text": {
+            "en": "equal pieces",
+            "de": "gleich große Stücke",
+            "tr": "eşit parçaya",
+            "es": "partes iguales"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_g_a_3__g2",
+      "concept": "ccss_2_g_a_3",
+      "text": {
+        "en": "Find a third of 24 apples.",
+        "de": "Finde ein Drittel von 24 Äpfeln.",
+        "tr": "24 elmanın üçte birini bulun.",
+        "es": "Halla un tercio de 24 manzanas."
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "third",
+          "text": {
+            "en": "third",
+            "de": "Drittel",
+            "tr": "üçte bir",
+            "es": "tercio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_g_a_3__g3",
+      "concept": "ccss_2_g_a_3",
+      "text": {
+        "en": "A cake is cut into 6 equal pieces. What fraction of the cake is one piece? Give the answer as a fraction.",
+        "de": "Ein Kuchen wird in 6 gleich große Stücke geschnitten. Welcher Bruch des Kuchens ist ein Stück? Gib die Antwort als Bruch an.",
+        "tr": "Bir pasta 6 eşit parçaya kesiliyor. Bir parça pastanın hangi kesridir? Cevabı kesir olarak yazın.",
+        "es": "Un pastel se corta en 6 partes iguales. ¿Qué fracción del pastel es una parte? Da la respuesta como fracción."
+      },
+      "answer": "1/6",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "equal_pieces",
+          "text": {
+            "en": "equal pieces",
+            "de": "gleich große Stücke",
+            "tr": "eşit parçaya",
+            "es": "partes iguales"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_g_a_3__g4",
+      "concept": "ccss_2_g_a_3",
+      "text": {
+        "en": "Find a third of 15 apples.",
+        "de": "Finde ein Drittel von 15 Äpfeln.",
+        "tr": "15 elmanın üçte birini bulun.",
+        "es": "Halla un tercio de 15 manzanas."
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "third",
+          "text": {
+            "en": "third",
+            "de": "Drittel",
+            "tr": "üçte bir",
+            "es": "tercio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_g_a_3__g5",
+      "concept": "ccss_2_g_a_3",
+      "text": {
+        "en": "A pizza is cut into 8 equal slices. You eat 3 slices. What fraction of the pizza did you eat?",
+        "de": "Eine Pizza wird in 8 gleich große Stücke geschnitten. Du isst 3 Stücke. Welcher Bruch der Pizza hast du gegessen?",
+        "tr": "Bir pizza 8 eşit dilime kesiliyor. 3 dilim yiyorsunuz. Pizzanın hangi kesrini yediniz?",
+        "es": "Una pizza se corta en 8 porciones iguales. Te comes 3 porciones. ¿Qué fracción de la pizza te comiste?"
+      },
+      "answer": "0.375",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "slices",
+          "text": {
+            "en": "slices",
+            "de": "Stücke",
+            "tr": "dilim",
+            "es": "porciones"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_g_a_3__g6",
+      "concept": "ccss_2_g_a_3",
+      "text": {
+        "en": "A pizza is cut into 3 equal slices. You eat 2 slices. What fraction of the pizza did you eat? Give the answer as a fraction.",
+        "de": "Eine Pizza wird in 3 gleich große Stücke geschnitten. Du isst 2 Stücke. Welcher Bruch der Pizza hast du gegessen? Gib die Antwort als Bruch an.",
+        "tr": "Bir pizza 3 eşit dilime kesiliyor. 2 dilim yiyorsunuz. Pizzanın hangi kesrini yediniz? Cevabı kesir olarak yazın.",
+        "es": "Una pizza se corta en 3 porciones iguales. Te comes 2 porciones. ¿Qué fracción de la pizza te comiste? Da la respuesta como fracción."
+      },
+      "answer": "2/3",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "slices",
+          "text": {
+            "en": "slices",
+            "de": "Stücke",
+            "tr": "dilim",
+            "es": "porciones"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_g_a_3__g7",
+      "concept": "ccss_2_g_a_3",
+      "text": {
+        "en": "A rope is 12 metres long. You cut it into 3 equal parts. How many metres long is one part?",
+        "de": "Ein Seil ist 12 Meter lang. Du schneidest es in 3 gleich lange Teile. Wie viele Meter lang ist ein Teil?",
+        "tr": "Bir ip 12 metre uzunluğunda. Onu 3 eşit parçaya kesiyorsunuz. Bir parça kaç metre uzunluğundadır?",
+        "es": "Una cuerda mide 12 metros de largo. La cortas en 3 partes iguales. ¿Cuántos metros mide una parte?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "equal_parts",
+          "text": {
+            "en": "equal parts",
+            "de": "gleich lange Teile",
+            "tr": "eşit parçaya",
+            "es": "partes iguales"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_g_a_3__g8",
+      "concept": "ccss_2_g_a_3",
+      "text": {
+        "en": "A rope is 20 metres long. You cut it into 4 equal parts. How many metres long is one part?",
+        "de": "Ein Seil ist 20 Meter lang. Du schneidest es in 4 gleich lange Teile. Wie viele Meter lang ist ein Teil?",
+        "tr": "Bir ip 20 metre uzunluğunda. Onu 4 eşit parçaya kesiyorsunuz. Bir parça kaç metre uzunluğundadır?",
+        "es": "Una cuerda mide 20 metros de largo. La cortas en 4 partes iguales. ¿Cuántos metros mide una parte?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "equal_parts",
+          "text": {
+            "en": "equal parts",
+            "de": "gleich lange Teile",
+            "tr": "eşit parçaya",
+            "es": "partes iguales"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

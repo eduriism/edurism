@@ -1,0 +1,294 @@
+{
+  "concept": "ccss_8_ee_a_2",
+  "assessable": true,
+  "stats": {
+    "candidates": 13,
+    "rejected_by_code": 2,
+    "accepted_by_check": 13
+  },
+  "questions": [
+    {
+      "id": "ccss_8_ee_a_2__g1",
+      "concept": "ccss_8_ee_a_2",
+      "text": {
+        "en": "Find the positive number $x$ such that $x^{3} = 8$.",
+        "de": "Finde die positive Zahl $x$, sodass $x^{3} = 8$.",
+        "tr": "$x^{3} = 8$ olacak şekilde pozitif $x$ sayısını bulun.",
+        "es": "Encuentra el número positivo $x$ tal que $x^{3} = 8$."
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "positive",
+          "text": {
+            "en": "positive",
+            "de": "positive",
+            "tr": "pozitif",
+            "es": "positivo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_a_2__g2",
+      "concept": "ccss_8_ee_a_2",
+      "text": {
+        "en": "A cube-shaped box has a volume of 125 cubic centimetres. What is the length of one edge in centimetres? Solve $x^{3} = 125$.",
+        "de": "Ein würfelförmiger Karton hat ein Volumen von 125 Kubikzentimetern. Wie lang ist eine Kante in Zentimetern? Löse $x^{3} = 125$.",
+        "tr": "Küp şeklindeki bir kutunun hacmi 125 santimetreküptür. Bir kenarının uzunluğu kaç santimetredir? $x^{3} = 125$ denklemini çözün.",
+        "es": "Una caja con forma de cubo tiene un volumen de 125 centímetros cúbicos. ¿Cuál es la longitud de una arista en centímetros? Resuelve $x^{3} = 125$."
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "volume",
+          "text": {
+            "en": "volume",
+            "de": "Volumen",
+            "tr": "hacmi",
+            "es": "volumen"
+          }
+        },
+        {
+          "id": "edge",
+          "text": {
+            "en": "edge",
+            "de": "Kante",
+            "tr": "kenarının",
+            "es": "arista"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_a_2__g3",
+      "concept": "ccss_8_ee_a_2",
+      "text": {
+        "en": "Find the positive number $x$ such that $x^{2} = 100$.",
+        "de": "Finde die positive Zahl $x$, sodass $x^{2} = 100$.",
+        "tr": "$x^{2} = 100$ olacak şekilde pozitif $x$ sayısını bulun.",
+        "es": "Encuentra el número positivo $x$ tal que $x^{2} = 100$."
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "positive",
+          "text": {
+            "en": "positive",
+            "de": "positive",
+            "tr": "pozitif",
+            "es": "positivo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_a_2__g4",
+      "concept": "ccss_8_ee_a_2",
+      "text": {
+        "en": "Find the positive number $x$ such that $x^{3} = 27$.",
+        "de": "Finde die positive Zahl $x$, sodass $x^{3} = 27$.",
+        "tr": "$x^{3} = 27$ olacak şekilde pozitif $x$ sayısını bulun.",
+        "es": "Encuentra el número positivo $x$ tal que $x^{3} = 27$."
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "positive",
+          "text": {
+            "en": "positive",
+            "de": "positive",
+            "tr": "pozitif",
+            "es": "positivo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_a_2__g5",
+      "concept": "ccss_8_ee_a_2",
+      "text": {
+        "en": "A square garden has an area of 64 square metres. What is the side length in metres? Solve $x^{2} = 64$ for positive $x$.",
+        "de": "Ein quadratischer Garten hat einen Flächeninhalt von 64 Quadratmetern. Wie lang ist die Seitenlänge in Metern? Löse $x^{2} = 64$ für positives $x$.",
+        "tr": "Kare şeklindeki bir bahçenin alanı 64 metrekaredir. Bir kenarının uzunluğu metre cinsinden kaçtır? $x^{2} = 64$ denklemini pozitif $x$ için çözün.",
+        "es": "Un jardín cuadrado tiene un área de 64 metros cuadrados. ¿Cuál es la longitud del lado en metros? Resuelve $x^{2} = 64$ para $x$ positivo."
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "area",
+          "text": {
+            "en": "area",
+            "de": "Flächeninhalt",
+            "tr": "alanı",
+            "es": "área"
+          }
+        },
+        {
+          "id": "side_length",
+          "text": {
+            "en": "side length",
+            "de": "Seitenlänge",
+            "tr": "kenar uzunluğu",
+            "es": "longitud del lado"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_a_2__g6",
+      "concept": "ccss_8_ee_a_2",
+      "text": {
+        "en": "Solve $x^{2} = \\frac{49}{81}$ for positive $x$. Give the answer as a fraction.",
+        "de": "Löse $x^{2} = \\frac{49}{81}$ für positives $x$. Gib die Antwort als Bruch an.",
+        "tr": "$x^{2} = \\frac{49}{81}$ denklemini pozitif $x$ için çözün. Cevabı kesir olarak verin.",
+        "es": "Resuelve $x^{2} = \\frac{49}{81}$ para $x$ positivo. Da la respuesta como fracción."
+      },
+      "answer": "7/9",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "fraction",
+          "text": {
+            "en": "fraction",
+            "de": "Bruch",
+            "tr": "kesir",
+            "es": "fracción"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_a_2__g7",
+      "concept": "ccss_8_ee_a_2",
+      "text": {
+        "en": "A square garden has an area of 49 square metres. What is the side length in metres? Solve $x^{2} = 49$ for positive $x$.",
+        "de": "Ein quadratischer Garten hat einen Flächeninhalt von 49 Quadratmetern. Wie lang ist die Seitenlänge in Metern? Löse $x^{2} = 49$ für positives $x$.",
+        "tr": "Kare şeklindeki bir bahçenin alanı 49 metrekaredir. Bir kenarının uzunluğu metre cinsinden kaçtır? $x^{2} = 49$ denklemini pozitif $x$ için çözün.",
+        "es": "Un jardín cuadrado tiene un área de 49 metros cuadrados. ¿Cuál es la longitud del lado en metros? Resuelve $x^{2} = 49$ para $x$ positivo."
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "area",
+          "text": {
+            "en": "area",
+            "de": "Flächeninhalt",
+            "tr": "alanı",
+            "es": "área"
+          }
+        },
+        {
+          "id": "side_length",
+          "text": {
+            "en": "side length",
+            "de": "Seitenlänge",
+            "tr": "kenar uzunluğu",
+            "es": "longitud del lado"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_a_2__g8",
+      "concept": "ccss_8_ee_a_2",
+      "text": {
+        "en": "Find the positive number $x$ such that $x^{2} = 36$.",
+        "de": "Finde die positive Zahl $x$, sodass $x^{2} = 36$.",
+        "tr": "$x^{2} = 36$ olacak şekilde pozitif $x$ sayısını bulun.",
+        "es": "Encuentra el número positivo $x$ tal que $x^{2} = 36$."
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "positive",
+          "text": {
+            "en": "positive",
+            "de": "positive",
+            "tr": "pozitif",
+            "es": "positivo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

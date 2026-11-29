@@ -1,0 +1,267 @@
+{
+  "concept": "ccss_6_sp_a_3",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 3,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_6_sp_a_3__g1",
+      "concept": "ccss_6_sp_a_3",
+      "text": {
+        "en": "The daily temperatures in a town were 3, -2, 6 and 1 degrees Celsius. Find the difference between the highest and the lowest temperature in degrees Celsius.",
+        "de": "Die Tagestemperaturen in einer Stadt betrugen 3, -2, 6 und 1 Grad Celsius. Bestimme die Differenz zwischen der höchsten und der niedrigsten Temperatur in Grad Celsius.",
+        "tr": "Bir kasabadaki günlük sıcaklıklar santigrat derece cinsinden 3, -2, 6 ve 1 idi. En yüksek ve en düşük sıcaklık arasındaki fark santigrat derece cinsinden kaçtır?",
+        "es": "Las temperaturas diarias en un pueblo fueron de 3, -2, 6 y 1 grados Celsius. Halla la diferencia entre la temperatura más alta y la más baja en grados Celsius."
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "difference",
+          "text": {
+            "en": "difference",
+            "de": "Differenz",
+            "tr": "fark",
+            "es": "diferencia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_sp_a_3__g2",
+      "concept": "ccss_6_sp_a_3",
+      "text": {
+        "en": "A bag holds 6 marbles. The total mass of all the marbles is 45 grams. What is the mean mass of one marble in grams?",
+        "de": "In einer Tüte liegen 6 Murmeln. Die Gesamtmasse aller Murmeln beträgt 45 Gramm. Wie groß ist die mittlere Masse einer Murmel in Gramm?",
+        "tr": "Bir torbada 6 bilye vardır. Tüm bilyelerin toplam kütlesi 45 gramdır. Bir bilyenin ortalama kütlesi gram cinsinden kaçtır?",
+        "es": "Una bolsa contiene 6 canicas. La masa total de todas las canicas es de 45 gramos. ¿Cuál es la masa media de una canica en gramos?"
+      },
+      "answer": "7.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "mean",
+          "text": {
+            "en": "mean",
+            "de": "mittlere",
+            "tr": "ortalama",
+            "es": "media"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_sp_a_3__g3",
+      "concept": "ccss_6_sp_a_3",
+      "text": {
+        "en": "The daily temperatures in a town were 14, 9, 17 and 11 degrees Celsius. Find the difference between the highest and the lowest temperature in degrees Celsius.",
+        "de": "Die Tagestemperaturen in einer Stadt betrugen 14, 9, 17 und 11 Grad Celsius. Bestimme die Differenz zwischen der höchsten und der niedrigsten Temperatur in Grad Celsius.",
+        "tr": "Bir kasabadaki günlük sıcaklıklar santigrat derece cinsinden 14, 9, 17 ve 11 idi. En yüksek ve en düşük sıcaklık arasındaki fark santigrat derece cinsinden kaçtır?",
+        "es": "Las temperaturas diarias en un pueblo fueron de 14, 9, 17 y 11 grados Celsius. Halla la diferencia entre la temperatura más alta y la más baja en grados Celsius."
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "difference",
+          "text": {
+            "en": "difference",
+            "de": "Differenz",
+            "tr": "fark",
+            "es": "diferencia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_sp_a_3__g4",
+      "concept": "ccss_6_sp_a_3",
+      "text": {
+        "en": "The heights of five plants in centimetres are 4, 7, 9, 12 and 5. What is the range of the heights in centimetres?",
+        "de": "Die Höhen von fünf Pflanzen in Zentimetern sind 4, 7, 9, 12 und 5. Wie groß ist die Spannweite der Höhen in Zentimetern?",
+        "tr": "Beş bitkinin santimetre cinsinden boyları 4, 7, 9, 12 ve 5'tir. Boyların açıklığı (genişliği) santimetre cinsinden kaçtır?",
+        "es": "Las alturas de cinco plantas en centímetros son 4, 7, 9, 12 y 5. ¿Cuál es el rango de las alturas en centímetros?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "range",
+          "text": {
+            "en": "range",
+            "de": "Spannweite",
+            "tr": "açıklık",
+            "es": "rango"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_sp_a_3__g5",
+      "concept": "ccss_6_sp_a_3",
+      "text": {
+        "en": "A shop records the number of apples sold each day for 4 days, with a total of 20 apples. What is the mean number of apples sold per day?",
+        "de": "Ein Laden erfasst die Anzahl der verkauften Äpfel jeden Tag für 4 Tage, insgesamt 20 Äpfel. Wie groß ist die mittlere Anzahl der verkauften Äpfel pro Tag?",
+        "tr": "Bir dükkân 4 gün boyunca her gün satılan elma sayısını kaydeder. Toplam 20 elma satılmıştır. Günde satılan elma sayısının ortalaması kaçtır?",
+        "es": "Una tienda registra la cantidad de manzanas vendidas cada día durante 4 días, con un total de 20 manzanas. ¿Cuál es la media de manzanas vendidas por día?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "mean",
+          "text": {
+            "en": "mean",
+            "de": "mittlere",
+            "tr": "ortalama",
+            "es": "media"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_sp_a_3__g6",
+      "concept": "ccss_6_sp_a_3",
+      "text": {
+        "en": "A shop records the number of apples sold each day for 5 days, with a total of 35 apples. What is the mean number of apples sold per day?",
+        "de": "Ein Laden erfasst die Anzahl der verkauften Äpfel jeden Tag für 5 Tage, insgesamt 35 Äpfel. Wie groß ist die mittlere Anzahl der verkauften Äpfel pro Tag?",
+        "tr": "Bir dükkân 5 gün boyunca her gün satılan elma sayısını kaydeder. Toplam 35 elma satılmıştır. Günde satılan elma sayısının ortalaması kaçtır?",
+        "es": "Una tienda registra la cantidad de manzanas vendidas cada día durante 5 días, con un total de 35 manzanas. ¿Cuál es la media de manzanas vendidas por día?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "mean",
+          "text": {
+            "en": "mean",
+            "de": "mittlere",
+            "tr": "ortalama",
+            "es": "media"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_sp_a_3__g7",
+      "concept": "ccss_6_sp_a_3",
+      "text": {
+        "en": "The heights of five plants in centimetres are 10, 3, 8, 6 and 15. What is the range of the heights in centimetres?",
+        "de": "Die Höhen von fünf Pflanzen in Zentimetern sind 10, 3, 8, 6 und 15. Wie groß ist die Spannweite der Höhen in Zentimetern?",
+        "tr": "Beş bitkinin santimetre cinsinden boyları 10, 3, 8, 6 ve 15'tir. Boyların açıklığı (genişliği) santimetre cinsinden kaçtır?",
+        "es": "Las alturas de cinco plantas en centímetros son 10, 3, 8, 6 y 15. ¿Cuál es el rango de las alturas en centímetros?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "range",
+          "text": {
+            "en": "range",
+            "de": "Spannweite",
+            "tr": "açıklık",
+            "es": "rango"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_sp_a_3__g8",
+      "concept": "ccss_6_sp_a_3",
+      "text": {
+        "en": "A bag holds 4 marbles. The total mass of all the marbles is 28 grams. What is the mean mass of one marble in grams?",
+        "de": "In einer Tüte liegen 4 Murmeln. Die Gesamtmasse aller Murmeln beträgt 28 Gramm. Wie groß ist die mittlere Masse einer Murmel in Gramm?",
+        "tr": "Bir torbada 4 bilye vardır. Tüm bilyelerin toplam kütlesi 28 gramdır. Bir bilyenin ortalama kütlesi gram cinsinden kaçtır?",
+        "es": "Una bolsa contiene 4 canicas. La masa total de todas las canicas es de 28 gramos. ¿Cuál es la masa media de una canica en gramos?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "mean",
+          "text": {
+            "en": "mean",
+            "de": "mittlere",
+            "tr": "ortalama",
+            "es": "media"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

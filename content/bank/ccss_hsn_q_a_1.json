@@ -1,0 +1,294 @@
+{
+  "concept": "ccss_hsn_q_a_1",
+  "assessable": true,
+  "stats": {
+    "candidates": 14,
+    "rejected_by_code": 0,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_hsn_q_a_1__g1",
+      "concept": "ccss_hsn_q_a_1",
+      "text": {
+        "en": "A car travels 18 km in 0.5 hours. What is its average speed in metres per second? Use 1 km = 1000 m and 1 hour = 3600 s.",
+        "de": "Ein Auto fährt 18 km in 0,5 Stunden. Wie groß ist seine Durchschnittsgeschwindigkeit in Metern pro Sekunde? Verwende 1 km = 1000 m und 1 Stunde = 3600 s.",
+        "tr": "Bir araba 0,5 saatte 18 km yol alıyor. Ortalama hızı saniyede kaç metredir? 1 km = 1000 m ve 1 saat = 3600 s kullanın.",
+        "es": "Un coche recorre 18 km en 0,5 horas. ¿Cuál es su velocidad media en metros por segundo? Usa 1 km = 1000 m y 1 hora = 3600 s."
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "average_speed",
+          "text": {
+            "en": "average speed",
+            "de": "Durchschnittsgeschwindigkeit",
+            "tr": "Ortalama hız",
+            "es": "velocidad media"
+          }
+        },
+        {
+          "id": "metres_per_second",
+          "text": {
+            "en": "metres per second",
+            "de": "Metern pro Sekunde",
+            "tr": "saniyede metre",
+            "es": "metros por segundo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_q_a_1__g2",
+      "concept": "ccss_hsn_q_a_1",
+      "text": {
+        "en": "A factory makes 2 times 10 to the power 3 small parts per day. How many parts does it make in 5 days? Write the answer as a whole number.",
+        "tr": "Bir fabrika günde 2 × 10^3 küçük parça üretiyor. 5 günde kaç parça üretir? Cevabı tam sayı olarak yazın.",
+        "es": "Una fábrica fabrica 2 × 10^3 piezas pequeñas por día. ¿Cuántas piezas fabrica en 5 días? Escribe la respuesta como un número entero."
+      },
+      "answer": "10000",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "parts",
+          "text": {
+            "en": "parts",
+            "tr": "parça",
+            "es": "piezas"
+          }
+        },
+        {
+          "id": "per_day",
+          "text": {
+            "en": "per day",
+            "tr": "günde",
+            "es": "por día"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_q_a_1__g3",
+      "concept": "ccss_hsn_q_a_1",
+      "text": {
+        "en": "A bike uses 3 litres of fuel for every 50 km. How many litres does it use for 20 km?",
+        "de": "Ein Motorrad verbraucht 3 Liter Kraftstoff auf 50 km. Wie viele Liter verbraucht es auf 20 km?",
+        "tr": "Bir bisiklet her 50 km için 3 litre yakıt kullanıyor. 20 km için kaç litre yakıt kullanır?",
+        "es": "Una bicicleta usa 3 litros de combustible por cada 50 km. ¿Cuántos litros usa para 20 km?"
+      },
+      "answer": "1.2",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "fuel",
+          "text": {
+            "en": "fuel",
+            "de": "Kraftstoff",
+            "tr": "yakıt",
+            "es": "combustible"
+          }
+        },
+        {
+          "id": "litres",
+          "text": {
+            "en": "litres",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_q_a_1__g4",
+      "concept": "ccss_hsn_q_a_1",
+      "text": {
+        "en": "A tank fills at 9 litres per minute. How many litres fill it in 20 seconds?",
+        "de": "Ein Tank wird mit 9 Litern pro Minute gefüllt. Wie viele Liter füllen ihn in 20 Sekunden?",
+        "tr": "Bir depo dakikada 9 litre doluyor. 20 saniyede kaç litre ile dolar?",
+        "es": "Un tanque se llena a razón de 9 litros por minuto. ¿Cuántos litros lo llenan en 20 segundos?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "litres",
+          "text": {
+            "en": "litres",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litros"
+          }
+        },
+        {
+          "id": "minute",
+          "text": {
+            "en": "minute",
+            "de": "Minute",
+            "tr": "dakika",
+            "es": "minuto"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_q_a_1__g6",
+      "concept": "ccss_hsn_q_a_1",
+      "text": {
+        "en": "A rectangle has length 8 cm and width 3 cm. Its area is 24 cm squared. What is the width in cm if the length is 6 cm and the area is still 24 cm squared?",
+        "de": "Ein Rechteck hat die Länge 8 cm und die Breite 3 cm. Sein Flächeninhalt beträgt 24 cm². Wie groß ist die Breite in cm, wenn die Länge 6 cm beträgt und der Flächeninhalt immer noch 24 cm² ist?",
+        "tr": "Bir dikdörtgenin uzunluğu 8 cm ve genişliği 3 cm'dir. Alanı 24 cm²'dir. Uzunluk 6 cm ve alan hâlâ 24 cm² ise genişlik kaç cm olur?",
+        "es": "Un rectángulo tiene una longitud de 8 cm y un ancho de 3 cm. Su área es de 24 cm². ¿Cuál es el ancho en cm si la longitud es de 6 cm y el área sigue siendo 24 cm²?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "width",
+          "text": {
+            "en": "width",
+            "de": "Breite",
+            "tr": "genişlik",
+            "es": "ancho"
+          }
+        },
+        {
+          "id": "area",
+          "text": {
+            "en": "area",
+            "de": "Flächeninhalt",
+            "tr": "alan",
+            "es": "área"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_q_a_1__g7",
+      "concept": "ccss_hsn_q_a_1",
+      "text": {
+        "en": "A car travels 72 km in 2 hours. What is its average speed in metres per second? Use 1 km = 1000 m and 1 hour = 3600 s.",
+        "de": "Ein Auto fährt 72 km in 2 Stunden. Wie groß ist seine Durchschnittsgeschwindigkeit in Metern pro Sekunde? Verwende 1 km = 1000 m und 1 Stunde = 3600 s.",
+        "tr": "Bir araba 2 saatte 72 km yol alıyor. Ortalama hızı saniyede kaç metredir? 1 km = 1000 m ve 1 saat = 3600 s kullanın.",
+        "es": "Un coche recorre 72 km en 2 horas. ¿Cuál es su velocidad media en metros por segundo? Usa 1 km = 1000 m y 1 hora = 3600 s."
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "average_speed",
+          "text": {
+            "en": "average speed",
+            "de": "Durchschnittsgeschwindigkeit",
+            "tr": "Ortalama hız",
+            "es": "velocidad media"
+          }
+        },
+        {
+          "id": "metres_per_second",
+          "text": {
+            "en": "metres per second",
+            "de": "Metern pro Sekunde",
+            "tr": "saniyede metre",
+            "es": "metros por segundo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_q_a_1__g8",
+      "concept": "ccss_hsn_q_a_1",
+      "text": {
+        "en": "A tank fills at 4 litres per minute. How many litres fill it in 15 seconds?",
+        "de": "Ein Tank wird mit 4 Litern pro Minute gefüllt. Wie viele Liter füllen ihn in 15 Sekunden?",
+        "tr": "Bir depo dakikada 4 litre doluyor. 15 saniyede kaç litre ile dolar?",
+        "es": "Un tanque se llena a razón de 4 litros por minuto. ¿Cuántos litros lo llenan en 15 segundos?"
+      },
+      "answer": "1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "litres",
+          "text": {
+            "en": "litres",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litros"
+          }
+        },
+        {
+          "id": "minute",
+          "text": {
+            "en": "minute",
+            "de": "Minute",
+            "tr": "dakika",
+            "es": "minuto"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "concept": "ccss_1_oa_d_7",
+  "assessable": true,
+  "stats": {
+    "candidates": 18,
+    "rejected_by_code": 12,
+    "accepted_by_check": 10
+  },
+  "questions": [
+    {
+      "id": "ccss_1_oa_d_7__g1",
+      "concept": "ccss_1_oa_d_7",
+      "text": {
+        "en": "Write the missing number that makes this true: 7 = 8 - ?",
+        "de": "Schreibe die fehlende Zahl, die das wahr macht: 7 = 8 - ?",
+        "tr": "Doğru olmasını sağlayan eksik sayıyı yazın: 7 = 8 - ?",
+        "es": "Escribe el número que falta para que esto sea verdad: 7 = 8 - ?"
+      },
+      "answer": "1",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_d_7__g2",
+      "concept": "ccss_1_oa_d_7",
+      "text": {
+        "en": "Write the missing number that makes this true: 9 = 10 - ?",
+        "de": "Schreibe die fehlende Zahl, die das wahr macht: 9 = 10 - ?",
+        "tr": "Doğru olmasını sağlayan eksik sayıyı yazın: 9 = 10 - ?",
+        "es": "Escribe el número que falta para que esto sea verdad: 9 = 10 - ?"
+      },
+      "answer": "1",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_d_7__g4",
+      "concept": "ccss_1_oa_d_7",
+      "text": {
+        "en": "Find the number that makes this equation true: 8 + ? = 9 + 1.",
+        "de": "Finde die Zahl, die diese Gleichung wahr macht: 8 + ? = 9 + 1.",
+        "tr": "Bu eşitliği doğru yapan sayıyı bulun: 8 + ? = 9 + 1.",
+        "es": "Encuentra el número que hace verdadera esta ecuación: 8 + ? = 9 + 1."
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_d_7__g5",
+      "concept": "ccss_1_oa_d_7",
+      "text": {
+        "en": "Find the number that makes this equation true: 3 + ? = 7 + 2.",
+        "de": "Finde die Zahl, die diese Gleichung wahr macht: 3 + ? = 7 + 2.",
+        "tr": "Bu eşitliği doğru yapan sayıyı bulun: 3 + ? = 7 + 2.",
+        "es": "Encuentra el número que hace verdadera esta ecuación: 3 + ? = 7 + 2."
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_d_7__g6",
+      "concept": "ccss_1_oa_d_7",
+      "text": {
+        "en": "Find the number that makes this equation true: 5 + ? = 4 + 6.",
+        "de": "Finde die Zahl, die diese Gleichung wahr macht: 5 + ? = 4 + 6.",
+        "tr": "Bu eşitliği doğru yapan sayıyı bulun: 5 + ? = 4 + 6.",
+        "es": "Encuentra el número que hace verdadera esta ecuación: 5 + ? = 4 + 6."
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_d_7__g7",
+      "concept": "ccss_1_oa_d_7",
+      "text": {
+        "en": "Count how many of these are true: 4 = 4, 6 + 5 = 9 - 3, 5 + 6 = 6 + 5. Write the number.",
+        "de": "Zähle, wie viele davon wahr sind: 4 = 4, 6 + 5 = 9 - 3, 5 + 6 = 6 + 5. Schreibe die Zahl.",
+        "tr": "Bunlardan kaç tanesinin doğru olduğunu sayın: 4 = 4, 6 + 5 = 9 - 3, 5 + 6 = 6 + 5. Sayıyı yazın.",
+        "es": "Cuenta cuántas de estas son verdaderas: 4 = 4, 6 + 5 = 9 - 3, 5 + 6 = 6 + 5. Escribe el número."
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

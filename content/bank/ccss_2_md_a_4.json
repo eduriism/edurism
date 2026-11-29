@@ -1,0 +1,255 @@
+{
+  "concept": "ccss_2_md_a_4",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_2_md_a_4__g1",
+      "concept": "ccss_2_md_a_4",
+      "text": {
+        "en": "A plank is 2/3 m long. Another plank is 5/4 m long. How many metres longer is the longer plank than the shorter plank? Give the answer as a fraction.",
+        "tr": "Bir tahta 2/3 m uzunluğunda. Başka bir tahta 5/4 m uzunluğunda. Uzun tahta kısa tahtadan kaç metre daha uzun? Cevabı kesir olarak verin."
+      },
+      "answer": "7/12",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "plank",
+          "text": {
+            "en": "plank",
+            "tr": "tahta"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_md_a_4__g2",
+      "concept": "ccss_2_md_a_4",
+      "text": {
+        "en": "A pencil is 9 cm long. A pen is 14 cm long. How many centimetres longer is the pen than the pencil?",
+        "de": "Ein Bleistift ist 9 cm lang. Ein Kugelschreiber ist 14 cm lang. Wie viele Zentimeter länger ist der Kugelschreiber als der Bleistift?",
+        "tr": "Bir kurşun kalem 9 cm uzunluğunda. Bir kalem 14 cm uzunluğunda. Kalem kurşun kalemden kaç santimetre daha uzun?",
+        "es": "Un lápiz mide 9 cm de largo. Un bolígrafo mide 14 cm de largo. ¿Cuántos centímetros más largo es el bolígrafo que el lápiz?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "centimetres",
+          "text": {
+            "en": "centimetres",
+            "de": "Zentimeter",
+            "tr": "santimetre",
+            "es": "centímetros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_md_a_4__g3",
+      "concept": "ccss_2_md_a_4",
+      "text": {
+        "en": "A jump rope is 1.4 m long. Another jump rope is 2.1 m long. How many metres longer is the longer rope? Give the answer as a decimal.",
+        "de": "Ein Springseil ist 1,4 m lang. Ein anderes Springseil ist 2,1 m lang. Wie viele Meter länger ist das längere Seil? Gib die Antwort als Dezimalzahl an.",
+        "tr": "Bir atlama ipi 1,4 m uzunluğunda. Başka bir atlama ipi 2,1 m uzunluğunda. Uzun ip kısa ipten kaç metre daha uzun? Cevabı ondalık sayı olarak verin.",
+        "es": "Una cuerda para saltar mide 1,4 m de largo. Otra cuerda para saltar mide 2,1 m de largo. ¿Cuántos metros más larga es la cuerda más larga? Da la respuesta como un decimal."
+      },
+      "answer": "0.7",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "rope",
+          "text": {
+            "en": "rope",
+            "de": "Seil",
+            "tr": "ip",
+            "es": "cuerda"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_md_a_4__g4",
+      "concept": "ccss_2_md_a_4",
+      "text": {
+        "en": "A ribbon is 3 m long. A second ribbon is 7 m long. How many metres longer is the second ribbon than the first?",
+        "de": "Ein Band ist 3 m lang. Ein zweiter Band ist 7 m lang. Wie viele Meter länger ist der zweite Band als der erste?",
+        "tr": "Bir kurdele 3 m uzunluğunda. İkinci bir kurdele 7 m uzunluğunda. İkinci kurdele birincisinden kaç metre daha uzun?",
+        "es": "Una cinta mide 3 m de largo. Una segunda cinta mide 7 m de largo. ¿Cuántos metros más larga es la segunda cinta que la primera?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "metres",
+          "text": {
+            "en": "metres",
+            "de": "Meter",
+            "tr": "metre",
+            "es": "metros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_md_a_4__g5",
+      "concept": "ccss_2_md_a_4",
+      "text": {
+        "en": "A pencil is 12 cm long. A pen is 15 cm long. How many centimetres longer is the pen than the pencil?",
+        "de": "Ein Bleistift ist 12 cm lang. Ein Kugelschreiber ist 15 cm lang. Wie viele Zentimeter länger ist der Kugelschreiber als der Bleistift?",
+        "tr": "Bir kurşun kalem 12 cm uzunluğunda. Bir kalem 15 cm uzunluğunda. Kalem kurşun kalemden kaç santimetre daha uzun?",
+        "es": "Un lápiz mide 12 cm de largo. Un bolígrafo mide 15 cm de largo. ¿Cuántos centímetros más largo es el bolígrafo que el lápiz?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "centimetres",
+          "text": {
+            "en": "centimetres",
+            "de": "Zentimeter",
+            "tr": "santimetre",
+            "es": "centímetros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_md_a_4__g6",
+      "concept": "ccss_2_md_a_4",
+      "text": {
+        "en": "A plank is 1/2 m long. Another plank is 7/8 m long. How many metres longer is the longer plank than the shorter plank?",
+        "tr": "Bir tahta 1/2 m uzunluğunda. Başka bir tahta 7/8 m uzunluğunda. Uzun tahta kısa tahtadan kaç metre daha uzun?"
+      },
+      "answer": "0.375",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "plank",
+          "text": {
+            "en": "plank",
+            "tr": "tahta"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_md_a_4__g7",
+      "concept": "ccss_2_md_a_4",
+      "text": {
+        "en": "A ribbon is 5 m long. A second ribbon is 12 m long. How many metres longer is the second ribbon than the first?",
+        "de": "Ein Band ist 5 m lang. Ein zweites Band ist 12 m lang. Wie viele Meter länger ist das zweite Band als das erste?",
+        "tr": "Bir kurdele 5 m uzunluğunda. İkinci bir kurdele 12 m uzunluğunda. İkinci kurdele birincisinden kaç metre daha uzun?",
+        "es": "Una cinta mide 5 m de largo. Una segunda cinta mide 12 m de largo. ¿Cuántos metros más largo es la segunda cinta que la primera?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "metres",
+          "text": {
+            "en": "metres",
+            "de": "Meter",
+            "tr": "metre",
+            "es": "metros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_md_a_4__g8",
+      "concept": "ccss_2_md_a_4",
+      "text": {
+        "en": "A snake is 45 cm long. A worm is 29 cm long. By how many centimetres is the snake longer than the worm?",
+        "de": "Eine Schlange ist 45 cm lang. Ein Wurm ist 29 cm lang. Um wie viele Zentimeter ist die Schlange länger als der Wurm?",
+        "tr": "Bir yılan 45 cm uzunluğunda. Bir solucan 29 cm uzunluğunda. Yılan solucandan kaç santimetre daha uzun?",
+        "es": "Una serpiente mide 45 cm de largo. Un gusano mide 29 cm de largo. ¿Cuántos centímetros más larga es la serpiente que el gusano?"
+      },
+      "answer": "16",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "worm",
+          "text": {
+            "en": "worm",
+            "de": "Wurm",
+            "tr": "solucan",
+            "es": "gusano"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

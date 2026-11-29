@@ -1,0 +1,325 @@
+{
+  "concept": "ccss_8_ee_c_7_b",
+  "assessable": true,
+  "stats": {
+    "candidates": 10,
+    "rejected_by_code": 1,
+    "accepted_by_check": 6
+  },
+  "questions": [
+    {
+      "id": "ccss_8_ee_c_7_b_1",
+      "concept": "ccss_8_ee_c_7_b",
+      "answer": "-4/3",
+      "answer_type": "fraction",
+      "text": {
+        "de": "Löse $3(x-4)=12x$",
+        "en": "Solve $3(x-4)=12x$",
+        "tr": "$3(x-4)=12x$ denklemini çöz.",
+        "es": "Resuelve $3(x-4)=12x$"
+      },
+      "key_terms": [],
+      "translation_status": {
+        "de": "machine",
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "im_6_8",
+      "source_ref": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 8, Unit 4, Lesson 4, Practice Problem 2",
+        "url": "https://im.kendallhunt.com/MS/students/3/4/4/practice.html"
+      },
+      "origin": "imported",
+      "review": "human"
+    },
+    {
+      "id": "ccss_8_ee_c_7_b_2",
+      "concept": "ccss_8_ee_c_7_b",
+      "answer": "-5",
+      "answer_type": "integer",
+      "text": {
+        "de": "Löse die Gleichung. $2c-3=2(6-c)+7c$",
+        "en": "Solve the equation. $2c-3=2(6-c)+7c$",
+        "tr": "Denklemi çöz. $2c-3=2(6-c)+7c$",
+        "es": "Resuelve la ecuación. $2c-3=2(6-c)+7c$"
+      },
+      "key_terms": [
+        {
+          "id": "equation",
+          "text": {
+            "de": "Gleichung",
+            "en": "equation",
+            "tr": "denklem",
+            "es": "ecuación"
+          }
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "im_6_8",
+      "source_ref": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 8, Unit 4, Lesson 6, Practice Problem 1, part 3",
+        "url": "https://im.kendallhunt.com/MS/students/3/4/6/practice.html"
+      },
+      "origin": "imported",
+      "review": "human"
+    },
+    {
+      "id": "ccss_8_ee_c_7_b_3",
+      "concept": "ccss_8_ee_c_7_b",
+      "answer": "3",
+      "answer_type": "integer",
+      "text": {
+        "de": "Löse die Gleichung und überprüfe deine Lösung. $3(3-3x)=2(x+3)-30$",
+        "en": "Solve the equation and check your solution. $3(3-3x)=2(x+3)-30$",
+        "tr": "Denklemi çöz ve çözümünü kontrol et. $3(3-3x)=2(x+3)-30$",
+        "es": "Resuelve la ecuación y comprueba tu solución. $3(3-3x)=2(x+3)-30$"
+      },
+      "key_terms": [
+        {
+          "id": "equation",
+          "text": {
+            "de": "Gleichung",
+            "en": "equation",
+            "tr": "denklem",
+            "es": "ecuación"
+          }
+        },
+        {
+          "id": "solution",
+          "text": {
+            "de": "Lösung",
+            "en": "solution",
+            "tr": "çözüm",
+            "es": "solución"
+          }
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "im_6_8",
+      "source_ref": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 8, Unit 4, Lesson 6, Practice Problem 2, part 2",
+        "url": "https://im.kendallhunt.com/MS/students/3/4/6/practice.html"
+      },
+      "origin": "imported",
+      "review": "human"
+    },
+    {
+      "id": "entry_linear_eq",
+      "concept": "ccss_8_ee_c_7_b",
+      "answer": "8",
+      "answer_type": "integer",
+      "text": {
+        "de": "Löse die Gleichung und überprüfe deine Lösung. $\\frac13(z+4)-6=\\frac23(5-z)$",
+        "en": "Solve the equation and check your solution. $\\frac13(z+4)-6=\\frac23(5-z)$",
+        "tr": "Denklemi çözün ve çözümünüzü kontrol edin. $\\frac13(z+4)-6=\\frac23(5-z)$",
+        "es": "Resuelve la ecuación y comprueba tu solución. $\\frac13(z+4)-6=\\frac23(5-z)$"
+      },
+      "key_terms": [
+        {
+          "id": "equation",
+          "text": {
+            "de": "Gleichung",
+            "en": "equation",
+            "tr": "denklem",
+            "es": "ecuación"
+          }
+        },
+        {
+          "id": "solution",
+          "text": {
+            "de": "Lösung",
+            "en": "solution",
+            "tr": "çözüm",
+            "es": "solución"
+          }
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "im_6_8",
+      "source_ref": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 8, Unit 4, Lesson 6, Practice Problem 2, part 3",
+        "url": "https://im.kendallhunt.com/MS/students/3/4/6/practice.html"
+      },
+      "origin": "imported",
+      "review": "human"
+    },
+    {
+      "id": "ccss_8_ee_c_7_b__g1",
+      "concept": "ccss_8_ee_c_7_b",
+      "text": {
+        "en": "Solve for $x$: $ 4(x + 2) = 20$.",
+        "de": "Löse für $x$: $ 4(x + 2) = 20$.",
+        "tr": "$x$ için çöz: $ 4(x + 2) = 20$.",
+        "es": "Resuelve para $x$: $ 4(x + 2) = 20$."
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "solve",
+          "text": {
+            "en": "Solve",
+            "de": "Löse",
+            "tr": "çöz",
+            "es": "Resuelve"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_c_7_b__g2",
+      "concept": "ccss_8_ee_c_7_b",
+      "text": {
+        "en": "Solve for $x$: $ 2(x - 3) + 4x = 17$. Give the answer as a fraction if needed.",
+        "de": "Löse für $x$: $ 2(x - 3) + 4x = 17$. Gib die Antwort als Bruch an, falls nötig.",
+        "tr": "$x$ için çöz: $ 2(x - 3) + 4x = 17$. Gerekirse cevabı kesir olarak veriniz.",
+        "es": "Resuelve para $x$: $ 2(x - 3) + 4x = 17$. Da la respuesta como fracción si es necesario."
+      },
+      "answer": "23/6",
+      "answer_type": "fraction",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_c_7_b__g3",
+      "concept": "ccss_8_ee_c_7_b",
+      "text": {
+        "en": "Solve for $x$: $ 5(x - 2) + -1x = 13$. Give the answer as a fraction if needed.",
+        "de": "Löse für $x$: $ 5(x - 2) + -1x = 13$. Gib die Antwort als Bruch an, falls nötig.",
+        "tr": "$x$ için çöz: $ 5(x - 2) + -1x = 13$. Gerekirse cevabı kesir olarak veriniz.",
+        "es": "Resuelve para $x$: $ 5(x - 2) + -1x = 13$. Da la respuesta como fracción si es necesario."
+      },
+      "answer": "5.75",
+      "answer_type": "decimal",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_c_7_b__g4",
+      "concept": "ccss_8_ee_c_7_b",
+      "text": {
+        "en": "Solve for $x$: $ 2(x + 3) = 14$.",
+        "de": "Löse für $x$: $ 2(x + 3) = 14$.",
+        "tr": "$x$ için çöz: $ 2(x + 3) = 14$.",
+        "es": "Resuelve para $x$: $ 2(x + 3) = 14$."
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "solve",
+          "text": {
+            "en": "Solve",
+            "de": "Löse",
+            "tr": "çöz",
+            "es": "Resuelve"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_c_7_b__g5",
+      "concept": "ccss_8_ee_c_7_b",
+      "text": {
+        "en": "Solve for $x$: $ 3(x - 1) + 2x = 14$. Give the answer as a fraction if needed.",
+        "de": "Löse für $x$: $ 3(x - 1) + 2x = 14$. Gib die Antwort als Bruch an, falls nötig.",
+        "tr": "$x$ için çöz: $ 3(x - 1) + 2x = 14$. Gerekirse cevabı kesir olarak veriniz.",
+        "es": "Resuelve para $x$: $ 3(x - 1) + 2x = 14$. Da la respuesta como fracción si es necesario."
+      },
+      "answer": "3.4",
+      "answer_type": "decimal",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_c_7_b__g6",
+      "concept": "ccss_8_ee_c_7_b",
+      "text": {
+        "en": "Solve for $x$: $ 3(x + -1) = 12$.",
+        "de": "Löse für $x$: $ 3(x + -1) = 12$.",
+        "tr": "$x$ için çöz: $ 3(x + -1) = 12$.",
+        "es": "Resuelve para $x$: $ 3(x + -1) = 12$."
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "solve",
+          "text": {
+            "en": "Solve",
+            "de": "Löse",
+            "tr": "çöz",
+            "es": "Resuelve"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "concept": "ccss_6_ns_c_6_c",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 10
+  },
+  "questions": [
+    {
+      "id": "ccss_6_ns_c_6_c__g1",
+      "concept": "ccss_6_ns_c_6_c",
+      "text": {
+        "en": "A point is placed at $\\frac{5}{6}$ on a number line. What is the number exactly 2 units to the left of it? Give the answer as a fraction.",
+        "de": "Ein Punkt liegt auf einem Zahlenstrahl bei $\\frac{5}{6}$. Welche Zahl liegt genau 2 Einheiten links davon? Gib die Antwort als Bruch an.",
+        "tr": "Bir sayı doğrusunda $\\frac{5}{6}$ noktasına bir nokta konuluyor. Bu noktanın tam 2 birim solundaki sayı nedir? Cevabı kesir olarak yazın.",
+        "es": "Un punto se coloca en $\\frac{5}{6}$ en una recta numérica. ¿Cuál es el número exactamente 2 unidades a la izquierda de él? Da la respuesta como una fracción."
+      },
+      "answer": "-7/6",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "units",
+          "text": {
+            "en": "units",
+            "de": "Einheiten",
+            "tr": "birim",
+            "es": "unidades"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_6_c__g2",
+      "concept": "ccss_6_ns_c_6_c",
+      "text": {
+        "en": "On a coordinate plane, a point is at $(2, -5)$. What is the $y$-coordinate of its opposite point, the point reflected across the $x$-axis?",
+        "de": "In einem Koordinatensystem liegt ein Punkt bei $(2, -5)$. Wie groß ist die $y$-Koordinate seines Gegenpunktes, also des Punktes, der an der $x$-Achse gespiegelt ist?",
+        "tr": "Koordinat düzleminde bir nokta $(2, -5)$ konumundadır. Bu noktanın $x$ eksenine göre yansıması olan karşı noktanın $y$ koordinatı nedir?",
+        "es": "En un plano de coordenadas, un punto está en $(2, -5)$. ¿Cuál es la coordenada $y$ de su punto opuesto, el punto reflejado sobre el eje $x$?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "coordinate",
+          "text": {
+            "en": "coordinate",
+            "de": "Koordinatensystem",
+            "tr": "koordinat",
+            "es": "coordenadas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_6_c__g3",
+      "concept": "ccss_6_ns_c_6_c",
+      "text": {
+        "en": "On a number line, what number is 5 units to the right of $-3$?",
+        "de": "Welche Zahl auf dem Zahlenstrahl liegt 5 Einheiten rechts von $-3$?",
+        "tr": "Bir sayı doğrusunda $-3$ sayısının tam 5 birim sağındaki sayı kaçtır?",
+        "es": "En una recta numérica, ¿qué número está 5 unidades a la derecha de $-3$?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "units",
+          "text": {
+            "en": "units",
+            "de": "Einheiten",
+            "tr": "birim",
+            "es": "unidades"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_6_c__g4",
+      "concept": "ccss_6_ns_c_6_c",
+      "text": {
+        "en": "A number line has 0 in the middle. Which number is 4 units to the left of 0?",
+        "de": "Ein Zahlenstrahl hat die 0 in der Mitte. Welche Zahl liegt 4 Einheiten links von 0?",
+        "tr": "Bir sayı doğrusunda ortada 0 bulunmaktadır. 0'ın tam 4 birim solundaki sayı hangisidir?",
+        "es": "Una recta numérica tiene el 0 en el medio. ¿Qué número está 4 unidades a la izquierda del 0?"
+      },
+      "answer": "-4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "units",
+          "text": {
+            "en": "units",
+            "de": "Einheiten",
+            "tr": "birim",
+            "es": "unidades"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_6_c__g5",
+      "concept": "ccss_6_ns_c_6_c",
+      "text": {
+        "en": "On a number line, what number is 7 units to the right of $-4$?",
+        "de": "Welche Zahl auf dem Zahlenstrahl liegt 7 Einheiten rechts von $-4$?",
+        "tr": "Bir sayı doğrusunda $-4$ sayısının tam 7 birim sağındaki sayı kaçtır?",
+        "es": "En una recta numérica, ¿qué número está 7 unidades a la derecha de $-4$?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "units",
+          "text": {
+            "en": "units",
+            "de": "Einheiten",
+            "tr": "birim",
+            "es": "unidades"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_6_c__g6",
+      "concept": "ccss_6_ns_c_6_c",
+      "text": {
+        "en": "On a coordinate plane, a point is at $(-3, -4)$. What is the $y$-coordinate of its opposite point, the point reflected across the $x$-axis?",
+        "de": "In einem Koordinatensystem liegt ein Punkt bei $(-3, -4)$. Wie groß ist die $y$-Koordinate seines Gegenpunktes, also des Punktes, der an der $x$-Achse gespiegelt ist?",
+        "tr": "Koordinat düzleminde bir nokta $(-3, -4)$ konumundadır. Bu noktanın $x$ eksenine göre yansıması olan karşı noktasının $y$ koordinatı nedir?",
+        "es": "En un plano de coordenadas, un punto está en $(-3, -4)$. ¿Cuál es la coordenada $y$ de su punto opuesto, el punto reflejado sobre el eje $x$?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "coordinate",
+          "text": {
+            "en": "coordinate",
+            "de": "Koordinatensystem",
+            "tr": "koordinat",
+            "es": "coordenadas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_6_c__g7",
+      "concept": "ccss_6_ns_c_6_c",
+      "text": {
+        "en": "On a number line, what number is 9 units to the right of $-6$?",
+        "de": "Welche Zahl auf dem Zahlenstrahl liegt 9 Einheiten rechts von $-6$?",
+        "tr": "Bir sayı doğrusunda $-6$ sayısının tam 9 birim sağındaki sayı kaçtır?",
+        "es": "En una recta numérica, ¿qué número está 9 unidades a la derecha de $-6$?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "units",
+          "text": {
+            "en": "units",
+            "de": "Einheiten",
+            "tr": "birim",
+            "es": "unidades"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_6_c__g8",
+      "concept": "ccss_6_ns_c_6_c",
+      "text": {
+        "en": "A number line has 0 in the middle. Which number is 8 units to the left of 0?",
+        "de": "Ein Zahlenstrahl hat die 0 in der Mitte. Welche Zahl liegt 8 Einheiten links von 0?",
+        "tr": "Bir sayı doğrusunda ortada 0 bulunmaktadır. 0'ın tam 8 birim solundaki sayı hangisidir?",
+        "es": "Una recta numérica tiene el 0 en el medio. ¿Qué número está 8 unidades a la izquierda del 0?"
+      },
+      "answer": "-8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "units",
+          "text": {
+            "en": "units",
+            "de": "Einheiten",
+            "tr": "birim",
+            "es": "unidades"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "concept": "ccss_6_ns_c_7_d",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 3,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_6_ns_c_7_d__g1",
+      "concept": "ccss_6_ns_c_7_d",
+      "text": {
+        "en": "The temperature is -7 degrees. What is its distance from zero on the number line?",
+        "de": "Die Temperatur beträgt -7 Grad. Wie groß ist ihr Abstand von null auf der Zahlengeraden?",
+        "tr": "Sıcaklık -7 derecedir. Sayı doğrusunda sıfıra olan uzaklığı nedir?",
+        "es": "La temperatura es de -7 grados. ¿Cuál es su distancia a cero en la recta numérica?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "distance",
+          "text": {
+            "en": "distance",
+            "de": "Abstand",
+            "tr": "uzaklığı",
+            "es": "distancia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_7_d__g2",
+      "concept": "ccss_6_ns_c_7_d",
+      "text": {
+        "en": "The number $x$ is -15. Find the value of $|x|$.",
+        "de": "Die Zahl $x$ ist -15. Berechne den Wert von $|x|$.",
+        "tr": "$x$ sayısı -15'tir. $|x|$ değerini bulun.",
+        "es": "El número $x$ es -15. Halla el valor de $|x|$."
+      },
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_7_d__g3",
+      "concept": "ccss_6_ns_c_7_d",
+      "text": {
+        "en": "An account balance is -30 euros. How many euros of debt does this represent? Enter the amount of debt as a positive number.",
+        "tr": "Bir hesap bakiyesi -30 eurodur. Bu, kaç euro borcu gösterir? Borç miktarını pozitif bir sayı olarak girin.",
+        "es": "El saldo de una cuenta es de -30 euros. ¿Cuántos euros de deuda representa esto? Escribe la cantidad de deuda como un número positivo.",
+        "de": "Ein Kontostand beträgt -30 Euro. Wie viele Euro Schulden entspricht das? Gib den Betrag der Schulden als positive Zahl ein."
+      },
+      "answer": "30",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "balance",
+          "text": {
+            "en": "balance",
+            "tr": "bakiyesi",
+            "es": "saldo",
+            "de": "Kontostand"
+          }
+        },
+        {
+          "id": "debt",
+          "text": {
+            "en": "debt",
+            "tr": "borcu",
+            "es": "deuda",
+            "de": "Schulden"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_7_d__g4",
+      "concept": "ccss_6_ns_c_7_d",
+      "text": {
+        "en": "A shop account has a balance of -20 euros. What is the balance with the sign reversed, as a number?",
+        "de": "Ein Kontokonto hat einen Kontostand von -20 Euro. Wie lautet der Kontostand mit umgekehrtem Vorzeichen, als Zahl?",
+        "tr": "Bir mağaza hesabının bakiyesi -20 eurodur. İşaretini değiştirdiğimizde bakiye, sayı olarak nedir?",
+        "es": "El saldo de una cuenta de una tienda es de -20 euros. ¿Cuál es el saldo con el signo cambiado, como número?"
+      },
+      "answer": "20",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "balance",
+          "text": {
+            "en": "balance",
+            "de": "Kontostand",
+            "tr": "bakiye",
+            "es": "saldo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_7_d__g5",
+      "concept": "ccss_6_ns_c_7_d",
+      "text": {
+        "en": "The number $x$ is -8. Find the value of $|x|$.",
+        "de": "Die Zahl $x$ ist -8. Berechne den Wert von $|x|$.",
+        "tr": "$x$ sayısı -8'dir. $|x|$ değerini bulun.",
+        "es": "El número $x$ es -8. Halla el valor de $|x|$."
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_7_d__g6",
+      "concept": "ccss_6_ns_c_7_d",
+      "text": {
+        "en": "An account balance is -45 euros. How many euros of debt does this represent? Enter the amount of debt as a positive number.",
+        "de": "Ein Kontostand beträgt -45 Euro. Wie viele Euro Schulden stellt das dar? Gib den Betrag der Schulden als positive Zahl an.",
+        "tr": "Bir hesap bakiyesi -45 eurodur. Bu, kaç euro borcu gösterir? Borç miktarını pozitif bir sayı olarak girin.",
+        "es": "El saldo de una cuenta es de -45 euros. ¿Cuántos euros de deuda representa esto? Escribe la cantidad de deuda como un número positivo."
+      },
+      "answer": "45",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "balance",
+          "text": {
+            "en": "balance",
+            "de": "Kontostand",
+            "tr": "bakiyesi",
+            "es": "saldo"
+          }
+        },
+        {
+          "id": "debt",
+          "text": {
+            "en": "debt",
+            "de": "Schulden",
+            "tr": "borcu",
+            "es": "deuda"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_7_d__g7",
+      "concept": "ccss_6_ns_c_7_d",
+      "text": {
+        "en": "A shop account has a balance of -35 euros. What is the balance with the sign reversed, as a number?",
+        "tr": "Bir mağaza hesabının bakiyesi -35 eurodur. İşaretini değiştirdiğimizde bakiye, sayı olarak nedir?",
+        "es": "El saldo de una cuenta de una tienda es de -35 euros. ¿Cuál es el saldo con el signo cambiado, como número?",
+        "de": "Ein Ladenkonto hat einen Kontostand von -35 Euro. Wie lautet der Kontostand mit umgekehrtem Vorzeichen, als Zahl?"
+      },
+      "answer": "35",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "balance",
+          "text": {
+            "en": "balance",
+            "tr": "bakiye",
+            "es": "saldo",
+            "de": "Kontostand"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_7_d__g8",
+      "concept": "ccss_6_ns_c_7_d",
+      "text": {
+        "en": "The temperature is -18 degrees. What is its distance from zero on the number line?",
+        "de": "Die Temperatur beträgt -18 Grad. Wie groß ist ihr Abstand zur Null auf dem Zahlenstrahl?",
+        "tr": "Sıcaklık -18 derecedir. Sayı doğrusunda sıfıra olan uzaklığı nedir?",
+        "es": "La temperatura es de -18 grados. ¿Cuál es su distancia a cero en la recta numérica?"
+      },
+      "answer": "18",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "distance",
+          "text": {
+            "en": "distance",
+            "de": "Abstand",
+            "tr": "uzaklığı",
+            "es": "distancia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

@@ -1,0 +1,339 @@
+{
+  "concept": "ccss_hsf_tf_a_1",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 3,
+    "accepted_by_check": 9
+  },
+  "questions": [
+    {
+      "id": "ccss_hsf_tf_a_1__g1",
+      "concept": "ccss_hsf_tf_a_1",
+      "text": {
+        "en": "A circle has radius 1 unit. An arc of this circle has central angle 2 radians. What is the length of the arc in units?",
+        "de": "Ein Kreis hat den Radius 1 Einheit. Ein Bogen dieses Kreises hat den Mittelpunktswinkel 2 Radiant. Wie lang ist der Bogen in Einheiten?",
+        "tr": "Bir çemberin yarıçapı 1 birimdir. Bu çemberin bir yayının merkez açısı 2 radyandır. Yayın uzunluğu kaç birimdir?",
+        "es": "Un círculo tiene radio 1 unidad. Un arco de este círculo tiene un ángulo central de 2 radianes. ¿Cuál es la longitud del arco en unidades?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "radian",
+          "text": {
+            "en": "radians",
+            "de": "Radiant",
+            "tr": "radyan",
+            "es": "radianes"
+          }
+        },
+        {
+          "id": "arc",
+          "text": {
+            "en": "arc",
+            "de": "Bogen",
+            "tr": "yay",
+            "es": "arco"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_tf_a_1__g2",
+      "concept": "ccss_hsf_tf_a_1",
+      "text": {
+        "en": "On a circle of radius 1 unit, an arc has length 1/2 units. What is the central angle of the arc in radians?",
+        "de": "Bei einem Kreis mit dem Radius 1 Einheit hat ein Bogen die Länge 1/2 Einheiten. Wie groß ist der Mittelpunktswinkel des Bogens in Radiant?",
+        "tr": "Yarıçapı 1 birim olan bir çemberde bir yayın uzunluğu 1/2 birimdir. Yayın merkez açısı kaç radyandır?",
+        "es": "En un círculo de radio 1 unidad, un arco tiene una longitud de 1/2 unidades. ¿Cuál es el ángulo central del arco en radianes?"
+      },
+      "answer": "0.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "arc_length",
+          "text": {
+            "en": "arc",
+            "de": "Bogen",
+            "tr": "yay",
+            "es": "arco"
+          }
+        },
+        {
+          "id": "radian",
+          "text": {
+            "en": "radians",
+            "de": "Radiant",
+            "tr": "radyan",
+            "es": "radianes"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_tf_a_1__g3",
+      "concept": "ccss_hsf_tf_a_1",
+      "text": {
+        "en": "A wheel's rim is a circle of radius 1 metre. A point moves along the rim through an angle of 4 radians. How many metres does the point travel?",
+        "de": "Die Felge eines Rades ist ein Kreis mit dem Radius 1 Meter. Ein Punkt bewegt sich entlang der Felge über einen Winkel von 4 Radiant. Wie viele Meter legt der Punkt zurück?",
+        "tr": "Bir tekerleğin çevresi yarıçapı 1 metre olan bir çemberdir. Bir nokta çevre boyunca 4 radyanlık bir açı kadar hareket ediyor. Nokta kaç metre yol alır?",
+        "es": "El borde de una rueda es una circunferencia de radio 1 metro. Un punto se mueve a lo largo del borde a través de un ángulo de 4 radianes. ¿Cuántos metros recorre el punto?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rim",
+          "text": {
+            "en": "rim",
+            "de": "Felge",
+            "tr": "çevre",
+            "es": "borde"
+          }
+        },
+        {
+          "id": "radians",
+          "text": {
+            "en": "radians",
+            "de": "Radiant",
+            "tr": "radyan",
+            "es": "radianes"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_tf_a_1__g4",
+      "concept": "ccss_hsf_tf_a_1",
+      "text": {
+        "en": "On a circle of radius 1 unit, an arc has length 3/2 units. What is the central angle of the arc in radians?",
+        "de": "Bei einem Kreis mit dem Radius 1 Einheit hat ein Bogen die Länge 3/2 Einheiten. Wie groß ist der Mittelpunktswinkel des Bogens in Radiant?",
+        "tr": "Yarıçapı 1 birim olan bir çemberde bir yayın uzunluğu 3/2 birimdir. Yayın merkez açısı kaç radyandır?",
+        "es": "En un círculo de radio 1 unidad, un arco tiene una longitud de 3/2 unidades. ¿Cuál es el ángulo central del arco en radianes?"
+      },
+      "answer": "1.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "arc_length",
+          "text": {
+            "en": "arc",
+            "de": "Bogen",
+            "tr": "yay",
+            "es": "arco"
+          }
+        },
+        {
+          "id": "radian",
+          "text": {
+            "en": "radians",
+            "de": "Radiant",
+            "tr": "radyan",
+            "es": "radianes"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_tf_a_1__g5",
+      "concept": "ccss_hsf_tf_a_1",
+      "text": {
+        "en": "A circle has radius 1 unit. An arc of this circle has central angle 5 radians. What is the length of the arc in units?",
+        "de": "Ein Kreis hat den Radius 1 Einheit. Ein Bogen dieses Kreises hat den Mittelpunktswinkel 5 Radiant. Wie lang ist der Bogen in Einheiten?",
+        "tr": "Bir çemberin yarıçapı 1 birimdir. Bu çemberin bir yayının merkez açısı 5 radyandır. Yayın uzunluğu kaç birimdir?",
+        "es": "Un círculo tiene radio 1 unidad. Un arco de este círculo tiene un ángulo central de 5 radianes. ¿Cuál es la longitud del arco en unidades?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "radian",
+          "text": {
+            "en": "radians",
+            "de": "Radiant",
+            "tr": "radyan",
+            "es": "radianes"
+          }
+        },
+        {
+          "id": "arc",
+          "text": {
+            "en": "arc",
+            "de": "Bogen",
+            "tr": "yay",
+            "es": "arco"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_tf_a_1__g6",
+      "concept": "ccss_hsf_tf_a_1",
+      "text": {
+        "en": "On a circle of radius 1 unit, an arc has length 2 units. What is the central angle of the arc in radians?",
+        "de": "Bei einem Kreis mit dem Radius 1 Einheit hat ein Bogen die Länge 2 Einheiten. Wie groß ist der Mittelpunktswinkel des Bogens in Radiant?",
+        "tr": "Yarıçapı 1 birim olan bir çemberde bir yayın uzunluğu 2 birimdir. Yayın merkez açısı kaç radyandır?",
+        "es": "En un círculo de radio 1 unidad, un arco tiene una longitud de 2 unidades. ¿Cuál es el ángulo central del arco en radianes?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "arc_length",
+          "text": {
+            "en": "arc",
+            "de": "Bogen",
+            "tr": "yay",
+            "es": "arco"
+          }
+        },
+        {
+          "id": "radian",
+          "text": {
+            "en": "radians",
+            "de": "Radiant",
+            "tr": "radyan",
+            "es": "radianes"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_tf_a_1__g7",
+      "concept": "ccss_hsf_tf_a_1",
+      "text": {
+        "en": "A wheel's rim is a circle of radius 1 metre. A point moves along the rim through an angle of 1.5 radians. How many metres does the point travel?",
+        "de": "Die Felge eines Rades ist ein Kreis mit dem Radius 1 Meter. Ein Punkt bewegt sich entlang der Felge über einen Winkel von 1,5 Radiant. Wie viele Meter legt der Punkt zurück?",
+        "tr": "Bir tekerleğin çevresi yarıçapı 1 metre olan bir çemberdir. Bir nokta çevre boyunca 1,5 radyanlık bir açı kadar hareket ediyor. Nokta kaç metre yol alır?",
+        "es": "El borde de una rueda es una circunferencia de radio 1 metro. Un punto se mueve a lo largo del borde a través de un ángulo de 1,5 radianes. ¿Cuántos metros recorre el punto?"
+      },
+      "answer": "1.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "rim",
+          "text": {
+            "en": "rim",
+            "de": "Felge",
+            "tr": "çevre",
+            "es": "borde"
+          }
+        },
+        {
+          "id": "radians",
+          "text": {
+            "en": "radians",
+            "de": "Radiant",
+            "tr": "radyan",
+            "es": "radianes"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_tf_a_1__g8",
+      "concept": "ccss_hsf_tf_a_1",
+      "text": {
+        "en": "A circle has radius 1 unit. An arc of this circle has central angle 3 radians. What is the length of the arc in units?",
+        "de": "Ein Kreis hat den Radius 1 Einheit. Ein Bogen dieses Kreises hat den Mittelpunktswinkel 3 Radiant. Wie lang ist der Bogen in Einheiten?",
+        "tr": "Bir çemberin yarıçapı 1 birimdir. Bu çemberin bir yayının merkez açısı 3 radyandır. Yayın uzunluğu kaç birimdir?",
+        "es": "Un círculo tiene radio 1 unidad. Un arco de este círculo tiene un ángulo central de 3 radianes. ¿Cuál es la longitud del arco en unidades?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "radian",
+          "text": {
+            "en": "radians",
+            "de": "Radiant",
+            "tr": "radyan",
+            "es": "radianes"
+          }
+        },
+        {
+          "id": "arc",
+          "text": {
+            "en": "arc",
+            "de": "Bogen",
+            "tr": "yay",
+            "es": "arco"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

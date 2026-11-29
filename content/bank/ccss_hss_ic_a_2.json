@@ -1,0 +1,6 @@
+{
+  "concept": "ccss_hss_ic_a_2",
+  "assessable": false,
+  "reason": "Testing a model against simulated data requires judging whether results are consistent with the model, which is an explanation-based decision (a judgement about whether to question the model) rather than a single numeric answer. A short question with one numeric answer cannot check this concept directly, so it is not assessable under the app's format.",
+  "questions": []
+}

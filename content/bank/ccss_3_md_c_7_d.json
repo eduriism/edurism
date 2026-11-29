@@ -1,0 +1,267 @@
+{
+  "concept": "ccss_3_md_c_7_d",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 11
+  },
+  "questions": [
+    {
+      "id": "ccss_3_md_c_7_d__g1",
+      "concept": "ccss_3_md_c_7_d",
+      "text": {
+        "en": "A garden is an L-shape made of a rectangle 6 m by 4 m and a rectangle 3 m by 2 m joined along one side. What is its total area in square metres?",
+        "de": "Ein Garten hat die Form eines L. Er besteht aus einem Rechteck von 6 m mal 4 m und einem Rechteck von 3 m mal 2 m, die an einer Seite zusammengefügt sind. Wie groß ist seine gesamte Fläche in Quadratmetern?",
+        "tr": "Bir bahçe, 6 m x 4 m boyutunda bir dikdörtgen ile 3 m x 2 m boyutunda bir dikdörtgenin bir kenarından birleşmesiyle oluşan L şeklindedir. Toplam alanı kaç metrekaredir?",
+        "es": "Un jardín tiene forma de L y está formado por un rectángulo de 6 m por 4 m y un rectángulo de 3 m por 2 m unidos por un lado. ¿Cuál es su área total en metros cuadrados?"
+      },
+      "answer": "30",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "area",
+          "text": {
+            "en": "area",
+            "de": "Fläche",
+            "tr": "alanı",
+            "es": "área"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_md_c_7_d__g2",
+      "concept": "ccss_3_md_c_7_d",
+      "text": {
+        "en": "A big rectangle is 10 cm by 6 cm. A square corner piece measuring 2 cm by 2 cm is cut out of one corner. What is the area of the remaining shape in square centimetres?",
+        "de": "Ein großes Rechteck ist 10 cm mal 6 cm groß. An einer Ecke wird ein quadratisches Eckstück von 2 cm mal 2 cm herausgeschnitten. Wie groß ist die Fläche der restlichen Form in Quadratzentimetern?",
+        "tr": "Büyük bir dikdörtgen 10 cm x 6 cm boyutundadır. Bir köşeden 2 cm x 2 cm boyutunda kare bir parça kesiliyor. Kalan şeklin alanı kaç santimetrekaredir?",
+        "es": "Un rectángulo grande mide 10 cm por 6 cm. Se recorta una pieza cuadrada de esquina de 2 cm por 2 cm de una de las esquinas. ¿Cuál es el área de la figura que queda en centímetros cuadrados?"
+      },
+      "answer": "56",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "remaining",
+          "text": {
+            "en": "remaining",
+            "de": "restlichen",
+            "tr": "Kalan",
+            "es": "queda"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_md_c_7_d__g3",
+      "concept": "ccss_3_md_c_7_d",
+      "text": {
+        "en": "A poster has a main part 10 cm wide and 5 cm tall, plus a strip 3 cm wide and 6 cm tall added to its top right side. What is the total area in square centimetres?",
+        "de": "Ein Poster hat einen Hauptteil, der 10 cm breit und 5 cm hoch ist, und einen Streifen, der 3 cm breit und 6 cm hoch ist und oben rechts angefügt ist. Wie groß ist die gesamte Fläche in Quadratzentimetern?",
+        "tr": "Bir afişin ana kısmı 10 cm genişliğinde ve 5 cm yüksekliğindedir. Üst sağ kenarına 3 cm genişliğinde ve 6 cm yüksekliğinde bir şerit eklenmiştir. Toplam alan kaç santimetrekaredir?",
+        "es": "Un póster tiene una parte principal de 10 cm de ancho y 5 cm de alto, más una tira de 3 cm de ancho y 6 cm de alto añadida en su lado superior derecho. ¿Cuál es el área total en centímetros cuadrados?"
+      },
+      "answer": "68",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "strip",
+          "text": {
+            "en": "strip",
+            "de": "Streifen",
+            "tr": "şerit",
+            "es": "tira"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_md_c_7_d__g4",
+      "concept": "ccss_3_md_c_7_d",
+      "text": {
+        "en": "A garden is an L-shape made of a rectangle 5 m by 3 m and a rectangle 2 m by 4 m joined along one side. What is its total area in square metres?",
+        "de": "Ein Garten hat die Form eines L. Er besteht aus einem Rechteck von 5 m mal 3 m und einem Rechteck von 2 m mal 4 m, die an einer Seite zusammengefügt sind. Wie groß ist seine gesamte Fläche in Quadratmetern?",
+        "tr": "Bir bahçe, 5 m x 3 m boyutunda bir dikdörtgen ile 2 m x 4 m boyutunda bir dikdörtgenin bir kenarından birleşmesiyle oluşan L şeklindedir. Toplam alanı kaç metrekaredir?",
+        "es": "Un jardín tiene forma de L y está formado por un rectángulo de 5 m por 3 m y un rectángulo de 2 m por 4 m unidos por un lado. ¿Cuál es su área total en metros cuadrados?"
+      },
+      "answer": "23",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "area",
+          "text": {
+            "en": "area",
+            "de": "Fläche",
+            "tr": "alanı",
+            "es": "área"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_md_c_7_d__g5",
+      "concept": "ccss_3_md_c_7_d",
+      "text": {
+        "en": "A room is split into two parts. One part is 4 m by 3 m and the other is 2 m by 5 m. A tile costs 2 euros per square metre. How many euros do the tiles cost to cover the whole room?",
+        "de": "Ein Raum ist in zwei Teile geteilt. Ein Teil ist 4 m mal 3 m groß, der andere ist 2 m mal 5 m groß. Eine Fliese kostet 2 Euro pro Quadratmeter. Wie viele Euro kosten die Fliesen, um den ganzen Raum zu bedecken?",
+        "tr": "Bir oda iki parçaya ayrılmıştır. Bir parça 4 m x 3 m, diğeri 2 m x 5 m boyutundadır. Bir karo metrekaresi 2 avrodur. Tüm odayı kaplamak için karolar kaç avroya mal olur?",
+        "es": "Una habitación se divide en dos partes. Una parte mide 4 m por 3 m y la otra mide 2 m por 5 m. Cada baldosa cuesta 2 euros por metro cuadrado. ¿Cuántos euros cuestan las baldosas para cubrir toda la habitación?"
+      },
+      "answer": "44",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "tile",
+          "text": {
+            "en": "tiles",
+            "de": "Fliesen",
+            "tr": "karo",
+            "es": "baldosas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_md_c_7_d__g6",
+      "concept": "ccss_3_md_c_7_d",
+      "text": {
+        "en": "A big rectangle is 8 cm by 5 cm. A square corner piece measuring 3 cm by 3 cm is cut out of one corner. What is the area of the remaining shape in square centimetres?",
+        "de": "Ein großes Rechteck ist 8 cm mal 5 cm groß. An einer Ecke wird ein quadratisches Eckstück von 3 cm mal 3 cm herausgeschnitten. Wie groß ist die Fläche der restlichen Form in Quadratzentimetern?",
+        "tr": "Büyük bir dikdörtgen 8 cm x 5 cm boyutundadır. Bir köşeden 3 cm x 3 cm boyutunda kare bir parça kesiliyor. Kalan şeklin alanı kaç santimetrekaredir?",
+        "es": "Un rectángulo grande mide 8 cm por 5 cm. Se recorta una pieza cuadrada de esquina de 3 cm por 3 cm de una de las esquinas. ¿Cuál es el área de la figura que queda en centímetros cuadrados?"
+      },
+      "answer": "31",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "remaining",
+          "text": {
+            "en": "remaining",
+            "de": "restlichen",
+            "tr": "Kalan",
+            "es": "queda"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_md_c_7_d__g7",
+      "concept": "ccss_3_md_c_7_d",
+      "text": {
+        "en": "A poster has a main part 6 cm wide and 9 cm tall, plus a strip 5 cm wide and 2 cm tall added to its top right side. What is the total area in square centimetres?",
+        "de": "Ein Poster hat einen Hauptteil, der 6 cm breit und 9 cm hoch ist, und einen Streifen, der 5 cm breit und 2 cm hoch ist und oben rechts angefügt ist. Wie groß ist die gesamte Fläche in Quadratzentimetern?",
+        "tr": "Bir afişin ana kısmı 6 cm genişliğinde ve 9 cm yüksekliğindedir. Üst sağ kenarına 5 cm genişliğinde ve 2 cm yüksekliğinde bir şerit eklenmiştir. Toplam alan kaç santimetrekaredir?",
+        "es": "Un póster tiene una parte principal de 6 cm de ancho y 9 cm de alto, más una tira de 5 cm de ancho y 2 cm de alto añadida en su lado superior derecho. ¿Cuál es el área total en centímetros cuadrados?"
+      },
+      "answer": "64",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "strip",
+          "text": {
+            "en": "strip",
+            "de": "Streifen",
+            "tr": "şerit",
+            "es": "tira"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_md_c_7_d__g8",
+      "concept": "ccss_3_md_c_7_d",
+      "text": {
+        "en": "A floor is made of a rectangle 7 m by 3 m and a second rectangle 2 m by 5 m, placed next to each other without overlapping. Find the total floor area in square metres.",
+        "de": "Ein Boden besteht aus einem Rechteck von 7 m mal 3 m und einem zweiten Rechteck von 2 m mal 5 m, die nebeneinander liegen, ohne sich zu überlappen. Berechne die gesamte Bodenfläche in Quadratmetern.",
+        "tr": "Bir zemin, 7 m x 3 m boyutunda bir dikdörtgen ile 2 m x 5 m boyutunda ikinci bir dikdörtgenin üst üste binmeden yan yana konmasıyla oluşmaktadır. Toplam zemin alanını metrekare cinsinden bulun.",
+        "es": "Un suelo está formado por un rectángulo de 7 m por 3 m y un segundo rectángulo de 2 m por 5 m, colocados uno al lado del otro sin superponerse. Calcula el área total del suelo en metros cuadrados."
+      },
+      "answer": "31",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "overlapping",
+          "text": {
+            "en": "overlapping",
+            "de": "überlappen",
+            "tr": "üst üste binmeden",
+            "es": "superponerse"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

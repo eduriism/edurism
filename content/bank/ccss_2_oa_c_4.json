@@ -1,0 +1,285 @@
+{
+  "concept": "ccss_2_oa_c_4",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_2_oa_c_4__g1",
+      "concept": "ccss_2_oa_c_4",
+      "text": {
+        "en": "A tray has 2 rows of eggs with 5 eggs in each row. Find the total number of eggs by adding the equal rows.",
+        "de": "Ein Tablett hat 2 Reihen mit Eiern, mit je 5 Eiern in jeder Reihe. Finde die Gesamtzahl der Eier, indem du die gleichen Reihen addierst.",
+        "tr": "Bir tepside 2 sıra yumurta var ve her sırada 5 yumurta var. Eşit sıraları toplayarak toplam yumurta sayısını bulun.",
+        "es": "Una bandeja tiene 2 filas de huevos con 5 huevos en cada fila. Halla el número total de huevos sumando las filas iguales."
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "tray",
+          "text": {
+            "en": "tray",
+            "de": "Tablett",
+            "tr": "tepsi",
+            "es": "bandeja"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_oa_c_4__g2",
+      "concept": "ccss_2_oa_c_4",
+      "text": {
+        "en": "A garden has 5 columns of flower pots with 2 pots in each column. How many flower pots are there in total?",
+        "de": "Ein Garten hat 5 Spalten mit Blumentöpfen, mit je 2 Töpfen in jeder Spalte. Wie viele Blumentöpfe gibt es insgesamt?",
+        "tr": "Bir bahçede 5 sütun çiçek saksısı var ve her sütunda 2 saksı var. Toplamda kaç çiçek saksısı vardır?",
+        "es": "Un jardín tiene 5 columnas de macetas con 2 macetas en cada columna. ¿Cuántas macetas hay en total?"
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "column",
+          "text": {
+            "en": "columns",
+            "de": "Spalten",
+            "tr": "sütunlar",
+            "es": "columnas"
+          }
+        },
+        {
+          "id": "pot",
+          "text": {
+            "en": "pots",
+            "de": "Töpfe",
+            "tr": "saksı",
+            "es": "macetas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_oa_c_4__g3",
+      "concept": "ccss_2_oa_c_4",
+      "text": {
+        "en": "Write the total of 3 rows with 2 stickers in each row as a sum of equal parts. What is the total number of stickers?",
+        "de": "Schreibe die Summe von 3 Reihen mit je 2 Stickern als Summe gleicher Teile. Wie viele Sticker sind es insgesamt?",
+        "tr": "3 sıranın her birinde 2 çıkartma olan toplamı eşit parçaların bir toplamı olarak yazın. Toplam çıkartma sayısı kaçtır?",
+        "es": "Escribe el total de 3 filas con 2 pegatinas en cada fila como una suma de partes iguales. ¿Cuál es el número total de pegatinas?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sticker",
+          "text": {
+            "en": "stickers",
+            "de": "Sticker",
+            "tr": "çıkartma",
+            "es": "pegatinas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_oa_c_4__g4",
+      "concept": "ccss_2_oa_c_4",
+      "text": {
+        "en": "A tray has 3 rows of eggs with 3 eggs in each row. Find the total number of eggs by adding the equal rows.",
+        "de": "Ein Tablett hat 3 Reihen mit Eiern, mit je 3 Eiern in jeder Reihe. Finde die Gesamtzahl der Eier, indem du die gleichen Reihen addierst.",
+        "tr": "Bir tepside 3 sıra yumurta var ve her sırada 3 yumurta var. Eşit sıraları toplayarak toplam yumurta sayısını bulun.",
+        "es": "Una bandeja tiene 3 filas de huevos con 3 huevos en cada fila. Halla el número total de huevos sumando las filas iguales."
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "tray",
+          "text": {
+            "en": "tray",
+            "de": "Tablett",
+            "tr": "tepsi",
+            "es": "bandeja"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_oa_c_4__g5",
+      "concept": "ccss_2_oa_c_4",
+      "text": {
+        "en": "A garden has 3 columns of flower pots with 4 pots in each column. How many flower pots are there in total?",
+        "de": "Ein Garten hat 3 Spalten mit Blumentöpfen, mit je 4 Töpfen in jeder Spalte. Wie viele Blumentöpfe gibt es insgesamt?",
+        "tr": "Bir bahçede 3 sütun çiçek saksısı var ve her sütunda 4 saksı var. Toplamda kaç çiçek saksısı vardır?",
+        "es": "Un jardín tiene 3 columnas de macetas con 4 macetas en cada columna. ¿Cuántas macetas hay en total?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "column",
+          "text": {
+            "en": "columns",
+            "de": "Spalten",
+            "tr": "sütunlar",
+            "es": "columnas"
+          }
+        },
+        {
+          "id": "pot",
+          "text": {
+            "en": "pots",
+            "de": "Töpfe",
+            "tr": "saksı",
+            "es": "macetas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_oa_c_4__g6",
+      "concept": "ccss_2_oa_c_4",
+      "text": {
+        "en": "There are 5 rows of apples. Each row has 2 apples. How many apples are there in total?",
+        "de": "Es gibt 5 Reihen mit Äpfeln. Jede Reihe hat 2 Äpfel. Wie viele Äpfel gibt es insgesamt?",
+        "tr": "5 sıra elma var. Her sırada 2 elma var. Toplamda kaç elma vardır?",
+        "es": "Hay 5 filas de manzanas. Cada fila tiene 2 manzanas. ¿Cuántas manzanas hay en total?"
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "row",
+          "text": {
+            "en": "rows",
+            "de": "Reihen",
+            "tr": "sıra",
+            "es": "filas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_oa_c_4__g7",
+      "concept": "ccss_2_oa_c_4",
+      "text": {
+        "en": "Each of 5 shelves holds 5 books. How many books are on the shelves altogether?",
+        "de": "In jedem von 5 Regalen liegen 5 Bücher. Wie viele Bücher liegen insgesamt in den Regalen?",
+        "tr": "5 rafın her birinde 5 kitap duruyor. Raflarda toplam kaç kitap vardır?",
+        "es": "Cada uno de los 5 estantes tiene 5 libros. ¿Cuántos libros hay en los estantes en total?"
+      },
+      "answer": "25",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "shelf",
+          "text": {
+            "en": "shelves",
+            "de": "Regalen",
+            "tr": "raflar",
+            "es": "estantes"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_oa_c_4__g8",
+      "concept": "ccss_2_oa_c_4",
+      "text": {
+        "en": "There are 3 rows of apples. Each row has 4 apples. How many apples are there in total?",
+        "de": "Es gibt 3 Reihen mit Äpfeln. Jede Reihe hat 4 Äpfel. Wie viele Äpfel gibt es insgesamt?",
+        "tr": "3 sıra elma var. Her sırada 4 elma var. Toplamda kaç elma vardır?",
+        "es": "Hay 3 filas de manzanas. Cada fila tiene 4 manzanas. ¿Cuántas manzanas hay en total?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "row",
+          "text": {
+            "en": "rows",
+            "de": "Reihen",
+            "tr": "sıra",
+            "es": "filas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

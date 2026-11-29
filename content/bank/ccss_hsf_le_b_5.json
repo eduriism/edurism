@@ -1,0 +1,257 @@
+{
+  "concept": "ccss_hsf_le_b_5",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 3,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_hsf_le_b_5__g2",
+      "concept": "ccss_hsf_le_b_5",
+      "text": {
+        "en": "A tank holds 80 litres of water. Each minute, 4 litres drain out. The amount left after $t$ minutes is $V(t) = 80 - 4t$. What is the amount of water in litres at the start, when $t = 0$?",
+        "de": "Ein Tank enthält 80 Liter Wasser. Jede Minute fließen 4 Liter ab. Die Menge, die nach $t$ Minuten übrig ist, ist $V(t) = 80 - 4t$. Wie viel Wasser in Litern ist zu Beginn, bei $t = 0$?",
+        "tr": "Bir tankta 80 litre su var. Her dakika 4 litre dışarı akıyor. $t$ dakika sonra kalan miktar $V(t) = 80 - 4t$. Başlangıçta, $t = 0$ iken tanktaki su miktarı litre cinsinden ne kadardır?",
+        "es": "Un tanque contiene 80 litros de agua. Cada minuto, salen 4 litros. La cantidad que queda después de $t$ minutos es $V(t) = 80 - 4t$. ¿Cuál es la cantidad de agua en litros al inicio, cuando $t = 0$?"
+      },
+      "answer": "80",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "litres",
+          "text": {
+            "en": "litres",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litros"
+          }
+        },
+        {
+          "id": "minute",
+          "text": {
+            "en": "minute",
+            "de": "Minute",
+            "tr": "dakika",
+            "es": "minuto"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_le_b_5__g3",
+      "concept": "ccss_hsf_le_b_5",
+      "text": {
+        "en": "A phone plan costs $C(m) = 20 + 5m$ euros per month, where $m$ is the number of months. What is the monthly charge in euros that the plan adds for each extra month?",
+        "de": "Ein Handytarif kostet $C(m) = 20 + 5m$ Euro pro Monat, wobei $m$ die Anzahl der Monate ist. Wie hoch ist in Euro die monatliche Gebühr, die der Tarif für jeden zusätzlichen Monat hinzufügt?",
+        "tr": "Bir telefon planının ücreti ayda $C(m) = 20 + 5m$ avrodur; burada $m$ ay sayısıdır. Plan her ek ay için eklediği aylık ücret euro cinsinden ne kadardır?",
+        "es": "Un plan de teléfono cuesta $C(m) = 20 + 5m$ euros al mes, donde $m$ es el número de meses. ¿Cuál es el cargo mensual en euros que el plan añade por cada mes extra?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "monthly",
+          "text": {
+            "en": "monthly",
+            "de": "monatliche",
+            "tr": "aylık",
+            "es": "mensual"
+          }
+        },
+        {
+          "id": "charge",
+          "text": {
+            "en": "charge",
+            "de": "Gebühr",
+            "tr": "ücret",
+            "es": "cargo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_le_b_5__g4",
+      "concept": "ccss_hsf_le_b_5",
+      "text": {
+        "en": "A phone plan costs $C(m) = 12 + 3m$ euros per month, where $m$ is the number of months. What is the monthly charge in euros that the plan adds for each extra month?",
+        "de": "Ein Handytarif kostet $C(m) = 12 + 3m$ Euro pro Monat, wobei $m$ die Anzahl der Monate ist. Wie hoch ist in Euro die monatliche Gebühr, die der Tarif für jeden zusätzlichen Monat hinzufügt?",
+        "tr": "Bir telefon planının ücreti ayda $C(m) = 12 + 3m$ avrodur; burada $m$ ay sayısıdır. Plan her ek ay için eklediği aylık ücret euro cinsinden ne kadardır?",
+        "es": "Un plan de teléfono cuesta $C(m) = 12 + 3m$ euros al mes, donde $m$ es el número de meses. ¿Cuál es el cargo mensual en euros que el plan añade por cada mes extra?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "monthly",
+          "text": {
+            "en": "monthly",
+            "de": "monatliche",
+            "tr": "aylık",
+            "es": "mensual"
+          }
+        },
+        {
+          "id": "charge",
+          "text": {
+            "en": "charge",
+            "de": "Gebühr",
+            "tr": "ücret",
+            "es": "cargo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_le_b_5__g5",
+      "concept": "ccss_hsf_le_b_5",
+      "text": {
+        "en": "A bacteria count is modelled by $N(t) = 300 \\cdot 3^t$, where $t$ is the number of hours. What is the number of bacteria at the start, when $t = 0$?",
+        "de": "Eine Bakterienanzahl wird durch $N(t) = 300 \\cdot 3^t$ modelliert, wobei $t$ die Anzahl der Stunden ist. Wie viele Bakterien gibt es zu Beginn, bei $t = 0$?",
+        "tr": "Bir bakteri sayısı $N(t) = 300 \\cdot 3^t$ ile modellenmiştir; burada $t$ saat sayısıdır. Başlangıçta, $t = 0$ iken bakteri sayısı ne kadardır?",
+        "es": "Un recuento de bacterias se modela con $N(t) = 300 \\cdot 3^t$, donde $t$ es el número de horas. ¿Cuál es el número de bacterias al inicio, cuando $t = 0$?"
+      },
+      "answer": "300",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "bacteria",
+          "text": {
+            "en": "bacteria",
+            "de": "Bakterien",
+            "tr": "bakteri",
+            "es": "bacterias"
+          }
+        },
+        {
+          "id": "hours",
+          "text": {
+            "en": "hours",
+            "de": "Stunden",
+            "tr": "saat",
+            "es": "horas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_le_b_5__g7",
+      "concept": "ccss_hsf_le_b_5",
+      "text": {
+        "en": "A tank holds 120 litres of water. Each minute, 5 litres drain out. The amount left after $t$ minutes is $V(t) = 120 - 5t$. What is the amount of water in litres at the start, when $t = 0$?",
+        "de": "Ein Tank enthält 120 Liter Wasser. Jede Minute fließen 5 Liter ab. Die Menge, die nach $t$ Minuten übrig ist, ist $V(t) = 120 - 5t$. Wie viel Wasser in Litern ist zu Beginn, bei $t = 0$?",
+        "tr": "Bir tankta 120 litre su var. Her dakika 5 litre dışarı akıyor. $t$ dakika sonra kalan miktar $V(t) = 120 - 5t$. Başlangıçta, $t = 0$ iken tanktaki su miktarı litre cinsinden ne kadardır?",
+        "es": "Un tanque contiene 120 litros de agua. Cada minuto, salen 5 litros. La cantidad que queda después de $t$ minutos es $V(t) = 120 - 5t$. ¿Cuál es la cantidad de agua en litros al inicio, cuando $t = 0$?"
+      },
+      "answer": "120",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "litres",
+          "text": {
+            "en": "litres",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litros"
+          }
+        },
+        {
+          "id": "minute",
+          "text": {
+            "en": "minute",
+            "de": "Minute",
+            "tr": "dakika",
+            "es": "minuto"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_le_b_5__g8",
+      "concept": "ccss_hsf_le_b_5",
+      "text": {
+        "en": "A bacteria count is modelled by $N(t) = 500 \\cdot 2^t$, where $t$ is the number of hours. What is the number of bacteria at the start, when $t = 0$?",
+        "de": "Eine Bakterienanzahl wird durch $N(t) = 500 \\cdot 2^t$ modelliert, wobei $t$ die Anzahl der Stunden ist. Wie viele Bakterien gibt es zu Beginn, bei $t = 0$?",
+        "tr": "Bir bakteri sayısı $N(t) = 500 \\cdot 2^t$ ile modellenmiştir; burada $t$ saat sayısıdır. Başlangıçta, $t = 0$ iken bakteri sayısı ne kadardır?",
+        "es": "Un recuento de bacterias se modela con $N(t) = 500 \\cdot 2^t$, donde $t$ es el número de horas. ¿Cuál es el número de bacterias al inicio, cuando $t = 0$?"
+      },
+      "answer": "500",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "bacteria",
+          "text": {
+            "en": "bacteria",
+            "de": "Bakterien",
+            "tr": "bakteri",
+            "es": "bacterias"
+          }
+        },
+        {
+          "id": "hours",
+          "text": {
+            "en": "hours",
+            "de": "Stunden",
+            "tr": "saat",
+            "es": "horas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "concept": "ccss_hsf_tf_c_8",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 3,
+    "accepted_by_check": 11
+  },
+  "questions": [
+    {
+      "id": "ccss_hsf_tf_c_8__g1",
+      "concept": "ccss_hsf_tf_c_8",
+      "text": {
+        "en": "If $\\cos(\\theta) = \\frac{12}{13}$ and $\\theta$ is in the fourth quadrant, what is $\\sin(\\theta)$? Give the answer as a fraction.",
+        "de": "Wenn $\\cos(\\theta) = \\frac{12}{13}$ ist und $\\theta$ im vierten Quadranten liegt, was ist $\\sin(\\theta)$? Gib die Antwort als Bruch an.",
+        "tr": "$\\cos(\\theta) = \\frac{12}{13}$ ve $\\theta$ dördüncü bölgede ise, $\\sin(\\theta)$ kaçtır? Cevabı kesir olarak veriniz.",
+        "es": "Si $\\cos(\\theta) = \\frac{12}{13}$ y $\\theta$ está en el cuarto cuadrante, ¿cuánto vale $\\sin(\\theta)$? Da la respuesta como fracción."
+      },
+      "answer": "-5/13",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "fourth_quadrant",
+          "text": {
+            "en": "fourth quadrant",
+            "de": "vierten Quadranten",
+            "tr": "dördüncü bölgede",
+            "es": "cuarto cuadrante"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_tf_c_8__g2",
+      "concept": "ccss_hsf_tf_c_8",
+      "text": {
+        "en": "Find $\\sin(\\theta)$ if $\\cos(\\theta) = 5/13$ and $\\theta$ is in the first quadrant. Give the answer as a fraction.",
+        "de": "Bestimme $\\sin(\\theta)$, wenn $\\cos(\\theta) = 5/13$ ist und $\\theta$ im ersten Quadranten liegt. Gib die Antwort als Bruch an.",
+        "tr": "$\\cos(\\theta) = 5/13$ ve $\\theta$ birinci bölgede ise $\\sin(\\theta)$ değerini bulunuz. Cevabı kesir olarak veriniz.",
+        "es": "Halla $\\sin(\\theta)$ si $\\cos(\\theta) = 5/13$ y $\\theta$ está en el primer cuadrante. Da la respuesta como fracción."
+      },
+      "answer": "12/13",
+      "answer_type": "fraction",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_tf_c_8__g3",
+      "concept": "ccss_hsf_tf_c_8",
+      "text": {
+        "en": "The sine of an angle is 8/17, and the angle is in the second quadrant. Find its cosine. Give the answer as a fraction.",
+        "de": "Der Sinus eines Winkels ist 8/17, und der Winkel liegt im zweiten Quadranten. Bestimme seinen Kosinus. Gib die Antwort als Bruch an.",
+        "tr": "Bir açının sinüsü 8/17'dir ve bu açı ikinci bölgededir. Kosinüsünü bulun. Cevabı kesir olarak verin.",
+        "es": "El seno de un ángulo es 8/17, y el ángulo está en el segundo cuadrante. Halla su coseno. Da la respuesta como fracción."
+      },
+      "answer": "-15/17",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "cosine",
+          "text": {
+            "en": "cosine",
+            "de": "Kosinus",
+            "tr": "kosinüs",
+            "es": "coseno"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_tf_c_8__g4",
+      "concept": "ccss_hsf_tf_c_8",
+      "text": {
+        "en": "If $\\sin(\\theta) = \\frac{5}{13}$ and $\\theta$ is in the first quadrant, what is $\\cos(\\theta)$? Give the answer as a fraction.",
+        "de": "Wenn $\\sin(\\theta) = \\frac{5}{13}$ ist und $\\theta$ im ersten Quadranten liegt, was ist $\\cos(\\theta)$? Gib die Antwort als Bruch an.",
+        "tr": "$\\sin(\\theta) = \\frac{5}{13}$ ve $\\theta$ birinci bölgede ise, $\\cos(\\theta)$ kaçtır? Cevabı kesir olarak veriniz.",
+        "es": "Si $\\sin(\\theta) = \\frac{5}{13}$ y $\\theta$ está en el primer cuadrante, ¿cuánto vale $\\cos(\\theta)$? Da la respuesta como fracción."
+      },
+      "answer": "12/13",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "quadrant",
+          "text": {
+            "en": "quadrant",
+            "de": "Quadranten",
+            "tr": "bölgede",
+            "es": "cuadrante"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_tf_c_8__g5",
+      "concept": "ccss_hsf_tf_c_8",
+      "text": {
+        "en": "If $\\sin(\\theta) = \\frac{8}{17}$ and $\\theta$ is in the first quadrant, what is $\\cos(\\theta)$? Give the answer as a fraction.",
+        "de": "Wenn $\\sin(\\theta) = \\frac{8}{17}$ ist und $\\theta$ im ersten Quadranten liegt, was ist $\\cos(\\theta)$? Gib die Antwort als Bruch an.",
+        "tr": "$\\sin(\\theta) = \\frac{8}{17}$ ve $\\theta$ birinci bölgede ise, $\\cos(\\theta)$ kaçtır? Cevabı kesir olarak veriniz.",
+        "es": "Si $\\sin(\\theta) = \\frac{8}{17}$ y $\\theta$ está en el primer cuadrante, ¿cuánto vale $\\cos(\\theta)$? Da la respuesta como fracción."
+      },
+      "answer": "15/17",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "quadrant",
+          "text": {
+            "en": "quadrant",
+            "de": "Quadranten",
+            "tr": "bölgede",
+            "es": "cuadrante"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_tf_c_8__g6",
+      "concept": "ccss_hsf_tf_c_8",
+      "text": {
+        "en": "If $\\cos(\\theta) = \\frac{4}{5}$ and $\\theta$ is in the fourth quadrant, what is $\\sin(\\theta)$?",
+        "de": "Wenn $\\cos(\\theta) = \\frac{4}{5}$ ist und $\\theta$ im vierten Quadranten liegt, was ist $\\sin(\\theta)$?",
+        "tr": "$\\cos(\\theta) = \\frac{4}{5}$ ve $\\theta$ dördüncü bölgede ise, $\\sin(\\theta)$ kaçtır?",
+        "es": "Si $\\cos(\\theta) = \\frac{4}{5}$ y $\\theta$ está en el cuarto cuadrante, ¿cuánto vale $\\sin(\\theta)$?"
+      },
+      "answer": "-0.6",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "fourth_quadrant",
+          "text": {
+            "en": "fourth quadrant",
+            "de": "vierten Quadranten",
+            "tr": "dördüncü bölgede",
+            "es": "cuarto cuadrante"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_tf_c_8__g7",
+      "concept": "ccss_hsf_tf_c_8",
+      "text": {
+        "en": "Find $\\sin(\\theta)$ if $\\cos(\\theta) = 3/5$ and $\\theta$ is in the first quadrant.",
+        "de": "Bestimme $\\sin(\\theta)$, wenn $\\cos(\\theta) = 3/5$ ist und $\\theta$ im ersten Quadranten liegt.",
+        "tr": "$\\cos(\\theta) = 3/5$ ve $\\theta$ birinci bölgede ise $\\sin(\\theta)$ değerini bulunuz.",
+        "es": "Halla $\\sin(\\theta)$ si $\\cos(\\theta) = 3/5$ y $\\theta$ está en el primer cuadrante."
+      },
+      "answer": "0.8",
+      "answer_type": "decimal",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_tf_c_8__g8",
+      "concept": "ccss_hsf_tf_c_8",
+      "text": {
+        "en": "The sine of an angle is 7/25, and the angle is in the second quadrant. Find its cosine.",
+        "de": "Der Sinus eines Winkels ist 7/25, und der Winkel liegt im zweiten Quadranten. Bestimme seinen Kosinus.",
+        "es": "El seno de un ángulo es 7/25, y el ángulo está en el segundo cuadrante. Halla su coseno.",
+        "tr": "Bir açının sinüsü 7/25'tir ve bu açı ikinci bölgededir. Kosinüsünü bulun."
+      },
+      "answer": "-0.96",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "cosine",
+          "text": {
+            "en": "cosine",
+            "de": "Kosinus",
+            "es": "coseno",
+            "tr": "kosinüs"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "es": "machine",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

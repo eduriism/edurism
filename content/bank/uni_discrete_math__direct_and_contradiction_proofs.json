@@ -1,0 +1,6 @@
+{
+  "concept": "uni_discrete_math__direct_and_contradiction_proofs",
+  "assessable": false,
+  "reason": "Direct proof and proof by contradiction require writing a justified argument. A learner's proof cannot be checked by a short question with a single numeric answer, so this concept is not assessable in the required format.",
+  "questions": []
+}

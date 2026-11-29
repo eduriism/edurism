@@ -1,0 +1,276 @@
+{
+  "concept": "ccss_8_f_b_4",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_8_f_b_4__g1",
+      "concept": "ccss_8_f_b_4",
+      "text": {
+        "en": "A taxi charges 5 euros to start, then 1.5 euros for each kilometre. What is the rate of change in euros per kilometre?",
+        "de": "Ein Taxi kostet 5 Euro für den Start, dann 1,5 Euro für jeden Kilometer. Wie groß ist die Änderungsrate in Euro pro Kilometer?",
+        "tr": "Bir taksi başlangıç için 5 euro, sonra her kilometre için 1,5 euro alır. Euro cinsinden kilometre başına değişim oranı nedir?",
+        "es": "Un taxi cobra 5 euros por la bajada de bandera y luego 1,5 euros por cada kilómetro. ¿Cuál es la tasa de cambio en euros por kilómetro?"
+      },
+      "answer": "1.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "kilometre",
+          "text": {
+            "en": "kilometre",
+            "de": "Kilometer",
+            "tr": "kilometre",
+            "es": "kilómetro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_f_b_4__g2",
+      "concept": "ccss_8_f_b_4",
+      "text": {
+        "en": "A tank has 10 litres of water. Each minute, 4 litres are added. How many litres are in the tank after 6 minutes?",
+        "de": "Ein Tank hat 10 Liter Wasser. Jede Minute werden 4 Liter hinzugefügt. Wie viele Liter sind nach 6 Minuten im Tank?",
+        "tr": "Bir tankta 10 litre su var. Her dakika 4 litre eklenir. 6 dakika sonra tankta kaç litre olur?",
+        "es": "Un tanque tiene 10 litros de agua. Cada minuto se añaden 4 litros. ¿Cuántos litros hay en el tanque después de 6 minutos?"
+      },
+      "answer": "34",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "litres",
+          "text": {
+            "en": "litres",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_f_b_4__g3",
+      "concept": "ccss_8_f_b_4",
+      "text": {
+        "en": "A linear function has values $f(1) = 5$ and $f(3) = 9$. What is the initial value, $f(0)$?",
+        "de": "Eine lineare Funktion hat die Werte $f(1) = 5$ und $f(3) = 9$. Was ist der Anfangswert, $f(0)$?",
+        "tr": "Doğrusal bir fonksiyonun değerleri $f(1) = 5$ ve $f(3) = 9$'dur. Başlangıç değeri, $f(0)$, nedir?",
+        "es": "Una función lineal tiene los valores $f(1) = 5$ y $f(3) = 9$. ¿Cuál es el valor inicial, $f(0)$?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "initial_value",
+          "text": {
+            "en": "initial value",
+            "de": "Anfangswert",
+            "tr": "başlangıç değeri",
+            "es": "valor inicial"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_f_b_4__g4",
+      "concept": "ccss_8_f_b_4",
+      "text": {
+        "en": "A candle is 30 cm long. It gets 2 cm shorter every hour. What is its length in cm after 7 hours?",
+        "de": "Eine Kerze ist 30 cm lang. Sie wird jede Stunde 2 cm kürzer. Wie lang ist sie in cm nach 7 Stunden?",
+        "tr": "Bir mum 30 cm uzunluğundadır. Her saat 2 cm kısalır. 7 saat sonra mumun uzunluğu cm cinsinden ne kadar olur?",
+        "es": "Una vela mide 30 cm de largo. Se acorta 2 cm cada hora. ¿Cuál es su longitud en cm después de 7 horas?"
+      },
+      "answer": "16",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "candle",
+          "text": {
+            "en": "candle",
+            "de": "Kerze",
+            "tr": "mum",
+            "es": "vela"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_f_b_4__g5",
+      "concept": "ccss_8_f_b_4",
+      "text": {
+        "en": "A tank has 20 litres of water. Each minute, 3 litres are added. How many litres are in the tank after 5 minutes?",
+        "de": "Ein Tank hat 20 Liter Wasser. Jede Minute werden 3 Liter hinzugefügt. Wie viele Liter sind nach 5 Minuten im Tank?",
+        "tr": "Bir tankta 20 litre su var. Her dakika 3 litre eklenir. 5 dakika sonra tankta kaç litre olur?",
+        "es": "Un tanque tiene 20 litros de agua. Cada minuto se añaden 3 litros. ¿Cuántos litros hay en el tanque después de 5 minutos?"
+      },
+      "answer": "35",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "litres",
+          "text": {
+            "en": "litres",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_f_b_4__g6",
+      "concept": "ccss_8_f_b_4",
+      "text": {
+        "en": "A candle is 25 cm long. It gets 1.5 cm shorter every hour. What is its length in cm after 4 hours?",
+        "de": "Eine Kerze ist 25 cm lang. Sie wird jede Stunde 1,5 cm kürzer. Wie lang ist sie in cm nach 4 Stunden?",
+        "tr": "Bir mum 25 cm uzunluğundadır. Her saat 1,5 cm kısalır. 4 saat sonra mumun uzunluğu cm cinsinden ne kadar olur?",
+        "es": "Una vela mide 25 cm de largo. Se acorta 1,5 cm cada hora. ¿Cuál es su longitud en cm después de 4 horas?"
+      },
+      "answer": "19",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "candle",
+          "text": {
+            "en": "candle",
+            "de": "Kerze",
+            "tr": "mum",
+            "es": "vela"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_f_b_4__g7",
+      "concept": "ccss_8_f_b_4",
+      "text": {
+        "en": "A taxi charges 3 euros to start, then 2 euros for each kilometre. What is the rate of change in euros per kilometre?",
+        "de": "Ein Taxi kostet 3 Euro für den Start, dann 2 Euro für jeden Kilometer. Wie groß ist die Änderungsrate in Euro pro Kilometer?",
+        "tr": "Bir taksi başlangıç için 3 euro, sonra her kilometre için 2 euro alır. Euro cinsinden kilometre başına değişim oranı nedir?",
+        "es": "Un taxi cobra 3 euros por la bajada de bandera y luego 2 euros por cada kilómetro. ¿Cuál es la tasa de cambio en euros por kilómetro?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "kilometre",
+          "text": {
+            "en": "kilometre",
+            "de": "Kilometer",
+            "tr": "kilometre",
+            "es": "kilómetro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_f_b_4__g8",
+      "concept": "ccss_8_f_b_4",
+      "text": {
+        "en": "A linear function passes through the points $(2, 7)$ and $(5, 13)$. What is its rate of change (slope)?",
+        "de": "Eine lineare Funktion verläuft durch die Punkte $(2, 7)$ und $(5, 13)$. Wie groß ist ihre Änderungsrate (Steigung)?",
+        "tr": "Doğrusal bir fonksiyon $(2, 7)$ ve $(5, 13)$ noktalarından geçmektedir. Değişim oranı (eğim) nedir?",
+        "es": "Una función lineal pasa por los puntos $(2, 7)$ y $(5, 13)$. ¿Cuál es su tasa de cambio (pendiente)?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rate_of_change",
+          "text": {
+            "en": "rate of change",
+            "de": "Änderungsrate",
+            "tr": "değişim oranı",
+            "es": "tasa de cambio"
+          }
+        },
+        {
+          "id": "slope",
+          "text": {
+            "en": "slope",
+            "de": "Steigung",
+            "tr": "eğim",
+            "es": "pendiente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

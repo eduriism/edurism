@@ -1,0 +1,203 @@
+{
+  "concept": "ccss_hsa_rei_d_10",
+  "assessable": true,
+  "stats": {
+    "candidates": 30,
+    "rejected_by_code": 0,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_hsa_rei_d_10__g1",
+      "concept": "ccss_hsa_rei_d_10",
+      "text": {
+        "en": "The point $(-3, b)$ lies on the graph of $y = 2x - 5$. Find $b$.",
+        "de": "Der Punkt $(-3, b)$ liegt auf dem Graphen von $y = 2x - 5$. Berechne $b$.",
+        "tr": "$(-3, b)$ noktası $y = 2x - 5$ grafiği üzerindedir. $b$ değerini bulun.",
+        "es": "El punto $(-3, b)$ está en la gráfica de $y = 2x - 5$. Halla $b$."
+      },
+      "answer": "-11",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "graph",
+          "text": {
+            "en": "graph",
+            "de": "Graphen",
+            "tr": "grafiği",
+            "es": "gráfica"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_rei_d_10__g2",
+      "concept": "ccss_hsa_rei_d_10",
+      "text": {
+        "en": "Point $(x, 5)$ is on the graph of $y = 2x + 1$. Find $x$.",
+        "de": "Der Punkt $(x, 5)$ liegt auf dem Graphen von $y = 2x + 1$. Berechne $x$.",
+        "tr": "$(x, 5)$ noktası $y = 2x + 1$ grafiği üzerindedir. $x$ değerini bulun.",
+        "es": "El punto $(x, 5)$ está en la gráfica de $y = 2x + 1$. Halla $x$."
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "graph",
+          "text": {
+            "en": "graph",
+            "de": "Graphen",
+            "tr": "grafiği",
+            "es": "gráfica"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_rei_d_10__g4",
+      "concept": "ccss_hsa_rei_d_10",
+      "text": {
+        "en": "A point on the graph of $x + y = 7$ has $x$-coordinate -4. What is its $y$-coordinate?",
+        "de": "Ein Punkt auf dem Graphen von $x + y = 7$ hat die $x$-Koordinate -4. Was ist seine $y$-Koordinate?",
+        "tr": "$x + y = 7$ grafiği üzerindeki bir noktanın $x$ koordinatı -4'tür. Bu noktanın $y$ koordinatı nedir?",
+        "es": "Un punto de la gráfica de $x + y = 7$ tiene como coordenada $x$ el valor -4. ¿Cuál es su coordenada $y$?"
+      },
+      "answer": "11",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "coordinate",
+          "text": {
+            "en": "coordinate",
+            "de": "Koordinate",
+            "tr": "koordinatı",
+            "es": "coordenada"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_rei_d_10__g5",
+      "concept": "ccss_hsa_rei_d_10",
+      "text": {
+        "en": "A point on the graph of $x + y = 10$ has $x$-coordinate 3. What is its $y$-coordinate?",
+        "de": "Ein Punkt auf dem Graphen von $x + y = 10$ hat die $x$-Koordinate 3. Was ist seine $y$-Koordinate?",
+        "tr": "$x + y = 10$ grafiği üzerindeki bir noktanın $x$ koordinatı 3'tür. Bu noktanın $y$ koordinatı nedir?",
+        "es": "Un punto de la gráfica de $x + y = 10$ tiene como coordenada $x$ el valor 3. ¿Cuál es su coordenada $y$?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "coordinate",
+          "text": {
+            "en": "coordinate",
+            "de": "Koordinate",
+            "tr": "koordinatı",
+            "es": "coordenada"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_rei_d_10__g6",
+      "concept": "ccss_hsa_rei_d_10",
+      "text": {
+        "en": "Point $(-1, y)$ lies on the line $2x - 3y = 7$. Find $y$.",
+        "de": "Der Punkt $(-1, y)$ liegt auf der Geraden $2x - 3y = 7$. Berechne $y$.",
+        "tr": "$(-1, y)$ noktası $2x - 3y = 7$ doğrusu üzerindedir. $y$ değerini bulun.",
+        "es": "El punto $(-1, y)$ está en la recta $2x - 3y = 7$. Halla $y$."
+      },
+      "answer": "-3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "line",
+          "text": {
+            "en": "line",
+            "de": "Geraden",
+            "tr": "doğrusu",
+            "es": "recta"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_rei_d_10__g8",
+      "concept": "ccss_hsa_rei_d_10",
+      "text": {
+        "en": "The point $(2, b)$ lies on the graph of $y = 4x - 1$. Find $b$.",
+        "de": "Der Punkt $(2, b)$ liegt auf dem Graphen von $y = 4x - 1$. Berechne $b$.",
+        "tr": "$(2, b)$ noktası $y = 4x - 1$ grafiği üzerindedir. $b$ değerini bulun.",
+        "es": "El punto $(2, b)$ está en la gráfica de $y = 4x - 1$. Halla $b$."
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "graph",
+          "text": {
+            "en": "graph",
+            "de": "Graphen",
+            "tr": "grafiği",
+            "es": "gráfica"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

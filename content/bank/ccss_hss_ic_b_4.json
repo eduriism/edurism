@@ -1,0 +1,230 @@
+{
+  "concept": "ccss_hss_ic_b_4",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 3,
+    "accepted_by_check": 6
+  },
+  "questions": [
+    {
+      "id": "ccss_hss_ic_b_4__g1",
+      "concept": "ccss_hss_ic_b_4",
+      "text": {
+        "en": "A quality check tested 50 bottles from a factory batch of 700 bottles. 10 of the tested bottles were faulty. Estimate the number of faulty bottles in the whole batch.",
+        "de": "Eine Qualitätskontrolle prüfte 50 Flaschen aus einer Fabrikcharge von 700 Flaschen. 10 der geprüften Flaschen waren fehlerhaft. Schätze die Anzahl der fehlerhaften Flaschen in der gesamten Charge.",
+        "tr": "Bir kalite kontrolünde bir fabrika partisinden 700 şişeden 50 tanesi test edildi. Test edilen şişelerden 10 tanesi kusurluydu. Tüm partideki kusurlu şişe sayısını tahmin edin.",
+        "es": "Un control de calidad probó 50 botellas de un lote de fábrica de 700 botellas. 10 de las botellas probadas estaban defectuosas. Estima el número de botellas defectuosas en todo el lote."
+      },
+      "answer": "140",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "faulty",
+          "text": {
+            "en": "faulty",
+            "de": "fehlerhaft",
+            "tr": "kusurlu",
+            "es": "defectuosas"
+          }
+        },
+        {
+          "id": "batch",
+          "text": {
+            "en": "batch",
+            "de": "Charge",
+            "tr": "parti",
+            "es": "lote"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_ic_b_4__g2",
+      "concept": "ccss_hss_ic_b_4",
+      "text": {
+        "en": "In a random sample of 40 students, 12 said they walk to school. Estimate how many of the 300 students in the whole school walk to school.",
+        "de": "In einer Zufallsstichprobe von 40 Schülerinnen und Schülern sagten 12, dass sie zur Schule laufen. Schätze, wie viele der 300 Schülerinnen und Schüler der ganzen Schule zur Schule laufen.",
+        "tr": "Rastgele seçilen 40 öğrencilik bir örneklemde 12 öğrenci okula yürüyerek gittiğini söyledi. Tüm okulda bulunan 300 öğrencinin kaçının okula yürüyerek gittiğini tahmin edin.",
+        "es": "En una muestra aleatoria de 40 estudiantes, 12 dijeron que van a la escuela caminando. Estima cuántos de los 300 estudiantes de toda la escuela van a la escuela caminando."
+      },
+      "answer": "90",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "random_sample",
+          "text": {
+            "en": "random sample",
+            "de": "Zufallsstichprobe",
+            "tr": "rastgele örneklem",
+            "es": "muestra aleatoria"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_ic_b_4__g3",
+      "concept": "ccss_hss_ic_b_4",
+      "text": {
+        "en": "In a random sample of 50 students, 20 said they walk to school. Estimate how many of the 400 students in the whole school walk to school.",
+        "de": "In einer Zufallsstichprobe von 50 Schülerinnen und Schülern sagten 20, dass sie zur Schule laufen. Schätze, wie viele der 400 Schülerinnen und Schüler der ganzen Schule zur Schule laufen.",
+        "tr": "Rastgele seçilen 50 öğrencilik bir örneklemde 20 öğrenci okula yürüyerek gittiğini söyledi. Tüm okulda bulunan 400 öğrencinin kaçının okula yürüyerek gittiğini tahmin edin.",
+        "es": "En una muestra aleatoria de 50 estudiantes, 20 dijeron que van a la escuela caminando. Estima cuántos de los 400 estudiantes de toda la escuela van a la escuela caminando."
+      },
+      "answer": "160",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "random_sample",
+          "text": {
+            "en": "random sample",
+            "de": "Zufallsstichprobe",
+            "tr": "rastgele örneklem",
+            "es": "muestra aleatoria"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_ic_b_4__g4",
+      "concept": "ccss_hss_ic_b_4",
+      "text": {
+        "en": "A quality check tested 60 bottles from a factory batch of 900 bottles. 6 of the tested bottles were faulty. Estimate the number of faulty bottles in the whole batch.",
+        "de": "Eine Qualitätskontrolle prüfte 60 Flaschen aus einer Fabrikcharge von 900 Flaschen. 6 der geprüften Flaschen waren fehlerhaft. Schätze die Anzahl der fehlerhaften Flaschen in der gesamten Charge.",
+        "tr": "Bir kalite kontrolünde bir fabrika partisinden 900 şişeden 60 tanesi test edildi. Test edilen şişelerden 6 tanesi kusurluydu. Tüm partideki kusurlu şişe sayısını tahmin edin.",
+        "es": "Un control de calidad probó 60 botellas de un lote de fábrica de 900 botellas. 6 de las botellas probadas estaban defectuosas. Estima el número de botellas defectuosas en todo el lote."
+      },
+      "answer": "90",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "faulty",
+          "text": {
+            "en": "faulty",
+            "de": "fehlerhaft",
+            "tr": "kusurlu",
+            "es": "defectuosas"
+          }
+        },
+        {
+          "id": "batch",
+          "text": {
+            "en": "batch",
+            "de": "Charge",
+            "tr": "parti",
+            "es": "lote"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_ic_b_4__g5",
+      "concept": "ccss_hss_ic_b_4",
+      "text": {
+        "en": "A quality check tested 80 bottles from a factory batch of 1200 bottles. 12 of the tested bottles were faulty. Estimate the number of faulty bottles in the whole batch.",
+        "de": "Eine Qualitätskontrolle prüfte 80 Flaschen aus einer Fabrikcharge von 1200 Flaschen. 12 der geprüften Flaschen waren fehlerhaft. Schätze die Anzahl der fehlerhaften Flaschen in der gesamten Charge.",
+        "tr": "Bir kalite kontrolünde bir fabrika partisinden 1200 şişeden 80 tanesi test edildi. Test edilen şişelerden 12 tanesi kusurluydu. Tüm partideki kusurlu şişe sayısını tahmin edin.",
+        "es": "Un control de calidad probó 80 botellas de un lote de fábrica de 1200 botellas. 12 de las botellas probadas estaban defectuosas. Estima el número de botellas defectuosas en todo el lote."
+      },
+      "answer": "180",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "faulty",
+          "text": {
+            "en": "faulty",
+            "de": "fehlerhaft",
+            "tr": "kusurlu",
+            "es": "defectuosas"
+          }
+        },
+        {
+          "id": "batch",
+          "text": {
+            "en": "batch",
+            "de": "Charge",
+            "tr": "parti",
+            "es": "lote"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_ic_b_4__g6",
+      "concept": "ccss_hss_ic_b_4",
+      "text": {
+        "en": "In a random sample of 80 students, 30 said they walk to school. Estimate how many of the 600 students in the whole school walk to school.",
+        "de": "In einer Zufallsstichprobe von 80 Schülerinnen und Schülern sagten 30, dass sie zur Schule laufen. Schätze, wie viele der 600 Schülerinnen und Schüler der ganzen Schule zur Schule laufen.",
+        "tr": "Rastgele seçilen 80 öğrencilik bir örneklemde 30 öğrenci okula yürüyerek gittiğini söyledi. Tüm okulda bulunan 600 öğrencinin kaçının okula yürüyerek gittiğini tahmin edin.",
+        "es": "En una muestra aleatoria de 80 estudiantes, 30 dijeron que van a la escuela caminando. Estima cuántos de los 600 estudiantes de toda la escuela van a la escuela caminando."
+      },
+      "answer": "225",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "random_sample",
+          "text": {
+            "en": "random sample",
+            "de": "Zufallsstichprobe",
+            "tr": "rastgele örneklem",
+            "es": "muestra aleatoria"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

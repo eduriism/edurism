@@ -1,0 +1,129 @@
+{
+  "concept": "ccss_3_md_c_7_c",
+  "assessable": true,
+  "stats": {
+    "candidates": 13,
+    "rejected_by_code": 0,
+    "accepted_by_check": 7
+  },
+  "questions": [
+    {
+      "id": "ccss_3_md_c_7_c__g1",
+      "concept": "ccss_3_md_c_7_c",
+      "text": {
+        "en": "A rectangle has width 2 m. It is made of two parts with lengths 5 m and 8 m. What is the total area in square metres?",
+        "de": "Ein Rechteck hat die Breite 2 m. Es besteht aus zwei Teilen mit den Längen 5 m und 8 m. Wie groß ist die Gesamtfläche in Quadratmetern?",
+        "tr": "Bir dikdörtgenin genişliği 2 m'dir. Uzunlukları 5 m ve 8 m olan iki parçadan oluşmuştur. Toplam alan kaç metrekaredir?",
+        "es": "Un rectángulo tiene un ancho de 2 m. Está formado por dos partes con longitudes de 5 m y 8 m. ¿Cuál es el área total en metros cuadrados?"
+      },
+      "answer": "26",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "width",
+          "text": {
+            "en": "width",
+            "de": "Breite",
+            "tr": "genişliği",
+            "es": "ancho"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_md_c_7_c__g3",
+      "concept": "ccss_3_md_c_7_c",
+      "text": {
+        "en": "Find $6 \\times (4 + 7)$.",
+        "de": "Berechne $6 \\times (4 + 7)$.",
+        "tr": "$6 \\times (4 + 7)$ işleminin sonucunu bulun.",
+        "es": "Calcula $6 \\times (4 + 7)$."
+      },
+      "answer": "66",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_md_c_7_c__g5",
+      "concept": "ccss_3_md_c_7_c",
+      "text": {
+        "en": "A rectangle has width 4 m. It is made of two parts with lengths 6 m and 3 m. What is the total area in square metres?",
+        "de": "Ein Rechteck hat die Breite 4 m. Es besteht aus zwei Teilen mit den Längen 6 m und 3 m. Wie groß ist die Gesamtfläche in Quadratmetern?",
+        "tr": "Bir dikdörtgenin genişliği 4 m'dir. Uzunlukları 6 m ve 3 m olan iki parçadan oluşmuştur. Toplam alan kaç metrekaredir?",
+        "es": "Un rectángulo tiene un ancho de 4 m. Está formado por dos partes con longitudes de 6 m y 3 m. ¿Cuál es el área total en metros cuadrados?"
+      },
+      "answer": "36",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "width",
+          "text": {
+            "en": "width",
+            "de": "Breite",
+            "tr": "genişliği",
+            "es": "ancho"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_md_c_7_c__g7",
+      "concept": "ccss_3_md_c_7_c",
+      "text": {
+        "en": "A rectangle has width 7 m. It is made of two parts with lengths 1 m and 4 m. What is the total area in square metres?",
+        "de": "Ein Rechteck hat die Breite 7 m. Es besteht aus zwei Teilen mit den Längen 1 m und 4 m. Wie groß ist die Gesamtfläche in Quadratmetern?",
+        "tr": "Bir dikdörtgenin genişliği 7 m'dir. Uzunlukları 1 m ve 4 m olan iki parçadan oluşmuştur. Toplam alan kaç metrekaredir?",
+        "es": "Un rectángulo tiene un ancho de 7 m. Está formado por dos partes con longitudes de 1 m y 4 m. ¿Cuál es el área total en metros cuadrados?"
+      },
+      "answer": "35",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "width",
+          "text": {
+            "en": "width",
+            "de": "Breite",
+            "tr": "genişliği",
+            "es": "ancho"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

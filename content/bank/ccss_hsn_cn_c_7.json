@@ -1,0 +1,227 @@
+{
+  "concept": "ccss_hsn_cn_c_7",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_hsn_cn_c_7__g1",
+      "concept": "ccss_hsn_cn_c_7",
+      "text": {
+        "en": "What is the product of the two solutions of $x^2 - 4x + 8 = 0$, where the solutions are complex?",
+        "de": "Was ist das Produkt der beiden Lösungen von $x^2 - 4x + 8 = 0$, wenn die Lösungen komplex sind?",
+        "tr": "$x^2 - 4x + 8 = 0$ denkleminin iki çözümünün çarpımı nedir? Çözümler karmaşık sayıdır.",
+        "es": "¿Cuál es el producto de las dos soluciones de $x^2 - 4x + 8 = 0$, donde las soluciones son complejas?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_c_7__g2",
+      "concept": "ccss_hsn_cn_c_7",
+      "text": {
+        "en": "What is the sum of the two solutions of $x^2 + 6x + 13 = 0$, where the solutions are complex?",
+        "de": "Was ist die Summe der beiden Lösungen von $x^2 + 6x + 13 = 0$, wenn die Lösungen komplex sind?",
+        "tr": "$x^2 + 6x + 13 = 0$ denkleminin iki çözümünün toplamı nedir? Çözümler karmaşık sayıdır.",
+        "es": "¿Cuál es la suma de las dos soluciones de $x^2 + 6x + 13 = 0$, donde las soluciones son complejas?"
+      },
+      "answer": "-6",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_c_7__g3",
+      "concept": "ccss_hsn_cn_c_7",
+      "text": {
+        "en": "Solve $x^2 + 2x + 2 = 0$. Give the imaginary part of the solution with positive imaginary part.",
+        "de": "Löse $x^2 + 2x + 2 = 0$. Gib den Imaginärteil der Lösung mit positivem Imaginärteil an.",
+        "tr": "$x^2 + 2x + 2 = 0$ denklemini çözün. Sanal kısmı pozitif olan çözümün sanal kısmını verin.",
+        "es": "Resuelve $x^2 + 2x + 2 = 0$. Indica la parte imaginaria de la solución con parte imaginaria positiva."
+      },
+      "answer": "1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "imaginary_part",
+          "text": {
+            "en": "imaginary part",
+            "de": "Imaginärteil",
+            "tr": "sanal kısmı",
+            "es": "parte imaginaria"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_c_7__g4",
+      "concept": "ccss_hsn_cn_c_7",
+      "text": {
+        "en": "What is the sum of the two solutions of $x^2 - 4x + 8 = 0$, where the solutions are complex?",
+        "de": "Was ist die Summe der beiden Lösungen von $x^2 - 4x + 8 = 0$, wenn die Lösungen komplex sind?",
+        "tr": "$x^2 - 4x + 8 = 0$ denkleminin iki çözümünün toplamı nedir? Çözümler karmaşık sayıdır.",
+        "es": "¿Cuál es la suma de las dos soluciones de $x^2 - 4x + 8 = 0$, donde las soluciones son complejas?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_c_7__g5",
+      "concept": "ccss_hsn_cn_c_7",
+      "text": {
+        "en": "Find the real part of the solutions of $x^2 + 2x + 5 = 0$. The solutions are complex numbers.",
+        "de": "Finde den Realteil der Lösungen von $x^2 + 2x + 5 = 0$. Die Lösungen sind komplexe Zahlen.",
+        "tr": "$x^2 + 2x + 5 = 0$ denkleminin çözümlerinin reel kısmını bulun. Çözümler karmaşık sayılardır.",
+        "es": "Halla la parte real de las soluciones de $x^2 + 2x + 5 = 0$. Las soluciones son números complejos."
+      },
+      "answer": "-1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "real_part",
+          "text": {
+            "en": "real part",
+            "de": "Realteil",
+            "tr": "reel kısmı",
+            "es": "parte real"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_c_7__g6",
+      "concept": "ccss_hsn_cn_c_7",
+      "text": {
+        "en": "Solve $x^2 + 0x + 9 = 0$. Give the imaginary part of the solution with positive imaginary part.",
+        "de": "Löse $x^2 + 0x + 9 = 0$. Gib den Imaginärteil der Lösung mit positivem Imaginärteil an.",
+        "tr": "$x^2 + 0x + 9 = 0$ denklemini çözün. Sanal kısmı pozitif olan çözümün sanal kısmını verin.",
+        "es": "Resuelve $x^2 + 0x + 9 = 0$. Indica la parte imaginaria de la solución con parte imaginaria positiva."
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "imaginary_part",
+          "text": {
+            "en": "imaginary part",
+            "de": "Imaginärteil",
+            "tr": "sanal kısmı",
+            "es": "parte imaginaria"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_c_7__g7",
+      "concept": "ccss_hsn_cn_c_7",
+      "text": {
+        "en": "What is the product of the two solutions of $x^2 + 6x + 13 = 0$, where the solutions are complex?",
+        "de": "Was ist das Produkt der beiden Lösungen von $x^2 + 6x + 13 = 0$, wenn die Lösungen komplex sind?",
+        "tr": "$x^2 + 6x + 13 = 0$ denkleminin iki çözümünün çarpımı nedir? Çözümler karmaşık sayıdır.",
+        "es": "¿Cuál es el producto de las dos soluciones de $x^2 + 6x + 13 = 0$, donde las soluciones son complejas?"
+      },
+      "answer": "13",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_c_7__g8",
+      "concept": "ccss_hsn_cn_c_7",
+      "text": {
+        "en": "Find the real part of the solutions of $x^2 + 4x + 13 = 0$. The solutions are complex numbers.",
+        "de": "Finde den Realteil der Lösungen von $x^2 + 4x + 13 = 0$. Die Lösungen sind komplexe Zahlen.",
+        "tr": "$x^2 + 4x + 13 = 0$ denkleminin çözümlerinin reel kısmını bulun. Çözümler karmaşık sayılardır.",
+        "es": "Halla la parte real de las soluciones de $x^2 + 4x + 13 = 0$. Las soluciones son números complejos."
+      },
+      "answer": "-2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "real_part",
+          "text": {
+            "en": "real part",
+            "de": "Realteil",
+            "tr": "reel kısmı",
+            "es": "parte real"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

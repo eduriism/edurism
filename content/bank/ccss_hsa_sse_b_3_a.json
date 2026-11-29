@@ -1,0 +1,235 @@
+{
+  "concept": "ccss_hsa_sse_b_3_a",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_hsa_sse_b_3_a__g1",
+      "concept": "ccss_hsa_sse_b_3_a",
+      "text": {
+        "en": "A ball's height in metres is $h(t) = (t - 2)(t - 6)$ after t seconds. At what time, in seconds, is the height zero for the first time?",
+        "de": "Die Höhe eines Balls in Metern ist $h(t) = (t - 2)(t - 6)$ nach t Sekunden. Zu welcher Zeit in Sekunden ist die Höhe zum ersten Mal null?",
+        "tr": "Bir topun metre cinsinden yüksekliği, t saniye sonra $h(t) = (t - 2)(t - 6)$ ile verilir. Yükseklik ilk kez kaç saniyede sıfır olur?",
+        "es": "La altura de una pelota en metros es $h(t) = (t - 2)(t - 6)$ después de t segundos. ¿En qué momento, en segundos, la altura es cero por primera vez?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "height",
+          "text": {
+            "en": "height",
+            "de": "Höhe",
+            "tr": "yükseklik",
+            "es": "altura"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_sse_b_3_a__g3",
+      "concept": "ccss_hsa_sse_b_3_a",
+      "text": {
+        "en": "Find the larger zero of $f(x) = (x - 2)(x + 5)$. Enter the number.",
+        "de": "Bestimme die größere Nullstelle von $f(x) = (x - 2)(x + 5)$. Gib die Zahl ein.",
+        "tr": "$f(x) = (x - 2)(x + 5)$ fonksiyonunun büyük sıfırını bulun. Sayıyı girin.",
+        "es": "Halla el cero mayor de $f(x) = (x - 2)(x + 5)$. Escribe el número."
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "zero",
+          "text": {
+            "en": "zero",
+            "de": "Nullstelle",
+            "tr": "sıfırı",
+            "es": "cero"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_sse_b_3_a__g4",
+      "concept": "ccss_hsa_sse_b_3_a",
+      "text": {
+        "en": "Find the larger zero of $f(x) = (x - 3)(x + 4)$. Enter the number.",
+        "de": "Bestimme die größere Nullstelle von $f(x) = (x - 3)(x + 4)$. Gib die Zahl ein.",
+        "tr": "$f(x) = (x - 3)(x + 4)$ fonksiyonunun büyük sıfırını bulun. Sayıyı girin.",
+        "es": "Halla el cero mayor de $f(x) = (x - 3)(x + 4)$. Escribe el número."
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "zero",
+          "text": {
+            "en": "zero",
+            "de": "Nullstelle",
+            "tr": "sıfırı",
+            "es": "cero"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_sse_b_3_a__g5",
+      "concept": "ccss_hsa_sse_b_3_a",
+      "text": {
+        "en": "Find the positive zero of $f(x) = x^2 - 7x$. Enter the number.",
+        "de": "Bestimme die positive Nullstelle von $f(x) = x^2 - 7x$. Gib die Zahl ein.",
+        "tr": "$f(x) = x^2 - 7x$ fonksiyonunun pozitif sıfırını bulun. Sayıyı girin.",
+        "es": "Halla el cero positivo de $f(x) = x^2 - 7x$. Escribe el número."
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "zero",
+          "text": {
+            "en": "zero",
+            "de": "Nullstelle",
+            "tr": "sıfırı",
+            "es": "cero"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_sse_b_3_a__g6",
+      "concept": "ccss_hsa_sse_b_3_a",
+      "text": {
+        "en": "Find the positive zero of $f(x) = x^2 - 5x$. Enter the number.",
+        "de": "Bestimme die positive Nullstelle von $f(x) = x^2 - 5x$. Gib die Zahl ein.",
+        "tr": "$f(x) = x^2 - 5x$ fonksiyonunun pozitif sıfırını bulun. Sayıyı girin.",
+        "es": "Halla el cero positivo de $f(x) = x^2 - 5x$. Escribe el número."
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "zero",
+          "text": {
+            "en": "zero",
+            "de": "Nullstelle",
+            "tr": "sıfırı",
+            "es": "cero"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_sse_b_3_a__g7",
+      "concept": "ccss_hsa_sse_b_3_a",
+      "text": {
+        "en": "Find the zeros of $f(x) = x^2 - 7x + 12$. Give the smaller zero.",
+        "de": "Bestimme die Nullstellen von $f(x) = x^2 - 7x + 12$. Gib die kleinere Nullstelle an.",
+        "tr": "$f(x) = x^2 - 7x + 12$ fonksiyonunun sıfırlarını bulun. Küçük sıfırı verin.",
+        "es": "Halla los ceros de $f(x) = x^2 - 7x + 12$. Indica el cero menor."
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "zero",
+          "text": {
+            "en": "zeros",
+            "de": "Nullstellen",
+            "tr": "sıfırları",
+            "es": "ceros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_sse_b_3_a__g8",
+      "concept": "ccss_hsa_sse_b_3_a",
+      "text": {
+        "en": "Find the zeros of $f(x) = x^2 - 8x + 15$. Give the smaller zero.",
+        "de": "Bestimme die Nullstellen von $f(x) = x^2 - 8x + 15$. Gib die kleinere Nullstelle an.",
+        "tr": "$f(x) = x^2 - 8x + 15$ fonksiyonunun sıfırlarını bulun. Küçük sıfırı verin.",
+        "es": "Halla los ceros de $f(x) = x^2 - 8x + 15$. Indica el cero menor."
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "zero",
+          "text": {
+            "en": "zeros",
+            "de": "Nullstellen",
+            "tr": "sıfırları",
+            "es": "ceros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "concept": "ccss_hsg_srt_a_1",
+  "assessable": false,
+  "reason": "The concept \"Verify properties of dilations experimentally\" asks learners to check properties (such as lengths scaling by the scale factor, angles preserved, lines mapping to lines) by drawing or measuring. This is an experimental and constructive activity that cannot be checked with a short text question that has a single numeric answer. Templates below are therefore not provided.",
+  "questions": []
+}

@@ -1,0 +1,267 @@
+{
+  "concept": "uni_discrete_math__divisibility_and_gcd",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 10
+  },
+  "questions": [
+    {
+      "id": "uni_discrete_math__divisibility_and_gcd__g1",
+      "concept": "uni_discrete_math__divisibility_and_gcd",
+      "text": {
+        "en": "Let $n = 7$. Find the greatest common divisor of $n^2 - 1$ and $n + 1$.",
+        "de": "Sei $n = 7$. Finde den größten gemeinsamen Teiler von $n^2 - 1$ und $n + 1$.",
+        "tr": "$n = 7$ olsun. $n^2 - 1$ ve $n + 1$ sayılarının en büyük ortak bölenini bulun.",
+        "es": "Sea $n = 7$. Halla el máximo común divisor de $n^2 - 1$ y $n + 1$."
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "greatest_common_divisor",
+          "text": {
+            "en": "greatest common divisor",
+            "de": "größten gemeinsamen Teiler",
+            "tr": "en büyük ortak bölen",
+            "es": "máximo común divisor"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_discrete_math__divisibility_and_gcd__g2",
+      "concept": "uni_discrete_math__divisibility_and_gcd",
+      "text": {
+        "en": "What is the remainder when 47 is divided by 5?",
+        "de": "Was ist der Rest, wenn 47 durch 5 geteilt wird?",
+        "tr": "47 sayısının 5'e bölümünden kalan kaçtır?",
+        "es": "¿Cuál es el resto de dividir 47 entre 5?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "remainder",
+          "text": {
+            "en": "remainder",
+            "de": "Rest",
+            "tr": "kalan",
+            "es": "resto"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_discrete_math__divisibility_and_gcd__g3",
+      "concept": "uni_discrete_math__divisibility_and_gcd",
+      "text": {
+        "en": "Let $n = 5$. Find the greatest common divisor of $n^2 - 1$ and $n + 1$.",
+        "de": "Sei $n = 5$. Finde den größten gemeinsamen Teiler von $n^2 - 1$ und $n + 1$.",
+        "tr": "$n = 5$ olsun. $n^2 - 1$ ve $n + 1$ sayılarının en büyük ortak bölenini bulun.",
+        "es": "Sea $n = 5$. Halla el máximo común divisor de $n^2 - 1$ y $n + 1$."
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "greatest_common_divisor",
+          "text": {
+            "en": "greatest common divisor",
+            "de": "größten gemeinsamen Teiler",
+            "tr": "en büyük ortak bölen",
+            "es": "máximo común divisor"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_discrete_math__divisibility_and_gcd__g4",
+      "concept": "uni_discrete_math__divisibility_and_gcd",
+      "text": {
+        "en": "Find the greatest common divisor of 84 and 36.",
+        "de": "Finde den größten gemeinsamen Teiler von 84 und 36.",
+        "tr": "84 ve 36 sayılarının en büyük ortak bölenini bulun.",
+        "es": "Halla el máximo común divisor de 84 y 36."
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "greatest_common_divisor",
+          "text": {
+            "en": "greatest common divisor",
+            "de": "größten gemeinsamen Teiler",
+            "tr": "en büyük ortak bölen",
+            "es": "máximo común divisor"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_discrete_math__divisibility_and_gcd__g5",
+      "concept": "uni_discrete_math__divisibility_and_gcd",
+      "text": {
+        "en": "Find the greatest common divisor of 45 and 70.",
+        "de": "Finde den größten gemeinsamen Teiler von 45 und 70.",
+        "tr": "45 ve 70 sayılarının en büyük ortak bölenini bulun.",
+        "es": "Halla el máximo común divisor de 45 y 70."
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "greatest_common_divisor",
+          "text": {
+            "en": "greatest common divisor",
+            "de": "größten gemeinsamen Teiler",
+            "tr": "en büyük ortak bölen",
+            "es": "máximo común divisor"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_discrete_math__divisibility_and_gcd__g6",
+      "concept": "uni_discrete_math__divisibility_and_gcd",
+      "text": {
+        "en": "How many positive divisors does 12 have?",
+        "de": "Wie viele positive Teiler hat 12?",
+        "tr": "12 sayısının kaç tane pozitif böleni vardır?",
+        "es": "¿Cuántos divisores positivos tiene 12?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "divisors",
+          "text": {
+            "en": "divisors",
+            "de": "Teiler",
+            "tr": "bölen",
+            "es": "divisores"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_discrete_math__divisibility_and_gcd__g7",
+      "concept": "uni_discrete_math__divisibility_and_gcd",
+      "text": {
+        "en": "Find the greatest common divisor of 12 and 18.",
+        "de": "Finde den größten gemeinsamen Teiler von 12 und 18.",
+        "tr": "12 ve 18 sayılarının en büyük ortak bölenini bulun.",
+        "es": "Halla el máximo común divisor de 12 y 18."
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "greatest_common_divisor",
+          "text": {
+            "en": "greatest common divisor",
+            "de": "größten gemeinsamen Teiler",
+            "tr": "en büyük ortak bölen",
+            "es": "máximo común divisor"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_discrete_math__divisibility_and_gcd__g8",
+      "concept": "uni_discrete_math__divisibility_and_gcd",
+      "text": {
+        "en": "What is the remainder when 100 is divided by 7?",
+        "de": "Was ist der Rest, wenn 100 durch 7 geteilt wird?",
+        "tr": "100 sayısının 7'ye bölümünden kalan kaçtır?",
+        "es": "¿Cuál es el resto de dividir 100 entre 7?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "remainder",
+          "text": {
+            "en": "remainder",
+            "de": "Rest",
+            "tr": "kalan",
+            "es": "resto"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

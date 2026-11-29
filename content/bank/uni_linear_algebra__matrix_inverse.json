@@ -1,0 +1,75 @@
+{
+  "concept": "uni_linear_algebra__matrix_inverse",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 14,
+    "accepted_by_check": 2
+  },
+  "questions": [
+    {
+      "id": "uni_linear_algebra__matrix_inverse__g1",
+      "concept": "uni_linear_algebra__matrix_inverse",
+      "text": {
+        "en": "Let $A = \\begin{pmatrix} 1 & 1 \\\\ 0 & 2 \\end{pmatrix}$ and $\\mathbf{x} = A^{-1}\\mathbf{v}$ where $\\mathbf{v} = \\begin{pmatrix} 5 \\\\ 4 \\end{pmatrix}$. Find the first entry of $\\mathbf{x}$.",
+        "de": "Sei $A = \\begin{pmatrix} 1 & 1 \\\\ 0 & 2 \\end{pmatrix}$ und $\\mathbf{x} = A^{-1}\\mathbf{v}$ mit $\\mathbf{v} = \\begin{pmatrix} 5 \\\\ 4 \\end{pmatrix}$. Finde den ersten Eintrag von $\\mathbf{x}$.",
+        "tr": "$A = \\begin{pmatrix} 1 & 1 \\\\ 0 & 2 \\end{pmatrix}$ ve $\\mathbf{x} = A^{-1}\\mathbf{v}$ olsun, burada $\\mathbf{v} = \\begin{pmatrix} 5 \\\\ 4 \\end{pmatrix}$. $\\mathbf{x}$ vektörünün birinci girdisini bulun.",
+        "es": "Sea $A = \\begin{pmatrix} 1 & 1 \\\\ 0 & 2 \\end{pmatrix}$ y $\\mathbf{x} = A^{-1}\\mathbf{v}$ donde $\\mathbf{v} = \\begin{pmatrix} 5 \\\\ 4 \\end{pmatrix}$. Halla la primera componente de $\\mathbf{x}$."
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "entry",
+          "text": {
+            "en": "entry",
+            "de": "Eintrag",
+            "tr": "girdisini",
+            "es": "componente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__matrix_inverse__g2",
+      "concept": "uni_linear_algebra__matrix_inverse",
+      "text": {
+        "en": "Let $A = \\begin{pmatrix} 2 & 1 \\\\ 1 & 1 \\end{pmatrix}$ and $\\mathbf{x} = A^{-1}\\mathbf{v}$ where $\\mathbf{v} = \\begin{pmatrix} 3 \\\\ 1 \\end{pmatrix}$. Find the first entry of $\\mathbf{x}$.",
+        "de": "Sei $A = \\begin{pmatrix} 2 & 1 \\\\ 1 & 1 \\end{pmatrix}$ und $\\mathbf{x} = A^{-1}\\mathbf{v}$ mit $\\mathbf{v} = \\begin{pmatrix} 3 \\\\ 1 \\end{pmatrix}$. Finde den ersten Eintrag von $\\mathbf{x}$.",
+        "tr": "$A = \\begin{pmatrix} 2 & 1 \\\\ 1 & 1 \\end{pmatrix}$ ve $\\mathbf{x} = A^{-1}\\mathbf{v}$ olsun, burada $\\mathbf{v} = \\begin{pmatrix} 3 \\\\ 1 \\end{pmatrix}$. $\\mathbf{x}$ vektörünün birinci girdisini bulun.",
+        "es": "Sea $A = \\begin{pmatrix} 2 & 1 \\\\ 1 & 1 \\end{pmatrix}$ y $\\mathbf{x} = A^{-1}\\mathbf{v}$ donde $\\mathbf{v} = \\begin{pmatrix} 3 \\\\ 1 \\end{pmatrix}$. Halla la primera componente de $\\mathbf{x}$."
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "entry",
+          "text": {
+            "en": "entry",
+            "de": "Eintrag",
+            "tr": "girdisini",
+            "es": "componente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

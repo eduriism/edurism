@@ -1,0 +1,6 @@
+{
+  "concept": "ccss_hss_id_b_6_c",
+  "assessable": false,
+  "reason": "Fitting a linear function to a scatter plot is a judgement-based, data-driven procedure (choosing a line of best fit, often by calculator regression). It cannot be checked reliably with one short question that has a single exact numeric answer, because different reasonable lines give different values. The prerequisite skills (fitting a line by eye, checking residuals) are instead assessed separately.",
+  "questions": []
+}

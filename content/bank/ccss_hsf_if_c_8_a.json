@@ -1,0 +1,247 @@
+{
+  "concept": "ccss_hsf_if_c_8_a",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_hsf_if_c_8_a__g1",
+      "concept": "ccss_hsf_if_c_8_a",
+      "text": {
+        "en": "Find the larger zero of $f(x) = (x - 7)(x + 3)$.",
+        "de": "Finde die größere Nullstelle von $f(x) = (x - 7)(x + 3)$.",
+        "tr": "$f(x) = (x - 7)(x + 3)$ fonksiyonunun büyük sıfırını bulun.",
+        "es": "Encuentra el cero mayor de $f(x) = (x - 7)(x + 3)$."
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "zero",
+          "text": {
+            "en": "zero",
+            "de": "Nullstelle",
+            "tr": "sıfırını",
+            "es": "cero"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_c_8_a__g2",
+      "concept": "ccss_hsf_if_c_8_a",
+      "text": {
+        "en": "Find the larger zero of $f(x) = (x - 5)(x + 2)$.",
+        "de": "Finde die größere Nullstelle von $f(x) = (x - 5)(x + 2)$.",
+        "tr": "$f(x) = (x - 5)(x + 2)$ fonksiyonunun büyük sıfırını bulun.",
+        "es": "Encuentra el cero mayor de $f(x) = (x - 5)(x + 2)$."
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "zero",
+          "text": {
+            "en": "zero",
+            "de": "Nullstelle",
+            "tr": "sıfırını",
+            "es": "cero"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_c_8_a__g3",
+      "concept": "ccss_hsf_if_c_8_a",
+      "text": {
+        "en": "A quadratic $f(x) = x^2 - 6x + 4$ has its axis of symmetry at $x = m$. What is $m$?",
+        "de": "Eine quadratische Funktion $f(x) = x^2 - 6x + 4$ hat ihre Symmetrieachse bei $x = m$. Was ist $m$?",
+        "tr": "$f(x) = x^2 - 6x + 4$ kare fonksiyonunun simetri ekseni $x = m$ noktasındadır. $m$ kaçtır?",
+        "es": "Una cuadrática $f(x) = x^2 - 6x + 4$ tiene su eje de simetría en $x = m$. ¿Cuánto vale $m$?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "axis",
+          "text": {
+            "en": "axis",
+            "de": "Symmetrieachse",
+            "tr": "simetri ekseni",
+            "es": "eje"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_c_8_a__g4",
+      "concept": "ccss_hsf_if_c_8_a",
+      "text": {
+        "en": "Write $x^2 + 10x$ as $(x + h)^2 - k$. What is the value of $k$?",
+        "de": "Schreibe $x^2 + 10x$ in der Form $(x + h)^2 - k$. Was ist der Wert von $k$?",
+        "tr": "$x^2 + 10x$ ifadesini $(x + h)^2 - k$ biçiminde yazın. $k$ değeri nedir?",
+        "es": "Escribe $x^2 + 10x$ como $(x + h)^2 - k$. ¿Cuál es el valor de $k$?"
+      },
+      "answer": "25",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_c_8_a__g5",
+      "concept": "ccss_hsf_if_c_8_a",
+      "text": {
+        "en": "The function $f(x) = x^2 - 7x + 12$ has zeros $r$ and $t$ with $r < t$. What is $t$?",
+        "de": "Die Funktion $f(x) = x^2 - 7x + 12$ hat die Nullstellen $r$ und $t$ mit $r < t$. Was ist $t$?",
+        "tr": "$f(x) = x^2 - 7x + 12$ fonksiyonunun $r < t$ olacak şekilde sıfırları $r$ ve $t$'dir. $t$ kaçtır?",
+        "es": "La función $f(x) = x^2 - 7x + 12$ tiene ceros $r$ y $t$ con $r < t$. ¿Cuánto vale $t$?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "zero",
+          "text": {
+            "en": "zeros",
+            "de": "Nullstellen",
+            "tr": "sıfırları",
+            "es": "ceros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_c_8_a__g6",
+      "concept": "ccss_hsf_if_c_8_a",
+      "text": {
+        "en": "The function $f(x) = x^2 - 8x + 15$ has zeros $r$ and $t$ with $r < t$. What is $t$?",
+        "de": "Die Funktion $f(x) = x^2 - 8x + 15$ hat die Nullstellen $r$ und $t$ mit $r < t$. Was ist $t$?",
+        "tr": "$f(x) = x^2 - 8x + 15$ fonksiyonunun $r < t$ olacak şekilde sıfırları $r$ ve $t$'dir. $t$ kaçtır?",
+        "es": "La función $f(x) = x^2 - 8x + 15$ tiene ceros $r$ y $t$ con $r < t$. ¿Cuánto vale $t$?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "zero",
+          "text": {
+            "en": "zeros",
+            "de": "Nullstellen",
+            "tr": "sıfırları",
+            "es": "ceros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_c_8_a__g7",
+      "concept": "ccss_hsf_if_c_8_a",
+      "text": {
+        "en": "Write $x^2 + 6x$ as $(x + h)^2 - k$. What is the value of $k$?",
+        "de": "Schreibe $x^2 + 6x$ in der Form $(x + h)^2 - k$. Was ist der Wert von $k$?",
+        "tr": "$x^2 + 6x$ ifadesini $(x + h)^2 - k$ biçiminde yazın. $k$ değeri nedir?",
+        "es": "Escribe $x^2 + 6x$ como $(x + h)^2 - k$. ¿Cuál es el valor de $k$?"
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_c_8_a__g8",
+      "concept": "ccss_hsf_if_c_8_a",
+      "text": {
+        "en": "The height of a ball in metres is $h(t) = -t^2 + 6t$, where $t$ is time in seconds. At what time in seconds is the height greatest?",
+        "de": "Die Höhe eines Balls in Metern ist $h(t) = -t^2 + 6t$, wobei $t$ die Zeit in Sekunden ist. Zu welcher Zeit in Sekunden ist die Höhe am größten?",
+        "tr": "Bir topun metre cinsinden yüksekliği $h(t) = -t^2 + 6t$ ile verilir; burada $t$ saniye cinsinden zamandır. Yükseklik en büyük olduğunda zaman kaç saniyedir?",
+        "es": "La altura de una pelota en metros es $h(t) = -t^2 + 6t$, donde $t$ es el tiempo en segundos. ¿En qué instante, en segundos, la altura es mayor?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "height",
+          "text": {
+            "en": "height",
+            "de": "Höhe",
+            "tr": "yükseklik",
+            "es": "altura"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

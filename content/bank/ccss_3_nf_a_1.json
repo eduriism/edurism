@@ -1,0 +1,267 @@
+{
+  "concept": "ccss_3_nf_a_1",
+  "assessable": true,
+  "stats": {
+    "candidates": 14,
+    "rejected_by_code": 0,
+    "accepted_by_check": 9
+  },
+  "questions": [
+    {
+      "id": "ccss_3_nf_a_1__g1",
+      "concept": "ccss_3_nf_a_1",
+      "text": {
+        "en": "A ribbon is divided into 8 equal parts. What fraction of the ribbon is 5 of these parts?",
+        "de": "Ein Band ist in 8 gleich große Teile geteilt. Welcher Bruchteil des Bandes sind 5 dieser Teile?",
+        "tr": "Bir şerit 8 eşit parçaya bölünmüştür. Bu parçalardan 5 tanesi şeridin hangi kesridir?",
+        "es": "Una cinta se divide en 8 partes iguales. ¿Qué fracción de la cinta son 5 de estas partes?"
+      },
+      "answer": "0.625",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "parts",
+          "text": {
+            "en": "parts",
+            "de": "Teile",
+            "tr": "parçaya",
+            "es": "partes"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_nf_a_1__g2",
+      "concept": "ccss_3_nf_a_1",
+      "text": {
+        "en": "A ribbon is divided into 5 equal parts. What fraction of the ribbon is 3 of these parts?",
+        "de": "Ein Band ist in 5 gleich große Teile geteilt. Welcher Bruchteil des Bandes sind 3 dieser Teile?",
+        "tr": "Bir şerit 5 eşit parçaya bölünmüştür. Bu parçalardan 3 tanesi şeridin hangi kesridir?",
+        "es": "Una cinta se divide en 5 partes iguales. ¿Qué fracción de la cinta son 3 de estas partes?"
+      },
+      "answer": "0.6",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "parts",
+          "text": {
+            "en": "parts",
+            "de": "Teile",
+            "tr": "parçaya",
+            "es": "partes"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_nf_a_1__g3",
+      "concept": "ccss_3_nf_a_1",
+      "text": {
+        "en": "A ribbon is divided into 7 equal parts. What fraction of the ribbon is 2 of these parts? Give the answer as a fraction.",
+        "de": "Ein Band ist in 7 gleich große Teile geteilt. Welcher Bruchteil des Bandes sind 2 dieser Teile? Gib die Antwort als Bruch an.",
+        "tr": "Bir şerit 7 eşit parçaya bölünmüştür. Bu parçalardan 2 tanesi şeridin hangi kesridir? Cevabı kesir olarak yazınız.",
+        "es": "Una cinta se divide en 7 partes iguales. ¿Qué fracción de la cinta son 2 de estas partes? Da la respuesta como fracción."
+      },
+      "answer": "2/7",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "parts",
+          "text": {
+            "en": "parts",
+            "de": "Teile",
+            "tr": "parçaya",
+            "es": "partes"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_nf_a_1__g4",
+      "concept": "ccss_3_nf_a_1",
+      "text": {
+        "en": "A cake is cut into 4 equal pieces. What fraction of the cake is one piece?",
+        "de": "Ein Kuchen wird in 4 gleich große Stücke geschnitten. Welcher Bruchteil des Kuchens ist ein Stück?",
+        "tr": "Bir pasta 4 eşit dilime kesilmiştir. Bir dilim pastanın hangi kesridir?",
+        "es": "Un pastel se corta en 4 trozos iguales. ¿Qué fracción del pastel es un trozo?"
+      },
+      "answer": "0.25",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "equal_pieces",
+          "text": {
+            "en": "equal pieces",
+            "de": "gleich große Stücke",
+            "tr": "eşit dilime",
+            "es": "trozos iguales"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_nf_a_1__g5",
+      "concept": "ccss_3_nf_a_1",
+      "text": {
+        "en": "A cake is cut into 8 equal pieces. What fraction of the cake is one piece?",
+        "de": "Ein Kuchen wird in 8 gleich große Stücke geschnitten. Welcher Bruchteil des Kuchens ist ein Stück?",
+        "tr": "Bir pasta 8 eşit dilime kesilmiştir. Bir dilim pastanın hangi kesridir?",
+        "es": "Un pastel se corta en 8 trozos iguales. ¿Qué fracción del pastel es un trozo?"
+      },
+      "answer": "0.125",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "equal_pieces",
+          "text": {
+            "en": "equal pieces",
+            "de": "gleich große Stücke",
+            "tr": "eşit dilime",
+            "es": "trozos iguales"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_nf_a_1__g6",
+      "concept": "ccss_3_nf_a_1",
+      "text": {
+        "en": "A rope is 4 m long and is cut into 4 equal pieces. How long is 3 of these pieces together, in metres?",
+        "de": "Ein Seil ist 4 m lang und wird in 4 gleich große Stücke geschnitten. Wie lang sind 3 dieser Stücke zusammen, in Metern?",
+        "tr": "Bir ip 4 m uzunluğundadır ve 4 eşit parçaya kesilmiştir. Bu parçalardan 3 tanesi birlikte kaç metre uzunluğundadır?",
+        "es": "Una cuerda mide 4 m de largo y se corta en 4 trozos iguales. ¿Cuánto miden 3 de estos trozos juntos, en metros?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "pieces",
+          "text": {
+            "en": "pieces",
+            "de": "Stücke",
+            "tr": "parçaya",
+            "es": "trozos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_nf_a_1__g7",
+      "concept": "ccss_3_nf_a_1",
+      "text": {
+        "en": "A cake is cut into 6 equal pieces. What fraction of the cake is one piece? Give the answer as a fraction.",
+        "de": "Ein Kuchen wird in 6 gleich große Stücke geschnitten. Welcher Bruchteil des Kuchens ist ein Stück? Gib die Antwort als Bruch an.",
+        "tr": "Bir pasta 6 eşit dilime kesilmiştir. Bir dilim pastanın hangi kesridir? Cevabı kesir olarak yazınız.",
+        "es": "Un pastel se corta en 6 trozos iguales. ¿Qué fracción del pastel es un trozo? Da la respuesta como fracción."
+      },
+      "answer": "1/6",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "equal_pieces",
+          "text": {
+            "en": "equal pieces",
+            "de": "gleich große Stücke",
+            "tr": "eşit dilime",
+            "es": "trozos iguales"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_nf_a_1__g8",
+      "concept": "ccss_3_nf_a_1",
+      "text": {
+        "en": "A rope is 5 m long and is cut into 5 equal pieces. How long is 2 of these pieces together, in metres?",
+        "de": "Ein Seil ist 5 m lang und wird in 5 gleich große Stücke geschnitten. Wie lang sind 2 dieser Stücke zusammen, in Metern?",
+        "tr": "Bir ip 5 m uzunluğundadır ve 5 eşit parçaya kesilmiştir. Bu parçalardan 2 tanesi birlikte kaç metre uzunluğundadır?",
+        "es": "Una cuerda mide 5 m de largo y se corta en 5 trozos iguales. ¿Cuánto miden 2 de estos trozos juntos, en metros?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "pieces",
+          "text": {
+            "en": "pieces",
+            "de": "Stücke",
+            "tr": "parçaya",
+            "es": "trozos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

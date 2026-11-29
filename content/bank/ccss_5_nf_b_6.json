@@ -1,0 +1,235 @@
+{
+  "concept": "ccss_5_nf_b_6",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 7
+  },
+  "questions": [
+    {
+      "id": "ccss_5_nf_b_6__g1",
+      "concept": "ccss_5_nf_b_6",
+      "text": {
+        "en": "Mia walks 4 kilometres. Then she walks 1/2 of that distance again. How many kilometres does she walk in total?",
+        "tr": "Mia 4 kilometre yürür. Sonra bu mesafenin 1/2 kadarını daha yürür. Toplamda kaç kilometre yürür?",
+        "es": "Mía camina 4 kilómetros. Luego camina 1/2 de esa distancia otra vez. ¿Cuántos kilómetros camina en total?",
+        "de": "Mia geht 4 Kilometer. Dann geht sie noch einmal 1/2 dieser Strecke. Wie viele Kilometer geht sie insgesamt?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "distance",
+          "text": {
+            "en": "distance",
+            "tr": "mesafenin",
+            "es": "distancia",
+            "de": "Strecke"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nf_b_6__g2",
+      "concept": "ccss_5_nf_b_6",
+      "text": {
+        "en": "A rope is 15 metres long. You cut off 3/5 of its length. How many metres did you cut off?",
+        "tr": "Bir ip 15 metre uzunluğundadır. Uzunluğunun 3/5 kadarını kesersin. Kaç metre kesmiş olursun?",
+        "es": "Una cuerda mide 15 metros de largo. Cortas 3/5 de su longitud. ¿Cuántos metros cortaste?",
+        "de": "Ein Seil ist 15 Meter lang. Du schneidest 3/5 seiner Länge ab. Wie viele Meter hast du abgeschnitten?"
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rope",
+          "text": {
+            "en": "rope",
+            "tr": "ip",
+            "es": "cuerda",
+            "de": "Seil"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nf_b_6__g3",
+      "concept": "ccss_5_nf_b_6",
+      "text": {
+        "en": "Mia walks 6 kilometres. Then she walks 1/3 of that distance again. How many kilometres does she walk in total?",
+        "tr": "Mia 6 kilometre yürür. Sonra bu mesafenin 1/3 kadarını daha yürür. Toplamda kaç kilometre yürür?",
+        "es": "Mía camina 6 kilómetros. Luego camina 1/3 de esa distancia otra vez. ¿Cuántos kilómetros camina en total?",
+        "de": "Mia geht 6 Kilometer. Dann geht sie noch einmal 1/3 dieser Strecke. Wie viele Kilometer geht sie insgesamt?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "distance",
+          "text": {
+            "en": "distance",
+            "tr": "mesafenin",
+            "es": "distancia",
+            "de": "Strecke"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nf_b_6__g4",
+      "concept": "ccss_5_nf_b_6",
+      "text": {
+        "en": "A recipe needs 2/3 of a cup of sugar. You make it 5 times. How many cups of sugar do you need? Give the answer as a fraction.",
+        "tr": "Bir tarifte 2/3 fincan şeker gerekir. Bunu 5 kez yaparsın. Kaç fincan şekere ihtiyacın olur? Cevabı kesir olarak yaz.",
+        "es": "Una receta necesita 2/3 de taza de azúcar. La haces 5 veces. ¿Cuántas tazas de azúcar necesitas? Da la respuesta como fracción.",
+        "de": "Ein Rezept braucht 2/3 einer Tasse Zucker. Du machst es 5-mal. Wie viele Tassen Zucker brauchst du? Gib die Antwort als Bruch an."
+      },
+      "answer": "10/3",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "cup",
+          "text": {
+            "en": "cup",
+            "tr": "fincan",
+            "es": "taza",
+            "de": "Tasse"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nf_b_6__g5",
+      "concept": "ccss_5_nf_b_6",
+      "text": {
+        "en": "Mia walks 5 kilometres. Then she walks 2/5 of that distance again. How many kilometres does she walk in total?",
+        "tr": "Mia 5 kilometre yürür. Sonra bu mesafenin 2/5 kadarını daha yürür. Toplamda kaç kilometre yürür?",
+        "es": "Mía camina 5 kilómetros. Luego camina 2/5 de esa distancia otra vez. ¿Cuántos kilómetros camina en total?",
+        "de": "Mia geht 5 Kilometer. Dann geht sie noch einmal 2/5 dieser Strecke. Wie viele Kilometer geht sie insgesamt?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "distance",
+          "text": {
+            "en": "distance",
+            "tr": "mesafenin",
+            "es": "distancia",
+            "de": "Strecke"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nf_b_6__g6",
+      "concept": "ccss_5_nf_b_6",
+      "text": {
+        "en": "A rope is 20 metres long. You cut off 3/4 of its length. How many metres did you cut off?",
+        "tr": "Bir ip 20 metre uzunluğundadır. Uzunluğunun 3/4 kadarını kesersin. Kaç metre kesmiş olursun?",
+        "es": "Una cuerda mide 20 metros de largo. Cortas 3/4 de su longitud. ¿Cuántos metros cortaste?",
+        "de": "Ein Seil ist 20 Meter lang. Du schneidest 3/4 seiner Länge ab. Wie viele Meter hast du abgeschnitten?"
+      },
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rope",
+          "text": {
+            "en": "rope",
+            "tr": "ip",
+            "es": "cuerda",
+            "de": "Seil"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nf_b_6__g7",
+      "concept": "ccss_5_nf_b_6",
+      "text": {
+        "en": "A rope is 12 metres long. You cut off 2/3 of its length. How many metres did you cut off?",
+        "de": "Ein Seil ist 12 Meter lang. Du schneidest 2/3 seiner Länge ab. Wie viele Meter hast du abgeschnitten?",
+        "tr": "Bir ip 12 metre uzunluğundadır. Uzunluğunun 2/3 kadarını kesersin. Kaç metre kesmiş olursun?",
+        "es": "Una cuerda mide 12 metros de largo. Cortas 2/3 de su longitud. ¿Cuántos metros cortaste?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rope",
+          "text": {
+            "en": "rope",
+            "de": "Seil",
+            "tr": "ip",
+            "es": "cuerda"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

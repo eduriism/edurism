@@ -1,0 +1,6 @@
+{
+  "concept": "ccss_1_g_a_3",
+  "assessable": false,
+  "reason": "The concept is about partitioning circles and rectangles into equal shares and naming them (halves, fourths, quarters). Partitioning is a drawing/construction task and cannot be checked with a short text question that has a single numeric answer. Text-only questions on \"what fraction is one share\" would test fraction knowledge rather than this partitioning concept, so the concept is set as not assessable.",
+  "questions": []
+}

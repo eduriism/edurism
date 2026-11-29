@@ -1,0 +1,187 @@
+{
+  "concept": "ccss_8_ee_a_1",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 9
+  },
+  "questions": [
+    {
+      "id": "ccss_8_ee_a_1__g1",
+      "concept": "ccss_8_ee_a_1",
+      "text": {
+        "en": "Find the value of $\\left(3^{2}\\right)^{-1}$. Give the answer as a fraction.",
+        "de": "Berechne den Wert von $\\left(3^{2}\\right)^{-1}$. Gib die Antwort als Bruch an.",
+        "tr": "$\\left(3^{2}\\right)^{-1}$ değerini bulun. Cevabı kesir olarak verin.",
+        "es": "Calcula el valor de $\\left(3^{2}\\right)^{-1}$. Da la respuesta como fracción."
+      },
+      "answer": "1/9",
+      "answer_type": "fraction",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_a_1__g2",
+      "concept": "ccss_8_ee_a_1",
+      "text": {
+        "en": "Find the value of $\\left(3^{-2}\\right)^{-1}$.",
+        "de": "Berechne den Wert von $\\left(3^{-2}\\right)^{-1}$.",
+        "tr": "$\\left(3^{-2}\\right)^{-1}$ değerini bulun.",
+        "es": "Calcula el valor de $\\left(3^{-2}\\right)^{-1}$."
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_a_1__g3",
+      "concept": "ccss_8_ee_a_1",
+      "text": {
+        "en": "Find the value of $\\frac{5^{3}}{5^{-2}}$.",
+        "de": "Berechne den Wert von $\\frac{5^{3}}{5^{-2}}$.",
+        "tr": "$\\frac{5^{3}}{5^{-2}}$ değerini bulun.",
+        "es": "Calcula el valor de $\\frac{5^{3}}{5^{-2}}$."
+      },
+      "answer": "3125",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_a_1__g4",
+      "concept": "ccss_8_ee_a_1",
+      "text": {
+        "en": "Find the value of $\\left(3^{-1}\\right)^{2}$. Give the answer as a fraction.",
+        "de": "Berechne den Wert von $\\left(3^{-1}\\right)^{2}$. Gib die Antwort als Bruch an.",
+        "tr": "$\\left(3^{-1}\\right)^{2}$ değerini bulun. Cevabı kesir olarak verin.",
+        "es": "Calcula el valor de $\\left(3^{-1}\\right)^{2}$. Da la respuesta como fracción."
+      },
+      "answer": "1/9",
+      "answer_type": "fraction",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_a_1__g5",
+      "concept": "ccss_8_ee_a_1",
+      "text": {
+        "en": "A student writes $\\left(\\frac{{2}}{{3}}\\right)^{-1}$. Find its value.",
+        "de": "Ein Schüler schreibt $\\left(\\frac{{2}}{{3}}\\right)^{-1}$. Berechne den Wert.",
+        "tr": "Bir öğrenci $\\left(\\frac{{2}}{{3}}\\right)^{-1}$ yazıyor. Değerini bulun.",
+        "es": "Un estudiante escribe $\\left(\\frac{{2}}{{3}}\\right)^{-1}$. Calcula su valor."
+      },
+      "answer": "1.5",
+      "answer_type": "decimal",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_a_1__g6",
+      "concept": "ccss_8_ee_a_1",
+      "text": {
+        "en": "A student writes $\\left(\\frac{{2}}{{3}}\\right)^{-2}$. Find its value.",
+        "de": "Ein Schüler schreibt $\\left(\\frac{{2}}{{3}}\\right)^{-2}$. Berechne den Wert.",
+        "tr": "Bir öğrenci $\\left(\\frac{{2}}{{3}}\\right)^{-2}$ yazıyor. Değerini bulun.",
+        "es": "Un estudiante escribe $\\left(\\frac{{2}}{{3}}\\right)^{-2}$. Calcula su valor."
+      },
+      "answer": "2.25",
+      "answer_type": "decimal",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_a_1__g7",
+      "concept": "ccss_8_ee_a_1",
+      "text": {
+        "en": "Find the value of $\\frac{5^{-1}}{5^{2}}$.",
+        "de": "Berechne den Wert von $\\frac{5^{-1}}{5^{2}}$.",
+        "tr": "$\\frac{5^{-1}}{5^{2}}$ değerini bulun.",
+        "es": "Calcula el valor de $\\frac{5^{-1}}{5^{2}}$."
+      },
+      "answer": "0.008",
+      "answer_type": "decimal",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_a_1__g8",
+      "concept": "ccss_8_ee_a_1",
+      "text": {
+        "en": "Find the value of $\\frac{5^{2}}{5^{4}}$.",
+        "de": "Berechne den Wert von $\\frac{5^{2}}{5^{4}}$.",
+        "tr": "$\\frac{5^{2}}{5^{4}}$ değerini bulun.",
+        "es": "Calcula el valor de $\\frac{5^{2}}{5^{4}}$."
+      },
+      "answer": "0.04",
+      "answer_type": "decimal",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

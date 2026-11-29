@@ -1,0 +1,235 @@
+{
+  "concept": "ccss_hsf_tf_c_9",
+  "assessable": true,
+  "stats": {
+    "candidates": 22,
+    "rejected_by_code": 0,
+    "accepted_by_check": 7
+  },
+  "questions": [
+    {
+      "id": "ccss_hsf_tf_c_9__g1",
+      "concept": "ccss_hsf_tf_c_9",
+      "text": {
+        "en": "Let $\\sin A = 8/17$ and $\\cos A = 15/17$, with $A$ acute. Let $\\sin B = 3/5$ and $\\cos B = 4/5$, with $B$ acute. Find $\\cos(A - B)$. Give the answer as a fraction.",
+        "de": "Es sei $\\sin A = 8/17$ und $\\cos A = 15/17$, wobei $A$ ein spitzer Winkel ist. Es sei $\\sin B = 3/5$ und $\\cos B = 4/5$, wobei $B$ ein spitzer Winkel ist. Berechne $\\cos(A - B)$. Gib die Antwort als Bruch an.",
+        "tr": "$\\sin A = 8/17$ ve $\\cos A = 15/17$, burada $A$ dar açı. $\\sin B = 3/5$ ve $\\cos B = 4/5$, burada $B$ dar açı. $\\cos(A - B)$ değerini bulun. Cevabı kesir olarak verin.",
+        "es": "Sea $\\sin A = 8/17$ y $\\cos A = 15/17$, con $A$ agudo. Sea $\\sin B = 3/5$ y $\\cos B = 4/5$, con $B$ agudo. Halla $\\cos(A - B)$. Da la respuesta como fracción."
+      },
+      "answer": "84/85",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "acute",
+          "text": {
+            "en": "acute",
+            "de": "spitzer",
+            "tr": "dar",
+            "es": "agudo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_tf_c_9__g2",
+      "concept": "ccss_hsf_tf_c_9",
+      "text": {
+        "en": "Let $\\sin A = 3/5$ and $\\cos A = 4/5$, with $A$ acute. Let $\\cos B = 12/13$ and $\\sin B = 5/13$, with $B$ acute. Find $\\sin(A - B)$. Give the answer as a fraction.",
+        "de": "Es sei $\\sin A = 3/5$ und $\\cos A = 4/5$, wobei $A$ ein spitzer Winkel ist. Es sei $\\cos B = 12/13$ und $\\sin B = 5/13$, wobei $B$ ein spitzer Winkel ist. Berechne $\\sin(A - B)$. Gib die Antwort als Bruch an.",
+        "tr": "$\\sin A = 3/5$ ve $\\cos A = 4/5$, burada $A$ dar açı. $\\cos B = 12/13$ ve $\\sin B = 5/13$, burada $B$ dar açı. $\\sin(A - B)$ değerini bulun. Cevabı kesir olarak verin.",
+        "es": "Sea $\\sin A = 3/5$ y $\\cos A = 4/5$, con $A$ agudo. Sea $\\cos B = 12/13$ y $\\sin B = 5/13$, con $B$ agudo. Halla $\\sin(A - B)$. Da la respuesta como fracción."
+      },
+      "answer": "16/65",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "acute",
+          "text": {
+            "en": "acute",
+            "de": "spitzer",
+            "tr": "dar",
+            "es": "agudo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_tf_c_9__g3",
+      "concept": "ccss_hsf_tf_c_9",
+      "text": {
+        "en": "Let $\\tan A = 1$ and $\\tan B = 2$. Find $\\tan(A + B)$ using the tangent addition formula.",
+        "de": "Es sei $\\tan A = 1$ und $\\tan B = 2$. Berechne $\\tan(A + B)$ mithilfe der Additionsformel für den Tangens.",
+        "tr": "$\\tan A = 1$ ve $\\tan B = 2$ olsun. Tanjant toplam formülünü kullanarak $\\tan(A + B)$ değerini bulun.",
+        "es": "Sea $\\tan A = 1$ y $\\tan B = 2$. Halla $\\tan(A + B)$ usando la fórmula de la tangente de una suma."
+      },
+      "answer": "-3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "tangent",
+          "text": {
+            "en": "tangent",
+            "de": "Tangens",
+            "tr": "tanjant",
+            "es": "tangente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_tf_c_9__g4",
+      "concept": "ccss_hsf_tf_c_9",
+      "text": {
+        "en": "Let $\\tan A = 1/2$ and $\\tan B = 1/3$. Using the tangent addition formula, find $\\tan(A + B)$.",
+        "de": "Es sei $\\tan A = 1/2$ und $\\tan B = 1/3$. Berechne mithilfe der Additionsformel für den Tangens $\\tan(A + B)$.",
+        "tr": "$\\tan A = 1/2$ ve $\\tan B = 1/3$ olsun. Tanjant toplam formülünü kullanarak $\\tan(A + B)$ değerini bulun.",
+        "es": "Sea $\\tan A = 1/2$ y $\\tan B = 1/3$. Usando la fórmula de la tangente de una suma, halla $\\tan(A + B)$."
+      },
+      "answer": "1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "tangent",
+          "text": {
+            "en": "tangent",
+            "de": "Tangens",
+            "tr": "tanjant",
+            "es": "tangente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_tf_c_9__g5",
+      "concept": "ccss_hsf_tf_c_9",
+      "text": {
+        "en": "Let $\\sin A = 5/13$ and $\\cos A = 12/13$, with $A$ acute. Let $\\sin B = 4/5$ and $\\cos B = 3/5$, with $B$ acute. Find $\\sin(A + B)$. Give the answer as a fraction.",
+        "de": "Es sei $\\sin A = 5/13$ und $\\cos A = 12/13$, wobei $A$ ein spitzer Winkel ist. Es sei $\\sin B = 4/5$ und $\\cos B = 3/5$, wobei $B$ ein spitzer Winkel ist. Berechne $\\sin(A + B)$. Gib die Antwort als Bruch an.",
+        "tr": "$\\sin A = 5/13$ ve $\\cos A = 12/13$, burada $A$ dar açı. $\\sin B = 4/5$ ve $\\cos B = 3/5$, burada $B$ dar açı. $\\sin(A + B)$ değerini bulun. Cevabı kesir olarak verin.",
+        "es": "Sea $\\sin A = 5/13$ y $\\cos A = 12/13$, con $A$ agudo. Sea $\\sin B = 4/5$ y $\\cos B = 3/5$, con $B$ agudo. Halla $\\sin(A + B)$. Da la respuesta como fracción."
+      },
+      "answer": "63/65",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "acute",
+          "text": {
+            "en": "acute",
+            "de": "spitzer",
+            "tr": "dar",
+            "es": "agudo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_tf_c_9__g6",
+      "concept": "ccss_hsf_tf_c_9",
+      "text": {
+        "en": "Let $\\sin A = 8/17$ and $\\cos A = 15/17$, with $A$ acute. Let $\\sin B = 3/5$ and $\\cos B = 4/5$, with $B$ acute. Find $\\sin(A + B)$. Give the answer as a fraction.",
+        "de": "Es sei $\\sin A = 8/17$ und $\\cos A = 15/17$, wobei $A$ ein spitzer Winkel ist. Es sei $\\sin B = 3/5$ und $\\cos B = 4/5$, wobei $B$ ein spitzer Winkel ist. Berechne $\\sin(A + B)$. Gib die Antwort als Bruch an.",
+        "tr": "$\\sin A = 8/17$ ve $\\cos A = 15/17$, burada $A$ dar açı. $\\sin B = 3/5$ ve $\\cos B = 4/5$, burada $B$ dar açı. $\\sin(A + B)$ değerini bulun. Cevabı kesir olarak verin.",
+        "es": "Sea $\\sin A = 8/17$ y $\\cos A = 15/17$, con $A$ agudo. Sea $\\sin B = 3/5$ y $\\cos B = 4/5$, con $B$ agudo. Halla $\\sin(A + B)$. Da la respuesta como fracción."
+      },
+      "answer": "77/85",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "acute",
+          "text": {
+            "en": "acute",
+            "de": "spitzer",
+            "tr": "dar",
+            "es": "agudo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_tf_c_9__g7",
+      "concept": "ccss_hsf_tf_c_9",
+      "text": {
+        "en": "Let $\\tan A = 1/2$ and $\\tan B = 1/3$. Find $\\tan(A + B)$ using the tangent addition formula.",
+        "de": "Es sei $\\tan A = 1/2$ und $\\tan B = 1/3$. Berechne $\\tan(A + B)$ mithilfe der Additionsformel für den Tangens.",
+        "tr": "$\\tan A = 1/2$ ve $\\tan B = 1/3$ olsun. Tanjant toplam formülünü kullanarak $\\tan(A + B)$ değerini bulun.",
+        "es": "Sea $\\tan A = 1/2$ y $\\tan B = 1/3$. Halla $\\tan(A + B)$ usando la fórmula de la tangente de una suma."
+      },
+      "answer": "1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "tangent",
+          "text": {
+            "en": "tangent",
+            "de": "Tangens",
+            "tr": "tanjant",
+            "es": "tangente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

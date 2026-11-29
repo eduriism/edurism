@@ -1,0 +1,187 @@
+{
+  "concept": "ccss_k_cc_a_1",
+  "assessable": true,
+  "stats": {
+    "candidates": 30,
+    "rejected_by_code": 0,
+    "accepted_by_check": 9
+  },
+  "questions": [
+    {
+      "id": "ccss_k_cc_a_1__g1",
+      "concept": "ccss_k_cc_a_1",
+      "text": {
+        "en": "Ali writes the number 57. Then he writes the numbers that come next, one at a time, up to the number 62. What is the last number he writes?",
+        "de": "Ali schreibt die Zahl 57. Dann schreibt er die nächsten Zahlen, eine nach der anderen, bis zur Zahl 62. Welche Zahl schreibt er zuletzt?",
+        "tr": "Ali 57 sayısını yazar. Sonra bir seferde bir tane olmak üzere, 62 sayısına kadar gelen sayıları yazar. Yazdığı son sayı hangisidir?",
+        "es": "Ali escribe el número 57. Después escribe los números que vienen a continuación, uno a la vez, hasta el número 62. ¿Cuál es el último número que escribe?"
+      },
+      "answer": "62",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_cc_a_1__g2",
+      "concept": "ccss_k_cc_a_1",
+      "text": {
+        "en": "A box holds 10 pencils. How many pencils are in 6 full boxes?",
+        "de": "In eine Schachtel passen 10 Stifte. Wie viele Stifte sind in 6 vollen Schachteln?",
+        "tr": "Bir kutuda 10 kalem vardır. 6 dolu kutuda kaç kalem vardır?",
+        "es": "Una caja contiene 10 lápices. ¿Cuántos lápices hay en 6 cajas llenas?"
+      },
+      "answer": "60",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_cc_a_1__g3",
+      "concept": "ccss_k_cc_a_1",
+      "text": {
+        "en": "Ali writes the number 91. Then he writes the numbers that come next, one at a time, up to the number 100. What is the last number he writes?",
+        "de": "Ali schreibt die Zahl 91. Dann schreibt er die nächsten Zahlen, eine nach der anderen, bis zur Zahl 100. Welche Zahl schreibt er zuletzt?",
+        "tr": "Ali 91 sayısını yazar. Sonra bir seferde bir tane olmak üzere, 100 sayısına kadar gelen sayıları yazar. Yazdığı son sayı hangisidir?",
+        "es": "Ali escribe el número 91. Después escribe los números que vienen a continuación, uno a la vez, hasta el número 100. ¿Cuál es el último número que escribe?"
+      },
+      "answer": "100",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_cc_a_1__g4",
+      "concept": "ccss_k_cc_a_1",
+      "text": {
+        "en": "Mia counts forward one at a time from 58. What number does she say when she is 7 numbers past 58?",
+        "de": "Mia zählt von 58 an vorwärts, eine Zahl nach der anderen. Welche Zahl sagt sie, wenn sie 7 Zahlen über 58 hinaus ist?",
+        "tr": "Mia 58'den başlayarak bir seferde bir tane olmak üzere ileriye doğru sayar. 58'in 7 sayı ilerisindeyken hangi sayıyı söyler?",
+        "es": "Mia cuenta hacia adelante de uno en uno desde el 58. ¿Qué número dice cuando va 7 números después del 58?"
+      },
+      "answer": "65",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_cc_a_1__g5",
+      "concept": "ccss_k_cc_a_1",
+      "text": {
+        "en": "A box holds 10 pencils. How many pencils are in 8 full boxes?",
+        "de": "In eine Schachtel passen 10 Stifte. Wie viele Stifte sind in 8 vollen Schachteln?",
+        "tr": "Bir kutuda 10 kalem vardır. 8 dolu kutuda kaç kalem vardır?",
+        "es": "Una caja contiene 10 lápices. ¿Cuántos lápices hay en 8 cajas llenas?"
+      },
+      "answer": "80",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_cc_a_1__g6",
+      "concept": "ccss_k_cc_a_1",
+      "text": {
+        "en": "Mia counts forward one at a time from 34. What number does she say when she is 7 numbers past 34?",
+        "de": "Mia zählt von 34 an vorwärts, eine Zahl nach der anderen. Welche Zahl sagt sie, wenn sie 7 Zahlen über 34 hinaus ist?",
+        "tr": "Mia 34'ten başlayarak bir seferde bir tane olmak üzere ileriye doğru sayar. 34'ün 7 sayı ilerisindeyken hangi sayıyı söyler?",
+        "es": "Mia cuenta hacia adelante de uno en uno desde el 34. ¿Qué número dice cuando va 7 números después del 34?"
+      },
+      "answer": "41",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_cc_a_1__g7",
+      "concept": "ccss_k_cc_a_1",
+      "text": {
+        "en": "Ali writes the number 86. Then he writes the numbers that come next, one at a time, up to the number 95. What is the last number he writes?",
+        "de": "Ali schreibt die Zahl 86. Dann schreibt er die nächsten Zahlen, eine nach der anderen, bis zur Zahl 95. Welche Zahl schreibt er zuletzt?",
+        "tr": "Ali 86 sayısını yazar. Sonra bir seferde bir tane olmak üzere, 95 sayısına kadar gelen sayıları yazar. Yazdığı son sayı hangisidir?",
+        "es": "Ali escribe el número 86. Después escribe los números que vienen a continuación, uno a la vez, hasta el número 95. ¿Cuál es el último número que escribe?"
+      },
+      "answer": "95",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_cc_a_1__g8",
+      "concept": "ccss_k_cc_a_1",
+      "text": {
+        "en": "A box holds 10 pencils. How many pencils are in 9 full boxes?",
+        "de": "In eine Schachtel passen 10 Stifte. Wie viele Stifte sind in 9 vollen Schachteln?",
+        "tr": "Bir kutuda 10 kalem vardır. 9 dolu kutuda kaç kalem vardır?",
+        "es": "Una caja contiene 10 lápices. ¿Cuántos lápices hay en 9 cajas llenas?"
+      },
+      "answer": "90",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

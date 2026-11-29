@@ -1,0 +1,339 @@
+{
+  "concept": "ccss_5_md_c_3",
+  "assessable": true,
+  "stats": {
+    "candidates": 14,
+    "rejected_by_code": 0,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_5_md_c_3__g1",
+      "concept": "ccss_5_md_c_3",
+      "text": {
+        "en": "A box is 4 cm long, 3 cm wide and 2 cm high. What is its volume in cubic centimetres?",
+        "de": "Eine Schachtel ist 4 cm lang, 3 cm breit und 2 cm hoch. Wie groß ist ihr Volumen in Kubikzentimetern?",
+        "tr": "Bir kutunun uzunluğu 4 cm, genişliği 3 cm ve yüksekliği 2 cm'dir. Hacmi kaç santimetreküptür?",
+        "es": "Una caja mide 4 cm de largo, 3 cm de ancho y 2 cm de alto. ¿Cuál es su volumen en centímetros cúbicos?"
+      },
+      "answer": "24",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "volume",
+          "text": {
+            "en": "volume",
+            "de": "Volumen",
+            "tr": "hacmi",
+            "es": "volumen"
+          }
+        },
+        {
+          "id": "cubic",
+          "text": {
+            "en": "cubic",
+            "de": "Kubikzentimetern",
+            "tr": "santimetreküp",
+            "es": "cúbicos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_c_3__g2",
+      "concept": "ccss_5_md_c_3",
+      "text": {
+        "en": "A box holds 5 rows of 2 small cubes on each layer, with 3 layers stacked up. Find the total number of small cubes that fill the box.",
+        "de": "In eine Schachtel passen 5 Reihen mit je 2 kleinen Würfeln pro Schicht, und 3 Schichten sind übereinandergestapelt. Finde die Gesamtzahl der kleinen Würfel, die die Schachtel füllen.",
+        "tr": "Bir kutuya her katmanda 2 küçük küpten oluşan 5 sıra ve üst üste 3 katman yerleştirilmiştir. Kutuyu dolduran küçük küplerin toplam sayısını bulun.",
+        "es": "Una caja contiene 5 filas de 2 cubos pequeños en cada capa, con 3 capas apiladas. Halla el número total de cubos pequeños que llenan la caja."
+      },
+      "answer": "30",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rows",
+          "text": {
+            "en": "rows",
+            "de": "Reihen",
+            "tr": "sıra",
+            "es": "filas"
+          }
+        },
+        {
+          "id": "layers",
+          "text": {
+            "en": "layers",
+            "de": "Schichten",
+            "tr": "katman",
+            "es": "capas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_c_3__g3",
+      "concept": "ccss_5_md_c_3",
+      "text": {
+        "en": "A cube has edges of 3 cm. What is its volume in cubic centimetres?",
+        "de": "Ein Würfel hat Kanten von 3 cm. Wie groß ist sein Volumen in Kubikzentimetern?",
+        "tr": "Bir küpün kenarları 3 cm'dir. Hacmi kaç santimetreküptür?",
+        "es": "Un cubo tiene aristas de 3 cm. ¿Cuál es su volumen en centímetros cúbicos?"
+      },
+      "answer": "27",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "edge",
+          "text": {
+            "en": "edges",
+            "de": "Kanten",
+            "tr": "kenar",
+            "es": "aristas"
+          }
+        },
+        {
+          "id": "cubic",
+          "text": {
+            "en": "cubic",
+            "de": "Kubikzentimetern",
+            "tr": "santimetreküp",
+            "es": "cúbicos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_c_3__g4",
+      "concept": "ccss_5_md_c_3",
+      "text": {
+        "en": "A box is 5 cm long, 2 cm wide and 6 cm high. What is its volume in cubic centimetres?",
+        "de": "Eine Schachtel ist 5 cm lang, 2 cm breit und 6 cm hoch. Wie groß ist ihr Volumen in Kubikzentimetern?",
+        "tr": "Bir kutunun uzunluğu 5 cm, genişliği 2 cm ve yüksekliği 6 cm'dir. Hacmi kaç santimetreküptür?",
+        "es": "Una caja mide 5 cm de largo, 2 cm de ancho y 6 cm de alto. ¿Cuál es su volumen en centímetros cúbicos?"
+      },
+      "answer": "60",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "volume",
+          "text": {
+            "en": "volume",
+            "de": "Volumen",
+            "tr": "hacmi",
+            "es": "volumen"
+          }
+        },
+        {
+          "id": "cubic",
+          "text": {
+            "en": "cubic",
+            "de": "Kubikzentimetern",
+            "tr": "santimetreküp",
+            "es": "cúbicos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_c_3__g5",
+      "concept": "ccss_5_md_c_3",
+      "text": {
+        "en": "A box holds 3 rows of 4 small cubes on each layer, with 2 layers stacked up. Find the total number of small cubes that fill the box.",
+        "de": "In eine Schachtel passen 3 Reihen mit je 4 kleinen Würfeln pro Schicht, und 2 Schichten sind übereinandergestapelt. Finde die Gesamtzahl der kleinen Würfel, die die Schachtel füllen.",
+        "tr": "Bir kutuya her katmanda 4 küçük küpten oluşan 3 sıra ve üst üste 2 katman yerleştirilmiştir. Kutuyu dolduran küçük küplerin toplam sayısını bulun.",
+        "es": "Una caja contiene 3 filas de 4 cubos pequeños en cada capa, con 2 capas apiladas. Halla el número total de cubos pequeños que llenan la caja."
+      },
+      "answer": "24",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rows",
+          "text": {
+            "en": "rows",
+            "de": "Reihen",
+            "tr": "sıra",
+            "es": "filas"
+          }
+        },
+        {
+          "id": "layers",
+          "text": {
+            "en": "layers",
+            "de": "Schichten",
+            "tr": "katman",
+            "es": "capas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_c_3__g6",
+      "concept": "ccss_5_md_c_3",
+      "text": {
+        "en": "A stack of unit cubes has 4 layers, and each layer has 5 cubes. How many unit cubes are in the stack?",
+        "de": "Ein Stapel aus Einheitswürfeln hat 4 Schichten, und jede Schicht hat 5 Würfel. Wie viele Einheitswürfel sind im Stapel?",
+        "tr": "Birim küplerden oluşan bir yığının 4 katmanı vardır ve her katmanda 5 küp bulunur. Yığında kaç birim küp vardır?",
+        "es": "Una pila de cubos unitarios tiene 4 capas, y cada capa tiene 5 cubos. ¿Cuántos cubos unitarios hay en la pila?"
+      },
+      "answer": "20",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "layer",
+          "text": {
+            "en": "layers",
+            "de": "Schichten",
+            "tr": "katman",
+            "es": "capas"
+          }
+        },
+        {
+          "id": "unit_cube",
+          "text": {
+            "en": "unit cubes",
+            "de": "Einheitswürfel",
+            "tr": "birim küp",
+            "es": "cubos unitarios"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_c_3__g7",
+      "concept": "ccss_5_md_c_3",
+      "text": {
+        "en": "A stack of unit cubes has 3 layers, and each layer has 6 cubes. How many unit cubes are in the stack?",
+        "de": "Ein Stapel aus Einheitswürfeln hat 3 Schichten, und jede Schicht hat 6 Würfel. Wie viele Einheitswürfel sind im Stapel?",
+        "tr": "Birim küplerden oluşan bir yığının 3 katmanı vardır ve her katmanda 6 küp bulunur. Yığında kaç birim küp vardır?",
+        "es": "Una pila de cubos unitarios tiene 3 capas, y cada capa tiene 6 cubos. ¿Cuántos cubos unitarios hay en la pila?"
+      },
+      "answer": "18",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "layer",
+          "text": {
+            "en": "layers",
+            "de": "Schichten",
+            "tr": "katman",
+            "es": "capas"
+          }
+        },
+        {
+          "id": "unit_cube",
+          "text": {
+            "en": "unit cubes",
+            "de": "Einheitswürfel",
+            "tr": "birim küp",
+            "es": "cubos unitarios"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_c_3__g8",
+      "concept": "ccss_5_md_c_3",
+      "text": {
+        "en": "A cube has edges of 2 cm. What is its volume in cubic centimetres?",
+        "de": "Ein Würfel hat Kanten von 2 cm. Wie groß ist sein Volumen in Kubikzentimetern?",
+        "tr": "Bir küpün kenarları 2 cm'dir. Hacmi kaç santimetreküptür?",
+        "es": "Un cubo tiene aristas de 2 cm. ¿Cuál es su volumen en centímetros cúbicos?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "edge",
+          "text": {
+            "en": "edges",
+            "de": "Kanten",
+            "tr": "kenar",
+            "es": "aristas"
+          }
+        },
+        {
+          "id": "cubic",
+          "text": {
+            "en": "cubic",
+            "de": "Kubikzentimetern",
+            "tr": "santimetreküp",
+            "es": "cúbicos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

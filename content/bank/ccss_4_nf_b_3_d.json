@@ -1,0 +1,253 @@
+{
+  "concept": "ccss_4_nf_b_3_d",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 13
+  },
+  "questions": [
+    {
+      "id": "ccss_4_nf_b_3_d__g1",
+      "concept": "ccss_4_nf_b_3_d",
+      "text": {
+        "en": "A ribbon is 1 metres long. Mia cuts off $\\frac{1}{6}$ of a metre. How many metres of ribbon are left? Give the answer as a fraction.",
+        "de": "Ein Band ist 1 Meter lang. Mia schneidet $\\frac{1}{6}$ Meter ab. Wie viele Meter Band bleiben übrig? Gib die Antwort als Bruch an.",
+        "tr": "Bir kurdele 1 metre uzunluğunda. Mia kurdelenin $\\frac{1}{6}$ metresini kesiyor. Kurdeleden kaç metre kaldı? Cevabı kesir olarak yazın.",
+        "es": "Una cinta mide 1 metros de largo. Mia corta $\\frac{1}{6}$ de metro. ¿Cuántos metros de cinta quedan? Da la respuesta como fracción."
+      },
+      "answer": "5/6",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "ribbon",
+          "text": {
+            "en": "ribbon",
+            "de": "Band",
+            "tr": "kurdele",
+            "es": "cinta"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_b_3_d__g2",
+      "concept": "ccss_4_nf_b_3_d",
+      "text": {
+        "en": "A path is $\\frac{4}{5}$ km long. Leo walks $\\frac{1}{5}$ km of it and then $\\frac{1}{5}$ km more. How many kilometres of the path is he still missing?",
+        "de": "Ein Weg ist $\\frac{4}{5}$ km lang. Leo geht $\\frac{1}{5}$ km davon und dann noch $\\frac{1}{5}$ km. Wie viele Kilometer des Weges fehlen ihm noch?",
+        "tr": "Bir yol $\\frac{4}{5}$ km uzunluğunda. Leo yolun $\\frac{1}{5}$ km'sini yürüyor, sonra bir $\\frac{1}{5}$ km daha yürüyor. Yolun kaç kilometresi hâlâ eksik?",
+        "es": "Un sendero mide $\\frac{4}{5}$ km de largo. Leo camina $\\frac{1}{5}$ km de él y luego $\\frac{1}{5}$ km más. ¿Cuántos kilómetros del sendero le faltan todavía?"
+      },
+      "answer": "0.4",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "path",
+          "text": {
+            "en": "path",
+            "de": "Weg",
+            "tr": "yol",
+            "es": "sendero"
+          }
+        },
+        {
+          "id": "missing",
+          "text": {
+            "en": "missing",
+            "de": "fehlen",
+            "tr": "eksik",
+            "es": "faltan"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_b_3_d__g3",
+      "concept": "ccss_4_nf_b_3_d",
+      "text": {
+        "en": "Sam drank $\\frac{2}{8}$ of a jug of juice in the morning and $\\frac{3}{8}$ of the jug in the afternoon. What fraction of the jug did Sam drink in total?",
+        "de": "Sam trank am Morgen $\\frac{2}{8}$ eines Krugs Saft und am Nachmittag $\\frac{3}{8}$ des Krugs. Welcher Bruchteil des Krugs hat Sam insgesamt getrunken?",
+        "tr": "Sam sabah bir sürahi meyve suyunun $\\frac{2}{8}$ kadarını içti, öğleden sonra ise sürahinin $\\frac{3}{8}$ kadarını içti. Sam toplamda sürahinin hangi kesrini içti?",
+        "es": "Sam bebió $\\frac{2}{8}$ de una jarra de jugo por la mañana y $\\frac{3}{8}$ de la jarra por la tarde. ¿Qué fracción de la jarra bebió Sam en total?"
+      },
+      "answer": "0.625",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "jug",
+          "text": {
+            "en": "jug",
+            "de": "Krug",
+            "tr": "sürahi",
+            "es": "jarra"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_b_3_d__g4",
+      "concept": "ccss_4_nf_b_3_d",
+      "text": {
+        "en": "A path is $\\frac{5}{5}$ km long. Leo walks $\\frac{2}{5}$ km of it and then $\\frac{1}{5}$ km more. How many kilometres of the path is he still missing?",
+        "de": "Ein Weg ist $\\frac{5}{5}$ km lang. Leo geht $\\frac{2}{5}$ km davon und dann noch $\\frac{1}{5}$ km. Wie viele Kilometer des Weges fehlen ihm noch?",
+        "tr": "Bir yol $\\frac{5}{5}$ km uzunluğunda. Leo yolun $\\frac{2}{5}$ km'sini yürüyor, sonra bir $\\frac{1}{5}$ km daha yürüyor. Yolun kaç kilometresi hâlâ eksik?",
+        "es": "Un sendero mide $\\frac{5}{5}$ km de largo. Leo camina $\\frac{2}{5}$ km de él y luego $\\frac{1}{5}$ km más. ¿Cuántos kilómetros del sendero le faltan todavía?"
+      },
+      "answer": "0.4",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "path",
+          "text": {
+            "en": "path",
+            "de": "Weg",
+            "tr": "yol",
+            "es": "sendero"
+          }
+        },
+        {
+          "id": "missing",
+          "text": {
+            "en": "missing",
+            "de": "fehlen",
+            "tr": "eksik",
+            "es": "faltan"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_b_3_d__g6",
+      "concept": "ccss_4_nf_b_3_d",
+      "text": {
+        "en": "A book has 42 pages. Ana reads $\\frac{3}{7}$ of the book on Monday and $\\frac{2}{7}$ of the book on Tuesday. How many pages has she read in total? Give the answer as a number.",
+        "de": "Ein Buch hat 42 Seiten. Ana liest am Montag $\\frac{3}{7}$ des Buches und am Dienstag $\\frac{2}{7}$ des Buches. Wie viele Seiten hat sie insgesamt gelesen? Gib die Antwort als Zahl an.",
+        "tr": "Bir kitapta 42 sayfa var. Ana pazartesi günü kitabın $\\frac{3}{7}$ kadarını, salı günü ise kitabın $\\frac{2}{7}$ kadarını okuyor. Ana toplamda kaç sayfa okumuş oldu? Cevabı sayı olarak yazın.",
+        "es": "Un libro tiene 42 páginas. Ana lee $\\frac{3}{7}$ del libro el lunes y $\\frac{2}{7}$ del libro el martes. ¿Cuántas páginas ha leído en total? Da la respuesta como número."
+      },
+      "answer": "30",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "book",
+          "text": {
+            "en": "book",
+            "de": "Buch",
+            "tr": "kitap",
+            "es": "libro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_b_3_d__g7",
+      "concept": "ccss_4_nf_b_3_d",
+      "text": {
+        "en": "A ribbon is 2 metres long. Mia cuts off $\\frac{5}{6}$ of a metre. How many metres of ribbon are left? Give the answer as a fraction.",
+        "de": "Ein Band ist 2 Meter lang. Mia schneidet $\\frac{5}{6}$ Meter ab. Wie viele Meter Band bleiben übrig? Gib die Antwort als Bruch an.",
+        "tr": "Bir kurdele 2 metre uzunluğunda. Mia kurdelenin $\\frac{5}{6}$ metresini kesiyor. Kurdeleden kaç metre kaldı? Cevabı kesir olarak yazın.",
+        "es": "Una cinta mide 2 metros de largo. Mia corta $\\frac{5}{6}$ de metro. ¿Cuántos metros de cinta quedan? Da la respuesta como fracción."
+      },
+      "answer": "7/6",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "ribbon",
+          "text": {
+            "en": "ribbon",
+            "de": "Band",
+            "tr": "kurdele",
+            "es": "cinta"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_b_3_d__g8",
+      "concept": "ccss_4_nf_b_3_d",
+      "text": {
+        "en": "Sam drank $\\frac{1}{8}$ of a jug of juice in the morning and $\\frac{4}{8}$ of the jug in the afternoon. What fraction of the jug did Sam drink in total?",
+        "de": "Sam trank am Morgen $\\frac{1}{8}$ eines Krugs Saft und am Nachmittag $\\frac{4}{8}$ des Krugs. Welcher Bruchteil des Krugs hat Sam insgesamt getrunken?",
+        "tr": "Sam sabah bir sürahi meyve suyunun $\\frac{1}{8}$ kadarını içti, öğleden sonra ise sürahinin $\\frac{4}{8}$ kadarını içti. Sam toplamda sürahinin hangi kesrini içti?",
+        "es": "Sam bebió $\\frac{1}{8}$ de una jarra de jugo por la mañana y $\\frac{4}{8}$ de la jarra por la tarde. ¿Qué fracción de la jarra bebió Sam en total?"
+      },
+      "answer": "0.625",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "jug",
+          "text": {
+            "en": "jug",
+            "de": "Krug",
+            "tr": "sürahi",
+            "es": "jarra"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

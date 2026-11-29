@@ -1,0 +1,6 @@
+{
+  "concept": "ccss_4_g_a_3",
+  "assessable": false,
+  "reason": "The concept is about recognizing and drawing lines of symmetry, which is a visual task (identifying or drawing a line across a figure). Text-only questions cannot show a figure, and drawing is not a single numeric answer. A numeric proxy such as counting lines of symmetry would depend on a figure the learner cannot see, so no valid text-only template with a single numeric answer can check this concept.",
+  "questions": []
+}

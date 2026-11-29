@@ -1,0 +1,330 @@
+{
+  "concept": "ccss_hss_id_b_6_a",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_hss_id_b_6_a__g1",
+      "concept": "ccss_hss_id_b_6_a",
+      "text": {
+        "en": "A model for the cost of a taxi ride is $C(d) = 2 + 1.5d$ euros, where $d$ is the distance in kilometres. What is the predicted cost in euros for a ride of 10 kilometres?",
+        "de": "Ein Modell für die Kosten einer Taxifahrt ist $C(d) = 2 + 1.5d$ Euro, wobei $d$ die Entfernung in Kilometern ist. Welche vorhergesagten Kosten in Euro ergibt das für eine Fahrt von 10 Kilometern?",
+        "tr": "Bir taksi yolculuğunun maliyeti için bir model $C(d) = 2 + 1.5d$ avrodur, burada $d$ kilometre cinsinden mesafedir. 10 kilometrelik bir yolculuk için tahmin edilen maliyet kaç avrodur?",
+        "es": "Un modelo para el coste de un viaje en taxi es $C(d) = 2 + 1.5d$ euros, donde $d$ es la distancia en kilómetros. ¿Cuál es el coste previsto en euros para un viaje de 10 kilómetros?"
+      },
+      "answer": "17",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "predicted",
+          "text": {
+            "en": "predicted",
+            "de": "vorhergesagten",
+            "tr": "tahmin edilen",
+            "es": "previsto"
+          }
+        },
+        {
+          "id": "distance",
+          "text": {
+            "en": "distance",
+            "de": "Entfernung",
+            "tr": "mesafe",
+            "es": "distancia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_id_b_6_a__g2",
+      "concept": "ccss_hss_id_b_6_a",
+      "text": {
+        "en": "A fitted function for the price of a bike is $P(y) = 500\\cdot 0.9^y$ euros, where $y$ is the number of years since purchase. What is the predicted price in euros after 1 years?",
+        "de": "Eine angepasste Funktion für den Preis eines Fahrrads ist $P(y) = 500\\cdot 0.9^y$ Euro, wobei $y$ die Anzahl der Jahre seit dem Kauf ist. Wie hoch ist der vorhergesagte Preis in Euro nach 1 Jahr?",
+        "tr": "Bir bisikletin fiyatı için uydurulmuş bir fonksiyon $P(y) = 500\\cdot 0.9^y$ avrodur, burada $y$ satın alındığı günden itibaren geçen yıl sayısıdır. 1 yıl sonra tahmin edilen fiyat kaç avrodur?",
+        "es": "Una función ajustada para el precio de una bicicleta es $P(y) = 500\\cdot 0.9^y$ euros, donde $y$ es el número de años desde la compra. ¿Cuál es el precio predicho en euros después de 1 año?"
+      },
+      "answer": "450",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "predicted",
+          "text": {
+            "en": "predicted",
+            "de": "vorhergesagte",
+            "tr": "tahmin edilen",
+            "es": "predicho"
+          }
+        },
+        {
+          "id": "price",
+          "text": {
+            "en": "price",
+            "de": "Preis",
+            "tr": "fiyat",
+            "es": "precio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_id_b_6_a__g3",
+      "concept": "ccss_hss_id_b_6_a",
+      "text": {
+        "en": "Two data points are (2, 5) and (6, 13). What is the slope of the straight line through these two points?",
+        "de": "Zwei Datenpunkte sind (2, 5) und (6, 13). Wie groß ist die Steigung der Geraden durch diese beiden Punkte?",
+        "tr": "İki veri noktası (2, 5) ve (6, 13)'tür. Bu iki noktadan geçen doğrunun eğimi nedir?",
+        "es": "Dos puntos de datos son (2, 5) y (6, 13). ¿Cuál es la pendiente de la recta que pasa por estos dos puntos?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "slope",
+          "text": {
+            "en": "slope",
+            "de": "Steigung",
+            "tr": "eğim",
+            "es": "pendiente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_id_b_6_a__g4",
+      "concept": "ccss_hss_id_b_6_a",
+      "text": {
+        "en": "A fitted model for the number of visitors is $V(x) = 5x^2$, where $x$ is the number of days since opening. How many visitors does the model predict after 3 days?",
+        "de": "Ein angepasstes Modell für die Anzahl der Besucher ist $V(x) = 5x^2$, wobei $x$ die Anzahl der Tage seit der Eröffnung ist. Wie viele Besucher sagt das Modell nach 3 Tagen voraus?",
+        "tr": "Ziyaretçi sayısı için uydurulmuş bir model $V(x) = 5x^2$'dir, burada $x$ açıldığı günden itibaren geçen gün sayısıdır. Model 3 gün sonra kaç ziyaretçi tahmin eder?",
+        "es": "Un modelo ajustado para el número de visitantes es $V(x) = 5x^2$, donde $x$ es el número de días desde la apertura. ¿Cuántos visitantes predice el modelo después de 3 días?"
+      },
+      "answer": "45",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "visitors",
+          "text": {
+            "en": "visitors",
+            "de": "Besucher",
+            "tr": "ziyaretçi",
+            "es": "visitantes"
+          }
+        },
+        {
+          "id": "model",
+          "text": {
+            "en": "model",
+            "de": "Modell",
+            "tr": "model",
+            "es": "modelo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_id_b_6_a__g5",
+      "concept": "ccss_hss_id_b_6_a",
+      "text": {
+        "en": "A line fitted to plant data gives height $h(t) = 10 + 1.5t$ cm, where $t$ is the number of weeks. What is the predicted height in cm after 6 weeks?",
+        "de": "Eine an Pflanzendaten angepasste Gerade ergibt die Höhe $h(t) = 10 + 1.5t$ cm, wobei $t$ die Anzahl der Wochen ist. Welche vorhergesagte Höhe in cm ergibt sich nach 6 Wochen?",
+        "tr": "Bitki verilerine uydurulmuş bir doğru $h(t) = 10 + 1.5t$ cm yüksekliği verir, burada $t$ hafta sayısıdır. 6 hafta sonra tahmin edilen yükseklik kaç cm'dir?",
+        "es": "Una recta ajustada a los datos de una planta da $h(t) = 10 + 1.5t$ cm, donde $t$ es el número de semanas. ¿Cuál es la altura predicha en cm después de 6 semanas?"
+      },
+      "answer": "19",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "fitted",
+          "text": {
+            "en": "fitted",
+            "de": "angepasste",
+            "tr": "uydurulmuş",
+            "es": "ajustada"
+          }
+        },
+        {
+          "id": "predicted",
+          "text": {
+            "en": "predicted",
+            "de": "vorhergesagte",
+            "tr": "tahmin edilen",
+            "es": "predicha"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_id_b_6_a__g6",
+      "concept": "ccss_hss_id_b_6_a",
+      "text": {
+        "en": "A line fitted to plant data gives height $h(t) = 5 + 2t$ cm, where $t$ is the number of weeks. What is the predicted height in cm after 4 weeks?",
+        "de": "Eine an Pflanzendaten angepasste Gerade ergibt die Höhe $h(t) = 5 + 2t$ cm, wobei $t$ die Anzahl der Wochen ist. Welche vorhergesagte Höhe in cm ergibt sich nach 4 Wochen?",
+        "tr": "Bitki verilerine uydurulmuş bir doğru $h(t) = 5 + 2t$ cm yüksekliği verir, burada $t$ hafta sayısıdır. 4 hafta sonra tahmin edilen yükseklik kaç cm'dir?",
+        "es": "Una recta ajustada a datos de plantas da la altura $h(t) = 5 + 2t$ cm, donde $t$ es el número de semanas. ¿Cuál es la altura prevista en cm después de 4 semanas?"
+      },
+      "answer": "13",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "fitted",
+          "text": {
+            "en": "fitted",
+            "de": "angepasste",
+            "tr": "uydurulmuş",
+            "es": "ajustada"
+          }
+        },
+        {
+          "id": "predicted",
+          "text": {
+            "en": "predicted",
+            "de": "vorhergesagte",
+            "tr": "tahmin edilen",
+            "es": "previsto"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_id_b_6_a__g7",
+      "concept": "ccss_hss_id_b_6_a",
+      "text": {
+        "en": "A fitted model for the number of visitors is $V(x) = 3x^2$, where $x$ is the number of days since opening. How many visitors does the model predict after 4 days?",
+        "de": "Ein angepasstes Modell für die Anzahl der Besucher ist $V(x) = 3x^2$, wobei $x$ die Anzahl der Tage seit der Eröffnung ist. Wie viele Besucher sagt das Modell nach 4 Tagen voraus?",
+        "tr": "Ziyaretçi sayısı için uydurulmuş bir model $V(x) = 3x^2$'dir, burada $x$ açıldığı günden itibaren geçen gün sayısıdır. Model 4 gün sonra kaç ziyaretçi tahmin eder?",
+        "es": "Un modelo ajustado para el número de visitantes es $V(x) = 3x^2$, donde $x$ es el número de días desde la apertura. ¿Cuántos visitantes predice el modelo después de 4 días?"
+      },
+      "answer": "48",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "visitors",
+          "text": {
+            "en": "visitors",
+            "de": "Besucher",
+            "tr": "ziyaretçi",
+            "es": "visitantes"
+          }
+        },
+        {
+          "id": "model",
+          "text": {
+            "en": "model",
+            "de": "Modell",
+            "tr": "model",
+            "es": "modelo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_id_b_6_a__g8",
+      "concept": "ccss_hss_id_b_6_a",
+      "text": {
+        "en": "A model for the cost of a taxi ride is $C(d) = 3 + 2d$ euros, where $d$ is the distance in kilometres. What is the predicted cost in euros for a ride of 6 kilometres?",
+        "de": "Ein Modell für die Kosten einer Taxifahrt ist $C(d) = 3 + 2d$ Euro, wobei $d$ die Entfernung in Kilometern ist. Welche vorhergesagten Kosten in Euro ergibt das für eine Fahrt von 6 Kilometern?",
+        "tr": "Bir taksi yolculuğunun maliyeti için bir model $C(d) = 3 + 2d$ avrodur, burada $d$ kilometre cinsinden mesafedir. 6 kilometrelik bir yolculuk için tahmin edilen maliyet kaç avrodur?",
+        "es": "Un modelo para el costo de un viaje en taxi es $C(d) = 3 + 2d$ euros, donde $d$ es la distancia en kilómetros. ¿Cuál es el costo previsto en euros para un viaje de 6 kilómetros?"
+      },
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "predicted",
+          "text": {
+            "en": "predicted",
+            "de": "vorhergesagten",
+            "tr": "tahmin edilen",
+            "es": "previsto"
+          }
+        },
+        {
+          "id": "distance",
+          "text": {
+            "en": "distance",
+            "de": "Entfernung",
+            "tr": "mesafe",
+            "es": "distancia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

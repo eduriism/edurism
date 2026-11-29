@@ -1,0 +1,203 @@
+{
+  "concept": "ccss_hsn_cn_a_2",
+  "assessable": true,
+  "stats": {
+    "candidates": 6,
+    "rejected_by_code": 9,
+    "accepted_by_check": 6
+  },
+  "questions": [
+    {
+      "id": "ccss_hsn_cn_a_2__g1",
+      "concept": "ccss_hsn_cn_a_2",
+      "text": {
+        "en": "Expand and simplify $(3 + i)^2$ using $i^2 = -1$. What is the imaginary part of the result?",
+        "de": "Multipliziere aus und vereinfache $(3 + i)^2$ mit $i^2 = -1$. Was ist der Imaginärteil des Ergebnisses?",
+        "tr": "$(3 + i)^2$ ifadesini $i^2 = -1$ kullanarak açın ve sadeleştirin. Sonucun sanal kısmı nedir?",
+        "es": "Desarrolla y simplifica $(3 + i)^2$ usando $i^2 = -1$. ¿Cuál es la parte imaginaria del resultado?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "imaginary_part",
+          "text": {
+            "en": "imaginary part",
+            "de": "Imaginärteil",
+            "tr": "sanal kısmı",
+            "es": "parte imaginaria"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_a_2__g2",
+      "concept": "ccss_hsn_cn_a_2",
+      "text": {
+        "en": "Find the product $(3 + i)(3 - i)$. What is the real part of the answer?",
+        "de": "Berechne das Produkt $(3 + i)(3 - i)$. Was ist der Realteil der Antwort?",
+        "tr": "$(3 + i)(3 - i)$ çarpımını bulun. Cevabın gerçel kısmı nedir?",
+        "es": "Calcula el producto $(3 + i)(3 - i)$. ¿Cuál es la parte real de la respuesta?"
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "real_part",
+          "text": {
+            "en": "real part",
+            "de": "Realteil",
+            "tr": "gerçel kısmı",
+            "es": "parte real"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_a_2__g3",
+      "concept": "ccss_hsn_cn_a_2",
+      "text": {
+        "en": "Find the product $(5 + i)(5 - i)$. What is the real part of the answer?",
+        "de": "Berechne das Produkt $(5 + i)(5 - i)$. Was ist der Realteil der Antwort?",
+        "tr": "$(5 + i)(5 - i)$ çarpımını bulun. Cevabın gerçel kısmı nedir?",
+        "es": "Calcula el producto $(5 + i)(5 - i)$. ¿Cuál es la parte real de la respuesta?"
+      },
+      "answer": "26",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "real_part",
+          "text": {
+            "en": "real part",
+            "de": "Realteil",
+            "tr": "gerçel kısmı",
+            "es": "parte real"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_a_2__g4",
+      "concept": "ccss_hsn_cn_a_2",
+      "text": {
+        "en": "Expand and simplify $(1 + 2i)^2$ using $i^2 = -1$. What is the imaginary part of the result?",
+        "de": "Multipliziere aus und vereinfache $(1 + 2i)^2$ mit $i^2 = -1$. Was ist der Imaginärteil des Ergebnisses?",
+        "tr": "$(1 + 2i)^2$ ifadesini $i^2 = -1$ kullanarak açın ve sadeleştirin. Sonucun sanal kısmı nedir?",
+        "es": "Desarrolla y simplifica $(1 + 2i)^2$ usando $i^2 = -1$. ¿Cuál es la parte imaginaria del resultado?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "imaginary_part",
+          "text": {
+            "en": "imaginary part",
+            "de": "Imaginärteil",
+            "tr": "sanal kısmı",
+            "es": "parte imaginaria"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_a_2__g5",
+      "concept": "ccss_hsn_cn_a_2",
+      "text": {
+        "en": "Expand and simplify $(-2 + 3i)^2$ using $i^2 = -1$. What is the imaginary part of the result?",
+        "de": "Multipliziere aus und vereinfache $(-2 + 3i)^2$ mit $i^2 = -1$. Was ist der Imaginärteil des Ergebnisses?",
+        "tr": "$(-2 + 3i)^2$ ifadesini $i^2 = -1$ kullanarak açın ve sadeleştirin. Sonucun sanal kısmı nedir?",
+        "es": "Desarrolla y simplifica $(-2 + 3i)^2$ usando $i^2 = -1$. ¿Cuál es la parte imaginaria del resultado?"
+      },
+      "answer": "-12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "imaginary_part",
+          "text": {
+            "en": "imaginary part",
+            "de": "Imaginärteil",
+            "tr": "sanal kısmı",
+            "es": "parte imaginaria"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_a_2__g6",
+      "concept": "ccss_hsn_cn_a_2",
+      "text": {
+        "en": "Find the product $(-4 + i)(-4 - i)$. What is the real part of the answer?",
+        "de": "Berechne das Produkt $(-4 + i)(-4 - i)$. Was ist der Realteil der Antwort?",
+        "tr": "$(-4 + i)(-4 - i)$ çarpımını bulun. Cevabın gerçel kısmı nedir?",
+        "es": "Calcula el producto $(-4 + i)(-4 - i)$. ¿Cuál es la parte real de la respuesta?"
+      },
+      "answer": "17",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "real_part",
+          "text": {
+            "en": "real part",
+            "de": "Realteil",
+            "tr": "gerçel kısmı",
+            "es": "parte real"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

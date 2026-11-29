@@ -1,0 +1,227 @@
+{
+  "concept": "ccss_5_oa_a_2",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_5_oa_a_2__g1",
+      "concept": "ccss_5_oa_a_2",
+      "text": {
+        "en": "Subtract 8 from 20, then divide the result by 4. What is the answer?",
+        "de": "Subtrahiere 8 von 20 und dividiere dann das Ergebnis durch 4. Was ist die Antwort?",
+        "tr": "20'den 8 çıkarın, sonra sonucu 4'e bölün. Cevap nedir?",
+        "es": "Resta 8 de 20, luego divide el resultado entre 4. ¿Cuál es la respuesta?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "divide",
+          "text": {
+            "en": "divide",
+            "de": "dividiere",
+            "tr": "bölün",
+            "es": "divide"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_oa_a_2__g2",
+      "concept": "ccss_5_oa_a_2",
+      "text": {
+        "en": "Find the value of $\\left(4 \\times 8\\right) + \\left(9 - 2\\right)$.",
+        "de": "Berechne den Wert von $\\left(4 \\times 8\\right) + \\left(9 - 2\\right)$.",
+        "tr": "$\\left(4 \\times 8\\right) + \\left(9 - 2\\right)$ değerini bulun.",
+        "es": "Halla el valor de $\\left(4 \\times 8\\right) + \\left(9 - 2\\right)$."
+      },
+      "answer": "39",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_oa_a_2__g3",
+      "concept": "ccss_5_oa_a_2",
+      "text": {
+        "en": "Write the calculation as one expression: add 8 and 7, then multiply the sum by 2. What is the value?",
+        "de": "Schreibe die Rechnung als einen Ausdruck: Addiere 8 und 7 und multipliziere dann die Summe mit 2. Was ist der Wert?",
+        "tr": "Hesabı tek bir ifade olarak yazın: 8 ile 7'yi toplayın, sonra toplamı 2 ile çarpın. Değeri nedir?",
+        "es": "Escribe el cálculo como una sola expresión: suma 8 y 7, luego multiplica la suma por 2. ¿Cuál es el valor?"
+      },
+      "answer": "30",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "multiply",
+          "text": {
+            "en": "multiply",
+            "de": "multipliziere",
+            "tr": "çarpın",
+            "es": "multiplica"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_oa_a_2__g4",
+      "concept": "ccss_5_oa_a_2",
+      "text": {
+        "en": "Write the calculation as one expression: add 5 and 9, then multiply the sum by 3. What is the value?",
+        "de": "Schreibe die Rechnung als einen Ausdruck: Addiere 5 und 9 und multipliziere dann die Summe mit 3. Was ist der Wert?",
+        "tr": "Hesabı tek bir ifade olarak yazın: 5 ile 9'u toplayın, sonra toplamı 3 ile çarpın. Değeri nedir?",
+        "es": "Escribe el cálculo como una sola expresión: suma 5 y 9, luego multiplica la suma por 3. ¿Cuál es el valor?"
+      },
+      "answer": "42",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "multiply",
+          "text": {
+            "en": "multiply",
+            "de": "multipliziere",
+            "tr": "çarpın",
+            "es": "multiplica"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_oa_a_2__g5",
+      "concept": "ccss_5_oa_a_2",
+      "text": {
+        "en": "Find the value of $\\left(15 - 7\\right) \\times 4$.",
+        "de": "Berechne den Wert von $\\left(15 - 7\\right) \\times 4$.",
+        "tr": "$\\left(15 - 7\\right) \\times 4$ değerini bulun.",
+        "es": "Halla el valor de $\\left(15 - 7\\right) \\times 4$."
+      },
+      "answer": "32",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_oa_a_2__g6",
+      "concept": "ccss_5_oa_a_2",
+      "text": {
+        "en": "Find the value of $\\left(21 - 9\\right) \\times 3$.",
+        "de": "Berechne den Wert von $\\left(21 - 9\\right) \\times 3$.",
+        "tr": "$\\left(21 - 9\\right) \\times 3$ değerini bulun.",
+        "es": "Halla el valor de $\\left(21 - 9\\right) \\times 3$."
+      },
+      "answer": "36",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_oa_a_2__g7",
+      "concept": "ccss_5_oa_a_2",
+      "text": {
+        "en": "Subtract 15 from 35, then divide the result by 5. What is the answer?",
+        "de": "Subtrahiere 15 von 35 und dividiere dann das Ergebnis durch 5. Was ist die Antwort?",
+        "tr": "35'ten 15 çıkarın, sonra sonucu 5'e bölün. Cevap nedir?",
+        "es": "Resta 15 de 35, luego divide el resultado entre 5. ¿Cuál es la respuesta?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "divide",
+          "text": {
+            "en": "divide",
+            "de": "dividiere",
+            "tr": "bölün",
+            "es": "divide"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_oa_a_2__g8",
+      "concept": "ccss_5_oa_a_2",
+      "text": {
+        "en": "Find the value of $\\left(6 \\times 5\\right) + \\left(10 - 3\\right)$.",
+        "de": "Berechne den Wert von $\\left(6 \\times 5\\right) + \\left(10 - 3\\right)$.",
+        "tr": "$\\left(6 \\times 5\\right) + \\left(10 - 3\\right)$ değerini bulun.",
+        "es": "Halla el valor de $\\left(6 \\times 5\\right) + \\left(10 - 3\\right)$."
+      },
+      "answer": "37",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

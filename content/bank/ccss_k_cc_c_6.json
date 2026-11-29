@@ -1,0 +1,171 @@
+{
+  "concept": "ccss_k_cc_c_6",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 3,
+    "accepted_by_check": 7
+  },
+  "questions": [
+    {
+      "id": "ccss_k_cc_c_6__g1",
+      "concept": "ccss_k_cc_c_6",
+      "text": {
+        "en": "A bag holds 3 red balls and 10 blue balls. How many more balls are there of one colour than the other?",
+        "de": "In einer Tüte sind 3 rote Bälle und 10 blaue Bälle. Wie viele Bälle mehr gibt es von einer Farbe als von der anderen?",
+        "tr": "Bir torbada 3 kırmızı top ve 10 mavi top var. Bir renkten diğerine kaç top fazla var?",
+        "es": "Una bolsa tiene 3 pelotas rojas y 10 pelotas azules. ¿Cuántas pelotas más hay de un color que del otro?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "difference",
+          "text": {
+            "en": "more",
+            "de": "mehr",
+            "tr": "fazla",
+            "es": "más"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_cc_c_6__g3",
+      "concept": "ccss_k_cc_c_6",
+      "text": {
+        "en": "A shop sells 20 pens in one box and 13 pens in another box. How many pens must be added to the smaller box to make both boxes equal?",
+        "de": "Ein Laden verkauft in einer Schachtel 20 Stifte und in einer anderen Schachtel 13 Stifte. Wie viele Stifte müssen in die kleinere Schachtel gelegt werden, damit beide Schachteln gleich viele haben?",
+        "tr": "Bir dükkan bir kutuda 20 kalem, başka bir kutuda 13 kalem satıyor. İki kutu eşit olsun diye daha küçük kutuya kaç kalem eklenmelidir?",
+        "es": "En una tienda venden 20 bolígrafos en una caja y 13 bolígrafos en otra caja. ¿Cuántos bolígrafos hay que añadir a la caja más pequeña para que las dos cajas tengan la misma cantidad?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "smaller",
+          "text": {
+            "en": "smaller",
+            "de": "kleinere",
+            "tr": "küçük",
+            "es": "más pequeña"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_cc_c_6__g4",
+      "concept": "ccss_k_cc_c_6",
+      "text": {
+        "en": "A bag holds 15 red balls and 9 blue balls. How many more balls are there of one colour than the other?",
+        "de": "In einer Tüte sind 15 rote Bälle und 9 blaue Bälle. Wie viele Bälle mehr gibt es von einer Farbe als von der anderen?",
+        "tr": "Bir torbada 15 kırmızı top ve 9 mavi top var. Bir renkten diğerine kaç top fazla var?",
+        "es": "Una bolsa tiene 15 pelotas rojas y 9 pelotas azules. ¿Cuántas pelotas más hay de un color que del otro?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "difference",
+          "text": {
+            "en": "more",
+            "de": "mehr",
+            "tr": "fazla",
+            "es": "más"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_cc_c_6__g5",
+      "concept": "ccss_k_cc_c_6",
+      "text": {
+        "en": "A shop sells 8 pens in one box and 14 pens in another box. How many pens must be added to the smaller box to make both boxes equal?",
+        "de": "Ein Laden verkauft in einer Schachtel 8 Stifte und in einer anderen Schachtel 14 Stifte. Wie viele Stifte müssen in die kleinere Schachtel gelegt werden, damit beide Schachteln gleich viele haben?",
+        "tr": "Bir dükkan bir kutuda 8 kalem, başka bir kutuda 14 kalem satıyor. İki kutu eşit olsun diye daha küçük kutuya kaç kalem eklenmelidir?",
+        "es": "En una tienda venden 8 bolígrafos en una caja y 14 bolígrafos en otra caja. ¿Cuántos bolígrafos hay que añadir a la caja más pequeña para que las dos cajas tengan la misma cantidad?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "smaller",
+          "text": {
+            "en": "smaller",
+            "de": "kleinere",
+            "tr": "küçük",
+            "es": "más pequeña"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_cc_c_6__g6",
+      "concept": "ccss_k_cc_c_6",
+      "text": {
+        "en": "A shop sells 11 pens in one box and 15 pens in another box. How many pens must be added to the smaller box to make both boxes equal?",
+        "de": "Ein Laden verkauft in einer Schachtel 11 Stifte und in einer anderen Schachtel 15 Stifte. Wie viele Stifte müssen in die kleinere Schachtel gelegt werden, damit beide Schachteln gleich viele haben?",
+        "tr": "Bir dükkan bir kutuda 11 kalem, başka bir kutuda 15 kalem satıyor. İki kutu eşit olsun diye daha küçük kutuya kaç kalem eklenmelidir?",
+        "es": "En una tienda venden 11 bolígrafos en una caja y 15 bolígrafos en otra caja. ¿Cuántos bolígrafos hay que añadir a la caja más pequeña para que las dos cajas tengan la misma cantidad?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "smaller",
+          "text": {
+            "en": "smaller",
+            "de": "kleinere",
+            "tr": "küçük",
+            "es": "más pequeña"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

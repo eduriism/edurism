@@ -1,0 +1,267 @@
+{
+  "concept": "ccss_6_rp_a_3_d",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_6_rp_a_3_d__g1",
+      "concept": "ccss_6_rp_a_3_d",
+      "text": {
+        "en": "A tank holds 3 litres of water. How many cubic centimetres is this? (1 litre = 1000 cubic centimetres)",
+        "de": "Ein Tank enthält 3 Liter Wasser. Wie viele Kubikzentimeter sind das? (1 Liter = 1000 Kubikzentimeter)",
+        "tr": "Bir tankta 3 litre su vardır. Bu kaç santimetreküptür? (1 litre = 1000 santimetreküp)",
+        "es": "Un tanque contiene 3 litros de agua. ¿Cuántos centímetros cúbicos son? (1 litro = 1000 centímetros cúbicos)"
+      },
+      "answer": "3000",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "cubic",
+          "text": {
+            "en": "cubic",
+            "de": "Kubikzentimeter",
+            "tr": "santimetreküp",
+            "es": "cúbicos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_rp_a_3_d__g2",
+      "concept": "ccss_6_rp_a_3_d",
+      "text": {
+        "en": "A ribbon is 7 metres long. How many centimetres long is it? (1 metre = 100 centimetres)",
+        "de": "Ein Band ist 7 Meter lang. Wie viele Zentimeter lang ist es? (1 Meter = 100 Zentimeter)",
+        "tr": "Bir şeridin uzunluğu 7 metredir. Kaç santimetre uzunluğundadır? (1 metre = 100 santimetre)",
+        "es": "Una cinta mide 7 metros de largo. ¿Cuántos centímetros de largo tiene? (1 metro = 100 centímetros)"
+      },
+      "answer": "700",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "centimetre",
+          "text": {
+            "en": "centimetres",
+            "de": "Zentimeter",
+            "tr": "santimetre",
+            "es": "centímetros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_rp_a_3_d__g3",
+      "concept": "ccss_6_rp_a_3_d",
+      "text": {
+        "en": "A runner covers 60 metres in 12 seconds. What is her speed in metres per second, written as a fraction if needed?",
+        "de": "Eine Läuferin legt 60 Meter in 12 Sekunden zurück. Wie groß ist ihre Geschwindigkeit in Metern pro Sekunde, falls nötig als Bruch geschrieben?",
+        "tr": "Bir koşucu 12 saniyede 60 metre yol alıyor. Hızı saniyede kaç metredir? Gerekirse kesir olarak yazınız.",
+        "es": "Una corredora recorre 60 metros en 12 segundos. ¿Cuál es su velocidad en metros por segundo, escrita como fracción si es necesario?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "speed",
+          "text": {
+            "en": "speed",
+            "de": "Geschwindigkeit",
+            "tr": "hız",
+            "es": "velocidad"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_rp_a_3_d__g4",
+      "concept": "ccss_6_rp_a_3_d",
+      "text": {
+        "en": "A bottle holds 5 litres of juice. How many millilitres is that? (1 litre = 1000 millilitres)",
+        "de": "Eine Flasche enthält 5 Liter Saft. Wie viele Milliliter sind das? (1 Liter = 1000 Milliliter)",
+        "tr": "Bir şişede 5 litre meyve suyu vardır. Bu kaç mililitredir? (1 litre = 1000 mililitre)",
+        "es": "Una botella contiene 5 litros de jugo. ¿Cuántos mililitros son? (1 litro = 1000 mililitros)"
+      },
+      "answer": "5000",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "millilitre",
+          "text": {
+            "en": "millilitres",
+            "de": "Milliliter",
+            "tr": "mililitre",
+            "es": "mililitros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_rp_a_3_d__g5",
+      "concept": "ccss_6_rp_a_3_d",
+      "text": {
+        "en": "A ribbon is 3 metres long. How many centimetres long is it? (1 metre = 100 centimetres)",
+        "de": "Ein Band ist 3 Meter lang. Wie viele Zentimeter lang ist es? (1 Meter = 100 Zentimeter)",
+        "tr": "Bir şeridin uzunluğu 3 metredir. Kaç santimetre uzunluğundadır? (1 metre = 100 santimetre)",
+        "es": "Una cinta mide 3 metros de largo. ¿Cuántos centímetros de largo tiene? (1 metro = 100 centímetros)"
+      },
+      "answer": "300",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "centimetre",
+          "text": {
+            "en": "centimetres",
+            "de": "Zentimeter",
+            "tr": "santimetre",
+            "es": "centímetros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_rp_a_3_d__g6",
+      "concept": "ccss_6_rp_a_3_d",
+      "text": {
+        "en": "A walk covers 4 kilometres. How many metres is this? (1 kilometre = 1000 metres)",
+        "de": "Ein Spaziergang führt über 4 Kilometer. Wie viele Meter sind das? (1 Kilometer = 1000 Meter)",
+        "tr": "Bir yürüyüş 4 kilometrelik bir yolu kapsar. Bu kaç metredir? (1 kilometre = 1000 metre)",
+        "es": "Una caminata recorre 4 kilómetros. ¿Cuántos metros son? (1 kilómetro = 1000 metros)"
+      },
+      "answer": "4000",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "kilometre",
+          "text": {
+            "en": "kilometres",
+            "de": "Kilometer",
+            "tr": "kilometre",
+            "es": "kilómetros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_rp_a_3_d__g7",
+      "concept": "ccss_6_rp_a_3_d",
+      "text": {
+        "en": "A bottle holds 2 litres of juice. How many millilitres is that? (1 litre = 1000 millilitres)",
+        "de": "Eine Flasche enthält 2 Liter Saft. Wie viele Milliliter sind das? (1 Liter = 1000 Milliliter)",
+        "tr": "Bir şişede 2 litre meyve suyu vardır. Bu kaç mililitredir? (1 litre = 1000 mililitre)",
+        "es": "Una botella contiene 2 litros de jugo. ¿Cuántos mililitros son? (1 litro = 1000 mililitros)"
+      },
+      "answer": "2000",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "millilitre",
+          "text": {
+            "en": "millilitres",
+            "de": "Milliliter",
+            "tr": "mililitre",
+            "es": "mililitros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_rp_a_3_d__g8",
+      "concept": "ccss_6_rp_a_3_d",
+      "text": {
+        "en": "A walk covers 1.5 kilometres. How many metres is this? (1 kilometre = 1000 metres)",
+        "de": "Ein Spaziergang führt über 1,5 Kilometer. Wie viele Meter sind das? (1 Kilometer = 1000 Meter)",
+        "tr": "Bir yürüyüş 1,5 kilometrelik bir yolu kapsar. Bu kaç metredir? (1 kilometre = 1000 metre)",
+        "es": "Una caminata recorre 1,5 kilómetros. ¿Cuántos metros son? (1 kilómetro = 1000 metros)"
+      },
+      "answer": "1500",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "kilometre",
+          "text": {
+            "en": "kilometres",
+            "de": "Kilometer",
+            "tr": "kilometre",
+            "es": "kilómetros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

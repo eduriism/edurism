@@ -1,0 +1,131 @@
+{
+  "concept": "ccss_hsf_if_c_9",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 5
+  },
+  "questions": [
+    {
+      "id": "ccss_hsf_if_c_9__g1",
+      "concept": "ccss_hsf_if_c_9",
+      "text": {
+        "en": "A table lists $g(2) = 10$ and $g(5) = 2$. Function h is given by $h(x) = 3x - 4$. What is h(5) minus g(5)?",
+        "de": "Eine Tabelle zeigt $g(2) = 10$ und $g(5) = 2$. Die Funktion h ist gegeben durch $h(x) = 3x - 4$. Was ist h(5) minus g(5)?",
+        "tr": "Bir tabloda $g(2) = 10$ ve $g(5) = 2$ yazılıdır. h fonksiyonu $h(x) = 3x - 4$ ile verilmiştir. h(5) eksi g(5) kaçtır?",
+        "es": "Una tabla muestra $g(2) = 10$ y $g(5) = 2$. La función h está dada por $h(x) = 3x - 4$. ¿Cuánto es h(5) menos g(5)?"
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_c_9__g2",
+      "concept": "ccss_hsf_if_c_9",
+      "text": {
+        "en": "Function r is given by $r(x) = x^2 - 6$. Function s is described as: for every input, the output is 3 times the input. What is r(3) minus s(3)?",
+        "de": "Die Funktion r ist gegeben durch $r(x) = x^2 - 6$. Die Funktion s ist so beschrieben: Für jede Eingabe ist die Ausgabe das 3-Fache der Eingabe. Was ist r(3) minus s(3)?",
+        "tr": "r fonksiyonu $r(x) = x^2 - 6$ ile verilmiştir. s fonksiyonu şöyle tanımlanmıştır: her girdi için çıktı, girdinin 3 katıdır. r(3) eksi s(3) kaçtır?",
+        "es": "La función r está dada por $r(x) = x^2 - 6$. La función s se describe así: para cada entrada, la salida es 3 veces la entrada. ¿Cuánto es r(3) menos s(3)?"
+      },
+      "answer": "-6",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_c_9__g3",
+      "concept": "ccss_hsf_if_c_9",
+      "text": {
+        "en": "Function r is given by $r(x) = x^2 - 1$. Function s is described as: for every input, the output is 5 times the input. What is r(3) minus s(3)?",
+        "de": "Die Funktion r ist gegeben durch $r(x) = x^2 - 1$. Die Funktion s ist so beschrieben: Für jede Eingabe ist die Ausgabe das 5-Fache der Eingabe. Was ist r(3) minus s(3)?",
+        "tr": "r fonksiyonu $r(x) = x^2 - 1$ ile verilmiştir. s fonksiyonu şöyle tanımlanmıştır: her girdi için çıktı, girdinin 5 katıdır. r(3) eksi s(3) kaçtır?",
+        "es": "La función r está dada por $r(x) = x^2 - 1$. La función s se describe así: para cada entrada, la salida es 5 veces la entrada. ¿Cuánto es r(3) menos s(3)?"
+      },
+      "answer": "-7",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_c_9__g4",
+      "concept": "ccss_hsf_if_c_9",
+      "text": {
+        "en": "A table lists $g(2) = 3$ and $g(5) = 6$. Function h is given by $h(x) = 3x - 4$. What is h(5) minus g(5)?",
+        "de": "Eine Tabelle zeigt $g(2) = 3$ und $g(5) = 6$. Die Funktion h ist gegeben durch $h(x) = 3x - 4$. Was ist h(5) minus g(5)?",
+        "tr": "Bir tabloda $g(2) = 3$ ve $g(5) = 6$ yazılıdır. h fonksiyonu $h(x) = 3x - 4$ ile verilmiştir. h(5) eksi g(5) kaçtır?",
+        "es": "Una tabla muestra $g(2) = 3$ y $g(5) = 6$. La función h está dada por $h(x) = 3x - 4$. ¿Cuánto es h(5) menos g(5)?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_c_9__g5",
+      "concept": "ccss_hsf_if_c_9",
+      "text": {
+        "en": "Function p has the rule $p(x) = 4x + 5$. A description says function q has slope 2 and passes through the point (0, 2). What is p(2) minus q(2)?",
+        "de": "Die Funktion p hat die Vorschrift $p(x) = 4x + 5$. Eine Beschreibung sagt, dass die Funktion q die Steigung 2 hat und durch den Punkt (0, 2) verläuft. Was ist p(2) minus q(2)?",
+        "tr": "p fonksiyonunun kuralı $p(x) = 4x + 5$ şeklindedir. Bir açıklamaya göre q fonksiyonunun eğimi 2'dir ve (0, 2) noktasından geçmektedir. p(2) eksi q(2) kaçtır?",
+        "es": "La función p tiene la regla $p(x) = 4x + 5$. Una descripción dice que la función q tiene pendiente 2 y pasa por el punto (0, 2). ¿Cuánto es p(2) menos q(2)?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "slope",
+          "text": {
+            "en": "slope",
+            "de": "Steigung",
+            "tr": "eğimi",
+            "es": "pendiente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

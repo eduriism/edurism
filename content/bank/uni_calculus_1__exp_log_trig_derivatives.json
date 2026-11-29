@@ -1,0 +1,267 @@
+{
+  "concept": "uni_calculus_1__exp_log_trig_derivatives",
+  "assessable": true,
+  "stats": {
+    "candidates": 10,
+    "rejected_by_code": 3,
+    "accepted_by_check": 9
+  },
+  "questions": [
+    {
+      "id": "uni_calculus_1__exp_log_trig_derivatives__g1",
+      "concept": "uni_calculus_1__exp_log_trig_derivatives",
+      "text": {
+        "en": "Let $g(x) = \\ln(x^{ 4})$. What is $g'(1)$?",
+        "de": "Es sei $g(x) = \\ln(x^{ 4})$. Was ist $g'(1)$?",
+        "tr": "$g(x) = \\ln(x^{ 4})$ olsun. $g'(1)$ değeri nedir?",
+        "es": "Sea $g(x) = \\ln(x^{ 4})$. ¿Cuál es $g'(1)$?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "derivative",
+          "text": {
+            "en": "g'(1)",
+            "de": "g'(1)",
+            "tr": "g'(1)",
+            "es": "$g'(1)$"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__exp_log_trig_derivatives__g2",
+      "concept": "uni_calculus_1__exp_log_trig_derivatives",
+      "text": {
+        "en": "Let $p(x) = e^{ 2x} \\cos x$. What is $p'(0)$?",
+        "de": "Es sei $p(x) = e^{ 2x} \\cos x$. Was ist $p'(0)$?",
+        "tr": "$p(x) = e^{ 2x} \\cos x$ olsun. $p'(0)$ kaçtır?",
+        "es": "Sea $p(x) = e^{ 2x} \\cos x$. ¿Cuál es $p'(0)$?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "derivative",
+          "text": {
+            "en": "p'(0)",
+            "de": "p'(0)",
+            "tr": "p'(0)",
+            "es": "p'(0)"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__exp_log_trig_derivatives__g3",
+      "concept": "uni_calculus_1__exp_log_trig_derivatives",
+      "text": {
+        "en": "Let $f(x) = e^{ 2x}$. What is $f'(0)$?",
+        "de": "Es sei $f(x) = e^{ 2x}$. Was ist $f'(0)$?",
+        "tr": "$f(x) = e^{ 2x}$ olsun. $f'(0)$ kaçtır?",
+        "es": "Sea $f(x) = e^{ 2x}$. ¿Cuál es la derivada $f'(0)$?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "derivative",
+          "text": {
+            "en": "f'(0)",
+            "de": "f'(0)",
+            "tr": "f'(0)",
+            "es": "derivada"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__exp_log_trig_derivatives__g4",
+      "concept": "uni_calculus_1__exp_log_trig_derivatives",
+      "text": {
+        "en": "Let $g(x) = \\ln(x^{ 2})$. What is $g'(1)$?",
+        "de": "Es sei $g(x) = \\ln(x^{ 2})$. Was ist $g'(1)$?",
+        "tr": "$g(x) = \\ln(x^{ 2})$ olsun. $g'(1)$ değeri nedir?",
+        "es": "Sea $g(x) = \\ln(x^{ 2})$. ¿Cuál es $g'(1)$?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "derivative",
+          "text": {
+            "en": "g'(1)",
+            "de": "g'(1)",
+            "tr": "g'(1)",
+            "es": "g'(1)"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__exp_log_trig_derivatives__g5",
+      "concept": "uni_calculus_1__exp_log_trig_derivatives",
+      "text": {
+        "en": "Let $p(x) = e^{ x} \\cos x$. What is $p'(0)$?",
+        "de": "Es sei $p(x) = e^{ x} \\cos x$. Was ist $p'(0)$?",
+        "tr": "$p(x) = e^{ x} \\cos x$ olsun. $p'(0)$ kaçtır?",
+        "es": "Sea $p(x) = e^{ x} \\cos x$. ¿Cuál es $p'(0)$?"
+      },
+      "answer": "1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "derivative",
+          "text": {
+            "en": "p'(0)",
+            "de": "p'(0)",
+            "tr": "p'(0)",
+            "es": "p'(0)"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__exp_log_trig_derivatives__g6",
+      "concept": "uni_calculus_1__exp_log_trig_derivatives",
+      "text": {
+        "en": "Let $f(x) = e^{ 5x}$. What is $f'(0)$?",
+        "de": "Es sei $f(x) = e^{ 5x}$. Was ist $f'(0)$?",
+        "es": "Sea $f(x) = e^{ 5x}$. ¿Cuál es la derivada $f'(0)$?",
+        "tr": "$f(x) = e^{ 5x}$ olsun. $f'(0)$ kaçtır?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "derivative",
+          "text": {
+            "en": "f'(0)",
+            "de": "f'(0)",
+            "es": "derivada",
+            "tr": "f'(0)"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "es": "machine",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__exp_log_trig_derivatives__g7",
+      "concept": "uni_calculus_1__exp_log_trig_derivatives",
+      "text": {
+        "en": "Let $g(x) = \\ln(x^{ 3})$. What is $g'(1)$?",
+        "de": "Es sei $g(x) = \\ln(x^{ 3})$. Was ist $g'(1)$?",
+        "tr": "$g(x) = \\ln(x^{ 3})$ olsun. $g'(1)$ değeri nedir?",
+        "es": "Sea $g(x) = \\ln(x^{ 3})$. ¿Cuál es $g'(1)$?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "derivative",
+          "text": {
+            "en": "g'(1)",
+            "de": "g'(1)",
+            "tr": "g'(1)",
+            "es": "g'(1)"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__exp_log_trig_derivatives__g8",
+      "concept": "uni_calculus_1__exp_log_trig_derivatives",
+      "text": {
+        "en": "Let $f(x) = e^{ 3x}$. What is $f'(0)$?",
+        "de": "Es sei $f(x) = e^{ 3x}$. Was ist $f'(0)$?",
+        "tr": "$f(x) = e^{ 3x}$ olsun. $f'(0)$ kaçtır?",
+        "es": "Sea $f(x) = e^{ 3x}$. ¿Cuál es $f'(0)$?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "derivative",
+          "text": {
+            "en": "f'(0)",
+            "de": "f'(0)",
+            "tr": "f'(0)",
+            "es": "f'(0)"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

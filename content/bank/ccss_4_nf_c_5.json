@@ -1,0 +1,267 @@
+{
+  "concept": "ccss_4_nf_c_5",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 3,
+    "accepted_by_check": 10
+  },
+  "questions": [
+    {
+      "id": "ccss_4_nf_c_5__g1",
+      "concept": "ccss_4_nf_c_5",
+      "text": {
+        "en": "Tom ate $\\frac{2}{10}$ of a cake. Sara ate $\\frac{35}{100}$ of the same cake. How much of the cake did they eat together?",
+        "de": "Tom hat $\\frac{2}{10}$ eines Kuchens gegessen. Sara hat $\\frac{35}{100}$ desselben Kuchens gegessen. Wie viel vom Kuchen haben sie zusammen gegessen?",
+        "tr": "Tom pastanın $\\frac{2}{10}$ kadarını yedi. Sara aynı pastanın $\\frac{35}{100}$ kadarını yedi. Birlikte pastanın ne kadarını yediler?",
+        "es": "Tom comió $\\frac{2}{10}$ de un pastel. Sara comió $\\frac{35}{100}$ del mismo pastel. ¿Cuánto del pastel comieron juntos?"
+      },
+      "answer": "0.55",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "cake",
+          "text": {
+            "en": "cake",
+            "de": "Kuchens",
+            "tr": "pasta",
+            "es": "pastel"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_c_5__g2",
+      "concept": "ccss_4_nf_c_5",
+      "text": {
+        "en": "Find $\\frac{9}{10} + \\frac{1}{100}$ as a decimal.",
+        "de": "Berechne $\\frac{9}{10} + \\frac{1}{100}$ als Dezimalzahl.",
+        "tr": "$\\frac{9}{10} + \\frac{1}{100}$ işlemini ondalık sayı olarak bulun.",
+        "es": "Halla $\\frac{9}{10} + \\frac{1}{100}$ como decimal."
+      },
+      "answer": "0.91",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "decimal",
+          "text": {
+            "en": "decimal",
+            "de": "Dezimalzahl",
+            "tr": "ondalık sayı",
+            "es": "decimal"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_c_5__g3",
+      "concept": "ccss_4_nf_c_5",
+      "text": {
+        "en": "A jug has $\\frac{7}{10}$ litre of juice. You pour in $\\frac{5}{100}$ litre more. How many litres are in the jug now?",
+        "de": "Ein Krug enthält $\\frac{7}{10}$ Liter Saft. Du gießt $\\frac{5}{100}$ Liter mehr hinein. Wie viele Liter sind jetzt im Krug?",
+        "tr": "Bir sürahide $\\frac{7}{10}$ litre meyve suyu var. Ona $\\frac{5}{100}$ litre daha döküyorsunuz. Sürahide şimdi kaç litre var?",
+        "es": "Una jarra tiene $\\frac{7}{10}$ litro de jugo. Echas $\\frac{5}{100}$ litro más. ¿Cuántos litros hay ahora en la jarra?"
+      },
+      "answer": "0.75",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "litre",
+          "text": {
+            "en": "litre",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_c_5__g4",
+      "concept": "ccss_4_nf_c_5",
+      "text": {
+        "en": "Write $\\frac{8}{10}$ as a fraction with denominator 100, then add $\\frac{13}{100}$. What is the sum?",
+        "de": "Schreibe $\\frac{8}{10}$ als Bruch mit dem Nenner 100 und addiere dann $\\frac{13}{100}$. Was ist die Summe?",
+        "tr": "$\\frac{8}{10}$ kesrini paydası 100 olan bir kesir olarak yazın, sonra $\\frac{13}{100}$ ekleyin. Toplam nedir?",
+        "es": "Escribe $\\frac{8}{10}$ como fracción con denominador 100 y luego suma $\\frac{13}{100}$. ¿Cuál es la suma?"
+      },
+      "answer": "0.93",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "denominator",
+          "text": {
+            "en": "denominator",
+            "de": "Nenner",
+            "tr": "payda",
+            "es": "denominador"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_c_5__g5",
+      "concept": "ccss_4_nf_c_5",
+      "text": {
+        "en": "Find $\\frac{4}{10} + \\frac{86}{100}$ as a decimal.",
+        "de": "Berechne $\\frac{4}{10} + \\frac{86}{100}$ als Dezimalzahl.",
+        "tr": "$\\frac{4}{10} + \\frac{86}{100}$ işlemini ondalık sayı olarak bulun.",
+        "es": "Halla $\\frac{4}{10} + \\frac{86}{100}$ como decimal."
+      },
+      "answer": "1.26",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "decimal",
+          "text": {
+            "en": "decimal",
+            "de": "Dezimalzahl",
+            "tr": "ondalık sayı",
+            "es": "decimal"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_c_5__g6",
+      "concept": "ccss_4_nf_c_5",
+      "text": {
+        "en": "Tom ate $\\frac{6}{10}$ of a cake. Sara ate $\\frac{9}{100}$ of the same cake. How much of the cake did they eat together?",
+        "de": "Tom hat $\\frac{6}{10}$ eines Kuchens gegessen. Sara hat $\\frac{9}{100}$ desselben Kuchens gegessen. Wie viel vom Kuchen haben sie zusammen gegessen?",
+        "tr": "Tom pastanın $\\frac{6}{10}$ kadarını yedi. Sara aynı pastanın $\\frac{9}{100}$ kadarını yedi. Birlikte pastanın ne kadarını yediler?",
+        "es": "Tom comió $\\frac{6}{10}$ de un pastel. Sara comió $\\frac{9}{100}$ del mismo pastel. ¿Cuánto del pastel comieron juntos?"
+      },
+      "answer": "0.69",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "cake",
+          "text": {
+            "en": "cake",
+            "de": "Kuchens",
+            "tr": "pasta",
+            "es": "pastel"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_c_5__g7",
+      "concept": "ccss_4_nf_c_5",
+      "text": {
+        "en": "Write $\\frac{1}{10}$ as a fraction with denominator 100, then add $\\frac{58}{100}$. What is the sum?",
+        "de": "Schreibe $\\frac{1}{10}$ als Bruch mit dem Nenner 100 und addiere dann $\\frac{58}{100}$. Was ist die Summe?",
+        "tr": "$\\frac{1}{10}$ kesrini paydası 100 olan bir kesir olarak yazın, sonra $\\frac{58}{100}$ ekleyin. Toplam nedir?",
+        "es": "Escribe $\\frac{1}{10}$ como fracción con denominador 100 y luego suma $\\frac{58}{100}$. ¿Cuál es la suma?"
+      },
+      "answer": "0.68",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "denominator",
+          "text": {
+            "en": "denominator",
+            "de": "Nenner",
+            "tr": "payda",
+            "es": "denominador"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_c_5__g8",
+      "concept": "ccss_4_nf_c_5",
+      "text": {
+        "en": "A jug has $\\frac{3}{10}$ litre of juice. You pour in $\\frac{72}{100}$ litre more. How many litres are in the jug now?",
+        "de": "Ein Krug enthält $\\frac{3}{10}$ Liter Saft. Du gießt $\\frac{72}{100}$ Liter mehr hinein. Wie viele Liter sind jetzt im Krug?",
+        "tr": "Bir sürahide $\\frac{3}{10}$ litre meyve suyu var. Ona $\\frac{72}{100}$ litre daha döküyorsunuz. Sürahide şimdi kaç litre var?",
+        "es": "Una jarra tiene $\\frac{3}{10}$ litro de jugo. Echas $\\frac{72}{100}$ litro más. ¿Cuántos litros hay ahora en la jarra?"
+      },
+      "answer": "1.02",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "litre",
+          "text": {
+            "en": "litre",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

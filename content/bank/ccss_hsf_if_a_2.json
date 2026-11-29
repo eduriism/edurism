@@ -1,0 +1,255 @@
+{
+  "concept": "ccss_hsf_if_a_2",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 10
+  },
+  "questions": [
+    {
+      "id": "ccss_hsf_if_a_2__g1",
+      "concept": "ccss_hsf_if_a_2",
+      "text": {
+        "en": "A taxi company charges $C(d) = 5 + 1.5d$ euros for a trip of $d$ kilometres. What is $C(4)$?",
+        "de": "Ein Taxiunternehmen berechnet $C(d) = 5 + 1.5d$ Euro für eine Fahrt von $d$ Kilometern. Was ist $C(4)$?",
+        "tr": "Bir taksi şirketi $d$ kilometrelik bir yolculuk için $C(d) = 5 + 1.5d$ euro ücret alır. $C(4)$ kaçtır?",
+        "es": "Una empresa de taxis cobra $C(d) = 5 + 1.5d$ euros por un viaje de $d$ kilómetros. ¿Cuánto es $C(4)$?"
+      },
+      "answer": "11",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "charges",
+          "text": {
+            "en": "charges",
+            "de": "berechnet",
+            "tr": "ücret alır",
+            "es": "cobra"
+          }
+        },
+        {
+          "id": "trip",
+          "text": {
+            "en": "trip",
+            "de": "Fahrt",
+            "tr": "yolculuk",
+            "es": "viaje"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_a_2__g2",
+      "concept": "ccss_hsf_if_a_2",
+      "text": {
+        "en": "Let $f(x) = 2x + 3$. What is $f(4)$?",
+        "de": "Sei $f(x) = 2x + 3$. Was ist $f(4)$?",
+        "tr": "$f(x) = 2x + 3$ olsun. $f(4)$ kaçtır?",
+        "es": "Sea $f(x) = 2x + 3$. ¿Cuánto es $f(4)$?"
+      },
+      "answer": "11",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "function",
+          "text": {
+            "en": "f",
+            "de": "f",
+            "tr": "f",
+            "es": "f"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_a_2__g3",
+      "concept": "ccss_hsf_if_a_2",
+      "text": {
+        "en": "Let $g(x) = x^2 - 3x$. What is $g(5)$?",
+        "de": "Sei $g(x) = x^2 - 3x$. Was ist $g(5)$?",
+        "tr": "$g(x) = x^2 - 3x$ olsun. $g(5)$ kaçtır?",
+        "es": "Sea $g(x) = x^2 - 3x$. ¿Cuánto es $g(5)$?"
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_a_2__g4",
+      "concept": "ccss_hsf_if_a_2",
+      "text": {
+        "en": "A taxi company charges $C(d) = 3 + 2d$ euros for a trip of $d$ kilometres. What is $C(5)$?",
+        "de": "Ein Taxiunternehmen berechnet $C(d) = 3 + 2d$ Euro für eine Fahrt von $d$ Kilometern. Was ist $C(5)$?",
+        "tr": "Bir taksi şirketi $d$ kilometrelik bir yolculuk için $C(d) = 3 + 2d$ euro ücret alır. $C(5)$ kaçtır?",
+        "es": "Una empresa de taxis cobra $C(d) = 3 + 2d$ euros por un viaje de $d$ kilómetros. ¿Cuánto es $C(5)$?"
+      },
+      "answer": "13",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "charges",
+          "text": {
+            "en": "charges",
+            "de": "berechnet",
+            "tr": "ücret alır",
+            "es": "cobra"
+          }
+        },
+        {
+          "id": "trip",
+          "text": {
+            "en": "trip",
+            "de": "Fahrt",
+            "tr": "yolculuk",
+            "es": "viaje"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_a_2__g5",
+      "concept": "ccss_hsf_if_a_2",
+      "text": {
+        "en": "Let $g(x) = x^2 - 4x$. What is $g(2)$?",
+        "de": "Sei $g(x) = x^2 - 4x$. Was ist $g(2)$?",
+        "tr": "$g(x) = x^2 - 4x$ olsun. $g(2)$ kaçtır?",
+        "es": "Sea $g(x) = x^2 - 4x$. ¿Cuánto es $g(2)$?"
+      },
+      "answer": "-4",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_a_2__g6",
+      "concept": "ccss_hsf_if_a_2",
+      "text": {
+        "en": "Let $f(x) = 5x - 1$. What is $f(2)$?",
+        "de": "Sei $f(x) = 5x - 1$. Was ist $f(2)$?",
+        "tr": "$f(x) = 5x - 1$ olsun. $f(2)$ kaçtır?",
+        "es": "Sea $f(x) = 5x - 1$. ¿Cuánto es $f(2)$?"
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "function",
+          "text": {
+            "en": "f",
+            "de": "f",
+            "tr": "f",
+            "es": "f"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_a_2__g7",
+      "concept": "ccss_hsf_if_a_2",
+      "text": {
+        "en": "Let $p(n) = 2n^2 - 1$. Find $p(3) - p(1)$.",
+        "de": "Sei $p(n) = 2n^2 - 1$. Bestimme $p(3) - p(1)$.",
+        "tr": "$p(n) = 2n^2 - 1$ olsun. $p(3) - p(1)$ değerini bulun.",
+        "es": "Sea $p(n) = 2n^2 - 1$. Calcula $p(3) - p(1)$."
+      },
+      "answer": "16",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_if_a_2__g8",
+      "concept": "ccss_hsf_if_a_2",
+      "text": {
+        "en": "Let $f(x) = 3x + 7$. What is $f(-2)$?",
+        "de": "Sei $f(x) = 3x + 7$. Was ist $f(-2)$?",
+        "tr": "$f(x) = 3x + 7$ olsun. $f(-2)$ kaçtır?",
+        "es": "Sea $f(x) = 3x + 7$. ¿Cuánto es $f(-2)$?"
+      },
+      "answer": "1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "function",
+          "text": {
+            "en": "f",
+            "de": "f",
+            "tr": "f",
+            "es": "f"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

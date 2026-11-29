@@ -1,0 +1,267 @@
+{
+  "concept": "ccss_6_rp_a_3_a",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 9
+  },
+  "questions": [
+    {
+      "id": "ccss_6_rp_a_3_a__g1",
+      "concept": "ccss_6_rp_a_3_a",
+      "text": {
+        "en": "Sam earns 15 euros for every 3 hours of work. How many euros does Sam earn for 8 hours of work at the same rate?",
+        "de": "Sam verdient 15 Euro für jede 3 Stunden Arbeit. Wie viele Euro verdient Sam für 8 Stunden Arbeit zum gleichen Satz?",
+        "tr": "Sam, her 3 saatlik iş için 15 euro kazanıyor. Aynı orana göre 8 saatlik iş için Sam kaç euro kazanır?",
+        "es": "Sam gana 15 euros por cada 3 horas de trabajo. ¿Cuántos euros gana Sam por 8 horas de trabajo a la misma tarifa?"
+      },
+      "answer": "40",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rate",
+          "text": {
+            "en": "rate",
+            "de": "Satz",
+            "tr": "oran",
+            "es": "tarifa"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_rp_a_3_a__g2",
+      "concept": "ccss_6_rp_a_3_a",
+      "text": {
+        "en": "Sam earns 12 euros for every 2 hours of work. How many euros does Sam earn for 7 hours of work at the same rate?",
+        "de": "Sam verdient 12 Euro für jede 2 Stunden Arbeit. Wie viele Euro verdient Sam für 7 Stunden Arbeit zum gleichen Satz?",
+        "tr": "Sam, her 2 saatlik iş için 12 euro kazanıyor. Aynı orana göre 7 saatlik iş için Sam kaç euro kazanır?",
+        "es": "Sam gana 12 euros por cada 2 horas de trabajo. ¿Cuántos euros gana Sam por 7 horas de trabajo a la misma tarifa?"
+      },
+      "answer": "42",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rate",
+          "text": {
+            "en": "rate",
+            "de": "Satz",
+            "tr": "oran",
+            "es": "tarifa"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_rp_a_3_a__g3",
+      "concept": "ccss_6_rp_a_3_a",
+      "text": {
+        "en": "A recipe uses 3 cups of flour for every 4 cups of milk. How many cups of flour go with 8 cups of milk?",
+        "de": "Ein Rezept verwendet 3 Tassen Mehl für jede 4 Tassen Milch. Wie viele Tassen Mehl gehören zu 8 Tassen Milch?",
+        "tr": "Bir tarifte her 4 bardak süt için 3 bardak un kullanılır. 8 bardak süt ile kaç bardak un kullanılır?",
+        "es": "Una receta usa 3 tazas de harina por cada 4 tazas de leche. ¿Cuántas tazas de harina van con 8 tazas de leche?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "cups",
+          "text": {
+            "en": "cups",
+            "de": "Tassen",
+            "tr": "bardak",
+            "es": "tazas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_rp_a_3_a__g4",
+      "concept": "ccss_6_rp_a_3_a",
+      "text": {
+        "en": "A bus travels 6 km in every 2 minutes at a steady speed. How many kilometres does it travel in 9 minutes?",
+        "de": "Ein Bus fährt in jeder 2 Minuten 6 km mit gleichmäßiger Geschwindigkeit. Wie viele Kilometer fährt er in 9 Minuten?",
+        "tr": "Bir otobüs sabit hızla her 2 dakikada 6 km yol gidiyor. 9 dakikada kaç kilometre yol gider?",
+        "es": "Un autobús viaja 6 km cada 2 minutos a una velocidad constante. ¿Cuántos kilómetros recorre en 9 minutos?"
+      },
+      "answer": "27",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "steady_speed",
+          "text": {
+            "en": "steady speed",
+            "de": "gleichmäßiger Geschwindigkeit",
+            "tr": "sabit hız",
+            "es": "velocidad constante"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_rp_a_3_a__g5",
+      "concept": "ccss_6_rp_a_3_a",
+      "text": {
+        "en": "Juice is mixed so that 2 litres of concentrate go with every 5 litres of water. How many litres of water go with 6 litres of concentrate?",
+        "de": "Saft wird so gemischt, dass zu jedem 5 Liter Wasser 2 Liter Konzentrat gehören. Wie viele Liter Wasser gehören zu 6 Liter Konzentrat?",
+        "tr": "Meyve suyu, her 5 litre su için 2 litre konsantre olacak şekilde karıştırılıyor. 6 litre konsantre ile kaç litre su kullanılır?",
+        "es": "El jugo se mezcla de modo que 2 litros de concentrado van con cada 5 litros de agua. ¿Cuántos litros de agua van con 6 litros de concentrado?"
+      },
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "concentrate",
+          "text": {
+            "en": "concentrate",
+            "de": "Konzentrat",
+            "tr": "konsantre",
+            "es": "concentrado"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_rp_a_3_a__g6",
+      "concept": "ccss_6_rp_a_3_a",
+      "text": {
+        "en": "A bus travels 10 km in every 5 minutes at a steady speed. How many kilometres does it travel in 12 minutes?",
+        "de": "Ein Bus fährt in jeder 5 Minuten 10 km mit gleichmäßiger Geschwindigkeit. Wie viele Kilometer fährt er in 12 Minuten?",
+        "tr": "Bir otobüs sabit hızla her 5 dakikada 10 km yol gidiyor. 12 dakikada kaç kilometre yol gider?",
+        "es": "Un autobús viaja 10 km cada 5 minutos a una velocidad constante. ¿Cuántos kilómetros recorre en 12 minutos?"
+      },
+      "answer": "24",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "steady_speed",
+          "text": {
+            "en": "steady speed",
+            "de": "gleichmäßiger Geschwindigkeit",
+            "tr": "sabit hız",
+            "es": "velocidad constante"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_rp_a_3_a__g7",
+      "concept": "ccss_6_rp_a_3_a",
+      "text": {
+        "en": "A recipe uses 2 cups of flour for every 3 cups of milk. How many cups of flour go with 9 cups of milk?",
+        "de": "Ein Rezept verwendet 2 Tassen Mehl für jede 3 Tassen Milch. Wie viele Tassen Mehl gehören zu 9 Tassen Milch?",
+        "tr": "Bir tarifte her 3 bardak süt için 2 bardak un kullanılır. 9 bardak süt ile kaç bardak un kullanılır?",
+        "es": "Una receta usa 2 tazas de harina por cada 3 tazas de leche. ¿Cuántas tazas de harina van con 9 tazas de leche?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "cups",
+          "text": {
+            "en": "cups",
+            "de": "Tassen",
+            "tr": "bardak",
+            "es": "tazas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_rp_a_3_a__g8",
+      "concept": "ccss_6_rp_a_3_a",
+      "text": {
+        "en": "Juice is mixed so that 3 litres of concentrate go with every 7 litres of water. How many litres of water go with 9 litres of concentrate?",
+        "de": "Saft wird so gemischt, dass zu jedem 7 Liter Wasser 3 Liter Konzentrat gehören. Wie viele Liter Wasser gehören zu 9 Liter Konzentrat?",
+        "tr": "Meyve suyu, her 7 litre su için 3 litre konsantre olacak şekilde karıştırılıyor. 9 litre konsantre ile kaç litre su kullanılır?",
+        "es": "El jugo se mezcla de modo que 3 litros de concentrado van con cada 7 litros de agua. ¿Cuántos litros de agua van con 9 litros de concentrado?"
+      },
+      "answer": "21",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "concentrate",
+          "text": {
+            "en": "concentrate",
+            "de": "Konzentrat",
+            "tr": "konsantre",
+            "es": "concentrado"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

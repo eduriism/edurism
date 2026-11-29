@@ -1,0 +1,6 @@
+{
+  "concept": "ccss_hss_ic_b_5",
+  "assessable": false,
+  "reason": "The concept asks learners to use simulations of a randomized experiment to decide whether a difference between two treatments is significant. Deciding significance requires simulating many random assignments and judging whether the observed difference is unusual. This is an interpretive, multi-step reasoning task that cannot be checked with a short question having a single numeric answer, so no valid single-number template exists.",
+  "questions": []
+}

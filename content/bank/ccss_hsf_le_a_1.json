@@ -1,0 +1,312 @@
+{
+  "concept": "ccss_hsf_le_a_1",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 14
+  },
+  "questions": [
+    {
+      "id": "ccss_hsf_le_a_1__g1",
+      "concept": "ccss_hsf_le_a_1",
+      "text": {
+        "en": "A pool has 20 litres of water. Each hour, 5 litres are added. How many litres are in the pool after 3 hours?",
+        "de": "Ein Schwimmbecken hat 20 Liter Wasser. Jede Stunde werden 5 Liter hinzugefügt. Wie viele Liter sind nach 3 Stunden im Becken?",
+        "tr": "Bir havuzda 20 litre su var. Her saat 5 litre eklenir. 3 saat sonra havuzda kaç litre su olur?",
+        "es": "Una piscina tiene 20 litros de agua. Cada hora se añaden 5 litros. ¿Cuántos litros hay en la piscina después de 3 horas?"
+      },
+      "answer": "35",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "litres",
+          "text": {
+            "en": "litres",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_le_a_1__g2",
+      "concept": "ccss_hsf_le_a_1",
+      "text": {
+        "en": "A savings account starts with 500 euros. Each year the amount grows by 20 percent of the amount at the start of that year. How many euros are in the account after 2 years?",
+        "de": "Ein Sparkonto startet mit 500 Euro. Jedes Jahr wächst der Betrag um 20 Prozent des Betrags am Anfang des Jahres. Wie viele Euro sind nach 2 Jahren auf dem Konto?",
+        "tr": "Bir tasarruf hesabı 500 euro ile başlar. Her yıl miktar, o yılın başındaki miktarın %20'si kadar artar. 2 yıl sonra hesapta kaç euro olur?",
+        "es": "Una cuenta de ahorros empieza con 500 euros. Cada año la cantidad aumenta un 20 por ciento de la cantidad al inicio de ese año. ¿Cuántos euros hay en la cuenta después de 2 años?"
+      },
+      "answer": "720",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "percent",
+          "text": {
+            "en": "percent",
+            "de": "Prozent",
+            "tr": "%",
+            "es": "por ciento"
+          }
+        },
+        {
+          "id": "start",
+          "text": {
+            "en": "start",
+            "de": "Anfang",
+            "tr": "başındaki",
+            "es": "inicio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_le_a_1__g3",
+      "concept": "ccss_hsf_le_a_1",
+      "text": {
+        "en": "A bacteria count is 5. Each hour the count doubles. What is the count after 3 hours?",
+        "de": "Eine Bakterienanzahl beträgt 5. Jede Stunde verdoppelt sich die Anzahl. Wie groß ist die Anzahl nach 3 Stunden?",
+        "tr": "Bir bakteri sayısı 5'tir. Her saat sayı iki katına çıkar. 3 saat sonra sayı kaç olur?",
+        "es": "El recuento de bacterias es 5. Cada hora el recuento se duplica. ¿Cuál es el recuento después de 3 horas?"
+      },
+      "answer": "40",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "count",
+          "text": {
+            "en": "count",
+            "de": "Anzahl",
+            "tr": "sayı",
+            "es": "recuento"
+          }
+        },
+        {
+          "id": "double",
+          "text": {
+            "en": "doubles",
+            "de": "verdoppelt",
+            "tr": "iki katına çıkar",
+            "es": "duplica"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_le_a_1__g4",
+      "concept": "ccss_hsf_le_a_1",
+      "text": {
+        "en": "A pool has 50 litres of water. Each hour, 4 litres are added. How many litres are in the pool after 6 hours?",
+        "de": "Ein Schwimmbecken hat 50 Liter Wasser. Jede Stunde werden 4 Liter hinzugefügt. Wie viele Liter sind nach 6 Stunden im Becken?",
+        "tr": "Bir havuzda 50 litre su var. Her saat 4 litre eklenir. 6 saat sonra havuzda kaç litre su olur?",
+        "es": "Una piscina tiene 50 litros de agua. Cada hora se añaden 4 litros. ¿Cuántos litros hay en la piscina después de 6 horas?"
+      },
+      "answer": "74",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "litres",
+          "text": {
+            "en": "litres",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_le_a_1__g5",
+      "concept": "ccss_hsf_le_a_1",
+      "text": {
+        "en": "A bacteria count is 100. Each hour the count doubles. What is the count after 4 hours?",
+        "de": "Eine Bakterienanzahl beträgt 100. Jede Stunde verdoppelt sich die Anzahl. Wie groß ist die Anzahl nach 4 Stunden?",
+        "tr": "Bir bakteri sayısı 100'dür. Her saat sayı iki katına çıkar. 4 saat sonra sayı kaç olur?",
+        "es": "El recuento de bacterias es 100. Cada hora el recuento se duplica. ¿Cuál es el recuento después de 4 horas?"
+      },
+      "answer": "1600",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "count",
+          "text": {
+            "en": "count",
+            "de": "Anzahl",
+            "tr": "sayı",
+            "es": "recuento"
+          }
+        },
+        {
+          "id": "double",
+          "text": {
+            "en": "doubles",
+            "de": "verdoppelt",
+            "tr": "iki katına çıkar",
+            "es": "duplica"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_le_a_1__g6",
+      "concept": "ccss_hsf_le_a_1",
+      "text": {
+        "en": "A population of 4 animals triples every year. How many animals are there after 3 years?",
+        "de": "Eine Population von 4 Tieren verdreifacht sich jedes Jahr. Wie viele Tiere gibt es nach 3 Jahren?",
+        "tr": "4 hayvanlık bir popülasyon her yıl üç katına çıkar. 3 yıl sonra kaç hayvan olur?",
+        "es": "Una población de 4 animales se triplica cada año. ¿Cuántos animales hay después de 3 años?"
+      },
+      "answer": "108",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "triples",
+          "text": {
+            "en": "triples",
+            "de": "verdreifacht",
+            "tr": "üç katına çıkar",
+            "es": "triplica"
+          }
+        },
+        {
+          "id": "population",
+          "text": {
+            "en": "population",
+            "de": "Population",
+            "tr": "popülasyon",
+            "es": "población"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_le_a_1__g7",
+      "concept": "ccss_hsf_le_a_1",
+      "text": {
+        "en": "A savings account starts with 1000 euros. Each year the amount grows by 10 percent of the amount at the start of that year. How many euros are in the account after 2 years?",
+        "de": "Ein Sparkonto startet mit 1000 Euro. Jedes Jahr wächst der Betrag um 10 Prozent des Betrags am Anfang des Jahres. Wie viele Euro sind nach 2 Jahren auf dem Konto?",
+        "tr": "Bir tasarruf hesabı 1000 euro ile başlar. Her yıl miktar, o yılın başındaki miktarın %10'u kadar artar. 2 yıl sonra hesapta kaç euro olur?",
+        "es": "Una cuenta de ahorros empieza con 1000 euros. Cada año la cantidad aumenta un 10 por ciento de la cantidad al inicio de ese año. ¿Cuántos euros hay en la cuenta después de 2 años?"
+      },
+      "answer": "1210",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "percent",
+          "text": {
+            "en": "percent",
+            "de": "Prozent",
+            "tr": "%",
+            "es": "por ciento"
+          }
+        },
+        {
+          "id": "start",
+          "text": {
+            "en": "start",
+            "de": "Anfang",
+            "tr": "başındaki",
+            "es": "inicio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsf_le_a_1__g8",
+      "concept": "ccss_hsf_le_a_1",
+      "text": {
+        "en": "A car is worth 8000 euros. Each year its value falls by 1000 euros. What is its value in euros after 3 years?",
+        "de": "Ein Auto ist 8000 Euro wert. Jedes Jahr sinkt sein Wert um 1000 Euro. Wie hoch ist sein Wert in Euro nach 3 Jahren?",
+        "tr": "Bir arabanın değeri 8000 eurodur. Her yıl değeri 1000 euro düşer. 3 yıl sonra değeri kaç euro olur?",
+        "es": "Un coche vale 8000 euros. Cada año su valor baja 1000 euros. ¿Cuál es su valor en euros después de 3 años?"
+      },
+      "answer": "5000",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "value",
+          "text": {
+            "en": "value",
+            "de": "Wert",
+            "tr": "değeri",
+            "es": "valor"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

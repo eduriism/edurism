@@ -1,0 +1,217 @@
+{
+  "concept": "ccss_2_oa_b_2",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_2_oa_b_2__g1",
+      "concept": "ccss_2_oa_b_2",
+      "text": {
+        "en": "A bag has 14 marbles. 6 marbles are red and the rest are blue. How many marbles are blue?",
+        "de": "Eine Tasche hat 14 Murmeln. 6 Murmeln sind rot und der Rest ist blau. Wie viele Murmeln sind blau?",
+        "tr": "Bir torbada 14 bilye var. 6 bilye kırmızı, geri kalanı ise mavi. Kaç bilye mavi?",
+        "es": "Una bolsa tiene 14 canicas. 6 canicas son rojas y el resto son azules. ¿Cuántas canicas son azules?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "marbles",
+          "text": {
+            "en": "marbles",
+            "de": "Murmeln",
+            "tr": "bilye",
+            "es": "canicas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_oa_b_2__g2",
+      "concept": "ccss_2_oa_b_2",
+      "text": {
+        "en": "Sam has 9 apples and gets 6 more. How many apples does Sam have now?",
+        "de": "Sam hat 9 Äpfel und bekommt 6 weitere. Wie viele Äpfel hat Sam jetzt?",
+        "tr": "Sam'in 9 elması var ve 6 tane daha alıyor. Sam'in şimdi kaç elması var?",
+        "es": "Sam tiene 9 manzanas y recibe 6 más. ¿Cuántas manzanas tiene Sam ahora?"
+      },
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_oa_b_2__g3",
+      "concept": "ccss_2_oa_b_2",
+      "text": {
+        "en": "What is 8 + 6?",
+        "de": "Was ist 8 + 6?",
+        "tr": "8 + 6 kaç eder?",
+        "es": "¿Cuánto es 8 + 6?"
+      },
+      "answer": "14",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_oa_b_2__g4",
+      "concept": "ccss_2_oa_b_2",
+      "text": {
+        "en": "A box holds 15 pencils. Mia takes 7 pencils out. How many pencils are left in the box?",
+        "de": "Eine Schachtel enthält 15 Bleistifte. Mia nimmt 7 Bleistifte heraus. Wie viele Bleistifte sind noch in der Schachtel?",
+        "tr": "Bir kutuda 15 kalem var. Mia 7 kalemi dışarı çıkarıyor. Kutuda kaç kalem kaldı?",
+        "es": "Una caja contiene 15 lápices. Mia saca 7 lápices. ¿Cuántos lápices quedan en la caja?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "pencils",
+          "text": {
+            "en": "pencils",
+            "de": "Bleistifte",
+            "tr": "kalem",
+            "es": "lápices"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_oa_b_2__g5",
+      "concept": "ccss_2_oa_b_2",
+      "text": {
+        "en": "Sam has 7 apples and gets 8 more. How many apples does Sam have now?",
+        "de": "Sam hat 7 Äpfel und bekommt 8 weitere. Wie viele Äpfel hat Sam jetzt?",
+        "tr": "Sam'in 7 elması var ve 8 tane daha alıyor. Sam'in şimdi kaç elması var?",
+        "es": "Sam tiene 7 manzanas y recibe 8 más. ¿Cuántas manzanas tiene Sam ahora?"
+      },
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_oa_b_2__g6",
+      "concept": "ccss_2_oa_b_2",
+      "text": {
+        "en": "What is 7 + 9?",
+        "de": "Was ist 7 + 9?",
+        "tr": "7 + 9 kaç eder?",
+        "es": "¿Cuánto es 7 + 9?"
+      },
+      "answer": "16",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_oa_b_2__g7",
+      "concept": "ccss_2_oa_b_2",
+      "text": {
+        "en": "Find the missing number: 6 + ? = 14.",
+        "de": "Finde die fehlende Zahl: 6 + ? = 14.",
+        "tr": "Eksik sayıyı bulun: 6 + ? = 14.",
+        "es": "Encuentra el número que falta: 6 + ? = 14."
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_2_oa_b_2__g8",
+      "concept": "ccss_2_oa_b_2",
+      "text": {
+        "en": "A box holds 13 pencils. Mia takes 5 pencils out. How many pencils are left in the box?",
+        "de": "Eine Schachtel enthält 13 Bleistifte. Mia nimmt 5 Bleistifte heraus. Wie viele Bleistifte sind noch in der Schachtel?",
+        "tr": "Bir kutuda 13 kalem var. Mia 5 kalemi dışarı çıkarıyor. Kutuda kaç kalem kaldı?",
+        "es": "Una caja contiene 13 lápices. Mia saca 5 lápices. ¿Cuántos lápices quedan en la caja?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "pencils",
+          "text": {
+            "en": "pencils",
+            "de": "Bleistifte",
+            "tr": "kalem",
+            "es": "lápices"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

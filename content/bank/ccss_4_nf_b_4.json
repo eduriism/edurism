@@ -1,0 +1,242 @@
+{
+  "concept": "ccss_4_nf_b_4",
+  "assessable": true,
+  "stats": {
+    "candidates": 13,
+    "rejected_by_code": 2,
+    "accepted_by_check": 13
+  },
+  "questions": [
+    {
+      "id": "ccss_4_nf_b_4__g1",
+      "concept": "ccss_4_nf_b_4",
+      "text": {
+        "en": "A jug holds 2/3 of a litre of juice. What is the total juice in 3 such jugs, in litres?",
+        "tr": "Bir sürahi 2/3 litre meyve suyu alır. 3 böyle sürahide toplam kaç litre meyve suyu vardır?",
+        "es": "Una jarra contiene 2/3 de un litro de jugo. ¿Cuánto jugo hay en total en 3 jarras, en litros?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "litre",
+          "text": {
+            "en": "litre",
+            "tr": "litre",
+            "es": "litro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_b_4__g2",
+      "concept": "ccss_4_nf_b_4",
+      "text": {
+        "en": "A recipe needs 2/5 of a cup of flour per batch. How much flour is needed for 3 batches?",
+        "tr": "Bir tarif, her parti için 2/5 bardak un gerektirir. 3 parti için ne kadar un gerekir?",
+        "es": "Una receta necesita 2/5 de una taza de harina por tanda. ¿Cuánta harina se necesita para 3 tandas?"
+      },
+      "answer": "1.2",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "batch",
+          "text": {
+            "en": "batch",
+            "tr": "parti",
+            "es": "tanda"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_b_4__g3",
+      "concept": "ccss_4_nf_b_4",
+      "text": {
+        "en": "A jug holds 3/8 of a litre of juice. What is the total juice in 4 such jugs, in litres?",
+        "tr": "Bir sürahi 3/8 litre meyve suyu alır. 4 böyle sürahide toplam kaç litre meyve suyu vardır?",
+        "es": "Una jarra contiene 3/8 de un litro de jugo. ¿Cuánto jugo hay en total en 4 jarras, en litros?"
+      },
+      "answer": "1.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "litre",
+          "text": {
+            "en": "litre",
+            "tr": "litre",
+            "es": "litro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_b_4__g4",
+      "concept": "ccss_4_nf_b_4",
+      "text": {
+        "en": "A recipe needs 3/4 of a cup of flour per batch. How much flour is needed for 8 batches?",
+        "tr": "Bir tarif, her parti için 3/4 bardak un gerektirir. 8 parti için ne kadar un gerekir?",
+        "es": "Una receta necesita 3/4 de una taza de harina por tanda. ¿Cuánta harina se necesita para 8 tandas?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "batch",
+          "text": {
+            "en": "batch",
+            "tr": "parti",
+            "es": "tanda"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_b_4__g5",
+      "concept": "ccss_4_nf_b_4",
+      "text": {
+        "en": "Ali walks 3/4 of a kilometre each day for 5 days. How many kilometres does Ali walk in total?",
+        "tr": "Ali her gün 3/4 kilometre yürür ve bunu 5 gün yapar. Ali toplam kaç kilometre yürür?",
+        "es": "Ali camina 3/4 de un kilómetro cada día durante 5 días. ¿Cuántos kilómetros camina Ali en total?"
+      },
+      "answer": "3.75",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "kilometre",
+          "text": {
+            "en": "kilometre",
+            "tr": "kilometre",
+            "es": "kilómetro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_b_4__g6",
+      "concept": "ccss_4_nf_b_4",
+      "text": {
+        "en": "Ali walks 1/6 of a kilometre each day for 9 days. How many kilometres does Ali walk in total?",
+        "tr": "Ali her gün 1/6 kilometre yürür ve bunu 9 gün yapar. Ali toplam kaç kilometre yürür?",
+        "es": "Ali camina 1/6 de un kilómetro cada día durante 9 días. ¿Cuántos kilómetros camina Ali en total?",
+        "de": "Ali geht jeden Tag 1/6 Kilometer weit, und zwar 9 Tage lang. Wie viele Kilometer geht Ali insgesamt?"
+      },
+      "answer": "1.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "kilometre",
+          "text": {
+            "en": "kilometre",
+            "tr": "kilometre",
+            "es": "kilómetro",
+            "de": "Kilometer"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_b_4__g7",
+      "concept": "ccss_4_nf_b_4",
+      "text": {
+        "en": "Find $\\frac{3}{7} \\times 2$. Give the answer as a fraction.",
+        "de": "Berechne $\\frac{3}{7} \\times 2$. Gib das Ergebnis als Bruch an.",
+        "tr": "$\\frac{3}{7} \\times 2$ işlemini bulun. Cevabı kesir olarak verin.",
+        "es": "Calcula $\\frac{3}{7} \\times 2$. Da la respuesta como una fracción."
+      },
+      "answer": "6/7",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "fraction",
+          "text": {
+            "en": "fraction",
+            "de": "Bruch",
+            "tr": "kesir",
+            "es": "fracción"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_b_4__g8",
+      "concept": "ccss_4_nf_b_4",
+      "text": {
+        "en": "Find 6 times $\\frac{1}{2}$. Write the answer as a whole number or a decimal.",
+        "de": "Berechne 6 mal $\\frac{1}{2}$. Schreibe das Ergebnis als ganze Zahl oder als Dezimalzahl.",
+        "tr": "$\\frac{1}{2}$ ile 6 çarpımını bulun. Cevabı tam sayı veya ondalık sayı olarak yazın.",
+        "es": "Calcula 6 por $\\frac{1}{2}$. Escribe la respuesta como un número entero o como un decimal."
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "concept": "ccss_hsg_gmd_a_1",
+  "assessable": false,
+  "reason": "The concept is \"argue formulas\" for circumference, area, and volume of cylinders, pyramids and cones. Informal arguments (e.g. cutting a circle into sectors, comparing a cone with a cylinder) are explanations, not single numeric answers, so they cannot be checked with a short question that has one numeric answer. Templates are therefore not produced.",
+  "questions": []
+}

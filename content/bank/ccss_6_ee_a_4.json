@@ -1,0 +1,187 @@
+{
+  "concept": "ccss_6_ee_a_4",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 3,
+    "accepted_by_check": 9
+  },
+  "questions": [
+    {
+      "id": "ccss_6_ee_a_4__g1",
+      "concept": "ccss_6_ee_a_4",
+      "text": {
+        "en": "Find the value of $5m \\cdot 2$ when $m = 3$.",
+        "de": "Finde den Wert von $5m \\cdot 2$ für $m = 3$.",
+        "tr": "$5m \\cdot 2$ ifadesinin değerini bulun, $m = 3$ olduğunda.",
+        "es": "Calcula el valor de $5m \\cdot 2$ cuando $m = 3$."
+      },
+      "answer": "30",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ee_a_4__g2",
+      "concept": "ccss_6_ee_a_4",
+      "text": {
+        "en": "Find the value of $2x + 3x$ when $x = 9$.",
+        "de": "Finde den Wert von $2x + 3x$ für $x = 9$.",
+        "tr": "$2x + 3x$ ifadesinin değerini bulun, $x = 9$ olduğunda.",
+        "es": "Calcula el valor de $2x + 3x$ cuando $x = 9$."
+      },
+      "answer": "45",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ee_a_4__g3",
+      "concept": "ccss_6_ee_a_4",
+      "text": {
+        "en": "Find the value of $3(x + 4)$ when $x = 3$.",
+        "de": "Finde den Wert von $3(x + 4)$ für $x = 3$.",
+        "tr": "$3(x + 4)$ ifadesinin değerini bulun, $x = 3$ olduğunda.",
+        "es": "Calcula el valor de $3(x + 4)$ cuando $x = 3$."
+      },
+      "answer": "21",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ee_a_4__g4",
+      "concept": "ccss_6_ee_a_4",
+      "text": {
+        "en": "Find the value of $3(x + 1)$ when $x = 6$.",
+        "de": "Finde den Wert von $3(x + 1)$ für $x = 6$.",
+        "tr": "$3(x + 1)$ ifadesinin değerini bulun, $x = 6$ olduğunda.",
+        "es": "Calcula el valor de $3(x + 1)$ cuando $x = 6$."
+      },
+      "answer": "21",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ee_a_4__g5",
+      "concept": "ccss_6_ee_a_4",
+      "text": {
+        "en": "Find the value of $5m \\cdot 4$ when $m = 5$.",
+        "de": "Finde den Wert von $5m \\cdot 4$ für $m = 5$.",
+        "tr": "$5m \\cdot 4$ ifadesinin değerini bulun, $m = 5$ olduğunda.",
+        "es": "Calcula el valor de $5m \\cdot 4$ cuando $m = 5$."
+      },
+      "answer": "100",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ee_a_4__g6",
+      "concept": "ccss_6_ee_a_4",
+      "text": {
+        "en": "Find the value of $3(x + 2)$ when $x = 5$.",
+        "de": "Finde den Wert von $3(x + 2)$ für $x = 5$.",
+        "tr": "$3(x + 2)$ ifadesinin değerini bulun, $x = 5$ olduğunda.",
+        "es": "Calcula el valor de $3(x + 2)$ cuando $x = 5$."
+      },
+      "answer": "21",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ee_a_4__g7",
+      "concept": "ccss_6_ee_a_4",
+      "text": {
+        "en": "Find the value of $2x + 3x$ when $x = 6$.",
+        "de": "Finde den Wert von $2x + 3x$ für $x = 6$.",
+        "tr": "$2x + 3x$ ifadesinin değerini bulun, $x = 6$ olduğunda.",
+        "es": "Calcula el valor de $2x + 3x$ cuando $x = 6$."
+      },
+      "answer": "30",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ee_a_4__g8",
+      "concept": "ccss_6_ee_a_4",
+      "text": {
+        "en": "Find the value of $2x + 3x$ when $x = 4$.",
+        "de": "Finde den Wert von $2x + 3x$ für $x = 4$.",
+        "tr": "$2x + 3x$ ifadesinin değerini bulun, $x = 4$ olduğunda.",
+        "es": "Calcula el valor de $2x + 3x$ cuando $x = 4$."
+      },
+      "answer": "20",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

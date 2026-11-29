@@ -1,0 +1,203 @@
+{
+  "concept": "uni_probability_statistics__probability_axioms",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 13
+  },
+  "questions": [
+    {
+      "id": "uni_probability_statistics__probability_axioms__g1",
+      "concept": "uni_probability_statistics__probability_axioms",
+      "text": {
+        "en": "The probability that a bus is late is 0.3. What is the probability that the bus is on time? Give the answer as a decimal.",
+        "de": "Die Wahrscheinlichkeit, dass ein Bus Verspätung hat, beträgt 0,3. Wie groß ist die Wahrscheinlichkeit, dass der Bus pünktlich ist? Gib die Antwort als Dezimalzahl an.",
+        "tr": "Bir otobüsün geç kalma olasılığı 0,3'tür. Otobüsün zamanında gelme olasılığı nedir? Cevabı ondalık sayı olarak verin.",
+        "es": "La probabilidad de que un autobús llegue tarde es 0,3. ¿Cuál es la probabilidad de que el autobús llegue a tiempo? Dé la respuesta como decimal."
+      },
+      "answer": "0.7",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "probability",
+          "text": {
+            "en": "probability",
+            "de": "Wahrscheinlichkeit",
+            "tr": "olasılığı",
+            "es": "probabilidad"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__probability_axioms__g4",
+      "concept": "uni_probability_statistics__probability_axioms",
+      "text": {
+        "en": "A fair die is rolled once. The probability that the result is a 6 is 1/6. What is the probability that the result is not a 6? Give the answer as a fraction.",
+        "de": "Ein fairer Würfel wird einmal geworfen. Die Wahrscheinlichkeit, dass das Ergebnis eine 6 ist, beträgt 1/6. Wie groß ist die Wahrscheinlichkeit, dass das Ergebnis keine 6 ist? Gib die Antwort als Bruch an.",
+        "tr": "Adil bir zar bir kez atılıyor. Sonucun 6 olma olasılığı 1/6'dır. Sonucun 6 olmama olasılığı nedir? Cevabı kesir olarak verin.",
+        "es": "Se lanza un dado justo una vez. La probabilidad de que el resultado sea un 6 es 1/6. ¿Cuál es la probabilidad de que el resultado no sea un 6? Dé la respuesta como fracción."
+      },
+      "answer": "5/6",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "fair",
+          "text": {
+            "en": "fair",
+            "de": "fairer",
+            "tr": "Adil",
+            "es": "justo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__probability_axioms__g5",
+      "concept": "uni_probability_statistics__probability_axioms",
+      "text": {
+        "en": "In a bag of marbles, the probabilities of red, blue and green are 2/10, 2/10 and 4/10. What is the probability of white, if these are the only colours?",
+        "de": "In einem Beutel mit Murmeln betragen die Wahrscheinlichkeiten für Rot, Blau und Grün 2/10, 2/10 und 4/10. Wie groß ist die Wahrscheinlichkeit für Weiß, wenn dies die einzigen Farben sind?",
+        "tr": "Bir torba bilyede kırmızı, mavi ve yeşil bilyelerin olasılıkları sırasıyla 2/10, 2/10 ve 4/10'dur. Bunlar tek renkler ise, beyaz bilyenin olasılığı nedir?",
+        "es": "En una bolsa de canicas, las probabilidades de rojo, azul y verde son 2/10, 2/10 y 4/10. ¿Cuál es la probabilidad de blanco, si estos son los únicos colores?"
+      },
+      "answer": "0.2",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "marble",
+          "text": {
+            "en": "marbles",
+            "de": "Murmeln",
+            "tr": "bilyelerin",
+            "es": "canicas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__probability_axioms__g6",
+      "concept": "uni_probability_statistics__probability_axioms",
+      "text": {
+        "en": "The probability that a bus is late is 0.15. What is the probability that the bus is on time? Give the answer as a decimal.",
+        "de": "Die Wahrscheinlichkeit, dass ein Bus Verspätung hat, beträgt 0,15. Wie groß ist die Wahrscheinlichkeit, dass der Bus pünktlich ist? Gib die Antwort als Dezimalzahl an.",
+        "tr": "Bir otobüsün geç kalma olasılığı 0,15'tir. Otobüsün zamanında gelme olasılığı nedir? Cevabı ondalık sayı olarak verin.",
+        "es": "La probabilidad de que un autobús llegue tarde es 0,15. ¿Cuál es la probabilidad de que el autobús llegue a tiempo? Dé la respuesta como decimal."
+      },
+      "answer": "0.85",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "probability",
+          "text": {
+            "en": "probability",
+            "de": "Wahrscheinlichkeit",
+            "tr": "olasılığı",
+            "es": "probabilidad"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__probability_axioms__g7",
+      "concept": "uni_probability_statistics__probability_axioms",
+      "text": {
+        "en": "The probability of event A is $P(A) = \\frac7{20}$. What is $P(A^c)$, the probability that A does not occur?",
+        "de": "Die Wahrscheinlichkeit des Ereignisses A ist $P(A) = \\frac7{20}$. Wie groß ist $P(A^c)$, also die Wahrscheinlichkeit, dass A nicht eintritt?",
+        "tr": "A olayının olasılığı $P(A) = \\frac7{20}$'dir. A'nın gerçekleşmemesi olasılığı olan $P(A^c)$ nedir?",
+        "es": "La probabilidad del suceso A es $P(A) = \\frac7{20}$. ¿Cuál es $P(A^c)$, la probabilidad de que A no ocurra?"
+      },
+      "answer": "0.65",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "complement",
+          "text": {
+            "en": "does not occur",
+            "de": "nicht eintritt",
+            "tr": "gerçekleşmemesi",
+            "es": "no ocurra"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__probability_axioms__g8",
+      "concept": "uni_probability_statistics__probability_axioms",
+      "text": {
+        "en": "A survey of 40 students finds that 10 of them walk to school. Each student is counted once. What is the probability that a randomly chosen student does not walk to school?",
+        "de": "Eine Umfrage unter 40 Schülerinnen und Schülern ergibt, dass 10 von ihnen zur Schule laufen. Jede Schülerin bzw. jeder Schüler wird einmal gezählt. Wie groß ist die Wahrscheinlichkeit, dass ein zufällig ausgewählter Schüler nicht zur Schule läuft?",
+        "tr": "40 öğrencilik bir ankette, 10 öğrencinin okula yürüyerek geldiği görülüyor. Her öğrenci bir kez sayılıyor. Rastgele seçilen bir öğrencinin okula yürüyerek gelmemesi olasılığı nedir?",
+        "es": "Una encuesta a 40 estudiantes revela que 10 de ellos caminan a la escuela. Cada estudiante se cuenta una vez. ¿Cuál es la probabilidad de que un estudiante elegido al azar no camine a la escuela?"
+      },
+      "answer": "0.75",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "randomly",
+          "text": {
+            "en": "randomly",
+            "de": "zufällig",
+            "tr": "Rastgele",
+            "es": "al azar"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

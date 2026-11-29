@@ -1,0 +1,311 @@
+{
+  "concept": "uni_probability_statistics__binomial_distribution",
+  "assessable": true,
+  "stats": {
+    "candidates": 13,
+    "rejected_by_code": 2,
+    "accepted_by_check": 13
+  },
+  "questions": [
+    {
+      "id": "uni_probability_statistics__binomial_distribution__g1",
+      "concept": "uni_probability_statistics__binomial_distribution",
+      "text": {
+        "en": "A die is rolled 2 times, and each roll is independent. Each roll shows a six with probability one sixth. What is the probability that there are no sixes in 2 rolls? Give the answer as a fraction.",
+        "tr": "Bir zar 2 kez atılıyor ve her atış birbirinden bağımsızdır. Her atışta altı gelme olasılığı altıda birdir. 2 atışta hiç altı gelmeme olasılığı nedir? Cevabı kesir olarak veriniz."
+      },
+      "answer": "25/36",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "independent",
+          "text": {
+            "en": "independent",
+            "tr": "bağımsız"
+          }
+        },
+        {
+          "id": "die",
+          "text": {
+            "en": "die",
+            "tr": "zar"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__binomial_distribution__g2",
+      "concept": "uni_probability_statistics__binomial_distribution",
+      "text": {
+        "en": "A fair coin is tossed 5 times. What is the probability of getting exactly 2 heads?",
+        "de": "Eine faire Münze wird 5-mal geworfen. Wie groß ist die Wahrscheinlichkeit, genau 2-mal Kopf zu erhalten?",
+        "tr": "Adil bir madeni para 5 kez atılıyor. Tam olarak 2 kez yazı gelme olasılığı nedir?",
+        "es": "Se lanza una moneda justa 5 veces. ¿Cuál es la probabilidad de obtener exactamente 2 caras?"
+      },
+      "answer": "0.3125",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "fair_coin",
+          "text": {
+            "en": "fair coin",
+            "de": "faire Münze",
+            "tr": "adil madeni para",
+            "es": "moneda justa"
+          }
+        },
+        {
+          "id": "exactly",
+          "text": {
+            "en": "exactly",
+            "de": "genau",
+            "tr": "tam olarak",
+            "es": "exactamente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__binomial_distribution__g3",
+      "concept": "uni_probability_statistics__binomial_distribution",
+      "text": {
+        "en": "A machine makes parts that are faulty with probability 1/4. From 4 parts chosen at random, what is the probability that exactly 1 are faulty?",
+        "tr": "Bir makine, olasılığı 1/4 olan hatalı parçalar üretiyor. Rastgele seçilen 4 parçadan tam olarak 1 tanesinin hatalı olma olasılığı nedir?"
+      },
+      "answer": "0.421875",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "faulty",
+          "text": {
+            "en": "faulty",
+            "tr": "hatalı"
+          }
+        },
+        {
+          "id": "at_random",
+          "text": {
+            "en": "at random",
+            "tr": "rastgele"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__binomial_distribution__g4",
+      "concept": "uni_probability_statistics__binomial_distribution",
+      "text": {
+        "en": "A machine makes parts that are faulty with probability 1/3. From 3 parts chosen at random, what is the probability that exactly 2 are faulty? Give the answer as a fraction.",
+        "tr": "Bir makine, olasılığı 1/3 olan hatalı parçalar üretiyor. Rastgele seçilen 3 parçadan tam olarak 2 tanesinin hatalı olma olasılığı nedir? Cevabı kesir olarak veriniz."
+      },
+      "answer": "2/9",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "faulty",
+          "text": {
+            "en": "faulty",
+            "tr": "hatalı"
+          }
+        },
+        {
+          "id": "at_random",
+          "text": {
+            "en": "at random",
+            "tr": "rastgele"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__binomial_distribution__g5",
+      "concept": "uni_probability_statistics__binomial_distribution",
+      "text": {
+        "en": "A fair coin is tossed 6 times. What is the probability of getting exactly 3 heads?",
+        "de": "Eine faire Münze wird 6-mal geworfen. Wie groß ist die Wahrscheinlichkeit, genau 3-mal Kopf zu erhalten?",
+        "tr": "Adil bir madeni para 6 kez atılıyor. Tam olarak 3 kez yazı gelme olasılığı nedir?",
+        "es": "Se lanza una moneda justa 6 veces. ¿Cuál es la probabilidad de obtener exactamente 3 caras?"
+      },
+      "answer": "0.3125",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "fair_coin",
+          "text": {
+            "en": "fair coin",
+            "de": "faire Münze",
+            "tr": "adil madeni para",
+            "es": "moneda justa"
+          }
+        },
+        {
+          "id": "exactly",
+          "text": {
+            "en": "exactly",
+            "de": "genau",
+            "tr": "tam olarak",
+            "es": "exactamente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__binomial_distribution__g6",
+      "concept": "uni_probability_statistics__binomial_distribution",
+      "text": {
+        "en": "A basket contains 50 independent trials, each with success probability 0.2. What is the expected number of successes?",
+        "tr": "Bir sepette, her biri başarı olasılığı 0,2 olan 50 bağımsız deneme vardır. Beklenen başarı sayısı nedir?",
+        "es": "Una cesta contiene 50 ensayos independientes, cada uno con probabilidad de éxito 0,2. ¿Cuál es el número esperado de éxitos?"
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "independent",
+          "text": {
+            "en": "independent",
+            "tr": "bağımsız",
+            "es": "independientes"
+          }
+        },
+        {
+          "id": "expected",
+          "text": {
+            "en": "expected",
+            "tr": "beklenen",
+            "es": "esperado"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__binomial_distribution__g7",
+      "concept": "uni_probability_statistics__binomial_distribution",
+      "text": {
+        "en": "A student guesses each of 18 multiple-choice questions at random, with 3 choices per question, independently. What is the variance of the number of correct answers?",
+        "de": "Ein Schüler rät jede von 18 Multiple-Choice-Fragen zufällig, mit 3 Antwortmöglichkeiten pro Frage, unabhängig voneinander. Wie groß ist die Varianz der Anzahl der richtigen Antworten?",
+        "tr": "Bir öğrenci, her soruda 3 seçenek olmak üzere 18 çoktan seçmeli soruyu her biri için rastgele ve birbirinden bağımsız olarak tahmin ediyor. Doğru cevap sayısının varyansı nedir?",
+        "es": "Un estudiante adivina cada una de 18 preguntas de opción múltiple al azar, con 3 opciones por pregunta, de forma independiente. ¿Cuál es la varianza del número de respuestas correctas?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "multiple_choice",
+          "text": {
+            "en": "multiple-choice",
+            "de": "Multiple-Choice",
+            "tr": "çoktan seçmeli",
+            "es": "opción múltiple"
+          }
+        },
+        {
+          "id": "variance",
+          "text": {
+            "en": "variance",
+            "de": "Varianz",
+            "tr": "varyans",
+            "es": "varianza"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__binomial_distribution__g8",
+      "concept": "uni_probability_statistics__binomial_distribution",
+      "text": {
+        "en": "A basket contains 20 independent trials, each with success probability 0.3. What is the expected number of successes?",
+        "tr": "Bir sepette, her biri başarı olasılığı 0,3 olan 20 bağımsız deneme vardır. Beklenen başarı sayısı nedir?",
+        "es": "Una cesta contiene 20 ensayos independientes, cada uno con probabilidad de éxito 0,3. ¿Cuál es el número esperado de éxitos?",
+        "de": "Ein Korb enthält 20 unabhängige Versuche, jeder mit der Erfolgswahrscheinlichkeit 0,3. Wie groß ist die erwartete Anzahl der Erfolge?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "independent",
+          "text": {
+            "en": "independent",
+            "tr": "bağımsız",
+            "es": "independientes",
+            "de": "unabhängige"
+          }
+        },
+        {
+          "id": "expected",
+          "text": {
+            "en": "expected",
+            "tr": "beklenen",
+            "es": "esperado",
+            "de": "erwartete"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

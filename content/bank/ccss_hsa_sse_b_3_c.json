@@ -1,0 +1,131 @@
+{
+  "concept": "ccss_hsa_sse_b_3_c",
+  "assessable": true,
+  "stats": {
+    "candidates": 18,
+    "rejected_by_code": 2,
+    "accepted_by_check": 5
+  },
+  "questions": [
+    {
+      "id": "ccss_hsa_sse_b_3_c__g1",
+      "concept": "ccss_hsa_sse_b_3_c",
+      "text": {
+        "en": "Rewrite $\\sqrt[4]{2^{3}}$ as a power of 2 with a rational exponent. What is that exponent?",
+        "de": "Schreibe $\\sqrt[4]{2^{3}}$ als Potenz von 2 mit einem rationalen Exponenten um. Was ist dieser Exponent?",
+        "tr": "$\\sqrt[4]{2^{3}}$ ifadesini rasyonel üslü bir 2 kuvveti olarak yazın. Bu üs nedir?",
+        "es": "Reescribe $\\sqrt[4]{2^{3}}$ como una potencia de 2 con un exponente racional. ¿Cuál es ese exponente?"
+      },
+      "answer": "0.75",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "rational",
+          "text": {
+            "en": "rational",
+            "de": "rationalen",
+            "tr": "rasyonel",
+            "es": "racional"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_sse_b_3_c__g2",
+      "concept": "ccss_hsa_sse_b_3_c",
+      "text": {
+        "en": "Write $\\left(a^{\\frac{1}{2}}\\right)^{6}$ as $a^{n}$. What is $n$?",
+        "de": "Schreibe $\\left(a^{\\frac{1}{2}}\\right)^{6}$ als $a^{n}$. Was ist $n$?",
+        "tr": "$\\left(a^{\\frac{1}{2}}\\right)^{6}$ ifadesini $a^{n}$ biçiminde yazın. $n$ nedir?",
+        "es": "Escribe $\\left(a^{\\frac{1}{2}}\\right)^{6}$ como $a^{n}$. ¿Cuánto vale $n$?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_sse_b_3_c__g3",
+      "concept": "ccss_hsa_sse_b_3_c",
+      "text": {
+        "en": "Write $\\sqrt[3]{x^{2}}$ as $x^{q}$. Give the answer as a fraction.",
+        "de": "Schreibe $\\sqrt[3]{x^{2}}$ als $x^{q}$. Gib die Antwort als Bruch an.",
+        "tr": "$\\sqrt[3]{x^{2}}$ ifadesini $x^{q}$ biçiminde yazın. Cevabı kesir olarak verin.",
+        "es": "Escribe $\\sqrt[3]{x^{2}}$ como $x^{q}$. Da la respuesta como una fracción."
+      },
+      "answer": "2/3",
+      "answer_type": "fraction",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_sse_b_3_c__g4",
+      "concept": "ccss_hsa_sse_b_3_c",
+      "text": {
+        "en": "Write $8^{t}$ as $2^{kt}$. What is $k$?",
+        "de": "Schreibe $8^{t}$ als $2^{kt}$. Was ist $k$?",
+        "tr": "$8^{t}$ ifadesini $2^{kt}$ biçiminde yazın. $k$ nedir?",
+        "es": "Escribe $8^{t}$ como $2^{kt}$. ¿Cuánto vale $k$?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_sse_b_3_c__g5",
+      "concept": "ccss_hsa_sse_b_3_c",
+      "text": {
+        "en": "Write $4^{x}$ as $2^{kx}$. What is $k$?",
+        "de": "Schreibe $4^{x}$ als $2^{kx}$. Was ist $k$?",
+        "tr": "$4^{x}$ ifadesini $2^{kx}$ biçiminde yazın. $k$ nedir?",
+        "es": "Escribe $4^{x}$ como $2^{kx}$. ¿Cuánto vale $k$?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

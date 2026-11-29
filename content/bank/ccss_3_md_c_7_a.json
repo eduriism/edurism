@@ -1,0 +1,264 @@
+{
+  "concept": "ccss_3_md_c_7_a",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_3_md_c_7_a__g1",
+      "concept": "ccss_3_md_c_7_a",
+      "text": {
+        "en": "A rectangle is 4 units wide and 9 units tall. It is filled with unit squares, and each square is 1 unit by 1 unit. Find the number of unit squares that fill it.",
+        "de": "Ein Rechteck ist 4 Einheiten breit und 9 Einheiten hoch. Es wird mit Einheitsquadraten gefüllt, und jedes Quadrat ist 1 Einheit mal 1 Einheit groß. Finde die Anzahl der Einheitsquadrate, mit denen es gefüllt wird.",
+        "tr": "Bir dikdörtgenin genişliği 4 birim, yüksekliği 9 birimdir. Dikdörtgen birim karelerle doldurulmuştur ve her kare 1 birim x 1 birimdir. Onu dolduran birim karelerin sayısını bulun.",
+        "es": "Un rectángulo tiene 4 unidades de ancho y 9 unidades de alto. Se llena con cuadrados unitarios, y cada cuadrado mide 1 unidad por 1 unidad. Halla el número de cuadrados unitarios que lo llenan."
+      },
+      "answer": "36",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "fill",
+          "text": {
+            "en": "fill",
+            "de": "gefüllt",
+            "tr": "doldurulmuştur",
+            "es": "llena"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_md_c_7_a__g2",
+      "concept": "ccss_3_md_c_7_a",
+      "text": {
+        "en": "A rectangle is 5 cm long and 2 cm wide. It is covered by unit squares of 1 cm by 1 cm with no gaps. How many squares cover it?",
+        "de": "Ein Rechteck ist 5 cm lang und 2 cm breit. Es wird lückenlos mit Einheitsquadraten von 1 cm mal 1 cm bedeckt. Wie viele Quadrate bedecken es?",
+        "tr": "Bir dikdörtgenin uzunluğu 5 cm, genişliği 2 cm'dir. Boşluk kalmayacak şekilde 1 cm x 1 cm'lik birim karelerle kaplanmıştır. Kaç kare onu kaplar?",
+        "es": "Un rectángulo mide 5 cm de largo y 2 cm de ancho. Está cubierto por cuadrados unitarios de 1 cm por 1 cm, sin huecos. ¿Cuántos cuadrados lo cubren?"
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "unit_square",
+          "text": {
+            "en": "unit squares",
+            "de": "Einheitsquadrate",
+            "tr": "birim kare",
+            "es": "cuadrados unitarios"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_md_c_7_a__g3",
+      "concept": "ccss_3_md_c_7_a",
+      "text": {
+        "en": "A poster is 10 inches long and 2 inches wide. It is covered by 1-inch squares with no overlap. How many squares are needed to cover the whole poster?",
+        "de": "Ein Poster ist 10 Zoll lang und 2 Zoll breit. Es wird mit 1-Zoll-Quadraten ohne Überlappung bedeckt. Wie viele Quadrate werden benötigt, um das ganze Poster zu bedecken?",
+        "tr": "Bir poster 10 inç uzunluğunda ve 2 inç genişliğindedir. Üst üste binmeden 1 inçlik karelerle kaplanmıştır. Tüm posteri kaplamak için kaç kareye ihtiyaç vardır?",
+        "es": "Un póster mide 10 inches de largo y 2 inches de ancho. Está cubierto por cuadrados de 1 inch, sin superposición. ¿Cuántos cuadrados se necesitan para cubrir todo el póster?"
+      },
+      "answer": "20",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "overlap",
+          "text": {
+            "en": "overlap",
+            "de": "Überlappung",
+            "tr": "üst üste binmeden",
+            "es": "superposición"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_md_c_7_a__g4",
+      "concept": "ccss_3_md_c_7_a",
+      "text": {
+        "en": "A poster is 6 inches long and 6 inches wide. It is covered by 1-inch squares with no overlap. How many squares are needed to cover the whole poster?",
+        "de": "Ein Poster ist 6 Zoll lang und 6 Zoll breit. Es wird mit 1-Zoll-Quadraten ohne Überlappung bedeckt. Wie viele Quadrate werden benötigt, um das ganze Poster zu bedecken?",
+        "tr": "Bir poster 6 inç uzunluğunda ve 6 inç genişliğindedir. Üst üste binmeden 1 inçlik karelerle kaplanmıştır. Tüm posteri kaplamak için kaç kareye ihtiyaç vardır?",
+        "es": "Un póster mide 6 inches de largo y 6 inches de ancho. Está cubierto por cuadrados de 1 inch, sin superposición. ¿Cuántos cuadrados se necesitan para cubrir todo el póster?"
+      },
+      "answer": "36",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "overlap",
+          "text": {
+            "en": "overlap",
+            "de": "Überlappung",
+            "tr": "üst üste binmeden",
+            "es": "superposición"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_md_c_7_a__g5",
+      "concept": "ccss_3_md_c_7_a",
+      "text": {
+        "en": "A rectangle is 4 cm long and 3 cm wide. It is covered by unit squares of 1 cm by 1 cm with no gaps. How many squares cover it?",
+        "de": "Ein Rechteck ist 4 cm lang und 3 cm breit. Es wird lückenlos mit Einheitsquadraten von 1 cm mal 1 cm bedeckt. Wie viele Quadrate bedecken es?",
+        "tr": "Bir dikdörtgenin uzunluğu 4 cm, genişliği 3 cm'dir. Boşluk kalmayacak şekilde 1 cm x 1 cm'lik birim karelerle kaplanmıştır. Kaç kare onu kaplar?",
+        "es": "Un rectángulo mide 4 cm de largo y 3 cm de ancho. Está cubierto por cuadrados unitarios de 1 cm por 1 cm, sin huecos. ¿Cuántos cuadrados lo cubren?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "unit_square",
+          "text": {
+            "en": "unit squares",
+            "de": "Einheitsquadrate",
+            "tr": "birim kare",
+            "es": "cuadrados unitarios"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_md_c_7_a__g6",
+      "concept": "ccss_3_md_c_7_a",
+      "text": {
+        "en": "A rectangle is 7 units wide and 5 units tall. It is filled with unit squares, and each square is 1 unit by 1 unit. Find the number of unit squares that fill it.",
+        "de": "Ein Rechteck ist 7 Einheiten breit und 5 Einheiten hoch. Es wird mit Einheitsquadraten gefüllt, und jedes Quadrat ist 1 Einheit mal 1 Einheit groß. Finde die Anzahl der Einheitsquadrate, mit denen es gefüllt wird.",
+        "tr": "Bir dikdörtgenin genişliği 7 birim, yüksekliği 5 birimdir. Dikdörtgen birim karelerle doldurulmuştur ve her kare 1 birim x 1 birimdir. Onu dolduran birim karelerin sayısını bulun.",
+        "es": "Un rectángulo tiene 7 unidades de ancho y 5 unidades de alto. Se llena con cuadrados unitarios, y cada cuadrado mide 1 unidad por 1 unidad. Halla el número de cuadrados unitarios que lo llenan."
+      },
+      "answer": "35",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "fill",
+          "text": {
+            "en": "fill",
+            "de": "gefüllt",
+            "tr": "doldurulmuştur",
+            "es": "llena"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_md_c_7_a__g7",
+      "concept": "ccss_3_md_c_7_a",
+      "text": {
+        "en": "A rectangular garden bed is 8 metres long and 5 metres wide. Tiles that are 1 metre square cover it exactly. How many tiles are needed?",
+        "tr": "Dikdörtgen biçimindeki bir bahçe yatağının uzunluğu 8 metre, genişliği 5 metredir. 1 metre kenarlı kareler tam olarak kaplar. Kaç karoya ihtiyaç vardır?",
+        "es": "Un parterre rectangular de jardín mide 8 metros de largo y 5 metros de ancho. Las baldosas de 1 metro cuadrado lo cubren exactamente. ¿Cuántas baldosas se necesitan?"
+      },
+      "answer": "40",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "tile",
+          "text": {
+            "en": "tiles",
+            "tr": "karo",
+            "es": "baldosas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_md_c_7_a__g8",
+      "concept": "ccss_3_md_c_7_a",
+      "text": {
+        "en": "A rectangular garden bed is 7 metres long and 3 metres wide. Tiles that are 1 metre square cover it exactly. How many tiles are needed?",
+        "tr": "Dikdörtgen biçimindeki bir bahçe yatağının uzunluğu 7 metre, genişliği 3 metredir. 1 metre kenarlı kareler tam olarak kaplar. Kaç karoya ihtiyaç vardır?",
+        "es": "Un parterre rectangular de jardín mide 7 metros de largo y 3 metros de ancho. Las baldosas de 1 metro cuadrado lo cubren exactamente. ¿Cuántas baldosas se necesitan?",
+        "de": "Ein rechteckiges Gartenbeet ist 7 Meter lang und 3 Meter breit. Fliesen mit einer Seitenlänge von 1 Meter bedecken es genau. Wie viele Fliesen werden benötigt?"
+      },
+      "answer": "21",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "tile",
+          "text": {
+            "en": "tiles",
+            "tr": "karo",
+            "es": "baldosas",
+            "de": "Fliesen"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

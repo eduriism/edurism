@@ -1,0 +1,47 @@
+[
+  {
+    "id": "ex_garden_area",
+    "level": "school",
+    "text": "A garden is 8 m long and 5 m wide. What is its area? I answered 26."
+  },
+  {
+    "id": "ex_add_fractions",
+    "level": "school",
+    "text": "What is $\\frac{2}{3} + \\frac{1}{4}$? I wrote $\\frac{3}{7}$."
+  },
+  {
+    "id": "ex_percent",
+    "level": "school",
+    "text": "A jacket costs 60 euros and is 25% off. How much do I pay? I got 35."
+  },
+  {
+    "id": "ex_linear_equation",
+    "level": "school",
+    "text": "Solve $3(x - 2) = 2x + 5$. I keep getting the wrong x."
+  },
+  {
+    "id": "ex_quadratic",
+    "level": "high_school",
+    "text": "Solve $x^2 - 5x + 6 = 0$. I don't know where to start."
+  },
+  {
+    "id": "ex_conditional_probability",
+    "level": "high_school",
+    "text": "I struggle with conditional probability, like P(A given B)."
+  },
+  {
+    "id": "ex_chain_rule",
+    "level": "university",
+    "text": "Find the derivative of $\\sin(x^2)$. I wrote $\\cos(2x)$."
+  },
+  {
+    "id": "ex_integration_by_parts",
+    "level": "university",
+    "text": "I can't do integrals like $\\int x e^x \\, dx$."
+  },
+  {
+    "id": "ex_eigenvalues",
+    "level": "university",
+    "text": "Eigenvalues of a 2x2 matrix: I never get the right numbers."
+  }
+]

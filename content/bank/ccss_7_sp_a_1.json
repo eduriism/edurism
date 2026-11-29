@@ -1,0 +1,285 @@
+{
+  "concept": "ccss_7_sp_a_1",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_7_sp_a_1__g1",
+      "concept": "ccss_7_sp_a_1",
+      "text": {
+        "en": "In a random sample of 50 students from a school, 15 said they walk to school. There are 600 students in the school. Based on the sample, how many students in the school walk to school?",
+        "de": "In einer Zufallsstichprobe von 50 Schülern einer Schule sagten 15, dass sie zur Schule laufen. An der Schule gibt es 600 Schüler. Wie viele Schüler der Schule laufen laut Stichprobe zur Schule?",
+        "tr": "Bir okulda rastgele seçilmiş 50 öğrenciden oluşan bir örneklemde, 15 öğrenci okula yürüyerek gittiğini söyledi. Okulda 600 öğrenci var. Bu örnekleme dayanarak, okulda kaç öğrenci okula yürüyerek gider?",
+        "es": "En una muestra aleatoria de 50 estudiantes de una escuela, 15 dijeron que caminan a la escuela. En la escuela hay 600 estudiantes. Según la muestra, ¿cuántos estudiantes de la escuela caminan a la escuela?"
+      },
+      "answer": "180",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "random_sample",
+          "text": {
+            "en": "random sample",
+            "de": "Zufallsstichprobe",
+            "tr": "rastgele örneklem",
+            "es": "muestra aleatoria"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_sp_a_1__g2",
+      "concept": "ccss_7_sp_a_1",
+      "text": {
+        "en": "A bag has 300 marbles. A random sample of 20 marbles has 5 red ones. Using the sample, estimate how many marbles in the whole bag are red.",
+        "de": "In einer Tasche sind 300 Murmeln. Eine Zufallsstichprobe von 20 Murmeln enthält 5 rote. Schätze mithilfe der Stichprobe, wie viele Murmeln in der ganzen Tasche rot sind.",
+        "tr": "Bir torbada 300 bilye var. Rastgele seçilmiş 20 bilyelik bir örneklemde 5 tanesi kırmızı. Bu örneklemi kullanarak, tüm torbadaki kaç bilyenin kırmızı olduğunu tahmin edin.",
+        "es": "Una bolsa tiene 300 canicas. Una muestra aleatoria de 20 canicas tiene 5 rojas. Usando la muestra, estima cuántas canicas de toda la bolsa son rojas."
+      },
+      "answer": "75",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "estimate",
+          "text": {
+            "en": "estimate",
+            "de": "Schätze",
+            "tr": "tahmin edin",
+            "es": "estima"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_sp_a_1__g3",
+      "concept": "ccss_7_sp_a_1",
+      "text": {
+        "en": "In a random sample of 40 students from a school, 10 said they walk to school. There are 800 students in the school. Based on the sample, how many students in the school walk to school?",
+        "de": "In einer Zufallsstichprobe von 40 Schülern einer Schule sagten 10, dass sie zur Schule laufen. An der Schule gibt es 800 Schüler. Wie viele Schüler der Schule laufen laut Stichprobe zur Schule?",
+        "tr": "Bir okulda rastgele seçilmiş 40 öğrenciden oluşan bir örneklemde, 10 öğrenci okula yürüyerek gittiğini söyledi. Okulda 800 öğrenci var. Bu örnekleme dayanarak, okulda kaç öğrenci okula yürüyerek gider?",
+        "es": "En una muestra aleatoria de 40 estudiantes de una escuela, 10 dijeron que caminan a la escuela. En la escuela hay 800 estudiantes. Según la muestra, ¿cuántos estudiantes de la escuela caminan a la escuela?"
+      },
+      "answer": "200",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "random_sample",
+          "text": {
+            "en": "random sample",
+            "de": "Zufallsstichprobe",
+            "tr": "rastgele örneklem",
+            "es": "muestra aleatoria"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_sp_a_1__g4",
+      "concept": "ccss_7_sp_a_1",
+      "text": {
+        "en": "A factory makes 2000 light bulbs. A random sample of 100 bulbs contains 4 defective bulbs. Use the sample to estimate the number of defective bulbs in the whole batch.",
+        "de": "Eine Fabrik stellt 2000 Glühbirnen her. Eine Zufallsstichprobe von 100 Glühbirnen enthält 4 defekte Glühbirnen. Schätze mithilfe der Stichprobe die Anzahl der defekten Glühbirnen in der ganzen Charge.",
+        "tr": "Bir fabrika 2000 ampul üretiyor. Rastgele seçilmiş 100 ampullük bir örneklemde 4 tanesi kusurlu. Örneklemi kullanarak tüm partideki kusurlu ampul sayısını tahmin edin.",
+        "es": "Una fábrica fabrica 2000 bombillas. Una muestra aleatoria de 100 bombillas contiene 4 bombillas defectuosas. Usa la muestra para estimar el número de bombillas defectuosas en todo el lote."
+      },
+      "answer": "80",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "defective",
+          "text": {
+            "en": "defective",
+            "de": "defekte",
+            "tr": "kusurlu",
+            "es": "defectuosas"
+          }
+        },
+        {
+          "id": "batch",
+          "text": {
+            "en": "batch",
+            "de": "Charge",
+            "tr": "parti",
+            "es": "lote"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_sp_a_1__g5",
+      "concept": "ccss_7_sp_a_1",
+      "text": {
+        "en": "A bag has 200 marbles. A random sample of 30 marbles has 9 red ones. Using the sample, estimate how many marbles in the whole bag are red.",
+        "de": "In einer Tasche sind 200 Murmeln. Eine Zufallsstichprobe von 30 Murmeln enthält 9 rote. Schätze mithilfe der Stichprobe, wie viele Murmeln in der ganzen Tasche rot sind.",
+        "tr": "Bir torbada 200 bilye var. Rastgele seçilmiş 30 bilyelik bir örneklemde 9 tanesi kırmızı. Bu örneklemi kullanarak, tüm torbadaki kaç bilyenin kırmızı olduğunu tahmin edin.",
+        "es": "Una bolsa tiene 200 canicas. Una muestra aleatoria de 30 canicas tiene 9 rojas. Usando la muestra, estima cuántas canicas de toda la bolsa son rojas."
+      },
+      "answer": "60",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "estimate",
+          "text": {
+            "en": "estimate",
+            "de": "Schätze",
+            "tr": "tahmin edin",
+            "es": "estima"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_sp_a_1__g6",
+      "concept": "ccss_7_sp_a_1",
+      "text": {
+        "en": "A factory makes 1000 light bulbs. A random sample of 50 bulbs contains 3 defective bulbs. Use the sample to estimate the number of defective bulbs in the whole batch.",
+        "de": "Eine Fabrik stellt 1000 Glühbirnen her. Eine Zufallsstichprobe von 50 Glühbirnen enthält 3 defekte Glühbirnen. Schätze mithilfe der Stichprobe die Anzahl der defekten Glühbirnen in der ganzen Charge.",
+        "tr": "Bir fabrika 1000 ampul üretiyor. Rastgele seçilmiş 50 ampullük bir örneklemde 3 tanesi kusurlu. Örneklemi kullanarak tüm partideki kusurlu ampul sayısını tahmin edin.",
+        "es": "Una fábrica fabrica 1000 bombillas. Una muestra aleatoria de 50 bombillas contiene 3 bombillas defectuosas. Usa la muestra para estimar el número de bombillas defectuosas en todo el lote."
+      },
+      "answer": "60",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "defective",
+          "text": {
+            "en": "defective",
+            "de": "defekte",
+            "tr": "kusurlu",
+            "es": "defectuosas"
+          }
+        },
+        {
+          "id": "batch",
+          "text": {
+            "en": "batch",
+            "de": "Charge",
+            "tr": "parti",
+            "es": "lote"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_sp_a_1__g7",
+      "concept": "ccss_7_sp_a_1",
+      "text": {
+        "en": "A town has 5000 residents. A random sample of 60 residents shows that 18 of them read the local newspaper. What is the estimated probability that a randomly chosen resident reads it?",
+        "de": "In einer Stadt leben 5000 Einwohner. Eine Zufallsstichprobe von 60 Einwohnern zeigt, dass 18 von ihnen die lokale Zeitung lesen. Wie hoch ist die geschätzte Wahrscheinlichkeit, dass ein zufällig ausgewählter Einwohner sie liest?",
+        "tr": "Bir kasabada 5000 sakin var. Rastgele seçilmiş 60 sakinlik bir örneklem, bunlardan 18 tanesinin yerel gazeteyi okuduğunu gösteriyor. Rastgele seçilen bir sakinin bu gazeteyi okuma olasılığı tahminen nedir?",
+        "es": "Una ciudad tiene 5000 habitantes. Una muestra aleatoria de 60 habitantes muestra que 18 de ellos leen el periódico local. ¿Cuál es la probabilidad estimada de que un habitante elegido al azar lo lea?"
+      },
+      "answer": "0.3",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "residents",
+          "text": {
+            "en": "residents",
+            "de": "Einwohner",
+            "tr": "sakin",
+            "es": "habitantes"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_sp_a_1__g8",
+      "concept": "ccss_7_sp_a_1",
+      "text": {
+        "en": "A survey asks 20 randomly chosen shoppers at a market how many bananas they bought. The sample average is 3 bananas per shopper. About how many bananas would 500 shoppers buy in total, based on this sample?",
+        "de": "Eine Umfrage fragt 20 zufällig ausgewählte Kunden auf einem Markt, wie viele Bananen sie gekauft haben. Der Durchschnittswert der Stichprobe beträgt 3 Bananen pro Kunde. Wie viele Bananen würden 500 Kunden laut dieser Stichprobe ungefähr insgesamt kaufen?",
+        "tr": "Bir pazarda rastgele seçilmiş 20 alışverişçiye kaç muz aldıkları soruluyor. Örneklemin ortalaması alışverişçi başına 3 muzdur. Bu örnekleme dayanarak, 500 alışverişçi toplamda yaklaşık kaç muz satın alır?",
+        "es": "Una encuesta pregunta a 20 compradores elegidos al azar en un mercado cuántos plátanos compraron. El promedio de la muestra es de 3 plátanos por comprador. Aproximadamente, ¿cuántos plátanos comprarían 500 compradores en total, según esta muestra?"
+      },
+      "answer": "1500",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "average",
+          "text": {
+            "en": "average",
+            "de": "Durchschnittswert",
+            "tr": "ortalama",
+            "es": "promedio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

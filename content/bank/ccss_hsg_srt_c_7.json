@@ -1,0 +1,237 @@
+{
+  "concept": "ccss_hsg_srt_c_7",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 14
+  },
+  "questions": [
+    {
+      "id": "ccss_hsg_srt_c_7__g1",
+      "concept": "ccss_hsg_srt_c_7",
+      "text": {
+        "en": "Angle $x$ is 35 degrees. What is $\\sin(90^\\circ - x)$ divided by $\\cos x$?",
+        "de": "Winkel $x$ ist 35 Grad. Was ist $\\sin(90^\\circ - x)$ geteilt durch $\\cos x$?",
+        "tr": "Açı $x$ 35 derecedir. $\\sin(90^\\circ - x)$ değerinin $\\cos x$ değerine bölümü nedir?",
+        "es": "El ángulo $x$ mide 35 grados. ¿Cuánto es $\\sin(90^\\circ - x)$ dividido entre $\\cos x$?"
+      },
+      "answer": "1",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_srt_c_7__g2",
+      "concept": "ccss_hsg_srt_c_7",
+      "text": {
+        "en": "Angles $P$ and $Q$ are complementary. If $\\cos P = \\frac{4}{5}$, what is $\\sin Q$?",
+        "de": "Die Winkel $P$ und $Q$ sind komplementär. Wenn $\\cos P = \\frac{4}{5}$ ist, was ist $\\sin Q$?",
+        "tr": "$P$ ve $Q$ açıları tümler açılardır. $\\cos P = \\frac{4}{5}$ ise, $\\sin Q$ kaçtır?",
+        "es": "Los ángulos $P$ y $Q$ son complementarios. Si $\\cos P = \\frac{4}{5}$, ¿cuánto es $\\sin Q$?"
+      },
+      "answer": "0.8",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "complementary",
+          "text": {
+            "en": "complementary",
+            "de": "komplementär",
+            "tr": "tümler",
+            "es": "complementarios"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_srt_c_7__g3",
+      "concept": "ccss_hsg_srt_c_7",
+      "text": {
+        "en": "Angles $A$ and $B$ are complementary. If $\\sin A = \\frac{3}{5}$, what is $\\cos B$?",
+        "de": "Die Winkel $A$ und $B$ sind komplementär. Wenn $\\sin A = \\frac{3}{5}$ ist, was ist $\\cos B$?",
+        "tr": "$A$ ve $B$ açıları tümler açılardır. $\\sin A = \\frac{3}{5}$ ise, $\\cos B$ kaçtır?",
+        "es": "Los ángulos $A$ y $B$ son complementarios. Si $\\sin A = \\frac{3}{5}$, ¿cuánto es $\\cos B$?"
+      },
+      "answer": "0.6",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "complementary",
+          "text": {
+            "en": "complementary",
+            "de": "komplementär",
+            "tr": "tümler",
+            "es": "complementarios"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_srt_c_7__g4",
+      "concept": "ccss_hsg_srt_c_7",
+      "text": {
+        "en": "Angles $P$ and $Q$ are complementary. If $\\cos P = \\frac{8}{17}$, what is $\\sin Q$? Give the answer as a fraction.",
+        "de": "Die Winkel $P$ und $Q$ sind komplementär. Wenn $\\cos P = \\frac{8}{17}$ ist, was ist $\\sin Q$? Gib die Antwort als Bruch an.",
+        "tr": "$P$ ve $Q$ açıları tümler açılardır. $\\cos P = \\frac{8}{17}$ ise, $\\sin Q$ kaçtır? Cevabı kesir olarak veriniz.",
+        "es": "Los ángulos $P$ y $Q$ son complementarios. Si $\\cos P = \\frac{8}{17}$, ¿cuánto es $\\sin Q$? Da la respuesta como fracción."
+      },
+      "answer": "8/17",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "complementary",
+          "text": {
+            "en": "complementary",
+            "de": "komplementär",
+            "tr": "tümler",
+            "es": "complementarios"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_srt_c_7__g5",
+      "concept": "ccss_hsg_srt_c_7",
+      "text": {
+        "en": "Angle $\\theta$ is 30 degrees. Find $\\cos \\theta - \\sin(90^\\circ - \\theta)$.",
+        "de": "Winkel $\\theta$ ist 30 Grad. Berechne $\\cos \\theta - \\sin(90^\\circ - \\theta)$.",
+        "tr": "$\\theta$ açısı 30 derecedir. $\\cos \\theta - \\sin(90^\\circ - \\theta)$ değerini bulunuz.",
+        "es": "El ángulo $\\theta$ mide 30 grados. Calcula $\\cos \\theta - \\sin(90^\\circ - \\theta)$."
+      },
+      "answer": "0",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_srt_c_7__g6",
+      "concept": "ccss_hsg_srt_c_7",
+      "text": {
+        "en": "Angle $x$ is 20 degrees. What is $\\sin(90^\\circ - x)$ divided by $\\cos x$?",
+        "de": "Winkel $x$ ist 20 Grad. Was ist $\\sin(90^\\circ - x)$ geteilt durch $\\cos x$?",
+        "tr": "Açı $x$ 20 derecedir. $\\sin(90^\\circ - x)$ ifadesinin $\\cos x$ ifadesine bölümü nedir?",
+        "es": "El ángulo $x$ mide 20 grados. ¿Cuánto es $\\sin(90^\\circ - x)$ dividido entre $\\cos x$?"
+      },
+      "answer": "1",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_srt_c_7__g7",
+      "concept": "ccss_hsg_srt_c_7",
+      "text": {
+        "en": "In a right triangle, one acute angle $x$ has $\\sin x = \\frac{2}{3}$. What is $\\cos(90^\\circ - x)$? Give the answer as a fraction.",
+        "de": "In einem rechtwinkligen Dreieck hat ein spitzer Winkel $x$ den Wert $\\sin x = \\frac{2}{3}$. Was ist $\\cos(90^\\circ - x)$? Gib die Antwort als Bruch an.",
+        "tr": "Bir dik üçgende, dar açılardan biri olan $x$ için $\\sin x = \\frac{2}{3}$ şeklindedir. $\\cos(90^\\circ - x)$ kaçtır? Cevabı kesir olarak veriniz.",
+        "es": "En un triángulo rectángulo, un ángulo agudo $x$ tiene $\\sin x = \\frac{2}{3}$. ¿Cuánto es $\\cos(90^\\circ - x)$? Da la respuesta como fracción."
+      },
+      "answer": "2/3",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "acute",
+          "text": {
+            "en": "acute",
+            "de": "spitzer",
+            "tr": "dar",
+            "es": "agudo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_srt_c_7__g8",
+      "concept": "ccss_hsg_srt_c_7",
+      "text": {
+        "en": "Angles $A$ and $B$ are complementary. If $\\sin A = \\frac{5}{13}$, what is $\\cos B$? Give the answer as a fraction.",
+        "de": "Die Winkel $A$ und $B$ sind komplementär. Wenn $\\sin A = \\frac{5}{13}$ ist, was ist $\\cos B$? Gib die Antwort als Bruch an.",
+        "tr": "$A$ ve $B$ açıları tümler açılardır. $\\sin A = \\frac{5}{13}$ ise, $\\cos B$ kaçtır? Cevabı kesir olarak veriniz.",
+        "es": "Los ángulos $A$ y $B$ son complementarios. Si $\\sin A = \\frac{5}{13}$, ¿cuánto es $\\cos B$? Da la respuesta como fracción."
+      },
+      "answer": "5/13",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "complementary",
+          "text": {
+            "en": "complementary",
+            "de": "komplementär",
+            "tr": "tümler",
+            "es": "complementarios"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "concept": "ccss_4_md_c_6",
+  "assessable": false,
+  "reason": "The concept is about measuring angles with a protractor and sketching angles of a specified size. Measuring with a protractor and sketching require a physical drawing or instrument, and the text-only format cannot check them with a single numeric answer. Templates that only ask for a number (such as complementary or supplementary angles) would test a different concept, so the concept is not assessable under these rules.",
+  "questions": []
+}

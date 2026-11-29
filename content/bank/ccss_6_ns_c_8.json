@@ -1,0 +1,294 @@
+{
+  "concept": "ccss_6_ns_c_8",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 3,
+    "accepted_by_check": 9
+  },
+  "questions": [
+    {
+      "id": "ccss_6_ns_c_8__g1",
+      "concept": "ccss_6_ns_c_8",
+      "text": {
+        "en": "Points A and B both have x-coordinate 2. A has y-coordinate -7 and B has y-coordinate -3. What is the distance between A and B?",
+        "de": "Die Punkte A und B haben beide die x-Koordinate 2. A hat die y-Koordinate -7 und B hat die y-Koordinate -3. Wie groß ist der Abstand zwischen A und B?",
+        "tr": "A ve B noktalarının ikisinin de x koordinatı 2'dir. A noktasının y koordinatı -7, B noktasının y koordinatı -3'tür. A ile B arasındaki uzaklık nedir?",
+        "es": "Los puntos A y B tienen ambos la coordenada x igual a 2. A tiene coordenada y igual a -7 y B tiene coordenada y igual a -3. ¿Cuál es la distancia entre A y B?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "coordinate",
+          "text": {
+            "en": "coordinate",
+            "de": "Koordinate",
+            "tr": "koordinat",
+            "es": "coordenada"
+          }
+        },
+        {
+          "id": "distance",
+          "text": {
+            "en": "distance",
+            "de": "Abstand",
+            "tr": "uzaklık",
+            "es": "distancia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_8__g2",
+      "concept": "ccss_6_ns_c_8",
+      "text": {
+        "en": "Points A and B both have x-coordinate -4. A has y-coordinate 1 and B has y-coordinate -6. What is the distance between A and B?",
+        "de": "Die Punkte A und B haben beide die x-Koordinate -4. A hat die y-Koordinate 1 und B hat die y-Koordinate -6. Wie groß ist der Abstand zwischen A und B?",
+        "tr": "A ve B noktalarının ikisinin de x koordinatı -4'tür. A noktasının y koordinatı 1, B noktasının y koordinatı ise -6'dır. A ile B arasındaki uzaklık nedir?",
+        "es": "Los puntos A y B tienen ambos la coordenada x igual a -4. A tiene coordenada y igual a 1 y B tiene coordenada y igual a -6. ¿Cuál es la distancia entre A y B?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "coordinate",
+          "text": {
+            "en": "coordinate",
+            "de": "Koordinate",
+            "tr": "koordinat",
+            "es": "coordenada"
+          }
+        },
+        {
+          "id": "distance",
+          "text": {
+            "en": "distance",
+            "de": "Abstand",
+            "tr": "uzaklık",
+            "es": "distancia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_8__g3",
+      "concept": "ccss_6_ns_c_8",
+      "text": {
+        "en": "Find the distance between the points (-7, 2) and (-7, -1) on the coordinate plane.",
+        "de": "Bestimme den Abstand zwischen den Punkten (-7, 2) und (-7, -1) im Koordinatensystem.",
+        "tr": "Koordinat düzleminde (-7, 2) ve (-7, -1) noktaları arasındaki uzaklığı bulun.",
+        "es": "Halla la distancia entre los puntos (-7, 2) y (-7, -1) en el plano de coordenadas."
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "distance",
+          "text": {
+            "en": "distance",
+            "de": "Abstand",
+            "tr": "uzaklığı",
+            "es": "distancia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_8__g4",
+      "concept": "ccss_6_ns_c_8",
+      "text": {
+        "en": "Find the distance between the points (4, -6) and (4, 1) on the coordinate plane.",
+        "de": "Bestimme den Abstand zwischen den Punkten (4, -6) und (4, 1) im Koordinatensystem.",
+        "tr": "Koordinat düzlemindeki (4, -6) ve (4, 1) noktaları arasındaki mesafeyi bulun.",
+        "es": "Halla la distancia entre los puntos (4, -6) y (4, 1) en el plano de coordenadas."
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "distance",
+          "text": {
+            "en": "distance",
+            "de": "Abstand",
+            "tr": "mesafeyi",
+            "es": "distancia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_8__g5",
+      "concept": "ccss_6_ns_c_8",
+      "text": {
+        "en": "Points A and B both have x-coordinate 3. A has y-coordinate -2 and B has y-coordinate 5. What is the distance between A and B?",
+        "de": "Die Punkte A und B haben beide die x-Koordinate 3. A hat die y-Koordinate -2 und B hat die y-Koordinate 5. Wie groß ist der Abstand zwischen A und B?",
+        "tr": "A ve B noktalarının ikisinin de x koordinatı 3'tür. A noktasının y koordinatı -2, B noktasının y koordinatı 5'tir. A ile B arasındaki uzaklık nedir?",
+        "es": "Los puntos A y B tienen ambos la coordenada x igual a 3. A tiene coordenada y igual a -2 y B tiene coordenada y igual a 5. ¿Cuál es la distancia entre A y B?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "coordinate",
+          "text": {
+            "en": "coordinate",
+            "de": "Koordinate",
+            "tr": "koordinat",
+            "es": "coordenada"
+          }
+        },
+        {
+          "id": "distance",
+          "text": {
+            "en": "distance",
+            "de": "Abstand",
+            "tr": "uzaklık",
+            "es": "distancia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_8__g6",
+      "concept": "ccss_6_ns_c_8",
+      "text": {
+        "en": "Find the distance between the points (-2, 5) and (-2, -3) on the coordinate plane.",
+        "de": "Bestimme den Abstand zwischen den Punkten (-2, 5) und (-2, -3) im Koordinatensystem.",
+        "tr": "Koordinat düzlemindeki (-2, 5) ve (-2, -3) noktaları arasındaki mesafeyi bulun.",
+        "es": "Halla la distancia entre los puntos (-2, 5) y (-2, -3) en el plano de coordenadas."
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "distance",
+          "text": {
+            "en": "distance",
+            "de": "Abstand",
+            "tr": "mesafe",
+            "es": "distancia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_8__g7",
+      "concept": "ccss_6_ns_c_8",
+      "text": {
+        "en": "A point is at (-2, 5). It is reflected across the x-axis to give a new point. What is the distance between the original point and the new point?",
+        "de": "Ein Punkt liegt bei (-2, 5). Er wird an der x-Achse gespiegelt und ergibt einen neuen Punkt. Wie groß ist der Abstand zwischen dem ursprünglichen Punkt und dem neuen Punkt?",
+        "tr": "Bir nokta (-2, 5) konumundadır. Bu nokta x eksenine göre yansıtılarak yeni bir nokta elde ediliyor. Özgün nokta ile yeni nokta arasındaki uzaklık nedir?",
+        "es": "Un punto está en (-2, 5). Se refleja respecto al eje x para obtener un nuevo punto. ¿Cuál es la distancia entre el punto original y el nuevo punto?"
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "reflect",
+          "text": {
+            "en": "reflected",
+            "de": "spiegeln",
+            "tr": "yansıtılarak",
+            "es": "reflejar"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_8__g8",
+      "concept": "ccss_6_ns_c_8",
+      "text": {
+        "en": "A point is at (3, 4). It is reflected across the x-axis to give a new point. What is the distance between the original point and the new point?",
+        "de": "Ein Punkt liegt bei (3, 4). Er wird an der x-Achse gespiegelt und ergibt einen neuen Punkt. Wie groß ist der Abstand zwischen dem ursprünglichen Punkt und dem neuen Punkt?",
+        "tr": "Bir nokta (3, 4) konumundadır. Bu nokta x eksenine göre yansıtılarak yeni bir nokta elde ediliyor. Özgün nokta ile yeni nokta arasındaki uzaklık nedir?",
+        "es": "Un punto está en (3, 4). Se refleja respecto al eje x para obtener un nuevo punto. ¿Cuál es la distancia entre el punto original y el nuevo punto?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "reflect",
+          "text": {
+            "en": "reflected",
+            "de": "spiegeln",
+            "tr": "yansıtılarak",
+            "es": "reflejar"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "concept": "ccss_8_g_a_4",
+  "assessable": true,
+  "stats": {
+    "candidates": 21,
+    "rejected_by_code": 9,
+    "accepted_by_check": 4
+  },
+  "questions": [
+    {
+      "id": "ccss_8_g_a_4__g1",
+      "concept": "ccss_8_g_a_4",
+      "text": {
+        "en": "A segment of length 2.5 cm is dilated by scale factor 4, then reflected across a line. What is the length of the new segment in centimetres?",
+        "tr": "Uzunluğu 2,5 cm olan bir segment 4 ölçek faktörüyle genişletiliyor, ardından bir doğruya göre yansıtılıyor. Yeni segmentin uzunluğu santimetre cinsinden kaç cm'dir?",
+        "es": "Un segmento de 2,5 cm se amplía con factor de escala 4 y luego se refleja respecto a una recta. ¿Cuál es la longitud del nuevo segmento en centímetros?",
+        "de": "Eine Strecke der Länge 2,5 cm wird mit dem Streckungsfaktor 4 gestreckt und danach an einer Geraden gespiegelt. Wie lang ist die neue Strecke in Zentimetern?"
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "segment",
+          "text": {
+            "en": "segment",
+            "tr": "segment",
+            "es": "segmento",
+            "de": "Strecke"
+          }
+        },
+        {
+          "id": "reflected",
+          "text": {
+            "en": "reflected",
+            "tr": "yansıtılıyor",
+            "es": "refleja",
+            "de": "gespiegelt"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_g_a_4__g2",
+      "concept": "ccss_8_g_a_4",
+      "text": {
+        "en": "A segment of length 7 cm is dilated by scale factor 2, then reflected across a line. What is the length of the new segment in centimetres?",
+        "de": "Eine Strecke der Länge 7 cm wird mit dem Streckungsfaktor 2 gestreckt und danach an einer Geraden gespiegelt. Wie lang ist die neue Strecke in Zentimetern?",
+        "tr": "Uzunluğu 7 cm olan bir doğru parçası 2 ölçek faktörü ile büyütülüyor, sonra bir doğruya göre yansıtılıyor. Yeni doğru parçasının uzunluğu santimetre cinsinden kaçtır?",
+        "es": "Un segmento de 7 cm se amplía con factor de escala 2 y luego se refleja respecto a una recta. ¿Cuál es la longitud del nuevo segmento en centímetros?"
+      },
+      "answer": "14",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "segment",
+          "text": {
+            "en": "segment",
+            "de": "Strecke",
+            "tr": "doğru parçası",
+            "es": "segmento"
+          }
+        },
+        {
+          "id": "reflected",
+          "text": {
+            "en": "reflected",
+            "de": "gespiegelt",
+            "tr": "yansıtılıyor",
+            "es": "refleja"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_g_a_4__g3",
+      "concept": "ccss_8_g_a_4",
+      "text": {
+        "en": "A segment of length 4 cm is dilated by scale factor 3, then reflected across a line. What is the length of the new segment in centimetres?",
+        "de": "Eine Strecke der Länge 4 cm wird mit dem Faktor 3 gestreckt und danach an einer Geraden gespiegelt. Wie lang ist die neue Strecke in Zentimetern?",
+        "tr": "Uzunluğu 4 cm olan bir doğru parçası 3 ölçek faktörü ile büyütülüyor, sonra bir doğruya göre yansıtılıyor. Yeni doğru parçasının uzunluğu santimetre cinsinden kaçtır?",
+        "es": "Un segmento de 4 cm se amplía con factor de escala 3 y luego se refleja respecto a una recta. ¿Cuál es la longitud del nuevo segmento en centímetros?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "segment",
+          "text": {
+            "en": "segment",
+            "de": "Strecke",
+            "tr": "doğru parçası",
+            "es": "segmento"
+          }
+        },
+        {
+          "id": "reflected",
+          "text": {
+            "en": "reflected",
+            "de": "gespiegelt",
+            "tr": "yansıtılıyor",
+            "es": "refleja"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

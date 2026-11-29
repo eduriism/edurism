@@ -1,0 +1,125 @@
+{
+  "concept": "ccss_hsa_rei_d_12",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 6
+  },
+  "questions": [
+    {
+      "id": "ccss_hsa_rei_d_12__g2",
+      "concept": "ccss_hsa_rei_d_12",
+      "text": {
+        "en": "The line $y = 3x - 2$ is the boundary of the region $y > 3x - 2$. Is the point with $x = 0$ and $y = -2$ inside the region? Answer 1 for yes and 0 for no.",
+        "de": "Die Gerade $y = 3x - 2$ ist die Randgerade des Bereichs $y > 3x - 2$. Liegt der Punkt mit $x = 0$ und $y = -2$ im Bereich? Antworte mit 1 für ja und 0 für nein.",
+        "tr": "$y = 3x - 2$ doğrusu $y > 3x - 2$ bölgesinin sınırıdır. $x = 0$ ve $y = -2$ olan nokta bu bölgenin içinde mi? Evet için 1, hayır için 0 yazın.",
+        "es": "La recta $y = 3x - 2$ es la frontera de la región $y > 3x - 2$. ¿Está el punto con $x = 0$ e $y = -2$ dentro de la región? Responde 1 para sí y 0 para no."
+      },
+      "answer": "0",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "boundary",
+          "text": {
+            "en": "boundary",
+            "de": "Randgerade",
+            "tr": "sınırıdır",
+            "es": "frontera"
+          }
+        },
+        {
+          "id": "region",
+          "text": {
+            "en": "region",
+            "de": "Bereich",
+            "tr": "bölgesinin",
+            "es": "región"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_rei_d_12__g4",
+      "concept": "ccss_hsa_rei_d_12",
+      "text": {
+        "en": "Does the point with x = 1 and y = 2 satisfy $2x + 3y < 10$? Answer 1 for yes and 0 for no.",
+        "de": "Erfüllt der Punkt mit x = 1 und y = 2 die Ungleichung $2x + 3y < 10$? Antworte mit 1 für ja und 0 für nein.",
+        "tr": "$2x + 3y < 10$ eşitsizliği, x = 1 ve y = 2 olan nokta tarafından sağlanır mı? Evet için 1, hayır için 0 yazın.",
+        "es": "¿El punto con x = 1 e y = 2 cumple $2x + 3y < 10$? Responde 1 para sí y 0 para no."
+      },
+      "answer": "1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "point",
+          "text": {
+            "en": "point",
+            "de": "Punkt",
+            "tr": "nokta",
+            "es": "punto"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_rei_d_12__g6",
+      "concept": "ccss_hsa_rei_d_12",
+      "text": {
+        "en": "The line $y = -x + 3$ is the boundary of the region $y > -x + 3$. Is the point with $x = 2$ and $y = 2$ inside the region? Answer 1 for yes and 0 for no.",
+        "de": "Die Gerade $y = -x + 3$ ist die Randgerade des Bereichs $y > -x + 3$. Liegt der Punkt mit $x = 2$ und $y = 2$ im Bereich? Antworte mit 1 für ja und 0 für nein.",
+        "tr": "$y = -x + 3$ doğrusu $y > -x + 3$ bölgesinin sınırıdır. $x = 2$ ve $y = 2$ olan nokta bu bölgenin içinde mi? Evet için 1, hayır için 0 yazın.",
+        "es": "La recta $y = -x + 3$ es la frontera de la región $y > -x + 3$. ¿Está el punto con $x = 2$ e $y = 2$ dentro de la región? Responde 1 para sí y 0 para no."
+      },
+      "answer": "0",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "boundary",
+          "text": {
+            "en": "boundary",
+            "de": "Randgerade",
+            "tr": "sınırıdır",
+            "es": "frontera"
+          }
+        },
+        {
+          "id": "region",
+          "text": {
+            "en": "region",
+            "de": "Bereich",
+            "tr": "bölgesinin",
+            "es": "región"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

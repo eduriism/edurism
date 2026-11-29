@@ -1,0 +1,261 @@
+{
+  "concept": "ccss_3_nf_a_2",
+  "assessable": true,
+  "stats": {
+    "candidates": 14,
+    "rejected_by_code": 0,
+    "accepted_by_check": 10
+  },
+  "questions": [
+    {
+      "id": "ccss_3_nf_a_2__g1",
+      "concept": "ccss_3_nf_a_2",
+      "text": {
+        "en": "A number line runs from 0 to 1. The space between 0 and 1 is cut into 4 equal parts. What number is at the mark after 3 parts?",
+        "de": "Eine Zahlengerade verläuft von 0 bis 1. Der Abschnitt zwischen 0 und 1 wird in 4 gleiche Teile geteilt. Welche Zahl steht bei der Markierung nach 3 Teilen?",
+        "tr": "Bir sayı doğrusu 0'dan 1'e kadar uzanır. 0 ile 1 arasındaki boşluk 4 eşit parçaya bölünmüştür. 3 parçadan sonraki işarette hangi sayı vardır?",
+        "es": "Una recta numérica va de 0 a 1. El espacio entre 0 y 1 se divide en 4 partes iguales. ¿Qué número está en la marca después de 3 partes?"
+      },
+      "answer": "0.75",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "equal_parts",
+          "text": {
+            "en": "equal parts",
+            "de": "gleiche Teile",
+            "tr": "eşit parçaya",
+            "es": "partes iguales"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_nf_a_2__g2",
+      "concept": "ccss_3_nf_a_2",
+      "text": {
+        "en": "On a number line, the point 0 is at the start and the point 1 is one whole unit away. Find the number at the point that is 3 times the distance from 0 to the point 1 over 6.",
+        "tr": "Bir sayı doğrusunda 0 noktası başlangıçtadır ve 1 noktası bir tam birim uzaklıktadır. 0 ile 1 bölü 6 noktası arasındaki uzaklığın 3 katı olan noktadaki sayıyı bulun.",
+        "es": "En una recta numérica, el punto 0 está al inicio y el punto 1 está a una unidad entera de distancia. Halla el número en el punto que está a 3 veces la distancia de 0 al punto 1 entre 6."
+      },
+      "answer": "0.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "distance",
+          "text": {
+            "en": "distance",
+            "tr": "uzaklığın",
+            "es": "distancia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_nf_a_2__g3",
+      "concept": "ccss_3_nf_a_2",
+      "text": {
+        "en": "A point is placed at 5 times the length of a step of $\\frac{1}{8}$, counted from 0. Which number is this point? Give the answer as a decimal.",
+        "de": "Ein Punkt wird bei dem 5-Fachen der Länge eines Schritts von $\\frac{1}{8}$ gesetzt, von 0 aus gezählt. Welche Zahl hat dieser Punkt? Gib die Antwort als Dezimalzahl an.",
+        "tr": "0'dan başlayarak, uzunluğu $\\frac{1}{8}$ olan adımın 5 katı kadar uzakta bir nokta yerleştirilmiştir. Bu nokta hangi sayıdır? Cevabı ondalık sayı olarak veriniz.",
+        "es": "Se coloca un punto a 5 veces la longitud de un paso de $\\frac{1}{8}$, contando desde 0. ¿Qué número es este punto? Da la respuesta como un decimal."
+      },
+      "answer": "0.625",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "point",
+          "text": {
+            "en": "point",
+            "de": "Punkt",
+            "tr": "nokta",
+            "es": "punto"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_nf_a_2__g4",
+      "concept": "ccss_3_nf_a_2",
+      "text": {
+        "en": "Start at 0 on a number line. Move 3 steps of length $\\frac{1}{8}$ to the right. Where do you stop?",
+        "de": "Starte bei 0 auf einer Zahlengerade. Gehe 3 Schritte der Länge $\\frac{1}{8}$ nach rechts. Wo hältst du an?",
+        "tr": "Bir sayı doğrusunda 0'dan başlayın. Uzunluğu $\\frac{1}{8}$ olan 3 adım sağa doğru ilerleyin. Nerede duruyorsunuz?",
+        "es": "Empieza en 0 en una recta numérica. Avanza 3 pasos de longitud $\\frac{1}{8}$ hacia la derecha. ¿Dónde te detienes?"
+      },
+      "answer": "0.375",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "steps",
+          "text": {
+            "en": "steps",
+            "de": "Schritte",
+            "tr": "adım",
+            "es": "pasos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_nf_a_2__g5",
+      "concept": "ccss_3_nf_a_2",
+      "text": {
+        "en": "On a number line, the point 0 is at the start and the point 1 is one whole unit away. Find the number at the point that is 2 times the distance from 0 to the point 1 over 4.",
+        "tr": "Bir sayı doğrusunda 0 noktası başlangıçtadır ve 1 noktası bir tam birim uzaklıktadır. 0 ile 1 bölü 4 noktası arasındaki uzaklığın 2 katı olan noktadaki sayıyı bulun.",
+        "es": "En una recta numérica, el punto 0 está al inicio y el punto 1 está a una unidad entera de distancia. Halla el número en el punto que está a 2 veces la distancia de 0 al punto 1 entre 4."
+      },
+      "answer": "0.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "distance",
+          "text": {
+            "en": "distance",
+            "tr": "uzaklığın",
+            "es": "distancia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_nf_a_2__g6",
+      "concept": "ccss_3_nf_a_2",
+      "text": {
+        "en": "A number line runs from 0 to 1. The space between 0 and 1 is cut into 5 equal parts. What number is at the mark after 2 parts?",
+        "de": "Eine Zahlengerade verläuft von 0 bis 1. Der Abschnitt zwischen 0 und 1 wird in 5 gleiche Teile geteilt. Welche Zahl steht bei der Markierung nach 2 Teilen?",
+        "tr": "Bir sayı doğrusu 0'dan 1'e kadar uzanır. 0 ile 1 arasındaki boşluk 5 eşit parçaya bölünmüştür. 2 parçadan sonraki işarette hangi sayı vardır?",
+        "es": "Una recta numérica va de 0 a 1. El espacio entre 0 y 1 se divide en 5 partes iguales. ¿Qué número está en la marca después de 2 partes?"
+      },
+      "answer": "0.4",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "equal_parts",
+          "text": {
+            "en": "equal parts",
+            "de": "gleiche Teile",
+            "tr": "eşit parçaya",
+            "es": "partes iguales"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_nf_a_2__g7",
+      "concept": "ccss_3_nf_a_2",
+      "text": {
+        "en": "A point is placed at 3 times the length of a step of $\\frac{1}{4}$, counted from 0. Which number is this point? Give the answer as a decimal.",
+        "de": "Ein Punkt wird bei dem 3-Fachen der Länge eines Schritts von $\\frac{1}{4}$ gesetzt, von 0 aus gezählt. Welche Zahl hat dieser Punkt? Gib die Antwort als Dezimalzahl an.",
+        "tr": "0'dan başlayarak, uzunluğu $\\frac{1}{4}$ olan adımın 3 katı kadar uzakta bir nokta yerleştirilmiştir. Bu nokta hangi sayıdır? Cevabı ondalık sayı olarak veriniz.",
+        "es": "Se coloca un punto a 3 veces la longitud de un paso de $\\frac{1}{4}$, contando desde 0. ¿Qué número es este punto? Da la respuesta como un decimal."
+      },
+      "answer": "0.75",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "point",
+          "text": {
+            "en": "point",
+            "de": "Punkt",
+            "tr": "nokta",
+            "es": "punto"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_nf_a_2__g8",
+      "concept": "ccss_3_nf_a_2",
+      "text": {
+        "en": "Start at 0 on a number line. Move 5 steps of length $\\frac{1}{6}$ to the right. Where do you stop? Give the answer as a fraction.",
+        "de": "Starte bei 0 auf einer Zahlengerade. Gehe 5 Schritte der Länge $\\frac{1}{6}$ nach rechts. Wo hältst du an? Gib die Antwort als Bruch an.",
+        "tr": "Bir sayı doğrusunda 0'dan başlayın. Uzunluğu $\\frac{1}{6}$ olan 5 adım sağa doğru ilerleyin. Nerede duruyorsunuz? Cevabı kesir olarak veriniz.",
+        "es": "Empieza en 0 en una recta numérica. Avanza 5 pasos de longitud $\\frac{1}{6}$ hacia la derecha. ¿Dónde te detienes? Da la respuesta como una fracción."
+      },
+      "answer": "5/6",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "steps",
+          "text": {
+            "en": "steps",
+            "de": "Schritte",
+            "tr": "adım",
+            "es": "pasos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

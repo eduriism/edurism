@@ -1,0 +1,267 @@
+{
+  "concept": "uni_discrete_math__euclidean_algorithm_and_bezout",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 9
+  },
+  "questions": [
+    {
+      "id": "uni_discrete_math__euclidean_algorithm_and_bezout__g1",
+      "concept": "uni_discrete_math__euclidean_algorithm_and_bezout",
+      "text": {
+        "en": "Find the least common multiple of 14 and 35.",
+        "de": "Finde das kleinste gemeinsame Vielfache von 14 und 35.",
+        "tr": "14 ve 35 sayılarının en küçük ortak katını bulun.",
+        "es": "Encuentra el mínimo común múltiplo de 14 y 35."
+      },
+      "answer": "70",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "least_common_multiple",
+          "text": {
+            "en": "least common multiple",
+            "de": "kleinste gemeinsame Vielfache",
+            "tr": "en küçük ortak kat",
+            "es": "mínimo común múltiplo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_discrete_math__euclidean_algorithm_and_bezout__g2",
+      "concept": "uni_discrete_math__euclidean_algorithm_and_bezout",
+      "text": {
+        "en": "Find the least common multiple of 24 and 40.",
+        "de": "Finde das kleinste gemeinsame Vielfache von 24 und 40.",
+        "tr": "24 ve 40 sayılarının en küçük ortak katını bulun.",
+        "es": "Encuentra el mínimo común múltiplo de 24 y 40."
+      },
+      "answer": "120",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "least_common_multiple",
+          "text": {
+            "en": "least common multiple",
+            "de": "kleinste gemeinsame Vielfache",
+            "tr": "en küçük ortak kat",
+            "es": "mínimo común múltiplo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_discrete_math__euclidean_algorithm_and_bezout__g3",
+      "concept": "uni_discrete_math__euclidean_algorithm_and_bezout",
+      "text": {
+        "en": "Find the least common multiple of 12 and 18.",
+        "de": "Finde das kleinste gemeinsame Vielfache von 12 und 18.",
+        "tr": "12 ve 18 sayılarının en küçük ortak katını bulun.",
+        "es": "Encuentra el mínimo común múltiplo de 12 y 18."
+      },
+      "answer": "36",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "least_common_multiple",
+          "text": {
+            "en": "least common multiple",
+            "de": "kleinste gemeinsame Vielfache",
+            "tr": "en küçük ortak kat",
+            "es": "mínimo común múltiplo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_discrete_math__euclidean_algorithm_and_bezout__g4",
+      "concept": "uni_discrete_math__euclidean_algorithm_and_bezout",
+      "text": {
+        "en": "Find the greatest common divisor of 275 and 105.",
+        "de": "Finde den größten gemeinsamen Teiler von 275 und 105.",
+        "tr": "275 ve 105 sayılarının en büyük ortak bölenini bulun.",
+        "es": "Encuentra el máximo común divisor de 275 y 105."
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "greatest_common_divisor",
+          "text": {
+            "en": "greatest common divisor",
+            "de": "größten gemeinsamen Teiler",
+            "tr": "en büyük ortak bölen",
+            "es": "máximo común divisor"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_discrete_math__euclidean_algorithm_and_bezout__g5",
+      "concept": "uni_discrete_math__euclidean_algorithm_and_bezout",
+      "text": {
+        "en": "Find the greatest common divisor of 120 and 46.",
+        "de": "Finde den größten gemeinsamen Teiler von 120 und 46.",
+        "tr": "120 ve 46 sayılarının en büyük ortak bölenini bulun.",
+        "es": "Encuentra el máximo común divisor de 120 y 46."
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "greatest_common_divisor",
+          "text": {
+            "en": "greatest common divisor",
+            "de": "größten gemeinsamen Teiler",
+            "tr": "en büyük ortak bölen",
+            "es": "máximo común divisor"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_discrete_math__euclidean_algorithm_and_bezout__g6",
+      "concept": "uni_discrete_math__euclidean_algorithm_and_bezout",
+      "text": {
+        "en": "Let $d = \\gcd(252, 198)$. Find the integer $d$.",
+        "de": "Sei $d = \\gcd(252, 198)$. Finde die ganze Zahl $d$.",
+        "tr": "$d = \\gcd(252, 198)$ olsun. $d$ tam sayısını bulun.",
+        "es": "Sea $d = \\gcd(252, 198)$. Encuentra el entero $d$."
+      },
+      "answer": "18",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "integer",
+          "text": {
+            "en": "integer",
+            "de": "ganze Zahl",
+            "tr": "tam sayı",
+            "es": "entero"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_discrete_math__euclidean_algorithm_and_bezout__g7",
+      "concept": "uni_discrete_math__euclidean_algorithm_and_bezout",
+      "text": {
+        "en": "Find the greatest common divisor of 84 and 36.",
+        "de": "Finde den größten gemeinsamen Teiler von 84 und 36.",
+        "tr": "84 ve 36 sayılarının en büyük ortak bölenini bulun.",
+        "es": "Encuentra el máximo común divisor de 84 y 36."
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "greatest_common_divisor",
+          "text": {
+            "en": "greatest common divisor",
+            "de": "größten gemeinsamen Teiler",
+            "tr": "en büyük ortak bölen",
+            "es": "máximo común divisor"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_discrete_math__euclidean_algorithm_and_bezout__g8",
+      "concept": "uni_discrete_math__euclidean_algorithm_and_bezout",
+      "text": {
+        "en": "Let $d = \\gcd(252, 105)$. Find the integer $d$.",
+        "de": "Sei $d = \\gcd(252, 105)$. Finde die ganze Zahl $d$.",
+        "tr": "$d = \\gcd(252, 105)$ olsun. $d$ tam sayısını bulun.",
+        "es": "Sea $d = \\gcd(252, 105)$. Encuentra el entero $d$."
+      },
+      "answer": "21",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "integer",
+          "text": {
+            "en": "integer",
+            "de": "ganze Zahl",
+            "tr": "tam sayı",
+            "es": "entero"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

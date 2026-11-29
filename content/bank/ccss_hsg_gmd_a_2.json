@@ -1,0 +1,6 @@
+{
+  "concept": "ccss_hsg_gmd_a_2",
+  "assessable": false,
+  "reason": "The concept asks for an informal argument using Cavalieri's principle (explaining why the sphere volume formula holds). Such an argument is an explanation, not a single numeric answer, so it cannot be checked with a short question that has one number. The templates below are therefore not produced; the concept is marked not assessable.",
+  "questions": []
+}

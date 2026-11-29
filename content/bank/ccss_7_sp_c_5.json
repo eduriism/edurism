@@ -1,0 +1,357 @@
+{
+  "concept": "ccss_7_sp_c_5",
+  "assessable": true,
+  "stats": {
+    "candidates": 13,
+    "rejected_by_code": 0,
+    "accepted_by_check": 11
+  },
+  "questions": [
+    {
+      "id": "ccss_7_sp_c_5_1",
+      "concept": "ccss_7_sp_c_5",
+      "answer": "0",
+      "answer_type": "integer",
+      "text": {
+        "de": "Ein Glücksrad ist in 8 gleich große Felder geteilt. 2 davon sind bronzefarben, 1 ist silberfarben und 5 sind goldfarben. Wie groß ist die Wahrscheinlichkeit, dass das Rad auf Platin landet?",
+        "en": "A spinner is divided into 8 equal sections. 2 of them are bronze, 1 of them is silver, and 5 of them are gold. What is the probability that it lands on platinum?",
+        "tr": "Bir çark 8 eşit bölüme ayrılmıştır. Bunların 2 tanesi bronz, 1 tanesi gümüş ve 5 tanesi altın renktedir. Çarkın platin rengine gelme olasılığı nedir?",
+        "es": "Una ruleta está dividida en 8 secciones iguales. 2 de ellas son de bronce, 1 es de plata y 5 son de oro. ¿Cuál es la probabilidad de que la ruleta caiga en platino?"
+      },
+      "key_terms": [
+        {
+          "id": "spinner",
+          "text": {
+            "de": "Glücksrad",
+            "en": "spinner",
+            "tr": "çark",
+            "es": "ruleta"
+          }
+        },
+        {
+          "id": "probability",
+          "text": {
+            "de": "Wahrscheinlichkeit",
+            "en": "probability",
+            "tr": "olasılık",
+            "es": "probabilidad"
+          }
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "im_9_12",
+      "source_ref": {
+        "name": "Illustrative Mathematics, IM 9–12 Math, Geometry, Unit 8, Lesson 10, Practice Problem 7, part 3 (From Unit 8, Lesson 2)",
+        "url": "https://im.kendallhunt.com/HS/students/2/8/10/practice.html"
+      },
+      "origin": "imported",
+      "review": "human"
+    },
+    {
+      "id": "ccss_7_sp_c_5_2",
+      "concept": "ccss_7_sp_c_5",
+      "answer": "0",
+      "answer_type": "integer",
+      "text": {
+        "de": "Ein Glücksrad ist in 5 gleich große Felder geteilt. 2 davon sind rot, 1 ist orange, 1 ist gelb und 1 ist grün. Wie groß ist die Wahrscheinlichkeit, dass es auf Blau landet?",
+        "en": "A spinner is divided into 5 equal sections. 2 of them are red, 1 of them is orange, 1 of them is yellow, and 1 of them is green. What is the probability that it lands on blue?",
+        "tr": "Bir çark 5 eşit bölüme ayrılmıştır. Bunlardan 2 tanesi kırmızı, 1 tanesi turuncu, 1 tanesi sarı ve 1 tanesi yeşildir. Çarkın mavi üzerinde durma olasılığı nedir?",
+        "es": "Una ruleta está dividida en 5 sectores iguales. 2 de ellos son rojos, 1 es naranja, 1 es amarillo y 1 es verde. ¿Cuál es la probabilidad de que la ruleta caiga en azul?"
+      },
+      "key_terms": [
+        {
+          "id": "spinner",
+          "text": {
+            "de": "Glücksrad",
+            "en": "spinner",
+            "tr": "çark",
+            "es": "ruleta"
+          }
+        },
+        {
+          "id": "probability",
+          "text": {
+            "de": "Wahrscheinlichkeit",
+            "en": "probability",
+            "tr": "olasılık",
+            "es": "probabilidad"
+          }
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "im_9_12",
+      "source_ref": {
+        "name": "Illustrative Mathematics, IM 9–12 Math, Geometry, Unit 8, Lesson 3, Practice Problem 4, part 3 (From Unit 8, Lesson 2)",
+        "url": "https://im.kendallhunt.com/HS/students/2/8/3/practice.html"
+      },
+      "origin": "imported",
+      "review": "human"
+    },
+    {
+      "id": "ccss_7_sp_c_5__g1",
+      "concept": "ccss_7_sp_c_5",
+      "text": {
+        "en": "A bag holds 2 red balls and 2 blue balls only. You pick one ball without looking. What is the probability of picking a red ball?",
+        "de": "In einer Tasche liegen nur 2 rote Kugeln und 2 blaue Kugeln. Du ziehst eine Kugel, ohne hineinzuschauen. Wie groß ist die Wahrscheinlichkeit, eine rote Kugel zu ziehen?",
+        "tr": "Bir torbada yalnızca 2 kırmızı top ve 2 mavi top var. Bakmadan bir top çekiyorsunuz. Kırmızı top çekme olasılığı nedir?",
+        "es": "Una bolsa contiene solo 2 bolas rojas y 2 bolas azules. Sacas una bola sin mirar. ¿Cuál es la probabilidad de sacar una bola roja?"
+      },
+      "answer": "0.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "probability",
+          "text": {
+            "en": "probability",
+            "de": "Wahrscheinlichkeit",
+            "tr": "olasılığı",
+            "es": "probabilidad"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_sp_c_5__g2",
+      "concept": "ccss_7_sp_c_5",
+      "text": {
+        "en": "It will rain on 9 days out of 10 days in a town on average. What is the probability that it rains on a random day? Give the answer as a decimal.",
+        "de": "In einer Stadt regnet es im Durchschnitt an 9 von 10 Tagen. Wie groß ist die Wahrscheinlichkeit, dass es an einem zufälligen Tag regnet? Gib die Antwort als Dezimalzahl an.",
+        "tr": "Bir kasabada ortalama olarak 10 günün 9 günü yağmur yağar. Rastgele seçilen bir günde yağmur yağma olasılığı nedir? Cevabı ondalık sayı olarak yazın.",
+        "es": "En una ciudad, llueve en promedio 9 días de cada 10. ¿Cuál es la probabilidad de que llueva en un día al azar? Da la respuesta como decimal."
+      },
+      "answer": "0.9",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "average",
+          "text": {
+            "en": "average",
+            "de": "Durchschnitt",
+            "tr": "ortalama",
+            "es": "promedio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_sp_c_5__g3",
+      "concept": "ccss_7_sp_c_5",
+      "text": {
+        "en": "A spinner has 8 equal sections and 1 of them are green. What is the probability that the spinner lands on green?",
+        "de": "Ein Glücksrad hat 8 gleich große Felder, 1 davon ist grün. Wie groß ist die Wahrscheinlichkeit, dass das Glücksrad auf Grün landet?",
+        "tr": "Bir çark 8 eşit bölüme sahiptir ve bunlardan 1 tanesi yeşildir. Çarkın yeşile gelme olasılığı nedir?",
+        "es": "Una ruleta tiene 8 sectores iguales y 1 de ellos es verde. ¿Cuál es la probabilidad de que la ruleta caiga en verde?"
+      },
+      "answer": "0.125",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "section",
+          "text": {
+            "en": "sections",
+            "de": "Felder",
+            "tr": "bölüm",
+            "es": "sectores"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_sp_c_5__g4",
+      "concept": "ccss_7_sp_c_5",
+      "text": {
+        "en": "It will rain on 1 days out of 10 days in a town on average. What is the probability that it rains on a random day? Give the answer as a decimal.",
+        "de": "In einer Stadt regnet es im Durchschnitt an 1 von 10 Tagen. Wie groß ist die Wahrscheinlichkeit, dass es an einem zufälligen Tag regnet? Gib die Antwort als Dezimalzahl an.",
+        "tr": "Bir kasabada ortalama olarak 10 günün 1 gününde yağmur yağar. Rastgele bir günde yağmur yağma olasılığı nedir? Cevabı ondalık sayı olarak veriniz.",
+        "es": "En una ciudad, llueve en promedio 1 día de cada 10. ¿Cuál es la probabilidad de que llueva en un día al azar? Da la respuesta como decimal."
+      },
+      "answer": "0.1",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "average",
+          "text": {
+            "en": "average",
+            "de": "Durchschnitt",
+            "tr": "ortalama",
+            "es": "promedio"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_sp_c_5__g5",
+      "concept": "ccss_7_sp_c_5",
+      "text": {
+        "en": "A box has 4 cards numbered 1 to 4. You pick one card at random. What is the probability that the card is not 1?",
+        "de": "In einer Schachtel liegen 4 Karten mit den Zahlen 1 bis 4. Du ziehst zufällig eine Karte. Wie groß ist die Wahrscheinlichkeit, dass die Karte nicht die 1 ist?",
+        "tr": "Bir kutuda 1'den 4'e kadar numaralandırılmış 4 kart var. Rastgele bir kart seçiyorsun. Kartın 1 olmama olasılığı nedir?",
+        "es": "Una caja tiene 4 tarjetas numeradas del 1 al 4. Eliges una tarjeta al azar. ¿Cuál es la probabilidad de que la tarjeta no sea la 1?"
+      },
+      "answer": "0.75",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "random",
+          "text": {
+            "en": "random",
+            "de": "zufällig",
+            "tr": "rastgele",
+            "es": "azar"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_sp_c_5__g6",
+      "concept": "ccss_7_sp_c_5",
+      "text": {
+        "en": "A spinner has 5 equal sections and 4 of them are green. What is the probability that the spinner lands on green?",
+        "de": "Ein Glücksrad hat 5 gleich große Felder, 4 davon sind grün. Wie groß ist die Wahrscheinlichkeit, dass das Glücksrad auf Grün landet?",
+        "tr": "Bir çarkıfelek 5 eşit bölümden oluşuyor ve bunların 4 tanesi yeşil. Çarkıfeleğin yeşile durma olasılığı nedir?",
+        "es": "Una ruleta tiene 5 sectores iguales y 4 de ellos son verdes. ¿Cuál es la probabilidad de que la ruleta caiga en verde?"
+      },
+      "answer": "0.8",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "section",
+          "text": {
+            "en": "sections",
+            "de": "Felder",
+            "tr": "bölümden",
+            "es": "sectores"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_sp_c_5__g7",
+      "concept": "ccss_7_sp_c_5",
+      "text": {
+        "en": "A bag holds 1 red balls and 4 blue balls only. You pick one ball without looking. What is the probability of picking a red ball?",
+        "de": "In einer Tasche liegen nur 1 rote Kugel und 4 blaue Kugeln. Du ziehst eine Kugel, ohne hineinzuschauen. Wie groß ist die Wahrscheinlichkeit, eine rote Kugel zu ziehen?",
+        "tr": "Bir torbada yalnızca 1 kırmızı top ve 4 mavi top var. Bakmadan bir top çekiyorsun. Kırmızı top çekme olasılığı nedir?",
+        "es": "Una bolsa contiene solo 1 bola roja y 4 bolas azules. Sacas una bola sin mirar. ¿Cuál es la probabilidad de sacar una bola roja?"
+      },
+      "answer": "0.2",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "probability",
+          "text": {
+            "en": "probability",
+            "de": "Wahrscheinlichkeit",
+            "tr": "olasılık",
+            "es": "probabilidad"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_sp_c_5__g8",
+      "concept": "ccss_7_sp_c_5",
+      "text": {
+        "en": "A box has 5 cards numbered 1 to 5. You pick one card at random. What is the probability that the card is not 1?",
+        "de": "In einer Schachtel liegen 5 Karten mit den Zahlen 1 bis 5. Du ziehst zufällig eine Karte. Wie groß ist die Wahrscheinlichkeit, dass die Karte nicht die 1 ist?",
+        "tr": "Bir kutuda 1 ile 5 arasında numaralandırılmış 5 kart var. Rastgele bir kart seçiyorsun. Kartın 1 olmama olasılığı nedir?",
+        "es": "Una caja tiene 5 tarjetas numeradas del 1 al 5. Eliges una tarjeta al azar. ¿Cuál es la probabilidad de que la tarjeta no sea la 1?"
+      },
+      "answer": "0.8",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "random",
+          "text": {
+            "en": "random",
+            "de": "zufällig",
+            "tr": "rastgele",
+            "es": "azar"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

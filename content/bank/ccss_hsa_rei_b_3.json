@@ -1,0 +1,285 @@
+{
+  "concept": "ccss_hsa_rei_b_3",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_hsa_rei_b_3__g1",
+      "concept": "ccss_hsa_rei_b_3",
+      "text": {
+        "en": "Solve for $x$: $2x + 3 = 11$. What is $x$?",
+        "de": "Löse für $x$: $2x + 3 = 11$. Was ist $x$?",
+        "tr": "$x$ için çözün: $2x + 3 = 11$. $x$ kaça eşittir?",
+        "es": "Resuelve para $x$: $2x + 3 = 11$. ¿Cuánto vale $x$?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "solve",
+          "text": {
+            "en": "Solve",
+            "de": "Löse",
+            "tr": "çözün",
+            "es": "Resuelve"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_rei_b_3__g2",
+      "concept": "ccss_hsa_rei_b_3",
+      "text": {
+        "en": "Solve for $x$: $\\frac{x}{4} + 3 = 10$. What is $x$?",
+        "de": "Löse für $x$: $\\frac{x}{4} + 3 = 10$. Was ist $x$?",
+        "tr": "$x$ için çözün: $\\frac{x}{4} + 3 = 10$. $x$ kaça eşittir?",
+        "es": "Resuelve para $x$: $\\frac{x}{4} + 3 = 10$. ¿Cuánto vale $x$?"
+      },
+      "answer": "28",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "solve",
+          "text": {
+            "en": "Solve",
+            "de": "Löse",
+            "tr": "çözün",
+            "es": "Resuelve"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_rei_b_3__g3",
+      "concept": "ccss_hsa_rei_b_3",
+      "text": {
+        "en": "Solve for $x$: $5x - 4 = 6$. What is $x$?",
+        "de": "Löse für $x$: $5x - 4 = 6$. Was ist $x$?",
+        "tr": "$x$ için çözün: $5x - 4 = 6$. $x$ kaça eşittir?",
+        "es": "Resuelve para $x$: $5x - 4 = 6$. ¿Cuánto vale $x$?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "solve",
+          "text": {
+            "en": "Solve",
+            "de": "Löse",
+            "tr": "çözün",
+            "es": "Resuelve"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_rei_b_3__g4",
+      "concept": "ccss_hsa_rei_b_3",
+      "text": {
+        "en": "Solve for $x$: $3(x - 2) = 12$. What is $x$?",
+        "de": "Löse für $x$: $3(x - 2) = 12$. Was ist $x$?",
+        "tr": "$x$ için çözün: $3(x - 2) = 12$. $x$ kaça eşittir?",
+        "es": "Resuelve para $x$: $3(x - 2) = 12$. ¿Cuánto vale $x$?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "solve",
+          "text": {
+            "en": "Solve",
+            "de": "Löse",
+            "tr": "çözün",
+            "es": "Resuelve"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_rei_b_3__g5",
+      "concept": "ccss_hsa_rei_b_3",
+      "text": {
+        "en": "Solve for $x$: $4(x - 5) = 20$. What is $x$?",
+        "de": "Löse für $x$: $4(x - 5) = 20$. Was ist $x$?",
+        "tr": "$x$ için çözün: $4(x - 5) = 20$. $x$ kaça eşittir?",
+        "es": "Resuelve para $x$: $4(x - 5) = 20$. ¿Cuánto vale $x$?"
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "solve",
+          "text": {
+            "en": "Solve",
+            "de": "Löse",
+            "tr": "çözün",
+            "es": "Resuelve"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_rei_b_3__g6",
+      "concept": "ccss_hsa_rei_b_3",
+      "text": {
+        "en": "A taxi charges a fixed fee of 3 euros plus 2 euros per kilometre. The total cost is 15 euros. How many kilometres were travelled?",
+        "de": "Ein Taxi berechnet eine feste Grundgebühr von 3 Euro plus 2 Euro pro Kilometer. Die Gesamtkosten betragen 15 Euro. Wie viele Kilometer wurden gefahren?",
+        "tr": "Bir taksi sabit ücret olarak 3 euro ve her kilometre için 2 euro alır. Toplam ücret 15 eurodur. Kaç kilometre yol gidildi?",
+        "es": "Un taxi cobra una tarifa fija de 3 euros más 2 euros por kilómetro. El coste total es de 15 euros. ¿Cuántos kilómetros se recorrieron?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "fixed_fee",
+          "text": {
+            "en": "fixed fee",
+            "de": "Grundgebühr",
+            "tr": "sabit ücret",
+            "es": "tarifa fija"
+          }
+        },
+        {
+          "id": "kilometre",
+          "text": {
+            "en": "kilometre",
+            "de": "Kilometer",
+            "tr": "kilometre",
+            "es": "kilómetro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_rei_b_3__g7",
+      "concept": "ccss_hsa_rei_b_3",
+      "text": {
+        "en": "Solve for $x$: $\\frac{x}{5} + 2 = 5$. What is $x$?",
+        "de": "Löse für $x$: $\\frac{x}{5} + 2 = 5$. Was ist $x$?",
+        "tr": "$x$ için çözün: $\\frac{x}{5} + 2 = 5$. $x$ kaça eşittir?",
+        "es": "Resuelve para $x$: $\\frac{x}{5} + 2 = 5$. ¿Cuánto vale $x$?"
+      },
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "solve",
+          "text": {
+            "en": "Solve",
+            "de": "Löse",
+            "tr": "çözün",
+            "es": "Resuelve"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_rei_b_3__g8",
+      "concept": "ccss_hsa_rei_b_3",
+      "text": {
+        "en": "A taxi charges a fixed fee of 5 euros plus 4 euros per kilometre. The total cost is 25 euros. How many kilometres were travelled?",
+        "de": "Ein Taxi berechnet eine feste Grundgebühr von 5 Euro plus 4 Euro pro Kilometer. Die Gesamtkosten betragen 25 Euro. Wie viele Kilometer wurden gefahren?",
+        "tr": "Bir taksi sabit ücret olarak 5 euro ve her kilometre için 4 euro alır. Toplam ücret 25 eurodur. Kaç kilometre yol gidildi?",
+        "es": "Un taxi cobra una tarifa fija de 5 euros más 4 euros por kilómetro. El coste total es de 25 euros. ¿Cuántos kilómetros se recorrieron?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "fixed_fee",
+          "text": {
+            "en": "fixed fee",
+            "de": "Grundgebühr",
+            "tr": "sabit ücret",
+            "es": "tarifa fija"
+          }
+        },
+        {
+          "id": "kilometre",
+          "text": {
+            "en": "kilometre",
+            "de": "Kilometer",
+            "tr": "kilometre",
+            "es": "kilómetro"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

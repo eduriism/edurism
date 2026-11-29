@@ -12,7 +12,14 @@ import {
   type ReactNode,
 } from 'react';
 import { z } from 'zod';
-import { useContent } from '../content/ContentProvider';
+import {
+  ContentContext,
+  packKey,
+  useContent,
+  useContentApi,
+  type ContentState,
+} from '../content/ContentProvider';
+import { priorFor } from '../content/session';
 import type { Content } from '../content/types';
 import { createEngine, type Ask, type Diagnosis, type Engine } from '../engine';
 import { withDemoDefaults } from '../demo/demo';
@@ -45,6 +52,16 @@ export interface SessionState {
   diagnosisStarted?: boolean;
   /** The problem the learner typed on the start screen, in their own words (this tab only). */
   problemText?: string | null;
+  /**
+   * v3: where the diagnosis starts (intake's placement, confirmed by the learner) and the
+   * prerequisites intake suspects. The session pack is rebuilt from it after a reload.
+   */
+  start?: SessionStartState | null;
+}
+
+export interface SessionStartState {
+  concept: string;
+  suspects: string[];
 }
 
 /** Translation prefetch still running before the diagnosis: `done` of `total` ids settled. */
@@ -69,6 +86,11 @@ export interface SessionApi {
   setProblem(text: string | null): void;
   /** Resets the answers and creates the engine. */
   chooseEntry(entryId: string): void;
+  /**
+   * v3: builds the session pack for `start` (bank files are fetched) and starts a run on its
+   * entry exercise. Resolves false when the concept has no exercises.
+   */
+  chooseStart(start: SessionStartState): Promise<boolean>;
   /** Feeds the engine; sets `diagnosis` when it stops. Ignored if `ask` isn't the current ask. */
   answer(ask: Ask, raw: string, correct: boolean): void;
   setReflection(v: string): void;
@@ -120,6 +142,10 @@ const stateSchema: z.ZodType<SessionState> = z.object({
   translatedIds: z.array(z.string()).optional(),
   diagnosisStarted: z.boolean().optional(),
   problemText: z.string().nullable().optional(),
+  start: z
+    .object({ concept: z.string(), suspects: z.array(z.string()) })
+    .nullable()
+    .optional(),
 });
 
 function loadState(): SessionState {
@@ -150,11 +176,13 @@ function buildEngine(content: Content | null, s: SessionState, answers = s.answe
     const thinkLang = s.thinkLang ?? s.classLang;
     const questions = new Map(content.questions.map((q) => [q.id, q]));
     const translated = new Set(s.translatedIds ?? []);
+    const prior = s.start ? priorFor(s.start.suspects, content) : undefined;
     const engine = createEngine(content, {
       entryId: s.entryId,
       thinkLang,
       classLang: s.classLang,
       seed: s.seed,
+      ...(prior ? { prior } : {}),
       // Prepared text, plus think-language translations fetched before the first answer.
       hasText: (id, lang) =>
         (questions.get(id)?.text[lang] ?? '') !== '' || (lang === thinkLang && translated.has(id)),
@@ -193,7 +221,13 @@ function union(prev: readonly string[], more: readonly string[]): string[] {
 type Action =
   | { type: 'setLanguages'; think: string; cls: string }
   | { type: 'setProblem'; text: string | null }
-  | { type: 'chooseEntry'; entryId: string; diagnosis: Diagnosis | null; translatedIds: string[] }
+  | {
+      type: 'chooseEntry';
+      entryId: string;
+      diagnosis: Diagnosis | null;
+      translatedIds: string[];
+      start?: SessionStartState | null;
+    }
   | { type: 'answer'; record: AnswerRecord; diagnosis: Diagnosis | null; translatedIds: string[] }
   | { type: 'setReflection'; value: string }
   | { type: 'advanceRepair' }
@@ -226,6 +260,7 @@ function reducer(s: SessionState, action: Action): SessionState {
         entryId: action.entryId,
         diagnosis: action.diagnosis,
         translatedIds: action.translatedIds,
+        start: action.start ?? null,
       };
     case 'answer':
       return {
@@ -258,9 +293,18 @@ function reducer(s: SessionState, action: Action): SessionState {
 const SessionContext = createContext<SessionApi | null>(null);
 
 export function SessionProvider({ children }: { children: ReactNode }) {
-  const contentState = useContent();
-  const content = contentState.status === 'ready' ? contentState.index.content : null;
+  const rawContent = useContent();
+  const contentApi = useContentApi();
   const [state, dispatch] = useReducer(reducer, undefined, loadState);
+
+  // v3: the pages read the session's pack. Until it is built (e.g. after a reload) they wait.
+  const wantedKey =
+    state.start && contentApi.graph.status === 'ready'
+      ? packKey({ concept: state.start.concept, seed: state.seed, classLang: state.classLang })
+      : null;
+  const contentState: ContentState =
+    wantedKey !== null && contentApi.key !== wantedKey ? { status: 'loading' } : rawContent;
+  const content = contentState.status === 'ready' ? contentState.index.content : null;
 
   // Latest values for the callbacks, so their identity stays stable.
   const latest = useRef({ state, content });
@@ -271,6 +315,16 @@ export function SessionProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     saveState(state);
   }, [state]);
+
+  const { openSession } = contentApi;
+  const startConcept = state.start?.concept ?? null;
+  useEffect(() => {
+    if (wantedKey === null || contentApi.key === wantedKey || startConcept === null) return;
+    const { seed, classLang } = latest.current.state;
+    void openSession({ concept: startConcept, seed, classLang }).then((index) => {
+      if (index === null) dispatch({ type: 'reset' }); // no longer covered: start again
+    });
+  }, [wantedKey, contentApi.key, startConcept, openSession]);
 
   // F8: after onboarding, fetch machine translations for an unprepared think language
   // (POST /translate, cached). Each one is added as soon as it arrives, not after the slowest.
@@ -342,6 +396,34 @@ export function SessionProvider({ children }: { children: ReactNode }) {
     [send],
   );
 
+  const chooseStart = useCallback(
+    async (start: SessionStartState): Promise<boolean> => {
+      const s0 = latest.current.state;
+      const index = await openSession({
+        concept: start.concept,
+        seed: s0.seed,
+        classLang: s0.classLang,
+      });
+      const entry = index?.content.entries[0];
+      if (!index || !entry) return false;
+      const s = latest.current.state;
+      const c = index.content;
+      const next = { ...s, ...freshRun, entryId: entry.id, start };
+      const translatedIds = cachedTranslatedIds(c, next);
+      const fresh = buildEngine(c, { ...next, translatedIds });
+      send({
+        type: 'chooseEntry',
+        entryId: entry.id,
+        diagnosis: fresh?.done() ? fresh.result() : null,
+        translatedIds,
+        start,
+      });
+      latest.current = { ...latest.current, content: c };
+      return true;
+    },
+    [send, openSession],
+  );
+
   const answer = useCallback(
     (ask: Ask, raw: string, correct: boolean) => {
       const { state: s, content: c } = latest.current;
@@ -395,12 +477,14 @@ export function SessionProvider({ children }: { children: ReactNode }) {
       setLanguages,
       setProblem,
       chooseEntry,
+      chooseStart,
       answer,
       setReflection,
       advanceRepair,
       reset,
     }),
     [
+      chooseStart,
       state,
       currentAsk,
       preparing,
@@ -415,7 +499,11 @@ export function SessionProvider({ children }: { children: ReactNode }) {
     ],
   );
 
-  return <SessionContext.Provider value={api}>{children}</SessionContext.Provider>;
+  return (
+    <ContentContext.Provider value={contentState}>
+      <SessionContext.Provider value={api}>{children}</SessionContext.Provider>
+    </ContentContext.Provider>
+  );
 }
 
 // eslint-disable-next-line react-refresh/only-export-components -- the hook belongs with its provider

@@ -1,0 +1,6 @@
+{
+  "concept": "ccss_hsg_c_a_3",
+  "assessable": false,
+  "reason": "The concept is about constructing inscribed and circumscribed circles with compass and straightedge and proving properties of inscribed quadrilaterals. Construction and proof cannot be checked by a short question with a single numeric answer. Numeric items could be written about cyclic quadrilateral angles, but the concept as stated centres on construction and proof, so it is marked not assessable.",
+  "questions": []
+}

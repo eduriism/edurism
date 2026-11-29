@@ -1,0 +1,339 @@
+{
+  "concept": "ccss_7_g_b_6",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_7_g_b_6__g1",
+      "concept": "ccss_7_g_b_6",
+      "text": {
+        "en": "A cube has edges of 3 cm. What is its surface area in square centimetres?",
+        "de": "Ein Würfel hat Kanten von 3 cm. Wie groß ist seine Oberfläche in Quadratzentimetern?",
+        "tr": "Bir küpün kenarları 3 cm'dir. Yüzey alanı kaç santimetrekaredir?",
+        "es": "Un cubo tiene aristas de 3 cm. ¿Cuál es su área superficial en centímetros cuadrados?"
+      },
+      "answer": "54",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "surface_area",
+          "text": {
+            "en": "surface area",
+            "de": "Oberfläche",
+            "tr": "yüzey alanı",
+            "es": "área superficial"
+          }
+        },
+        {
+          "id": "edge",
+          "text": {
+            "en": "edges",
+            "de": "Kanten",
+            "tr": "kenarları",
+            "es": "aristas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_g_b_6__g2",
+      "concept": "ccss_7_g_b_6",
+      "text": {
+        "en": "A tank is a cuboid 4 m long, 3 m wide and 2 m deep. Water fills it to half its depth. What is the volume of water in cubic metres?",
+        "de": "Ein Tank ist ein Quader, 4 m lang, 3 m breit und 2 m tief. Wasser füllt ihn bis zur halben Tiefe. Wie groß ist das Volumen des Wassers in Kubikmetern?",
+        "tr": "Bir depo 4 m uzunluğunda, 3 m genişliğinde ve 2 m derinliğinde bir dikdörtgenler prizmasıdır. Su, derinliğinin yarısına kadar doldurulmuştur. Suyun hacmi kaç metreküptür?",
+        "es": "Un tanque es un prisma rectangular de 4 m de largo, 3 m de ancho y 2 m de profundidad. El agua lo llena hasta la mitad de su profundidad. ¿Cuál es el volumen de agua en metros cúbicos?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "cuboid",
+          "text": {
+            "en": "cuboid",
+            "de": "Quader",
+            "tr": "dikdörtgenler prizması",
+            "es": "prisma rectangular"
+          }
+        },
+        {
+          "id": "depth",
+          "text": {
+            "en": "deep",
+            "de": "tief",
+            "tr": "derinliğinde",
+            "es": "profundidad"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_g_b_6__g3",
+      "concept": "ccss_7_g_b_6",
+      "text": {
+        "en": "A rectangular box is 6 cm long, 4 cm wide and 3 cm high. What is its volume in cubic centimetres?",
+        "de": "Eine quaderförmige Kiste ist 6 cm lang, 4 cm breit und 3 cm hoch. Wie groß ist ihr Volumen in Kubikzentimetern?",
+        "tr": "Dikdörtgen bir kutunun uzunluğu 6 cm, genişliği 4 cm ve yüksekliği 3 cm'dir. Hacmi kaç santimetreküptür?",
+        "es": "Una caja rectangular mide 6 cm de largo, 4 cm de ancho y 3 cm de alto. ¿Cuál es su volumen en centímetros cúbicos?"
+      },
+      "answer": "72",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "volume",
+          "text": {
+            "en": "volume",
+            "de": "Volumen",
+            "tr": "hacmi",
+            "es": "volumen"
+          }
+        },
+        {
+          "id": "cubic_centimetres",
+          "text": {
+            "en": "cubic centimetres",
+            "de": "Kubikzentimetern",
+            "tr": "santimetreküptür",
+            "es": "centímetros cúbicos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_g_b_6__g4",
+      "concept": "ccss_7_g_b_6",
+      "text": {
+        "en": "A rectangular box is 5 cm long, 2 cm wide and 7 cm high. What is its volume in cubic centimetres?",
+        "de": "Eine quaderförmige Kiste ist 5 cm lang, 2 cm breit und 7 cm hoch. Wie groß ist ihr Volumen in Kubikzentimetern?",
+        "tr": "Dikdörtgen bir kutunun uzunluğu 5 cm, genişliği 2 cm ve yüksekliği 7 cm'dir. Hacmi kaç santimetreküptür?",
+        "es": "Una caja rectangular mide 5 cm de largo, 2 cm de ancho y 7 cm de alto. ¿Cuál es su volumen en centímetros cúbicos?"
+      },
+      "answer": "70",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "volume",
+          "text": {
+            "en": "volume",
+            "de": "Volumen",
+            "tr": "hacmi",
+            "es": "volumen"
+          }
+        },
+        {
+          "id": "cubic_centimetres",
+          "text": {
+            "en": "cubic centimetres",
+            "de": "Kubikzentimetern",
+            "tr": "santimetreküptür",
+            "es": "centímetros cúbicos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_g_b_6__g5",
+      "concept": "ccss_7_g_b_6",
+      "text": {
+        "en": "A right prism has a triangular base with area 4.5 square metres. Its height is 2 m. What is its volume in cubic metres?",
+        "de": "Ein gerades Prisma hat eine dreieckige Grundfläche mit einem Flächeninhalt von 4,5 Quadratmetern. Seine Höhe beträgt 2 m. Wie groß ist sein Volumen in Kubikmetern?",
+        "tr": "Dik bir prizmanın tabanı, alanı 4,5 metrekare olan bir üçgendir. Yüksekliği 2 m'dir. Hacmi kaç metreküptür?",
+        "es": "Un prisma recto tiene una base triangular con un área de 4,5 metros cuadrados. Su altura es de 2 m. ¿Cuál es su volumen en metros cúbicos?"
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "prism",
+          "text": {
+            "en": "prism",
+            "de": "Prisma",
+            "tr": "prizmanın",
+            "es": "prisma"
+          }
+        },
+        {
+          "id": "base",
+          "text": {
+            "en": "base",
+            "de": "Grundfläche",
+            "tr": "tabanı",
+            "es": "base"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_g_b_6__g6",
+      "concept": "ccss_7_g_b_6",
+      "text": {
+        "en": "A cube has edges of 5 cm. What is its surface area in square centimetres?",
+        "de": "Ein Würfel hat Kanten von 5 cm. Wie groß ist seine Oberfläche in Quadratzentimetern?",
+        "tr": "Bir küpün kenarları 5 cm'dir. Yüzey alanı kaç santimetrekaredir?",
+        "es": "Un cubo tiene aristas de 5 cm. ¿Cuál es su área superficial en centímetros cuadrados?"
+      },
+      "answer": "150",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "surface_area",
+          "text": {
+            "en": "surface area",
+            "de": "Oberfläche",
+            "tr": "yüzey alanı",
+            "es": "área superficial"
+          }
+        },
+        {
+          "id": "edge",
+          "text": {
+            "en": "edges",
+            "de": "Kanten",
+            "tr": "kenarları",
+            "es": "aristas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_g_b_6__g7",
+      "concept": "ccss_7_g_b_6",
+      "text": {
+        "en": "A tank is a cuboid 5 m long, 2 m wide and 3 m deep. Water fills it to half its depth. What is the volume of water in cubic metres?",
+        "de": "Ein Tank ist ein Quader, 5 m lang, 2 m breit und 3 m tief. Wasser füllt ihn bis zur halben Tiefe. Wie groß ist das Volumen des Wassers in Kubikmetern?",
+        "tr": "Bir depo 5 m uzunluğunda, 2 m genişliğinde ve 3 m derinliğinde bir dikdörtgenler prizmasıdır. Su, derinliğinin yarısına kadar doldurulmuştur. Suyun hacmi kaç metreküptür?",
+        "es": "Un tanque es un prisma rectangular de 5 m de largo, 2 m de ancho y 3 m de profundidad. El agua lo llena hasta la mitad de su profundidad. ¿Cuál es el volumen de agua en metros cúbicos?"
+      },
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "cuboid",
+          "text": {
+            "en": "cuboid",
+            "de": "Quader",
+            "tr": "dikdörtgenler prizması",
+            "es": "prisma rectangular"
+          }
+        },
+        {
+          "id": "depth",
+          "text": {
+            "en": "deep",
+            "de": "tief",
+            "tr": "derinliğinde",
+            "es": "profundidad"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_g_b_6__g8",
+      "concept": "ccss_7_g_b_6",
+      "text": {
+        "en": "A right prism has a triangular base with area 7 square metres. Its height is 5 m. What is its volume in cubic metres?",
+        "de": "Ein gerades Prisma hat eine dreieckige Grundfläche mit einem Flächeninhalt von 7 Quadratmetern. Seine Höhe beträgt 5 m. Wie groß ist sein Volumen in Kubikmetern?",
+        "tr": "Dik bir prizmanın tabanı, alanı 7 metrekare olan bir üçgendir. Yüksekliği 5 m'dir. Hacmi kaç metreküptür?",
+        "es": "Un prisma recto tiene una base triangular con un área de 7 metros cuadrados. Su altura es de 5 m. ¿Cuál es su volumen en metros cúbicos?"
+      },
+      "answer": "35",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "prism",
+          "text": {
+            "en": "prism",
+            "de": "Prisma",
+            "tr": "prizmanın",
+            "es": "prisma"
+          }
+        },
+        {
+          "id": "base",
+          "text": {
+            "en": "base",
+            "de": "Grundfläche",
+            "tr": "tabanı",
+            "es": "base"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

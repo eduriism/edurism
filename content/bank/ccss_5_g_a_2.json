@@ -1,0 +1,139 @@
+{
+  "concept": "ccss_5_g_a_2",
+  "assessable": true,
+  "stats": {
+    "candidates": 14,
+    "rejected_by_code": 0,
+    "accepted_by_check": 11
+  },
+  "questions": [
+    {
+      "id": "ccss_5_g_a_2__g2",
+      "concept": "ccss_5_g_a_2",
+      "text": {
+        "en": "A point on a graph is at (x, y) = (3, 9), where x is the hours walked and y is the kilometres covered. How many kilometres were covered?",
+        "de": "Ein Punkt auf einem Graphen liegt bei (x, y) = (3, 9), wobei x die gelaufenen Stunden und y die zurückgelegten Kilometer ist. Wie viele Kilometer wurden zurückgelegt?",
+        "tr": "Bir grafikte bir nokta (x, y) = (3, 9) konumundadır; burada x yürünen saat sayısını, y ise kat edilen kilometreyi gösterir. Kaç kilometre kat edilmiştir?",
+        "es": "Un punto en una gráfica está en (x, y) = (3, 9), donde x son las horas caminadas e y son los kilómetros recorridos. ¿Cuántos kilómetros se recorrieron?"
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "coordinate",
+          "text": {
+            "en": "point",
+            "de": "Punkt",
+            "tr": "nokta",
+            "es": "punto"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_g_a_2__g3",
+      "concept": "ccss_5_g_a_2",
+      "text": {
+        "en": "A shop sells pens for 2 euros each. A point on a graph shows the number of pens bought and the total cost. For 4 pens, what is the total cost in euros? Give the answer as a number.",
+        "de": "Ein Laden verkauft Stifte für je 2 Euro. Ein Punkt auf einem Graphen zeigt die Anzahl der gekauften Stifte und die Gesamtkosten. Wie hoch sind die Gesamtkosten in Euro für 4 Stifte? Gib die Antwort als Zahl an.",
+        "tr": "Bir dükkân kalem satıyor; her kalem 2 avro. Grafikteki bir nokta, alınan kalem sayısını ve toplam maliyeti gösteriyor. 4 kalem için toplam maliyet kaç avro? Cevabı bir sayı olarak yazın.",
+        "es": "Una tienda vende bolígrafos a 2 euros cada uno. Un punto en una gráfica muestra el número de bolígrafos comprados y el costo total. Para 4 bolígrafos, ¿cuál es el costo total en euros? Da la respuesta como un número."
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "total_cost",
+          "text": {
+            "en": "total cost",
+            "de": "Gesamtkosten",
+            "tr": "toplam maliyet",
+            "es": "costo total"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_g_a_2__g5",
+      "concept": "ccss_5_g_a_2",
+      "text": {
+        "en": "A shop sells pens for 3 euros each. A point on a graph shows the number of pens bought and the total cost. For 4 pens, what is the total cost in euros? Give the answer as a number.",
+        "de": "Ein Laden verkauft Stifte für je 3 Euro. Ein Punkt auf einem Graphen zeigt die Anzahl der gekauften Stifte und die Gesamtkosten. Wie hoch sind die Gesamtkosten in Euro für 4 Stifte? Gib die Antwort als Zahl an.",
+        "tr": "Bir dükkân kalem satıyor; her kalem 3 avro. Grafikteki bir nokta, alınan kalem sayısını ve toplam maliyeti gösteriyor. 4 kalem için toplam maliyet kaç avro? Cevabı bir sayı olarak yazın.",
+        "es": "Una tienda vende bolígrafos a 3 euros cada uno. Un punto en una gráfica muestra el número de bolígrafos comprados y el costo total. Para 4 bolígrafos, ¿cuál es el costo total en euros? Da la respuesta como un número."
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "total_cost",
+          "text": {
+            "en": "total cost",
+            "de": "Gesamtkosten",
+            "tr": "toplam maliyet",
+            "es": "costo total"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_g_a_2__g7",
+      "concept": "ccss_5_g_a_2",
+      "text": {
+        "en": "A point on a graph is at (x, y) = (2, 6), where x is the hours walked and y is the kilometres covered. How many kilometres were covered?",
+        "de": "Ein Punkt auf einem Graphen liegt bei (x, y) = (2, 6), wobei x die gelaufenen Stunden und y die zurückgelegten Kilometer ist. Wie viele Kilometer wurden zurückgelegt?",
+        "tr": "Bir grafikte bir nokta (x, y) = (2, 6) konumundadır; burada x yürünen saat sayısını, y ise kat edilen kilometreyi gösterir. Kaç kilometre kat edilmiştir?",
+        "es": "Un punto en una gráfica está en (x, y) = (2, 6), donde x son las horas caminadas e y son los kilómetros recorridos. ¿Cuántos kilómetros se recorrieron?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "coordinate",
+          "text": {
+            "en": "point",
+            "de": "Punkt",
+            "tr": "nokta",
+            "es": "punto"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

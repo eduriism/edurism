@@ -1,0 +1,257 @@
+{
+  "concept": "ccss_hsg_gpe_b_6",
+  "assessable": true,
+  "stats": {
+    "candidates": 9,
+    "rejected_by_code": 6,
+    "accepted_by_check": 6
+  },
+  "questions": [
+    {
+      "id": "ccss_hsg_gpe_b_6__g1",
+      "concept": "ccss_hsg_gpe_b_6",
+      "text": {
+        "en": "A path goes from point A at 10 to point B at 0 on a number line. A marker is placed at the point that divides the path in the ratio 1 : 1 from A to B. Where is the marker?",
+        "de": "Ein Weg führt auf einer Zahlengeraden von Punkt A bei 10 zu Punkt B bei 0. Ein Marker wird an dem Punkt platziert, der den Weg im Verhältnis 1 : 1 von A nach B teilt. Wo ist der Marker?",
+        "tr": "A, 10 koordinatındaki A noktasından 0 koordinatındaki B noktasına bir sayı doğrusu üzerinde bir yol gidiyor. A'dan B'ye giden yolu 1 : 1 oranında bölen noktaya bir işaretçi yerleştiriliyor. İşaretçi nerede?",
+        "es": "Un camino va desde el punto A en 10 hasta el punto B en 0 en una recta numérica. Se coloca un marcador en el punto que divide el camino en la razón 1 : 1 desde A hasta B. ¿Dónde está el marcador?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "divides",
+          "text": {
+            "en": "divides",
+            "de": "teilt",
+            "tr": "bölen",
+            "es": "divide"
+          }
+        },
+        {
+          "id": "ratio",
+          "text": {
+            "en": "ratio",
+            "de": "Verhältnis",
+            "tr": "oranında",
+            "es": "razón"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_gpe_b_6__g2",
+      "concept": "ccss_hsg_gpe_b_6",
+      "text": {
+        "en": "Point A is at coordinate -4 on a number line and point B is at coordinate 8. Point P lies between them so that the distance from A to P is 3 times the distance from P to B. Give the coordinate of P.",
+        "de": "Punkt A liegt auf einer Zahlengeraden bei der Koordinate -4 und Punkt B bei der Koordinate 8. Punkt P liegt zwischen ihnen, sodass der Abstand von A bis P das 3-Fache des Abstands von P bis B ist. Gib die Koordinate von P an.",
+        "tr": "A noktası sayı doğrusunda -4 koordinatında, B noktası ise 8 koordinatındadır. P noktası, A'dan P'ye olan uzaklık P'den B'ye olan uzaklığın 3 katı olacak şekilde aralarında yer alır. P'nin koordinatını verin.",
+        "es": "El punto A está en la coordenada -4 de una recta numérica y el punto B está en la coordenada 8. El punto P está entre ellos de modo que la distancia de A a P es 3 veces la distancia de P a B. Indica la coordenada de P."
+      },
+      "answer": "-1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "coordinate",
+          "text": {
+            "en": "coordinate",
+            "de": "Koordinate",
+            "tr": "koordinatı",
+            "es": "coordenada"
+          }
+        },
+        {
+          "id": "distance",
+          "text": {
+            "en": "distance",
+            "de": "Abstand",
+            "tr": "uzaklığın",
+            "es": "distancia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_gpe_b_6__g3",
+      "concept": "ccss_hsg_gpe_b_6",
+      "text": {
+        "en": "Point A is at coordinate 1 on a number line and point B is at coordinate 13. Point P lies between them so that the distance from A to P is 1 times the distance from P to B. Give the coordinate of P.",
+        "de": "Punkt A liegt auf einer Zahlengeraden bei der Koordinate 1 und Punkt B bei der Koordinate 13. Punkt P liegt zwischen ihnen, sodass der Abstand von A bis P das 1-Fache des Abstands von P bis B ist. Gib die Koordinate von P an.",
+        "tr": "A noktası sayı doğrusunda 1 koordinatında, B noktası ise 13 koordinatındadır. P noktası, A'dan P'ye olan uzaklık P'den B'ye olan uzaklığın 1 katı olacak şekilde aralarında yer alır. P'nin koordinatını verin.",
+        "es": "El punto A está en la coordenada 1 de una recta numérica y el punto B está en la coordenada 13. El punto P está entre ellos de modo que la distancia de A a P es 1 vez la distancia de P a B. Indica la coordenada de P."
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "coordinate",
+          "text": {
+            "en": "coordinate",
+            "de": "Koordinate",
+            "tr": "koordinatı",
+            "es": "coordenada"
+          }
+        },
+        {
+          "id": "distance",
+          "text": {
+            "en": "distance",
+            "de": "Abstand",
+            "tr": "uzaklığın",
+            "es": "distancia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_gpe_b_6__g4",
+      "concept": "ccss_hsg_gpe_b_6",
+      "text": {
+        "en": "Point A is at 0 and point B is at 20 on a number line. Point P lies on segment AB with AP : PB = 1 : 3. What is the position of P?",
+        "de": "Punkt A liegt bei 0 und Punkt B bei 20 auf einer Zahlengeraden. Punkt P liegt auf der Strecke AB, und es gilt AP : PB = 1 : 3. Wo liegt P?",
+        "tr": "Sayı doğrusunda A noktası 0'da, B noktası 20'dedir. P noktası AB doğru parçası üzerinde olup AP : PB = 1 : 3'tür. P'nin konumu nedir?",
+        "es": "El punto A está en 0 y el punto B está en 20 en una recta numérica. El punto P está sobre el segmento AB con AP : PB = 1 : 3. ¿Cuál es la posición de P?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "segment",
+          "text": {
+            "en": "segment",
+            "de": "Strecke",
+            "tr": "doğru parçası",
+            "es": "segmento"
+          }
+        },
+        {
+          "id": "number_line",
+          "text": {
+            "en": "number line",
+            "de": "Zahlengerade",
+            "tr": "sayı doğrusu",
+            "es": "recta numérica"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_gpe_b_6__g5",
+      "concept": "ccss_hsg_gpe_b_6",
+      "text": {
+        "en": "Point A is at 0 and point B is at 8 on a number line. Point P lies on segment AB with AP : PB = 1 : 3. What is the position of P?",
+        "de": "Punkt A liegt bei 0 und Punkt B bei 8 auf einer Zahlengeraden. Punkt P liegt auf der Strecke AB, und es gilt AP : PB = 1 : 3. Wo liegt P?",
+        "tr": "Sayı doğrusunda A noktası 0'da, B noktası 8'dedir. P noktası AB doğru parçası üzerinde olup AP : PB = 1 : 3'tür. P'nin konumu nedir?",
+        "es": "El punto A está en 0 y el punto B está en 8 en una recta numérica. El punto P está sobre el segmento AB con AP : PB = 1 : 3. ¿Cuál es la posición de P?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "segment",
+          "text": {
+            "en": "segment",
+            "de": "Strecke",
+            "tr": "doğru parçası",
+            "es": "segmento"
+          }
+        },
+        {
+          "id": "number_line",
+          "text": {
+            "en": "number line",
+            "de": "Zahlengerade",
+            "tr": "sayı doğrusu",
+            "es": "recta numérica"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_gpe_b_6__g6",
+      "concept": "ccss_hsg_gpe_b_6",
+      "text": {
+        "en": "Point A is at 0 and point B is at 12 on a number line. Point P lies on segment AB with AP : PB = 1 : 3. What is the position of P?",
+        "de": "Punkt A liegt bei 0 und Punkt B bei 12 auf einer Zahlengeraden. Punkt P liegt auf der Strecke AB, und es gilt AP : PB = 1 : 3. Wo liegt P?",
+        "tr": "Sayı doğrusunda A noktası 0'da, B noktası 12'dedir. P noktası AB doğru parçası üzerinde olup AP : PB = 1 : 3'tür. P'nin konumu nedir?",
+        "es": "El punto A está en 0 y el punto B está en 12 en una recta numérica. El punto P está sobre el segmento AB con AP : PB = 1 : 3. ¿Cuál es la posición de P?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "segment",
+          "text": {
+            "en": "segment",
+            "de": "Strecke",
+            "tr": "doğru parçası",
+            "es": "segmento"
+          }
+        },
+        {
+          "id": "number_line",
+          "text": {
+            "en": "number line",
+            "de": "Zahlengerade",
+            "tr": "sayı doğrusu",
+            "es": "recta numérica"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

@@ -1,0 +1,375 @@
+{
+  "concept": "ccss_6_ee_a_3",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 9
+  },
+  "questions": [
+    {
+      "id": "ccss_6_ee_a_3_1",
+      "concept": "ccss_6_ee_a_3",
+      "answer": "70",
+      "answer_type": "integer",
+      "text": {
+        "de": "Berechne den Term im Kopf. $35\\cdot 91-35\\cdot 89$",
+        "en": "Evaluate the expression mentally. $35\\cdot 91-35\\cdot 89$",
+        "tr": "Bu ifadeyi zihninden hesapla: $35\\cdot 91-35\\cdot 89$",
+        "es": "Calcula mentalmente la expresión. $35\\cdot 91-35\\cdot 89$"
+      },
+      "key_terms": [
+        {
+          "id": "expression",
+          "text": {
+            "de": "Term",
+            "en": "expression",
+            "tr": "ifade",
+            "es": "expresión"
+          }
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "im_6_8",
+      "source_ref": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 6, Unit 6, Lesson 10, Practice Problem 4 (From Unit 6, Lesson 9)",
+        "url": "https://im.kendallhunt.com/MS/students/1/6/10/practice.html"
+      },
+      "origin": "imported",
+      "review": "human"
+    },
+    {
+      "id": "ccss_6_ee_a_3_2",
+      "concept": "ccss_6_ee_a_3",
+      "answer": "2200",
+      "answer_type": "integer",
+      "text": {
+        "de": "Berechne den Term im Kopf. $22\\cdot 87+22\\cdot 13$",
+        "en": "Evaluate the expression mentally. $22\\cdot 87+22\\cdot 13$",
+        "tr": "Bu ifadeyi zihninden hesapla: $22\\cdot 87+22\\cdot 13$",
+        "es": "Calcula mentalmente la expresión. $22\\cdot 87+22\\cdot 13$"
+      },
+      "key_terms": [
+        {
+          "id": "expression",
+          "text": {
+            "de": "Term",
+            "en": "expression",
+            "tr": "ifade",
+            "es": "expresión"
+          }
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "im_6_8",
+      "source_ref": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 6, Unit 6, Lesson 10, Practice Problem 4 (From Unit 6, Lesson 9)",
+        "url": "https://im.kendallhunt.com/MS/students/1/6/10/practice.html"
+      },
+      "origin": "imported",
+      "review": "human"
+    },
+    {
+      "id": "ccss_6_ee_a_3_3",
+      "concept": "ccss_6_ee_a_3",
+      "answer": "350",
+      "answer_type": "integer",
+      "text": {
+        "de": "Berechne den Wert des Terms im Kopf. $3.5\\cdot 40+3.5\\cdot 60$",
+        "en": "Find the value of the expression mentally. $3.5\\cdot 40+3.5\\cdot 60$",
+        "tr": "Aşağıdaki ifadenin değerini zihinden bul. $3.5\\cdot 40+3.5\\cdot 60$",
+        "es": "Calcula mentalmente el valor de la expresión. $3.5\\cdot 40+3.5\\cdot 60$"
+      },
+      "key_terms": [
+        {
+          "id": "expression",
+          "text": {
+            "de": "Term",
+            "en": "expression",
+            "tr": "ifade",
+            "es": "expresión"
+          }
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "im_6_8",
+      "source_ref": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 6, Unit 7, Lesson 18, Practice Problem 5 (From Unit 6, Lesson 9)",
+        "url": "https://im.kendallhunt.com/MS/students/1/7/18/practice.html"
+      },
+      "origin": "imported",
+      "review": "human"
+    },
+    {
+      "id": "ccss_6_ee_a_3__g1",
+      "concept": "ccss_6_ee_a_3",
+      "text": {
+        "en": "Factor the expression $7y + 8y + 2y$ into the form $ky$. What is $k$?",
+        "de": "Faktorisiere den Ausdruck $7y + 8y + 2y$ in die Form $ky$. Was ist $k$?",
+        "tr": "$7y + 8y + 2y$ ifadesini $ky$ biçiminde çarpanlarına ayırın. $k$ kaçtır?",
+        "es": "Factoriza la expresión $7y + 8y + 2y$ en la forma $ky$. ¿Cuánto vale $k$?"
+      },
+      "answer": "17",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "factor",
+          "text": {
+            "en": "Factor",
+            "de": "Faktorisiere",
+            "tr": "çarpanlarına ayırın",
+            "es": "Factoriza"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ee_a_3__g2",
+      "concept": "ccss_6_ee_a_3",
+      "text": {
+        "en": "Write $ 8x + 12$ as $ 4(x + d)$ using the distributive property. What is $d$?",
+        "de": "Schreibe $ 8x + 12$ mithilfe des Distributivgesetzes als $ 4(x + d)$. Was ist $d$?",
+        "tr": "$ 8x + 12$ ifadesini dağılma özelliğini kullanarak $ 4(x + d)$ biçiminde yazın. $d$ kaçtır?",
+        "es": "Escribe $ 8x + 12$ como $ 4(x + d)$ usando la propiedad distributiva. ¿Cuánto vale $d$?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "distributive_property",
+          "text": {
+            "en": "distributive property",
+            "de": "Distributivgesetz",
+            "tr": "dağılma özelliği",
+            "es": "propiedad distributiva"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ee_a_3__g3",
+      "concept": "ccss_6_ee_a_3",
+      "text": {
+        "en": "Write $ 6x + 9$ as $ 3(x + d)$ using the distributive property. What is $d$?",
+        "de": "Schreibe $ 6x + 9$ mithilfe des Distributivgesetzes als $ 3(x + d)$. Was ist $d$?",
+        "tr": "$ 6x + 9$ ifadesini dağılma özelliğini kullanarak $ 3(x + d)$ biçiminde yazın. $d$ kaçtır?",
+        "es": "Escribe $ 6x + 9$ como $ 3(x + d)$ usando la propiedad distributiva. ¿Cuánto vale $d$?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "distributive_property",
+          "text": {
+            "en": "distributive property",
+            "de": "Distributivgesetz",
+            "tr": "dağılma özelliği",
+            "es": "propiedad distributiva"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ee_a_3__g4",
+      "concept": "ccss_6_ee_a_3",
+      "text": {
+        "en": "Rewrite $7x + 2x$ as a single term. What is the number in front of $x$?",
+        "de": "Schreibe $7x + 2x$ als einen einzigen Term. Welche Zahl steht vor $x$?",
+        "tr": "$7x + 2x$ ifadesini tek bir terim olarak yazın. $x$'in önündeki sayı kaçtır?",
+        "es": "Reescribe $7x + 2x$ como un solo término. ¿Cuál es el número que está delante de $x$?"
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "term",
+          "text": {
+            "en": "term",
+            "de": "Term",
+            "tr": "terim",
+            "es": "término"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ee_a_3__g5",
+      "concept": "ccss_6_ee_a_3",
+      "text": {
+        "en": "Factor the expression $2y + 3y + 4y$ into the form $ky$. What is $k$?",
+        "de": "Faktorisiere den Ausdruck $2y + 3y + 4y$ in die Form $ky$. Was ist $k$?",
+        "tr": "$2y + 3y + 4y$ ifadesini $ky$ biçiminde yazın. $k$ kaçtır?",
+        "es": "Factoriza la expresión $2y + 3y + 4y$ en la forma $ky$. ¿Cuánto vale $k$?"
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "factor",
+          "text": {
+            "en": "Factor",
+            "de": "Faktorisiere",
+            "tr": "yazın",
+            "es": "Factoriza"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ee_a_3__g6",
+      "concept": "ccss_6_ee_a_3",
+      "text": {
+        "en": "Factor the expression $5y + y + 6y$ into the form $ky$. What is $k$?",
+        "de": "Faktorisiere den Ausdruck $5y + y + 6y$ in die Form $ky$. Was ist $k$?",
+        "tr": "İfadeyi $5y + y + 6y$ şeklinde $ky$ biçiminde çarpanlarına ayırın. $k$ kaçtır?",
+        "es": "Factoriza la expresión $5y + y + 6y$ en la forma $ky$. ¿Cuánto vale $k$?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "factor",
+          "text": {
+            "en": "Factor",
+            "de": "Faktorisiere",
+            "tr": "çarpanlarına ayırın",
+            "es": "Factoriza"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ee_a_3__g7",
+      "concept": "ccss_6_ee_a_3",
+      "text": {
+        "en": "Rewrite $4x + 9x$ as a single term. What is the number in front of $x$?",
+        "de": "Schreibe $4x + 9x$ als einen einzigen Term. Welche Zahl steht vor $x$?",
+        "tr": "$4x + 9x$ ifadesini tek bir terim olarak yazın. $x$'in önündeki sayı kaçtır?",
+        "es": "Reescribe $4x + 9x$ como un solo término. ¿Cuál es el número que está delante de $x$?"
+      },
+      "answer": "13",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "term",
+          "text": {
+            "en": "term",
+            "de": "Term",
+            "tr": "terim",
+            "es": "término"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ee_a_3__g8",
+      "concept": "ccss_6_ee_a_3",
+      "text": {
+        "en": "Rewrite $3x + 5x$ as a single term. What is the number in front of $x$?",
+        "de": "Schreibe $3x + 5x$ als einen einzigen Term. Welche Zahl steht vor $x$?",
+        "tr": "$3x + 5x$ ifadesini tek bir terim olarak yazın. $x$'in önündeki sayı kaçtır?",
+        "es": "Reescribe $3x + 5x$ como un solo término. ¿Cuál es el número que está delante de $x$?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "term",
+          "text": {
+            "en": "term",
+            "de": "Term",
+            "tr": "terim",
+            "es": "término"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

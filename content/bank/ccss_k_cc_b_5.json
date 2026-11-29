@@ -1,0 +1,203 @@
+{
+  "concept": "ccss_k_cc_b_5",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 6
+  },
+  "questions": [
+    {
+      "id": "ccss_k_cc_b_5__g1",
+      "concept": "ccss_k_cc_b_5",
+      "text": {
+        "en": "Ali puts 4 stickers in a line, then adds 13 more stickers at the end of the line. How many stickers are in the line now?",
+        "de": "Ali legt 4 Sticker in eine Reihe, dann legt er 13 weitere Sticker am Ende der Reihe dazu. Wie viele Sticker liegen jetzt in der Reihe?",
+        "tr": "Ali çizgiye 4 çıkartma koyuyor, sonra çizginin sonuna 13 çıkartma daha ekliyor. Çizgide şimdi kaç çıkartma var?",
+        "es": "Ali pone 4 pegatinas en una fila, luego añade 13 pegatinas más al final de la fila. ¿Cuántas pegatinas hay en la fila ahora?"
+      },
+      "answer": "17",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "line",
+          "text": {
+            "en": "line",
+            "de": "Reihe",
+            "tr": "çizgiye",
+            "es": "fila"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_cc_b_5__g2",
+      "concept": "ccss_k_cc_b_5",
+      "text": {
+        "en": "Beads are arranged in a rectangle with 2 rows and 9 beads in each row. How many beads are there in total?",
+        "de": "Perlen sind in einem Rechteck angeordnet, mit 2 Reihen und 9 Perlen in jeder Reihe. Wie viele Perlen gibt es insgesamt?",
+        "tr": "Boncuklar 2 sıra ve her sırada 9 boncuk olacak şekilde dikdörtgen biçiminde dizilmiş. Toplam kaç boncuk var?",
+        "es": "Las cuentas están colocadas en un rectángulo con 2 filas y 9 cuentas en cada fila. ¿Cuántas cuentas hay en total?"
+      },
+      "answer": "18",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rows",
+          "text": {
+            "en": "rows",
+            "de": "Reihen",
+            "tr": "sıra",
+            "es": "filas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_cc_b_5__g3",
+      "concept": "ccss_k_cc_b_5",
+      "text": {
+        "en": "Beads are arranged in a rectangle with 4 rows and 4 beads in each row. How many beads are there in total?",
+        "de": "Perlen sind in einem Rechteck angeordnet, mit 4 Reihen und 4 Perlen in jeder Reihe. Wie viele Perlen gibt es insgesamt?",
+        "tr": "Boncuklar 4 sıra ve her sırada 4 boncuk olacak şekilde dikdörtgen biçiminde dizilmiş. Toplam kaç boncuk var?",
+        "es": "Las cuentas están colocadas en un rectángulo con 4 filas y 4 cuentas en cada fila. ¿Cuántas cuentas hay en total?"
+      },
+      "answer": "16",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rows",
+          "text": {
+            "en": "rows",
+            "de": "Reihen",
+            "tr": "sıra",
+            "es": "filas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_cc_b_5__g4",
+      "concept": "ccss_k_cc_b_5",
+      "text": {
+        "en": "Ali puts 9 stickers in a line, then adds 8 more stickers at the end of the line. How many stickers are in the line now?",
+        "de": "Ali legt 9 Sticker in eine Reihe, dann legt er 8 weitere Sticker am Ende der Reihe dazu. Wie viele Sticker liegen jetzt in der Reihe?",
+        "tr": "Ali çizgiye 9 çıkartma koyuyor, sonra çizginin sonuna 8 çıkartma daha ekliyor. Çizgide şimdi kaç çıkartma var?",
+        "es": "Ali pone 9 pegatinas en una fila, luego añade 8 pegatinas más al final de la fila. ¿Cuántas pegatinas hay en la fila ahora?"
+      },
+      "answer": "17",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "line",
+          "text": {
+            "en": "line",
+            "de": "Reihe",
+            "tr": "çizgiye",
+            "es": "fila"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_cc_b_5__g5",
+      "concept": "ccss_k_cc_b_5",
+      "text": {
+        "en": "Beads are arranged in a rectangle with 3 rows and 5 beads in each row. How many beads are there in total?",
+        "de": "Perlen sind in einem Rechteck angeordnet, mit 3 Reihen und 5 Perlen in jeder Reihe. Wie viele Perlen gibt es insgesamt?",
+        "tr": "Boncuklar 3 sıra ve her sırada 5 boncuk olacak şekilde dikdörtgen biçiminde dizilmiş. Toplam kaç boncuk var?",
+        "es": "Las cuentas están colocadas en un rectángulo con 3 filas y 5 cuentas en cada fila. ¿Cuántas cuentas hay en total?"
+      },
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "rows",
+          "text": {
+            "en": "rows",
+            "de": "Reihen",
+            "tr": "sıra",
+            "es": "filas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_cc_b_5__g6",
+      "concept": "ccss_k_cc_b_5",
+      "text": {
+        "en": "Ali puts 11 stickers in a line, then adds 6 more stickers at the end of the line. How many stickers are in the line now?",
+        "de": "Ali legt 11 Sticker in eine Reihe, dann legt er 6 weitere Sticker am Ende der Reihe dazu. Wie viele Sticker liegen jetzt in der Reihe?",
+        "tr": "Ali çizgiye 11 çıkartma koyuyor, sonra çizginin sonuna 6 çıkartma daha ekliyor. Çizgide şimdi kaç çıkartma var?",
+        "es": "Ali pone 11 pegatinas en una fila, luego añade 6 pegatinas más al final de la fila. ¿Cuántas pegatinas hay en la fila ahora?"
+      },
+      "answer": "17",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "line",
+          "text": {
+            "en": "line",
+            "de": "Reihe",
+            "tr": "çizgiye",
+            "es": "fila"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

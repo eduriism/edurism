@@ -1,0 +1,235 @@
+{
+  "concept": "uni_probability_statistics__discrete_random_variables",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 3,
+    "accepted_by_check": 7
+  },
+  "questions": [
+    {
+      "id": "uni_probability_statistics__discrete_random_variables__g1",
+      "concept": "uni_probability_statistics__discrete_random_variables",
+      "text": {
+        "en": "A fair coin is tossed 3 times. Let X be the number of heads. What is P(X = 0)?",
+        "tr": "Adil bir madeni para 3 kez atılıyor. X, tura sayısı olsun. P(X = 0) kaçtır?",
+        "es": "Se lanza una moneda justa 3 veces. Sea X el número de caras. ¿Cuál es P(X = 0)?",
+        "de": "Eine faire Münze wird 3-mal geworfen. Sei X die Anzahl der Kopf-Würfe. Was ist P(X = 0)?"
+      },
+      "answer": "0.125",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "fair",
+          "text": {
+            "en": "fair",
+            "tr": "Adil",
+            "es": "justa",
+            "de": "faire"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__discrete_random_variables__g2",
+      "concept": "uni_probability_statistics__discrete_random_variables",
+      "text": {
+        "en": "A discrete random variable X takes values 0, 1, 2 with P(X = 0) = 0.1, P(X = 1) = 0.4. What is P(X = 2)?",
+        "tr": "Kesikli bir X rastgele değişkeni 0, 1, 2 değerlerini alıyor; P(X = 0) = 0,1 ve P(X = 1) = 0,4. P(X = 2) kaçtır?",
+        "es": "Una variable aleatoria discreta X toma los valores 0, 1, 2 con P(X = 0) = 0,1 y P(X = 1) = 0,4. ¿Cuál es P(X = 2)?",
+        "de": "Eine diskrete Zufallsvariable X nimmt die Werte 0, 1, 2 an mit P(X = 0) = 0,1 und P(X = 1) = 0,4. Was ist P(X = 2)?"
+      },
+      "answer": "0.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "discrete",
+          "text": {
+            "en": "discrete",
+            "tr": "Kesikli",
+            "es": "discreta",
+            "de": "diskrete"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__discrete_random_variables__g3",
+      "concept": "uni_probability_statistics__discrete_random_variables",
+      "text": {
+        "en": "A fair coin is tossed 4 times. Let X be the number of heads. What is P(X = 0)?",
+        "de": "Eine faire Münze wird 4-mal geworfen. Sei X die Anzahl der Kopf-Ergebnisse. Was ist P(X = 0)?",
+        "tr": "Adil bir madeni para 4 kez atılıyor. X, tura sayısı olsun. P(X = 0) kaçtır?",
+        "es": "Se lanza una moneda justa 4 veces. Sea X el número de caras. ¿Cuál es P(X = 0)?"
+      },
+      "answer": "0.0625",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "fair",
+          "text": {
+            "en": "fair",
+            "de": "fair",
+            "tr": "Adil",
+            "es": "justa"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__discrete_random_variables__g4",
+      "concept": "uni_probability_statistics__discrete_random_variables",
+      "text": {
+        "en": "A bag has 4 red balls and 3 blue balls. Two balls are drawn without replacement. Let X be the number of red balls drawn. What is P(X = 2)? Give the answer as a fraction.",
+        "tr": "Bir torbada 4 kırmızı top ve 3 mavi top var. Geri koymadan iki top çekiliyor. X, çekilen kırmızı top sayısı olsun. P(X = 2) kaçtır? Cevabı kesir olarak veriniz.",
+        "es": "Una bolsa tiene 4 bolas rojas y 3 bolas azules. Se extraen dos bolas sin reemplazo. Sea X el número de bolas rojas extraídas. ¿Cuál es P(X = 2)? Dé la respuesta como fracción.",
+        "de": "In einer Tüte liegen 4 rote Kugeln und 3 blaue Kugeln. Es werden zwei Kugeln ohne Zurücklegen gezogen. Sei X die Anzahl der gezogenen roten Kugeln. Was ist P(X = 2)? Gib die Antwort als Bruch an."
+      },
+      "answer": "2/7",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "without_replacement",
+          "text": {
+            "en": "without replacement",
+            "tr": "Geri koymadan",
+            "es": "sin reemplazo",
+            "de": "ohne Zurücklegen"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__discrete_random_variables__g5",
+      "concept": "uni_probability_statistics__discrete_random_variables",
+      "text": {
+        "en": "A fair coin is tossed 2 times. Let X be the number of heads. What is P(X = 0)?",
+        "tr": "Adil bir madeni para 2 kez atılıyor. X, tura sayısı olsun. P(X = 0) kaçtır?",
+        "es": "Se lanza una moneda justa 2 veces. Sea X el número de caras. ¿Cuál es P(X = 0)?",
+        "de": "Eine faire Münze wird 2-mal geworfen. Sei X die Anzahl der Kopf-Würfe. Was ist P(X = 0)?"
+      },
+      "answer": "0.25",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "fair",
+          "text": {
+            "en": "fair",
+            "tr": "Adil",
+            "es": "justa",
+            "de": "faire"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__discrete_random_variables__g6",
+      "concept": "uni_probability_statistics__discrete_random_variables",
+      "text": {
+        "en": "A discrete random variable X takes values 0, 1, 2 with P(X = 0) = 0.3, P(X = 1) = 0.3. What is P(X = 2)?",
+        "tr": "Kesikli bir X rastgele değişkeni 0, 1, 2 değerlerini alıyor; P(X = 0) = 0,3 ve P(X = 1) = 0,3. P(X = 2) kaçtır?",
+        "es": "Una variable aleatoria discreta X toma los valores 0, 1, 2 con P(X = 0) = 0,3 y P(X = 1) = 0,3. ¿Cuál es P(X = 2)?",
+        "de": "Eine diskrete Zufallsvariable X nimmt die Werte 0, 1, 2 an mit P(X = 0) = 0,3 und P(X = 1) = 0,3. Was ist P(X = 2)?"
+      },
+      "answer": "0.4",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "discrete",
+          "text": {
+            "en": "discrete",
+            "tr": "Kesikli",
+            "es": "discreta",
+            "de": "diskrete"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_probability_statistics__discrete_random_variables__g7",
+      "concept": "uni_probability_statistics__discrete_random_variables",
+      "text": {
+        "en": "A discrete random variable X takes values 0, 1, 2 with P(X = 0) = 0.25, P(X = 1) = 0.5. What is P(X = 2)?",
+        "tr": "Kesikli bir X rastgele değişkeni 0, 1, 2 değerlerini alıyor; P(X = 0) = 0,25 ve P(X = 1) = 0,5. P(X = 2) kaçtır?",
+        "es": "Una variable aleatoria discreta X toma los valores 0, 1, 2 con P(X = 0) = 0,25 y P(X = 1) = 0,5. ¿Cuál es P(X = 2)?",
+        "de": "Eine diskrete Zufallsvariable X nimmt die Werte 0, 1, 2 an mit P(X = 0) = 0,25 und P(X = 1) = 0,5. Was ist P(X = 2)?"
+      },
+      "answer": "0.25",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "discrete",
+          "text": {
+            "en": "discrete",
+            "tr": "Kesikli",
+            "es": "discreta",
+            "de": "diskrete"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

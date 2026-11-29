@@ -1,0 +1,294 @@
+{
+  "concept": "ccss_8_ee_b_6",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_8_ee_b_6__g1",
+      "concept": "ccss_8_ee_b_6",
+      "text": {
+        "en": "A line has the equation $y = 3x + 5$. What is the value of $y$ when $x = 2$?",
+        "de": "Eine Gerade hat die Gleichung $y = 3x + 5$. Wie groß ist $y$, wenn $x = 2$ ist?",
+        "tr": "Bir doğrunun denklemi $y = 3x + 5$ şeklindedir. $x = 2$ olduğunda $y$ değeri nedir?",
+        "es": "Una recta tiene la ecuación $y = 3x + 5$. ¿Cuál es el valor de $y$ cuando $x = 2$?"
+      },
+      "answer": "11",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "equation",
+          "text": {
+            "en": "equation",
+            "de": "Gleichung",
+            "tr": "denklem",
+            "es": "ecuación"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_b_6__g2",
+      "concept": "ccss_8_ee_b_6",
+      "text": {
+        "en": "A line crosses the vertical axis at 2 and has slope 3. What is the $y$-value of the line when $x = 4$?",
+        "de": "Eine Gerade schneidet die senkrechte Achse bei 2 und hat die Steigung 3. Wie groß ist der $y$-Wert der Geraden, wenn $x = 4$ ist?",
+        "tr": "Bir doğru dikey ekseni 2 noktasında keser ve eğimi 3'tür. $x = 4$ olduğunda doğrunun $y$ değeri nedir?",
+        "es": "Una recta cruza el eje vertical en 2 y tiene pendiente 3. ¿Cuál es el valor de $y$ de la recta cuando $x = 4$?"
+      },
+      "answer": "14",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "slope",
+          "text": {
+            "en": "slope",
+            "de": "Steigung",
+            "tr": "eğim",
+            "es": "pendiente"
+          }
+        },
+        {
+          "id": "vertical",
+          "text": {
+            "en": "vertical",
+            "de": "senkrechte",
+            "tr": "dikey",
+            "es": "vertical"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_b_6__g3",
+      "concept": "ccss_8_ee_b_6",
+      "text": {
+        "en": "A line has the equation $y = 2x + 3$. What is the value of $y$ when $x = 4$?",
+        "de": "Eine Gerade hat die Gleichung $y = 2x + 3$. Wie groß ist $y$, wenn $x = 4$ ist?",
+        "tr": "Bir doğrunun denklemi $y = 2x + 3$ şeklindedir. $x = 4$ olduğunda $y$ değeri nedir?",
+        "es": "Una recta tiene la ecuación $y = 2x + 3$. ¿Cuál es el valor de $y$ cuando $x = 4$?"
+      },
+      "answer": "11",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "equation",
+          "text": {
+            "en": "equation",
+            "de": "Gleichung",
+            "tr": "denklem",
+            "es": "ecuación"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_b_6__g4",
+      "concept": "ccss_8_ee_b_6",
+      "text": {
+        "en": "A line has the equation $y = 2x$. What is the value of $y$ when $x = 7$?",
+        "de": "Eine Gerade hat die Gleichung $y = 2x$. Wie groß ist $y$, wenn $x = 7$ ist?",
+        "tr": "Bir doğrunun denklemi $y = 2x$ şeklindedir. $x = 7$ olduğunda $y$ değeri nedir?",
+        "es": "Una recta tiene la ecuación $y = 2x$. ¿Cuál es el valor de $y$ cuando $x = 7$?"
+      },
+      "answer": "14",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "equation",
+          "text": {
+            "en": "equation",
+            "de": "Gleichung",
+            "tr": "denklem",
+            "es": "ecuación"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_b_6__g5",
+      "concept": "ccss_8_ee_b_6",
+      "text": {
+        "en": "A line passes through the origin and the point (4, 10). What is the slope of the line?",
+        "de": "Eine Gerade geht durch den Ursprung und den Punkt (4, 10). Wie groß ist die Steigung der Geraden?",
+        "es": "Una recta pasa por el origen y por el punto (4, 10). ¿Cuál es la pendiente de la recta?",
+        "tr": "Bir doğru orijinden ve (4, 10) noktasından geçiyor. Doğrunun eğimi nedir?"
+      },
+      "answer": "2.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "origin",
+          "text": {
+            "en": "origin",
+            "de": "Ursprung",
+            "es": "origen",
+            "tr": "orijin"
+          }
+        },
+        {
+          "id": "slope",
+          "text": {
+            "en": "slope",
+            "de": "Steigung",
+            "es": "pendiente",
+            "tr": "eğim"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "es": "machine",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_b_6__g6",
+      "concept": "ccss_8_ee_b_6",
+      "text": {
+        "en": "A line goes through the points (1, 2) and (4, 8). What is its slope?",
+        "de": "Eine Gerade verläuft durch die Punkte (1, 2) und (4, 8). Wie groß ist ihre Steigung?",
+        "tr": "Bir doğru (1, 2) ve (4, 8) noktalarından geçiyor. Bu doğrunun eğimi nedir?",
+        "es": "Una recta pasa por los puntos (1, 2) y (4, 8). ¿Cuál es su pendiente?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "slope",
+          "text": {
+            "en": "slope",
+            "de": "Steigung",
+            "tr": "eğimi",
+            "es": "pendiente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_b_6__g7",
+      "concept": "ccss_8_ee_b_6",
+      "text": {
+        "en": "A line has the equation $y = 3x$. What is the value of $y$ when $x = 4$?",
+        "de": "Eine Gerade hat die Gleichung $y = 3x$. Wie groß ist $y$, wenn $x = 4$ ist?",
+        "tr": "Bir doğrunun denklemi $y = 3x$ şeklindedir. $x = 4$ olduğunda $y$ değeri nedir?",
+        "es": "Una recta tiene la ecuación $y = 3x$. ¿Cuál es el valor de $y$ cuando $x = 4$?"
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "equation",
+          "text": {
+            "en": "equation",
+            "de": "Gleichung",
+            "tr": "denklem",
+            "es": "ecuación"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_8_ee_b_6__g8",
+      "concept": "ccss_8_ee_b_6",
+      "text": {
+        "en": "A line passes through the origin and the point (2, 6). What is the slope of the line?",
+        "de": "Eine Gerade geht durch den Ursprung und den Punkt (2, 6). Wie groß ist die Steigung der Geraden?",
+        "es": "Una recta pasa por el origen y por el punto (2, 6). ¿Cuál es la pendiente de la recta?",
+        "tr": "Bir doğru orijinden ve (2, 6) noktasından geçiyor. Doğrunun eğimi nedir?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "origin",
+          "text": {
+            "en": "origin",
+            "de": "Ursprung",
+            "es": "origen",
+            "tr": "orijin"
+          }
+        },
+        {
+          "id": "slope",
+          "text": {
+            "en": "slope",
+            "de": "Steigung",
+            "es": "pendiente",
+            "tr": "eğim"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "es": "machine",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

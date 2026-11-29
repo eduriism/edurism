@@ -1,0 +1,6 @@
+{
+  "concept": "ccss_hss_id_b_6_b",
+  "assessable": false,
+  "reason": "Checking fit using residuals means informally judging a residual plot (whether residuals look random or show a pattern). That is an interpretation and explanation task, and it cannot be reduced to a short question with a single numeric answer. The only numeric part is computing a residual, which is a prerequisite step rather than the concept itself, so the concept is not assessable as stated.",
+  "questions": []
+}

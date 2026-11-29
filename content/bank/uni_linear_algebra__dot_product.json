@@ -1,0 +1,235 @@
+{
+  "concept": "uni_linear_algebra__dot_product",
+  "assessable": true,
+  "stats": {
+    "candidates": 21,
+    "rejected_by_code": 5,
+    "accepted_by_check": 10
+  },
+  "questions": [
+    {
+      "id": "uni_linear_algebra__dot_product__g1",
+      "concept": "uni_linear_algebra__dot_product",
+      "text": {
+        "en": "Vectors $\\vec{u} = (2, 3)$ and $\\vec{v} = (4, -1)$ are given. What is the dot product $\\vec{u} \\cdot \\vec{v}$?",
+        "de": "Die Vektoren $\\vec{u} = (2, 3)$ und $\\vec{v} = (4, -1)$ sind gegeben. Was ist das Skalarprodukt $\\vec{u} \\cdot \\vec{v}$?",
+        "tr": "$\\vec{u} = (2, 3)$ ve $\\vec{v} = (4, -1)$ vektörleri veriliyor. $\\vec{u} \\cdot \\vec{v}$ iç çarpımı kaçtır?",
+        "es": "Los vectores $\\vec{u} = (2, 3)$ y $\\vec{v} = (4, -1)$ están dados. ¿Cuál es el producto escalar $\\vec{u} \\cdot \\vec{v}$?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "dot_product",
+          "text": {
+            "en": "dot product",
+            "de": "Skalarprodukt",
+            "tr": "iç çarpımı",
+            "es": "producto escalar"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__dot_product__g3",
+      "concept": "uni_linear_algebra__dot_product",
+      "text": {
+        "en": "Vectors $\\vec{u} = (-4, 2)$ and $\\vec{v} = (1, 6)$ are given. What is the value of $\\vec{u} \\cdot \\vec{v}$?",
+        "de": "Die Vektoren $\\vec{u} = (-4, 2)$ und $\\vec{v} = (1, 6)$ sind gegeben. Was ist der Wert von $\\vec{u} \\cdot \\vec{v}$?",
+        "tr": "$\\vec{u} = (-4, 2)$ ve $\\vec{v} = (1, 6)$ vektörleri veriliyor. $\\vec{u} \\cdot \\vec{v}$ değeri kaçtır?",
+        "es": "Los vectores $\\vec{u} = (-4, 2)$ y $\\vec{v} = (1, 6)$ están dados. ¿Cuál es el valor de $\\vec{u} \\cdot \\vec{v}$?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "vector",
+          "text": {
+            "en": "Vectors",
+            "de": "Vektoren",
+            "tr": "vektörleri",
+            "es": "Los vectores"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__dot_product__g4",
+      "concept": "uni_linear_algebra__dot_product",
+      "text": {
+        "en": "Vectors $\\vec{u} = (2, 3)$ and $\\vec{v} = (6, k)$ are perpendicular. Find $k$.",
+        "de": "Die Vektoren $\\vec{u} = (2, 3)$ und $\\vec{v} = (6, k)$ sind senkrecht zueinander. Bestimme $k$.",
+        "tr": "$\\vec{u} = (2, 3)$ ve $\\vec{v} = (6, k)$ vektörleri diktir. $k$ değerini bulun.",
+        "es": "Los vectores $\\vec{u} = (2, 3)$ y $\\vec{v} = (6, k)$ son perpendiculares. Halla $k$."
+      },
+      "answer": "-4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "perpendicular",
+          "text": {
+            "en": "perpendicular",
+            "de": "senkrecht",
+            "tr": "dik",
+            "es": "perpendiculares"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__dot_product__g5",
+      "concept": "uni_linear_algebra__dot_product",
+      "text": {
+        "en": "Vectors $\\vec{u} = (5, -2)$ and $\\vec{v} = (3, 6)$ are given. What is the dot product $\\vec{u} \\cdot \\vec{v}$?",
+        "de": "Die Vektoren $\\vec{u} = (5, -2)$ und $\\vec{v} = (3, 6)$ sind gegeben. Was ist das Skalarprodukt $\\vec{u} \\cdot \\vec{v}$?",
+        "tr": "$\\vec{u} = (5, -2)$ ve $\\vec{v} = (3, 6)$ vektörleri veriliyor. $\\vec{u} \\cdot \\vec{v}$ iç çarpımı kaçtır?",
+        "es": "Los vectores $\\vec{u} = (5, -2)$ y $\\vec{v} = (3, 6)$ están dados. ¿Cuál es el producto escalar $\\vec{u} \\cdot \\vec{v}$?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "dot_product",
+          "text": {
+            "en": "dot product",
+            "de": "Skalarprodukt",
+            "tr": "iç çarpımı",
+            "es": "producto escalar"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__dot_product__g6",
+      "concept": "uni_linear_algebra__dot_product",
+      "text": {
+        "en": "Vectors $\\vec{u} = (4, -1)$ and $\\vec{v} = (1, k)$ are perpendicular. Find $k$.",
+        "de": "Die Vektoren $\\vec{u} = (4, -1)$ und $\\vec{v} = (1, k)$ sind senkrecht zueinander. Bestimme $k$.",
+        "tr": "$\\vec{u} = (4, -1)$ ve $\\vec{v} = (1, k)$ vektörleri diktir. $k$ değerini bulun.",
+        "es": "Los vectores $\\vec{u} = (4, -1)$ y $\\vec{v} = (1, k)$ son perpendiculares. Halla $k$."
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "perpendicular",
+          "text": {
+            "en": "perpendicular",
+            "de": "senkrecht",
+            "tr": "dik",
+            "es": "perpendiculares"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__dot_product__g7",
+      "concept": "uni_linear_algebra__dot_product",
+      "text": {
+        "en": "Vectors $\\vec{u} = (5, -1)$ and $\\vec{v} = (3, 7)$ are given. What is the value of $\\vec{u} \\cdot \\vec{v}$?",
+        "de": "Die Vektoren $\\vec{u} = (5, -1)$ und $\\vec{v} = (3, 7)$ sind gegeben. Was ist der Wert von $\\vec{u} \\cdot \\vec{v}$?",
+        "tr": "$\\vec{u} = (5, -1)$ ve $\\vec{v} = (3, 7)$ vektörleri veriliyor. $\\vec{u} \\cdot \\vec{v}$ değeri kaçtır?",
+        "es": "Los vectores $\\vec{u} = (5, -1)$ y $\\vec{v} = (3, 7)$ están dados. ¿Cuál es el valor de $\\vec{u} \\cdot \\vec{v}$?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "vector",
+          "text": {
+            "en": "Vectors",
+            "de": "Vektoren",
+            "tr": "vektörleri",
+            "es": "Los vectores"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__dot_product__g8",
+      "concept": "uni_linear_algebra__dot_product",
+      "text": {
+        "en": "A force vector is $\\vec{u} = (-2, 6)$ and a displacement vector is $\\vec{v} = (5, 1)$. What is the work $\\vec{u} \\cdot \\vec{v}$ done?",
+        "de": "Ein Kraftvektor ist $\\vec{u} = (-2, 6)$ und ein Verschiebungsvektor ist $\\vec{v} = (5, 1)$. Welche Arbeit $\\vec{u} \\cdot \\vec{v}$ wird verrichtet?",
+        "tr": "Bir kuvvet vektörü $\\vec{u} = (-2, 6)$ ve bir yer değiştirme vektörü $\\vec{v} = (5, 1)$ veriliyor. $\\vec{u} \\cdot \\vec{v}$ ile yapılan iş kaçtır?",
+        "es": "Un vector fuerza es $\\vec{u} = (-2, 6)$ y un vector desplazamiento es $\\vec{v} = (5, 1)$. ¿Cuál es el trabajo $\\vec{u} \\cdot \\vec{v}$ realizado?"
+      },
+      "answer": "-4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "displacement",
+          "text": {
+            "en": "displacement",
+            "de": "Verschiebungsvektor",
+            "tr": "yer değiştirme",
+            "es": "desplazamiento"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

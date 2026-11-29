@@ -1,0 +1,173 @@
+{
+  "concept": "ccss_hsa_ced_a_2",
+  "assessable": true,
+  "stats": {
+    "candidates": 23,
+    "rejected_by_code": 6,
+    "accepted_by_check": 6
+  },
+  "questions": [
+    {
+      "id": "ccss_hsa_ced_a_2__g1",
+      "concept": "ccss_hsa_ced_a_2",
+      "text": {
+        "en": "Two numbers $x$ and $y$ satisfy $x + y = 9$ and $x - y = 1$. Find the value of $x$.",
+        "de": "Zwei Zahlen $x$ und $y$ erfüllen $x + y = 9$ und $x - y = 1$. Berechne den Wert von $x$.",
+        "tr": "İki sayı $x$ ve $y$ şu koşulları sağlar: $x + y = 9$ ve $x - y = 1$. $x$ değerini bulun.",
+        "es": "Dos números $x$ e $y$ cumplen $x + y = 9$ y $x - y = 1$. Calcula el valor de $x$."
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_ced_a_2__g2",
+      "concept": "ccss_hsa_ced_a_2",
+      "text": {
+        "en": "A phone plan costs 20 euros per month plus 1.5 euros for each gigabyte used. Let $m$ be the monthly cost and $g$ the gigabytes used. What is $m$ when $g = 6$?",
+        "de": "Ein Handytarif kostet 20 Euro pro Monat plus 1,5 Euro für jedes verbrauchte Gigabyte. Sei $m$ die monatlichen Kosten und $g$ die verbrauchten Gigabytes. Wie groß ist $m$, wenn $g = 6$ ist?",
+        "tr": "Bir telefon paketinin fiyatı ayda 20 avro artı kullanılan her gigabayt için 1,5 avrodur. $m$ aylık ücreti, $g$ ise kullanılan gigabayt sayısını göstersin. $g = 6$ olduğunda $m$ kaçtır?",
+        "es": "Un plan de teléfono cuesta 20 euros al mes más 1,5 euros por cada gigabyte usado. Sea $m$ el coste mensual y $g$ los gigabytes usados. ¿Cuánto vale $m$ cuando $g = 6$?"
+      },
+      "answer": "29",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "gigabyte",
+          "text": {
+            "en": "gigabytes",
+            "de": "Gigabytes",
+            "tr": "gigabayt",
+            "es": "gigabyte"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_ced_a_2__g3",
+      "concept": "ccss_hsa_ced_a_2",
+      "text": {
+        "en": "A phone plan costs 15 euros per month plus 3 euros for each gigabyte used. Let $m$ be the monthly cost and $g$ the gigabytes used. What is $m$ when $g = 6$?",
+        "de": "Ein Handytarif kostet 15 Euro pro Monat plus 3 Euro für jedes verbrauchte Gigabyte. Sei $m$ die monatlichen Kosten und $g$ die verbrauchten Gigabytes. Wie groß ist $m$, wenn $g = 6$ ist?",
+        "tr": "Bir telefon paketinin fiyatı ayda 15 avro artı kullanılan her gigabayt için 3 avrodur. $m$ aylık ücreti, $g$ ise kullanılan gigabayt sayısını göstersin. $g = 6$ olduğunda $m$ kaçtır?",
+        "es": "Un plan de teléfono cuesta 15 euros al mes más 3 euros por cada gigabyte usado. Sea $m$ el coste mensual y $g$ los gigabytes usados. ¿Cuánto vale $m$ cuando $g = 6$?"
+      },
+      "answer": "33",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "gigabyte",
+          "text": {
+            "en": "gigabytes",
+            "de": "Gigabytes",
+            "tr": "gigabayt",
+            "es": "gigabyte"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_ced_a_2__g4",
+      "concept": "ccss_hsa_ced_a_2",
+      "text": {
+        "en": "Two numbers $x$ and $y$ satisfy $x + y = 12$ and $x - y = 6$. Find the value of $x$.",
+        "de": "Zwei Zahlen $x$ und $y$ erfüllen $x + y = 12$ und $x - y = 6$. Berechne den Wert von $x$.",
+        "tr": "İki sayı $x$ ve $y$ şu koşulları sağlar: $x + y = 12$ ve $x - y = 6$. $x$ değerini bulun.",
+        "es": "Dos números $x$ e $y$ cumplen $x + y = 12$ y $x - y = 6$. Calcula el valor de $x$."
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_ced_a_2__g5",
+      "concept": "ccss_hsa_ced_a_2",
+      "text": {
+        "en": "Two numbers $x$ and $y$ satisfy $x + y = 10$ and $x - y = 4$. Find the value of $x$.",
+        "de": "Zwei Zahlen $x$ und $y$ erfüllen $x + y = 10$ und $x - y = 4$. Berechne den Wert von $x$.",
+        "tr": "İki sayı $x$ ve $y$ şu koşulları sağlar: $x + y = 10$ ve $x - y = 4$. $x$ değerini bulun.",
+        "es": "Dos números $x$ e $y$ cumplen $x + y = 10$ y $x - y = 4$. Calcula el valor de $x$."
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_ced_a_2__g6",
+      "concept": "ccss_hsa_ced_a_2",
+      "text": {
+        "en": "A phone plan costs 10 euros per month plus 2 euros for each gigabyte used. Let $m$ be the monthly cost and $g$ the gigabytes used. What is $m$ when $g = 6$?",
+        "de": "Ein Handytarif kostet 10 Euro pro Monat plus 2 Euro für jedes verbrauchte Gigabyte. Sei $m$ die monatlichen Kosten und $g$ die verbrauchten Gigabytes. Wie groß ist $m$, wenn $g = 6$ ist?",
+        "tr": "Bir telefon paketinin fiyatı ayda 10 avro artı kullanılan her gigabayt için 2 avrodur. $m$ aylık ücreti, $g$ ise kullanılan gigabayt sayısını göstersin. $g = 6$ olduğunda $m$ kaçtır?",
+        "es": "Un plan de teléfono cuesta 10 euros al mes más 2 euros por cada gigabyte usado. Sea $m$ el coste mensual y $g$ los gigabytes usados. ¿Cuánto vale $m$ cuando $g = 6$?"
+      },
+      "answer": "22",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "gigabyte",
+          "text": {
+            "en": "gigabytes",
+            "de": "Gigabytes",
+            "tr": "gigabayt",
+            "es": "gigabyte"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

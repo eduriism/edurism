@@ -1,0 +1,247 @@
+{
+  "concept": "ccss_3_oa_b_6",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_3_oa_b_6__g1",
+      "concept": "ccss_3_oa_b_6",
+      "text": {
+        "en": "What number times 8 equals 32?",
+        "de": "Welche Zahl mal 8 ergibt 32?",
+        "tr": "8 ile çarpıldığında 32 eden sayı kaçtır?",
+        "es": "¿Qué número por 8 es igual a 32?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "times",
+          "text": {
+            "en": "times",
+            "de": "mal",
+            "tr": "çarpıldığında",
+            "es": "por"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_b_6__g2",
+      "concept": "ccss_3_oa_b_6",
+      "text": {
+        "en": "Find the missing number: $\\square \\times 4 = 36$.",
+        "de": "Finde die fehlende Zahl: $\\square \\times 4 = 36$.",
+        "tr": "Eksik sayıyı bul: $\\square \\times 4 = 36$.",
+        "es": "Encuentra el número que falta: $\\square \\times 4 = 36$."
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "missing_number",
+          "text": {
+            "en": "missing number",
+            "de": "fehlende Zahl",
+            "tr": "eksik sayı",
+            "es": "número que falta"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_b_6__g3",
+      "concept": "ccss_3_oa_b_6",
+      "text": {
+        "en": "A box holds 5 pencils. There are 45 pencils in total in some full boxes. How many boxes are there?",
+        "de": "Eine Schachtel enthält 5 Stifte. Insgesamt gibt es 45 Stifte in einigen vollen Schachteln. Wie viele Schachteln gibt es?",
+        "tr": "Bir kutuda 5 kalem vardır. Bazı dolu kutularda toplam 45 kalem vardır. Kaç kutu vardır?",
+        "es": "Una caja tiene 5 lápices. Hay 45 lápices en total en algunas cajas llenas. ¿Cuántas cajas hay?"
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "total",
+          "text": {
+            "en": "total",
+            "de": "Insgesamt",
+            "tr": "toplam",
+            "es": "en total"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_b_6__g4",
+      "concept": "ccss_3_oa_b_6",
+      "text": {
+        "en": "Find the number that makes this true: $11 \\times \\square = 77$.",
+        "de": "Finde die Zahl, die dafür sorgt, dass dies stimmt: $11 \\times \\square = 77$.",
+        "tr": "Bunu doğru yapan sayıyı bul: $11 \\times \\square = 77$.",
+        "es": "Encuentra el número que hace que esto sea verdad: $11 \\times \\square = 77$."
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_b_6__g5",
+      "concept": "ccss_3_oa_b_6",
+      "text": {
+        "en": "A box holds 6 pencils. There are 54 pencils in total in some full boxes. How many boxes are there?",
+        "de": "Eine Schachtel enthält 6 Stifte. Insgesamt gibt es 54 Stifte in einigen vollen Schachteln. Wie viele Schachteln gibt es?",
+        "tr": "Bir kutuda 6 kalem vardır. Bazı dolu kutularda toplam 54 kalem vardır. Kaç kutu vardır?",
+        "es": "Una caja tiene 6 lápices. Hay 54 lápices en total en algunas cajas llenas. ¿Cuántas cajas hay?"
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "total",
+          "text": {
+            "en": "total",
+            "de": "Insgesamt",
+            "tr": "toplam",
+            "es": "en total"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_b_6__g6",
+      "concept": "ccss_3_oa_b_6",
+      "text": {
+        "en": "Find the number that makes this true: $5 \\times \\square = 30$.",
+        "de": "Finde die Zahl, die dafür sorgt, dass dies stimmt: $5 \\times \\square = 30$.",
+        "tr": "Bunu doğru yapan sayıyı bul: $5 \\times \\square = 30$.",
+        "es": "Encuentra el número que hace que esto sea verdad: $5 \\times \\square = 30$."
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_b_6__g7",
+      "concept": "ccss_3_oa_b_6",
+      "text": {
+        "en": "Find the missing number: $\\square \\times 9 = 63$.",
+        "de": "Finde die fehlende Zahl: $\\square \\times 9 = 63$.",
+        "tr": "Eksik sayıyı bul: $\\square \\times 9 = 63$.",
+        "es": "Encuentra el número que falta: $\\square \\times 9 = 63$."
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "missing_number",
+          "text": {
+            "en": "missing number",
+            "de": "fehlende Zahl",
+            "tr": "eksik sayı",
+            "es": "número que falta"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_oa_b_6__g8",
+      "concept": "ccss_3_oa_b_6",
+      "text": {
+        "en": "What number times 7 equals 56?",
+        "de": "Welche Zahl mal 7 ergibt 56?",
+        "tr": "7 ile çarpıldığında 56 eden sayı kaçtır?",
+        "es": "¿Qué número por 7 es igual a 56?"
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "times",
+          "text": {
+            "en": "times",
+            "de": "mal",
+            "tr": "çarpıldığında",
+            "es": "por"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

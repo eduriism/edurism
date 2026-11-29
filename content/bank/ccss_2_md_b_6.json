@@ -1,0 +1,6 @@
+{
+  "concept": "ccss_2_md_b_6",
+  "assessable": false,
+  "reason": "This concept is about representing numbers and sums/differences on a number line diagram (showing jumps and positions visually). The question must be answerable with a single numeric answer in text only, and the required skill is drawing or reading a diagram, which the rules forbid referring to. A text-only version can only ask for the sum or difference itself, which tests arithmetic rather than the number-line representation, so the concept cannot be checked faithfully with a short single-number question.",
+  "questions": []
+}

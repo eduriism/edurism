@@ -1,0 +1,6 @@
+{
+  "concept": "ccss_5_g_b_4",
+  "assessable": false,
+  "reason": "Classifying 2D shapes in a hierarchy is about recognising and explaining which categories a shape belongs to (for example, every square is a rectangle). Its answer is a category name, not a single number, so it cannot be checked with a short question that has one numeric answer. Any number-based question would test a different concept, such as counting sides or angles, so no templates are given.",
+  "questions": []
+}

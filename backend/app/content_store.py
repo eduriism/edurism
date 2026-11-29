@@ -10,8 +10,8 @@ committed or packaged. It never imports the pipeline (jsonschema/sympy are not i
 from __future__ import annotations
 
 import json
-from collections.abc import Mapping
-from dataclasses import dataclass
+from collections.abc import Iterable, Mapping
+from dataclasses import dataclass, replace
 from functools import lru_cache
 from pathlib import Path
 from typing import Annotated, Any, Literal
@@ -48,8 +48,13 @@ class TextItem:
     answer: str | None = None
 
 
+#: v3: an entry exercise is a bank question shown as the starting exercise; its id is this
+#: prefix + the question id (frontend/src/content/session.ts, `entryIdFor`).
+ENTRY_PREFIX = "entry__"
+
+
 class ContentStore:
-    def __init__(self, content: Mapping[str, Any]) -> None:
+    def __init__(self, content: Mapping[str, Any], bank: Iterable[Mapping[str, Any]] = ()) -> None:
         self.version: str = content["version"]
         self.concepts: dict[str, dict[str, Any]] = {c["id"]: c for c in content["concepts"]}
         self.questions: dict[str, dict[str, Any]] = {q["id"]: q for q in content["questions"]}
@@ -58,6 +63,9 @@ class ContentStore:
         for kind, by_id in [("question", self.questions), ("entry", self.entries)]:
             for item_id, item in by_id.items():
                 self._items[item_id] = _text_item(kind, item)
+        # v3 question bank (content/bank/*.json): questions by id; v2 ids win on a clash.
+        for q in bank:
+            self._items.setdefault(q["id"], _text_item("question", q))
 
     @classmethod
     def from_path(cls, path: Path) -> ContentStore:
@@ -69,13 +77,31 @@ class ContentStore:
                 "checkout that has content/content.json."
             ) from exc
         try:
-            return cls(json.loads(raw))
+            return cls(json.loads(raw), load_bank(path.parent / "bank"))
         except (json.JSONDecodeError, KeyError, TypeError) as exc:
             raise ContentNotFoundError(f"Content file is not valid content JSON: {path}") from exc
 
     def text_item(self, item_id: str) -> TextItem | None:
-        """A question or an entry by id (ids are unique across both), or None."""
-        return self._items.get(item_id)
+        """A question or an entry by id (ids are unique across both), or None.
+
+        `entry__<question id>` is a v3 starting exercise: the bank question, as an entry.
+        """
+        item = self._items.get(item_id)
+        if item is None and item_id.startswith(ENTRY_PREFIX):
+            q = self._items.get(item_id[len(ENTRY_PREFIX) :])
+            if q is not None and q.kind == "question":
+                return replace(q, id=item_id, kind="entry")
+        return item
+
+
+def load_bank(bank_dir: Path) -> list[dict[str, Any]]:
+    """Every question of content/bank/*.json (empty when there is no bank)."""
+    if not bank_dir.is_dir():
+        return []
+    out: list[dict[str, Any]] = []
+    for path in sorted(bank_dir.glob("*.json")):
+        out.extend(json.loads(path.read_text(encoding="utf-8")).get("questions", []))
+    return out
 
 
 def _text_item(kind: Literal["question", "entry"], item: Mapping[str, Any]) -> TextItem:

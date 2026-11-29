@@ -1,0 +1,327 @@
+{
+  "concept": "ccss_6_g_a_2",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 3,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_6_g_a_2__g1",
+      "concept": "ccss_6_g_a_2",
+      "text": {
+        "en": "A box is 5/2 cm long, 1/3 cm wide and 3 cm high. What is its volume in cubic centimetres?",
+        "es": "Una caja mide 5/2 cm de largo, 1/3 cm de ancho y 3 cm de alto. ¿Cuál es su volumen en centímetros cúbicos?",
+        "de": "Eine Kiste ist 5/2 cm lang, 1/3 cm breit und 3 cm hoch. Wie groß ist ihr Volumen in Kubikzentimetern?"
+      },
+      "answer": "2.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "volume",
+          "text": {
+            "en": "volume",
+            "es": "volumen",
+            "de": "Volumen"
+          }
+        },
+        {
+          "id": "cubic_centimetres",
+          "text": {
+            "en": "cubic centimetres",
+            "es": "centímetros cúbicos",
+            "de": "Kubikzentimetern"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "es": "machine",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_g_a_2__g2",
+      "concept": "ccss_6_g_a_2",
+      "text": {
+        "en": "A prism has a rectangular base of area 3/4 square units and height 2 units. What is its volume in cubic units?",
+        "es": "Un prisma tiene una base rectangular de área 3/4 unidades cuadradas y altura 2 unidades. ¿Cuál es su volumen en unidades cúbicas?",
+        "de": "Ein Prisma hat eine rechteckige Grundfläche mit dem Flächeninhalt 3/4 Quadrateinheiten und eine Höhe von 2 Einheiten. Wie groß ist sein Volumen in Kubikeinheiten?"
+      },
+      "answer": "1.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "prism",
+          "text": {
+            "en": "prism",
+            "es": "prisma",
+            "de": "Prisma"
+          }
+        },
+        {
+          "id": "base_area",
+          "text": {
+            "en": "base",
+            "es": "base",
+            "de": "Grundfläche"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "es": "machine",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_g_a_2__g3",
+      "concept": "ccss_6_g_a_2",
+      "text": {
+        "en": "A water tank is 3/5 m long, 5/2 m wide and 4/3 m deep. How many cubic metres of water does it hold when full?",
+        "es": "Un depósito de agua mide 3/5 m de largo, 5/2 m de ancho y 4/3 m de profundidad. ¿Cuántos metros cúbicos de agua contiene cuando está lleno?",
+        "de": "Ein Wassertank ist 3/5 m lang, 5/2 m breit und 4/3 m tief. Wie viele Kubikmeter Wasser fasst er, wenn er voll ist?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "tank",
+          "text": {
+            "en": "tank",
+            "es": "depósito",
+            "de": "Wassertank"
+          }
+        },
+        {
+          "id": "deep",
+          "text": {
+            "en": "deep",
+            "es": "profundidad",
+            "de": "tief"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "es": "machine",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_g_a_2__g4",
+      "concept": "ccss_6_g_a_2",
+      "text": {
+        "en": "A prism has a rectangular base of area 5/6 square units and height 3/5 units. What is its volume in cubic units?",
+        "tr": "Bir prizmanın alanı 5/6 birim kare olan dikdörtgen bir tabanı ve 3/5 birim yüksekliği vardır. Hacmi kaç birküptür?",
+        "es": "Un prisma tiene una base rectangular de área 5/6 unidades cuadradas y altura 3/5 unidades. ¿Cuál es su volumen en unidades cúbicas?",
+        "de": "Ein Prisma hat eine rechteckige Grundfläche mit dem Flächeninhalt 5/6 Quadrateinheiten und eine Höhe von 3/5 Einheiten. Wie groß ist sein Volumen in Kubikeinheiten?"
+      },
+      "answer": "0.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "prism",
+          "text": {
+            "en": "prism",
+            "tr": "prizma",
+            "es": "prisma",
+            "de": "Prisma"
+          }
+        },
+        {
+          "id": "base_area",
+          "text": {
+            "en": "base",
+            "tr": "taban",
+            "es": "base",
+            "de": "Grundfläche"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_g_a_2__g5",
+      "concept": "ccss_6_g_a_2",
+      "text": {
+        "en": "A water tank is 5/4 m long, 2/3 m wide and 3/2 m deep. How many cubic metres of water does it hold when full?",
+        "es": "Un depósito de agua mide 5/4 m de largo, 2/3 m de ancho y 3/2 m de profundidad. ¿Cuántos metros cúbicos de agua contiene cuando está lleno?",
+        "de": "Ein Wassertank ist 5/4 m lang, 2/3 m breit und 3/2 m tief. Wie viele Kubikmeter Wasser fasst er, wenn er voll ist?"
+      },
+      "answer": "1.25",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "tank",
+          "text": {
+            "en": "tank",
+            "es": "depósito",
+            "de": "Wassertank"
+          }
+        },
+        {
+          "id": "deep",
+          "text": {
+            "en": "deep",
+            "es": "profundidad",
+            "de": "tief"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "es": "machine",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_g_a_2__g6",
+      "concept": "ccss_6_g_a_2",
+      "text": {
+        "en": "A rectangular tank has a base of 2/3 m by 3/4 m and a height of 5/2 m. Find its volume in cubic metres.",
+        "es": "Un depósito rectangular tiene una base de 2/3 m por 3/4 m y una altura de 5/2 m. Calcula su volumen en metros cúbicos.",
+        "de": "Ein rechteckiger Tank hat eine Grundfläche von 2/3 m mal 3/4 m und eine Höhe von 5/2 m. Berechne sein Volumen in Kubikmetern."
+      },
+      "answer": "1.25",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "base",
+          "text": {
+            "en": "base",
+            "es": "base",
+            "de": "Grundfläche"
+          }
+        },
+        {
+          "id": "height",
+          "text": {
+            "en": "height",
+            "es": "altura",
+            "de": "Höhe"
+          }
+        },
+        {
+          "id": "cubic_metres",
+          "text": {
+            "en": "cubic metres",
+            "es": "metros cúbicos",
+            "de": "Kubikmetern"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "es": "machine",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_g_a_2__g7",
+      "concept": "ccss_6_g_a_2",
+      "text": {
+        "en": "A rectangular tank has a base of 3/2 m by 5/6 m and a height of 4/5 m. Find its volume in cubic metres.",
+        "es": "Un depósito rectangular tiene una base de 3/2 m por 5/6 m y una altura de 4/5 m. Calcula su volumen en metros cúbicos.",
+        "de": "Ein rechteckiger Tank hat eine Grundfläche von 3/2 m mal 5/6 m und eine Höhe von 4/5 m. Berechne sein Volumen in Kubikmetern."
+      },
+      "answer": "1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "base",
+          "text": {
+            "en": "base",
+            "es": "base",
+            "de": "Grundfläche"
+          }
+        },
+        {
+          "id": "height",
+          "text": {
+            "en": "height",
+            "es": "altura",
+            "de": "Höhe"
+          }
+        },
+        {
+          "id": "cubic_metres",
+          "text": {
+            "en": "cubic metres",
+            "es": "metros cúbicos",
+            "de": "Kubikmetern"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "es": "machine",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_g_a_2__g8",
+      "concept": "ccss_6_g_a_2",
+      "text": {
+        "en": "A box is 1/2 cm long, 3/4 cm wide and 2 cm high. What is its volume in cubic centimetres?",
+        "es": "Una caja mide 1/2 cm de largo, 3/4 cm de ancho y 2 cm de alto. ¿Cuál es su volumen en centímetros cúbicos?",
+        "de": "Eine Kiste ist 1/2 cm lang, 3/4 cm breit und 2 cm hoch. Wie groß ist ihr Volumen in Kubikzentimetern?"
+      },
+      "answer": "0.75",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "volume",
+          "text": {
+            "en": "volume",
+            "es": "volumen",
+            "de": "Volumen"
+          }
+        },
+        {
+          "id": "cubic_centimetres",
+          "text": {
+            "en": "cubic centimetres",
+            "es": "centímetros cúbicos",
+            "de": "Kubikzentimetern"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "es": "machine",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

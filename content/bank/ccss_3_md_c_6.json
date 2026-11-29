@@ -1,0 +1,298 @@
+{
+  "concept": "ccss_3_md_c_6",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_3_md_c_6__g2",
+      "concept": "ccss_3_md_c_6",
+      "text": {
+        "en": "A rectangle is covered by rows of unit squares. There are 4 rows with 6 squares in each row. How many square centimetres is the area?",
+        "de": "Ein Rechteck ist mit Reihen von Einheitsquadraten bedeckt. Es gibt 4 Reihen mit je 6 Quadraten in jeder Reihe. Wie viele Quadratzentimeter beträgt der Flächeninhalt?",
+        "tr": "Bir dikdörtgen birim karelerin sıralarıyla kaplanmıştır. 4 sıra vardır ve her sırada 6 kare bulunur. Alanı kaç santimetrekaredir?",
+        "es": "Un rectángulo está cubierto por filas de cuadrados unitarios. Hay 4 filas con 6 cuadrados en cada fila. ¿Cuál es el área en centímetros cuadrados?"
+      },
+      "answer": "24",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "row",
+          "text": {
+            "en": "rows",
+            "de": "Reihen",
+            "tr": "sıra",
+            "es": "filas"
+          }
+        },
+        {
+          "id": "unit_square",
+          "text": {
+            "en": "square centimetres",
+            "de": "Quadratzentimeter",
+            "tr": "santimetrekaredir",
+            "es": "centímetros cuadrados"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_md_c_6__g3",
+      "concept": "ccss_3_md_c_6",
+      "text": {
+        "en": "A sheet of paper is covered by 9 rows of stickers, with 4 stickers in each row. Each sticker is one square inch. How many square inches is the sheet covered by?",
+        "de": "Ein Blatt Papier ist mit 9 Reihen von Aufklebern bedeckt, mit je 4 Aufklebern in jeder Reihe. Jeder Aufkleber ist ein Quadratzoll. Wie viele Quadratzoll bedeckt das Blatt?",
+        "tr": "Bir kâğıt parçası 9 sıra çıkartmayla kaplanmıştır ve her sırada 4 çıkartma vardır. Her çıkartma bir square inch büyüklüğündedir. Kâğıt kaç square inch ile kaplıdır?",
+        "es": "Una hoja de papel está cubierta por 9 filas de pegatinas, con 4 pegatinas en cada fila. Cada pegatina es un pulgada cuadrada. ¿Cuántas pulgadas cuadradas cubren la hoja?"
+      },
+      "answer": "36",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sticker",
+          "text": {
+            "en": "stickers",
+            "de": "Aufklebern",
+            "tr": "çıkartma",
+            "es": "pegatinas"
+          }
+        },
+        {
+          "id": "row",
+          "text": {
+            "en": "rows",
+            "de": "Reihen",
+            "tr": "sıra",
+            "es": "filas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_md_c_6__g4",
+      "concept": "ccss_3_md_c_6",
+      "text": {
+        "en": "A tile floor is 8 tiles long and 3 tiles wide, and each tile is one square metre. What is the area of the floor in square metres?",
+        "de": "Ein Fliesenboden ist 8 Fliesen lang und 3 Fliesen breit, und jede Fliese ist ein Quadratmeter. Wie groß ist die Fläche des Bodens in Quadratmetern?",
+        "tr": "Bir karo zemin 8 karo uzunluğunda ve 3 karo genişliğindedir. Her karo bir metrekaredir. Zeminin alanı kaç metrekaredir?",
+        "es": "Un suelo de baldosas tiene 8 baldosas de largo y 3 baldosas de ancho, y cada baldosa es un metro cuadrado. ¿Cuál es el área del suelo en metros cuadrados?"
+      },
+      "answer": "24",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "tile",
+          "text": {
+            "en": "tiles",
+            "de": "Fliesen",
+            "tr": "karo",
+            "es": "baldosas"
+          }
+        },
+        {
+          "id": "area",
+          "text": {
+            "en": "area",
+            "de": "Fläche",
+            "tr": "alanı",
+            "es": "área"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_md_c_6__g5",
+      "concept": "ccss_3_md_c_6",
+      "text": {
+        "en": "A rectangle is covered by rows of unit squares. There are 3 rows with 5 squares in each row. How many square centimetres is the area?",
+        "de": "Ein Rechteck ist mit Reihen von Einheitsquadraten bedeckt. Es gibt 3 Reihen mit je 5 Quadraten in jeder Reihe. Wie viele Quadratzentimeter beträgt der Flächeninhalt?",
+        "tr": "Bir dikdörtgen birim karelerin sıralarıyla kaplanmıştır. 3 sıra vardır ve her sırada 5 kare bulunur. Alanı kaç santimetrekaredir?",
+        "es": "Un rectángulo está cubierto por filas de cuadrados unitarios. Hay 3 filas con 5 cuadrados en cada fila. ¿Cuál es el área en centímetros cuadrados?"
+      },
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "row",
+          "text": {
+            "en": "rows",
+            "de": "Reihen",
+            "tr": "sıra",
+            "es": "filas"
+          }
+        },
+        {
+          "id": "unit_square",
+          "text": {
+            "en": "square centimetres",
+            "de": "Quadratzentimeter",
+            "tr": "santimetrekaredir",
+            "es": "centímetros cuadrados"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_md_c_6__g6",
+      "concept": "ccss_3_md_c_6",
+      "text": {
+        "en": "A garden bed is marked out with squares of side one foot. It has 4 columns of squares with 8 squares in each column. What is its area in square feet?",
+        "de": "Ein Gartenbeet ist mit Quadraten mit einer Seitenlänge von einem Fuß abgesteckt. Es hat 4 Spalten mit Quadraten, mit je 8 Quadraten in jeder Spalte. Wie groß ist seine Fläche in Quadratfuß?",
+        "tr": "Bir bahçe yatağı, her kenarı bir fit olan karelerle işaretlenmiştir. Bu yatakta 4 sütun kare vardır ve her sütunda 8 kare bulunur. Alanı kaç kare fittir?",
+        "es": "Un parterre de jardín está marcado con cuadrados de un pie de lado. Tiene 4 columnas de cuadrados con 8 cuadrados en cada columna. ¿Cuál es su área en pies cuadrados?"
+      },
+      "answer": "32",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "column",
+          "text": {
+            "en": "columns",
+            "de": "Spalten",
+            "tr": "sütun",
+            "es": "columnas"
+          }
+        },
+        {
+          "id": "garden_bed",
+          "text": {
+            "en": "garden bed",
+            "de": "Gartenbeet",
+            "tr": "bahçe yatağı",
+            "es": "parterre de jardín"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_md_c_6__g7",
+      "concept": "ccss_3_md_c_6",
+      "text": {
+        "en": "A tile floor is 5 tiles long and 4 tiles wide, and each tile is one square metre. What is the area of the floor in square metres?",
+        "de": "Ein Fliesenboden ist 5 Fliesen lang und 4 Fliesen breit, und jede Fliese ist ein Quadratmeter. Wie groß ist die Fläche des Bodens in Quadratmetern?",
+        "tr": "Bir karo zemin 5 karo uzunluğunda ve 4 karo genişliğindedir. Her karo bir metrekaredir. Zeminin alanı kaç metrekaredir?",
+        "es": "Un suelo de baldosas tiene 5 baldosas de largo y 4 baldosas de ancho, y cada baldosa es un metro cuadrado. ¿Cuál es el área del suelo en metros cuadrados?"
+      },
+      "answer": "20",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "tile",
+          "text": {
+            "en": "tiles",
+            "de": "Fliesen",
+            "tr": "karo",
+            "es": "baldosas"
+          }
+        },
+        {
+          "id": "area",
+          "text": {
+            "en": "area",
+            "de": "Fläche",
+            "tr": "alanı",
+            "es": "área"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_md_c_6__g8",
+      "concept": "ccss_3_md_c_6",
+      "text": {
+        "en": "A sheet of paper is covered by 5 rows of stickers, with 7 stickers in each row. Each sticker is one square inch. How many square inches is the sheet covered by?",
+        "de": "Ein Blatt Papier ist mit 5 Reihen von Aufklebern bedeckt, mit je 7 Aufklebern in jeder Reihe. Jeder Aufkleber ist ein Quadratzoll. Wie viele Quadratzoll bedeckt das Blatt?",
+        "tr": "Bir kâğıt parçası 5 sıra çıkartmayla kaplanmıştır ve her sırada 7 çıkartma vardır. Her çıkartma bir square inch büyüklüğündedir. Kâğıt kaç square inch ile kaplıdır?",
+        "es": "Una hoja de papel está cubierta por 5 filas de pegatinas, con 7 pegatinas en cada fila. Cada pegatina es un pulgada cuadrada. ¿Cuántas pulgadas cuadradas cubren la hoja?"
+      },
+      "answer": "35",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sticker",
+          "text": {
+            "en": "stickers",
+            "de": "Aufklebern",
+            "tr": "çıkartma",
+            "es": "pegatinas"
+          }
+        },
+        {
+          "id": "row",
+          "text": {
+            "en": "rows",
+            "de": "Reihen",
+            "tr": "sıra",
+            "es": "filas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

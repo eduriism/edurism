@@ -1,0 +1,267 @@
+{
+  "concept": "ccss_6_ns_b_2",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 1,
+    "accepted_by_check": 8
+  },
+  "questions": [
+    {
+      "id": "ccss_6_ns_b_2__g1",
+      "concept": "ccss_6_ns_b_2",
+      "text": {
+        "en": "A school buys 2736 pencils and packs them into boxes of 36. How many full boxes can it make?",
+        "de": "Eine Schule kauft 2736 Bleistifte und packt sie in Schachteln zu je 36. Wie viele volle Schachteln kann sie machen?",
+        "tr": "Bir okul 2736 kalem satın alıyor ve bunları 36'lık kutulara koyuyor. Kaç tane tam dolu kutu yapabilir?",
+        "es": "Una escuela compra 2736 lápices y los empaqueta en cajas de 36. ¿Cuántas cajas completas puede hacer?"
+      },
+      "answer": "76",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "box",
+          "text": {
+            "en": "boxes",
+            "de": "Schachteln",
+            "tr": "kutu",
+            "es": "cajas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_b_2__g2",
+      "concept": "ccss_6_ns_b_2",
+      "text": {
+        "en": "A bus trip covers 4368 kilometres in 56 equal parts. How many kilometres is each part?",
+        "de": "Eine Busfahrt legt 4368 Kilometer in 56 gleich großen Teilen zurück. Wie viele Kilometer ist jeder Teil lang?",
+        "tr": "Bir otobüs yolculuğu 4368 kilometre yolu 56 eşit parçaya bölüyor. Her parça kaç kilometre?",
+        "es": "Un viaje en autobús recorre 4368 kilómetros en 56 partes iguales. ¿Cuántos kilómetros tiene cada parte?"
+      },
+      "answer": "78",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "part",
+          "text": {
+            "en": "parts",
+            "de": "Teilen",
+            "tr": "parça",
+            "es": "partes"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_b_2__g3",
+      "concept": "ccss_6_ns_b_2",
+      "text": {
+        "en": "A school buys 1248 pencils and packs them into boxes of 24. How many full boxes can it make?",
+        "de": "Eine Schule kauft 1248 Bleistifte und packt sie in Schachteln zu je 24. Wie viele volle Schachteln kann sie machen?",
+        "tr": "Bir okul 1248 kalem satın alıyor ve bunları 24'lük kutulara koyuyor. Kaç tane tam dolu kutu yapabilir?",
+        "es": "Una escuela compra 1248 lápices y los empaqueta en cajas de 24. ¿Cuántas cajas completas puede hacer?"
+      },
+      "answer": "52",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "box",
+          "text": {
+            "en": "boxes",
+            "de": "Schachteln",
+            "tr": "kutu",
+            "es": "cajas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_b_2__g4",
+      "concept": "ccss_6_ns_b_2",
+      "text": {
+        "en": "A farm collects 3840 eggs and puts them into cartons of 48. How many cartons are filled exactly?",
+        "de": "Ein Bauernhof sammelt 3840 Eier und füllt sie in Kartons zu je 48. Wie viele Kartons werden genau gefüllt?",
+        "tr": "Bir çiftlik 3840 yumurta topluyor ve bunları 48'lik kolilere koyuyor. Tam olarak kaç koli doluyor?",
+        "es": "Una granja recoge 3840 huevos y los pone en cartones de 48. ¿Cuántos cartones se llenan exactamente?"
+      },
+      "answer": "80",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "carton",
+          "text": {
+            "en": "cartons",
+            "de": "Kartons",
+            "tr": "koli",
+            "es": "cartones"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_b_2__g5",
+      "concept": "ccss_6_ns_b_2",
+      "text": {
+        "en": "A farm collects 1456 eggs and puts them into cartons of 16. How many cartons are filled exactly?",
+        "de": "Ein Bauernhof sammelt 1456 Eier und füllt sie in Kartons zu je 16. Wie viele Kartons werden genau gefüllt?",
+        "tr": "Bir çiftlik 1456 yumurta topluyor ve bunları 16'lık kolilere koyuyor. Tam olarak kaç koli doluyor?",
+        "es": "Una granja recoge 1456 huevos y los pone en cartones de 16. ¿Cuántos cartones se llenan exactamente?"
+      },
+      "answer": "91",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "carton",
+          "text": {
+            "en": "cartons",
+            "de": "Kartons",
+            "tr": "koli",
+            "es": "cartones"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_b_2__g6",
+      "concept": "ccss_6_ns_b_2",
+      "text": {
+        "en": "A school buys 3596 pencils and packs them into boxes of 38. How many full boxes can it make?",
+        "de": "Eine Schule kauft 3596 Bleistifte und packt sie in Schachteln zu je 38. Wie viele volle Schachteln kann sie machen?",
+        "tr": "Bir okul 3596 kalem satın alıyor ve bunları 38'lik kutulara koyuyor. Kaç tane tam dolu kutu yapabilir?",
+        "es": "Una escuela compra 3596 lápices y los empaqueta en cajas de 38. ¿Cuántas cajas completas puede hacer?"
+      },
+      "answer": "94",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "box",
+          "text": {
+            "en": "boxes",
+            "de": "Schachteln",
+            "tr": "kutu",
+            "es": "cajas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_b_2__g7",
+      "concept": "ccss_6_ns_b_2",
+      "text": {
+        "en": "Share 2856 stickers equally among 42 children. How many stickers does each child get?",
+        "de": "Verteile 2856 Sticker gleichmäßig auf 42 Kinder. Wie viele Sticker bekommt jedes Kind?",
+        "tr": "2856 çıkartmayı 42 çocuk arasında eşit olarak paylaştırın. Her çocuk kaç çıkartma alır?",
+        "es": "Reparte 2856 pegatinas equitativamente entre 42 niños. ¿Cuántas pegatinas recibe cada niño?"
+      },
+      "answer": "68",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "equally",
+          "text": {
+            "en": "equally",
+            "de": "gleichmäßig",
+            "tr": "eşit",
+            "es": "equitativamente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_b_2__g8",
+      "concept": "ccss_6_ns_b_2",
+      "text": {
+        "en": "A bus trip covers 5184 kilometres in 48 equal parts. How many kilometres is each part?",
+        "de": "Eine Busfahrt legt 5184 Kilometer in 48 gleich großen Teilen zurück. Wie viele Kilometer ist jeder Teil lang?",
+        "tr": "Bir otobüs yolculuğu 5184 kilometre yolu 48 eşit parçaya bölüyor. Her parça kaç kilometre?",
+        "es": "Un viaje en autobús recorre 5184 kilómetros en 48 partes iguales. ¿Cuántos kilómetros tiene cada parte?"
+      },
+      "answer": "108",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "part",
+          "text": {
+            "en": "parts",
+            "de": "Teilen",
+            "tr": "parça",
+            "es": "partes"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

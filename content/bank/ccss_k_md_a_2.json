@@ -1,0 +1,294 @@
+{
+  "concept": "ccss_k_md_a_2",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 14
+  },
+  "questions": [
+    {
+      "id": "ccss_k_md_a_2__g1",
+      "concept": "ccss_k_md_a_2",
+      "text": {
+        "en": "Ali's rope is 9 m long. Ben's rope is 4 m long. How many metres longer is Ali's rope than Ben's rope?",
+        "de": "Alis Seil ist 9 m lang. Bens Seil ist 4 m lang. Wie viele Meter länger ist Alis Seil als Bens Seil?",
+        "tr": "Ali'nin ipi 9 m uzunluğunda. Ben'in ipi 4 m uzunluğunda. Ali'nin ipi Ben'in ipinden kaç metre daha uzun?",
+        "es": "La cuerda de Ali mide 9 m de largo. La cuerda de Ben mide 4 m de largo. ¿Cuántos metros más larga es la cuerda de Ali que la cuerda de Ben?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "longer",
+          "text": {
+            "en": "longer",
+            "de": "länger",
+            "tr": "daha uzun",
+            "es": "más larga"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_md_a_2__g2",
+      "concept": "ccss_k_md_a_2",
+      "text": {
+        "en": "Mia walked 7 km on Monday and 5 km on Tuesday. How many kilometres further did Mia walk on Monday than on Tuesday?",
+        "de": "Mia ist am Montag 7 km gelaufen und am Dienstag 5 km. Wie viele Kilometer weiter ist Mia am Montag gelaufen als am Dienstag?",
+        "tr": "Mia pazartesi 7 km, salı 5 km yürüdü. Mia pazartesi salıdan kaç kilometre daha fazla yürüdü?",
+        "es": "Mia caminó 7 km el lunes y 5 km el martes. ¿Cuántos kilómetros más caminó Mia el lunes que el martes?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "further",
+          "text": {
+            "en": "further",
+            "de": "weiter",
+            "tr": "daha fazla",
+            "es": "más"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_md_a_2__g3",
+      "concept": "ccss_k_md_a_2",
+      "text": {
+        "en": "A jug holds 5 litres of water and a cup holds 1/2 litres. How many litres more does the jug hold than the cup?",
+        "de": "Ein Krug fasst 5 Liter Wasser und eine Tasse fasst 1/2 Liter. Wie viele Liter mehr fasst der Krug als die Tasse?",
+        "tr": "Bir sürahi 5 litre su alır, bir bardak ise 1/2 litre alır. Sürahi bardaktan kaç litre daha fazla su alır?",
+        "es": "Una jarra contiene 5 litros de agua y una taza contiene 1/2 litros. ¿Cuántos litros más contiene la jarra que la taza?"
+      },
+      "answer": "4.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "jug",
+          "text": {
+            "en": "jug",
+            "de": "Krug",
+            "tr": "sürahi",
+            "es": "jarra"
+          }
+        },
+        {
+          "id": "litres",
+          "text": {
+            "en": "litres",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_md_a_2__g4",
+      "concept": "ccss_k_md_a_2",
+      "text": {
+        "en": "A bag has 15 kg of rice. Another bag has 10 kg of rice. How many kilograms less rice is in the second bag?",
+        "de": "In einem Sack sind 15 kg Reis. In einem anderen Sack sind 10 kg Reis. Wie viele Kilogramm weniger Reis ist im zweiten Sack?",
+        "tr": "Bir torbada 15 kg pirinç var. Başka bir torbada 10 kg pirinç var. İkinci torbadaki pirinç kaç kilogram daha azdır?",
+        "es": "Una bolsa tiene 15 kg de arroz. Otra bolsa tiene 10 kg de arroz. ¿Cuántos kilogramos menos de arroz hay en la segunda bolsa?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "less",
+          "text": {
+            "en": "less",
+            "de": "weniger",
+            "tr": "daha az",
+            "es": "menos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_md_a_2__g5",
+      "concept": "ccss_k_md_a_2",
+      "text": {
+        "en": "Box A weighs 250 grams and box B weighs 175 grams. What is the difference in grams between the two boxes?",
+        "de": "Box A wiegt 250 Gramm und Box B wiegt 175 Gramm. Wie groß ist der Unterschied in Gramm zwischen den beiden Boxen?",
+        "tr": "A kutusu 250 gram, B kutusu 175 gram ağırlığındadır. İki kutu arasındaki fark kaç gramdır?",
+        "es": "La caja A pesa 250 gramos y la caja B pesa 175 gramos. ¿Cuál es la diferencia en gramos entre las dos cajas?"
+      },
+      "answer": "75",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "difference",
+          "text": {
+            "en": "difference",
+            "de": "Unterschied",
+            "tr": "fark",
+            "es": "diferencia"
+          }
+        },
+        {
+          "id": "grams",
+          "text": {
+            "en": "grams",
+            "de": "Gramm",
+            "tr": "gram",
+            "es": "gramos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_md_a_2__g6",
+      "concept": "ccss_k_md_a_2",
+      "text": {
+        "en": "A jug holds 2 litres of water and a cup holds 3/4 litres. How many litres more does the jug hold than the cup?",
+        "de": "Ein Krug fasst 2 Liter Wasser und eine Tasse fasst 3/4 Liter. Wie viele Liter mehr fasst der Krug als die Tasse?",
+        "tr": "Bir sürahi 2 litre su alır, bir bardak ise 3/4 litre alır. Sürahi bardaktan kaç litre daha fazla su alır?",
+        "es": "Una jarra contiene 2 litros de agua y una taza contiene 3/4 litros. ¿Cuántos litros más contiene la jarra que la taza?"
+      },
+      "answer": "1.25",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "jug",
+          "text": {
+            "en": "jug",
+            "de": "Krug",
+            "tr": "sürahi",
+            "es": "jarra"
+          }
+        },
+        {
+          "id": "litres",
+          "text": {
+            "en": "litres",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_md_a_2__g7",
+      "concept": "ccss_k_md_a_2",
+      "text": {
+        "en": "Ali's rope is 12 m long. Ben's rope is 7 m long. How many metres longer is Ali's rope than Ben's rope?",
+        "de": "Alis Seil ist 12 m lang. Bens Seil ist 7 m lang. Wie viele Meter länger ist Alis Seil als Bens Seil?",
+        "tr": "Ali'nin ipi 12 m uzunluğunda. Ben'in ipi 7 m uzunluğunda. Ali'nin ipi Ben'in ipinden kaç metre daha uzun?",
+        "es": "La cuerda de Ali mide 12 m de largo. La cuerda de Ben mide 7 m de largo. ¿Cuántos metros más larga es la cuerda de Ali que la cuerda de Ben?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "longer",
+          "text": {
+            "en": "longer",
+            "de": "länger",
+            "tr": "daha uzun",
+            "es": "más larga"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_md_a_2__g8",
+      "concept": "ccss_k_md_a_2",
+      "text": {
+        "en": "A bag has 8 kg of rice. Another bag has 3 kg of rice. How many kilograms less rice is in the second bag?",
+        "de": "In einem Sack sind 8 kg Reis. In einem anderen Sack sind 3 kg Reis. Wie viele Kilogramm weniger Reis ist im zweiten Sack?",
+        "tr": "Bir torbada 8 kg pirinç var. Başka bir torbada 3 kg pirinç var. İkinci torbadaki pirinç kaç kilogram daha azdır?",
+        "es": "Una bolsa tiene 8 kg de arroz. Otra bolsa tiene 3 kg de arroz. ¿Cuántos kilogramos menos de arroz hay en la segunda bolsa?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "less",
+          "text": {
+            "en": "less",
+            "de": "weniger",
+            "tr": "daha az",
+            "es": "menos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

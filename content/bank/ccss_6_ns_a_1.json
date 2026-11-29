@@ -1,0 +1,171 @@
+{
+  "concept": "ccss_6_ns_a_1",
+  "assessable": true,
+  "stats": {
+    "candidates": 11,
+    "rejected_by_code": 4,
+    "accepted_by_check": 5
+  },
+  "questions": [
+    {
+      "id": "ccss_6_ns_a_1__g1",
+      "concept": "ccss_6_ns_a_1",
+      "text": {
+        "en": "A garden plot has area 2/5 square metre. Its length is 1/2 metre. What is its width in metres?",
+        "es": "Una parcela de jardín tiene un área de 2/5 metros cuadrados. Su largo es 1/2 metro. ¿Cuál es su ancho en metros?",
+        "tr": "Bir bahçe parselinin alanı 2/5 metrekaredir. Uzunluğu 1/2 metredir. Genişliği kaç metredir?"
+      },
+      "answer": "0.8",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "area",
+          "text": {
+            "en": "area",
+            "es": "área",
+            "tr": "alanı"
+          }
+        },
+        {
+          "id": "width",
+          "text": {
+            "en": "width",
+            "es": "ancho",
+            "tr": "Genişliği"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "es": "machine",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_a_1__g2",
+      "concept": "ccss_6_ns_a_1",
+      "text": {
+        "en": "A garden plot has area 3/4 square metre. Its length is 3/8 metre. What is its width in metres?",
+        "es": "Una parcela de jardín tiene un área de 3/4 metros cuadrados. Su largo es 3/8 de metro. ¿Cuál es su ancho en metros?",
+        "tr": "Bir bahçe parselinin alanı 3/4 metrekaredir. Uzunluğu 3/8 metredir. Genişliği kaç metredir?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "area",
+          "text": {
+            "en": "area",
+            "es": "área",
+            "tr": "alanı"
+          }
+        },
+        {
+          "id": "width",
+          "text": {
+            "en": "width",
+            "es": "ancho",
+            "tr": "Genişliği"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "es": "machine",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_a_1__g3",
+      "concept": "ccss_6_ns_a_1",
+      "text": {
+        "en": "A garden plot has area 1/2 square metre. Its length is 3/4 metre. What is its width in metres? Give the answer as a fraction.",
+        "es": "Una parcela de jardín tiene un área de 1/2 metro cuadrado. Su largo es 3/4 de metro. ¿Cuál es su ancho en metros? Da la respuesta como fracción.",
+        "tr": "Bir bahçe parselinin alanı 1/2 metrekaredir. Uzunluğu 3/4 metredir. Genişliği kaç metredir? Cevabı kesir olarak veriniz."
+      },
+      "answer": "2/3",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "area",
+          "text": {
+            "en": "area",
+            "es": "área",
+            "tr": "alanı"
+          }
+        },
+        {
+          "id": "width",
+          "text": {
+            "en": "width",
+            "es": "ancho",
+            "tr": "Genişliği"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "es": "machine",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_a_1__g4",
+      "concept": "ccss_6_ns_a_1",
+      "text": {
+        "en": "Ali has 1/2 of a litre of juice. Each cup holds 1/4 of a litre. How many full cups' worth of juice does Ali have?",
+        "tr": "Ali'nin 1/2 litre meyvesuyu var. Her bardak 1/4 litre alıyor. Ali kaç tam bardak dolusu meyvesuyuna sahip?",
+        "es": "Ali tiene 1/2 litro de jugo. Cada vaso contiene 1/4 de litro. ¿Cuántos vasos completos de jugo puede llenar Ali?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_a_1__g5",
+      "concept": "ccss_6_ns_a_1",
+      "text": {
+        "en": "Mia has 2/3 of a cake. She gives each guest a piece of size 1/6 of a cake. How many guests can get a full piece?",
+        "es": "Mia tiene 2/3 de una tarta. Le da a cada invitado un trozo de tamaño 1/6 de tarta. ¿Cuántos invitados pueden recibir un trozo completo?",
+        "tr": "Mia'nın 2/3 kek parçası vardır. Her misafire kekin 1/6'sı büyüklüğünde bir parça veriyor. Kaç misafir tam bir parça alabilir?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "piece",
+          "text": {
+            "en": "piece",
+            "es": "trozo",
+            "tr": "parça"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "es": "machine",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

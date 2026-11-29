@@ -1,0 +1,259 @@
+{
+  "concept": "ccss_4_nf_b_3_a",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 15,
+    "accepted_by_check": 14
+  },
+  "questions": [
+    {
+      "id": "ccss_4_nf_b_3_a__g1",
+      "concept": "ccss_4_nf_b_3_a",
+      "text": {
+        "en": "A ribbon is 3 metres long. A piece of 5/6 metres is cut off. What length of ribbon is left? Give the answer as a fraction.",
+        "tr": "Bir şerit 3 metre uzunluğundadır. 5/6 metrelik bir parça kesilip alınıyor. Geriye şeritten ne kadar uzunluk kalır? Cevabı kesir olarak verin.",
+        "es": "Una cinta mide 3 metros de largo. Se corta un trozo de 5/6 metros. ¿Qué longitud de cinta queda? Da la respuesta como fracción."
+      },
+      "answer": "13/6",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "ribbon",
+          "text": {
+            "en": "ribbon",
+            "tr": "şerit",
+            "es": "cinta"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_b_3_a__g2",
+      "concept": "ccss_4_nf_b_3_a",
+      "text": {
+        "en": "Ali eats 1/5 of a pizza and then 2/5 more of the same pizza. How much of the pizza has he eaten altogether?",
+        "tr": "Ali bir pizzanın 1/5 kısmını yiyor, sonra aynı pizzanın 2/5 kısmını daha yiyor. Toplamda pizzanın ne kadarını yemiş olur?",
+        "es": "Ali come 1/5 de una pizza y luego 2/5 más de la misma pizza. ¿Cuánta pizza ha comido en total?"
+      },
+      "answer": "0.6",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "pizza",
+          "text": {
+            "en": "pizza",
+            "tr": "pizza",
+            "es": "pizza"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_b_3_a__g3",
+      "concept": "ccss_4_nf_b_3_a",
+      "text": {
+        "en": "A water tank is full. 1/6 of it is used on Monday and 2/6 of it is used on Tuesday. What fraction of the tank is used in total?",
+        "tr": "Bir su tankı doludur. Pazartesi günü tankın 1/6 kısmı kullanılıyor, salı günü ise 2/6 kısmı kullanılıyor. Tankın toplam olarak ne kadarı kullanılmış olur?",
+        "es": "Un depósito de agua está lleno. El lunes se usa 1/6 de él y el martes se usa 2/6 de él. ¿Qué fracción del depósito se usa en total?"
+      },
+      "answer": "0.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "tank",
+          "text": {
+            "en": "tank",
+            "tr": "tank",
+            "es": "depósito"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_b_3_a__g4",
+      "concept": "ccss_4_nf_b_3_a",
+      "text": {
+        "en": "In a class, 3/10 of the students walk to school and 4/10 of the students come by bus. What fraction of the students walk or come by bus together?",
+        "tr": "Bir sınıfta öğrencilerin 3/10 kısmı okula yürüyerek gider, 4/10 kısmı ise otobüsle gelir. Öğrencilerin ne kadarı yürüyerek veya birlikte otobüsle gelir?",
+        "es": "En una clase, 3/10 de los estudiantes van andando al colegio y 4/10 de los estudiantes llegan en autobús. ¿Qué fracción de los estudiantes va andando o llega en autobús en total?"
+      },
+      "answer": "0.7",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "bus",
+          "text": {
+            "en": "bus",
+            "tr": "otobüs",
+            "es": "autobús"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_b_3_a__g5",
+      "concept": "ccss_4_nf_b_3_a",
+      "text": {
+        "en": "A jug holds 7/9 litres of juice. Sam pours out 2/9 litres. How many litres of juice are left in the jug? Give the answer as a fraction.",
+        "tr": "Bir sürahi 7/9 litre meyve suyu alabilir. Sam 2/9 litre döküyor. Sürahide geriye kaç litre meyve suyu kalır? Cevabı kesir olarak verin.",
+        "es": "Una jarra contiene 7/9 litros de zumo. Sam vierte 2/9 litros. ¿Cuántos litros de zumo quedan en la jarra? Da la respuesta como fracción."
+      },
+      "answer": "5/9",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "jug",
+          "text": {
+            "en": "jug",
+            "tr": "sürahi",
+            "es": "jarra"
+          }
+        },
+        {
+          "id": "litres",
+          "text": {
+            "en": "litres",
+            "tr": "litre",
+            "es": "litros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_b_3_a__g6",
+      "concept": "ccss_4_nf_b_3_a",
+      "text": {
+        "en": "A jug holds 5/6 litres of juice. Sam pours out 1/6 litres. How many litres of juice are left in the jug? Give the answer as a fraction.",
+        "tr": "Bir sürahi 5/6 litre meyve suyu alabilir. Sam 1/6 litre döküyor. Sürahide geriye kaç litre meyve suyu kalır? Cevabı kesir olarak verin.",
+        "es": "Una jarra contiene 5/6 litros de zumo. Sam vierte 1/6 litros. ¿Cuántos litros de zumo quedan en la jarra? Da la respuesta como fracción."
+      },
+      "answer": "2/3",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "jug",
+          "text": {
+            "en": "jug",
+            "tr": "sürahi",
+            "es": "jarra"
+          }
+        },
+        {
+          "id": "litres",
+          "text": {
+            "en": "litres",
+            "tr": "litre",
+            "es": "litros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_b_3_a__g7",
+      "concept": "ccss_4_nf_b_3_a",
+      "text": {
+        "en": "Ali eats 2/7 of a pizza and then 3/7 more of the same pizza. How much of the pizza has he eaten altogether? Give the answer as a fraction.",
+        "tr": "Ali bir pizzanın 2/7 kısmını yiyor, sonra aynı pizzanın 3/7 kısmını daha yiyor. Toplamda pizzanın ne kadarını yemiş olur? Cevabı kesir olarak verin.",
+        "es": "Ali come 2/7 de una pizza y luego 3/7 más de la misma pizza. ¿Cuánta pizza ha comido en total? Da la respuesta como fracción."
+      },
+      "answer": "5/7",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "pizza",
+          "text": {
+            "en": "pizza",
+            "tr": "pizza",
+            "es": "pizza"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nf_b_3_a__g8",
+      "concept": "ccss_4_nf_b_3_a",
+      "text": {
+        "en": "A ribbon is 2 metres long. A piece of 3/4 metres is cut off. What length of ribbon is left?",
+        "tr": "Bir şerit 2 metre uzunluğundadır. 3/4 metrelik bir parça kesilip alınıyor. Geriye şeritten ne kadar uzunluk kalır?",
+        "es": "Una cinta mide 2 metros de largo. Se corta un trozo de 3/4 metros. ¿Qué longitud de cinta queda?"
+      },
+      "answer": "1.25",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "ribbon",
+          "text": {
+            "en": "ribbon",
+            "tr": "şerit",
+            "es": "cinta"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "concept": "ccss_2_md_c_7",
+  "assessable": false,
+  "reason": "This concept is about reading and telling time from analog and digital clocks. Questions must be text-only and cannot refer to a clock face or picture, so the time cannot be shown to the learner. The only way to ask would be to state the time in words and ask for its digital form, but the answer would be a text string like \"3:25\", not a single number, so it cannot be checked with the required numeric answer format.",
+  "questions": []
+}

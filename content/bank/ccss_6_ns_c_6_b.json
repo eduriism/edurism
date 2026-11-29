@@ -1,0 +1,339 @@
+{
+  "concept": "ccss_6_ns_c_6_b",
+  "assessable": true,
+  "stats": {
+    "candidates": 30,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_6_ns_c_6_b__g1",
+      "concept": "ccss_6_ns_c_6_b",
+      "text": {
+        "en": "A point is at $(-2, 7)$. It is reflected across both axes. What is the sum of the coordinates of its new position?",
+        "de": "Ein Punkt liegt bei $(-2, 7)$. Er wird an beiden Achsen gespiegelt. Wie groß ist die Summe der Koordinaten seiner neuen Position?",
+        "tr": "Bir nokta $(-2, 7)$ konumundadır. Nokta her iki eksene göre yansıtılıyor. Yeni konumundaki koordinatların toplamı nedir?",
+        "es": "Un punto está en $(-2, 7)$. Se refleja en ambos ejes. ¿Cuál es la suma de las coordenadas de su nueva posición?"
+      },
+      "answer": "-5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "reflected",
+          "text": {
+            "en": "reflected",
+            "de": "gespiegelt",
+            "tr": "yansıtılıyor",
+            "es": "refleja"
+          }
+        },
+        {
+          "id": "sum",
+          "text": {
+            "en": "sum",
+            "de": "Summe",
+            "tr": "toplamı",
+            "es": "suma"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_6_b__g2",
+      "concept": "ccss_6_ns_c_6_b",
+      "text": {
+        "en": "A point is at $(-5, 3)$. It is reflected across the y-axis. What is the x-coordinate of its new position?",
+        "de": "Ein Punkt liegt bei $(-5, 3)$. Er wird an der y-Achse gespiegelt. Wie lautet die x-Koordinate seiner neuen Position?",
+        "tr": "Bir nokta $(-5, 3)$ konumundadır. Nokta y-eksenine göre yansıtılıyor. Yeni konumundaki x-koordinatı nedir?",
+        "es": "Un punto está en $(-5, 3)$. Se refleja en el eje y. ¿Cuál es la coordenada x de su nueva posición?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "reflected",
+          "text": {
+            "en": "reflected",
+            "de": "gespiegelt",
+            "tr": "yansıtılıyor",
+            "es": "refleja"
+          }
+        },
+        {
+          "id": "y_axis",
+          "text": {
+            "en": "y-axis",
+            "de": "y-Achse",
+            "tr": "y-eksenine",
+            "es": "eje y"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_6_b__g3",
+      "concept": "ccss_6_ns_c_6_b",
+      "text": {
+        "en": "A point is at $(8, -1)$. It is reflected across the y-axis. What is the x-coordinate of its new position?",
+        "de": "Ein Punkt liegt bei $(8, -1)$. Er wird an der y-Achse gespiegelt. Wie lautet die x-Koordinate seiner neuen Position?",
+        "tr": "Bir nokta $(8, -1)$ konumundadır. Nokta y-eksenine göre yansıtılıyor. Yeni konumundaki x-koordinatı nedir?",
+        "es": "Un punto está en $(8, -1)$. Se refleja en el eje y. ¿Cuál es la coordenada x de su nueva posición?"
+      },
+      "answer": "-8",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "reflected",
+          "text": {
+            "en": "reflected",
+            "de": "gespiegelt",
+            "tr": "yansıtılıyor",
+            "es": "refleja"
+          }
+        },
+        {
+          "id": "y_axis",
+          "text": {
+            "en": "y-axis",
+            "de": "y-Achse",
+            "tr": "y-eksenine",
+            "es": "eje y"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_6_b__g4",
+      "concept": "ccss_6_ns_c_6_b",
+      "text": {
+        "en": "A point is at $(-2, 9)$. It is reflected across the x-axis. What is the y-coordinate of its new position?",
+        "de": "Ein Punkt liegt bei $(-2, 9)$. Er wird an der x-Achse gespiegelt. Wie lautet die y-Koordinate seiner neuen Position?",
+        "tr": "Bir nokta $(-2, 9)$ konumundadır. Nokta x-eksenine göre yansıtılıyor. Yeni konumundaki y-koordinatı nedir?",
+        "es": "Un punto está en $(-2, 9)$. Se refleja en el eje x. ¿Cuál es la coordenada y de su nueva posición?"
+      },
+      "answer": "-9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "reflected",
+          "text": {
+            "en": "reflected",
+            "de": "gespiegelt",
+            "tr": "yansıtılıyor",
+            "es": "refleja"
+          }
+        },
+        {
+          "id": "x_axis",
+          "text": {
+            "en": "x-axis",
+            "de": "x-Achse",
+            "tr": "x-eksenine",
+            "es": "eje x"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_6_b__g5",
+      "concept": "ccss_6_ns_c_6_b",
+      "text": {
+        "en": "A point is at $(4, -9)$. It is reflected across both axes. What is the sum of the coordinates of its new position?",
+        "de": "Ein Punkt liegt bei $(4, -9)$. Er wird an beiden Achsen gespiegelt. Wie groß ist die Summe der Koordinaten seiner neuen Position?",
+        "tr": "Bir nokta $(4, -9)$ konumundadır. Nokta her iki eksene göre yansıtılıyor. Yeni konumundaki koordinatların toplamı nedir?",
+        "es": "Un punto está en $(4, -9)$. Se refleja en ambos ejes. ¿Cuál es la suma de las coordenadas de su nueva posición?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "reflected",
+          "text": {
+            "en": "reflected",
+            "de": "gespiegelt",
+            "tr": "yansıtılıyor",
+            "es": "refleja"
+          }
+        },
+        {
+          "id": "sum",
+          "text": {
+            "en": "sum",
+            "de": "Summe",
+            "tr": "toplamı",
+            "es": "suma"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_6_b__g6",
+      "concept": "ccss_6_ns_c_6_b",
+      "text": {
+        "en": "A point is at $(4, -6)$. It is reflected across the x-axis. What is the y-coordinate of its new position?",
+        "de": "Ein Punkt liegt bei $(4, -6)$. Er wird an der x-Achse gespiegelt. Wie lautet die y-Koordinate seiner neuen Position?",
+        "tr": "Bir nokta $(4, -6)$ konumundadır. Nokta x-eksenine göre yansıtılıyor. Yeni konumundaki y-koordinatı nedir?",
+        "es": "Un punto está en $(4, -6)$. Se refleja en el eje x. ¿Cuál es la coordenada y de su nueva posición?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "reflected",
+          "text": {
+            "en": "reflected",
+            "de": "gespiegelt",
+            "tr": "yansıtılıyor",
+            "es": "refleja"
+          }
+        },
+        {
+          "id": "x_axis",
+          "text": {
+            "en": "x-axis",
+            "de": "x-Achse",
+            "tr": "x-eksenine",
+            "es": "eje x"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_6_b__g7",
+      "concept": "ccss_6_ns_c_6_b",
+      "text": {
+        "en": "Point P is at $(5, -2)$. Point Q is the reflection of P across the y-axis. What is the horizontal distance from P to Q?",
+        "de": "Punkt P liegt bei $(5, -2)$. Punkt Q ist die Spiegelung von P an der y-Achse. Wie groß ist der horizontale Abstand von P zu Q?",
+        "tr": "P noktası $(5, -2)$ konumundadır. Q noktası, P noktasının y-eksenine göre yansımasıdır. P ile Q arasındaki yatay uzaklık nedir?",
+        "es": "El punto P está en $(5, -2)$. El punto Q es la reflexión de P en el eje y. ¿Cuál es la distancia horizontal de P a Q?"
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "reflection",
+          "text": {
+            "en": "reflection",
+            "de": "Spiegelung",
+            "tr": "yansıması",
+            "es": "reflexión"
+          }
+        },
+        {
+          "id": "horizontal",
+          "text": {
+            "en": "horizontal",
+            "de": "horizontale",
+            "tr": "yatay",
+            "es": "horizontal"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_ns_c_6_b__g8",
+      "concept": "ccss_6_ns_c_6_b",
+      "text": {
+        "en": "Point P is at $(3, 2)$. Point Q is the reflection of P across the x-axis. What is the distance from P to Q?",
+        "de": "Punkt P liegt bei $(3, 2)$. Punkt Q ist die Spiegelung von P an der x-Achse. Wie groß ist der Abstand von P zu Q?",
+        "tr": "P noktası $(3, 2)$ konumundadır. Q noktası, P noktasının x-eksenine göre yansımasıdır. P ile Q arasındaki uzaklık nedir?",
+        "es": "El punto P está en $(3, 2)$. El punto Q es la reflexión de P en el eje x. ¿Cuál es la distancia de P a Q?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "reflection",
+          "text": {
+            "en": "reflection",
+            "de": "Spiegelung",
+            "tr": "yansımasıdır",
+            "es": "reflexión"
+          }
+        },
+        {
+          "id": "distance",
+          "text": {
+            "en": "distance",
+            "de": "Abstand",
+            "tr": "uzaklık",
+            "es": "distancia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

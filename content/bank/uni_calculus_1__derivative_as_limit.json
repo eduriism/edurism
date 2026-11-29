@@ -1,0 +1,207 @@
+{
+  "concept": "uni_calculus_1__derivative_as_limit",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 18,
+    "accepted_by_check": 11
+  },
+  "questions": [
+    {
+      "id": "uni_calculus_1__derivative_as_limit__g1",
+      "concept": "uni_calculus_1__derivative_as_limit",
+      "text": {
+        "en": "Let $f(x) = x^2 - 2x$. Find $\\lim_{h \\to 0} \\frac{f(a+h) - f(a)}{h}$ when $a = 4$.",
+        "de": "Es sei $f(x) = x^2 - 2x$. Bestimme $\\lim_{h \\to 0} \\frac{f(a+h) - f(a)}{h}$ für $a = 4$.",
+        "tr": "$f(x) = x^2 - 2x$ olsun. $a = 4$ iken $\\lim_{h \\to 0} \\frac{f(a+h) - f(a)}{h}$ değerini bulun.",
+        "es": "Sea $f(x) = x^2 - 2x$. Halla $\\lim_{h \\to 0} \\frac{f(a+h) - f(a)}{h}$ cuando $a = 4$."
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__derivative_as_limit__g2",
+      "concept": "uni_calculus_1__derivative_as_limit",
+      "text": {
+        "en": "Let $f(x) = x^2$. Find the value of $\\lim_{h \\to 0} \\frac{f(a+h) - f(a)}{h}$ when $a = -2$.",
+        "de": "Sei $f(x) = x^2$. Bestimme den Wert von $\\lim_{h \\to 0} \\frac{f(a+h) - f(a)}{h}$ für $a = -2$.",
+        "tr": "$f(x) = x^2$ olsun. $a = -2$ iken $\\lim_{h \\to 0} \\frac{f(a+h) - f(a)}{h}$ limitinin değerini bulun.",
+        "es": "Sea $f(x) = x^2$. Halla el valor de $\\lim_{h \\to 0} \\frac{f(a+h) - f(a)}{h}$ cuando $a = -2$."
+      },
+      "answer": "-4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "limit",
+          "text": {
+            "en": "lim",
+            "de": "lim",
+            "tr": "limit",
+            "es": "lim"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__derivative_as_limit__g3",
+      "concept": "uni_calculus_1__derivative_as_limit",
+      "text": {
+        "en": "Let $f(x) = 4x + 7$. Find $\\lim_{h \\to 0} \\frac{f(a+h) - f(a)}{h}$ for $a = -3$.",
+        "de": "Es sei $f(x) = 4x + 7$. Bestimme $\\lim_{h \\to 0} \\frac{f(a+h) - f(a)}{h}$ für $a = -3$.",
+        "tr": "$f(x) = 4x + 7$ olsun. $a = -3$ için $\\lim_{h \\to 0} \\frac{f(a+h) - f(a)}{h}$ değerini bulun.",
+        "es": "Sea $f(x) = 4x + 7$. Halla $\\lim_{h \\to 0} \\frac{f(a+h) - f(a)}{h}$ para $a = -3$."
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__derivative_as_limit__g4",
+      "concept": "uni_calculus_1__derivative_as_limit",
+      "text": {
+        "en": "Let $f(x) = x^3$. Compute $\\lim_{h \\to 0} \\frac{(a+h)^3 - a^3}{h}$ for $a = 1$.",
+        "de": "Es sei $f(x) = x^3$. Berechne $\\lim_{h \\to 0} \\frac{(a+h)^3 - a^3}{h}$ für $a = 1$.",
+        "tr": "$f(x) = x^3$ olsun. $a = 1$ için $\\lim_{h \\to 0} \\frac{(a+h)^3 - a^3}{h}$ değerini hesaplayın.",
+        "es": "Sea $f(x) = x^3$. Calcula $\\lim_{h \\to 0} \\frac{(a+h)^3 - a^3}{h}$ para $a = 1$."
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__derivative_as_limit__g5",
+      "concept": "uni_calculus_1__derivative_as_limit",
+      "text": {
+        "en": "Let $f(x) = x^2$. Find the value of $\\lim_{h \\to 0} \\frac{f(a+h) - f(a)}{h}$ when $a = 5$.",
+        "de": "Sei $f(x) = x^2$. Bestimme den Wert von $\\lim_{h \\to 0} \\frac{f(a+h) - f(a)}{h}$ für $a = 5$.",
+        "tr": "$f(x) = x^2$ olsun. $a = 5$ iken $\\lim_{h \\to 0} \\frac{f(a+h) - f(a)}{h}$ limitinin değerini bulun.",
+        "es": "Sea $f(x) = x^2$. Halla el valor de $\\lim_{h \\to 0} \\frac{f(a+h) - f(a)}{h}$ cuando $a = 5$."
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "limit",
+          "text": {
+            "en": "lim",
+            "de": "lim",
+            "tr": "limit",
+            "es": "lim"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__derivative_as_limit__g6",
+      "concept": "uni_calculus_1__derivative_as_limit",
+      "text": {
+        "en": "Let $f(x) = x^2 + 3x$. Find $\\lim_{h \\to 0} \\frac{f(a+h) - f(a)}{h}$ when $a = 1$.",
+        "de": "Es sei $f(x) = x^2 + 3x$. Bestimme $\\lim_{h \\to 0} \\frac{f(a+h) - f(a)}{h}$ für $a = 1$.",
+        "tr": "$f(x) = x^2 + 3x$ olsun. $a = 1$ iken $\\lim_{h \\to 0} \\frac{f(a+h) - f(a)}{h}$ değerini bulun.",
+        "es": "Sea $f(x) = x^2 + 3x$. Halla $\\lim_{h \\to 0} \\frac{f(a+h) - f(a)}{h}$ cuando $a = 1$."
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__derivative_as_limit__g7",
+      "concept": "uni_calculus_1__derivative_as_limit",
+      "text": {
+        "en": "Let $f(x) = 4x + 7$. Find $\\lim_{h \\to 0} \\frac{f(a+h) - f(a)}{h}$ for $a = 2$.",
+        "de": "Es sei $f(x) = 4x + 7$. Bestimme $\\lim_{h \\to 0} \\frac{f(a+h) - f(a)}{h}$ für $a = 2$.",
+        "tr": "$f(x) = 4x + 7$ olsun. $a = 2$ için $\\lim_{h \\to 0} \\frac{f(a+h) - f(a)}{h}$ değerini bulun.",
+        "es": "Sea $f(x) = 4x + 7$. Halla $\\lim_{h \\to 0} \\frac{f(a+h) - f(a)}{h}$ para $a = 2$."
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_calculus_1__derivative_as_limit__g8",
+      "concept": "uni_calculus_1__derivative_as_limit",
+      "text": {
+        "en": "Let $f(x) = x^3$. Compute $\\lim_{h \\to 0} \\frac{(a+h)^3 - a^3}{h}$ for $a = 2$.",
+        "de": "Es sei $f(x) = x^3$. Berechne $\\lim_{h \\to 0} \\frac{(a+h)^3 - a^3}{h}$ für $a = 2$.",
+        "tr": "$f(x) = x^3$ olsun. $a = 2$ için $\\lim_{h \\to 0} \\frac{(a+h)^3 - a^3}{h}$ değerini hesaplayın.",
+        "es": "Sea $f(x) = x^3$. Calcula $\\lim_{h \\to 0} \\frac{(a+h)^3 - a^3}{h}$ para $a = 2$."
+      },
+      "answer": "12",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

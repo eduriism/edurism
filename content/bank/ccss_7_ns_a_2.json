@@ -1,0 +1,215 @@
+{
+  "concept": "ccss_7_ns_a_2",
+  "assessable": true,
+  "stats": {
+    "candidates": 8,
+    "rejected_by_code": 7,
+    "accepted_by_check": 7
+  },
+  "questions": [
+    {
+      "id": "ccss_7_ns_a_2__g1",
+      "concept": "ccss_7_ns_a_2",
+      "text": {
+        "en": "What is $(-3) \\times (4)$?",
+        "de": "Was ist $(-3) \\times (4)$?",
+        "tr": "$(-3) \\times (4)$ nedir?",
+        "es": "¿Cuánto es $(-3) \\times (4)$?"
+      },
+      "answer": "-12",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ns_a_2__g2",
+      "concept": "ccss_7_ns_a_2",
+      "text": {
+        "en": "What is $\\frac29 \\times \\frac45$? Give the answer as a fraction.",
+        "de": "Was ist $\\frac29 \\times \\frac45$? Gib die Antwort als Bruch an.",
+        "tr": "$\\frac29 \\times \\frac45$ nedir? Cevabı kesir olarak yazın.",
+        "es": "¿Cuánto es $\\frac29 \\times \\frac45$? Da la respuesta como fracción."
+      },
+      "answer": "8/45",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "fraction",
+          "text": {
+            "en": "fraction",
+            "de": "Bruch",
+            "tr": "kesir",
+            "es": "fracción"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ns_a_2__g3",
+      "concept": "ccss_7_ns_a_2",
+      "text": {
+        "en": "What is $(-2) \\times (-7)$?",
+        "de": "Was ist $(-2) \\times (-7)$?",
+        "tr": "$(-2) \\times (-7)$ nedir?",
+        "es": "¿Cuánto es $(-2) \\times (-7)$?"
+      },
+      "answer": "14",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ns_a_2__g4",
+      "concept": "ccss_7_ns_a_2",
+      "text": {
+        "en": "A bag holds 3 kilograms of flour. Each loaf uses 3/4 kilograms of flour. How many loaves can be made from the full bag?",
+        "tr": "Bir torbada 3 kilogram un vardır. Her somun 3/4 kilogram un kullanır. Dolu torbadan kaç somun yapılabilir?",
+        "es": "Una bolsa contiene 3 kilogramos de harina. Cada pan usa 3/4 kilogramos de harina. ¿Cuántos panes se pueden hacer con la bolsa llena?",
+        "de": "Eine Tüte enthält 3 Kilogramm Mehl. Jedes Brot benötigt 3/4 Kilogramm Mehl. Wie viele Brote können aus der vollen Tüte gebacken werden?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "kilogram",
+          "text": {
+            "en": "kilograms",
+            "tr": "kilogram",
+            "es": "kilogramos",
+            "de": "Kilogramm"
+          }
+        },
+        {
+          "id": "loaf",
+          "text": {
+            "en": "loaves",
+            "tr": "somun",
+            "es": "panes",
+            "de": "Brot"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "tr": "machine",
+        "es": "machine",
+        "de": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ns_a_2__g5",
+      "concept": "ccss_7_ns_a_2",
+      "text": {
+        "en": "What is $(5) \\times (-6)$?",
+        "de": "Was ist $(5) \\times (-6)$?",
+        "tr": "$(5) \\times (-6)$ nedir?",
+        "es": "¿Cuánto es $(5) \\times (-6)$?"
+      },
+      "answer": "-30",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ns_a_2__g6",
+      "concept": "ccss_7_ns_a_2",
+      "text": {
+        "en": "What is $\\frac56 \\times \\frac37$? Give the answer as a fraction.",
+        "de": "Was ist $\\frac56 \\times \\frac37$? Gib die Antwort als Bruch an.",
+        "tr": "$\\frac56 \\times \\frac37$ nedir? Cevabı kesir olarak yazın.",
+        "es": "¿Cuánto es $\\frac56 \\times \\frac37$? Da la respuesta como fracción."
+      },
+      "answer": "5/14",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "fraction",
+          "text": {
+            "en": "fraction",
+            "de": "Bruch",
+            "tr": "kesir",
+            "es": "fracción"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ns_a_2__g7",
+      "concept": "ccss_7_ns_a_2",
+      "text": {
+        "en": "A bag holds 5/2 kilograms of flour. Each loaf uses 5/8 kilograms of flour. How many loaves can be made from the full bag?",
+        "es": "Una bolsa contiene 5/2 kilogramos de harina. Cada pan usa 5/8 kilogramos de harina. ¿Cuántos panes se pueden hacer con la bolsa llena?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "kilogram",
+          "text": {
+            "en": "kilograms",
+            "es": "kilogramos"
+          }
+        },
+        {
+          "id": "loaf",
+          "text": {
+            "en": "loaves",
+            "es": "panes"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

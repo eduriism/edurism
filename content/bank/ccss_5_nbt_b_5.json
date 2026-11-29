@@ -1,0 +1,247 @@
+{
+  "concept": "ccss_5_nbt_b_5",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_5_nbt_b_5__g1",
+      "concept": "ccss_5_nbt_b_5",
+      "text": {
+        "en": "A box holds 36 pencils. How many pencils are in 12 boxes?",
+        "de": "Eine Kiste enthält 36 Bleistifte. Wie viele Bleistifte sind in 12 Kisten?",
+        "tr": "Bir kutuda 36 kalem var. 12 kutuda kaç kalem vardır?",
+        "es": "Una caja contiene 36 lápices. ¿Cuántos lápices hay en 12 cajas?"
+      },
+      "answer": "432",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nbt_b_5__g2",
+      "concept": "ccss_5_nbt_b_5",
+      "text": {
+        "en": "A shop sells one notebook for 38 euros. What is the cost of 26 notebooks in euros?",
+        "de": "Ein Laden verkauft ein Heft für 38 Euro. Was kosten 26 Hefte in Euro?",
+        "tr": "Bir dükkan bir defteri 38 euroya satıyor. 26 defterin maliyeti euro olarak nedir?",
+        "es": "Una tienda vende un cuaderno por 38 euros. ¿Cuál es el coste de 26 cuadernos en euros?"
+      },
+      "answer": "988",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "cost",
+          "text": {
+            "en": "cost",
+            "de": "kosten",
+            "tr": "maliyeti",
+            "es": "coste"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nbt_b_5__g3",
+      "concept": "ccss_5_nbt_b_5",
+      "text": {
+        "en": "A farm has 18 crates with 146 eggs in each crate. How many eggs are there in total?",
+        "de": "Ein Bauernhof hat 18 Kisten mit je 146 Eiern. Wie viele Eier sind insgesamt da?",
+        "tr": "Bir çiftlikte her biri 146 yumurta içeren 18 sepet var. Toplam kaç yumurta vardır?",
+        "es": "Una granja tiene 18 cajas con 146 huevos en cada caja. ¿Cuántos huevos hay en total?"
+      },
+      "answer": "2628",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "crate",
+          "text": {
+            "en": "crates",
+            "de": "Kisten",
+            "tr": "sepet",
+            "es": "cajas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nbt_b_5__g4",
+      "concept": "ccss_5_nbt_b_5",
+      "text": {
+        "en": "A hall has 42 rows of seats with 116 seats in each row. How many seats are in the hall?",
+        "de": "Ein Saal hat 42 Reihen mit je 116 Sitzen. Wie viele Sitze sind im Saal?",
+        "tr": "Bir salonda her sırasında 116 koltuk bulunan 42 sıra koltuk var. Salonda kaç koltuk vardır?",
+        "es": "Una sala tiene 42 filas de asientos con 116 asientos en cada fila. ¿Cuántos asientos hay en la sala?"
+      },
+      "answer": "4872",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "row",
+          "text": {
+            "en": "rows",
+            "de": "Reihen",
+            "tr": "sıra",
+            "es": "filas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nbt_b_5__g5",
+      "concept": "ccss_5_nbt_b_5",
+      "text": {
+        "en": "A box holds 24 pencils. How many pencils are in 15 boxes?",
+        "de": "Eine Kiste enthält 24 Bleistifte. Wie viele Bleistifte sind in 15 Kisten?",
+        "tr": "Bir kutuda 24 kalem var. 15 kutuda kaç kalem vardır?",
+        "es": "Una caja contiene 24 lápices. ¿Cuántos lápices hay en 15 cajas?"
+      },
+      "answer": "360",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nbt_b_5__g6",
+      "concept": "ccss_5_nbt_b_5",
+      "text": {
+        "en": "Find the product of 349 and 27.",
+        "de": "Berechne das Produkt aus 349 und 27.",
+        "tr": "349 ile 27 sayısının çarpımını bulunuz.",
+        "es": "Halla el producto de 349 y 27."
+      },
+      "answer": "9423",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "product",
+          "text": {
+            "en": "product",
+            "de": "Produkt",
+            "tr": "çarpımını",
+            "es": "producto"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nbt_b_5__g7",
+      "concept": "ccss_5_nbt_b_5",
+      "text": {
+        "en": "A shop sells one notebook for 125 euros. What is the cost of 14 notebooks in euros?",
+        "de": "Ein Laden verkauft ein Heft für 125 Euro. Was kosten 14 Hefte in Euro?",
+        "tr": "Bir dükkan bir defteri 125 euroya satıyor. 14 defterin maliyeti euro olarak nedir?",
+        "es": "Una tienda vende un cuaderno por 125 euros. ¿Cuál es el coste de 14 cuadernos en euros?"
+      },
+      "answer": "1750",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "cost",
+          "text": {
+            "en": "cost",
+            "de": "kosten",
+            "tr": "maliyeti",
+            "es": "coste"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_nbt_b_5__g8",
+      "concept": "ccss_5_nbt_b_5",
+      "text": {
+        "en": "Find the product of 608 and 45.",
+        "de": "Berechne das Produkt aus 608 und 45.",
+        "tr": "608 ile 45 sayısının çarpımını bulunuz.",
+        "es": "Halla el producto de 608 y 45."
+      },
+      "answer": "27360",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "product",
+          "text": {
+            "en": "product",
+            "de": "Produkt",
+            "tr": "çarpımını",
+            "es": "producto"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "concept": "ccss_hsa_ced_a_3",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 6,
+    "accepted_by_check": 1
+  },
+  "questions": [
+    {
+      "id": "ccss_hsa_ced_a_3__g1",
+      "concept": "ccss_hsa_ced_a_3",
+      "text": {
+        "en": "Two numbers $x$ and $y$ satisfy $x + y = 10$ and $x - y = 4$. Find $x$.",
+        "de": "Zwei Zahlen $x$ und $y$ erfüllen $x + y = 10$ und $x - y = 4$. Finde $x$.",
+        "tr": "$x$ ve $y$ iki sayısı $x + y = 10$ ve $x - y = 4$ koşullarını sağlıyor. $x$'i bulun.",
+        "es": "Dos números $x$ e $y$ cumplen $x + y = 10$ y $x - y = 4$. Halla $x$."
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

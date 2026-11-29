@@ -1,0 +1,197 @@
+{
+  "concept": "ccss_1_oa_c_6",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_1_oa_c_6__g1",
+      "concept": "ccss_1_oa_c_6",
+      "text": {
+        "en": "What is 13 - 4?",
+        "de": "Was ist 13 - 4?",
+        "tr": "13 - 4 kaç eder?",
+        "es": "¿Cuánto es 13 - 4?"
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_c_6__g2",
+      "concept": "ccss_1_oa_c_6",
+      "text": {
+        "en": "What number must be added to 8 to make 14?",
+        "de": "Welche Zahl muss zu 8 addiert werden, damit 14 entsteht?",
+        "tr": "8 sayısına hangi sayı eklenirse 14 olur?",
+        "es": "¿Qué número hay que sumar a 8 para obtener 14?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "add",
+          "text": {
+            "en": "added",
+            "de": "addiert",
+            "tr": "eklenirse",
+            "es": "sumar"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_c_6__g3",
+      "concept": "ccss_1_oa_c_6",
+      "text": {
+        "en": "What is 8 + 6?",
+        "de": "Was ist 8 + 6?",
+        "tr": "8 + 6 kaç eder?",
+        "es": "¿Cuánto es 8 + 6?"
+      },
+      "answer": "14",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_c_6__g4",
+      "concept": "ccss_1_oa_c_6",
+      "text": {
+        "en": "What is 15 - 8?",
+        "de": "Was ist 15 - 8?",
+        "tr": "15 - 8 kaç eder?",
+        "es": "¿Cuánto es 15 - 8?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_c_6__g5",
+      "concept": "ccss_1_oa_c_6",
+      "text": {
+        "en": "You know that 8 + 4 = 12. What is 12 - 8?",
+        "de": "Du weißt, dass 8 + 4 = 12 ist. Was ist 12 - 8?",
+        "tr": "8 + 4 = 12 olduğunu biliyorsun. 12 - 8 kaç eder?",
+        "es": "Sabes que 8 + 4 = 12. ¿Cuánto es 12 - 8?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_c_6__g6",
+      "concept": "ccss_1_oa_c_6",
+      "text": {
+        "en": "A box holds 9 pencils. Sam puts in 5 more pencils. How many pencils are in the box now?",
+        "de": "In einer Schachtel liegen 9 Stifte. Sam legt noch 5 Stifte hinein. Wie viele Stifte liegen jetzt in der Schachtel?",
+        "tr": "Bir kutuya 9 kalem sığar. Sam kutuya 5 kalem daha koyar. Şimdi kutuda kaç kalem var?",
+        "es": "Una caja contiene 9 lápices. Sam pone 5 lápices más. ¿Cuántos lápices hay en la caja ahora?"
+      },
+      "answer": "14",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_c_6__g7",
+      "concept": "ccss_1_oa_c_6",
+      "text": {
+        "en": "A box holds 8 pencils. Sam puts in 7 more pencils. How many pencils are in the box now?",
+        "de": "In einer Schachtel liegen 8 Stifte. Sam legt noch 7 Stifte hinein. Wie viele Stifte liegen jetzt in der Schachtel?",
+        "tr": "Bir kutuya 8 kalem sığar. Sam kutuya 7 kalem daha koyar. Şimdi kutuda kaç kalem var?",
+        "es": "Una caja contiene 8 lápices. Sam pone 7 lápices más. ¿Cuántos lápices hay en la caja ahora?"
+      },
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_oa_c_6__g8",
+      "concept": "ccss_1_oa_c_6",
+      "text": {
+        "en": "What is 7 + 9?",
+        "de": "Was ist 7 + 9?",
+        "tr": "7 + 9 kaç eder?",
+        "es": "¿Cuánto es 7 + 9?"
+      },
+      "answer": "16",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "concept": "ccss_hsg_mg_a_2",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 13
+  },
+  "questions": [
+    {
+      "id": "ccss_hsg_mg_a_2__g1",
+      "concept": "ccss_hsg_mg_a_2",
+      "text": {
+        "en": "A town has 1500 people living in 25 square miles. How many people live in each square mile?",
+        "de": "Eine Stadt hat 1500 Einwohner auf 25 Quadratmeilen. Wie viele Einwohner leben auf jeder Quadratmeile?",
+        "tr": "Bir kasabada 25 square mile alanda yaşayan 1500 kişi var. Her bir square mile alanda kaç kişi yaşar?",
+        "es": "Un pueblo tiene 1500 personas viviendo en 25 millas cuadradas. ¿Cuántas personas viven en cada milla cuadrada?"
+      },
+      "answer": "60",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "square_mile",
+          "text": {
+            "en": "square miles",
+            "de": "Quadratmeilen",
+            "tr": "square mile",
+            "es": "millas cuadradas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_mg_a_2__g2",
+      "concept": "ccss_hsg_mg_a_2",
+      "text": {
+        "en": "A garden plot has an area of 9 square metres and holds 4 plants. What is the number of plants per square metre? Give the answer as a fraction.",
+        "de": "Ein Gartenbeet hat eine Fläche von 9 Quadratmetern und enthält 4 Pflanzen. Wie viele Pflanzen gibt es pro Quadratmeter? Gib die Antwort als Bruch an.",
+        "tr": "Bir bahçe parselinin alanı 9 metrekare olup 4 bitki barındırıyor. Metrekare başına düşen bitki sayısı nedir? Cevabı kesir olarak veriniz.",
+        "es": "Una parcela de jardín tiene un área de 9 metros cuadrados y tiene 4 plantas. ¿Cuál es el número de plantas por metro cuadrado? Da la respuesta como una fracción."
+      },
+      "answer": "4/9",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "square_metre",
+          "text": {
+            "en": "square metres",
+            "de": "Quadratmetern",
+            "tr": "metrekare",
+            "es": "metros cuadrados"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_mg_a_2__g3",
+      "concept": "ccss_hsg_mg_a_2",
+      "text": {
+        "en": "A town has 960 people living in 12 square miles. How many people live in each square mile?",
+        "de": "Eine Stadt hat 960 Einwohner auf 12 Quadratmeilen. Wie viele Einwohner leben auf jeder Quadratmeile?",
+        "tr": "Bir kasabada 12 mil kare alanda 960 kişi yaşıyor. Her bir mil kareye kaç kişi düşer?",
+        "es": "Un pueblo tiene 960 personas viviendo en 12 millas cuadradas. ¿Cuántas personas viven en cada milla cuadrada?"
+      },
+      "answer": "80",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "square_mile",
+          "text": {
+            "en": "square miles",
+            "de": "Quadratmeilen",
+            "tr": "mil kare",
+            "es": "millas cuadradas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_mg_a_2__g4",
+      "concept": "ccss_hsg_mg_a_2",
+      "text": {
+        "en": "A garden plot has an area of 12 square metres and holds 7 plants. What is the number of plants per square metre? Give the answer as a fraction.",
+        "de": "Ein Gartenbeet hat eine Fläche von 12 Quadratmetern und enthält 7 Pflanzen. Wie viele Pflanzen gibt es pro Quadratmeter? Gib die Antwort als Bruch an.",
+        "tr": "Bir bahçe parselinin alanı 12 metrekare olup 7 bitki barındırıyor. Metrekare başına düşen bitki sayısı nedir? Cevabı kesir olarak veriniz.",
+        "es": "Una parcela de jardín tiene un área de 12 metros cuadrados y tiene 7 plantas. ¿Cuál es el número de plantas por metro cuadrado? Da la respuesta como una fracción."
+      },
+      "answer": "7/12",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "square_metre",
+          "text": {
+            "en": "square metres",
+            "de": "Quadratmetern",
+            "tr": "metrekare",
+            "es": "metros cuadrados"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_mg_a_2__g5",
+      "concept": "ccss_hsg_mg_a_2",
+      "text": {
+        "en": "A park covers 7 square kilometres and has 3 trees. How many trees are there per square kilometre? Give the answer as a fraction.",
+        "de": "Ein Park bedeckt 7 Quadratkilometer und hat 3 Bäume. Wie viele Bäume gibt es pro Quadratkilometer? Gib die Antwort als Bruch an.",
+        "tr": "Bir park 7 kilometrekarelik alan kaplıyor ve 3 ağacı var. Kilometrekare başına düşen ağaç sayısı nedir? Cevabı kesir olarak veriniz.",
+        "es": "Un parque cubre 7 kilómetros cuadrados y tiene 3 árboles. ¿Cuántos árboles hay por kilómetro cuadrado? Da la respuesta como una fracción."
+      },
+      "answer": "3/7",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "square_kilometre",
+          "text": {
+            "en": "square kilometres",
+            "de": "Quadratkilometer",
+            "tr": "kilometrekare",
+            "es": "kilómetros cuadrados"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_mg_a_2__g6",
+      "concept": "ccss_hsg_mg_a_2",
+      "text": {
+        "en": "A storage box has a volume of 250 cubic feet and holds 5000 BTUs of heat energy. How many BTUs are there per cubic foot?",
+        "de": "Eine Lagerbox hat ein Volumen von 250 Kubikfuß und enthält 5000 BTUs an Wärmeenergie. Wie viele BTUs gibt es pro Kubikfuß?",
+        "tr": "Bir depolama kutusunun hacmi 250 fit küp olup 5000 BTU ısı enerjisi tutuyor. Fit küp başına düşen BTU sayısı nedir?",
+        "es": "Una caja de almacenamiento tiene un volumen de 250 pies cúbicos y contiene 5000 BTU de energía calorífica. ¿Cuántos BTU hay por pie cúbico?"
+      },
+      "answer": "20",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "cubic_foot",
+          "text": {
+            "en": "cubic feet",
+            "de": "Kubikfuß",
+            "tr": "fit küp",
+            "es": "pies cúbicos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_mg_a_2__g7",
+      "concept": "ccss_hsg_mg_a_2",
+      "text": {
+        "en": "A water tank holds 2400 litres in a volume of 6 cubic metres. What is the amount of water per cubic metre?",
+        "de": "Ein Wassertank fasst 2400 Liter in einem Volumen von 6 Kubikmetern. Wie viel Wasser gibt es pro Kubikmeter?",
+        "tr": "Bir su tankı 6 metreküplük hacimde 2400 litre tutuyor. Metreküp başına düşen su miktarı nedir?",
+        "es": "Un depósito de agua contiene 2400 litros en un volumen de 6 metros cúbicos. ¿Cuál es la cantidad de agua por metro cúbico?"
+      },
+      "answer": "400",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "cubic_metre",
+          "text": {
+            "en": "cubic metres",
+            "de": "Kubikmetern",
+            "tr": "metreküp",
+            "es": "metros cúbicos"
+          }
+        },
+        {
+          "id": "litre",
+          "text": {
+            "en": "litres",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsg_mg_a_2__g8",
+      "concept": "ccss_hsg_mg_a_2",
+      "text": {
+        "en": "A storage box has a volume of 40 cubic feet and holds 1000 BTUs of heat energy. How many BTUs are there per cubic foot?",
+        "de": "Eine Lagerbox hat ein Volumen von 40 Kubikfuß und enthält 1000 BTUs an Wärmeenergie. Wie viele BTUs gibt es pro Kubikfuß?",
+        "tr": "Bir depolama kutusunun hacmi 40 fit küp olup 1000 BTU ısı enerjisi tutuyor. Fit küp başına düşen BTU sayısı nedir?",
+        "es": "Una caja de almacenamiento tiene un volumen de 40 pies cúbicos y contiene 1000 BTU de energía calorífica. ¿Cuántos BTU hay por pie cúbico?"
+      },
+      "answer": "25",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "cubic_foot",
+          "text": {
+            "en": "cubic feet",
+            "de": "Kubikfuß",
+            "tr": "fit küp",
+            "es": "pies cúbicos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

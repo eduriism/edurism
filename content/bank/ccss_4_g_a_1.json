@@ -1,0 +1,6 @@
+{
+  "concept": "ccss_4_g_a_1",
+  "assessable": false,
+  "reason": "The concept is about drawing and identifying points, lines, rays, angles, and perpendicular or parallel lines in figures. Its core skill is recognizing and drawing these objects, which relies on a figure or a construction, and the rules forbid referring to figures. Short text questions with a single numeric answer can only check narrow sub-skills, such as counting angles or endpoints of a described object, not the concept as a whole. So the concept is marked as not assessable in full.",
+  "questions": []
+}

@@ -1,0 +1,237 @@
+{
+  "concept": "ccss_4_nbt_b_5",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_4_nbt_b_5__g1",
+      "concept": "ccss_4_nbt_b_5",
+      "text": {
+        "en": "A shop sells 1507 cartons of juice. Each carton holds 4 cups. How many cups of juice are there in total?",
+        "de": "Ein Laden verkauft 1507 Kartons Saft. Jeder Karton enthält 4 Becher. Wie viele Becher Saft gibt es insgesamt?",
+        "tr": "Bir dükkan 1507 karton meyve suyu satıyor. Her kartonda 4 bardak vardır. Toplamda kaç bardak meyve suyu vardır?",
+        "es": "Una tienda vende 1507 cartones de jugo. Cada cartón tiene 4 tazas. ¿Cuántas tazas de jugo hay en total?"
+      },
+      "answer": "6028",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "carton",
+          "text": {
+            "en": "carton",
+            "de": "Karton",
+            "tr": "karton",
+            "es": "cartón"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nbt_b_5__g2",
+      "concept": "ccss_4_nbt_b_5",
+      "text": {
+        "en": "A rectangle is 23 cm long and 14 cm wide. What is its area in square centimetres?",
+        "de": "Ein Rechteck ist 23 cm lang und 14 cm breit. Wie groß ist sein Flächeninhalt in Quadratzentimetern?",
+        "tr": "Bir dikdörtgenin uzunluğu 23 cm, genişliği 14 cm'dir. Alanı kaç santimetre karedir?",
+        "es": "Un rectángulo mide 23 cm de largo y 14 cm de ancho. ¿Cuál es su área en centímetros cuadrados?"
+      },
+      "answer": "322",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "area",
+          "text": {
+            "en": "area",
+            "de": "Flächeninhalt",
+            "tr": "alan",
+            "es": "área"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nbt_b_5__g3",
+      "concept": "ccss_4_nbt_b_5",
+      "text": {
+        "en": "Find the product of 35 and 12.",
+        "de": "Finde das Produkt von 35 und 12.",
+        "tr": "35 ile 12'nin çarpımını bulun.",
+        "es": "Halla el producto de 35 y 12."
+      },
+      "answer": "420",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "product",
+          "text": {
+            "en": "product",
+            "de": "Produkt",
+            "tr": "çarpım",
+            "es": "producto"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nbt_b_5__g4",
+      "concept": "ccss_4_nbt_b_5",
+      "text": {
+        "en": "What is 40 multiplied by 60?",
+        "de": "Was ist 40 mal 60?",
+        "tr": "40 ile 60'ın çarpımı kaçtır?",
+        "es": "¿Cuánto es 40 multiplicado por 60?"
+      },
+      "answer": "2400",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nbt_b_5__g5",
+      "concept": "ccss_4_nbt_b_5",
+      "text": {
+        "en": "A box holds 1200 pencils. How many pencils are in 3 boxes?",
+        "de": "Eine Kiste enthält 1200 Bleistifte. Wie viele Bleistifte sind in 3 Kisten?",
+        "tr": "Bir kutuda 1200 kalem vardır. 3 kutuda kaç kalem vardır?",
+        "es": "Una caja contiene 1200 lápices. ¿Cuántos lápices hay en 3 cajas?"
+      },
+      "answer": "3600",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nbt_b_5__g6",
+      "concept": "ccss_4_nbt_b_5",
+      "text": {
+        "en": "A box holds 2400 pencils. How many pencils are in 4 boxes?",
+        "de": "Eine Kiste enthält 2400 Bleistifte. Wie viele Bleistifte sind in 4 Kisten?",
+        "tr": "Bir kutuda 2400 kalem vardır. 4 kutuda kaç kalem vardır?",
+        "es": "Una caja contiene 2400 lápices. ¿Cuántos lápices hay en 4 cajas?"
+      },
+      "answer": "9600",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nbt_b_5__g7",
+      "concept": "ccss_4_nbt_b_5",
+      "text": {
+        "en": "A shop sells 2034 cartons of juice. Each carton holds 3 cups. How many cups of juice are there in total?",
+        "de": "Ein Laden verkauft 2034 Kartons Saft. Jeder Karton enthält 3 Becher. Wie viele Becher Saft gibt es insgesamt?",
+        "tr": "Bir dükkan 2034 karton meyve suyu satıyor. Her kartonda 3 bardak vardır. Toplamda kaç bardak meyve suyu vardır?",
+        "es": "Una tienda vende 2034 cartones de jugo. Cada cartón tiene 3 tazas. ¿Cuántas tazas de jugo hay en total?"
+      },
+      "answer": "6102",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "carton",
+          "text": {
+            "en": "carton",
+            "de": "Karton",
+            "tr": "karton",
+            "es": "cartón"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nbt_b_5__g8",
+      "concept": "ccss_4_nbt_b_5",
+      "text": {
+        "en": "Find the product of 24 and 13.",
+        "de": "Finde das Produkt von 24 und 13.",
+        "tr": "24 ile 13'ün çarpımını bulun.",
+        "es": "Halla el producto de 24 y 13."
+      },
+      "answer": "312",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "product",
+          "text": {
+            "en": "product",
+            "de": "Produkt",
+            "tr": "çarpım",
+            "es": "producto"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "concept": "ccss_hsa_rei_b_4_b",
+  "assessable": true,
+  "stats": {
+    "candidates": 13,
+    "rejected_by_code": 2,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_hsa_rei_b_4_b__g1",
+      "concept": "ccss_hsa_rei_b_4_b",
+      "text": {
+        "en": "Find the positive solution of $x^2 = 81$.",
+        "de": "Finde die positive Lösung von $x^2 = 81$.",
+        "tr": "$x^2 = 81$ denkleminin pozitif çözümünü bulun.",
+        "es": "Encuentra la solución positiva de $x^2 = 81$."
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "positive_solution",
+          "text": {
+            "en": "positive solution",
+            "de": "positive Lösung",
+            "tr": "pozitif çözümünü",
+            "es": "solución positiva"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_rei_b_4_b__g2",
+      "concept": "ccss_hsa_rei_b_4_b",
+      "text": {
+        "en": "Find the larger solution of $x^2 - 7x + 12 = 0$.",
+        "de": "Finde die größere Lösung von $x^2 - 7x + 12 = 0$.",
+        "tr": "$x^2 - 7x + 12 = 0$ denkleminin büyük çözümünü bulun.",
+        "es": "Encuentra la solución mayor de $x^2 - 7x + 12 = 0$."
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "larger_solution",
+          "text": {
+            "en": "larger solution",
+            "de": "größere Lösung",
+            "tr": "büyük çözümünü",
+            "es": "solución mayor"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_rei_b_4_b__g3",
+      "concept": "ccss_hsa_rei_b_4_b",
+      "text": {
+        "en": "Find the larger solution of $x^2 - 8x + 15 = 0$.",
+        "de": "Finde die größere Lösung von $x^2 - 8x + 15 = 0$.",
+        "tr": "$x^2 - 8x + 15 = 0$ denkleminin büyük çözümünü bulun.",
+        "es": "Encuentra la solución mayor de $x^2 - 8x + 15 = 0$."
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "larger_solution",
+          "text": {
+            "en": "larger solution",
+            "de": "größere Lösung",
+            "tr": "büyük çözümünü",
+            "es": "solución mayor"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_rei_b_4_b__g4",
+      "concept": "ccss_hsa_rei_b_4_b",
+      "text": {
+        "en": "Solve $x^2 + 4x - 5 = 0$ by completing the square. Find the solution that is larger than zero.",
+        "de": "Löse $x^2 + 4x - 5 = 0$ durch quadratisches Ergänzen. Finde die Lösung, die größer als null ist.",
+        "tr": "$x^2 + 4x - 5 = 0$ denklemini tam kare tamamlama yöntemiyle çözün. Sıfırdan büyük olan çözümü bulun.",
+        "es": "Resuelve $x^2 + 4x - 5 = 0$ completando el cuadrado. Encuentra la solución que es mayor que cero."
+      },
+      "answer": "1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "completing_the_square",
+          "text": {
+            "en": "completing the square",
+            "de": "quadratisches Ergänzen",
+            "tr": "tam kare tamamlama",
+            "es": "completando el cuadrado"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_rei_b_4_b__g5",
+      "concept": "ccss_hsa_rei_b_4_b",
+      "text": {
+        "en": "Find the positive solution of $x^2 = 49$.",
+        "de": "Finde die positive Lösung von $x^2 = 49$.",
+        "tr": "$x^2 = 49$ denkleminin pozitif çözümünü bulun.",
+        "es": "Encuentra la solución positiva de $x^2 = 49$."
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "positive_solution",
+          "text": {
+            "en": "positive solution",
+            "de": "positive Lösung",
+            "tr": "pozitif çözümünü",
+            "es": "solución positiva"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_rei_b_4_b__g6",
+      "concept": "ccss_hsa_rei_b_4_b",
+      "text": {
+        "en": "Find the solution of $x^2 + 2x - 3 = 0$ that is greater than zero.",
+        "de": "Finde die Lösung von $x^2 + 2x - 3 = 0$, die größer als null ist.",
+        "tr": "$x^2 + 2x - 3 = 0$ denkleminin sıfırdan büyük olan çözümünü bulun.",
+        "es": "Encuentra la solución de $x^2 + 2x - 3 = 0$ que es mayor que cero."
+      },
+      "answer": "1",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_rei_b_4_b__g7",
+      "concept": "ccss_hsa_rei_b_4_b",
+      "text": {
+        "en": "Find the solution of $({x} + 3)^2 = 16$ that is greater than zero.",
+        "de": "Finde die Lösung von $({x} + 3)^2 = 16$, die größer als null ist.",
+        "tr": "$({x} + 3)^2 = 16$ denkleminin sıfırdan büyük olan çözümünü bulun.",
+        "es": "Encuentra la solución de $({x} + 3)^2 = 16$ que es mayor que cero."
+      },
+      "answer": "1",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "greater_than_zero",
+          "text": {
+            "en": "greater than zero",
+            "de": "größer als null",
+            "tr": "sıfırdan büyük",
+            "es": "mayor que cero"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsa_rei_b_4_b__g8",
+      "concept": "ccss_hsa_rei_b_4_b",
+      "text": {
+        "en": "Find the solution of $({x} + 2)^2 = 36$ that is greater than zero.",
+        "de": "Finde die Lösung von $({x} + 2)^2 = 36$, die größer als null ist.",
+        "tr": "$({x} + 2)^2 = 36$ denkleminin sıfırdan büyük olan çözümünü bulun.",
+        "es": "Encuentra la solución de $({x} + 2)^2 = 36$ que es mayor que cero."
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "greater_than_zero",
+          "text": {
+            "en": "greater than zero",
+            "de": "größer als null",
+            "tr": "sıfırdan büyük",
+            "es": "mayor que cero"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

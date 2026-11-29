@@ -1,0 +1,339 @@
+{
+  "concept": "ccss_7_ee_a_1",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_7_ee_a_1_2",
+      "concept": "ccss_7_ee_a_1",
+      "answer": "-5",
+      "answer_type": "integer",
+      "text": {
+        "de": "Berechne den Wert des Terms im Kopf. $2 - (3 + 4)$",
+        "en": "Find the value of the expression mentally. $2 - (3 + 4)$",
+        "tr": "Aşağıdaki ifadenin değerini zihinden bul. $2 - (3 + 4)$",
+        "es": "Calcula mentalmente el valor de la expresión. $2 - (3 + 4)$"
+      },
+      "key_terms": [
+        {
+          "id": "expression",
+          "text": {
+            "de": "Term",
+            "en": "expression",
+            "tr": "ifade",
+            "es": "expresión"
+          }
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "im_6_8",
+      "source_ref": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 6, Lesson 19, Activity 19.1 (Number Talk: Parentheses), part 4",
+        "url": "https://im.kendallhunt.com/MS/students/2/6/19/index.html"
+      },
+      "origin": "imported",
+      "review": "human"
+    },
+    {
+      "id": "ccss_7_ee_a_1_3",
+      "concept": "ccss_7_ee_a_1",
+      "answer": "-10",
+      "answer_type": "integer",
+      "text": {
+        "de": "Berechne den Wert des Terms im Kopf. $2 - 3 \\cdot 4$",
+        "en": "Find the value of the expression mentally. $2 - 3 \\cdot 4$",
+        "tr": "Aşağıdaki ifadenin değerini zihinden hesapla. $2 - 3 \\cdot 4$",
+        "es": "Calcula mentalmente el valor de la expresión. $2 - 3 \\cdot 4$"
+      },
+      "key_terms": [
+        {
+          "id": "expression",
+          "text": {
+            "de": "Term",
+            "en": "expression",
+            "tr": "ifade",
+            "es": "expresión"
+          }
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "im_6_8",
+      "source_ref": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 6, Lesson 19, Activity 19.1 (Number Talk: Parentheses), part 3",
+        "url": "https://im.kendallhunt.com/MS/students/2/6/19/index.html"
+      },
+      "origin": "imported",
+      "review": "human"
+    },
+    {
+      "id": "ccss_7_ee_a_1__g1",
+      "concept": "ccss_7_ee_a_1",
+      "text": {
+        "en": "Expand $\\frac{2}{3}(3x - 6)$. What is the coefficient of $x$ in the result?",
+        "de": "Multipliziere $\\frac{2}{3}(3x - 6)$ aus. Was ist der Koeffizient von $x$ im Ergebnis?",
+        "tr": "$\\frac{2}{3}(3x - 6)$ ifadesini açın. Sonucda $x$'in katsayısı nedir?",
+        "es": "Desarrolla $\\frac{2}{3}(3x - 6)$. ¿Cuál es el coeficiente de $x$ en el resultado?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "coefficient",
+          "text": {
+            "en": "coefficient",
+            "de": "Koeffizient",
+            "tr": "katsayısı",
+            "es": "coeficiente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ee_a_1__g2",
+      "concept": "ccss_7_ee_a_1",
+      "text": {
+        "en": "Factor $ 6x + 9$ by taking out the greatest common factor. What is the number outside the brackets?",
+        "de": "Klammere $ 6x + 9$ aus, indem du den größten gemeinsamen Faktor ausklammerst. Welche Zahl steht vor der Klammer?",
+        "tr": "$ 6x + 9$ ifadesini en büyük ortak çarpanı parantezin dışına alarak çarpanlarına ayırın. Parantezin dışındaki sayı nedir?",
+        "es": "Factoriza $ 6x + 9$ sacando el máximo común divisor. ¿Cuál es el número fuera del paréntesis?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "factor",
+          "text": {
+            "en": "Factor",
+            "de": "Faktor",
+            "tr": "çarpanlarına ayırın",
+            "es": "Factoriza"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ee_a_1__g3",
+      "concept": "ccss_7_ee_a_1",
+      "text": {
+        "en": "Simplify $(5x - 3) - (2x - 7)$. What is the constant term?",
+        "de": "Vereinfache $(5x - 3) - (2x - 7)$. Was ist das konstante Glied?",
+        "tr": "$(5x - 3) - (2x - 7)$ ifadesini sadeleştirin. Sabit terim nedir?",
+        "es": "Simplifica $(5x - 3) - (2x - 7)$. ¿Cuál es el término independiente?"
+      },
+      "answer": "4",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "constant_term",
+          "text": {
+            "en": "constant term",
+            "de": "konstante Glied",
+            "tr": "Sabit terim",
+            "es": "término independiente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ee_a_1__g4",
+      "concept": "ccss_7_ee_a_1",
+      "text": {
+        "en": "Simplify $(7x + 1) + (-2x - 6)$. What is the coefficient of $x$?",
+        "de": "Vereinfache $(7x + 1) + (-2x - 6)$. Was ist der Koeffizient von $x$?",
+        "tr": "$(7x + 1) + (-2x - 6)$ ifadesini sadeleştirin. $x$'in katsayısı nedir?",
+        "es": "Simplifica $(7x + 1) + (-2x - 6)$. ¿Cuál es el coeficiente de $x$?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "coefficient",
+          "text": {
+            "en": "coefficient",
+            "de": "Koeffizient",
+            "tr": "katsayısı",
+            "es": "coeficiente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ee_a_1__g5",
+      "concept": "ccss_7_ee_a_1",
+      "text": {
+        "en": "Simplify $(3x + 5) + (4x - 2)$. What is the coefficient of $x$?",
+        "de": "Vereinfache $(3x + 5) + (4x - 2)$. Was ist der Koeffizient von $x$?",
+        "tr": "$(3x + 5) + (4x - 2)$ ifadesini sadeleştirin. $x$'in katsayısı nedir?",
+        "es": "Simplifica $(3x + 5) + (4x - 2)$. ¿Cuál es el coeficiente de $x$?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "coefficient",
+          "text": {
+            "en": "coefficient",
+            "de": "Koeffizient",
+            "tr": "katsayısı",
+            "es": "coeficiente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ee_a_1__g6",
+      "concept": "ccss_7_ee_a_1",
+      "text": {
+        "en": "Simplify $(8x - 4) - (3x - 1)$. What is the constant term?",
+        "de": "Vereinfache $(8x - 4) - (3x - 1)$. Was ist das konstante Glied?",
+        "tr": "$(8x - 4) - (3x - 1)$ ifadesini sadeleştirin. Sabit terim nedir?",
+        "es": "Simplifica $(8x - 4) - (3x - 1)$. ¿Cuál es el término independiente?"
+      },
+      "answer": "-3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "constant_term",
+          "text": {
+            "en": "constant term",
+            "de": "konstante Glied",
+            "tr": "Sabit terim",
+            "es": "término independiente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ee_a_1__g7",
+      "concept": "ccss_7_ee_a_1",
+      "text": {
+        "en": "Factor $ 10x + 15$ by taking out the greatest common factor. What is the number outside the brackets?",
+        "de": "Klammere $ 10x + 15$ aus, indem du den größten gemeinsamen Faktor ausklammerst. Welche Zahl steht vor der Klammer?",
+        "tr": "$ 10x + 15$ ifadesini en büyük ortak çarpanı parantezin dışına alarak çarpanlarına ayırın. Parantezin dışındaki sayı nedir?",
+        "es": "Factoriza $ 10x + 15$ sacando el máximo común divisor. ¿Cuál es el número fuera del paréntesis?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "factor",
+          "text": {
+            "en": "Factor",
+            "de": "Faktor",
+            "tr": "çarpanlarına ayırın",
+            "es": "Factoriza"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_ee_a_1__g8",
+      "concept": "ccss_7_ee_a_1",
+      "text": {
+        "en": "Expand $\\frac{2}{3}(3x - 9)$. What is the coefficient of $x$ in the result?",
+        "de": "Multipliziere $\\frac{2}{3}(3x - 9)$ aus. Was ist der Koeffizient von $x$ im Ergebnis?",
+        "tr": "$\\frac{2}{3}(3x - 9)$ ifadesini açın. Sonucda $x$'in katsayısı nedir?",
+        "es": "Desarrolla $\\frac{2}{3}(3x - 9)$. ¿Cuál es el coeficiente de $x$ en el resultado?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "coefficient",
+          "text": {
+            "en": "coefficient",
+            "de": "Koeffizient",
+            "tr": "katsayısı",
+            "es": "coeficiente"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

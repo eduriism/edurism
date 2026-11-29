@@ -1,0 +1,253 @@
+{
+  "concept": "ccss_5_md_c_5_a",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_5_md_c_5_a__g2",
+      "concept": "ccss_5_md_c_5_a",
+      "text": {
+        "en": "A layer of unit cubes covers the bottom of a box. The layer has 3 rows of 5 cubes. The box is 4 layers high. How many cubes fill the box?",
+        "de": "Eine Schicht aus Einheitswürfeln bedeckt den Boden einer Kiste. Die Schicht hat 3 Reihen mit je 5 Würfeln. Die Kiste ist 4 Schichten hoch. Wie viele Würfel füllen die Kiste?",
+        "tr": "Bir kutunun dibini birim küplerden oluşan bir kat kaplıyor. Bu katta 5 küplük 3 sıra var. Kutu 4 kat yüksekliğinde. Kutuyu kaç küp doldurur?",
+        "es": "Una capa de cubos unitarios cubre el fondo de una caja. La capa tiene 3 filas de 5 cubos. La caja tiene 4 capas de altura. ¿Cuántos cubos llenan la caja?"
+      },
+      "answer": "60",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "layer",
+          "text": {
+            "en": "layer",
+            "de": "Schicht",
+            "tr": "kat",
+            "es": "capa"
+          }
+        },
+        {
+          "id": "rows",
+          "text": {
+            "en": "rows",
+            "de": "Reihen",
+            "tr": "sıra",
+            "es": "filas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_c_5_a__g3",
+      "concept": "ccss_5_md_c_5_a",
+      "text": {
+        "en": "The bottom of a box is 6 cm by 2 cm. The box is 7 cm high. What is the volume of the box in cubic centimetres?",
+        "de": "Der Boden einer Kiste ist 6 cm mal 2 cm groß. Die Kiste ist 7 cm hoch. Wie groß ist das Volumen der Kiste in Kubikzentimetern?",
+        "tr": "Bir kutunun tabanı 6 cm ile 2 cm boyutundadır. Kutunun yüksekliği 7 cm'dir. Kutunun hacmi kaç santimetreküptür?",
+        "es": "El fondo de una caja mide 6 cm por 2 cm. La caja tiene 7 cm de altura. ¿Cuál es el volumen de la caja en centímetros cúbicos?"
+      },
+      "answer": "84",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "volume",
+          "text": {
+            "en": "volume",
+            "de": "Volumen",
+            "tr": "hacmi",
+            "es": "volumen"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_c_5_a__g4",
+      "concept": "ccss_5_md_c_5_a",
+      "text": {
+        "en": "The bottom of a box is 5 cm by 4 cm. The box is 3 cm high. What is the volume of the box in cubic centimetres?",
+        "de": "Der Boden einer Kiste ist 5 cm mal 4 cm groß. Die Kiste ist 3 cm hoch. Wie groß ist das Volumen der Kiste in Kubikzentimetern?",
+        "tr": "Bir kutunun tabanı 5 cm x 4 cm. Kutunun yüksekliği 3 cm. Kutunun hacmi kaç santimetreküp?",
+        "es": "El fondo de una caja mide 5 cm por 4 cm. La caja tiene 3 cm de altura. ¿Cuál es el volumen de la caja en centímetros cúbicos?"
+      },
+      "answer": "60",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "volume",
+          "text": {
+            "en": "volume",
+            "de": "Volumen",
+            "tr": "hacmi",
+            "es": "volumen"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_c_5_a__g5",
+      "concept": "ccss_5_md_c_5_a",
+      "text": {
+        "en": "A box is 5 cm long, 2 cm wide and 3 cm high. How many 1 cm cubes fill the box exactly?",
+        "de": "Eine Kiste ist 5 cm lang, 2 cm breit und 3 cm hoch. Wie viele Würfel mit 1 cm Kantenlänge füllen die Kiste genau aus?",
+        "tr": "Bir kutu 5 cm uzunluğunda, 2 cm genişliğinde ve 3 cm yüksekliğindedir. Kutuyu tam olarak kaç tane 1 cm'lik küp doldurur?",
+        "es": "Una caja mide 5 cm de largo, 2 cm de ancho y 3 cm de alto. ¿Cuántos cubos de 1 cm llenan la caja exactamente?"
+      },
+      "answer": "30",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "cube",
+          "text": {
+            "en": "cubes",
+            "de": "Würfel",
+            "tr": "küp",
+            "es": "cubos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_c_5_a__g6",
+      "concept": "ccss_5_md_c_5_a",
+      "text": {
+        "en": "A box is 2 units long, 3 units wide and 5 units high. Find its volume by multiplying the three edge lengths.",
+        "de": "Eine Kiste ist 2 Einheiten lang, 3 Einheiten breit und 5 Einheiten hoch. Berechne ihr Volumen, indem du die drei Kantenlängen miteinander multiplizierst.",
+        "es": "Una caja mide 2 unidades de largo, 3 unidades de ancho y 5 unidades de alto. Halla su volumen multiplicando las tres longitudes de las aristas.",
+        "tr": "Bir kutunun uzunluğu 2 birim, genişliği 3 birim ve yüksekliği 5 birimdir. Üç kenar uzunluğunu çarparak hacmini bulun."
+      },
+      "answer": "30",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "edge",
+          "text": {
+            "en": "edge lengths",
+            "de": "Kanten",
+            "es": "aristas",
+            "tr": "kenar uzunluğu"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "es": "machine",
+        "tr": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_c_5_a__g7",
+      "concept": "ccss_5_md_c_5_a",
+      "text": {
+        "en": "A box is 4 cm long, 3 cm wide and 2 cm high. How many 1 cm cubes fill the box exactly?",
+        "de": "Eine Kiste ist 4 cm lang, 3 cm breit und 2 cm hoch. Wie viele Würfel mit 1 cm Kantenlänge füllen die Kiste genau aus?",
+        "tr": "Bir kutu 4 cm uzunluğunda, 3 cm genişliğinde ve 2 cm yüksekliğindedir. Kutuyu tam olarak kaç tane 1 cm'lik küp doldurur?",
+        "es": "Una caja mide 4 cm de largo, 3 cm de ancho y 2 cm de alto. ¿Cuántos cubos de 1 cm llenan la caja exactamente?"
+      },
+      "answer": "24",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "cube",
+          "text": {
+            "en": "cubes",
+            "de": "Würfel",
+            "tr": "küp",
+            "es": "cubos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_5_md_c_5_a__g8",
+      "concept": "ccss_5_md_c_5_a",
+      "text": {
+        "en": "A layer of unit cubes covers the bottom of a box. The layer has 4 rows of 6 cubes. The box is 2 layers high. How many cubes fill the box?",
+        "de": "Eine Schicht aus Einheitswürfeln bedeckt den Boden einer Kiste. Die Schicht hat 4 Reihen mit je 6 Würfeln. Die Kiste ist 2 Schichten hoch. Wie viele Würfel füllen die Kiste?",
+        "tr": "Bir kutunun dibini birim küplerden oluşan bir kat kaplıyor. Bu katta 6 küplük 4 sıra var. Kutu 2 kat yüksekliğinde. Kutuyu kaç küp doldurur?",
+        "es": "Una capa de cubos unitarios cubre el fondo de una caja. La capa tiene 4 filas de 6 cubos. La caja tiene 2 capas de altura. ¿Cuántos cubos llenan la caja?"
+      },
+      "answer": "48",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "layer",
+          "text": {
+            "en": "layer",
+            "de": "Schicht",
+            "tr": "kat",
+            "es": "capa"
+          }
+        },
+        {
+          "id": "rows",
+          "text": {
+            "en": "rows",
+            "de": "Reihen",
+            "tr": "sıra",
+            "es": "filas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

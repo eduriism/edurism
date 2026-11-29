@@ -1,0 +1,267 @@
+{
+  "concept": "ccss_7_g_a_1",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 3,
+    "accepted_by_check": 11
+  },
+  "questions": [
+    {
+      "id": "ccss_7_g_a_1__g1",
+      "concept": "ccss_7_g_a_1",
+      "text": {
+        "en": "On a scale drawing, 1 cm stands for 2 m in real life. A wall is 7 cm long on the drawing. How long is the real wall in metres?",
+        "de": "Auf einer Maßstabszeichnung entsprechen 1 cm in Wirklichkeit 2 m. Eine Wand ist auf der Zeichnung 7 cm lang. Wie lang ist die echte Wand in Metern?",
+        "tr": "Bir ölçekli çizimde 1 cm, gerçek hayatta 2 m'yi temsil eder. Çizimde bir duvar 7 cm uzunluğundadır. Gerçek duvar kaç metre uzunluğundadır?",
+        "es": "En un dibujo a escala, 1 cm representa 2 m en la vida real. Una pared mide 7 cm de largo en el dibujo. ¿Cuánto mide la pared real en metros?"
+      },
+      "answer": "14",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "scale_drawing",
+          "text": {
+            "en": "scale drawing",
+            "de": "Maßstabszeichnung",
+            "tr": "ölçekli çizim",
+            "es": "dibujo a escala"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_g_a_1__g2",
+      "concept": "ccss_7_g_a_1",
+      "text": {
+        "en": "A map uses a scale of 1 cm to 4 km. Two towns are 6 cm apart on the map. How many kilometres apart are they in real life?",
+        "de": "Eine Karte hat den Maßstab 1 cm zu 4 km. Zwei Orte sind auf der Karte 6 cm voneinander entfernt. Wie viele Kilometer sind sie in Wirklichkeit voneinander entfernt?",
+        "tr": "Bir harita 1 cm için 4 km ölçeğini kullanır. Haritada iki kasaba 6 cm uzaklıktadır. Gerçek hayatta birbirlerine kaç kilometre uzaklıktadırlar?",
+        "es": "Un mapa usa una escala de 1 cm a 4 km. Dos pueblos están a 6 cm de distancia en el mapa. ¿A cuántos kilómetros están uno del otro en la vida real?"
+      },
+      "answer": "24",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "scale",
+          "text": {
+            "en": "scale",
+            "de": "Maßstab",
+            "tr": "ölçek",
+            "es": "escala"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_g_a_1__g3",
+      "concept": "ccss_7_g_a_1",
+      "text": {
+        "en": "A map uses a scale of 1 cm to 10 km. Two towns are 3 cm apart on the map. How many kilometres apart are they in real life?",
+        "de": "Eine Karte hat den Maßstab 1 cm zu 10 km. Zwei Orte sind auf der Karte 3 cm voneinander entfernt. Wie viele Kilometer sind sie in Wirklichkeit voneinander entfernt?",
+        "tr": "Bir harita 1 cm için 10 km ölçeğini kullanır. Haritada iki kasaba 3 cm uzaklıktadır. Gerçek hayatta birbirlerine kaç kilometre uzaklıktadırlar?",
+        "es": "Un mapa usa una escala de 1 cm a 10 km. Dos pueblos están a 3 cm de distancia en el mapa. ¿A cuántos kilómetros están uno del otro en la vida real?"
+      },
+      "answer": "30",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "scale",
+          "text": {
+            "en": "scale",
+            "de": "Maßstab",
+            "tr": "ölçek",
+            "es": "escala"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_g_a_1__g4",
+      "concept": "ccss_7_g_a_1",
+      "text": {
+        "en": "A room is 5 m long. On a plan, it is drawn 4 cm long. What is the scale of the plan in metres for each 1 cm?",
+        "de": "Ein Raum ist 5 m lang. Auf einem Plan ist er 4 cm lang gezeichnet. Welchen Maßstab hat der Plan in Metern für jeweils 1 cm?",
+        "tr": "Bir oda 5 m uzunluğundadır. Bir planda 4 cm uzunluğunda çizilmiştir. Planın ölçeği, her 1 cm için kaç metredir?",
+        "es": "Una habitación mide 5 m de largo. En un plano, se dibuja de 4 cm de largo. ¿Cuál es la escala del plano en metros por cada 1 cm?"
+      },
+      "answer": "1.25",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "plan",
+          "text": {
+            "en": "plan",
+            "de": "Plan",
+            "tr": "plan",
+            "es": "plano"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_g_a_1__g5",
+      "concept": "ccss_7_g_a_1",
+      "text": {
+        "en": "A room is 9 m long. On a plan, it is drawn 6 cm long. What is the scale of the plan in metres for each 1 cm?",
+        "de": "Ein Raum ist 9 m lang. Auf einem Plan ist er 6 cm lang gezeichnet. Welchen Maßstab hat der Plan in Metern für jeweils 1 cm?",
+        "tr": "Bir oda 9 m uzunluğundadır. Bir planda 6 cm uzunluğunda çizilmiştir. Planın ölçeği, her 1 cm için kaç metredir?",
+        "es": "Una habitación mide 9 m de largo. En un plano, se dibuja de 6 cm de largo. ¿Cuál es la escala del plano en metros por cada 1 cm?"
+      },
+      "answer": "1.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "plan",
+          "text": {
+            "en": "plan",
+            "de": "Plan",
+            "tr": "plan",
+            "es": "plano"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_g_a_1__g6",
+      "concept": "ccss_7_g_a_1",
+      "text": {
+        "en": "On a scale drawing, 1 cm stands for 5 m in real life. A wall is 6 cm long on the drawing. How long is the real wall in metres?",
+        "de": "Auf einer Maßstabszeichnung entsprechen 1 cm in Wirklichkeit 5 m. Eine Wand ist auf der Zeichnung 6 cm lang. Wie lang ist die echte Wand in Metern?",
+        "tr": "Ölçekli bir çizimde 1 cm, gerçek hayatta 5 m'yi temsil eder. Çizimde bir duvar 6 cm uzunluğundadır. Gerçek duvar kaç metre uzunluğundadır?",
+        "es": "En un dibujo a escala, 1 cm representa 5 m en la vida real. Una pared mide 6 cm de largo en el dibujo. ¿Cuánto mide la pared real en metros?"
+      },
+      "answer": "30",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "scale_drawing",
+          "text": {
+            "en": "scale drawing",
+            "de": "Maßstabszeichnung",
+            "tr": "ölçekli çizim",
+            "es": "dibujo a escala"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_g_a_1__g7",
+      "concept": "ccss_7_g_a_1",
+      "text": {
+        "en": "A garden plan has a scale of 1 cm to 3 m. A square lawn on the plan has sides 4 cm long. What is the real area of the lawn in square metres?",
+        "de": "Ein Gartenplan hat den Maßstab 1 cm zu 3 m. Ein quadratischer Rasen auf dem Plan hat Seiten von 4 cm Länge. Wie groß ist die echte Fläche des Rasens in Quadratmetern?",
+        "tr": "Bir bahçe planının ölçeği 1 cm için 3 m'dir. Planda kare şeklinde bir çim alanın kenarları 4 cm uzunluğundadır. Çim alanın gerçek alanı kaç metrekaredir?",
+        "es": "El plano de un jardín tiene una escala de 1 cm a 3 m. Un césped cuadrado en el plano tiene lados de 4 cm de largo. ¿Cuál es el área real del césped en metros cuadrados?"
+      },
+      "answer": "144",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "square_metres",
+          "text": {
+            "en": "square metres",
+            "de": "Quadratmetern",
+            "tr": "metrekare",
+            "es": "metros cuadrados"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_g_a_1__g8",
+      "concept": "ccss_7_g_a_1",
+      "text": {
+        "en": "A garden plan has a scale of 1 cm to 2 m. A square lawn on the plan has sides 3 cm long. What is the real area of the lawn in square metres?",
+        "de": "Ein Gartenplan hat den Maßstab 1 cm zu 2 m. Ein quadratischer Rasen auf dem Plan hat Seiten von 3 cm Länge. Wie groß ist die echte Fläche des Rasens in Quadratmetern?",
+        "tr": "Bir bahçe planının ölçeği 1 cm için 2 m'dir. Planda kare şeklinde bir çim alanın kenarları 3 cm uzunluğundadır. Çim alanın gerçek alanı kaç metrekaredir?",
+        "es": "El plano de un jardín tiene una escala de 1 cm a 2 m. Un césped cuadrado en el plano tiene lados de 3 cm de largo. ¿Cuál es el área real del césped en metros cuadrados?"
+      },
+      "answer": "36",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "square_metres",
+          "text": {
+            "en": "square metres",
+            "de": "Quadratmetern",
+            "tr": "metrekare",
+            "es": "metros cuadrados"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

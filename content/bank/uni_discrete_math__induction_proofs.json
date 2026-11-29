@@ -1,0 +1,6 @@
+{
+  "concept": "uni_discrete_math__induction_proofs",
+  "assessable": false,
+  "reason": "Proof by mathematical induction requires writing a complete proof with base case and inductive step. That is an explanation task, not a single numeric answer, so it cannot be checked with a short question that has one number as its answer. The templates below are therefore empty; the concept is not assessable in this format.",
+  "questions": []
+}

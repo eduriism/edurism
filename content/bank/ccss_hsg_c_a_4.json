@@ -1,0 +1,6 @@
+{
+  "concept": "ccss_hsg_c_a_4",
+  "assessable": false,
+  "reason": "Constructing a tangent line from an outside point is a compass-and-straightedge construction (drawing), which cannot be checked by a short question with a single numeric answer. Any numeric question would test a related calculation rather than the construction itself, so the concept is not assessable under these rules.",
+  "questions": []
+}

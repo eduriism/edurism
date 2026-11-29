@@ -1,0 +1,122 @@
+{
+  "concept": "ccss_6_sp_b_4",
+  "assessable": true,
+  "stats": {
+    "candidates": 27,
+    "rejected_by_code": 0,
+    "accepted_by_check": 3
+  },
+  "questions": [
+    {
+      "id": "ccss_6_sp_b_4__g1",
+      "concept": "ccss_6_sp_b_4",
+      "text": {
+        "en": "A histogram on a number line has a bar covering the interval from 2 to 7. What is the width of this interval?",
+        "de": "Ein Histogramm auf einer Zahlengeraden hat einen Balken, der das Intervall von 2 bis 7 abdeckt. Wie groß ist die Breite dieses Intervalls?",
+        "tr": "Bir sayı doğrusu üzerindeki bir histogramda, 2 ile 7 arasındaki aralığı kaplayan bir çubuk var. Bu aralığın genişliği nedir?",
+        "es": "Un histograma en una recta numérica tiene una barra que cubre el intervalo de 2 a 7. ¿Cuál es la anchura de este intervalo?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "interval",
+          "text": {
+            "en": "interval",
+            "de": "Intervall",
+            "tr": "aralığı",
+            "es": "intervalo"
+          }
+        },
+        {
+          "id": "width",
+          "text": {
+            "en": "width",
+            "de": "Breite",
+            "tr": "genişliği",
+            "es": "anchura"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_sp_b_4__g2",
+      "concept": "ccss_6_sp_b_4",
+      "text": {
+        "en": "A histogram on a number line has a bar covering the interval from 3/4 to 2. What is the width of this interval?"
+      },
+      "answer": "1.25",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "interval",
+          "text": {
+            "en": "interval"
+          }
+        },
+        {
+          "id": "width",
+          "text": {
+            "en": "width"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_6_sp_b_4__g3",
+      "concept": "ccss_6_sp_b_4",
+      "text": {
+        "en": "A histogram on a number line has a bar covering the interval from 1.5 to 4. What is the width of this interval?",
+        "de": "Ein Histogramm auf einer Zahlengeraden hat einen Balken, der das Intervall von 1,5 bis 4 abdeckt. Wie groß ist die Breite dieses Intervalls?",
+        "tr": "Sayı doğrusu üzerindeki bir histogramda, 1,5 ile 4 arasındaki aralığı kaplayan bir çubuk var. Bu aralığın genişliği nedir?",
+        "es": "Un histograma en una recta numérica tiene una barra que cubre el intervalo de 1,5 a 4. ¿Cuál es la anchura de este intervalo?"
+      },
+      "answer": "2.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "interval",
+          "text": {
+            "en": "interval",
+            "de": "Intervall",
+            "tr": "aralığı",
+            "es": "intervalo"
+          }
+        },
+        {
+          "id": "width",
+          "text": {
+            "en": "width",
+            "de": "Breite",
+            "tr": "genişliği",
+            "es": "anchura"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "concept": "ccss_4_nbt_b_4",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_4_nbt_b_4__g1",
+      "concept": "ccss_4_nbt_b_4",
+      "text": {
+        "en": "A water tank held 7304 litres. After 2857 litres were used, how many litres are left?",
+        "de": "Ein Wassertank enthielt 7304 Liter. Nachdem 2857 Liter verbraucht wurden, wie viele Liter sind noch übrig?",
+        "tr": "Bir su deposunda 7304 litre su vardı. 2857 litre kullanıldıktan sonra kaç litre kaldı?",
+        "es": "Un depósito de agua contenía 7304 litros. Después de usar 2857 litros, ¿cuántos litros quedan?"
+      },
+      "answer": "4447",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "litres",
+          "text": {
+            "en": "litres",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nbt_b_4__g2",
+      "concept": "ccss_4_nbt_b_4",
+      "text": {
+        "en": "Find the sum of 5126 and 1894.",
+        "de": "Berechne die Summe von 5126 und 1894.",
+        "tr": "5126 ile 1894'ün toplamını bulun.",
+        "es": "Halla la suma de 5126 y 1894."
+      },
+      "answer": "7020",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sum",
+          "text": {
+            "en": "sum",
+            "de": "Summe",
+            "tr": "toplamını",
+            "es": "suma"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nbt_b_4__g3",
+      "concept": "ccss_4_nbt_b_4",
+      "text": {
+        "en": "A shop sold 1376 apples in May and 2589 apples in June. How many apples were sold in total?",
+        "de": "Ein Laden verkaufte im Mai 1376 Äpfel und im Juni 2589 Äpfel. Wie viele Äpfel wurden insgesamt verkauft?",
+        "tr": "Bir dükkân Mayıs ayında 1376 elma, Haziran ayında 2589 elma sattı. Toplam kaç elma satıldı?",
+        "es": "Una tienda vendió 1376 manzanas en mayo y 2589 manzanas en junio. ¿Cuántas manzanas se vendieron en total?"
+      },
+      "answer": "3965",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "total",
+          "text": {
+            "en": "total",
+            "de": "insgesamt",
+            "tr": "Toplam",
+            "es": "total"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nbt_b_4__g4",
+      "concept": "ccss_4_nbt_b_4",
+      "text": {
+        "en": "Find the value of 1468 + 2375 + 986.",
+        "de": "Berechne den Wert von 1468 + 2375 + 986.",
+        "es": "Halla el valor de 1468 + 2375 + 986."
+      },
+      "answer": "4829",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nbt_b_4__g5",
+      "concept": "ccss_4_nbt_b_4",
+      "text": {
+        "en": "A shop sold 4815 apples in May and 3247 apples in June. How many apples were sold in total?",
+        "de": "Ein Laden verkaufte im Mai 4815 Äpfel und im Juni 3247 Äpfel. Wie viele Äpfel wurden insgesamt verkauft?",
+        "tr": "Bir dükkân Mayıs ayında 4815 elma, Haziran ayında 3247 elma sattı. Toplam kaç elma satıldı?",
+        "es": "Una tienda vendió 4815 manzanas en mayo y 3247 manzanas en junio. ¿Cuántas manzanas se vendieron en total?"
+      },
+      "answer": "8062",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "total",
+          "text": {
+            "en": "total",
+            "de": "insgesamt",
+            "tr": "Toplam",
+            "es": "total"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nbt_b_4__g6",
+      "concept": "ccss_4_nbt_b_4",
+      "text": {
+        "en": "What is 4003 minus 1268?",
+        "de": "Was ist 4003 minus 1268?",
+        "tr": "4003 eksi 1268 kaçtır?",
+        "es": "¿Cuánto es 4003 menos 1268?"
+      },
+      "answer": "2735",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "minus",
+          "text": {
+            "en": "minus",
+            "de": "minus",
+            "tr": "eksi",
+            "es": "menos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nbt_b_4__g7",
+      "concept": "ccss_4_nbt_b_4",
+      "text": {
+        "en": "Find the sum of 3478 and 2965.",
+        "de": "Berechne die Summe von 3478 und 2965.",
+        "tr": "3478 ile 2965'in toplamını bulun.",
+        "es": "Halla la suma de 3478 y 2965."
+      },
+      "answer": "6443",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sum",
+          "text": {
+            "en": "sum",
+            "de": "Summe",
+            "tr": "toplamını",
+            "es": "suma"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_nbt_b_4__g8",
+      "concept": "ccss_4_nbt_b_4",
+      "text": {
+        "en": "What is 5210 minus 2837?",
+        "de": "Was ist 5210 minus 2837?",
+        "tr": "5210 eksi 2837 kaça eşittir?",
+        "es": "¿Cuánto es 5210 menos 2837?"
+      },
+      "answer": "2373",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "minus",
+          "text": {
+            "en": "minus",
+            "de": "minus",
+            "tr": "eksi",
+            "es": "menos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

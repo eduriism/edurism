@@ -1,0 +1,227 @@
+{
+  "concept": "ccss_1_nbt_a_1",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 3,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_1_nbt_a_1__g1",
+      "concept": "ccss_1_nbt_a_1",
+      "text": {
+        "en": "There are 109 apples in a basket. What number is 109 plus 10?",
+        "de": "In einem Korb liegen 109 Äpfel. Welche Zahl ist 109 plus 10?",
+        "tr": "Bir sepette 109 elma var. 109 artı 10 kaç eder?",
+        "es": "Hay 109 manzanas en una canasta. ¿Qué número es 109 más 10?"
+      },
+      "answer": "119",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_nbt_a_1__g2",
+      "concept": "ccss_1_nbt_a_1",
+      "text": {
+        "en": "Count on by ones. What number comes right after 108?",
+        "de": "Zähle in Einerschritten weiter. Welche Zahl kommt direkt nach 108?",
+        "tr": "Birer birer ileri say. 108'den hemen sonra hangi sayı gelir?",
+        "es": "Cuenta hacia adelante de uno en uno. ¿Qué número viene justo después de 108?"
+      },
+      "answer": "109",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "after",
+          "text": {
+            "en": "after",
+            "de": "nach",
+            "tr": "sonra",
+            "es": "después"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_nbt_a_1__g3",
+      "concept": "ccss_1_nbt_a_1",
+      "text": {
+        "en": "Start counting at 103 and count on by ones for 5 counts. What number do you say last?",
+        "de": "Beginne bei 103 und zähle in Einerschritten 5 Zählschritte weiter. Welche Zahl sagst du zuletzt?",
+        "tr": "103'ten saymaya başla ve birer birer 5 sayı ileri say. En son hangi sayıyı söylersin?",
+        "es": "Empieza a contar desde 103 y cuenta hacia adelante de uno en uno durante 5 conteos. ¿Qué número dices al final?"
+      },
+      "answer": "108",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "count",
+          "text": {
+            "en": "counts",
+            "de": "Zählschritte",
+            "tr": "say",
+            "es": "conteos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_nbt_a_1__g4",
+      "concept": "ccss_1_nbt_a_1",
+      "text": {
+        "en": "Count on by ones. What number is 7 more than 95?",
+        "de": "Zähle in Einerschritten weiter. Welche Zahl ist 7 mehr als 95?",
+        "tr": "Birer birer ileri say. 95'ten 7 fazla olan sayı kaçtır?",
+        "es": "Cuenta hacia adelante de uno en uno. ¿Qué número es 7 más que 95?"
+      },
+      "answer": "102",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_nbt_a_1__g5",
+      "concept": "ccss_1_nbt_a_1",
+      "text": {
+        "en": "Count on by ones. What number is 7 more than 104?",
+        "de": "Zähle in Einsern weiter. Welche Zahl ist 7 mehr als 104?",
+        "tr": "Birer birer ileri say. 104'ten 7 fazla olan sayı kaçtır?",
+        "es": "Cuenta hacia adelante de uno en uno. ¿Qué número es 7 más que 104?"
+      },
+      "answer": "111",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_nbt_a_1__g6",
+      "concept": "ccss_1_nbt_a_1",
+      "text": {
+        "en": "Start counting at 111 and count on by ones for 5 counts. What number do you say last?",
+        "de": "Beginne bei 111 und zähle in Einerschritten weiter für 5 Zählschritte. Welche Zahl sagst du zuletzt?",
+        "tr": "111'den saymaya başla ve birer birer 5 sayı ileri say. En son hangi sayıyı söylersin?",
+        "es": "Empieza a contar desde 111 y cuenta hacia adelante de uno en uno durante 5 conteos. ¿Qué número dices al final?"
+      },
+      "answer": "116",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "count",
+          "text": {
+            "en": "counts",
+            "de": "Zählschritte",
+            "tr": "say",
+            "es": "conteos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_nbt_a_1__g7",
+      "concept": "ccss_1_nbt_a_1",
+      "text": {
+        "en": "There are 98 apples in a basket. What number is 98 plus 10?",
+        "de": "In einem Korb liegen 98 Äpfel. Welche Zahl ist 98 plus 10?",
+        "tr": "Bir sepette 98 elma var. 98 artı 10 kaç eder?",
+        "es": "Hay 98 manzanas en una canasta. ¿Qué número es 98 más 10?"
+      },
+      "answer": "108",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_1_nbt_a_1__g8",
+      "concept": "ccss_1_nbt_a_1",
+      "text": {
+        "en": "Count on by ones. What number comes right after 97?",
+        "de": "Zähle in Einerschritten weiter. Welche Zahl kommt direkt nach 97?",
+        "tr": "Birer birer ileri say. 97'den hemen sonra hangi sayı gelir?",
+        "es": "Cuenta hacia adelante de uno en uno. ¿Qué número viene justo después de 97?"
+      },
+      "answer": "98",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "after",
+          "text": {
+            "en": "after",
+            "de": "nach",
+            "tr": "sonra",
+            "es": "después"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

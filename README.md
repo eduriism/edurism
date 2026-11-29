@@ -21,43 +21,34 @@ More sources, and what we must not claim: [`docs/DECISIONS.md`](docs/DECISIONS.m
 
 ## What Edurism covers today
 
-Three topics, always listed as buttons. A learner picks one, or types what they're stuck on: the search matches keywords and synonyms (no AI), **suggests the closest covered topic and asks to confirm** ("Closest topic we cover: … — is this what you need?"). It never starts a topic by itself. Each topic starts from a real problem taken from an openly licensed source.
+**Open-ended start.** The learner pastes the exercise they got wrong (optionally with their
+answer), or says what they struggle with, in any language. `POST /intake` places it on the
+concept graph and names the prerequisites that most likely failed; the learner confirms, and
+the diagnosis starts there. If it belongs to a step without exercises, or isn't maths, Edurism
+says so. The learner can also pick a step on the map themselves.
 
-| Topic | Entry problem | Target standard (Common Core) |
-|---|---|---|
-| **Conditional probability** | `entry_cond_prob` | HSS-CP.A.3 |
-| **Solving linear equations** | `entry_linear_eq` | 8.EE.C.7.b |
-| **Area of rectangles** (word problems) | `entry_area_rect` | 3.MD.C.7.b |
+| Level | Concepts in the graph | Concepts with exercises | Questions |
+|---|---|---|---|
+| School (K–8, Common Core) | 253 | 209 | 1,659 |
+| High school (Common Core) | 143 | 100 | 745 |
+| University (calculus, linear algebra, probability & statistics, discrete maths) | 79 | 63 | 442 |
 
-Below each topic, the map holds the earlier concepts that **build towards** it in the expert graph (for example, compound probability below conditional probability). The graph extract keeps at most 12 standards per topic. A concept stays in the app only if it has at least 2 sourced questions; when one is dropped, every earlier concept that no longer leads to the topic is dropped with it (links are never invented or rewired), so the shipped map is smaller than the extract. Each concept shows a short label we shortened from the official standard text; the full official statement is shown with its source. Exact counts: [`content/sources/README.md`](content/sources/README.md) (graph) and [`content/sources/QUESTIONS.md`](content/sources/QUESTIONS.md) (questions).
+Run `python -m pipeline.v3.build --check` (from `backend/`) for current numbers.
 
 ## Not covered yet
 
-- **Any other topic as a starting problem.** Edurism shows a clear **"We don't cover this topic yet"** screen that lists the three covered topics. It never shows random or unrelated sums instead.
-- **Earlier concepts as their own topic.** They appear only as steps on the map below a covered topic.
-- **Answers that aren't a single number:** algebraic expressions, multiple choice, proofs, answers with units. Answers are integers, decimals or fractions.
-- **Worked examples and multi-step repair paths.** The v1 repair paths were AI-written and were removed. In v2 a maths root gets the official standard statement for that concept, one practice question from it, and then the retry. Worked examples from curated, licensed sources are planned.
-- **Human-reviewed translations.** English is the source language; every other language is machine-translated and marked as such.
-- **Deep gaps.** The map is a slice of the expert graph (at most 12 standards per topic); a gap deeper than that shows up as the lowest concept on the map.
-- **University topics.** v2 topics are school level (grades 3–8 and high-school probability); university topics such as derivatives are not covered yet.
-- **Real learners.** No study with real learners yet; the benchmark uses simulated ones.
-- **Not modelled:** two gaps at once (one per run), learners weak in both languages, dyscalculia, anxiety, visual impairment.
+- **Answers that aren't a single number:** expressions, multiple choice, proofs, units.
+- **Human review:** generated questions are checked by code and a second AI pass; translations are machine translations, labelled "auto-translated". The university map is an AI draft (`review: ai_draft`) until a tutor reviews it.
+- **Real learners.** The benchmark uses simulated ones.
+- **Not modelled:** two gaps at once, learners weak in both languages, dyscalculia, anxiety, visual impairment.
 
-## How the content is made (curated, not generated)
+## How the content is made
 
-- **The map** comes from an expert graph: the **Math Coherence Map** by Student Achievement Partners, via the **Learning Commons Knowledge Graph v1.17.0** (progressions CC0, graph export CC BY 4.0; standards text: Common Core State Standards, CC BY 4.0 via Common Good Learning Tools). Only its directional "builds towards" links become prerequisites; we never add a link that isn't in the data. Extraction: `backend/scripts/extract_graph.py`, described in `content/sources/README.md`.
-- **Questions and entry problems** come only from cited, openly licensed sources (CC0, CC BY, CC BY-SA, MIT, US public domain; nothing NC or ND). The wording is kept as in the source; any change is marked `adapted` with a note. Answers come from the source's answer key, or are computed and verified in code. Every item carries a `source` object (name, URL, licence) in `content/content.json`. Sources used: Illustrative Mathematics curricula (CC BY 4.0) and the GSM8K dataset (MIT). Items are aligned to standards during curation; a few alignments are ours and are listed in `content/sources/QUESTIONS.md`.
-- **Credits:** [`content/SOURCES.md`](content/SOURCES.md) (graph and source credits, allowed licences) and [`content/sources/QUESTIONS.md`](content/sources/QUESTIONS.md) (every item, with its source and licence).
-
-## AI only translates (checked in code)
-
-Edurism uses AI for **one job: translating curated text** into other languages. It doesn't write questions, answers, explanations or the map.
-
-- **Before the demo:** German, Turkish and Spanish versions of everything a learner reads (questions, entry problems, key terms, concept names and statements, topic titles) are made with Amazon Bedrock (Claude Haiku, `eu-west-1`) and marked `machine`.
-- **On demand:** any other language is translated once by `POST /translate` and cached.
-- **Always labelled:** every machine translation, shipped or on demand, shows "auto-translated" in the app. No person has reviewed them yet.
-- **Every translation is checked in code before it is used:** the same numbers as the source, identical `$…$` maths, the same key-term ids with each term present in the text, and the answer never comes from the model. A translation that fails a check is retried once, then rejected, and the app keeps the class language.
-- **No AI during a diagnosis.** Choosing the next question is a Bayesian engine in the browser.
+- **School map:** the whole **Math Coherence Map** (Learning Commons Knowledge Graph v1.17.0), only its own "builds towards" links. **University map:** drafted with AI per area, checked in code (known ids, no cycles), with bridges into high-school standards.
+- **Questions:** AI writes short, text-only templates; **code computes every answer with sympy**; a second AI pass solves each question and must reach the same value; `pipeline/v3/lint.py` rejects long, visual or multi-part items. The v2 curated questions that pass these checks are kept, with their sources.
+- **Translations:** German, Turkish and Spanish are prepared and checked in code (same numbers and maths, key terms present, answer not given away); any other language is translated on demand and cached.
+- **No AI during a diagnosis.** Only intake (once, before) and translation.
+- **Credits:** one `/credits` page in the app; the registry is `sources` in `content/graph.json`. Pipeline: [`content/README.md`](content/README.md).
 
 ## Live demo
 
@@ -89,20 +80,24 @@ As of v2. "In the browser" means no server and no AI call is involved.
 
 ## Run locally
 
-Needs **Node >= 22.12** and **Python 3.11+**.
+Needs **Node >= 22.12** and **Python 3.11+**. One-time setup:
 
 ```bash
-# frontend: http://localhost:5173 (works on its own, without the backend)
-cd frontend && npm ci && npm run dev
-
-# backend: http://localhost:8000 (optional)
-cd backend && python -m venv .venv && .venv/Scripts/activate   # macOS/Linux: source .venv/bin/activate
-pip install -r requirements-dev.txt && uvicorn app.main:app --reload
+cd backend && python3.11 -m venv .venv && .venv/bin/pip install -r requirements-dev.txt && cd ..
+cd frontend && npm ci && cd ..
 ```
 
-To use the local backend from the frontend, put `VITE_API_BASE_URL=http://localhost:8000` in `frontend/.env.local`.
-Without Bedrock settings in `backend/.env` (copy `backend/.env.example`; never commit it) the API answers the
-prepared languages only, and the app falls back to the class language for any other.
+Then, from the repo root:
+
+```bash
+./dev.sh           # frontend http://localhost:5173 + backend http://127.0.0.1:8000, both auto-reload
+./dev.sh --no-ai   # same without AWS: intake is off and the start screen offers the map
+```
+
+`dev.sh` uses the AWS profile `edurism` (`~/.aws/credentials`; override with `AWS_PROFILE`) for
+Bedrock in `eu-west-1`: `POST /intake` and on-demand translation (cached in memory locally).
+It creates `frontend/.env.local` (`VITE_API_BASE_URL=http://127.0.0.1:8000`) if missing.
+Rebuilding the content: `content/README.md`.
 
 Tests: `cd backend && ruff check . && pytest`; `cd frontend && npm run lint && npm run typecheck && npm test && npm run build`.
 

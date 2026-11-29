@@ -1,0 +1,75 @@
+{
+  "concept": "uni_discrete_math__recurrence_relations",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 11
+  },
+  "questions": [
+    {
+      "id": "uni_discrete_math__recurrence_relations__g2",
+      "concept": "uni_discrete_math__recurrence_relations",
+      "text": {
+        "en": "A sequence is defined by $a_0 = 5$ and $a_{n+1} = 2a_n + 4$. What is $a_1$?",
+        "de": "Eine Folge ist definiert durch $a_0 = 5$ und $a_{n+1} = 2a_n + 4$. Was ist $a_1$?",
+        "tr": "Bir dizi $a_0 = 5$ ve $a_{n+1} = 2a_n + 4$ ile tanımlanıyor. $a_1$ nedir?",
+        "es": "Una sucesión se define por $a_0 = 5$ y $a_{n+1} = 2a_n + 4$. ¿Cuál es $a_1$?"
+      },
+      "answer": "14",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sequence",
+          "text": {
+            "en": "sequence",
+            "de": "Folge",
+            "tr": "dizi",
+            "es": "sucesión"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_discrete_math__recurrence_relations__g7",
+      "concept": "uni_discrete_math__recurrence_relations",
+      "text": {
+        "en": "A sequence is defined by $a_0 = 2$ and $a_{n+1} = 3a_n + 1$. What is $a_1$?",
+        "de": "Eine Folge ist definiert durch $a_0 = 2$ und $a_{n+1} = 3a_n + 1$. Was ist $a_1$?",
+        "tr": "Bir dizi $a_0 = 2$ ve $a_{n+1} = 3a_n + 1$ ile tanımlanıyor. $a_1$ nedir?",
+        "es": "Una sucesión se define por $a_0 = 2$ y $a_{n+1} = 3a_n + 1$. ¿Cuál es $a_1$?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "sequence",
+          "text": {
+            "en": "sequence",
+            "de": "Folge",
+            "tr": "dizi",
+            "es": "sucesión"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

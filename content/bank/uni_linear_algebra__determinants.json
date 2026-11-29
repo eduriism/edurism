@@ -1,0 +1,261 @@
+{
+  "concept": "uni_linear_algebra__determinants",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 8
+  },
+  "questions": [
+    {
+      "id": "uni_linear_algebra__determinants__g1",
+      "concept": "uni_linear_algebra__determinants",
+      "text": {
+        "en": "For which value of $k$ is the matrix $\\begin{pmatrix} 2 & 3 \\\\ 4 & k \\end{pmatrix}$ not invertible? Give the value of $k$.",
+        "de": "Für welchen Wert von $k$ ist die Matrix $\\begin{pmatrix} 2 & 3 \\\\ 4 & k \\end{pmatrix}$ nicht invertierbar? Gib den Wert von $k$ an.",
+        "tr": "$\\begin{pmatrix} 2 & 3 \\\\ 4 & k \\end{pmatrix}$ matrisinin tersi olmadığı $k$ değeri nedir? $k$ değerini verin.",
+        "es": "¿Para qué valor de $k$ la matriz $\\begin{pmatrix} 2 & 3 \\\\ 4 & k \\end{pmatrix}$ no es invertible? Indica el valor de $k$."
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "invertible",
+          "text": {
+            "en": "invertible",
+            "de": "invertierbar",
+            "tr": "tersi",
+            "es": "invertible"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__determinants__g2",
+      "concept": "uni_linear_algebra__determinants",
+      "text": {
+        "en": "For which value of $k$ is the matrix $\\begin{pmatrix} 5 & 1 \\\\ 6 & k \\end{pmatrix}$ not invertible? Give the value of $k$.",
+        "de": "Für welchen Wert von $k$ ist die Matrix $\\begin{pmatrix} 5 & 1 \\\\ 6 & k \\end{pmatrix}$ nicht invertierbar? Gib den Wert von $k$ an.",
+        "tr": "$\\begin{pmatrix} 5 & 1 \\\\ 6 & k \\end{pmatrix}$ matrisinin tersi olmadığı $k$ değeri nedir? $k$ değerini verin.",
+        "es": "¿Para qué valor de $k$ la matriz $\\begin{pmatrix} 5 & 1 \\\\ 6 & k \\end{pmatrix}$ no es invertible? Indica el valor de $k$."
+      },
+      "answer": "1.2",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "invertible",
+          "text": {
+            "en": "invertible",
+            "de": "invertierbar",
+            "tr": "tersi",
+            "es": "invertible"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__determinants__g3",
+      "concept": "uni_linear_algebra__determinants",
+      "text": {
+        "en": "A square matrix has determinant 2. If it is multiplied by 2 (every entry is multiplied by 2, and the matrix is $3 \\times 3$), what is the new determinant?",
+        "de": "Eine quadratische Matrix hat die Determinante 2. Wird sie mit 2 multipliziert (jeder Eintrag wird mit 2 multipliziert, und die Matrix ist $3 \\times 3$), wie lautet dann die neue Determinante?",
+        "es": "Una matriz cuadrada tiene determinante 2. Si se multiplica por 2 (cada elemento se multiplica por 2, y la matriz es de $3 \\times 3$), ¿cuál es el nuevo determinante?"
+      },
+      "answer": "16",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "determinant",
+          "text": {
+            "en": "determinant",
+            "de": "Determinante",
+            "es": "determinante"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__determinants__g4",
+      "concept": "uni_linear_algebra__determinants",
+      "text": {
+        "en": "Find the determinant of the matrix $\\begin{pmatrix} -2 & 3 \\\\ 5 & -4 \\end{pmatrix}$.",
+        "de": "Berechne die Determinante der Matrix $\\begin{pmatrix} -2 & 3 \\\\ 5 & -4 \\end{pmatrix}$.",
+        "tr": "$\\begin{pmatrix} -2 & 3 \\\\ 5 & -4 \\end{pmatrix}$ matrisinin determinantını bulun.",
+        "es": "Calcula el determinante de la matriz $\\begin{pmatrix} -2 & 3 \\\\ 5 & -4 \\end{pmatrix}$."
+      },
+      "answer": "-7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "determinant",
+          "text": {
+            "en": "determinant",
+            "de": "Determinante",
+            "tr": "determinantı",
+            "es": "determinante"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__determinants__g5",
+      "concept": "uni_linear_algebra__determinants",
+      "text": {
+        "en": "For which value of $k$ is the matrix $\\begin{pmatrix} 3 & -2 \\\\ 9 & k \\end{pmatrix}$ not invertible? Give the value of $k$.",
+        "de": "Für welchen Wert von $k$ ist die Matrix $\\begin{pmatrix} 3 & -2 \\\\ 9 & k \\end{pmatrix}$ nicht invertierbar? Gib den Wert von $k$ an.",
+        "tr": "$\\begin{pmatrix} 3 & -2 \\\\ 9 & k \\end{pmatrix}$ matrisinin tersi olmadığı $k$ değeri nedir? $k$ değerini verin.",
+        "es": "¿Para qué valor de $k$ la matriz $\\begin{pmatrix} 3 & -2 \\\\ 9 & k \\end{pmatrix}$ no es invertible? Indica el valor de $k$."
+      },
+      "answer": "-6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "invertible",
+          "text": {
+            "en": "invertible",
+            "de": "invertierbar",
+            "tr": "tersi",
+            "es": "invertible"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__determinants__g6",
+      "concept": "uni_linear_algebra__determinants",
+      "text": {
+        "en": "Find the determinant of the matrix $\\begin{pmatrix} 4 & -1 \\\\ 6 & 2 \\end{pmatrix}$.",
+        "de": "Berechne die Determinante der Matrix $\\begin{pmatrix} 4 & -1 \\\\ 6 & 2 \\end{pmatrix}$.",
+        "tr": "$\\begin{pmatrix} 4 & -1 \\\\ 6 & 2 \\end{pmatrix}$ matrisinin determinantını bulun.",
+        "es": "Calcula el determinante de la matriz $\\begin{pmatrix} 4 & -1 \\\\ 6 & 2 \\end{pmatrix}$."
+      },
+      "answer": "14",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "determinant",
+          "text": {
+            "en": "determinant",
+            "de": "Determinante",
+            "tr": "determinantı",
+            "es": "determinante"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__determinants__g7",
+      "concept": "uni_linear_algebra__determinants",
+      "text": {
+        "en": "A square matrix has determinant 5. If it is multiplied by 3 (every entry is multiplied by 3, and the matrix is $3 \\times 3$), what is the new determinant?",
+        "de": "Eine quadratische Matrix hat die Determinante 5. Wird sie mit 3 multipliziert (jeder Eintrag wird mit 3 multipliziert, und die Matrix ist $3 \\times 3$), wie lautet dann die neue Determinante?",
+        "es": "Una matriz cuadrada tiene determinante 5. Si se multiplica por 3 (cada elemento se multiplica por 3, y la matriz es de $3 \\times 3$), ¿cuál es el nuevo determinante?"
+      },
+      "answer": "135",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "determinant",
+          "text": {
+            "en": "determinant",
+            "de": "Determinante",
+            "es": "determinante"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "uni_linear_algebra__determinants__g8",
+      "concept": "uni_linear_algebra__determinants",
+      "text": {
+        "en": "A square matrix has determinant -4. If it is multiplied by 2 (every entry is multiplied by 2, and the matrix is $3 \\times 3$), what is the new determinant?",
+        "de": "Eine quadratische Matrix hat die Determinante -4. Wird sie mit 2 multipliziert (jeder Eintrag wird mit 2 multipliziert, und die Matrix ist $3 \\times 3$), wie lautet dann die neue Determinante?",
+        "tr": "Bir kare matrisin determinantı -4'tür. Her elemanı 2 ile çarparak matrisi 2 ile çarparsak (matris $3 \\times 3$ boyutundadır), yeni determinant nedir?",
+        "es": "Una matriz cuadrada tiene determinante -4. Si se multiplica por 2 (cada elemento se multiplica por 2, y la matriz es de $3 \\times 3$), ¿cuál es el nuevo determinante?"
+      },
+      "answer": "-32",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "determinant",
+          "text": {
+            "en": "determinant",
+            "de": "Determinante",
+            "tr": "determinantı",
+            "es": "determinante"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

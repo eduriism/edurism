@@ -1,0 +1,411 @@
+{
+  "concept": "ccss_3_md_c_7_b",
+  "assessable": true,
+  "stats": {
+    "candidates": 12,
+    "rejected_by_code": 0,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_3_md_c_7_b_3",
+      "concept": "ccss_3_md_c_7_b",
+      "answer": "18",
+      "answer_type": "integer",
+      "text": {
+        "de": "Mark hat eine Tafel gebaut, die 3 Fuß breit ist. Sie ist 2-mal so lang wie breit. Wie groß ist der Flächeninhalt der Tafel?",
+        "en": "Mark made a chalkboard that is 3 feet wide. It is 2 times as long as it is wide. What is the area of the chalkboard?",
+        "tr": "Mark genişliği 3 fit olan bir yazı tahtası yaptı. Uzunluğu genişliğinin 2 katı. Yazı tahtasının alanı nedir?",
+        "es": "Mark hizo una pizarra que tiene 3 pies de ancho. Su largo es 2 veces su ancho. ¿Cuál es el área de la pizarra?"
+      },
+      "key_terms": [
+        {
+          "id": "area",
+          "text": {
+            "de": "Flächeninhalt",
+            "en": "area",
+            "tr": "alan",
+            "es": "área"
+          }
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "gsm8k",
+      "source_ref": {
+        "name": "GSM8K (main config), train split, train.jsonl line 1462",
+        "url": "https://raw.githubusercontent.com/openai/grade-school-math/master/grade_school_math/data/train.jsonl"
+      },
+      "origin": "imported",
+      "review": "human"
+    },
+    {
+      "id": "entry_area_rect",
+      "concept": "ccss_3_md_c_7_b",
+      "answer": "768",
+      "answer_type": "integer",
+      "text": {
+        "de": "Ein Fenster besteht aus 8 Glasscheiben. Jede Scheibe hat eine Länge von 12 inches und eine Breite von 8 inches. Wie groß ist der Flächeninhalt des Fensters?",
+        "en": "A window is made up of 8 glass panes. Each pane has a length of 12 inches and a width of 8 inches. What is the area of the window?",
+        "tr": "Bir pencere 8 cam parçasından oluşur. Her cam parçasının uzunluğu 12 inç, genişliği 8 inçtir. Pencerenin alanı nedir?",
+        "es": "Una ventana está formada por 8 paneles de vidrio. Cada panel tiene una longitud de 12 pulgadas y un ancho de 8 pulgadas. ¿Cuál es el área de la ventana?"
+      },
+      "key_terms": [
+        {
+          "id": "area",
+          "text": {
+            "de": "Flächeninhalt",
+            "en": "area",
+            "tr": "alan",
+            "es": "área"
+          }
+        },
+        {
+          "id": "length",
+          "text": {
+            "de": "Länge",
+            "en": "length",
+            "tr": "uzunluk",
+            "es": "longitud"
+          }
+        },
+        {
+          "id": "width",
+          "text": {
+            "de": "Breite",
+            "en": "width",
+            "tr": "genişlik",
+            "es": "ancho"
+          }
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "gsm8k",
+      "source_ref": {
+        "name": "GSM8K (main config), train split, train.jsonl line 4580",
+        "url": "https://raw.githubusercontent.com/openai/grade-school-math/master/grade_school_math/data/train.jsonl"
+      },
+      "origin": "imported",
+      "review": "human"
+    },
+    {
+      "id": "ccss_3_md_c_7_b__g1",
+      "concept": "ccss_3_md_c_7_b",
+      "text": {
+        "en": "A poster has 8 rows of stickers with 9 stickers in each row. How many stickers are on the poster?",
+        "de": "Ein Plakat hat 8 Reihen mit Aufklebern, in jeder Reihe 9 Aufkleber. Wie viele Aufkleber sind auf dem Plakat?",
+        "tr": "Bir poster üzerinde her biri 9 çıkartma içeren 8 sıra çıkartma var. Posterde kaç çıkartma vardır?",
+        "es": "Un cartel tiene 8 filas de pegatinas con 9 pegatinas en cada fila. ¿Cuántas pegatinas hay en el cartel?"
+      },
+      "answer": "72",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "row",
+          "text": {
+            "en": "rows",
+            "de": "Reihen",
+            "tr": "sıra",
+            "es": "filas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_md_c_7_b__g2",
+      "concept": "ccss_3_md_c_7_b",
+      "text": {
+        "en": "A rectangle is 6 cm long and 4 cm wide. What is its area in square centimetres?",
+        "de": "Ein Rechteck ist 6 cm lang und 4 cm breit. Wie groß ist sein Flächeninhalt in Quadratzentimetern?",
+        "tr": "Bir dikdörtgen 6 cm uzunluğunda ve 4 cm genişliğinde. Alanı kaç santimetrekaredir?",
+        "es": "Un rectángulo mide 6 cm de largo y 4 cm de ancho. ¿Cuál es su área en centímetros cuadrados?"
+      },
+      "answer": "24",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "area",
+          "text": {
+            "en": "area",
+            "de": "Flächeninhalt",
+            "tr": "alan",
+            "es": "área"
+          }
+        },
+        {
+          "id": "square_centimetres",
+          "text": {
+            "en": "square centimetres",
+            "de": "Quadratzentimetern",
+            "tr": "santimetrekare",
+            "es": "centímetros cuadrados"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_md_c_7_b__g3",
+      "concept": "ccss_3_md_c_7_b",
+      "text": {
+        "en": "A garden bed is 12 metres long and 5 metres wide. Find its area in square metres.",
+        "de": "Ein Gartenbeet ist 12 m lang und 5 m breit. Berechne seinen Flächeninhalt in Quadratmetern.",
+        "tr": "Bir bahçe yatağı 12 metre uzunluğunda ve 5 metre genişliğindedir. Alanını metrekare cinsinden bulun.",
+        "es": "Un parterre de jardín mide 12 metros de largo y 5 metros de ancho. Calcula su área en metros cuadrados."
+      },
+      "answer": "60",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "area",
+          "text": {
+            "en": "area",
+            "de": "Flächeninhalt",
+            "tr": "alan",
+            "es": "área"
+          }
+        },
+        {
+          "id": "square_metres",
+          "text": {
+            "en": "square metres",
+            "de": "Quadratmetern",
+            "tr": "metrekare",
+            "es": "metros cuadrados"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_md_c_7_b__g4",
+      "concept": "ccss_3_md_c_7_b",
+      "text": {
+        "en": "A rectangular tile is 20 cm by 3 cm. What is the area of one tile in square centimetres?",
+        "de": "Eine rechteckige Fliese ist 20 cm mal 3 cm groß. Wie groß ist der Flächeninhalt einer Fliese in Quadratzentimetern?",
+        "tr": "Dikdörtgen biçimindeki bir karo 20 cm x 3 cm boyutundadır. Bir karonun alanı kaç santimetrekaredir?",
+        "es": "Una baldosa rectangular mide 20 cm por 3 cm. ¿Cuál es el área de una baldosa en centímetros cuadrados?"
+      },
+      "answer": "60",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "tile",
+          "text": {
+            "en": "tile",
+            "de": "Fliese",
+            "tr": "karo",
+            "es": "baldosa"
+          }
+        },
+        {
+          "id": "square_centimetres",
+          "text": {
+            "en": "square centimetres",
+            "de": "Quadratzentimetern",
+            "tr": "santimetrekare",
+            "es": "centímetros cuadrados"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_md_c_7_b__g5",
+      "concept": "ccss_3_md_c_7_b",
+      "text": {
+        "en": "A poster has 5 rows of stickers with 12 stickers in each row. How many stickers are on the poster?",
+        "de": "Ein Plakat hat 5 Reihen mit Aufklebern, in jeder Reihe 12 Aufkleber. Wie viele Aufkleber sind auf dem Plakat?",
+        "tr": "Bir poster üzerinde her biri 12 çıkartma içeren 5 sıra çıkartma var. Posterde kaç çıkartma vardır?",
+        "es": "Un cartel tiene 5 filas de pegatinas con 12 pegatinas en cada fila. ¿Cuántas pegatinas hay en el cartel?"
+      },
+      "answer": "60",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "row",
+          "text": {
+            "en": "rows",
+            "de": "Reihen",
+            "tr": "sıra",
+            "es": "filas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_md_c_7_b__g6",
+      "concept": "ccss_3_md_c_7_b",
+      "text": {
+        "en": "A rectangle is 9 cm long and 3 cm wide. What is its area in square centimetres?",
+        "de": "Ein Rechteck ist 9 cm lang und 3 cm breit. Wie groß ist sein Flächeninhalt in Quadratzentimetern?",
+        "tr": "Bir dikdörtgen 9 cm uzunluğunda ve 3 cm genişliğinde. Alanı kaç santimetrekaredir?",
+        "es": "Un rectángulo mide 9 cm de largo y 3 cm de ancho. ¿Cuál es su área en centímetros cuadrados?"
+      },
+      "answer": "27",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "area",
+          "text": {
+            "en": "area",
+            "de": "Flächeninhalt",
+            "tr": "alan",
+            "es": "área"
+          }
+        },
+        {
+          "id": "square_centimetres",
+          "text": {
+            "en": "square centimetres",
+            "de": "Quadratzentimetern",
+            "tr": "santimetrekare",
+            "es": "centímetros cuadrados"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_md_c_7_b__g7",
+      "concept": "ccss_3_md_c_7_b",
+      "text": {
+        "en": "A garden bed is 10 metres long and 7 metres wide. Find its area in square metres.",
+        "de": "Ein Gartenbeet ist 10 m lang und 7 m breit. Berechne seinen Flächeninhalt in Quadratmetern.",
+        "tr": "Bir bahçe yatağı 10 metre uzunluğunda ve 7 metre genişliğindedir. Alanını metrekare cinsinden bulun.",
+        "es": "Un parterre de jardín mide 10 metros de largo y 7 metros de ancho. Calcula su área en metros cuadrados."
+      },
+      "answer": "70",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "area",
+          "text": {
+            "en": "area",
+            "de": "Flächeninhalt",
+            "tr": "alan",
+            "es": "área"
+          }
+        },
+        {
+          "id": "square_metres",
+          "text": {
+            "en": "square metres",
+            "de": "Quadratmetern",
+            "tr": "metrekare",
+            "es": "metros cuadrados"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_3_md_c_7_b__g8",
+      "concept": "ccss_3_md_c_7_b",
+      "text": {
+        "en": "A rectangular tile is 15 cm by 4 cm. What is the area of one tile in square centimetres?",
+        "de": "Eine rechteckige Fliese ist 15 cm mal 4 cm groß. Wie groß ist der Flächeninhalt einer Fliese in Quadratzentimetern?",
+        "tr": "Dikdörtgen biçimindeki bir karo 15 cm x 4 cm boyutundadır. Bir karonun alanı kaç santimetrekaredir?",
+        "es": "Una baldosa rectangular mide 15 cm por 4 cm. ¿Cuál es el área de una baldosa en centímetros cuadrados?"
+      },
+      "answer": "60",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "tile",
+          "text": {
+            "en": "tile",
+            "de": "Fliese",
+            "tr": "karo",
+            "es": "baldosa"
+          }
+        },
+        {
+          "id": "square_centimetres",
+          "text": {
+            "en": "square centimetres",
+            "de": "Quadratzentimetern",
+            "tr": "santimetrekare",
+            "es": "centímetros cuadrados"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

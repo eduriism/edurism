@@ -1,0 +1,236 @@
+{
+  "concept": "ccss_k_cc_c_7",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 12
+  },
+  "questions": [
+    {
+      "id": "ccss_k_cc_c_7__g1",
+      "concept": "ccss_k_cc_c_7",
+      "text": {
+        "en": "Which number is the smallest: 9, 10 or 6?",
+        "de": "Welche Zahl ist die kleinste: 9, 10 oder 6?",
+        "tr": "Hangi sayı en küçüktür: 9, 10 ya da 6?",
+        "es": "¿Cuál número es el más pequeño: 9, 10 o 6?"
+      },
+      "answer": "6",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "smallest",
+          "text": {
+            "en": "smallest",
+            "de": "kleinste",
+            "tr": "en küçük",
+            "es": "más pequeño"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_cc_c_7__g2",
+      "concept": "ccss_k_cc_c_7",
+      "text": {
+        "en": "Which number is less: 8 or 2?",
+        "de": "Welche Zahl ist kleiner: 8 oder 2?",
+        "es": "¿Cuál número es menor: 8 o 2?"
+      },
+      "answer": "2",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "less",
+          "text": {
+            "en": "less",
+            "de": "kleiner",
+            "es": "menor"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_cc_c_7__g3",
+      "concept": "ccss_k_cc_c_7",
+      "text": {
+        "en": "Find the bigger number: 10 or 7.",
+        "de": "Finde die größere Zahl: 10 oder 7.",
+        "tr": "10 ile 7'den hangisi daha büyük sayıdır? Büyük olanı bulun.",
+        "es": "Encuentra el número más grande: 10 o 7."
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_cc_c_7__g4",
+      "concept": "ccss_k_cc_c_7",
+      "text": {
+        "en": "Which number is greater: 3 or 9?",
+        "de": "Welche Zahl ist größer: 3 oder 9?",
+        "tr": "Hangi sayı daha büyüktür: 3 mü yoksa 9 mu?",
+        "es": "¿Cuál número es mayor: 3 o 9?"
+      },
+      "answer": "9",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "greater",
+          "text": {
+            "en": "greater",
+            "de": "größer",
+            "tr": "daha büyük",
+            "es": "mayor"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_cc_c_7__g5",
+      "concept": "ccss_k_cc_c_7",
+      "text": {
+        "en": "Which number is less: 5 or 9?",
+        "de": "Welche Zahl ist kleiner: 5 oder 9?",
+        "es": "¿Cuál número es menor: 5 o 9?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "less",
+          "text": {
+            "en": "less",
+            "de": "kleiner",
+            "es": "menor"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_cc_c_7__g6",
+      "concept": "ccss_k_cc_c_7",
+      "text": {
+        "en": "Which number is the smallest: 5, 3 or 8?",
+        "de": "Welche Zahl ist die kleinste: 5, 3 oder 8?",
+        "tr": "Hangi sayı en küçüktür: 5, 3 ya da 8?",
+        "es": "¿Cuál número es el más pequeño: 5, 3 u 8?"
+      },
+      "answer": "3",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "smallest",
+          "text": {
+            "en": "smallest",
+            "de": "kleinste",
+            "tr": "en küçük",
+            "es": "más pequeño"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_cc_c_7__g7",
+      "concept": "ccss_k_cc_c_7",
+      "text": {
+        "en": "Find the bigger number: 6 or 8.",
+        "de": "Finde die größere Zahl: 6 oder 8.",
+        "es": "Encuentra el número más grande: 6 u 8."
+      },
+      "answer": "8",
+      "answer_type": "integer",
+      "key_terms": [],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_k_cc_c_7__g8",
+      "concept": "ccss_k_cc_c_7",
+      "text": {
+        "en": "Which number is greater: 7 or 4?",
+        "de": "Welche Zahl ist größer: 7 oder 4?",
+        "es": "¿Cuál número es mayor: 7 o 4?"
+      },
+      "answer": "7",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "greater",
+          "text": {
+            "en": "greater",
+            "de": "größer",
+            "es": "mayor"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

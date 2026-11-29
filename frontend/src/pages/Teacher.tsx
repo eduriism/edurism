@@ -1,9 +1,13 @@
-import { useId, useMemo } from 'react';
+import { useEffect, useId, useMemo } from 'react';
 import { ClassHeatmap, type HeatmapNode } from '../components/teacher/ClassHeatmap';
-import { useContent } from '../content/ContentProvider';
+import { useContent, useContentApi } from '../content/ContentProvider';
+import { covered } from '../content/graph';
 import { useI18n } from '../i18n/useT';
 import { simulateClass } from '../teacher/simulateClass';
 import { anyNameAuto, conceptName } from './flow';
+
+/** Sample-class steps for the teacher view (v3), first one with exercises wins. */
+const TEACHER_CONCEPTS = ['ccss_5_nf_a_1', 'ccss_8_ee_c_7_b'];
 
 const CARD = 'flex flex-col gap-1 border-t-2 border-navy pt-4';
 
@@ -17,7 +21,22 @@ export default function Teacher() {
   const ids = useId();
   const index = content.status === 'ready' ? content.index : null;
 
-  const summary = useMemo(() => (index ? simulateClass(index.content) : null), [index]);
+  // v3 without a session yet: the sample class works on one example step of the map.
+  const { graph, openSession } = useContentApi();
+  const needsPack = index !== null && index.content.entries.length === 0;
+  useEffect(() => {
+    if (!needsPack || graph.status !== 'ready') return;
+    const g = graph.index;
+    const concept =
+      TEACHER_CONCEPTS.find((c) => covered(g, c)) ??
+      g.graph.concepts.find((c) => covered(g, c.id))?.id;
+    if (concept) void openSession({ concept, seed: 2026, classLang: 'de' });
+  }, [needsPack, graph, openSession]);
+
+  const summary = useMemo(
+    () => (index && index.content.entries.length > 0 ? simulateClass(index.content) : null),
+    [index],
+  );
 
   const nodes = useMemo<HeatmapNode[]>(() => {
     if (!index || !summary) return [];

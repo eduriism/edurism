@@ -1,0 +1,383 @@
+{
+  "concept": "ccss_7_rp_a_3",
+  "assessable": true,
+  "stats": {
+    "candidates": 14,
+    "rejected_by_code": 1,
+    "accepted_by_check": 10
+  },
+  "questions": [
+    {
+      "id": "ccss_7_rp_a_3_1",
+      "concept": "ccss_7_rp_a_3",
+      "answer": "300",
+      "answer_type": "integer",
+      "text": {
+        "de": "Eine Bäckerei hat diesen Monat 25% mehr Butter verbraucht als letzten Monat. Wenn die Bäckerei letzten Monat 240 Kilogramm Butter verbraucht hat, wie viel hat sie diesen Monat verbraucht?",
+        "en": "A bakery used 25% more butter this month than last month. If the bakery used 240 kilograms of butter last month, how much did it use this month?",
+        "tr": "Bir fırın bu ay geçen aya göre %25 daha fazla tereyağı kullandı. Fırın geçen ay 240 kilogram tereyağı kullandıysa, bu ay ne kadar kullandı?",
+        "es": "Una panadería usó un 25% más de mantequilla este mes que el mes pasado. Si la panadería usó 240 kilogramos de mantequilla el mes pasado, ¿cuánta usó este mes?"
+      },
+      "key_terms": [],
+      "translation_status": {
+        "de": "machine",
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "im_6_8",
+      "source_ref": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 4, Lesson 7, Practice Problem 1",
+        "url": "https://im.kendallhunt.com/MS/students/2/4/7/practice.html"
+      },
+      "origin": "imported",
+      "review": "human"
+    },
+    {
+      "id": "ccss_7_rp_a_3_2",
+      "concept": "ccss_7_rp_a_3",
+      "answer": "1.4",
+      "answer_type": "decimal",
+      "text": {
+        "de": "Letzte Woche kostete der Preis für Orangen auf dem Bauernmarkt \\$1,75 pro Pound. Diese Woche ist der Preis um 20 % gesunken. Was kosten die Orangen diese Woche?",
+        "en": "Last week, the price of oranges at the farmer's market was \\$1.75 per pound. This week, the price has decreased by 20%. What is the price of oranges this week?",
+        "tr": "Geçen hafta çiftçi pazarında portakalın fiyatı pound başına \\$1,75 idi. Bu hafta fiyat %20 düştü. Bu hafta portakalın fiyatı nedir?",
+        "es": "La semana pasada, el precio de las naranjas en el mercado de agricultores era de \\$1,75 por libra. Esta semana, el precio ha bajado un 20 %. ¿Cuál es el precio de las naranjas esta semana?"
+      },
+      "key_terms": [
+        {
+          "id": "price",
+          "text": {
+            "de": "Preis",
+            "en": "price",
+            "tr": "fiyat",
+            "es": "precio"
+          }
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "im_6_8",
+      "source_ref": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 4, Lesson 7, Practice Problem 2",
+        "url": "https://im.kendallhunt.com/MS/students/2/4/7/practice.html"
+      },
+      "origin": "imported",
+      "review": "human"
+    },
+    {
+      "id": "ccss_7_rp_a_3_3",
+      "concept": "ccss_7_rp_a_3",
+      "answer": "138",
+      "answer_type": "integer",
+      "text": {
+        "de": "Ein Paar Designer-Sneaker wurde für \\$120 gekauft. Seit dem Kauf ist ihr Preis um 15 % gestiegen. Wie hoch ist der neue Preis?",
+        "en": "A pair of designer sneakers was purchased for \\$120. Since they were purchased, their price has increased by 15%. What is the new price?",
+        "tr": "Bir çift tasarımcı spor ayakkabı \\$120 karşılığında satın alındı. Satın alındığından beri fiyatı %15 arttı. Yeni fiyat nedir?",
+        "es": "Un par de zapatillas de diseño se compró por \\$120. Desde que se compraron, su precio ha aumentado un 15 %. ¿Cuál es el nuevo precio?"
+      },
+      "key_terms": [
+        {
+          "id": "price",
+          "text": {
+            "de": "Preis",
+            "en": "price",
+            "tr": "fiyat",
+            "es": "precio"
+          }
+        }
+      ],
+      "translation_status": {
+        "de": "machine",
+        "en": "human",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "im_6_8",
+      "source_ref": {
+        "name": "Illustrative Mathematics, IM 6–8 Math, Grade 7, Unit 4, Lesson 8, Practice Problem 1",
+        "url": "https://im.kendallhunt.com/MS/students/2/4/8/practice.html"
+      },
+      "origin": "imported",
+      "review": "human"
+    },
+    {
+      "id": "ccss_7_rp_a_3__g1",
+      "concept": "ccss_7_rp_a_3",
+      "text": {
+        "en": "A shop sells apples and pears in the ratio 2:3. There are 10 apples. How many pears are there?",
+        "de": "Ein Laden verkauft Äpfel und Birnen im Verhältnis 2:3. Es gibt 10 Äpfel. Wie viele Birnen gibt es?",
+        "tr": "Bir dükkan elma ve armutu 2:3 oranında satıyor. 10 elma var. Kaç armut var?",
+        "es": "Una tienda vende manzanas y peras en la razón 2:3. Hay 10 manzanas. ¿Cuántas peras hay?"
+      },
+      "answer": "15",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "ratio",
+          "text": {
+            "en": "ratio",
+            "de": "Verhältnis",
+            "tr": "oranında",
+            "es": "razón"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_rp_a_3__g2",
+      "concept": "ccss_7_rp_a_3",
+      "text": {
+        "en": "A class has 80 students. 75 percent of them walk to school, and then 40 percent of the walkers are given a bus pass. How many students are walkers?",
+        "de": "Eine Klasse hat 80 Schüler. 75 Prozent davon gehen zu Fuß zur Schule, und dann bekommen 40 Prozent der Fußgänger einen Busfahrausweis. Wie viele Schüler sind Fußgänger?",
+        "tr": "Bir sınıfta 80 öğrenci var. Bunların %75'i okula yürüyerek gidiyor, sonra yürüyerek gidenlerin %40'ına otobüs kartı veriliyor. Kaç öğrenci yürüyerek gidiyor?",
+        "es": "Una clase tiene 80 estudiantes. El 75 por ciento de ellos camina a la escuela, y luego al 40 por ciento de los que caminan se les da un pase de autobús. ¿Cuántos estudiantes son caminantes?"
+      },
+      "answer": "60",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "walk",
+          "text": {
+            "en": "walk",
+            "de": "Fußgänger",
+            "tr": "yürüyerek",
+            "es": "caminan"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_rp_a_3__g3",
+      "concept": "ccss_7_rp_a_3",
+      "text": {
+        "en": "A shop sells apples and pears in the ratio 3:5. There are 18 apples. How many pears are there?",
+        "de": "Ein Laden verkauft Äpfel und Birnen im Verhältnis 3:5. Es gibt 18 Äpfel. Wie viele Birnen gibt es?",
+        "tr": "Bir dükkan elma ve armutu 3:5 oranında satıyor. 18 elma var. Kaç armut var?",
+        "es": "Una tienda vende manzanas y peras en la razón 3:5. Hay 18 manzanas. ¿Cuántas peras hay?"
+      },
+      "answer": "30",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "ratio",
+          "text": {
+            "en": "ratio",
+            "de": "Verhältnis",
+            "tr": "oranında",
+            "es": "razón"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_rp_a_3__g4",
+      "concept": "ccss_7_rp_a_3",
+      "text": {
+        "en": "A jacket costs 80 euros. The price is reduced by 25 percent. What is the new price in euros?",
+        "de": "Eine Jacke kostet 80 Euro. Der Preis wird um 25 Prozent reduziert. Wie hoch ist der neue Preis in Euro?",
+        "tr": "Bir ceketin fiyatı 80 euro. Fiyat %25 indirildi. Yeni fiyat kaç euro?",
+        "es": "Una chaqueta cuesta 80 euros. El precio se rebaja un 25 por ciento. ¿Cuál es el nuevo precio en euros?"
+      },
+      "answer": "60",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "reduced",
+          "text": {
+            "en": "reduced",
+            "de": "reduziert",
+            "tr": "indirildi",
+            "es": "rebaja"
+          }
+        },
+        {
+          "id": "percent",
+          "text": {
+            "en": "percent",
+            "de": "Prozent",
+            "tr": "%25",
+            "es": "por ciento"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_rp_a_3__g5",
+      "concept": "ccss_7_rp_a_3",
+      "text": {
+        "en": "A recipe uses 3 cups of flour for 4 muffins. How many cups of flour are needed for 10 muffins?",
+        "de": "Ein Rezept verwendet 3 Tassen Mehl für 4 Muffins. Wie viele Tassen Mehl werden für 10 Muffins benötigt?",
+        "tr": "Bir tarif 4 kek için 3 bardak un kullanıyor. 10 kek için kaç bardak un gerekir?",
+        "es": "Una receta usa 3 tazas de harina para 4 magdalenas. ¿Cuántas tazas de harina se necesitan para 10 magdalenas?"
+      },
+      "answer": "7.5",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "muffins",
+          "text": {
+            "en": "muffins",
+            "de": "Muffins",
+            "tr": "kek",
+            "es": "magdalenas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_rp_a_3__g6",
+      "concept": "ccss_7_rp_a_3",
+      "text": {
+        "en": "A shop sells apples and pears in the ratio 4:7. There are 24 apples. How many pears are there?",
+        "de": "Ein Laden verkauft Äpfel und Birnen im Verhältnis 4:7. Es gibt 24 Äpfel. Wie viele Birnen gibt es?",
+        "tr": "Bir dükkan elma ve armutu 4:7 oranında satıyor. 24 elma var. Kaç armut var?",
+        "es": "Una tienda vende manzanas y peras en la razón 4:7. Hay 24 manzanas. ¿Cuántas peras hay?"
+      },
+      "answer": "42",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "ratio",
+          "text": {
+            "en": "ratio",
+            "de": "Verhältnis",
+            "tr": "oranında",
+            "es": "razón"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_rp_a_3__g7",
+      "concept": "ccss_7_rp_a_3",
+      "text": {
+        "en": "A recipe uses 2 cups of flour for 5 muffins. How many cups of flour are needed for 7 muffins?",
+        "de": "Ein Rezept verwendet 2 Tassen Mehl für 5 Muffins. Wie viele Tassen Mehl werden für 7 Muffins benötigt?",
+        "tr": "Bir tarif 5 kek için 2 bardak un kullanıyor. 7 kek için kaç bardak un gerekir?",
+        "es": "Una receta usa 2 tazas de harina para 5 magdalenas. ¿Cuántas tazas de harina se necesitan para 7 magdalenas?"
+      },
+      "answer": "2.8",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "muffins",
+          "text": {
+            "en": "muffins",
+            "de": "Muffins",
+            "tr": "kek",
+            "es": "magdalenas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_7_rp_a_3__g8",
+      "concept": "ccss_7_rp_a_3",
+      "text": {
+        "en": "A jacket costs 120 euros. The price is reduced by 15 percent. What is the new price in euros?",
+        "de": "Eine Jacke kostet 120 Euro. Der Preis wird um 15 Prozent reduziert. Wie hoch ist der neue Preis in Euro?",
+        "tr": "Bir ceketin fiyatı 120 euro. Fiyat %15 indirildi. Yeni fiyat kaç euro?",
+        "es": "Una chaqueta cuesta 120 euros. El precio se rebaja un 15 por ciento. ¿Cuál es el nuevo precio en euros?"
+      },
+      "answer": "102",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "reduced",
+          "text": {
+            "en": "reduced",
+            "de": "reduziert",
+            "tr": "indirildi",
+            "es": "rebaja"
+          }
+        },
+        {
+          "id": "percent",
+          "text": {
+            "en": "percent",
+            "de": "Prozent",
+            "tr": "%15",
+            "es": "por ciento"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

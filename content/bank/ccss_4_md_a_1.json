@@ -1,0 +1,339 @@
+{
+  "concept": "ccss_4_md_a_1",
+  "assessable": true,
+  "stats": {
+    "candidates": 15,
+    "rejected_by_code": 0,
+    "accepted_by_check": 15
+  },
+  "questions": [
+    {
+      "id": "ccss_4_md_a_1__g1",
+      "concept": "ccss_4_md_a_1",
+      "text": {
+        "en": "A parcel weighs 6 kilograms. How many grams is that?",
+        "de": "Ein Paket wiegt 6 Kilogramm. Wie viele Gramm sind das?",
+        "tr": "Bir koli 6 kilogram ağırlığında. Bu kaç gram eder?",
+        "es": "Un paquete pesa 6 kilogramos. ¿Cuántos gramos son?"
+      },
+      "answer": "6000",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "grams",
+          "text": {
+            "en": "grams",
+            "de": "Gramm",
+            "tr": "gram",
+            "es": "gramos"
+          }
+        },
+        {
+          "id": "kilograms",
+          "text": {
+            "en": "kilograms",
+            "de": "Kilogramm",
+            "tr": "kilogram",
+            "es": "kilogramos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_md_a_1__g2",
+      "concept": "ccss_4_md_a_1",
+      "text": {
+        "en": "A film lasts 2 hours. How many minutes is that?",
+        "de": "Ein Film dauert 2 Stunden. Wie viele Minuten sind das?",
+        "tr": "Bir film 2 saat sürüyor. Bu kaç dakika eder?",
+        "es": "Una película dura 2 horas. ¿Cuántos minutos son?"
+      },
+      "answer": "120",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "minutes",
+          "text": {
+            "en": "minutes",
+            "de": "Minuten",
+            "tr": "dakika",
+            "es": "minutos"
+          }
+        },
+        {
+          "id": "hours",
+          "text": {
+            "en": "hours",
+            "de": "Stunden",
+            "tr": "saat",
+            "es": "horas"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_md_a_1__g3",
+      "concept": "ccss_4_md_a_1",
+      "text": {
+        "en": "A rope is 3 metres long. How many centimetres is that?",
+        "de": "Ein Seil ist 3 Meter lang. Wie viele Zentimeter sind das?",
+        "tr": "Bir ip 3 metre uzunluğunda. Bu kaç santimetre eder?",
+        "es": "Una cuerda mide 3 metros de largo. ¿Cuántos centímetros son?"
+      },
+      "answer": "300",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "centimetres",
+          "text": {
+            "en": "centimetres",
+            "de": "Zentimeter",
+            "tr": "santimetre",
+            "es": "centímetros"
+          }
+        },
+        {
+          "id": "metres",
+          "text": {
+            "en": "metres",
+            "de": "Meter",
+            "tr": "metre",
+            "es": "metros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_md_a_1__g4",
+      "concept": "ccss_4_md_a_1",
+      "text": {
+        "en": "A snake is 4 feet long. How many inches is that? Use 1 foot = 12 inches.",
+        "de": "Eine Schlange ist 4 Fuß lang. Wie viele Zoll sind das? Verwende 1 Fuß = 12 Zoll.",
+        "tr": "Bir yılan 4 feet uzunluğunda. Bu kaç inch eder? 1 foot = 12 inch kullanın.",
+        "es": "Una serpiente mide 4 pies de largo. ¿Cuántas pulgadas son? Usa 1 pie = 12 pulgadas."
+      },
+      "answer": "48",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "inches",
+          "text": {
+            "en": "inches",
+            "de": "Zoll",
+            "tr": "inch",
+            "es": "pulgadas"
+          }
+        },
+        {
+          "id": "feet",
+          "text": {
+            "en": "feet",
+            "de": "Fuß",
+            "tr": "feet",
+            "es": "pies"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_md_a_1__g5",
+      "concept": "ccss_4_md_a_1",
+      "text": {
+        "en": "A bottle holds 4 litres of water. How many millilitres is that?",
+        "de": "Eine Flasche fasst 4 Liter Wasser. Wie viele Milliliter sind das?",
+        "tr": "Bir şişe 4 litre su alıyor. Bu kaç mililitre eder?",
+        "es": "Una botella contiene 4 litros de agua. ¿Cuántos mililitros son?"
+      },
+      "answer": "4000",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "millilitres",
+          "text": {
+            "en": "millilitres",
+            "de": "Milliliter",
+            "tr": "mililitre",
+            "es": "mililitros"
+          }
+        },
+        {
+          "id": "litres",
+          "text": {
+            "en": "litres",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_md_a_1__g6",
+      "concept": "ccss_4_md_a_1",
+      "text": {
+        "en": "A bottle holds 2 litres of water. How many millilitres is that?",
+        "de": "Eine Flasche fasst 2 Liter Wasser. Wie viele Milliliter sind das?",
+        "tr": "Bir şişe 2 litre su alıyor. Bu kaç mililitre eder?",
+        "es": "Una botella contiene 2 litros de agua. ¿Cuántos mililitros son?"
+      },
+      "answer": "2000",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "millilitres",
+          "text": {
+            "en": "millilitres",
+            "de": "Milliliter",
+            "tr": "mililitre",
+            "es": "mililitros"
+          }
+        },
+        {
+          "id": "litres",
+          "text": {
+            "en": "litres",
+            "de": "Liter",
+            "tr": "litre",
+            "es": "litros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_md_a_1__g7",
+      "concept": "ccss_4_md_a_1",
+      "text": {
+        "en": "A rope is 5 metres long. How many centimetres is that?",
+        "de": "Ein Seil ist 5 Meter lang. Wie viele Zentimeter sind das?",
+        "tr": "Bir ip 5 metre uzunluğunda. Bu kaç santimetre eder?",
+        "es": "Una cuerda mide 5 metros de largo. ¿Cuántos centímetros son?"
+      },
+      "answer": "500",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "centimetres",
+          "text": {
+            "en": "centimetres",
+            "de": "Zentimeter",
+            "tr": "santimetre",
+            "es": "centímetros"
+          }
+        },
+        {
+          "id": "metres",
+          "text": {
+            "en": "metres",
+            "de": "Meter",
+            "tr": "metre",
+            "es": "metros"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_4_md_a_1__g8",
+      "concept": "ccss_4_md_a_1",
+      "text": {
+        "en": "A parcel weighs 2 kilograms. How many grams is that?",
+        "de": "Ein Paket wiegt 2 Kilogramm. Wie viele Gramm sind das?",
+        "tr": "Bir koli 2 kilogram ağırlığında. Bu kaç gram eder?",
+        "es": "Un paquete pesa 2 kilogramos. ¿Cuántos gramos son?"
+      },
+      "answer": "2000",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "grams",
+          "text": {
+            "en": "grams",
+            "de": "Gramm",
+            "tr": "gram",
+            "es": "gramos"
+          }
+        },
+        {
+          "id": "kilograms",
+          "text": {
+            "en": "kilograms",
+            "de": "Kilogramm",
+            "tr": "kilogram",
+            "es": "kilogramos"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

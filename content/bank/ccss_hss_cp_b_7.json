@@ -1,0 +1,267 @@
+{
+  "concept": "ccss_hss_cp_b_7",
+  "assessable": true,
+  "stats": {
+    "candidates": 10,
+    "rejected_by_code": 3,
+    "accepted_by_check": 10
+  },
+  "questions": [
+    {
+      "id": "ccss_hss_cp_b_7__g1",
+      "concept": "ccss_hss_cp_b_7",
+      "text": {
+        "en": "The probability that a student likes music is 2/3. The probability that the student likes art is 1/3. The probability that the student likes both is 1/6. What is the probability that the student likes music or art? Give the answer as a fraction.",
+        "de": "Die Wahrscheinlichkeit, dass ein Schüler Musik mag, beträgt 2/3. Die Wahrscheinlichkeit, dass der Schüler Kunst mag, beträgt 1/3. Die Wahrscheinlichkeit, dass der Schüler beides mag, beträgt 1/6. Wie groß ist die Wahrscheinlichkeit, dass der Schüler Musik oder Kunst mag? Gib die Antwort als Bruch an.",
+        "tr": "Bir öğrencinin müziği sevme olasılığı 2/3'tür. Öğrencinin sanatı sevme olasılığı 1/3'tür. Öğrencinin ikisini birden sevme olasılığı 1/6'dır. Öğrencinin müziği veya sanatı sevme olasılığı nedir? Cevabı kesir olarak veriniz.",
+        "es": "La probabilidad de que a un estudiante le guste la música es 2/3. La probabilidad de que al estudiante le guste el arte es 1/3. La probabilidad de que le gusten ambos es 1/6. ¿Cuál es la probabilidad de que al estudiante le guste la música o el arte? Dé la respuesta como fracción."
+      },
+      "answer": "5/6",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "probability",
+          "text": {
+            "en": "probability",
+            "de": "Wahrscheinlichkeit",
+            "tr": "olasılık",
+            "es": "probabilidad"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_cp_b_7__g2",
+      "concept": "ccss_hss_cp_b_7",
+      "text": {
+        "en": "A card is picked from a deck of 52 cards. The probability it is a heart is 1/4, and the probability it is a face card is 3/13. The probability it is a face heart is 3/52. What is the probability it is a heart or a face card? Give the answer as a fraction.",
+        "de": "Eine Karte wird aus einem Stapel mit 52 Karten gezogen. Die Wahrscheinlichkeit, dass es ein Herz ist, beträgt 1/4, und die Wahrscheinlichkeit, dass es eine Bildkarte ist, beträgt 3/13. Die Wahrscheinlichkeit, dass es eine Herz-Bildkarte ist, beträgt 3/52. Wie groß ist die Wahrscheinlichkeit, dass es ein Herz oder eine Bildkarte ist? Gib die Antwort als Bruch an.",
+        "tr": "52 kartlık bir desteden bir kart çekiliyor. Kartın kupa olma olasılığı 1/4'tür ve resimli kart olma olasılığı 3/13'tür. Kartın resimli kupa olma olasılığı 3/52'dir. Kartın kupa veya resimli kart olma olasılığı nedir? Cevabı kesir olarak veriniz.",
+        "es": "Se saca una carta de una baraja de 52 cartas. La probabilidad de que sea corazón es 1/4, y la probabilidad de que sea una carta de figura es 3/13. La probabilidad de que sea una carta de figura de corazones es 3/52. ¿Cuál es la probabilidad de que sea corazón o una carta de figura? Dé la respuesta como fracción."
+      },
+      "answer": "11/26",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "face_card",
+          "text": {
+            "en": "face card",
+            "de": "Bildkarte",
+            "tr": "resimli kart",
+            "es": "carta de figura"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_cp_b_7__g3",
+      "concept": "ccss_hss_cp_b_7",
+      "text": {
+        "en": "A class has 40 students. 24 of them play a sport, 20 of them play an instrument, and 9 of them do both. How many students play a sport or an instrument?",
+        "de": "Eine Klasse hat 40 Schüler. 24 von ihnen spielen einen Sport, 20 spielen ein Instrument, und 9 von ihnen machen beides. Wie viele Schüler spielen einen Sport oder ein Instrument?",
+        "tr": "Bir sınıfta 40 öğrenci var. Bunların 24'ü bir spor yapıyor, 20'si bir enstrüman çalıyor ve 9'u ikisini birden yapıyor. Bir spor veya bir enstrüman çalan kaç öğrenci vardır?",
+        "es": "Una clase tiene 40 estudiantes. 24 de ellos practican un deporte, 20 de ellos tocan un instrumento y 9 de ellos hacen ambas cosas. ¿Cuántos estudiantes practican un deporte o tocan un instrumento?"
+      },
+      "answer": "35",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "instrument",
+          "text": {
+            "en": "instrument",
+            "de": "Instrument",
+            "tr": "enstrüman",
+            "es": "instrumento"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_cp_b_7__g4",
+      "concept": "ccss_hss_cp_b_7",
+      "text": {
+        "en": "In a bag, the probability of picking a red ball is 0.3. The probability of picking a blue ball is 0.45. These two events cannot happen together. What is the probability of picking a red ball or a blue ball?",
+        "de": "In einer Tüte beträgt die Wahrscheinlichkeit, einen roten Ball zu ziehen, 0,3. Die Wahrscheinlichkeit, einen blauen Ball zu ziehen, beträgt 0,45. Diese beiden Ereignisse können nicht gleichzeitig eintreten. Wie groß ist die Wahrscheinlichkeit, einen roten Ball oder einen blauen Ball zu ziehen?",
+        "tr": "Bir torbada, kırmızı top çekme olasılığı 0,3'tür. Mavi top çekme olasılığı 0,45'tir. Bu iki olay aynı anda gerçekleşemez. Kırmızı top veya mavi top çekme olasılığı nedir?",
+        "es": "En una bolsa, la probabilidad de sacar una bola roja es 0,3. La probabilidad de sacar una bola azul es 0,45. Estos dos sucesos no pueden ocurrir juntos. ¿Cuál es la probabilidad de sacar una bola roja o una bola azul?"
+      },
+      "answer": "0.75",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "bag",
+          "text": {
+            "en": "bag",
+            "de": "Tüte",
+            "tr": "torba",
+            "es": "bolsa"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_cp_b_7__g5",
+      "concept": "ccss_hss_cp_b_7",
+      "text": {
+        "en": "A class has 30 students. 18 of them play a sport, 15 of them play an instrument, and 8 of them do both. How many students play a sport or an instrument?",
+        "de": "Eine Klasse hat 30 Schüler. 18 von ihnen spielen einen Sport, 15 spielen ein Instrument, und 8 von ihnen machen beides. Wie viele Schüler spielen einen Sport oder ein Instrument?",
+        "tr": "Bir sınıfta 30 öğrenci var. Bunların 18'i bir spor yapıyor, 15'i bir enstrüman çalıyor ve 8'i ikisini birden yapıyor. Bir spor veya bir enstrüman çalan kaç öğrenci vardır?",
+        "es": "Una clase tiene 30 estudiantes. 18 de ellos practican un deporte, 15 de ellos tocan un instrumento y 8 de ellos hacen ambas cosas. ¿Cuántos estudiantes practican un deporte o tocan un instrumento?"
+      },
+      "answer": "25",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "instrument",
+          "text": {
+            "en": "instrument",
+            "de": "Instrument",
+            "tr": "enstrüman",
+            "es": "instrumento"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_cp_b_7__g6",
+      "concept": "ccss_hss_cp_b_7",
+      "text": {
+        "en": "In a bag, the probability of picking a red ball is 1/4. The probability of picking a blue ball is 1/3. These two events cannot happen together. What is the probability of picking a red ball or a blue ball? Give the answer as a fraction.",
+        "de": "In einer Tüte beträgt die Wahrscheinlichkeit, einen roten Ball zu ziehen, 1/4. Die Wahrscheinlichkeit, einen blauen Ball zu ziehen, beträgt 1/3. Diese beiden Ereignisse können nicht gleichzeitig eintreten. Wie groß ist die Wahrscheinlichkeit, einen roten Ball oder einen blauen Ball zu ziehen? Gib die Antwort als Bruch an.",
+        "tr": "Bir torbada, kırmızı top çekme olasılığı 1/4'tür. Mavi top çekme olasılığı 1/3'tür. Bu iki olay aynı anda gerçekleşemez. Kırmızı top veya mavi top çekme olasılığı nedir? Cevabı kesir olarak veriniz.",
+        "es": "En una bolsa, la probabilidad de sacar una bola roja es 1/4. La probabilidad de sacar una bola azul es 1/3. Estos dos sucesos no pueden ocurrir juntos. ¿Cuál es la probabilidad de sacar una bola roja o una bola azul? Dé la respuesta como fracción."
+      },
+      "answer": "7/12",
+      "answer_type": "fraction",
+      "key_terms": [
+        {
+          "id": "bag",
+          "text": {
+            "en": "bag",
+            "de": "Tüte",
+            "tr": "torba",
+            "es": "bolsa"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_cp_b_7__g7",
+      "concept": "ccss_hss_cp_b_7",
+      "text": {
+        "en": "The probability that a student likes music is 0.6. The probability that the student likes art is 0.5. The probability that the student likes both is 0.2. What is the probability that the student likes music or art?",
+        "de": "Die Wahrscheinlichkeit, dass ein Schüler Musik mag, beträgt 0,6. Die Wahrscheinlichkeit, dass der Schüler Kunst mag, beträgt 0,5. Die Wahrscheinlichkeit, dass der Schüler beides mag, beträgt 0,2. Wie groß ist die Wahrscheinlichkeit, dass der Schüler Musik oder Kunst mag?",
+        "tr": "Bir öğrencinin müziği sevme olasılığı 0,6'dır. Öğrencinin sanatı sevme olasılığı 0,5'tir. Öğrencinin ikisini birden sevme olasılığı 0,2'dir. Öğrencinin müziği veya sanatı sevme olasılığı nedir?",
+        "es": "La probabilidad de que un estudiante le guste la música es 0,6. La probabilidad de que le guste el arte es 0,5. La probabilidad de que le guste ambas cosas es 0,2. ¿Cuál es la probabilidad de que al estudiante le guste la música o el arte?"
+      },
+      "answer": "0.9",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "probability",
+          "text": {
+            "en": "probability",
+            "de": "Wahrscheinlichkeit",
+            "tr": "olasılık",
+            "es": "probabilidad"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hss_cp_b_7__g8",
+      "concept": "ccss_hss_cp_b_7",
+      "text": {
+        "en": "The probability that a student likes music is 3/5. The probability that the student likes art is 1/2. The probability that the student likes both is 1/4. What is the probability that the student likes music or art?",
+        "de": "Die Wahrscheinlichkeit, dass ein Schüler Musik mag, beträgt 3/5. Die Wahrscheinlichkeit, dass der Schüler Kunst mag, beträgt 1/2. Die Wahrscheinlichkeit, dass der Schüler beides mag, beträgt 1/4. Wie groß ist die Wahrscheinlichkeit, dass der Schüler Musik oder Kunst mag?",
+        "tr": "Bir öğrencinin müziği sevme olasılığı 3/5'tir. Öğrencinin sanatı sevme olasılığı 1/2'dir. Öğrencinin ikisini birden sevme olasılığı 1/4'tür. Öğrencinin müziği veya sanatı sevme olasılığı nedir?",
+        "es": "La probabilidad de que a un estudiante le guste la música es 3/5. La probabilidad de que le guste el arte es 1/2. La probabilidad de que le gusten ambas cosas es 1/4. ¿Cuál es la probabilidad de que al estudiante le guste la música o el arte?"
+      },
+      "answer": "0.85",
+      "answer_type": "decimal",
+      "key_terms": [
+        {
+          "id": "probability",
+          "text": {
+            "en": "probability",
+            "de": "Wahrscheinlichkeit",
+            "tr": "olasılık",
+            "es": "probabilidad"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

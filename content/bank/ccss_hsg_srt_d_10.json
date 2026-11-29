@@ -1,0 +1,6 @@
+{
+  "concept": "ccss_hsg_srt_d_10",
+  "assessable": false,
+  "reason": "The concept is \"Prove and use Laws of Sines and Cosines\". The proof part asks the learner to explain or derive a result, which cannot be checked with a short question that has a single numeric answer. Use of the laws to solve triangles could be templated, but the concept as stated includes proving them, so it is not fully assessable by this format.",
+  "questions": []
+}

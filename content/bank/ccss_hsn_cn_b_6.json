@@ -1,0 +1,280 @@
+{
+  "concept": "ccss_hsn_cn_b_6",
+  "assessable": true,
+  "stats": {
+    "candidates": 13,
+    "rejected_by_code": 1,
+    "accepted_by_check": 11
+  },
+  "questions": [
+    {
+      "id": "ccss_hsn_cn_b_6__g1",
+      "concept": "ccss_hsn_cn_b_6",
+      "text": {
+        "en": "A walker starts at the point $z_1 = 0 + 0i$ and walks to $z_2 = 3 + 4i$ in a straight line on a map of the complex plane. How far does the walker travel?",
+        "de": "Ein Spaziergänger startet am Punkt $z_1 = 0 + 0i$ und geht auf einer Karte der komplexen Zahlenebene in einer geraden Linie zu $z_2 = 3 + 4i$. Wie weit geht der Spaziergänger?",
+        "tr": "Bir yürüyüşçü $z_1 = 0 + 0i$ noktasından başlar ve bir haritada karmaşık düzlemde $z_2 = 3 + 4i$ noktasına düz bir çizgi boyunca yürür. Yürüyüşçü ne kadar yol alır?",
+        "es": "Un caminante empieza en el punto $z_1 = 0 + 0i$ y camina hasta $z_2 = 3 + 4i$ en línea recta en un mapa del plano complejo. ¿Qué distancia recorre el caminante?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "straight_line",
+          "text": {
+            "en": "straight line",
+            "de": "geraden Linie",
+            "tr": "düz bir çizgi",
+            "es": "línea recta"
+          }
+        },
+        {
+          "id": "complex_plane",
+          "text": {
+            "en": "complex plane",
+            "de": "komplexen Zahlenebene",
+            "tr": "karmaşık düzlem",
+            "es": "plano complejo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_b_6__g2",
+      "concept": "ccss_hsn_cn_b_6",
+      "text": {
+        "en": "The point $z = 1 + 2i$ is at one end of a segment. Its midpoint is $m = 3 + 4i$. What is the real part of the other endpoint?",
+        "de": "Der Punkt $z = 1 + 2i$ liegt an einem Ende einer Strecke. Sein Mittelpunkt ist $m = 3 + 4i$. Wie groß ist der Realteil des anderen Endpunkts?",
+        "tr": "$z = 1 + 2i$ noktası bir doğru parçasının bir ucundadır. Orta noktası $m = 3 + 4i$'dir. Diğer uç noktanın gerçel kısmı nedir?",
+        "es": "El punto $z = 1 + 2i$ está en un extremo de un segmento. Su punto medio es $m = 3 + 4i$. ¿Cuál es la parte real del otro extremo?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "midpoint",
+          "text": {
+            "en": "midpoint",
+            "de": "Mittelpunkt",
+            "tr": "orta nokta",
+            "es": "punto medio"
+          }
+        },
+        {
+          "id": "endpoint",
+          "text": {
+            "en": "endpoint",
+            "de": "Endpunkts",
+            "tr": "uç nokta",
+            "es": "extremo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_b_6__g4",
+      "concept": "ccss_hsn_cn_b_6",
+      "text": {
+        "en": "Find the distance between the complex numbers $3$ and $4i$ in the complex plane. Give the answer as a whole number or decimal.",
+        "de": "Bestimme den Abstand zwischen den komplexen Zahlen $3$ und $4i$ in der komplexen Zahlenebene. Gib die Antwort als ganze Zahl oder Dezimalzahl an.",
+        "tr": "Karmaşık düzlemde $3$ ve $4i$ karmaşık sayıları arasındaki uzaklığı bulun. Cevabı tam sayı veya ondalık sayı olarak verin.",
+        "es": "Halla la distancia entre los números complejos $3$ y $4i$ en el plano complejo. Da la respuesta como número entero o decimal."
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "distance",
+          "text": {
+            "en": "distance",
+            "de": "Abstand",
+            "tr": "uzaklık",
+            "es": "distancia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_b_6__g5",
+      "concept": "ccss_hsn_cn_b_6",
+      "text": {
+        "en": "The point $z = 4 - i$ is at one end of a segment. Its midpoint is $m = 2 + i$. What is the real part of the other endpoint?",
+        "de": "Der Punkt $z = 4 - i$ liegt an einem Ende einer Strecke. Sein Mittelpunkt ist $m = 2 + i$. Wie groß ist der Realteil des anderen Endpunkts?",
+        "tr": "$z = 4 - i$ noktası bir doğru parçasının bir ucundadır. Orta noktası $m = 2 + i$'dir. Diğer uç noktanın gerçel kısmı nedir?",
+        "es": "El punto $z = 4 - i$ está en un extremo de un segmento. Su punto medio es $m = 2 + i$. ¿Cuál es la parte real del otro extremo?"
+      },
+      "answer": "0",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "midpoint",
+          "text": {
+            "en": "midpoint",
+            "de": "Mittelpunkt",
+            "tr": "orta nokta",
+            "es": "punto medio"
+          }
+        },
+        {
+          "id": "endpoint",
+          "text": {
+            "en": "endpoint",
+            "de": "Endpunkts",
+            "tr": "uç nokta",
+            "es": "extremo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_b_6__g6",
+      "concept": "ccss_hsn_cn_b_6",
+      "text": {
+        "en": "A walker starts at the point $z_1 = 1 + i$ and walks to $z_2 = 4 + 5i$ in a straight line on a map of the complex plane. How far does the walker travel?",
+        "de": "Ein Spaziergänger startet am Punkt $z_1 = 1 + i$ und geht auf einer Karte der komplexen Zahlenebene in einer geraden Linie zu $z_2 = 4 + 5i$. Wie weit geht der Spaziergänger?",
+        "tr": "Bir yürüyüşçü $z_1 = 1 + i$ noktasından başlar ve bir haritada karmaşık düzlemde $z_2 = 4 + 5i$ noktasına düz bir çizgi boyunca yürür. Yürüyüşçü ne kadar yol alır?",
+        "es": "Un caminante empieza en el punto $z_1 = 1 + i$ y camina hasta $z_2 = 4 + 5i$ en línea recta en un mapa del plano complejo. ¿Qué distancia recorre el caminante?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "straight_line",
+          "text": {
+            "en": "straight line",
+            "de": "geraden Linie",
+            "tr": "düz bir çizgi",
+            "es": "línea recta"
+          }
+        },
+        {
+          "id": "complex_plane",
+          "text": {
+            "en": "complex plane",
+            "de": "komplexen Zahlenebene",
+            "tr": "karmaşık düzlem",
+            "es": "plano complejo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_b_6__g7",
+      "concept": "ccss_hsn_cn_b_6",
+      "text": {
+        "en": "Points $z_1 = -2 + 3i$ and $z_2 = 1 - i$ are in the complex plane. What is the distance between them?",
+        "de": "Die Punkte $z_1 = -2 + 3i$ und $z_2 = 1 - i$ liegen in der komplexen Zahlenebene. Wie groß ist der Abstand zwischen ihnen?",
+        "tr": "$z_1 = -2 + 3i$ ve $z_2 = 1 - i$ noktaları karmaşık düzlemdedir. Aralarındaki uzaklık nedir?",
+        "es": "Los puntos $z_1 = -2 + 3i$ y $z_2 = 1 - i$ están en el plano complejo. ¿Cuál es la distancia entre ellos?"
+      },
+      "answer": "5",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "distance",
+          "text": {
+            "en": "distance",
+            "de": "Abstand",
+            "tr": "uzaklık",
+            "es": "distancia"
+          }
+        },
+        {
+          "id": "complex_plane",
+          "text": {
+            "en": "complex plane",
+            "de": "komplexen Zahlenebene",
+            "tr": "karmaşık düzlem",
+            "es": "plano complejo"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    },
+    {
+      "id": "ccss_hsn_cn_b_6__g8",
+      "concept": "ccss_hsn_cn_b_6",
+      "text": {
+        "en": "Find the distance between the complex numbers $-6$ and $8i$ in the complex plane. Give the answer as a whole number or decimal.",
+        "de": "Bestimme den Abstand zwischen den komplexen Zahlen $-6$ und $8i$ in der komplexen Zahlenebene. Gib die Antwort als ganze Zahl oder Dezimalzahl an.",
+        "tr": "Karmaşık düzlemde $-6$ ve $8i$ karmaşık sayıları arasındaki uzaklığı bulun. Cevabı tam sayı veya ondalık sayı olarak verin.",
+        "es": "Halla la distancia entre los números complejos $-6$ y $8i$ en el plano complejo. Da la respuesta como número entero o decimal."
+      },
+      "answer": "10",
+      "answer_type": "integer",
+      "key_terms": [
+        {
+          "id": "distance",
+          "text": {
+            "en": "distance",
+            "de": "Abstand",
+            "tr": "uzaklık",
+            "es": "distancia"
+          }
+        }
+      ],
+      "translation_status": {
+        "en": "human",
+        "de": "machine",
+        "tr": "machine",
+        "es": "machine"
+      },
+      "source_id": "edurism",
+      "origin": "generated",
+      "review": "auto"
+    }
+  ]
+}

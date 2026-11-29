@@ -613,3 +613,35 @@ def _from_item(
     except (KeyError, TypeError, ValueError):
         log.warning(json.dumps({"event": "translate_cache_item_malformed"}))
         return None
+
+
+class MemoryCachedBedrockTranslator(CachedBedrockTranslator):
+    """Local development: the same Bedrock translation and checks, cached in process memory
+    instead of DynamoDB (used when BEDROCK_MODEL_ID is set but TRANSLATIONS_TABLE is not)."""
+
+    def __init__(self, *, model_id: str, region: str, **kwargs: Any) -> None:
+        super().__init__(table="", model_id=model_id, region=region, **kwargs)
+        self._memory: dict[str, tuple[str, Translation | None]] = {}
+
+    def _cache_get(self, pk: str, wanted_hash: str, *, consistent: bool) -> Translation | None:
+        hit = self._memory.get(pk)
+        if hit is None or hit[0] != wanted_hash:
+            return None
+        if hit[1] is None:
+            raise TranslationRejected("This text could not be translated just now.")
+        return hit[1]
+
+    def _cache_put(
+        self, pk: str, lang: str, h: str, tr: Translation, run: _Run
+    ) -> Translation | None:
+        with self._lock:
+            existing = self._memory.get(pk)
+            if existing and existing[0] == h and existing[1] is not None:
+                return existing[1]
+            self._memory[pk] = (h, tr)
+        return None
+
+    def _remember_rejection(self, pk: str, h: str) -> None:
+        with self._lock:
+            if pk not in self._memory:
+                self._memory[pk] = (h, None)
