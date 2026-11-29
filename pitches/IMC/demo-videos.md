@@ -1,5 +1,7 @@
 # IMC pitch — the two demo videos
 
+> **Outdated:** the question-by-question tables below are for the old content (derivative, fractions, garden), which is no longer in the app. To record the videos, follow [`../VIDEO_RECORDING.md`](../VIDEO_RECORDING.md).
+
 The demo is two **silent, pre-recorded videos** played inside the slides while the presenter talks over them. A live demo doesn’t fit in 3 minutes. The real app stays open on the laptop so the jury can try it after the pitch.
 
 Both videos use the **start flow**: on `/start` the pupil types the problem they’re stuck on (with their answer) and picks their two languages; `POST /intake` reads it once and picks the starting exercise; then the probabilistic engine runs the diagnosis with no AI calls.

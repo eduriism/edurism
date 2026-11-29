@@ -1,5 +1,7 @@
 # Reply pitch — the two demo videos
 
+> **Outdated:** the question-by-question tables below are for the old content (derivative, fractions, garden), which is no longer in the app. To record the videos, follow [`../VIDEO_RECORDING.md`](../VIDEO_RECORDING.md).
+
 Two **silent, pre-recorded videos** played inside the slides while the presenter talks. Reply's jury said they prefer videos to a live demo. The real app stays open on the laptop, and the QR on slide 7 lets the jury try it on their phones.
 
 Both use the **start flow**: on `/start` the student types or pastes the exercise they got wrong (with their answer) and picks their two languages; `POST /intake` reads it once and picks the starting exercise; then the probabilistic engine runs the diagnosis with no AI calls. Both use **English as the class language** and **Spanish as the language the student thinks in**, with `?demo=1` (seed 2026).
